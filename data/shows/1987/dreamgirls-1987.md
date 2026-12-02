@@ -362,7 +362,7 @@ people:
       note: null
     - character: "James Thunder Early"
       performer: "Herbert Lee Rawlings, Jr."
-      person_id: "pbp-herbertleerawlingsjr"
+      person_id: "ibdbp-herbertleerawlingsjr"
       billing: null
       start: null
       end: null
@@ -789,7 +789,7 @@ awards:
     result: "nominated"
     recipient: "Herbert Lee Rawlings, Jr."
     recipient_type: "person"
-    person_id: "pbp-herbertleerawlingsjr"
+    person_id: "ibdbp-herbertleerawlingsjr"
     productions:
       - "Dreamgirls"
     production_ids:
@@ -838,10 +838,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

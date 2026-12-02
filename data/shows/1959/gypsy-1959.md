@@ -525,6 +525,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Herbie"
+      performer: "George Gaynes"
+      person_id: "38775"
+      covers: null
+      start: null
+      end: null
+    - character: "Kringelein"
+      performer: "Willy Sumner"
+      person_id: "111833"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby June"
+      performer: "Jan Tanzy"
+      person_id: "52434"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbie"
+      performer: "Vincent Beck"
+      person_id: "107392"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Julienne Marie"
+      person_id: "61266"
+      covers: null
+      start: null
+      end: null
+    - character: "June"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      covers: null
+      start: null
+      end: null
+    - character: "Tulsa"
+      performer: "Harvey Hohnecker"
+      person_id: "44572"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -564,6 +606,26 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Additional Dance music by"
+      name: "Betty Walberg"
+      person_id: "10844"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -572,6 +634,10 @@ people:
       role: "source material (suggested by memoirs)"
       name: "Gypsy Rose Lee"
       person_id: "42489"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "assistant to the director"
       name: "Gerald Freedman"
@@ -592,6 +658,14 @@ people:
       role: "Choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -628,6 +702,22 @@ people:
       role: "Hair Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mitnick"
+      person_id: "50510"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -641,6 +731,9 @@ people:
     - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
+    - role: "Assistant to the Producer"
+      name: "Edward Fuller"
+      person_id: "27897"
   crew:
     - role: "advertising"
       name: "Fred Golden"
@@ -699,6 +792,9 @@ people:
     - role: "Company Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1058,15 +1154,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Baby June | Ivy Ellen | Understudy/Swing |
+| Baby June | Jan Tanzy | Understudy/Swing |
 | Baby Louise | Jody Lane | Understudy/Swing |
 | Cigar; Kringelein | Joe Silver | Understudy/Swing |
 | Electra | Marsha Rivers | Understudy/Swing |
+| Herbie | Vincent Beck | Understudy/Swing |
+| Herbie | George Gaynes | Understudy/Swing |
 | June | Imelda De Martin | Understudy/Swing |
+| June | Anita Gillette | Understudy/Swing |
 | Kringelein | William Sumner | Understudy/Swing |
+| Kringelein | Willy Sumner | Understudy/Swing |
+| Louise | Julienne Marie | Understudy/Swing |
 | Louise | Leila Martin | Understudy/Swing |
 | Pop; Weber | Sterling Beath | Understudy/Swing |
 | Rose | Jane Romano | Understudy/Swing |
 | Tessie Tura | Peg Murray | Understudy/Swing |
+| Tulsa | Harvey Hohnecker | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1101,7 +1204,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance music | Betty Walberg |
+| Additional Dance music by | Betty Walberg |
+| Composer | Jule Styne |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
+| Music orchestrated by | Robert Ginzler, Sid Ramin |
 | Musical Director | Milton Rosenstock |
 | composer | Jule Styne |
 | dance music arranger | Betty Walberg |
@@ -1113,6 +1220,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Gerald Freedman |
+| Assistant. to the Choreographer | Robert Tucker |
 | Choreographer | Jerome Robbins |
 | Director | Jerome Robbins |
 | assistant to the choreographer | Robert Tucker |
@@ -1125,9 +1234,13 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | Sound Design | Jack Mitnick |
+| Sound Designer | Jack Mitnick |
 | costume designer | Raoul Pène+Du+Bois |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
@@ -1137,6 +1250,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Edward Fuller |
 | Producer | David Merrick, Leland Hayward |
 | assistant to the producer | Edward Fuller |
 | producer | David Merrick |
@@ -1145,7 +1259,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | James Bronson |
 | Company Manager | Roy A Somlyo, Vince McKnight |
 | General Manager | Jack Schlissel |
@@ -1232,4 +1346,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gypsy-broadway-theatre-vault-0000012292): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gypsy-2743): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

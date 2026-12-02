@@ -62,6 +62,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Erik Van Der Wurff"
+      person_id: "pbp-erikvanderwurff"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Adler"
+      person_id: "18001"
+    - department: "writing"
+      role: "English adaptation by"
+      name: "Christopher Adler"
+      person_id: "18001"
     - department: "direction"
       role: "director"
       name: "Michel La Faille"
@@ -102,6 +114,26 @@ people:
       role: "Sound Design"
       name: "Hans Van Der Linden"
       person_id: "pbp-hansvanderlinden"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gerard Jongerius"
+      person_id: "40037"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed De Boer"
+      person_id: "pbp-eddeboer"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ellen Van der Horst"
+      person_id: "pbp-ellenvanderhorst"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rob Munnik"
+      person_id: "93617"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Hans Van Der Linden"
+      person_id: "pbp-hansvanderlinden"
   producers:
     - role: "producer (in association with)"
       name: "Harlekyn USA"
@@ -121,8 +153,42 @@ people:
     - role: "Associate Producer/Translator"
       name: "Patricia Braun"
       person_id: "pbp-patriciabraun"
-  crew: []
-  orchestra: []
+    - role: "Associate Producer"
+      name: "Patricia Braun"
+      person_id: "pbp-patriciabraun"
+  crew:
+    - role: "General Manager"
+      name: "Frank Scardino"
+      person_id: "35938"
+    - role: "Production Stage Manager"
+      name: "Luc Hemeleers"
+      person_id: "ibdbp-luchemeleers"
+    - role: "Press Representative"
+      name: "Solters / Roskin / Friedman, Inc."
+      person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Press Representative"
+      name: "Jan Greenberg"
+      person_id: "pbp-jangreenberg"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Erik Van Der Wurff"
+      person_id: "pbp-erikvanderwurff"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Nard Reijnders"
+      person_id: "pbp-nardreijnders"
+      chair: null
+    - instrument: "Bass, electric bass guitar"
+      performer: "Cees Van Der Laarse"
+      person_id: "pbp-ceesvanderlaarse"
+      chair: null
+    - instrument: "Pianos by"
+      performer: "Baldwin"
+      person_id: "80500"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -163,8 +229,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -227,7 +291,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyricist | Christopher Adler |
+| Musical Director | Erik Van Der Wurff |
 
 ## Direction and Choreography
 
@@ -241,9 +308,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ellen Van der Horst |
+| Costume Designer | Ellen Van der Horst |
 | Lighting Design | Rob Munnik |
+| Lighting Designer | Rob Munnik |
 | Scenic Design | Ed De Boer, Gerard Jongerius |
+| Scenic Designer | Ed De Boer, Gerard Jongerius |
 | Sound Design | Hans Van Der Linden |
+| Sound Designer | Hans Van Der Linden |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Rob Munnik |
 | scenic designer | Gerard Jongerius |
@@ -252,6 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Patricia Braun |
 | Associate Producer/Translator | Patricia Braun |
 | Producer | Joost Taverne, Michael Frazier, Ron Van Eeden |
 | producer | Joost Taverne |
@@ -259,11 +331,21 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino, Coyne & Nappi |
+| General Manager | Frank Scardino |
+| Press Representative | Jan Greenberg, Solters / Roskin / Friedman, Inc. |
+| Production Stage Manager | Luc Hemeleers |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass, electric bass guitar | Cees Van Der Laarse |
+| Keyboards | Erik Van Der Wurff |
+| Pianos by | Baldwin |
+| Saxophone | Nard Reijnders |
 
 ## Other Credits
 
@@ -290,8 +372,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -303,3 +383,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/herman-van-veen-all-of-him-4195): opening-night credits, orchestra and understudies.

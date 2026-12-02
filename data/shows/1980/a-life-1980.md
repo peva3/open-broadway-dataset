@@ -174,6 +174,18 @@ people:
       role: "Lighting Design"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -199,6 +211,12 @@ people:
     - role: "Associate Producer"
       name: "Spencer H Berlin"
       person_id: "100679"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - role: "Associate Producer"
+      name: "Spencer Berlin"
+      person_id: "ibdbp-spencerberlin"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -251,6 +269,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,10 +406,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -469,8 +493,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Robert Fletcher |
+| Scenic Designer | Robert Fletcher |
 | costume designer | Robert Fletcher |
 | lighting designer | Marc B Weiss |
 
@@ -478,8 +505,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Lynne Stuart, Spencer H Berlin |
-| Producer | Freydberg-Cutler-Diamond Productions, Hinks Shimberg, Lester Osterman Jr., Richard Horner |
+| Associate Producer | Lynne Stuart, Spencer Berlin, Spencer H Berlin |
+| Producer | Freydberg-Cutler-Diamond Productions, Hinks Shimberg, Lester Osterman, Lester Osterman Jr., Richard Horner |
 | producer | Hinks Shimberg |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -492,7 +519,7 @@ No music credits recorded.
 | Company Manager | Stanley D Silver |
 | General Manager | Malcolm Allen |
 | General Press Representative | Seymour Krawitz |
-| Press Representative | Martin Shwartz, Patricia Krawitz |
+| Press Representative | Martin Shwartz, Patricia Krawitz, Patricia McLean Krawitz, Warren Knowlton |
 | Production Stage Manager | Elliott Woodruff |
 | Stage Manager | Eileen Haring |
 | advertising | Ash  LeDonne |
@@ -555,5 +582,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Life (play)](https://en.wikipedia.org/wiki/A_Life_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-life-4071): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

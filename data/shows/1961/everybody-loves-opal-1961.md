@@ -139,6 +139,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bradford, Officer"
+      performer: "Robert Gothie"
+      person_id: "94166"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -190,6 +196,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Aristides Gazetas"
       person_id: "6549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Associaterd with Designer to Mr. Mielziner"
+      name: "Richard Casler"
+      person_id: "92584"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -231,6 +253,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Stage Manager"
+      name: "Robert Gothie"
+      person_id: "94166"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -349,6 +374,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bradford, Officer | Robert Gothie | Understudy/Swing |
 | Bradford; Officer | Bob Gothie | Understudy/Swing |
 | Doctor; Solomon | Earl Montgomery | Understudy/Swing |
 | Gloria | Patricia Fay | Understudy/Swing |
@@ -379,9 +405,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Aristides Gazetas |
 | Associate Designer to Mr. Mielziner | Richard Casler |
+| Associaterd with Designer to Mr. Mielziner | Richard Casler |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Aristides Gazetas |
 | costume designer | Noel Taylor |
 | scenic designer | Jo Mielziner |
@@ -402,7 +432,7 @@ No music credits recorded.
 | Company Manager | Charles Mooney |
 | Press Representative | Shirley Herz |
 | Production Stage Manager | Gerald O'Brien |
-| Stage Manager | Bob Gothie |
+| Stage Manager | Bob Gothie, Robert Gothie |
 | casting | Terry Fay |
 | company manager | Charles Mooney |
 | press representative | Shirley Herz |
@@ -458,4 +488,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/everybody-loves-opal-2883): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

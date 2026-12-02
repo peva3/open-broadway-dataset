@@ -157,6 +157,14 @@ people:
       role: "Playwright"
       name: "Jeremy O Harris"
       person_id: "54744"
+    - department: "writing"
+      role: "Developed during a residency at the National Playwrights Conference in 2018 at the"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
+    - department: "writing"
+      role: "Writer"
+      name: "Jeremy O Harris"
+      person_id: "54744"
     - department: "direction"
       role: "movement director"
       name: "Byron Easley"
@@ -193,6 +201,14 @@ people:
       role: "Assistant Intimacy and Fight Director"
       name: "Teniece Divya Johnson"
       person_id: "pbp-teniecedivyajohnson"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - department: "direction"
+      role: "Intimacy & Fight Director"
+      name: "Claire Warden"
+      person_id: "18422"
     - department: "design"
       role: "scenic designer"
       name: "Clint Ramos"
@@ -249,6 +265,46 @@ people:
       role: "Assistant Hair and Wig Designer"
       name: "Joya Giambrone"
       person_id: "pbp-joyagiambrone"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jiyoun Chang"
+      person_id: "55736"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Diggle"
+      person_id: "pbp-diggle"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Kara Branch"
+      person_id: "pbp-karabranch"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Ortiz"
+      person_id: "ibdbp-carolineortiz"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Joya Giambrone"
+      person_id: "pbp-joyagiambrone"
   producers:
     - role: "Co-Producer"
       name: "Jeremy O Harris"
@@ -298,6 +354,42 @@ people:
     - role: "Executive Producer"
       name: "New York Theatre Workshop"
       person_id: "pbp-newyorktheatreworkshop"
+    - role: "Producer"
+      name: "Seaview Productions"
+      person_id: "ibdbp-seaviewproductions"
+    - role: "Producer"
+      name: "Sing Out, Louise! Productions"
+      person_id: "pbp-singoutlouiseproductions"
+    - role: "Producer"
+      name: "Shooting Star Productions"
+      person_id: "pbp-shootingstarproductions"
+    - role: "Producer"
+      name: "Roth-Manella Productions"
+      person_id: "pbp-rothmanellaproductions"
+    - role: "Producer"
+      name: "Carlin Katler Productions"
+      person_id: "pbp-carlinkatlerproductions"
+    - role: "Producer"
+      name: "Cohen Hopkins Productions"
+      person_id: "pbp-cohenhopkinsproductions"
+    - role: "Producer"
+      name: "Thomas Laub"
+      person_id: "pbp-thomaslaub"
+    - role: "Producer"
+      name: "Blair Russell"
+      person_id: "pbp-blairrussell"
+    - role: "Producer"
+      name: "WEB Productions"
+      person_id: "pbp-webproductions"
+    - role: "Producer"
+      name: "Salman Al-Rashid"
+      person_id: "pbp-salmanalrashid"
+    - role: "Producer"
+      name: "Jeremy O Harris"
+      person_id: "54744"
+    - role: "Producer"
+      name: "New York Theatre Workshop"
+      person_id: "pbp-newyorktheatreworkshop"
   crew:
     - role: "Casting"
       name: "Taylor Williams"
@@ -341,6 +433,21 @@ people:
     - role: "Marketing Consultant"
       name: "Damien Hewitt"
       person_id: "pbp-damienhewitt"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Public Relations & Strategic Marketing"
+      name: "The Chamber Group"
+      person_id: "pbp-thechambergroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -747,10 +854,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -829,7 +936,9 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Mary E. Hodges, Nicholas Polonio |
 | Assistant Intimacy and Fight Director | Teniece Divya Johnson |
+| Casting Director | Taylor Williams |
 | Director | Robert O'Hara |
+| Intimacy & Fight Director | Claire Warden |
 | Intimacy and Fight Director | Claire Warden |
 | casting director | Taylor Williams |
 | director | Robert O'Hara |
@@ -840,16 +949,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Design | Joya Giambrone |
 | Assistant Hair and Wig Designer | Joya Giambrone |
+| Associate Costume Design | Kara Branch |
 | Associate Costume Designer | Kara Branch |
+| Associate Lighting Design | Caroline Ortiz |
 | Associate Lighting Designer | Carolina Ortiz Herrera |
+| Associate Scenic Design | Diggle |
 | Associate Scenic Designer | Diggle |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alexander Newman |
 | Costume Design | Dede Ayite |
+| Costume Designer | Dede Ayite |
 | Hair and Wig Design | Cookie Jordan |
+| Hair and Wig Design by | Cookie Jordan |
 | Lighting Design | Jiyoun Chang |
+| Lighting Designer | Jiyoun Chang |
 | Scenic Design | Clint Ramos |
+| Scenic Designer | Clint Ramos |
 | Sound Design and Original Music | Lindsay Jones |
+| Sound Designer | Lindsay Jones |
 | costume designer | Dede Ayite |
 | lighting designer | Jiyoun Chang |
 | scenic designer | Clint Ramos |
@@ -861,7 +980,7 @@ No music credits recorded.
 | --- | --- |
 | Co-Producer | Blair Russell, Carlin Katler Productions, Cohen Hopkins Productions, Jeremy O Harris, Roth-Manella Productions, Salman Al-Rashid, Shooting Star Productions, Sing Out, Louise! Productions, Thomas Laub, WEB Productions |
 | Executive Producer | Mark Shacket, New York Theatre Workshop |
-| Producer | Level Forward, Nine Stories, Seaview, Troy Carter |
+| Producer | Blair Russell, Carlin Katler Productions, Cohen Hopkins Productions, Jeremy O Harris, Level Forward, New York Theatre Workshop, Nine Stories, Roth-Manella Productions, Salman Al-Rashid, Seaview, Seaview Productions, Shooting Star Productions, Sing Out, Louise! Productions, Thomas Laub, Troy Carter, WEB Productions |
 
 ## Stage Crew
 
@@ -871,11 +990,14 @@ No music credits recorded.
 | Associate General Manager | Andrew Joy, Lisa Guzman |
 | Casting | Taylor Williams |
 | Company Manager | Brian Tucker |
+| General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | DKC/O&amp;M |
 | Marketing Consultant | Damien Hewitt |
-| Press Representative | Aaron Meier, Briana Sanchez, Rick Miramontez |
+| Press Representative | Aaron Meier, Briana Sanchez, DKC/O&M, Rick Miramontez |
+| Production Manager | Juniper Street Productions |
 | Production Properties | Samantha Shoffner |
 | Production Stage Manager | Gwendolyn M Gilliam |
+| Public Relations & Strategic Marketing | The Chamber Group |
 | Public Relations and Strategic Marketing | The Chamber Group |
 | Stage Manager | Jhanaë K-C Bonnick |
 
@@ -967,6 +1089,7 @@ After Patricia and Teá read back to the group what they have said, Alana points
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Slave Play](https://en.wikipedia.org/wiki/Slave_Play) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/slave-playjohn-golden-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/slave-play-523147): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

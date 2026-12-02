@@ -516,6 +516,30 @@ people:
       role: "Vocal Arrangements"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Glenn Osser"
+      person_id: "40986"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Norman Leyden"
+      person_id: "pbp-normanleyden"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on novel)"
       name: "John Steinbeck"
@@ -524,6 +548,10 @@ people:
       role: "bookwriter"
       name: "Terrence McNally"
       person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alex Gordon"
+      person_id: "ibdbp-alexgordon"
     - department: "direction"
       role: "director"
       name: "Michael Kahn"
@@ -562,6 +590,18 @@ people:
       person_id: "97332"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -766,9 +806,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Waldman |
+| Lyricist | Alfred Uhry |
 | Music Orchestrations | Glenn Osser, Jonathan Tunick, Norman Leyden |
+| Music orchestrated by | Glenn Osser, Jonathan Tunick, Norman Leyden |
 | Musical Director | Theodore Saidenberg |
 | Vocal Arrangements | Theodore Saidenberg |
+| Vocal arrangements by | Theodore Saidenberg |
 | composer | Robert Waldman |
 | dance music arranger | Arnold Goland |
 | lyricist | Alfred Uhry |
@@ -789,8 +833,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Ruth Morley |
 | lighting designer | Jules Fisher |
 | scenic designer | Ming Cho Lee |
@@ -858,3 +905,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Here's Where I Belong](https://en.wikipedia.org/wiki/Here%27s_Where_I_Belong) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/heres-where-i-belong-3147): opening-night credits, orchestra and understudies.

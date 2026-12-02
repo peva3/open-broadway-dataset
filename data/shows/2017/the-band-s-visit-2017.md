@@ -244,6 +244,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Layan Elwazani"
+      person_id: "pbp-layanelwazani"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joe Joseph"
+      person_id: "pbp-joejoseph"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jodi McFadden"
+      person_id: "56190"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Zal Owen"
+      person_id: "pbp-zalowen"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -299,6 +323,34 @@ people:
       role: "Music Director"
       name: "Jeff Theiss"
       person_id: "54236"
+    - department: "music"
+      role: "Composer"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jamshied Sharifi"
+      person_id: "52377"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Dean Sharenow"
+      person_id: "22593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Itamar Moses"
+      person_id: "pbp-itamarmoses"
     - department: "direction"
       role: "director"
       name: "David Cromer"
@@ -323,6 +375,10 @@ people:
       role: "Associate Choreographer"
       name: "Jesse Kovarsky"
       person_id: "55112"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patrick McCollum"
+      person_id: "87226"
     - department: "design"
       role: "hair designer"
       name: "Charles LaPointe"
@@ -403,6 +459,62 @@ people:
       role: "Associate Hair Designer"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tyler Micoleau"
+      person_id: "106350"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Maya Ciarrocchi"
+      person_id: "77827"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Katherine Freer"
+      person_id: "pbp-katherinefreer"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
   producers:
     - role: "executive producer"
       name: "Allan Williams"
@@ -573,6 +685,24 @@ people:
     - role: "Marketing Direction"
       name: "The GROner Group"
       person_id: "pbp-thegronergroup"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Richard Hodge"
+      person_id: "ibdbp-richardhodge"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "bass"
       performer: "Alexandra Eckhardt"
@@ -1380,10 +1510,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1457,6 +1587,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Standby | Madison Micucci | Understudy/Swing |
 | Standby | Pomme Koch | Understudy/Swing |
 | Standby | Ahmad Maksoud | Understudy/Swing |
+| Understudy/Swing | Jodi McFadden | Understudy/Swing |
+| Understudy/Swing | Joe Joseph | Understudy/Swing |
+| Understudy/Swing | Layan Elwazani | Understudy/Swing |
+| Understudy/Swing | Zal Owen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1479,8 +1613,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Dan Lipton, Jeff Theiss, Justin Hornback |
 | Co-Music Supervisor | Andrea Grody, Dean Sharenow |
+| Composer | David Yazbek |
 | Conductor | Andrea Grody, Jeff Theiss |
+| Lyricist | David Yazbek |
 | Music Director | Andrea Grody, Jeff Theiss |
+| Music orchestrated by | Jamshied Sharifi |
+| Musical Director | Andrea Grody |
+| Musical Supervisor | Andrea Grody, Dean Sharenow |
 | Orchestrations | Jamshied Sharifi |
 | co-music supervisor | Dean Sharenow |
 | musical director/co-music supervisor | Andrea Grody |
@@ -1492,6 +1631,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Choreographer | Jesse Kovarsky |
 | Associate Director | Seth Sikes |
+| Choreographer | Patrick McCollum |
 | Choreography | Patrick McCollum |
 | Director | David Cromer |
 | choreographer | Patrick McCollum |
@@ -1501,19 +1641,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ken Wills |
 | Assistant Lighting Designer | Ken Wills |
+| Associate Costume Design | Michelle Ridley |
 | Associate Costume Designer | Michelle Ridley |
+| Associate Hair Design | Rachael Geier |
 | Associate Hair Designer | Rachael Geier |
+| Associate Lighting Design | Kirk Fitzgerald |
 | Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Projection Design | Katherine Freer |
 | Associate Projection Designer | Katherine Freer |
+| Associate Scenic Design | Jerome Martin, Orit Carroll |
 | Associate Scenic Designer | Jerome Martin, Orit Jacoby Carroll |
+| Associate Sound Design | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Design | Sarah Laux |
+| Costume Designer | Sarah Laux |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Tyler Micoleau |
+| Lighting Designer | Tyler Micoleau |
 | Projection Design | Maya Ciarrocchi |
+| Projection Designer | Maya Ciarrocchi |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Kai Harada |
+| Sound Designer | Kai Harada |
 | costume designer | Sarah Laux |
 | hair designer | Charles LaPointe |
 | lighting designer | Tyler Micoleau |
@@ -1536,18 +1689,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising and Marketing | AKA |
 | Assistant Company Manager | Brian Tucker, Michelle Heller |
 | Assistant Stage Manager | Ashley-Rose Galligan |
 | Associate General Manager | Jalaina Ross, Nick Ginsberg |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Tracy Geltman |
 | Digital Marketing | Situation Interactive |
 | General Manager | Foresight Theatrical |
 | General Press Representative | Polk &amp; Co. |
+| Marketing | AKA |
 | Marketing Direction | The GROner Group |
-| Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Wayne Wolfe |
-| Production Stage Manager | Richard A. Hodge |
+| Press Representative | Jeffrey Fauver, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Richard A. Hodge, Richard Hodge |
 | Stage Manager | Charlene Speyerer |
 | casting | Tara Rubin Casting |
 | general manager | Foresight Theatrical |
@@ -1663,6 +1819,7 @@ Meanwhile, Itzik allows Simon and Camal to stay with him and his family, consist
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Band's Visit (musical)](https://en.wikipedia.org/wiki/The_Band%27s_Visit_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bands-visit-514964): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

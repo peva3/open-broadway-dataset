@@ -342,6 +342,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Leroy"
+      performer: "Jackie Jay Patterson"
+      person_id: "50809"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -389,12 +395,40 @@ people:
       role: "Dance music for \"New Man\" arranged"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
+    - department: "music"
+      role: "Composer"
+      name: "Larry Grossman"
+      person_id: "64709"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ellen Fitzhugh"
+      person_id: "29926"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Dance music for \"New Man\" arranged by"
+      name: "Gordon Harrell"
+      person_id: "ibdbp-gordonharrell"
     - department: "writing"
       role: "source material (from an idea by)"
       name: "Bob Wynn"
       person_id: "12186"
     - department: "writing"
       role: "bookwriter"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Book Writer"
       name: "Fay Kanin"
       person_id: "33515"
     - department: "direction"
@@ -465,6 +499,30 @@ people:
       role: "Make-Up Design"
       name: "Richard Allen"
       person_id: "92466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Martin Richards"
@@ -548,6 +606,9 @@ people:
     - role: "Advertising"
       name: "Ash / LeDonne / Fisher"
       person_id: "pbp-ashledonnefisher"
+    - role: "Company Manager"
+      name: "Sally Campbell"
+      person_id: "97899"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -844,10 +905,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -931,6 +992,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Fleta; Kitty; Linette; Ruby; Vernelle | Gayle Samuels | Understudy/Swing |
 | Grover | Raymond Rickman | Understudy/Swing |
 | Gus; Harry; Solly | Oscar Stokes | Understudy/Swing |
+| Leroy | Jackie Jay Patterson | Understudy/Swing |
 | Leroy | Jackie Patterson | Understudy/Swing |
 | Maybelle | Ruth Brisbane | Understudy/Swing |
 | Mechanical Man | Dwight Baxter | Understudy/Swing |
@@ -952,9 +1014,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Harold Wheeler, Jim Tyler |
+| Additional orchestrations by | Harold Wheeler, Jim Tyler |
 | Assistant Conductor | Tom Fay |
+| Composer | Larry Grossman |
 | Dance music for "New Man" arranged | Gordon Lowry Harrell |
+| Dance music for "New Man" arranged by | Gordon Harrell |
+| Lyricist | Ellen Fitzhugh |
 | Music Orchestrations | Bill Byers |
+| Music orchestrated by | Bill Byers |
 | Musical Director | Paul Gemignani |
 | assistant conductor | Tom Fay |
 | composer | Larry Grossman |
@@ -978,11 +1045,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Richard Allen |
+| Make-up Designer | Richard Allen |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Florence Klotz |
 | lighting designer | Ken Billington |
 | make-up designer | Richard Allen |
@@ -1005,7 +1078,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher |
 | Assistant Stage Manager | William Kirk |
-| Company Manager | Sally Campbell Morse |
+| Company Manager | Sally Campbell, Sally Campbell Morse |
 | General Manager | Ralph Roseman, Theatre Now, Inc. |
 | Press Representative | Mary Bryant |
 | Production Stage Manager | Beverley Randolph |
@@ -1102,5 +1175,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grind (musical)](https://en.wikipedia.org/wiki/Grind_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grind-4369): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

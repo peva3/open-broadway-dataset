@@ -350,6 +350,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peter Cauchon"
+      performer: "Ronald Bishop"
+      person_id: "95728"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard de Beauchamp"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -359,6 +371,10 @@ people:
       person_id: "100953"
     - department: "music"
       role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "writing"
@@ -401,6 +417,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -408,7 +436,19 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
-  crew: []
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Brent Sutton"
+      person_id: "12767"
+    - role: "Stage Manager"
+      name: "Ronald Schaeffer"
+      person_id: "95809"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -448,7 +488,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -553,6 +592,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dunois | John Braden | Understudy/Swing |
 | Joan | Rae Allen | Understudy/Swing |
+| Peter Cauchon | Ronald Bishop | Understudy/Swing |
+| Richard de Beauchamp | Richard Clarke | Understudy/Swing |
 | The Dauphin | Nicholas Kepros | Understudy/Swing |
 
 ## Cast Replacements
@@ -568,6 +609,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
@@ -582,8 +624,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Annals |
+| Costume Designer | Michael Annals |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Michael Annals |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -592,12 +637,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Susan Bloch |
+| Production Stage Manager | Brent Sutton |
+| Stage Manager | Ronald Schaeffer |
 
 ## Orchestra
 
@@ -635,7 +684,6 @@ Joan accepts …
 ## Data Gaps
 
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -648,3 +696,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saint-joan-vivian-beaumont-theatre-vault-0000011306): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/saint-joan-3109): opening-night credits, orchestra and understudies.

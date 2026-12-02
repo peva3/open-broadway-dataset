@@ -229,6 +229,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
   producers:
     - role: "producer"
       name: "Irving Siders"
@@ -245,6 +257,9 @@ people:
     - role: "Producer"
       name: "Irving Siders"
       person_id: "48805"
+    - role: "The producers gratefully acknowledge the assistance of"
+      name: "The Shubert Organization"
+      person_id: "103908"
   crew:
     - role: "assistant general manager"
       name: "Douglas C Baker"
@@ -444,8 +459,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Kellogg |
 | costume designer | Judy Dearing |
 | lighting designer | Martin Aronstein |
 | scenic designer | Marjorie Kellogg |
@@ -455,6 +473,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Emanuel Azenberg, Irving Siders, Marvin A Krauss, William W. Bradley |
+| The producers gratefully acknowledge the assistance of | The Shubert Organization |
 | producer | Irving Siders |
 
 ## Stage Crew
@@ -520,4 +539,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-poison-tree-3784): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

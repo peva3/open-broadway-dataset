@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ann Vanderguild"
+      performer: "Grenna Whitaker"
+      person_id: "ibdbp-grennawhitaker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Understudy"
       performer: "Taurean Blacque"
@@ -178,6 +185,12 @@ people:
     - character: "Understudy"
       performer: "Luise Heath"
       person_id: "pbp-luiseheath"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Louise Heath"
+      person_id: "69476"
       covers: null
       start: null
       end: null
@@ -232,10 +245,25 @@ people:
       role: "Lighting Design"
       name: "Shirley Prendergast"
       person_id: "99946"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gary James Wheeler"
+      person_id: "37718"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edna Watson"
+      person_id: "27578"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders)"
+      person_id: "ibdbp-thenegroensemblecompanydouglasturnerwardroberthooksandgerald"
   crew:
     - role: "production stage manager"
       name: "Garland Lee Thompson"
@@ -258,6 +286,9 @@ people:
     - role: "Press Representative"
       name: "Chuck Artesona"
       person_id: "pbp-chuckartesona"
+    - role: "Press Associate"
+      name: "Clarence Allsopp"
+      person_id: "ibdbp-clarenceallsopp"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,10 +405,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -415,6 +446,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Al | Dean Irby |
 | Ann Vanderguild | Horace Whitaker |
+| Ann Vanderguild | Grenna Whitaker |
 | Bass Player | Jothan Callins |
 | Chips | Lennal Wainwright |
 | Dr. Dudley Stanton | "I" Graham Brown |
@@ -442,6 +474,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Arthur French | Understudy/Swing |
 | Understudy | Barbara Clarke | Understudy/Swing |
 | Understudy | Luise Heath | Understudy/Swing |
+| Understudy/Swing | Louise Heath | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -470,8 +503,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edna Watson |
+| Costume Designer | Edna Watson |
 | Lighting Design | Shirley Prendergast |
+| Lighting Designer | Shirley Prendergast |
 | Scenic Design | Gary James Wheeler |
+| Scenic Designer | Gary James Wheeler |
 | costume designer | Edna Watson |
 | lighting designer | Shirley Prendergast |
 | scenic designer | Gary James Wheeler |
@@ -480,12 +516,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Associate | Clarence Allsopp |
 | Press Representative | Charles E. House, Chuck Artesona, Clarence Alsopp, Howard Atlee |
 | Production Stage Manager | Garland Lee Thompson |
 | press representative | Howard Atlee |
@@ -543,5 +581,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The River Niger](https://en.wikipedia.org/wiki/The_River_Niger) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-river-niger-3185): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -98,6 +98,10 @@ people:
       role: "Incidental Music"
       name: "Ellsworth Milburn"
       person_id: "30117"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Ellsworth Milburn"
+      person_id: "30117"
     - department: "direction"
       role: "director"
       name: "Alan Myerson"
@@ -116,6 +120,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -159,6 +171,12 @@ people:
     - role: "Press Representative"
       name: "Arthur Solomon"
       person_id: "7311"
+    - role: "Press Representative"
+      name: "Artie Solomon"
+      person_id: "7427"
+    - role: "Press Assistant"
+      name: "Angela Nardelli"
+      person_id: "4977"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -270,6 +288,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ellsworth Milburn |
+| Incidental music by | Ellsworth Milburn |
 | composer (incidental music) | Ellsworth Milburn |
 
 ## Direction and Choreography
@@ -284,7 +303,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -301,7 +322,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Irene Riordan |
 | General Manager | Harold Kusell |
-| Press Representative | Arthur Solomon, Tony Geiss |
+| Press Assistant | Angela Nardelli |
+| Press Representative | Arthur Solomon, Artie Solomon, Tony Geiss |
 | Production Stage Manager | Kip Cohen |
 | assistant stage manager | Irene Riordan |
 | general manager | Harold Kusell |
@@ -351,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-committee-3209): opening-night credits, orchestra and understudies.

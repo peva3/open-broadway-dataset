@@ -515,6 +515,10 @@ people:
       role: "Incidental Music"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Addinsell"
+      person_id: "92459"
     - department: "writing"
       role: "playwright"
       name: "Eva Le Gallienne"
@@ -555,6 +559,14 @@ people:
       role: "Movement Director"
       name: "Bambi Linn"
       person_id: "8095"
+    - department: "direction"
+      role: "Director"
+      name: "John Strasberg"
+      person_id: "58617"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Peter Arnott"
+      person_id: "89001"
     - department: "design"
       role: "logo designer"
       name: "Bob Gill"
@@ -605,6 +617,26 @@ people:
       person_id: "50460"
     - department: "design"
       role: "Make-Up Design"
+      name: "Fred Patton"
+      person_id: "36587"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Fred Patton"
       person_id: "36587"
   producers:
@@ -681,6 +713,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -778,10 +816,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -901,6 +939,7 @@ No guest appearances recorded.
 | Assistant Conductor | James Stenborg |
 | Conductor | Les Scott |
 | Incidental Music | Richard Addinsell |
+| Incidental music by | Richard Addinsell |
 | Musical Supervisor | Jonathan Tunick |
 | assistant conductor | James Stenborg |
 | composer (incidental music) | Richard Addinsell |
@@ -912,8 +951,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Peter Arnott |
 | Co-Director | John Strasberg |
-| Director | Eva LeGallienne |
+| Director | Eva LeGallienne, John Strasberg |
 | Movement Director | Bambi Linn |
 | assistant to the director | Peter Arnott |
 | director | Eva Le Gallienne |
@@ -924,10 +964,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Make-Up Design | Fred Patton |
+| Make-up Designer | Fred Patton |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Jennifer Tipton |
 | logo designer | Bob Gill |
@@ -949,11 +994,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Skip Harris |
 | Casting | Johnson Liff Associates |
 | Company Manager | Steven Suskin |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Marketing Assistant | James C. Ezzes |
 | Production Stage Manager | Alan Hall |
@@ -1029,5 +1074,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/alice-in-wonderland-4200): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -349,6 +349,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bugler"
+      performer: "Steve Bourneuf"
+      person_id: "101487"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -384,6 +390,22 @@ people:
       role: "Vocal Arrangements"
       name: "Marvin Laird"
       person_id: "75475"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Valenti"
+      person_id: "79256"
+    - department: "music"
+      role: "Lyricist"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jim Tyler"
+      person_id: "55579"
     - department: "writing"
       role: "bookwriter"
       name: "Donald Driver"
@@ -416,6 +438,10 @@ people:
       role: "Assistant Choreographer"
       name: "Ahmed Hussien"
       person_id: "1410"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "David Michael Lang"
+      person_id: "22064"
     - department: "design"
       role: "costume designer"
       name: "Ann Emonts"
@@ -452,6 +478,30 @@ people:
       role: "Wig Design"
       name: "Charles LoPresto"
       person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Emonts"
+      person_id: "5261"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer (in association with)"
       name: "Fisher Theatre Foundation"
@@ -468,6 +518,9 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -529,6 +582,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -656,6 +712,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ayatollah | Eric Scheps | Understudy/Swing |
 | Balthazar | Sal Provenza | Understudy/Swing |
 | Bugler | Stephen Bourneuf | Understudy/Swing |
+| Bugler | Steve Bourneuf | Understudy/Swing |
 | Eastern Habim; Western Habim | Michael Pierre Dean | Understudy/Swing |
 | Eastern Mousada; Revolutionary Leader; Western Mousada | Mark Martino | Understudy/Swing |
 | Fatatatatatima | Suzanne Walker | Understudy/Swing |
@@ -678,9 +735,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Dennis Buck |
+| Composer | Michael Valenti |
+| Lyricist | Donald Driver |
 | Music Orchestrations | Jim Tyler |
 | Musical Director | Marvin Laird |
+| Orchestrator | Jim Tyler |
 | Vocal Arrangements | Marvin Laird |
+| Vocal arrangements by | Marvin Laird |
 | associate musical director | Dennis Buck |
 | composer | Michael Valenti |
 | orchestrator | Jim Tyler |
@@ -691,6 +752,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Ahmed Hussien |
+| Assistant to the Director | David Michael Lang |
 | Director | Donald Driver |
 | Staging | Donald Driver |
 | assistant choreographer | Ahmed Hussien |
@@ -702,10 +764,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Emonts |
+| Costume Designer | Ann Emonts |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Michael J Hotopp, Paul dePass |
+| Scenic Designer | Michael J Hotopp, Paul dePass |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | Wig Design | Charles LoPresto |
+| Wig Designer | Charles LoPresto |
 | costume designer | Ann Emonts |
 | sound designer | Richard Fitzgerald |
 | wig designer | Charles LoPresto |
@@ -714,7 +781,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The John F. Kennedy Center for the Performing Arts, Zev Buffman |
+| Producer | The John F. Kennedy Center for the Performing Arts, Zev Buffman, Zev Bufman |
 | producer | Zev Bufman |
 | producer (in association with) | Fisher Theatre Foundation, Sidney Shlenker |
 
@@ -728,7 +795,7 @@ No guest appearances recorded.
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Robb Lady |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Robert O'Rourke |
 | advertising | Jon Wilner |
@@ -796,3 +863,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oh-brother-4141): opening-night credits, orchestra and understudies.

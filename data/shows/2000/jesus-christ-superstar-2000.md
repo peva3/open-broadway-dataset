@@ -474,6 +474,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Sloan Just"
+      person_id: "100418"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joe Paparella"
+      person_id: "56455"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus of Nazareth, Judas Iscariot"
+      performer: "Danny Rockett"
+      person_id: "ibdbp-dannyrockett"
+      covers: null
+      start: null
+      end: null
+    - character: "Caiaphas"
+      performer: "Ashley Howard Wilkinson"
+      person_id: "pbp-ashleyhowardwilkinson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -517,6 +541,26 @@ people:
       role: "Musical Supervisor"
       name: "Simon Lee"
       person_id: "100288"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
     - department: "writing"
       role: "bookwriter"
       name: "Tom O'Horgan"
@@ -609,6 +653,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Jeff Brangan"
       person_id: "54146"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Roger Kirk"
+      person_id: "95406"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Costume Design Associate"
+      name: "Nancy Palmatier"
+      person_id: "83559"
   producers:
     - role: "producer"
       name: "Really Useful Superstar+Company"
@@ -622,6 +690,9 @@ people:
     - role: "Producer"
       name: "Nederlander Producing Company of America, Inc."
       person_id: "pbp-nederlanderproducingcompanyofamericainc"
+    - role: "Producer"
+      name: "The Really Useful Superstar Company, Inc."
+      person_id: "ibdbp-thereallyusefulsuperstarcompanyinc"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -698,6 +769,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Representative for A. Lloyd Webber & The Really Useful Group"
+      name: "Brown Lloyd James"
+      person_id: "ibdbp-brownlloydjames"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Matt Polk"
+      person_id: "76618"
   orchestra:
     - instrument: "trumpet / piccolo trumpet"
       performer: "Bob Millikan"
@@ -819,6 +908,22 @@ people:
       performer: "Robert Millikan"
       person_id: "pbp-robertmillikan"
       chair: null
+    - instrument: "Guitar"
+      performer: "J McGeehan"
+      person_id: "49634"
+      chair: null
+    - instrument: "Trumpet / Piccolo Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Larry DiBello"
+      person_id: "64681"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bob Suttmann"
+      person_id: "12163"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Ashley Howard Wilkinson"
@@ -826,7 +931,7 @@ people:
       character: "Caiaphas"
     - role: "Replacement Performer"
       name: "Danny Rockett"
-      person_id: "pbp-dannyrockett"
+      person_id: "ibdbp-dannyrockett"
       character: "Disciple; Jesus of Nazareth; Judas Iscariot"
     - role: "Replacement Performer"
       name: "Sloan Just"
@@ -1054,10 +1159,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1155,7 +1260,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Annas; Judas Iscariot | Manoel Felciano | Understudy/Swing |
 | Caiaphas | David St Louis | Understudy/Swing |
 | Caiaphas | Devin Richards | Understudy/Swing |
+| Caiaphas | Ashley Howard Wilkinson | Understudy/Swing |
 | Jesus of Nazareth | Max von Essen | Understudy/Swing |
+| Jesus of Nazareth, Judas Iscariot | Danny Rockett | Understudy/Swing |
 | King Herod | Ray Walker | Understudy/Swing |
 | Mary Magdalene | Merle Dandridge | Understudy/Swing |
 | Mary Magdalene | Shayna Steele | Understudy/Swing |
@@ -1165,6 +1272,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Keenah Reid | Understudy/Swing |
 | Swing | Bernard Dotson | Understudy/Swing |
 | Swing; Annas; King Herod | Adam Simmons | Understudy/Swing |
+| Understudy/Swing | Sloan Just | Understudy/Swing |
+| Understudy/Swing | Joe Paparella | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1183,7 +1292,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jim Laev |
+| Associate Musical Supervisor | Kristen Allen Blodgette |
+| Composer | Andrew Lloyd+Webber |
 | Conductor | Patrick Vaccariello |
+| Lyricist | Tim Rice |
+| Music orchestrated by | Andrew Lloyd+Webber |
 | Musical Director | Patrick Vaccariello |
 | Musical Supervisor | Simon Lee |
 | Orchestrations | Andrew Lloyd+Webber |
@@ -1212,12 +1326,18 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Jeff Brangan |
 | Associate Costume Design | Nancy Palmatier |
+| Associate Scenic Design | Larry Gruber |
 | Associate Sound Design | John Gibson |
 | Costume Design | Roger Kirk |
+| Costume Design Associate | Nancy Palmatier |
+| Costume Designer | Roger Kirk |
 | Hair | David H Lawrence |
 | Lighting Design | Mark McCullough |
+| Lighting Designer | Mark McCullough |
 | Scenic Design | Peter J Davison |
+| Scenic Designer | Peter J Davison |
 | Sound Design | Richard Ryan |
+| Sound Designer | Richard Ryan |
 | Wigs | David H Lawrence |
 | assistant lighting designer | Jeff Brangan |
 | associate scenic designer | Larry Gruber |
@@ -1230,7 +1350,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Nederlander Producing Company of America, Inc., The Really Useful White Company, Inc. |
+| Producer | Nederlander Producing Company of America, Inc., The Really Useful Superstar Company, Inc., The Really Useful White Company, Inc. |
 | producer | Really Useful Superstar+Company |
 | producer (in association with) | Terry Allen Kramer |
 
@@ -1240,13 +1360,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant General Manager | Matthew W Krawiec |
-| Assistant Stage Manager | Kenneth J McGee |
-| Casting | Johnson Liff Associates |
+| Assistant Stage Manager | Kenneth J McGee, Kenneth McGee |
+| Casting | Johnson Liff Associates, Tara Rubin |
 | Company Manager | Susan Sampliner |
 | General Manager | Charlotte W Wilcox, The Charlotte Wilcox Company |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Karpel Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Matt Polk |
+| Press Associate | Amy Jacobs, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Matt Polk |
+| Press Representative for A. Lloyd Webber & The Really Useful Group | Brown Lloyd James |
 | Press Representative for Andrew Lloyd Webber and The Really Useful Group | Brown Lloyd James - Peter Brown |
 | Production Manager | Elisa Cardone |
 | Production Stage Manager | Bonnie Panson |
@@ -1270,13 +1392,13 @@ No guest appearances recorded.
 | Drums | Gary Tillman |
 | Flute / Clarinet / Tenor Sax | Scott Shachter |
 | Flute / Piccolo | Gretchen Pusch |
-| French Horn | Lawrence DiBello, Theresa MacDonnell |
-| Guitar | Doug Quinn, JJ McGeehan |
+| French Horn | Larry DiBello, Lawrence DiBello, Theresa MacDonnell |
+| Guitar | Doug Quinn, J McGeehan, JJ McGeehan |
 | Keyboard | Jim Laev, Mark Berman, TO Sterrett |
 | Percussion | Howard Joines |
-| Trombone | Charles Gordon, Robert Suttmann |
+| Trombone | Bob Suttmann, Charles Gordon, Robert Suttmann |
 | Trumpet / Flugal Horn | Lorraine Cohen Moses |
-| Trumpet / Piccolo Trumpet | Robert Millikan, Tino Gagliardi |
+| Trumpet / Piccolo Trumpet | Bob Millikan, Robert Millikan, Tino Gagliardi |
 | bass | Joe Quigley |
 | bass trombone / tuba | John Hahn |
 | drums | Gary Tillman |
@@ -1370,6 +1492,7 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jesus Christ Superstar](https://en.wikipedia.org/wiki/Jesus_Christ_Superstar) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jesus-christ-superstar-ford-center-for-the-performing-arts-vault-0000004682): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jesus-christ-superstar-12491): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

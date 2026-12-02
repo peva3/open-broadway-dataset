@@ -219,6 +219,10 @@ people:
       role: "Playwright"
       name: "Gip Hoppe"
       person_id: "40670"
+    - department: "writing"
+      role: "Writer"
+      name: "Gip Hoppe"
+      person_id: "40670"
     - department: "direction"
       role: "assistant to the director"
       name: "Daisy Walker"
@@ -247,6 +251,10 @@ people:
       role: "Assistant Choreographer"
       name: "Stacey Pepper"
       person_id: "100746"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Daisy Walker"
+      person_id: "20497"
     - department: "design"
       role: "puppet designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -331,6 +339,38 @@ people:
       role: "Assistant Sound Design"
       name: "Sheafe Walker"
       person_id: "99604"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Santoian"
+      person_id: "102181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "J Hagenbuckle"
+      person_id: "49492"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Don Swanson"
+      person_id: "24117"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Linda Ross"
+      person_id: "67818"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Renee Molina"
+      person_id: "92213"
   producers:
     - role: "producer"
       name: "Mark Schwartz"
@@ -417,6 +457,18 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Marketing"
+      name: "Nancy Richards"
+      person_id: "83579"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -692,6 +744,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Stacey Pepper |
+| Assistant to the Director | Daisy Walker |
 | Director | Gip Hoppe |
 | Musical Staging | Lynne Taylor Corbett |
 | assistant choreographer | Stacey Pepper |
@@ -703,14 +756,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Scenic Design | Daniel Kuchar, David Caudle, Robert Bissinger |
+| Assistant Costume Design | Linda Ross |
+| Assistant Scenic Design | Dan Kuchar, Daniel Kuchar, David Caudle, Robert Bissinger |
 | Assistant Sound Design | Sheafe Walker |
+| Assistant to Lighting Designer | Renee Molina |
 | Associate Lighting Design | Jeff Croiter |
 | Associate Scenic Design | Lauren Helpern |
 | Costume Design | Susan Santoian |
+| Costume Designer | Susan Santoian |
 | Hair Design | Don Swanson |
+| Hair Designer | Don Swanson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Scenic Designer | David Gallo |
 | Sound Design | J Hagenbuckle |
+| Sound Designer | J Hagenbuckle |
 | assistant costume designer | Linda Ross |
 | assistant scenic designer | Dan Kuchar |
 | assistant sound designer | Sheafe Walker |
@@ -739,12 +799,13 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Kent Adams |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Bob Reilly |
 | General Manager | Brent Peek |
 | General Press Representative | The Pete Sanders Group |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Clint Bond Jr., Pete Sanders |
+| Marketing | Nancy Richards, The Nancy Richards Group |
+| Press Associate | Glenna Freedman |
+| Press Representative | Clint Bond Jr., Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | James Harker |
 | Stage Manager | Lindsey Ferguson |
 | advertising | Russek Advertising |
@@ -826,5 +887,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/jackie-belasco-theatre-vault-0000010765): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jackie-4760): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

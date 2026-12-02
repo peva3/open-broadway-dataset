@@ -216,6 +216,10 @@ people:
       role: "composer (original music)"
       name: "Orlando Gough"
       person_id: "86150"
+    - department: "music"
+      role: "Composer"
+      name: "Orlando Gough"
+      person_id: "86150"
     - department: "writing"
       role: "playwright"
       name: "David Eldridge"
@@ -296,6 +300,34 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joan Wadge"
+      person_id: "56053"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Kalman"
+      person_id: "53607"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Fiona Simpson"
+      person_id: "33777"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -364,6 +396,24 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -561,6 +611,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Orlando Gough |
 | composer (original music) | Orlando Gough |
 
 ## Direction and Choreography
@@ -576,12 +627,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Mitchell Bloom |
 | Associate Costume Designer | Mitchell Bloom |
+| Associate Lighting Design | Fiona Simpson |
 | Associate Lighting Designer | Fiona Simpson |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Joan Wadge |
+| Costume Designer | Joan Wadge |
 | Lighting Design | Jean Kalman |
+| Lighting Designer | Jean Kalman |
+| Scenic Designer | Ian MacNeil |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Fiona Simpson |
 | associate sound designer | Christopher Cronin |
@@ -603,12 +661,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Jim Carnahan |
 | Company Manager | Brig Berney |
+| General Manager | Alan Wasser Associates, Jim Brandeberry |
 | General Press Representative | The Publicity Office |
-| Marketing | HHC Marketing |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Marketing | HHC Marketing, Hugh Hysell Communications |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Michael McGoff |
 | Stage Manager | Richard Rauscher |
 | advertising | Jon Bierman |
@@ -691,5 +750,6 @@ As the time arises for birthday speeches to be made to the party's subject, one 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Festen (play)](https://en.wikipedia.org/wiki/Festen_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/festen-402871): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

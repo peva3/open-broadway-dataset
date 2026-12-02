@@ -168,6 +168,10 @@ people:
       role: "Playwright"
       name: "Lillian Hellman"
       person_id: "67412"
+    - department: "writing"
+      role: "Writer"
+      name: "Lillian Hellman"
+      person_id: "67412"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -224,6 +228,34 @@ people:
       role: "Executive Director, Manhattan Theatre Club"
       name: "Barry Grove"
       person_id: "8536"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ann Noling"
+      person_id: "pbp-annnoling"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "associate costume designer"
       name: "Daniel Urlie"
@@ -308,6 +340,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Patrick LaChance"
       person_id: "87216"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -321,6 +397,12 @@ people:
     - role: "Producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "general manager"
       name: "Florie Seery"
@@ -364,6 +446,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Piano Instructor"
       performer: "David Gardos"
@@ -812,6 +897,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Assistant Director | Ann Noling |
 | Assistant Director/SDCF Observer | Ann Noling |
 | Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
 | Director | Daniel Sullivan |
@@ -823,6 +909,12 @@ No music credits recorded.
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
 | Executive Director, Manhattan Theatre Club | Barry Grove |
 | Fight Director | Thomas Schall |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | director | Daniel Sullivan |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 
@@ -830,17 +922,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Sarah Johnston |
 | Assistant Lighting Designer | Sarah Johnston |
+| Assistant Sound Design | Patrick LaChance |
 | Assistant Sound Designer | Patrick LaChance |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Hair Design | Tommy Kurzman |
 | Associate Hair Designer | Tommy Kurzman |
+| Associate Scenic Design | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Make-Up Design | Tommy Kurzman |
+| Make-up Designer | Tommy Kurzman |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | assistant lighting designer | Sarah Johnston |
 | assistant sound designer | Patrick LaChance |
 | associate costume designer | Daniel Urlie |
@@ -857,6 +960,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -870,7 +975,7 @@ No music credits recorded.
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | associate general manager | Lindsey Sag |
@@ -953,5 +1058,6 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-foxes-508257): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -359,6 +359,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Younger Generation"
+      performer: "Dormeshia Sumbry"
+      person_id: "ibdbp-dormeshiasumbry"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Singer"
       performer: "Melba Joyce"
@@ -369,6 +376,12 @@ people:
     - character: "Younger Generation"
       performer: "Tarik Winston"
       person_id: "103099"
+      covers: null
+      start: null
+      end: null
+    - character: "Younger Generation"
+      performer: "Daniel B. Wooten, Jr."
+      person_id: "ibdbp-danielbwootenjr"
       covers: null
       start: null
       end: null
@@ -399,6 +412,18 @@ people:
       role: "Additional Orchestrations"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Conductor"
+      name: "Leonard Oxley"
+      person_id: "66430"
     - department: "direction"
       role: "director"
       name: "Claudio Segovia"
@@ -483,6 +508,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Douglas Cox"
       person_id: "25653"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "associate producer"
       name: "Marilynn LeVine"
@@ -557,6 +602,15 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Manager"
+      name: "Norman Rothstein"
+      person_id: "ibdbp-normanrothstein"
+    - role: "Advertising"
+      name: "DCA Advertising"
+      person_id: "ibdbp-dcaadvertising"
+    - role: "Casting Associate"
+      name: "Jessica Gilburne"
+      person_id: "ibdbp-jessicagilburne"
   orchestra:
     - instrument: "bass"
       performer: "Al McKibbon"
@@ -645,6 +699,26 @@ people:
     - instrument: "Violin"
       performer: "Lesa Terry"
       person_id: "66618"
+      chair: null
+    - instrument: "Clarinet/Sax"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Clarinet/Sax"
+      performer: "Haywood Henry"
+      person_id: "44699"
+      chair: null
+    - instrument: "Piano"
+      performer: "Leonard Oxley"
+      person_id: "66430"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Emery Thompson"
+      person_id: "ibdbp-emerythompson"
+      chair: null
+    - instrument: "Pianos courtesy of"
+      performer: "Baldwin"
+      person_id: "80500"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1191,10 +1265,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1277,6 +1351,7 @@ No pre-Broadway engagement recorded.
 | Younger Generation | Cyd Glover |
 | Younger Generation | Dormeshia Sumbry Edwards |
 | Younger Generation | Savion Glover |
+| Younger Generation | Dormeshia Sumbry |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1286,6 +1361,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Singer | Melba Joyce | Understudy/Swing |
 | Younger Generation | Tarik Winston | Understudy/Swing |
+| Younger Generation | Daniel B. Wooten, Jr. | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1300,7 +1376,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Luther Henderson |
+| Additional orchestrations by | Luther Henderson |
+| Conductor | Leonard Oxley |
 | Music Orchestrations | Sy Johnson |
+| Music orchestrated by | Sy Johnson |
 | Musical Supervisor | Sy Johnson |
 | conductor | Leonard Oxley |
 | music arranger | Sy Johnson |
@@ -1323,9 +1402,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Douglas Cox |
 | Hair Design | Jean Luc Don Vito |
+| Hair Designer | Jean Luc Don Vito |
 | Lighting Design | Jane Reisman, Neil Peter Jampolis |
+| Lighting Designer | Jane Reisman, Neil Peter Jampolis |
 | Make-Up Design | Jean Luc Don Vito |
+| Make-up Designer | Jean Luc Don Vito |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | assistant lighting designer | Douglas Cox |
 | hair designer | Jean Luc Don Vito |
 | lighting designer | Jane Reisman |
@@ -1345,11 +1428,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Advertising | DCA Advertising, Nappi / Eliran Advertising, Ltd. |
 | Assistant Stage Manager | Jack Gianino, Jim Badrak, Tamara K Heeschen |
 | Associate General Manager | Julie Crosby |
 | Casting | Hughes / Moss Casting |
-| General Manager | Norman E Rothstein, Robert A Buckley |
+| Casting Associate | Jessica Gilburne |
+| General Manager | Norman E Rothstein, Norman Rothstein, Robert A Buckley |
 | Press Representative | PR Partners |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
@@ -1369,11 +1453,13 @@ No guest appearances recorded.
 | Alto Saxophone | Jerome Richardson |
 | Bass | Al McKibbon |
 | Clarinet | Bill Easley, Haywood Henry |
+| Clarinet/Sax | Bill Easley, Haywood Henry |
 | Drums | Grady Tate |
 | Guitar | Billy Butler |
-| Piano | J Leonard Oxley, Sir Roland Hanna |
+| Piano | J Leonard Oxley, Leonard Oxley, Sir Roland Hanna |
+| Pianos courtesy of | Baldwin |
 | Trombone | Britt Woodman |
-| Trumpet | Emory Thompson, Jake Porter, Stephen Furtaldo, Virgil Jones |
+| Trumpet | Emery Thompson, Emory Thompson, Jake Porter, Stephen Furtaldo, Virgil Jones |
 | Violin | Claude Williams, Lesa Terry |
 | bass | Al McKibbon |
 | clarinet | Haywood Henry |
@@ -1470,6 +1556,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black and Blue (musical)](https://en.wikipedia.org/wiki/Black_and_Blue_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-and-blue-4528): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

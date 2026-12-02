@@ -261,6 +261,18 @@ people:
       role: "Musical Supervisor"
       name: "Harold Hastings"
       person_id: "43306"
+    - department: "music"
+      role: "Composer"
+      name: "Addy O Fieger"
+      person_id: "869"
+    - department: "music"
+      role: "Lyricist"
+      name: "Caryl Gabrielle Young"
+      person_id: "15217"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Caryl Gabrielle Young"
+      person_id: "15217"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -283,6 +295,18 @@ people:
       person_id: "76093"
     - department: "design"
       role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Lighting Designer"
       name: "David F Segal"
       person_id: "21718"
   producers:
@@ -442,6 +466,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Addy O Fieger |
+| Lyricist | Caryl Gabrielle Young |
 | Musical Director | Arnold Gross |
 | Musical Supervisor | Harold Hastings |
 | composer | Addy O Fieger |
@@ -458,8 +484,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary McKinley |
+| Costume Designer | Mary McKinley |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | William Pitkin |
+| Scenic Designer | William Pitkin |
 | costume designer | Mary McKinley |
 | lighting designer | David F Segal |
 | scenic designer | William Pitkin |
@@ -528,3 +557,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dear-oscar-3152): opening-night credits, orchestra and understudies.

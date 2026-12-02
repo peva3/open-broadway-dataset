@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Santiago"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -147,6 +154,18 @@ people:
       role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Gordon W Pollock"
@@ -267,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Refugio | Anita de Soto |
 | Rose Haddock | Jean Barker |
 | Santiago | Ernesto Gonzales |
+| Santiago | Ernesto Gonzalez |
 | The Butter and Cheese Woman | Carmen Zapata |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -299,8 +319,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Kent |
+| Costume Designer | Guy Kent |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Guy Kent |
 | lighting designer | David Hays |
 
@@ -364,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-innkeepers-2400): opening-night credits, orchestra and understudies.

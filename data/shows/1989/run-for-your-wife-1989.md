@@ -158,6 +158,18 @@ people:
       role: "Sound Design"
       name: "Brian Lynch"
       person_id: "12898"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Design and Electrical Supervision by"
+      name: "Brian Lynch"
+      person_id: "12898"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -177,6 +189,9 @@ people:
     - role: "Original Producer"
       name: "The Theatre of Comedy Company"
       person_id: "pbp-thetheatreofcomedycompany"
+    - role: "Producer"
+      name: "Don Taffner"
+      person_id: "ibdbp-dontaffner"
   crew:
     - role: "production stage manager"
       name: "Amy Pell"
@@ -226,6 +241,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Properties Supervisor"
+      name: "Jan Marasek"
+      person_id: "ibdbp-janmarasek"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,8 +422,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Marilyn Rennagel |
+| Lighting Designer | Marilyn Rennagel |
 | Sound Design | Brian Lynch |
+| Sound Design and Electrical Supervision by | Brian Lynch |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Marilyn Rennagel |
 
@@ -411,7 +435,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Theatre of Comedy Company |
-| Producer | Donald Taffner, Paul Elliott, Strada Entertainment Trust |
+| Producer | Don Taffner, Donald Taffner, Paul Elliott, Strada Entertainment Trust |
 | producer | Strada Entertainment Trust |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -419,13 +443,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Richard Berg |
 | General Manager | Leonard Soloway |
 | General Press Representative | Jeffrey Richards Associates |
 | Press Representative | Maria Somma |
 | Production Stage Manager | Amy Pell |
+| Properties Supervisor | Jan Marasek |
 | Stage Manager | Travis Decastro |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
@@ -490,4 +515,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Run for Your Wife](https://en.wikipedia.org/wiki/Run_for_Your_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/run-for-your-wife-4537): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -439,6 +439,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Ashford"
+      person_id: "93704"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -458,10 +464,26 @@ people:
       role: "Conductor"
       name: "Tim Stella"
       person_id: "105001"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Michael Rafter"
+      person_id: "79089"
     - department: "writing"
       role: "source material (based on film)"
       name: "Sidney Howard"
       person_id: "100109"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Loesser"
+      person_id: "35685"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -498,6 +520,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Liza Gennaro"
+      person_id: "68152"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ramon Galindo"
+      person_id: "91245"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -520,6 +550,18 @@ people:
       person_id: "55077"
     - department: "design"
       role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Craig Miller"
       person_id: "19981"
   producers:
@@ -556,6 +598,12 @@ people:
     - role: "Producer"
       name: "Stagevision"
       person_id: "pbp-stagevision"
+    - role: "Producer"
+      name: "The Goodspeed Opera House (Michael P. Price, Executive Producer)"
+      person_id: "ibdbp-thegoodspeedoperahousemichaelppriceexecutiveproducer"
+    - role: "Producer"
+      name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
+      person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
   crew:
     - role: "second assistant stage manager"
       name: "Christopher C Wigle"
@@ -608,6 +656,9 @@ people:
     - role: "Company Manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "Assistant Stage Manager"
+      name: "Christopher C Wigle"
+      person_id: "18032"
   orchestra:
     - instrument: "music adaptation (duo piano)"
       performer: "Robert Page"
@@ -620,6 +671,14 @@ people:
     - instrument: "Duo piano arrangements"
       performer: "Robert Page"
       person_id: "94633"
+      chair: null
+    - instrument: "Duo piano arrangements by"
+      performer: "Robert Page"
+      person_id: "94633"
+      chair: null
+    - instrument: "Duo piano arrangements under the supervision of"
+      performer: "Frank Loesser"
+      person_id: "35685"
       chair: null
   replacements: []
   guest_appearances: []
@@ -991,10 +1050,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1097,6 +1156,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Rob Ashford | Understudy/Swing |
 | The Cashier; The Doctor; The Postman | Bob Freschi | Understudy/Swing |
 | Tony | Jack Dabdoub | Understudy/Swing |
+| Understudy/Swing | Robert Ashford | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1110,7 +1170,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Michael Rafter |
+| Composer | Frank Loesser |
 | Conductor | Tim Stella |
+| Lyricist | Frank Loesser |
 | Musical Director | Tim Stella |
 | conductor | Tim Stella |
 | lyricist | Frank Loesser |
@@ -1119,8 +1182,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ramon Galindo |
 | Casting Director | Warren Pincus |
 | Center Theatre Group / Ahmanson Theatre Artistic/Producing Director | Gordon Davidson |
+| Choreographer | Liza Gennaro |
 | Choreography | Liza Gennaro |
 | Director of Entire Production | Gerald Gutierrez |
 | LCT Artistic Director | Andre Bishop |
@@ -1134,8 +1199,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | costume designer | Jess Goldstein |
 | lighting designer | Craig Miller |
 | scenic designer | John Lee Beatty |
@@ -1147,7 +1215,7 @@ No guest appearances recorded.
 | Goodspeed Opera House Executive Producer | Michael P Price |
 | LCT Executive Producer | Bernard Gersten |
 | Original Producer | The Goodspeed Opera House |
-| Producer | Center Theatre Group, Japan Satellite Broadcasting, Inc., Lincoln Center Theater, Stagevision, The Goodspeed Opera House, The Shubert Organization |
+| Producer | Center Theatre Group, Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director), Japan Satellite Broadcasting, Inc., Lincoln Center Theater, Stagevision, The Goodspeed Opera House, The Goodspeed Opera House (Michael P. Price, Executive Producer), The Shubert Organization |
 | producer | The Shubert Organization |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1156,6 +1224,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
+| Assistant Stage Manager | Christopher C Wigle |
 | Company Manager | Bruce Klinger, Rheba Flegelman |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Merle Debuskey |
@@ -1177,6 +1246,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Duo piano arrangements | Robert Page |
+| Duo piano arrangements by | Robert Page |
+| Duo piano arrangements under the supervision of | Frank Loesser |
 | music adaptation (duo piano) | Robert Page |
 | piano | Wendy Bobbitt Cavett |
 
@@ -1261,6 +1332,7 @@ In Tony's barn a short time later, Cleo hints to Herman that she may be leaving 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Most Happy Fella](https://en.wikipedia.org/wiki/The_Most_Happy_Fella) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-most-happy-fella-4661): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

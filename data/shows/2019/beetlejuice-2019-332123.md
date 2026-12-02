@@ -322,6 +322,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Katie Lombardo"
+      person_id: "pbp-katielombardo"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -357,8 +363,40 @@ people:
       role: "Incidental Music"
       name: "Kris Kukul"
       person_id: "64116"
+    - department: "music"
+      role: "Composer"
+      name: "Eddie Perfect"
+      person_id: "26797"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eddie Perfect"
+      person_id: "26797"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kris Kukul"
+      person_id: "64116"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kris Kukul"
+      person_id: "64116"
     - department: "writing"
       role: "bookwriter"
+      name: "Anthony King"
+      person_id: "6197"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Scott Brown"
+      person_id: "pbp-scottbrown"
+    - department: "writing"
+      role: "Book Writer"
       name: "Anthony King"
       person_id: "6197"
     - department: "direction"
@@ -521,6 +559,94 @@ people:
       role: "Assistant Makeup Designer"
       name: "Valeria Kole"
       person_id: "pbp-valeriakole"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Paul Spadone"
+      person_id: "88006"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "David Bengali"
+      person_id: "pbp-davidbengali"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Javier Amerijerias"
+      person_id: "pbp-javieramerijerias"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Justin West"
+      person_id: "pbp-justinwest"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amber Paul"
+      person_id: "pbp-amberpaul"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Dan Miele"
+      person_id: "ibdbp-danmiele"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Kate Ducey"
+      person_id: "pbp-kateducey"
+    - department: "design"
+      role: "Assistant Makeup Design"
+      name: "Valeria Kole"
+      person_id: "pbp-valeriakole"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
@@ -630,6 +756,15 @@ people:
     - role: "Producer"
       name: "Adrian Salpeter"
       person_id: "pbp-adriansalpeter"
+    - role: "Producer"
+      name: "Warner Bros. Theatre Ventures"
+      person_id: "ibdbp-warnerbrostheatreventures"
+    - role: "Producer"
+      name: "Langley Park Productions"
+      person_id: "ibdbp-langleyparkproductions"
+    - role: "Music Producer"
+      name: "Matt Stine"
+      person_id: "76630"
   crew:
     - role: "production stage manager"
       name: "Matthew Dicarlo"
@@ -706,6 +841,27 @@ people:
     - role: "Assistant Company Manager"
       name: "Jessica Morrow"
       person_id: "pbp-jessicamorrow"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "House Manager"
+      name: "Patricia Berry"
+      person_id: "86925"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising & Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Digital Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Keyboards"
       performer: "Adam Laird"
@@ -782,6 +938,42 @@ people:
     - instrument: "Guitars"
       performer: "Hidayat Honari"
       person_id: "pbp-hidayathonari"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Trombone/Bs Trombone/Tuba"
+      performer: "Nate Mayland"
+      person_id: "ibdbp-natemayland"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Violin"
+      performer: "Adda Kridler"
+      person_id: "pbp-addakridler"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Midiomatic LLC"
+      person_id: "pbp-midiomaticllc"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Keyboard and Synthesizer Programmer"
+      performer: "Dana Haynes"
+      person_id: "pbp-danahaynes"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1686,6 +1878,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Beetlejuice; Adam; Otho | Will Blum | Understudy/Swing |
 | Swing; Charles; Adam; Otho | Sean Montgomery | Understudy/Swing |
 | Swing; Girl Scout | Brooke Engen | Understudy/Swing |
+| Understudy/Swing | Katie Lombardo | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1705,8 +1898,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Joey Joseph |
 | Associate Conductor | Adam Laird |
+| Composer | Eddie Perfect |
 | Conductor | Kris Kukul |
 | Incidental Music | Kris Kukul |
+| Incidental music by | Kris Kukul |
+| Lyricist | Eddie Perfect |
+| Music orchestrated by | Kris Kukul |
+| Musical Director | Kris Kukul |
+| Musical Supervisor | Kris Kukul |
 | Orchestrations | Kris Kukul |
 | composer & lyricist | Eddie Perfect |
 | dance arranger | David Dabbon |
@@ -1730,25 +1929,44 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amber Paul, Tina McCartney |
 | Assistant Costume Designer | Amber Paul, Tina McCartney |
+| Assistant Lighting Design | Jeremy Cunningham |
 | Assistant Lighting Designer | Jeremy Cunningham |
+| Assistant Makeup Design | Valeria Kole |
 | Assistant Makeup Designer | Valeria Kole |
+| Assistant Projection Design | Kate Ducey |
 | Assistant Projection Designer | Kate Ducey |
+| Assistant Scenic Design | Amanda Stephens, Javier Amerijerias, Justin West |
 | Assistant Scenic Designer | Amanda Stephens, Javier Amerijerias, Justin West |
+| Assistant Sound Design | Dan Miele |
 | Assistant Sound Designer | Daniel Miele |
+| Associate Costume Design | Paul Spadone |
 | Associate Costume Designer | Paul Spadone |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Projection Design | David Bengali |
 | Associate Projection Designer | David Bengali |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
+| Associate Wig Design | Ashley Rae Callahan |
 | Associate Wig Designer | Ashley Rae Callahan |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | costume designer | William Ivey Long |
 | hair & wig designer | Charles G LaPointe |
 | lighting designer | Kenneth Posner |
@@ -1765,7 +1983,8 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Kevin McCormick, Mark Kaufman |
 | Line Producer | Jenny Gersten |
-| Producer | Adrian Salpeter, Benjamin Lowy, Gabrielle Palitz, IMG Original Content, Iris Smith, JAM Theatricals, James L Nederlander, Jane Bergère, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Joanna Carson, John Gore Organization, LHC Theatrical Development, Langley Park Pictures, Latitude Link, Marc Bell &amp; Jeff Hollander, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Networks Presentations, No Guarantees Productions, Pierce Friedman Productions, Rebecca Gold, Ruth &amp; Stephen Hendel, Scott H. Mauro, Terry Schnuck, Triptyk Studios, Warner / Chappell Music, Inc., Warner Brothers Theatre Ventures, ZenDog Productions, deRoy Federman Productions/42nd.Club |
+| Music Producer | Matt Stine |
+| Producer | Adrian Salpeter, Benjamin Lowy, Gabrielle Palitz, IMG Original Content, Iris Smith, JAM Theatricals, James L Nederlander, Jane Bergère, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Joanna Carson, John Gore Organization, LHC Theatrical Development, Langley Park Pictures, Langley Park Productions, Latitude Link, Marc Bell &amp; Jeff Hollander, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Networks Presentations, No Guarantees Productions, Pierce Friedman Productions, Rebecca Gold, Ruth &amp; Stephen Hendel, Scott H. Mauro, Terry Schnuck, Triptyk Studios, Warner / Chappell Music, Inc., Warner Bros. Theatre Ventures, Warner Brothers Theatre Ventures, ZenDog Productions, deRoy Federman Productions/42nd.Club |
 | line producer | Jenny Gersten |
 | music producer | Matt Stine |
 | producer | JAM Theatricals |
@@ -1774,16 +1993,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SPOTCo, Inc. |
 | Advertising, Digital and Marketing | SpotCo |
 | Assistant Company Manager | Ali Zinman, Jessica Morrow |
 | Assistant General Manager | Michael Demniak |
 | Assistant Stage Manager | David Sugarman, Emily Hayes, Kate Jordan Rivera, Matt J. Bur |
 | Associate General Manager | Michael Demniak |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Carol M. Oune |
+| Digital Marketing | Situation Interactive |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
+| House Manager | Patricia Berry |
 | Marketing | Situation Interactive |
-| Press Representative | Lauren Duffy, Matt Polk, Molly Wyatt, Wayne Wolfe |
+| Press Representative | Lauren Duffy, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Matt DiCarlo, Rachel Bauder |
 | Props Supervisor | Peter Sarafin |
 | Stage Manager | David Sugarman, Rachel Bauder |
@@ -1797,12 +2021,16 @@ No guest appearances recorded.
 | Basses | Conrad Korsch |
 | Cello | Alon Bisk |
 | Drums | Shannon Ford |
+| Guitar | John Putnam, Sean Driscoll |
 | Guitars | Hidayat Honari, John Putnam, Sean Driscoll |
+| Keyboard and Synthesizer Programmer | Dana Haynes, Midiomatic LLC, Taylor Williams |
 | Keyboards | Adam Laird, Joey Joseph |
 | Percussion | Joshua Mark Samuels |
+| Trombone/Bs Trombone/Tuba | Nate Mayland |
 | Trombone/Bs/Tuba | Nathan Mayland |
 | Trumpet | Dylan Schwab, Tony Kadleck |
-| Violin | Sarah Zun |
+| Trumpets | Dylan Schwab, Tony Kadleck |
+| Violin | Adda Kridler, Sarah Zun |
 | Violin (CM) | Adda Kridler |
 | Violin/Viola | Entela Barci |
 | Woodwinds | Aaron Heick, Jay Brandford, Rick Heckman, Vito Chiavuzzo |
@@ -1902,5 +2130,6 @@ At the dinner party, Barbara and Adam possess Charles, Delia, and their guests (
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beetlejuice (musical)](https://en.wikipedia.org/wiki/Beetlejuice_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beetlejuice-519779): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

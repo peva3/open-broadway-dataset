@@ -210,6 +210,22 @@ people:
       role: "Sound Design"
       name: "Gary Harris"
       person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Lester M Goldsmith"
@@ -399,9 +415,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Joseph G Aulisi |
 | lighting designer | David F Segal |
 | scenic designer | Ed Wittstein |
@@ -471,4 +491,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy Birthday, Wanda June](https://en.wikipedia.org/wiki/Happy_Birthday%2C_Wanda_June) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happy-birthday-wanda-june-3573): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

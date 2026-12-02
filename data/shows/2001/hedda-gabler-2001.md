@@ -145,6 +145,10 @@ people:
       role: "composer (incidental music)"
       name: "Peter Golub"
       person_id: "89178"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Golub"
+      person_id: "89178"
     - department: "writing"
       role: "playwright"
       name: "Henrik Ibsen"
@@ -157,6 +161,10 @@ people:
       role: "Adaptation"
       name: "Jon Robin Baitz"
       person_id: "59060"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director"
       name: "Nicholas Martin"
@@ -233,6 +241,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Kurt Kellenberger"
       person_id: "64223"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christopher Akins"
+      person_id: "ibdbp-christopherakins"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Pollard"
+      person_id: "pbp-johnpollard"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kurt B. Kellenberger"
+      person_id: "ibdbp-kurtbkellenberger"
   producers:
     - role: "associate producer"
       name: "Cheryl Wiesenfeld"
@@ -273,6 +321,12 @@ people:
     - role: "Original Producer"
       name: "Geffen Playhouse"
       person_id: "37872"
+    - role: "Associate Producer"
+      name: "I0M Associates"
+      person_id: "ibdbp-i0massociates"
+    - role: "Associate Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -346,6 +400,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing and Promotions"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Associate"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -517,10 +592,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -593,6 +668,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Peter Golub |
 | composer (incidental music) | Peter Golub |
 
 ## Direction and Choreography
@@ -607,15 +683,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Design | Ben Stanton, Christopher Akins |
 | Assistant Lighting Designer | Ben Stanton, Chris Akins |
+| Assistant Scenic Design | John Pollard |
 | Assistant Scenic Designer | John Pollard |
+| Assistant Sound Design | Kurt B. Kellenberger |
 | Assistant Sound Designer | Kurt Kellenberger |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | Alexander Dodge |
+| Scenic Designer | Alexander Dodge |
 | Sound Design | Jerry M Yager |
+| Sound Designer | Jerry M Yager |
 | assistant lighting designer | Ben Stanton |
 | costume designer | Michael Krass |
 | hair and wig designer | Paul Huntley |
@@ -627,7 +712,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Cheryl Wiesenfeld, IOM Associates, Mary Lu Roffe, Temple Gill |
+| Associate Producer | Bob Boyett, Cheryl Wiesenfeld, I0M Associates, IOM Associates, Mary Lu Roffe, Temple Gill |
 | Original Producer | Geffen Playhouse |
 | Producer | Bob Boyett, Gallin Productions, Harriet Newman Leve, Randall L Wreghitt, USA OSTAR Theatricals |
 | associate producer | Cheryl Wiesenfeld |
@@ -638,13 +723,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Stuart Levy |
 | Casting | Amy Christopher |
 | Company Manager | Elie Landau |
 | General Manager | 101 Productions, Ltd. |
 | Marketing | Pro-Marketing |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Ellen Levene, Jackie Green, Jim Byk |
+| Marketing and Promotions | Pro-Marketing |
+| Press Associate | Ellen Levene, Jackie Green, Jim Byk, Juliana Hannett |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Ellen Levene, Jackie Green, Jim Byk |
 | Production Stage Manager | Kelley Kirkpatrick |
 | Stage Manager | Alex Lyu Volckhausen |
 | advertising | Inc. Serino Coyne |
@@ -723,6 +810,7 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedda-gabler-12937): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

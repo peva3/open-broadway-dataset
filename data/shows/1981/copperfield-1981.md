@@ -507,10 +507,42 @@ people:
       role: "Vocal Arrangements"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Composer"
+      name: "Al Kasha"
+      person_id: "1615"
+    - department: "music"
+      role: "Composer"
+      name: "Joel Hirschhorn"
+      person_id: "56585"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Kasha"
+      person_id: "1615"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joel Hirschhorn"
+      person_id: "56585"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Donald Johnston"
+      person_id: "24285"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Al Kasha"
+      person_id: "1615"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joel Hirschhorn"
+      person_id: "56585"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -547,6 +579,18 @@ people:
       role: "Technical Director"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Iscove"
+      person_id: "93603"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Iscove"
+      person_id: "93603"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - department: "design"
       role: "costume designer"
       name: "John David Ridge"
@@ -591,6 +635,26 @@ people:
       role: "Assistant Costume Design"
       name: "Richard Schurkamp"
       person_id: "93127"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Mike Merrick"
@@ -604,6 +668,9 @@ people:
     - role: "Producer"
       name: "Dome Productions"
       person_id: "pbp-domeproductions"
+    - role: "Producer"
+      name: "Dome Productions (Steve Herman, Jon Cutler)"
+      person_id: "ibdbp-domeproductionsstevehermanjoncutler"
   crew:
     - role: "casting"
       name: "Barry Moss"
@@ -665,6 +732,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Whitham"
+      person_id: "98824"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -857,10 +927,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Donald Johnston |
+| Composer | Al Kasha, Joel Hirschhorn |
 | Incidental Music | Donald Johnston |
+| Incidental music by | Donald Johnston |
+| Lyricist | Al Kasha, Joel Hirschhorn |
 | Musical Director | Larry Blank |
 | Orchestrator | Irwin Kostal |
 | Vocal Arrangements | Larry Blank |
+| Vocal arrangements by | Larry Blank |
 | composer | Al Kasha |
 | composer (incidental music) | Donald Johnston |
 | orchestrator | Irwin Kostal |
@@ -872,9 +946,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Vera Mazzeo |
 | Assistant Director | Harold de Felice |
-| Choreographer | Robert Iscove |
-| Director | Robert Iscove |
-| Technical Director | Arthur P Siccardi |
+| Choreographer | Rob Iscove, Robert Iscove |
+| Director | Rob Iscove, Robert Iscove |
+| Technical Director | Arthur P Siccardi, Arthur Siccardi |
 | assistant choreographer | Vera Mazzeo |
 | assistant director | Harold de Felice |
 | director/choreographer | Rob Iscove |
@@ -886,10 +960,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Richard Schurkamp |
 | Costume Design | John David Ridge |
+| Costume Designer | John David Ridge |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | John McClure |
+| Sound Designer | John McClure |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Richard Schurkamp |
 | costume designer | John David Ridge |
 | lighting designer | Ken Billington |
@@ -900,7 +979,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Dome Productions, Don Gregory, Mike Merrick |
+| Producer | Dome Productions, Dome Productions (Steve Herman, Jon Cutler), Don Gregory, Mike Merrick |
 | producer | Mike Merrick |
 
 ## Stage Crew
@@ -908,7 +987,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates, Norman Weiner |
-| Assistant Stage Manager | Edward Isser, Sarah Whitman |
+| Assistant Stage Manager | Edward Isser, Sarah Whitham, Sarah Whitman |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Martin Cohen |
 | General Press Representative | Seymour Krawitz |
@@ -983,4 +1062,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Copperfield (musical)](https://en.wikipedia.org/wiki/Copperfield_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/copperfield-4109): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

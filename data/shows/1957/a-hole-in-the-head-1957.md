@@ -141,6 +141,10 @@ people:
       role: "Director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kip Good"
+      person_id: "63896"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -173,6 +177,18 @@ people:
       role: "Assistant Scenic Design"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -377,6 +393,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kip Good |
 | Director | Garson Kanin |
 | director | Garson Kanin |
 
@@ -386,8 +403,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Lisa Jalowetz, Robert Randolph |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Patton Campbell |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Boris Aronson |
@@ -462,4 +482,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Hole in the Head](https://en.wikipedia.org/wiki/A_Hole_in_the_Head) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-hole-in-the-head-2619): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

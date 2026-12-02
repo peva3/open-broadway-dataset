@@ -439,6 +439,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Murillo"
+      performer: "Avin Harum"
+      person_id: "7835"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Adler"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Lestrade"
+      performer: "Larro Chelsi"
+      person_id: "pbp-larrochelsi"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Moriarty"
+      performer: "Peter Johl"
+      person_id: "89252"
+      covers: null
+      start: null
+      end: null
+    - character: "Duckbellows, Nipper, Perkins, Macipper"
+      performer: "Alan Johnson"
+      person_id: "1852"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Watson"
+      performer: "Richard Marr"
+      person_id: "92958"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Gregg"
+      performer: "Eric Mason"
+      person_id: "31201"
+      covers: null
+      start: null
+      end: null
+    - character: "Baxter"
+      performer: "Richard Miller"
+      person_id: "92986"
+      covers: null
+      start: null
+      end: null
+    - character: "Wiggins"
+      performer: "Bob Scherkenbach"
+      person_id: "12142"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -466,12 +520,40 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Marian Grudeff"
+      person_id: "pbp-mariangrudeff"
+    - department: "music"
+      role: "Composer"
+      name: "Raymond Jessel"
+      person_id: "91736"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marian Grudeff"
+      person_id: "pbp-mariangrudeff"
+    - department: "music"
+      role: "Lyricist"
+      name: "Raymond Jessel"
+      person_id: "91736"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Wagner"
+      person_id: "7374"
     - department: "writing"
       role: "source material (based on stories)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "writing"
       role: "bookwriter"
+      name: "Jerome Coopersmith"
+      person_id: "54789"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jerome Coopersmith"
       person_id: "54789"
     - department: "direction"
@@ -494,6 +576,14 @@ people:
       role: "Choreographer"
       name: "Lee Theodore"
       person_id: "65748"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Becker Theodore"
+      person_id: "ibdbp-leebeckertheodore"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Shirley Rich"
+      person_id: "99948"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -532,6 +622,14 @@ people:
       person_id: "20367"
     - department: "design"
       role: "Make-Up Designer"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Special Makeup by"
       name: "Dick Smith"
       person_id: "23525"
   producers:
@@ -593,6 +691,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant to General Manager"
+      name: "Robin Rudd"
+      person_id: "95174"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -899,16 +1000,25 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Baxter | Martin Ambrose | Understudy/Swing |
+| Baxter | Richard Miller | Understudy/Swing |
+| Captain Gregg | Eric Mason | Understudy/Swing |
 | Captain Gregg | Horace Guittard | Understudy/Swing |
 | Daisy | Judie Elkins | Understudy/Swing |
 | Dr. Watson | Hal Norman | Understudy/Swing |
+| Dr. Watson | Richard Marr | Understudy/Swing |
+| Duckbellows, Nipper, Perkins, Macipper | Alan Johnson | Understudy/Swing |
 | Duckbellows; Macipper; Nipper; Perkins; Wiggins | Ron Paré | Understudy/Swing |
 | Inspector Lestrade | Frank Bouley | Understudy/Swing |
+| Inspector Lestrade | Larro Chelsi | Understudy/Swing |
 | Irene Adler | Virginia Vestoff | Understudy/Swing |
+| Irene Adler | Barbara Lang | Understudy/Swing |
 | Mrs. Hudson | Mara Landi | Understudy/Swing |
 | Murillo | Eivind Harum | Understudy/Swing |
+| Murillo | Avin Harum | Understudy/Swing |
 | One of the Killers | John Grigas | Understudy/Swing |
 | Professor Moriarty | Jack Dabdoub | Understudy/Swing |
+| Professor Moriarty | Peter Johl | Understudy/Swing |
+| Wiggins | Bob Scherkenbach | Understudy/Swing |
 | Wiggins | Bert Michaels | Understudy/Swing |
 
 ## Cast Replacements
@@ -948,7 +1058,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Marian Grudeff, Raymond Jessel |
+| Conductor | Arthur Wagner |
+| Lyricist | Marian Grudeff, Raymond Jessel |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
 | conductor | Arthur Wagner |
 | lyricist | Raymond Jessel |
@@ -959,7 +1073,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Lee Theodore |
+| Assistant to the Director | Shirley Rich |
+| Choreographer | Lee Becker Theodore, Lee Theodore |
 | Director | Harold Prince |
 | assistant to the director | Shirley Rich |
 | choreographer | Lee Theodore |
@@ -972,8 +1087,10 @@ No guest appearances recorded.
 | Costume Designer | Motley |
 | Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Make-Up Designer | Dick Smith |
 | Production Designer | Oliver Smith |
+| Special Makeup by | Dick Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
@@ -994,6 +1111,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Jack Dabdoub, Nicholas Rinaldi |
+| Assistant to General Manager | Robin Rudd |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
@@ -1077,4 +1195,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Baker Street (musical)](https://en.wikipedia.org/wiki/Baker_Street_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/baker-street-3227): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

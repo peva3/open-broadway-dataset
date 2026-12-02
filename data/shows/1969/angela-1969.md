@@ -150,6 +150,18 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer"
       name: "Elliot Martin Productions"
@@ -163,6 +175,9 @@ people:
     - role: "Producer"
       name: "Michael Ellis"
       person_id: "78632"
+    - role: "Associate Producer"
+      name: "Samuel Bronstein"
+      person_id: "98308"
   crew:
     - role: "general manager"
       name: "Al Goldin"
@@ -203,6 +218,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Associate"
+      name: "David Rothenberg"
+      person_id: "22220"
+    - role: "Press Associate"
+      name: "Meg Gordean"
+      person_id: "77942"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,8 +350,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Jane Greenwood |
 | lighting designer | Robert Randolph |
 
@@ -338,6 +362,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Bronstein |
 | Producer | Elliot Martin Productions, Michael Ellis |
 | associate producer | Samuel Bronstein |
 | producer | Elliot Martin Productions |
@@ -349,6 +374,7 @@ No music credits recorded.
 | Advertising | Ingram Ash |
 | Company Manager | Helen Richards |
 | General Manager | Al Goldin |
+| Press Associate | David Rothenberg, Meg Gordean |
 | Press Representative | Mary Bryant |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Howard Fischer |
@@ -402,3 +428,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/angela-3301): opening-night credits, orchestra and understudies.

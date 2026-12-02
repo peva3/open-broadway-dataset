@@ -176,6 +176,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph F Bella"
+      person_id: "59579"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -336,8 +348,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph F Bella |
+| Costume Designer | Joseph F Bella |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | costume designer | Joseph F Bella |
 | lighting designer | Thomas Skelton |
 | scenic designer | Clarke Dunham |
@@ -401,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waltz of the Toreadors](https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-waltz-of-the-toreadors-circle-in-the-square-theatre-vault-0000003303): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-waltz-of-the-toreadors-3558): opening-night credits, orchestra and understudies.

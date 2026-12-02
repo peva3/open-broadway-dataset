@@ -367,6 +367,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Margot Bonvalet"
+      performer: "Chris Callan"
+      person_id: "ibdbp-chriscallan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "on Wednesday and Saturday matinees Margot Bonvalet Alternate"
+      performer: "Carol Jeanne Tenney"
+      person_id: "ibdbp-caroljeannetenney"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mindar"
       performer: "Bill Collins"
@@ -385,8 +399,40 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Cavaliere"
+      person_id: "1549"
     - department: "writing"
       role: "bookwriter"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Frank Mandel"
       person_id: "35716"
     - department: "direction"
@@ -425,6 +471,18 @@ people:
       role: "Costume Design"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
   producers:
     - role: "producer (in association with)"
       name: "Jack L Wolgin"
@@ -586,10 +644,12 @@ No pre-Broadway engagement recorded.
 | Hadji | Dick Ensslen |
 | Hassi | Mandingo Shaka |
 | Lt. Davergne | Kent Cottam |
+| Margot Bonvalet | Chris Callan |
 | Margot Vonvalet | Christopher Callen |
 | Mindar | Nicholas Scarpinati |
 | Neri | Ruby Greene |
 | Neri | Ruby Greene Aspinall |
+| on Wednesday and Saturday matinees Margot Bonvalet Alternate | Carol Jeanne Tenney |
 | Palace Guard | Frederick Sampson III |
 | Pierre Birabeau | David Cryer |
 | Sgt. Boussac | William Leyerle |
@@ -616,6 +676,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sigmund Romberg |
+| Lyricist | Frank Mandel, Oscar Hammerstein II, Otto Harbach |
+| Musical Director | Al Cavaliere |
 | composer | Sigmund Romberg |
 | dance music arranger | Dorothea Freitag |
 
@@ -633,8 +696,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Clarke Dunham |
+| Lighting Designer | Clarke Dunham |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | costume designer | Sara Brook |
 | scenic designer | Clarke Dunham |
 
@@ -703,3 +769,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Desert Song](https://en.wikipedia.org/wiki/The_Desert_Song) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-desert-song-3557): opening-night credits, orchestra and understudies.

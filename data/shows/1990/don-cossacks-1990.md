@@ -500,6 +500,10 @@ people:
       role: "Costume Design"
       name: "Paulina Korotkova"
       person_id: "88215"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paulina Korotkova"
+      person_id: "88215"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -510,6 +514,9 @@ people:
     - role: "Producer"
       name: "ICM Artists"
       person_id: "pbp-icmartists"
+    - role: "Producer"
+      name: "ICM Artists, Ltd., (Lee Lamont, President)"
+      person_id: "ibdbp-icmartistsltdleelamontpresident"
   crew: []
   orchestra:
     - instrument: "Executive Producer for the Nederlander Organization"
@@ -695,13 +702,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paulina Korotkova |
+| Costume Designer | Paulina Korotkova |
 | costume designer | Paulina Korotkova |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | ICM Artists, James M Nederlander |
+| Producer | ICM Artists, ICM Artists, Ltd., (Lee Lamont, President), James M Nederlander |
 | producer | James M Nederlander |
 
 ## Stage Crew
@@ -761,3 +769,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/don-cossacks-4553): opening-night credits, orchestra and understudies.

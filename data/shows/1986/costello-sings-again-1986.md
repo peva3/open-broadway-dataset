@@ -37,10 +37,28 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performed October 21, 24, & 25 Performer"
+      performer: "The Attractions"
+      person_id: "ibdbp-theattractions"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performed October 22 & 23 Performer"
+      performer: "The Confederates"
+      person_id: "ibdbp-theconfederates"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roy Simmonds"
+      person_id: "ibdbp-roysimmonds"
   producers:
     - role: "producer"
       name: "Ron Delsener"
@@ -48,7 +66,25 @@ people:
     - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
-  crew: []
+    - role: "Associate Producer"
+      name: "Jonathan Scharer"
+      person_id: "59192"
+    - role: "Associate Producer"
+      name: "Peter Kapp"
+      person_id: "ibdbp-peterkapp"
+  crew:
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Company Manager"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Production Manager"
+      name: "Milo Lewis"
+      person_id: "ibdbp-milolewis"
+    - role: "Advertising"
+      name: "Young and Rubicam Entertainment"
+      person_id: "ibdbp-youngandrubicamentertainment"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -92,7 +128,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -134,6 +169,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Performed October 21, 24, & 25 Performer | The Attractions |
+| Performed October 22 & 23 Performer | The Confederates |
 | Performer | Elvis Costello |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -160,18 +197,26 @@ No direction and choreography credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Roy Simmonds |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Jonathan Scharer, Peter Kapp |
 | Producer | Ron Delsener |
 | producer | Ron Delsener |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Young and Rubicam Entertainment |
+| Company Manager | Joey Parnes |
+| General Manager | Marvin A. Krauss Associates, Inc. |
+| Production Manager | Milo Lewis |
 
 ## Orchestra
 
@@ -202,7 +247,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -214,3 +258,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/costello-sings-again-4427): opening-night credits, orchestra and understudies.

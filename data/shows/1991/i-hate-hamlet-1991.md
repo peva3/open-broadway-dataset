@@ -97,6 +97,10 @@ people:
       role: "Incidental Music"
       name: "Kim Sherman"
       person_id: "63821"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kim Sherman"
+      person_id: "63821"
     - department: "writing"
       role: "playwright"
       name: "Paul Rudnick"
@@ -121,6 +125,10 @@ people:
       role: "Fight Director"
       name: "BH Barry"
       person_id: "7994"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Sexton"
+      person_id: "79164"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -161,6 +169,46 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Charles"
+      person_id: "21614"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kim Davis"
+      person_id: "63790"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Robert Jared"
+      person_id: "94302"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Hadley Taylor"
+      person_id: "ibdbp-hadleytaylor"
   producers:
     - role: "producer"
       name: "Robert G Perkins"
@@ -232,6 +280,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -448,10 +502,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -515,12 +569,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Kim Sherman |
+| Incidental music by | Kim Sherman |
 | composer (incidental music) | Kim Sherman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Sexton |
 | Director | Michael Engler |
 | Fight Director | BH Barry |
 | director | Michael Engler |
@@ -530,11 +586,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Charles |
+| Assistant Lighting Design | Kim Davis, Robert Jared |
+| Assistant Scenic Design | Richard Jaris |
+| Assistant Sound Design | Hadley Taylor |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Paul Gallo |
 | scenic designer | Tony Straiges |
@@ -554,10 +619,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Casting | John Lyons, Randy Carrig |
 | Company Manager | Sally Campbell Morse |
-| General Manager | Fremont Associates |
+| General Manager | Fremont Associates, Fremont Associates, Inc. |
 | General Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Pat Sosnow |
 | Stage Manager | Eric S Osbun |
@@ -633,6 +698,7 @@ Barrymore proves to be very convincing (challenging Andrew to a sword fight in t
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Hate Hamlet](https://en.wikipedia.org/wiki/I_Hate_Hamlet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/i-hate-hamlet-4638): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -284,6 +284,18 @@ people:
       role: "sketches"
       name: "Jack Wilson"
       person_id: "50759"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Wilson"
+      person_id: "50759"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jeffreys"
+      person_id: "pbp-alanjeffreys"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Maxwell Grant"
+      person_id: "pbp-maxwellgrant"
     - department: "direction"
       role: "choreographer"
       name: "Jonathan Lucas"
@@ -310,6 +322,14 @@ people:
       person_id: "36679"
     - department: "design"
       role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
       name: "Fred Voelpel"
       person_id: "36679"
   producers:
@@ -497,7 +517,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 | costume designer | Ray Aghayan |
 | scenic designer | Fred Voelpel |
 
@@ -567,3 +589,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/vintage-60-2249): opening-night credits, orchestra and understudies.

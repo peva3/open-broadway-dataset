@@ -555,6 +555,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Sheila Mathews"
+      person_id: "99645"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -579,8 +586,20 @@ people:
       role: "Associate Conductor"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "writing"
       role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alan Jay Lerner"
       person_id: "1849"
     - department: "direction"
@@ -607,6 +626,14 @@ people:
       role: "Miss De Mille's Choreography Re-Staged by"
       name: "James Jamieson"
       person_id: "51710"
+    - department: "direction"
+      role: "Director"
+      name: "George H Englund"
+      person_id: "38837"
+    - department: "direction"
+      role: "Miss De Mille's Choreography restaged by"
+      name: "James Jamieson"
+      person_id: "51710"
     - department: "design"
       role: "costume designer"
       name: "Paul Du+Pont"
@@ -625,6 +652,18 @@ people:
       person_id: "87569"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -651,6 +690,9 @@ people:
       name: "John Maxtone Graham"
       person_id: "58082"
     - role: "Press Assistant"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Press Assistant to Miss Dalrymple"
       name: "Tom Trenkle"
       person_id: "105650"
   orchestra: []
@@ -843,6 +885,7 @@ No pre-Broadway engagement recorded.
 | Singer | Patricia Hall |
 | Singer | Peter Held |
 | Singer | Robert Atherton |
+| Singer | Sheila Mathews |
 | Singer | Shelia Mathews |
 | Sword Dancer | Glenn Olson |
 | Sword Dancer | Keith Willis |
@@ -867,6 +910,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Samuel Matlovsky |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | Julius Rudel |
 | associate conductor | Samuel Matlovsky |
 | composer | Frederick Loewe |
@@ -877,8 +922,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Agnes de+Mille |
-| Director | George Englund |
+| Director | George Englund, George H Englund |
 | Miss De Mille's Choreography Re-Staged by | James Jamieson |
+| Miss De Mille's Choreography restaged by | James Jamieson |
 | choreographer | Agnes De Mille |
 | choreographer (recreation) | James Jamieson |
 | director | George H Englund |
@@ -888,8 +934,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Du+Pont |
+| Costume Designer | Paul Du+Pont |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Paul Du+Pont |
 | lighting designer | Peggy Clark |
 
@@ -906,6 +955,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Assistant | Tom Trenkle |
+| Press Assistant to Miss Dalrymple | Tom Trenkle |
 | Production Stage Manager | Bernard Gersten |
 | Stage Manager | John Maxtone Graham |
 | production stage manager | Bernard Gersten |
@@ -968,4 +1018,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brigadoon-adelphi-theatre-vault-0000003746): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brigadoon-2625): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

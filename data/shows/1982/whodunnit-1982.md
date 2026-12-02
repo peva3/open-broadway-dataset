@@ -167,6 +167,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Archibald Perkins, Andreas Capodistriou"
+      performer: "Jeffrey Alan Chandler"
+      person_id: "54267"
+      covers: null
+      start: null
+      end: null
+    - character: "Andreas Capodistriou, Inspector Bowden"
+      performer: "Mitch Greenberg"
+      person_id: "81166"
+      covers: null
+      start: null
+      end: null
+    - character: "Lavinia Hargreaves"
+      performer: "Leslie O'Hara"
+      person_id: "66739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -254,6 +272,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Lawrence Metzler"
       person_id: "65355"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
@@ -310,6 +352,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -450,9 +498,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Andreas Capodistriou, Inspector Bowden | Mitch Greenberg | Understudy/Swing |
+| Archibald Perkins, Andreas Capodistriou | Jeffrey Alan Chandler | Understudy/Swing |
 | Dame Edith Runcible; Lady Tremurrain | Patricia Gage | Understudy/Swing |
 | Inspector Bowden; Rear-Admiral Knatchbull Folliatt; Silas Bazeby | John Hallow | Understudy/Swing |
 | Lavinia Hargreaves | Johanna Leister | Understudy/Swing |
+| Lavinia Hargreaves | Leslie O'Hara | Understudy/Swing |
 | Roger Dashwell; Sergeant | Robert Nadir | Understudy/Swing |
 
 ## Cast Replacements
@@ -486,11 +537,17 @@ No music credits recorded.
 | Assistant Lighting Design | Lawrence Metzler |
 | Assistant Scenic Design | Randy Drake |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Make-Up Design | Patrik D Moreton |
+| Make-up Designer | Patrik D Moreton |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | assistant costume designer | Whitney Blausen |
 | assistant lighting designer | Lawrence Metzler |
 | assistant scenic designer | Randy Drake |
@@ -511,10 +568,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Max Allentuck |
-| General Manager | Buckley &amp; Urbanski |
+| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
 | General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Judith Binus |
@@ -578,4 +635,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whodunnit (play)](https://en.wikipedia.org/wiki/Whodunnit_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whodunnit-biltmore-theatre-vault-0000001531): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whodunnit-4201): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

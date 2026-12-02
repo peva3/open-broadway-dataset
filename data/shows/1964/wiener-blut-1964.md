@@ -426,6 +426,18 @@ people:
       role: "Musical Director"
       name: "Oswald Unterhauser"
       person_id: "86303"
+    - department: "music"
+      role: "Composer"
+      name: "Johann Strauss"
+      person_id: "ibdbp-johannstrauss"
+    - department: "music"
+      role: "Lyricist"
+      name: "Victor Leon"
+      person_id: "pbp-victorleon"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Stein"
+      person_id: "66143"
     - department: "writing"
       role: "libretto"
       name: "Leo Stein"
@@ -454,6 +466,10 @@ people:
       role: "Choreographer"
       name: "Fred Meister"
       person_id: "36553"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Niessner"
+      person_id: "105943"
     - department: "design"
       role: "costume designer"
       name: "Hill Rheis Gromes"
@@ -464,6 +480,14 @@ people:
       person_id: "33735"
     - department: "design"
       role: "Costume Design"
+      name: "Hill Rheis Gromes"
+      person_id: "47060"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ferry Windberger"
+      person_id: "33735"
+    - department: "design"
+      role: "Costume Designer"
       name: "Hill Rheis Gromes"
       person_id: "47060"
   producers:
@@ -660,6 +684,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Johann Strauss |
+| Lyricist | Leo Stein, Victor Leon |
 | Musical Director | Oswald Unterhauser |
 | composer | "ii" Johann Strauss |
 | lyricist | Glen MacDonough |
@@ -671,7 +697,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Fred Meister |
-| Director | Tony Neissner |
+| Director | Tony Neissner, Tony Niessner |
 | choreographer | Fred Meister |
 
 ## Design
@@ -679,7 +705,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hill Rheis Gromes |
+| Costume Designer | Hill Rheis Gromes |
 | Scenic Design | Ferry Windberger |
+| Scenic Designer | Ferry Windberger |
 | costume designer | Hill Rheis Gromes |
 
 ## Producing and Management
@@ -745,3 +773,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wiener-blut-3207): opening-night credits, orchestra and understudies.

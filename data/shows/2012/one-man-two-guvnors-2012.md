@@ -300,12 +300,24 @@ people:
       role: "Composer"
       name: "Grant Olding"
       person_id: "pbp-grantolding"
+    - department: "music"
+      role: "Lyricist"
+      name: "Grant Olding"
+      person_id: "pbp-grantolding"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charlie Rosen"
+      person_id: "17233"
     - department: "writing"
       role: "source material (based on play)"
       name: "Carlo Goldoni"
       person_id: "14478"
     - department: "writing"
       role: "playwright"
+      name: "Richard Bean"
+      person_id: "92509"
+    - department: "writing"
+      role: "Writer"
       name: "Richard Bean"
       person_id: "92509"
     - department: "direction"
@@ -336,6 +348,10 @@ people:
       role: "NT Executive Director"
       name: "Nick Starr"
       person_id: "84719"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Adam Penford"
+      person_id: "pbp-adampenford"
     - department: "design"
       role: "lighting designer"
       name: "Mark Henderson"
@@ -382,6 +398,46 @@ people:
       person_id: "58275"
     - department: "design"
       role: "US Associate Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "UK Associate Lighting Design"
+      name: "Tom Snell"
+      person_id: "pbp-tomsnell"
+    - department: "design"
+      role: "US Associate Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "UK Associate Sound Design"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Drew Levy"
       person_id: "25825"
   producers:
@@ -445,6 +501,18 @@ people:
     - role: "Producer"
       name: "Richard Willis"
       person_id: "93266"
+    - role: "Producer"
+      name: "The National Theatre of Great Britain (Under the Direction of Nicholas Hytner and Nick Starr)"
+      person_id: "ibdbp-thenationaltheatreofgreatbritainunderthedirectionofnicholash"
+    - role: "Producer"
+      name: "National Angels"
+      person_id: "ibdbp-nationalangels"
+    - role: "Producer"
+      name: "Sonia Friedman"
+      person_id: "ibdbp-soniafriedman"
+    - role: "Producer"
+      name: "Deborah Taylor"
+      person_id: "22715"
   crew:
     - role: "UK Production Manager"
       name: "Anna Anderson"
@@ -485,6 +553,30 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "U.S. Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Original U.K. Casting"
+      name: "Alastair Coomer+CDG"
+      person_id: "1978"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "Bass"
       performer: "Charlie Rosen"
@@ -887,10 +979,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -986,13 +1078,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Grant Olding |
+| Lyricist | Grant Olding |
 | Music Director | Charlie Rosen |
+| Musical Director | Charlie Rosen |
 | music director | Charlie Rosen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Adam Penford |
 | Associate Director/Choreographer | Adam Penford |
 | Director | Nicholas Hytner |
 | NT Director | Nicholas Hytner |
@@ -1005,13 +1100,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Scenic Design | Peter Eastman |
 | Associate Scenic Designer | Peter Eastman |
+| Associate Sound Design | Drew Levy |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
+| UK Associate Lighting Design | Tom Snell |
 | UK Associate Lighting Designer | Tom Snell |
+| UK Associate Sound Design | John Owens |
 | UK Associate Sound Designer | John Owens |
+| US Associate Lighting Design | Michael Jones |
 | US Associate Lighting Designer | Michael Jones |
 | US Associate Sound Designer | Drew Levy |
 | lighting designer | Mark Henderson |
@@ -1024,7 +1129,7 @@ No guest appearances recorded.
 | --- | --- |
 | NT Administrative Producer | Robin Hawkes |
 | NT Technical Producer | Katrina Gilroy |
-| Producer | Bob Boyett, Broadway+Across+America, Chris Harper, Daryl Roth, Deborah Barrera, Harriet Newman Leve, Harris Karma Productions, JAM Theatricals, National Angels Limited, National Theatre, Richard Willis, Roger Berlind, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Tim Levy |
+| Producer | Bob Boyett, Broadway+Across+America, Chris Harper, Daryl Roth, Deborah Barrera, Deborah Taylor, Harriet Newman Leve, Harris Karma Productions, JAM Theatricals, National Angels, National Angels Limited, National Theatre, Richard Willis, Roger Berlind, Scott Rudin, Sonia Friedman, Sonia Friedman Productions, Stephanie P McClelland, The National Theatre of Great Britain (Under the Direction of Nicholas Hytner and Nick Starr), Tim Levy |
 | producer | Richard Willis |
 | producers | Bob Boyett |
 
@@ -1032,14 +1137,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Liz Baltes |
 | Company Manager | Elizabeth M Talmadge |
 | General Manager | James Triner |
+| Marketing | SPOTCo, Inc. |
+| Original U.K. Casting | Alastair Coomer+CDG |
 | Original UK Casting | Alastair Coomer+CDG |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Jessica Johnson |
+| Press Associate | Christine Olver |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Christine Olver, Jessica Johnson |
+| Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Chris Zaccardi |
+| U.S. Casting | Tara Rubin Casting |
 | UK Production Manager | Anna Anderson |
 | US Casting | The TRC Company |
 
@@ -1122,6 +1233,7 @@ In 1963 Brighton, out-of-work skiffle player Francis Henshall becomes separately
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Man, Two Guvnors](https://en.wikipedia.org/wiki/One_Man%2C_Two_Guvnors) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/one-man-two-guvnors-491201): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

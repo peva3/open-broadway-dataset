@@ -85,6 +85,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Johnny"
+      performer: "Lou Sumrall"
+      person_id: "68937"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -180,6 +186,50 @@ people:
       role: "Associate Sound Designer"
       name: "Marc Salzberg"
       person_id: "72053"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Hair Supervisor"
+      name: "Mitch Ely"
+      person_id: "81164"
   producers:
     - role: "associate producer"
       name: "Clint Bond Jr."
@@ -208,6 +258,9 @@ people:
     - role: "Associate Producer"
       name: "Eric Falkenstein"
       person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Jean Doumanian Productions"
+      person_id: "ibdbp-jeandoumanianproductions"
   crew:
     - role: "production stage manager"
       name: "Andrea J Testani"
@@ -266,6 +319,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,10 +593,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -577,6 +642,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Frankie | Lisa Leguillou | Understudy/Swing |
 | Johnny | Tim Cummings | Understudy/Swing |
+| Johnny | Lou Sumrall | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -602,15 +668,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Design | Jason Lyons |
 | Associate Lighting Designer | Jason Lyons |
+| Associate Scenic Design | Eric Renschler, Shelley Barclay |
 | Associate Set Designer | Eric Renschler, Shelley Barclay |
+| Associate Sound Design | Marc Salzberg |
 | Associate Sound Designer | Marc Salzberg |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
+| Hair Supervisor | Mitch Ely |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | associate costume designer | Bobby Tilley |
 | associate lighting designer | Jason Lyons |
 | associate scenic designer | Eric Renschler |
@@ -626,7 +702,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Aaron Harnick, Clint Bond Jr., Eric Falkenstein |
-| Producer | Jean Doumanian, The Araca Group, USA OSTAR Theatricals |
+| Producer | Jean Doumanian, Jean Doumanian Productions, The Araca Group, USA OSTAR Theatricals |
 | associate producer | Clint Bond Jr. |
 | producer | USA OSTAR Theatricals |
 | producer (in association with) | JAM Theatricals |
@@ -635,13 +711,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Production Manager | Bridget Markov |
-| Company Manager | Edward J Nelson |
+| Company Manager | Edward J Nelson, Edward Nelson |
 | General Manager | The Araca Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Araca Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Jackie Green, Martine Sainvil |
+| Press Associate | Martine Sainvil |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Jackie Green, Martine Sainvil |
 | Production Manager | Kai Brothers |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Bess Marie Glorioso |
@@ -718,6 +795,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lune-belasco-theatre-vault-0000010757): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frankie-and-johnny-in-the-clair-de-lune-13328): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

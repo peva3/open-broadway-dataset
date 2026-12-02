@@ -245,8 +245,40 @@ people:
       role: "Original Dance Music Arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Original Tick Tock Dance Music Arrangements by"
+      name: "David Shire"
+      person_id: "22282"
+    - department: "music"
+      role: "Original Dance Music Arrangements by"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Conductor"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Moore"
+      person_id: "51931"
     - department: "writing"
       role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Furth"
       person_id: "38761"
     - department: "direction"
@@ -301,6 +333,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David Steffen"
+      person_id: "22312"
     - department: "design"
       role: "projection associate"
       name: "Elaine McCarthy"
@@ -369,6 +405,46 @@ people:
       role: "Projection Associate"
       name: "Elaine J McCarthy"
       person_id: "28888"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Projection Associate"
+      name: "Elaine McCarthy"
+      person_id: "28909"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amy Appleyard"
+      person_id: "4332"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason Kruegar"
+      person_id: "53146"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -379,6 +455,9 @@ people:
     - role: "Original Producer on Broadway"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -434,6 +513,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Bonvissuto"
@@ -494,6 +576,14 @@ people:
     - instrument: "Woodwind"
       performer: "Les Scott"
       person_id: "66611"
+      chair: null
+    - instrument: "Piano"
+      performer: "David Loud"
+      person_id: "22008"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "James Moore"
+      person_id: "51931"
       chair: null
   replacements: []
   guest_appearances: []
@@ -664,10 +754,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -747,12 +837,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | David Evans |
-| Associate Conductor | David Evans |
-| Conductor | James Moore |
+| Associate Conductor | David Evans, James Moore |
+| Composer | Stephen Sondheim |
+| Conductor | David Loud, James Moore |
+| Lyricist | Stephen Sondheim |
 | Musical Director | David Loud |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | Original Dance Music Arrangements | Wally Harper |
+| Original Dance Music Arrangements by | Wally Harper |
 | Original Tick Tock Dance Music Arrangements | David Shire |
+| Original Tick Tock Dance Music Arrangements by | David Shire |
 | associate conductor | David Evans |
 | composer | Stephen Sondheim |
 | dance music arranger | David Shire |
@@ -768,7 +863,7 @@ No guest appearances recorded.
 | Musical Staging | Rob Marshall |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
-| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Marketing | David B Steffen, David Steffen |
 | Roundabout Founding Director | Gene Feist |
 | assistant choreographer | Sarah Miles |
 | choreographer (musical staging) | Rob Marshall |
@@ -781,16 +876,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Amy Appleyard |
 | Assistant Lighting Designer | Amy Appleyard |
+| Assistant Scenic Design | Dan Kuchar |
 | Assistant Set Designer | Daniel Kuchar |
+| Assistant Sound Design | Jason Kruegar |
 | Assistant Sound Designer | Jason P Krueger |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
-| Projection Associate | Elaine J McCarthy |
+| Lighting Designer | Peter Kaczorowski |
+| Projection Associate | Elaine J McCarthy, Elaine McCarthy |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peter Kaczorowski |
@@ -804,7 +908,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer on Broadway | Harold Prince |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -815,7 +919,7 @@ No guest appearances recorded.
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Andy Shearer, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout Assistant General Manager | Kelly Welch |
 | Roundabout General Manager | Ellen Richard |
@@ -833,9 +937,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Robert Renino |
-| Keyboard | David Evans |
+| Keyboard | David Evans, James Moore |
 | Percussion | Bruce Doctor |
-| Piano | James Moore |
+| Piano | David Loud, James Moore |
 | Trombone | Bruce Bonvissuto |
 | Trumpet | Stu Satalof |
 | Woodwind | Dennis Anderson, John Winder, Les Scott |
@@ -914,6 +1018,7 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/company-criterion-center-stage-right-vault-0000003814): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/company-4305): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

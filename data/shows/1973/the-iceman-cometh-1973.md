@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rocky Pioggi"
+      performer: "Joseph Ragno"
+      person_id: "59945"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,6 +213,18 @@ people:
       person_id: "15102"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -347,6 +366,7 @@ No pre-Broadway engagement recorded.
 | Pat McGloin | Rex Everhart |
 | Pearl | Jenny O'Hara |
 | Piet Wetjoen | George Ebeling |
+| Rocky Pioggi | Joseph Ragno |
 | Theodore Hickman | James Earl Jones |
 | Willie Oban | Walter McGinn |
 
@@ -382,8 +402,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | costume designer | Carrie F Robbins |
 | lighting designer | Jules Fisher |
 | scenic designer | Clarke Dunham |
@@ -449,4 +472,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-iceman-cometh-3664): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

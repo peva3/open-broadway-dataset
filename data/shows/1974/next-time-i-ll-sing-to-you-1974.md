@@ -65,7 +65,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lizzie"
+      performer: "Leah Chandler"
+      person_id: "65488"
+      covers: null
+      start: null
+      end: null
+    - character: "Dust, Rudge"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      covers: null
+      start: null
+      end: null
+    - character: "Hermit"
+      performer: "David Ogden Stiers"
+      person_id: "22112"
+      covers: null
+      start: null
+      end: null
+    - character: "Meff"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -101,6 +125,14 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Margot Harley"
@@ -108,6 +140,12 @@ people:
     - role: "Producer"
       name: "City Center"
       person_id: "pbp-citycenter"
+    - role: "Producer"
+      name: "City Center Acting Company"
+      person_id: "pbp-citycenteractingcompany"
+    - role: "Producer"
+      name: "Margot Harley"
+      person_id: "72877"
   crew:
     - role: "production stage manager"
       name: "Peter B Mumford"
@@ -160,12 +198,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -218,7 +254,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dust, Rudge | Peter Dvorsky | Understudy/Swing |
+| Hermit | David Ogden Stiers | Understudy/Swing |
+| Lizzie | Leah Chandler | Understudy/Swing |
+| Meff | Sam Tsoutsouvas | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -244,7 +285,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John David Ridge |
+| Costume Designer | John David Ridge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 
@@ -252,7 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | City Center |
+| Producer | City Center, City Center Acting Company, Margot Harley |
 | producer | Margot Harley |
 
 ## Stage Crew
@@ -293,7 +336,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -301,8 +343,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/next-time-ill-sing-to-you-3674): opening-night credits, orchestra and understudies.

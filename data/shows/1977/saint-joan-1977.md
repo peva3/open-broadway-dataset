@@ -388,6 +388,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -426,6 +442,12 @@ people:
     - role: "Press"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Casting Consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -614,9 +636,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Zack Brown |
+| Costume Designer | Zack Brown |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -634,8 +660,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Lynn Kressel |
+| Casting Consultant | Lynn Kressel |
 | Company Manager | William Conn |
 | Press | David Roggensack |
+| Press Representative | David Roggensack |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
 | casting consultant | Lynn Kressel |
@@ -702,4 +730,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saint-joan-circle-in-the-square-theatre-vault-0000003286): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/saint-joan-4032): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -107,6 +107,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Assistant to Charlie Frye"
+      performer: "Sherry Frye"
+      person_id: "ibdbp-sherryfrye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Assistant to Justo Thaus"
+      performer: "Carlos Javier Gutierrez Segura"
+      person_id: "ibdbp-carlosjaviergutierrezsegura"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Assistant to Rick Thomas"
+      performer: "Tara Edgerton Thomas"
+      person_id: "ibdbp-taraedgertonthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,7 +199,7 @@ people:
     - department: "design"
       role: "Scenic Designer"
       name: "Todd Ivins"
-      person_id: "pbp-toddivins"
+      person_id: "ibdbp-toddivins"
     - department: "design"
       role: "Costume Designer"
       name: "Angela Aaron"
@@ -226,6 +247,18 @@ people:
     - role: "Producer"
       name: "Jonathan Sanford"
       person_id: "59189"
+    - role: "Producer"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Producer"
+      name: "Tim Lawson"
+      person_id: "104961"
+    - role: "Executive Producer"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Creative Producer"
+      name: "Simon Painter"
+      person_id: "100299"
   crew:
     - role: "company manager"
       name: "Adam Jackson"
@@ -272,6 +305,21 @@ people:
     - role: "Marketing Consultant"
       name: "Marketing Entertainment Group of America, Inc."
       person_id: "pbp-marketingentertainmentgroupofamericainc"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group"
+      person_id: "ibdbp-marketingentertainmentgroup"
+    - role: "Marketing Consultant"
+      name: "Keith Hurd"
+      person_id: "62987"
   orchestra:
     - instrument: "Drums"
       performer: "Brian Radock"
@@ -393,6 +441,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Assistant to Charlie Frye | Sherry Frye |
+| Broadway debut Assistant to Justo Thaus | Carlos Javier Gutierrez Segura |
+| Broadway debut Assistant to Rick Thomas | Tara Edgerton Thomas |
 | The Charlatan | Dana Daniels |
 | The Clairvoyant | Thommy Ten |
 | The Clairvoyant | Amelie Van Tass |
@@ -458,10 +509,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Creative Producer | Neil Dorward |
-| Executive Producer | Andrew Spencer, Tim Lawson |
+| Creative Producer | Neil Dorward, Simon Painter |
+| Executive Producer | Andrew Spencer, Simon Painter, Tim Lawson |
 | Executive/Creative Producer | Simon Painter |
-| Producer | Asia Live Network, Jonathan Sanford, Kilburn Live, MagicSpace Entertainment |
+| Producer | Asia Live Network, Jonathan Sanford, Kilburn Live, MagicSpace Entertainment, Simon Painter, Tim Lawson |
 | executive producer | Andrew Spencer |
 | producer | Jonathan Sanford |
 
@@ -469,14 +520,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising/Marketing | AKA |
 | Company Manager | Adam Jackson |
 | General Manager | MagicSpace Entertainment |
 | General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Marketing Entertainment Group of America, Inc. |
+| Marketing | AKA |
+| Marketing Consultant | Keith Hurd, Marketing Entertainment Group, Marketing Entertainment Group of America, Inc. |
 | National Publicity | DKC |
 | National Publicity Representative | Brett Gold, Emily McGill, Jeff Klein, Laura Marvin |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Mark Dobrow |
 | company manager | Adam Jackson |
 
@@ -544,4 +597,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-illusionists-turn-of-the-century-palace-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-illusionists-turn-of-the-century-508382): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

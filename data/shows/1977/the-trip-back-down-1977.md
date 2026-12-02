@@ -292,6 +292,22 @@ people:
       role: "Hair Design"
       name: "Media Hair Design"
       person_id: "77935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hal Tiné"
+      person_id: "42943"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Media Hair Design"
+      person_id: "77935"
   producers:
     - role: "producer"
       name: "Louis K Sher"
@@ -305,6 +321,9 @@ people:
     - role: "Producer"
       name: "Louis K Sher"
       person_id: "69145"
+    - role: "Producer"
+      name: "Gloria Sher"
+      person_id: "41134"
   crew:
     - role: "stage manager"
       name: "Dean Vallas"
@@ -360,6 +379,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,9 +546,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Hair Design | Media Hair Design |
+| Hair Designer | Media Hair Design |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Harold Tine |
+| Scenic Designer | Hal Tiné |
 | costume designer | Pearl Somner |
 | hair designer | Media Hair Design |
 | lighting designer | Richard Nelson |
@@ -533,7 +562,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Gloria Hope Sher, Louis K Sher, Philip Rose |
+| Producer | Gloria Hope Sher, Gloria Sher, Louis K Sher, Philip Rose |
 | producer | Louis K Sher |
 
 ## Stage Crew
@@ -546,7 +575,8 @@ No music credits recorded.
 | General Manager | Helen Richards |
 | General Press Representative | Merle Debuskey |
 | Press | Leo Stern |
-| Production Stage Manager | Mortimer V Halpern |
+| Press Representative | Leo Stern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Dean Vallas |
 | advertising | Matthew Serino |
 | casting | Lynda Watson |
@@ -604,4 +634,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-trip-back-down-3887): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

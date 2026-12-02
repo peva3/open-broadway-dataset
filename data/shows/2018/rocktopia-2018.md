@@ -193,6 +193,14 @@ people:
       role: "Music Director"
       name: "Tony Bruno"
       person_id: "105847"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tony Bruno"
+      person_id: "105847"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kim Scharnberg"
+      person_id: "63818"
     - department: "design"
       role: "lighting designer"
       name: "Michael Stiller"
@@ -221,6 +229,30 @@ people:
       role: "Assistant Sound Designer"
       name: "Brandon Aanes"
       person_id: "pbp-brandonaanes"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nick Kourtides"
+      person_id: "pbp-nickkourtides"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cynthia Nordstrom"
+      person_id: "20225"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Marco Vogt"
+      person_id: "pbp-marcovogt"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Marco Vogt"
+      person_id: "pbp-marcovogt"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Brendan Aanes"
+      person_id: "ibdbp-brendanaanes"
   producers:
     - role: "producer"
       name: "Jeff Rowland"
@@ -255,6 +287,15 @@ people:
     - role: "Executive Producer"
       name: "William Franzblau"
       person_id: "110634"
+    - role: "Producer"
+      name: "Dr. & Mrs. Bud Negley"
+      person_id: "ibdbp-drmrsbudnegley"
+    - role: "Producer"
+      name: "Jules & Fran Belkin"
+      person_id: "ibdbp-julesfranbelkin"
+    - role: "Producer"
+      name: "Two Hands Entertainment, Inc."
+      person_id: "ibdbp-twohandsentertainmentinc"
   crew:
     - role: "advertising"
       name: "AKA NYC"
@@ -289,6 +330,21 @@ people:
     - role: "Marketing Consultant"
       name: "Keith Hurd"
       person_id: "62987"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Press Representative"
+      name: "Vivacity Media Group"
+      person_id: "pbp-vivacitymediagroup"
+    - role: "Press Representative"
+      name: "PFA Media"
+      person_id: "pbp-pfamedia"
+    - role: "Advertising/Marketing/Digital"
+      name: "AKA NYC"
+      person_id: "447"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group"
+      person_id: "ibdbp-marketingentertainmentgroup"
   orchestra:
     - instrument: "Drums"
       performer: "Alex Alexander"
@@ -309,6 +365,74 @@ people:
     - instrument: "Violin"
       performer: "Mairead Nesbitt"
       person_id: "71704"
+      chair: null
+    - instrument: "Flute"
+      performer: "Katie Althen"
+      person_id: "ibdbp-katiealthen"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Giuseppe Fusco"
+      person_id: "pbp-giuseppefusco"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Hsuan-Fong Chen"
+      person_id: "ibdbp-hsuanfongchen"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Maneco Ruiz"
+      person_id: "ibdbp-manecoruiz"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Walsh"
+      person_id: "58778"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Nate Mayland"
+      person_id: "ibdbp-natemayland"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Karl Lyden"
+      person_id: "pbp-karllyden"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jenny Ney"
+      person_id: "ibdbp-jennyney"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Aaron Korn"
+      person_id: "pbp-aaronkorn"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Roger Cohen"
+      person_id: "ibdbp-rogercohen"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jason Mellow"
+      person_id: "pbp-jasonmellow"
+      chair: null
+    - instrument: "Violin"
+      performer: "Frederique Gnaman"
+      person_id: "ibdbp-frederiquegnaman"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maggie Gould"
+      person_id: "71626"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jocelin Pan"
+      person_id: "pbp-jocelinpan"
+      chair: null
+    - instrument: "Viola"
+      performer: "Isabel Hagen"
+      person_id: "ibdbp-isabelhagen"
+      chair: null
+    - instrument: "Cello"
+      performer: "Susan Mandel"
+      person_id: "ibdbp-susanmandel"
+      chair: null
+    - instrument: "Cello"
+      performer: "Niles Luther"
+      person_id: "ibdbp-nilesluther"
       chair: null
   replacements: []
   guest_appearances: []
@@ -463,6 +587,8 @@ No guest appearances recorded.
 | --- | --- |
 | Music Director | Tony Bruno |
 | Music Supervisor | Kim Scharnberg |
+| Musical Director | Tony Bruno |
+| Musical Supervisor | Kim Scharnberg |
 
 ## Direction and Choreography
 
@@ -472,11 +598,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Brendan Aanes |
 | Assistant Sound Designer | Brandon Aanes |
+| Associate Sound Design | Ken Goodwin |
 | Associate Sound Designer | Ken Goodwin |
 | Costume Design | Cynthia Nordstrom |
+| Costume Designer | Cynthia Nordstrom |
+| Hair Designer | Marco Vogt |
 | Hair/Makeup Design | Marco Vogt |
+| Make-up Designer | Marco Vogt |
 | Sound Design | Nick Kourtides |
+| Sound Designer | Nick Kourtides |
 | fashion designer | Mimi Prober |
 | lighting designer | Michael Stiller |
 
@@ -487,18 +619,19 @@ No direction and choreography credits recorded.
 | Associate Producer | Maggie Seidel-Laws |
 | Executive Producer | William Franzblau |
 | Music Producer | Robert Kinkel |
-| Producer | Dr. &amp; Mrs. Bud Negley, Franzblau Media Inc., Hughes Wall LLC, Jules &amp; Frank Belkin, M2M Entertainment, RT Entertainment Inc., Two Hands Entertaniment, Inc. |
+| Producer | Dr. & Mrs. Bud Negley, Dr. &amp; Mrs. Bud Negley, Franzblau Media Inc., Hughes Wall LLC, Jules & Fran Belkin, Jules &amp; Frank Belkin, M2M Entertainment, RT Entertainment Inc., Two Hands Entertainment, Inc., Two Hands Entertaniment, Inc. |
 | producer | Jeff Rowland |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising/Marketing/Digital | AKA |
+| Advertising/Marketing/Digital | AKA, AKA NYC |
 | Company Manager | Maggie Seidel-Laws |
 | General Press Representative | PFA Media, Vivacity Media Group |
-| Marketing Consultant | Keith Hurd, Marketing Entertainment Group of America, Inc. |
-| Press Representative | Ailsa Hoke, Kevin Chiaramonte, Leslie Papa, Whitney Holden Gore |
+| Marketing Consultant | Keith Hurd, Marketing Entertainment Group, Marketing Entertainment Group of America, Inc. |
+| Press Representative | Ailsa Hoke, Kevin Chiaramonte, Leslie Papa, PFA Media, Vivacity Media Group, Whitney Holden Gore |
+| Production Manager | Juniper Street Productions |
 | advertising | AKA NYC |
 
 ## Orchestra
@@ -506,10 +639,19 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Mat Fieldes |
+| Cello | Niles Luther, Susan Mandel |
+| Clarinet | Giuseppe Fusco |
 | Drums | Alex Alexander |
+| Flute | Katie Althen |
+| French Horn | Aaron Korn, Jenny Ney |
 | Guitar/MD | Tony Bruno |
+| Oboe | Hsuan-Fong Chen |
+| Percussion | Roger Cohen |
 | Piano | Henry Aronson |
-| Violin | Mairead Nesbitt |
+| Trombone | Karl Lyden, Nate Mayland |
+| Trumpet | John Walsh, Maneco Ruiz |
+| Viola | Isabel Hagen, Jocelin Pan |
+| Violin | Frederique Gnaman, Jason Mellow, Maggie Gould, Mairead Nesbitt |
 
 ## Other Credits
 
@@ -572,4 +714,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/rocktopia-broadway-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rocktopia-517409): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

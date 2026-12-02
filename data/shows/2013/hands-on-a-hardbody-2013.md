@@ -338,8 +338,40 @@ people:
       role: "Vocal Arrangements"
       name: "Carmel Dean"
       person_id: "14595"
+    - department: "music"
+      role: "Composer"
+      name: "Trey Anastasio"
+      person_id: "106152"
+    - department: "music"
+      role: "Composer"
+      name: "Amanda Green"
+      person_id: "4179"
+    - department: "music"
+      role: "Lyricist"
+      name: "Amanda Green"
+      person_id: "4179"
+    - department: "music"
+      role: "Musical Director"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Trey Anastasio"
+      person_id: "106152"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Hart"
+      person_id: "pbp-donhart"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Carmel Dean"
+      person_id: "14595"
     - department: "writing"
       role: "bookwriter"
+      name: "Doug Wright"
+      person_id: "25624"
+    - department: "writing"
+      role: "Book Writer"
       name: "Doug Wright"
       person_id: "25624"
     - department: "direction"
@@ -438,6 +470,50 @@ people:
       role: "Assistant to the Sound Designer"
       name: "Stephanie Celustka"
       person_id: "101123"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brandon Baker"
+      person_id: "12644"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jana Hoglund"
+      person_id: "52443"
   producers:
     - role: "producer"
       name: "Beth Williams"
@@ -505,6 +581,27 @@ people:
     - role: "Executive Producer"
       name: "Jennifer Costello"
       person_id: "54511"
+    - role: "Producer"
+      name: "Barbara Whitman/Latitude Link"
+      person_id: "ibdbp-barbarawhitmanlatitudelink"
+    - role: "Producer"
+      name: "Dede Harris/Sharon Karmazin"
+      person_id: "ibdbp-dedeharrissharonkarmazin"
+    - role: "Producer"
+      name: "Howard & Janet Kagan"
+      person_id: "ibdbp-howardjanetkagan"
+    - role: "Producer"
+      name: "John & Claire Caudwell"
+      person_id: "ibdbp-johnclairecaudwell"
+    - role: "Producer"
+      name: "Joyce Primm Schweickert"
+      person_id: "ibdbp-joyceprimmschweickert"
+    - role: "Producer"
+      name: "Paula Black/Bruce Long"
+      person_id: "ibdbp-paulablackbrucelong"
+    - role: "Producer"
+      name: "Off The Aisle Productions/Freitag-Mishkin"
+      person_id: "ibdbp-offtheaisleproductionsfreitagmishkin"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -548,6 +645,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
+      name: "Matthew Stern"
+      person_id: "ibdbp-matthewstern"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra:
     - instrument: "associate conductor/keyboard 2/organ"
       performer: "Matt Gallagher"
@@ -584,6 +699,14 @@ people:
     - instrument: "Violin/Mandolin"
       performer: "Paul Woodiel"
       person_id: "88100"
+      chair: null
+    - instrument: "Conductor/Keyboard 1"
+      performer: "Carmel Dean"
+      person_id: "14595"
+      chair: null
+    - instrument: "Associate Conductor/Keyboard 2/Organ"
+      performer: "Matt Gallagher"
+      person_id: "76580"
       chair: null
   replacements: []
   guest_appearances: []
@@ -980,10 +1103,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1079,9 +1202,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Matt Gallagher |
+| Composer | Amanda Green, Trey Anastasio |
 | Conductor | Carmel Dean |
+| Lyricist | Amanda Green |
+| Music orchestrated by | Don Hart, Trey Anastasio |
+| Musical Director | Carmel Dean |
 | Orchestrations | Don Hart, Trey Anastasio |
 | Vocal Arrangements | Carmel Dean |
+| Vocal arrangements by | Carmel Dean |
 | composer | Amanda Green |
 | orchestrator | Trey Anastasio |
 | vocal arranger | Carmel Dean |
@@ -1101,19 +1229,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Marina Reti |
 | Assistant Costume Designer | Marina Reti |
+| Assistant Lighting Design | Brandon Baker |
 | Assistant Lighting Designer | Brandon Baker |
+| Assistant Sound Design | Jana Hoglund |
 | Assistant Sound Designer | Jana Hoglund |
 | Assistant to the Sound Designer | Stephanie Celustka |
+| Associate Costume Design | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Design | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
+| Associate Scenic Design | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Design | Walter Trarbach |
 | Associate Sound Designer | Walter Trarbach |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Make-Up Designer | Jimmy Cortes |
 | Scenic Design | Christine Jones |
+| Scenic Designer | Christine Jones |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | assistant sound designer | Stephanie Celustka |
 | costume designer | Susan Hilferty |
 | lighting designer | Kevin Adams |
@@ -1127,7 +1266,7 @@ No guest appearances recorded.
 | Associate Producer | David Carpenter |
 | Creator/Producer of Original Documentary | S.R. Bindler |
 | Executive Producer | Jennifer Costello |
-| Producer | Barbara Freitag, Barbara Whitman, Beth Williams, Broadway+Across+America, Bruce D. Long, Chase Mishkin, Dede Harris, Howard &amp; Janet Kagan, John &amp; Claire Caudwell, Joyce Schweickert, Latitude Link, Off the Aisle Productions, Paula Marie Black, Rough Edged Souls, Sharon Karmazin |
+| Producer | Barbara Freitag, Barbara Whitman, Barbara Whitman/Latitude Link, Beth Williams, Broadway+Across+America, Bruce D. Long, Chase Mishkin, Dede Harris, Dede Harris/Sharon Karmazin, Howard & Janet Kagan, Howard &amp; Janet Kagan, John & Claire Caudwell, John &amp; Claire Caudwell, Joyce Primm Schweickert, Joyce Schweickert, Latitude Link, Off The Aisle Productions/Freitag-Mishkin, Off the Aisle Productions, Paula Black/Bruce Long, Paula Marie Black, Rough Edged Souls, Sharon Karmazin |
 | Producer of Original Documentary | Kevin Morris |
 | associate producer | David Carpenter |
 | executive producer | Jennifer Costello |
@@ -1140,21 +1279,25 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Melissa M Spengler |
 | Associate Company Manager | Daniel Hoyos |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Cathy Kwon |
+| General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | The Hartman Group |
 | Marketing | Type A Marketing |
-| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Linda Marvel |
-| Stage Manager | Matthew Aaron Stern |
+| Stage Manager | Matthew Aaron Stern, Matthew Stern |
 | general manager | Allan Williams |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor/Keyboard 2/Organ | Matt Gallagher |
 | Bass | Skip Ward |
 | Cello | Jennifer Baxmeyer |
+| Conductor/Keyboard 1 | Carmel Dean |
 | Drums | Shannon Ford |
 | Guitar/Mandolin | Jon Herington |
 | Guitar/Pedal Steel/Dobro | Skip Krevens |
@@ -1248,6 +1391,7 @@ Ten contestants vie for a "hardbody" truck in Longview, Texas. The last contesta
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hands on a Hardbody (musical)](https://en.wikipedia.org/wiki/Hands_on_a_Hardbody_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hands-on-a-hardbody-493526): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

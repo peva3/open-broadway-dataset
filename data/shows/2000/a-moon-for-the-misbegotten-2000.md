@@ -98,11 +98,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mike Hogan, T. Stedman Harder"
+      performer: "Thomas Lyons"
+      person_id: "104616"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "Incidental Music"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "music"
+      role: "Incidental music by"
       name: "Richard Woodbury"
       person_id: "93270"
     - department: "writing"
@@ -161,6 +171,22 @@ people:
       role: "Associate Lighting Design"
       name: "D M Wood"
       person_id: "20355"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
   producers:
     - role: "producer"
       name: "Chase Mishkin"
@@ -238,6 +264,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,10 +591,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -613,6 +645,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | James Tyrone, Jr. | Tuck Milligan | Understudy/Swing |
 | Josie Hogan | Effie Johnson | Understudy/Swing |
+| Mike Hogan, T. Stedman Harder | Thomas Lyons | Understudy/Swing |
 | Phil Hogan | Jack Davidson | Understudy/Swing |
 
 ## Cast Replacements
@@ -628,6 +661,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Woodbury |
+| Incidental music by | Richard Woodbury |
 
 ## Direction and Choreography
 
@@ -646,9 +680,13 @@ No guest appearances recorded.
 | Associate Lighting Design | D M Wood |
 | Associate Scenic Design | Harry Matheu |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Richard Woodbury |
+| Sound Designer | Richard Woodbury |
 | costume designer | Jane Greenwood |
 | sound designer | Richard Woodbury |
 
@@ -666,10 +704,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group |
 | Associate Company Manager | Brannon Wiles |
-| Casting | Telsey + Company |
+| Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Cole Productions, Inc. |
-| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | casting | Inc. Bernard Telsey Casting |
@@ -752,6 +790,7 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-moon-for-the-misbegotten-12486): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -438,6 +438,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eva Perón"
+      performer: "Christina DeCicco"
+      person_id: "17858"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Callie Carter"
+      person_id: "14009"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jason Lee Garrett"
+      person_id: "53149"
+      covers: null
+      start: null
+      end: null
+    - character: "Perón"
+      performer: "Stephen R Buntrock"
+      person_id: "101377"
+      covers: null
+      start: null
+      end: null
+    - character: "Perón"
+      performer: "John Cudia"
+      person_id: "pbp-johncudia"
+      covers: null
+      start: null
+      end: null
+    - character: "Mistress"
+      performer: "Margot de+la+Barre"
+      person_id: "72900"
+      covers: null
+      start: null
+      end: null
+    - character: "Mistress"
+      performer: "Gabrielle Ruiz"
+      person_id: "pbp-gabrielleruiz"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -477,6 +519,30 @@ people:
       role: "Music Supervisor"
       name: "Kristen Allen Blodgette"
       person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "music"
+      role: "Conductor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
     - department: "writing"
       role: "bookwriter"
       name: "Tim Rice"
@@ -509,6 +575,10 @@ people:
       role: "Director of World Premiere of <i>Evita</i> in 1978"
       name: "Harold Prince"
       person_id: "43400"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Christopher Bailey"
+      person_id: "18008"
     - department: "design"
       role: "scenic and costume designer"
       name: "Christopher Oram"
@@ -591,6 +661,70 @@ people:
       person_id: "64173"
     - department: "design"
       role: "Assistant Projection Designer"
+      name: "Daniel Vatsky"
+      person_id: "21086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jason Goldsberry"
+      person_id: "pbp-jasongoldsberry"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Anthony Smolenski"
+      person_id: "6266"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christina Cocchiara"
+      person_id: "pbp-christinacocchiara"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Assistant Projection Design"
       name: "Daniel Vatsky"
       person_id: "21086"
   producers:
@@ -684,6 +818,18 @@ people:
     - role: "Producer"
       name: "Warren and Jålé Trepp"
       person_id: "pbp-warrenandjaletrepp"
+    - role: "Producer"
+      name: "Scott Sanders Productions"
+      person_id: "ibdbp-scottsandersproductions"
+    - role: "Producer"
+      name: "Allan S. Gordon/Adam S. Gordon"
+      person_id: "ibdbp-allansgordonadamsgordon"
+    - role: "Producer"
+      name: "Gutterman Fuld Chernoff/Pittsburgh CLO"
+      person_id: "ibdbp-guttermanfuldchernoffpittsburghclo"
+    - role: "Producer"
+      name: "Warren & Jâlé Trepp"
+      person_id: "ibdbp-warrenjaletrepp"
   crew:
     - role: "general manager"
       name: "Joe Christopher"
@@ -736,6 +882,24 @@ people:
     - role: "Assistant Company Manager"
       name: "Lee Poulin"
       person_id: "65707"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Website & Online Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "William Waldrop"
@@ -812,6 +976,14 @@ people:
     - instrument: "Keyboards"
       performer: "Brian Taylor"
       person_id: "pbp-briantaylor"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Andrew Einhorn"
+      person_id: "ibdbp-andreweinhorn"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "William Waldrop"
+      person_id: "pbp-williamwaldrop"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1426,10 +1598,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1524,15 +1696,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Che | Max von Essen | Understudy/Swing |
 | Eva | Jessica Lea Patty | Understudy/Swing |
 | Eva | Laurel Harris | Understudy/Swing |
+| Eva Perón | Christina DeCicco | Understudy/Swing |
 | Magaldi | Constantine Germanacos | Understudy/Swing |
 | Mistress | Sydney Morton | Understudy/Swing |
 | Mistress | Emily Mechler | Understudy/Swing |
+| Mistress | Margot de+la+Barre | Understudy/Swing |
+| Mistress | Gabrielle Ruiz | Understudy/Swing |
+| Perón | Stephen R Buntrock | Understudy/Swing |
 | Perón | Brad Little | Understudy/Swing |
 | Perón | Bradley Dean | Understudy/Swing |
+| Perón | John Cudia | Understudy/Swing |
 | Swing | Wendi Bergamini | Understudy/Swing |
 | Swing | Jennie Ford | Understudy/Swing |
 | Swing | Michaeljon Slinger | Understudy/Swing |
 | Swing; Magaldi | Matt Wall | Understudy/Swing |
+| Understudy/Swing | Callie Carter | Understudy/Swing |
+| Understudy/Swing | Jason Lee Garrett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1560,8 +1739,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | William Waldrop |
 | Co-Orchestrator | David Cullen |
-| Conductor | Kristen Allen Blodgette |
+| Composer | Andrew Lloyd+Webber |
+| Conductor | Kristen Allen Blodgette, Kristen Blodgette |
+| Lyricist | Tim Rice |
 | Music Supervisor | Kristen Allen Blodgette |
+| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
+| Musical Supervisor | Kristen Blodgette |
 | Orchestrations | Andrew Lloyd+Webber |
 | composer | Andrew Lloyd+Webber |
 | dance arranger | David Chase |
@@ -1572,7 +1755,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Chris Bailey |
+| Associate Choreographer | Chris Bailey, Christopher Bailey |
 | Associate Director | Seth Sklar Heyn |
 | Choreographer | Rob Ashford |
 | Director | Michael Grandage |
@@ -1584,20 +1767,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christina Cocchiara, Robert J Martin |
 | Assistant Costume Designer | Christina Cocchiara, Robert J Martin |
+| Assistant Lighting Design | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
+| Assistant Projection Design | Daniel Vatsky |
 | Assistant Projection Designer | Daniel Vatsky |
+| Associate Costume Design | Barry Doss |
 | Associate Costume Designer | Barry Doss |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Projection Design | Driscoll Otto |
 | Associate Projection Designer | Driscoll Otto |
+| Associate Scenic Design | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
+| Associate Sound Design | Anthony Smolenski |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Christopher Oram |
+| Costume Designer | Christopher Oram |
+| Hair and Wig Design by | Richard Mawbey |
 | Lighting Design | Neil Austin |
+| Lighting Designer | Neil Austin |
+| Make-up Designer | Jason Goldsberry |
 | Makeup Design | Jason Goldsberry |
 | Projection Design | Zachary Borovay |
+| Projection Designer | Zachary Borovay |
 | Scenic Design | Christopher Oram |
+| Scenic Designer | Christopher Oram |
 | Sound Design | Mick Potter |
+| Sound Designer | Mick Potter |
 | Wig and Hair Design | Richard Mawbey |
 | lighting designer | Neil Austin |
 | projection designer | Zachary Spicer |
@@ -1609,7 +1807,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Blanshay, Adam S. Gordon, Adam Zotovich, Allan S. Gordon, Antonio Marion, Barbara Manocherian, Brian Smith, Carl Moellenberg, Carol R Fineman, Carole L. Haber, Cathy Chernoff, Hal Luftig, James Fuld Jr., James L Nederlander, Jay and Cindy Gutterman, Michael A. Alden, Pittsburgh CLO, Ricardo Hornos, Robert Ahrens, Roy Furman, Scott Sanders, Stephanie P McClelland, Terry Allen Kramer, The Broadway Consortium, Thousand Stars Productions, Warren and Jålé Trepp, Wendy Federman, Yasuhiro Kawana |
+| Producer | Adam Blanshay, Adam S. Gordon, Adam Zotovich, Allan S. Gordon, Allan S. Gordon/Adam S. Gordon, Antonio Marion, Barbara Manocherian, Brian Smith, Carl Moellenberg, Carol R Fineman, Carole L. Haber, Cathy Chernoff, Gutterman Fuld Chernoff/Pittsburgh CLO, Hal Luftig, James Fuld Jr., James L Nederlander, Jay and Cindy Gutterman, Michael A. Alden, Pittsburgh CLO, Ricardo Hornos, Robert Ahrens, Roy Furman, Scott Sanders, Scott Sanders Productions, Stephanie P McClelland, Terry Allen Kramer, The Broadway Consortium, Thousand Stars Productions, Warren & Jâlé Trepp, Warren and Jålé Trepp, Wendy Federman, Yasuhiro Kawana |
 | producer | Adam Zotovich |
 | producer (thousand stars production) | Tony Marion |
 
@@ -1617,18 +1815,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Lee Poulin |
 | Assistant Stage Manager | Jim Athens |
 | Associate Company Manager | Kate Egan |
 | Casting | Telsey + Company |
 | Company Manager | Kate Egan, Nathan Gehan |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
 | Marketing Services | Anne Rippey, Type A Marketing |
-| Press Representative | Leslie Papa, Michael Hartman, Whitney Holden Gore |
+| Press Representative | Leslie Papa, Michael Hartman, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
-| Website & Online Marketing | SpotCo |
+| Website & Online Marketing | SPOTCo, Inc., SpotCo |
 | general manager | Joe Christopher |
 
 ## Orchestra
@@ -1640,6 +1840,7 @@ No guest appearances recorded.
 | Drums | Bill Lanham |
 | French Horn | Shelagh Abate |
 | Guitar | Michael Aarons |
+| Keyboard | Andrew Einhorn, William Waldrop |
 | Keyboards | Andy Einhorn, Brian Taylor, William Waldrop |
 | Keyboards/Accordion | Eddie Monteiro |
 | Percussion | Dave Roth |
@@ -1741,6 +1942,7 @@ Eva appears at a church to take the sacrament in front of her adoring supporters
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/evita-marquis-theatre-vault-0000013852): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/evita-491036): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

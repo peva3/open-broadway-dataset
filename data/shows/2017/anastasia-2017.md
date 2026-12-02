@@ -451,6 +451,108 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Aquilino"
+      person_id: "pbp-alexaquilino"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Brower"
+      person_id: "pbp-stephenbrower"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Carrasco"
+      person_id: "101219"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Munn"
+      person_id: "pbp-brianmunn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kenneth Michael Murray"
+      person_id: "ibdbp-kennethmichaelmurray"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alexandra Pernice"
+      person_id: "pbp-alexandrapernice"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lyrica Woodruff"
+      person_id: "pbp-lyricawoodruff"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Lily"
+      performer: "Gail Bennett"
+      person_id: "pbp-gailbennett"
+      covers: null
+      start: null
+      end: null
+    - character: "Dmitry"
+      performer: "Justin Scott Brown"
+      person_id: "pbp-justinscottbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Dmitry, Dmitry"
+      performer: "Kyle Brown"
+      person_id: "64253"
+      covers: null
+      start: null
+      end: null
+    - character: "Dmitry"
+      performer: "Colby Dezelick"
+      person_id: "19265"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexei Romanov, Little Anastasia"
+      performer: "Anika Lore Hatch"
+      person_id: "pbp-anikalorehatch"
+      covers: null
+      start: null
+      end: null
+    - character: "Dmitry"
+      performer: "Bruce Landry"
+      person_id: "pbp-brucelandry"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Anastasia, Alexei Romanov"
+      performer: "Julia Morgan"
+      person_id: "pbp-juliamorgan"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexei Romanov, Little Anastasia"
+      performer: "Delilah Rose Pellow"
+      person_id: "pbp-delilahrosepellow"
+      covers: null
+      start: null
+      end: null
+    - character: "Gleb"
+      performer: "Tally Sessions"
+      person_id: "102967"
+      covers: null
+      start: null
+      end: null
+    - character: "Dowager Empress, Dowager Empress"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -502,8 +604,40 @@ people:
       role: "Associate Music Director"
       name: "Steven Malone"
       person_id: "101684"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Murray"
+      person_id: "104674"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Thomas Murray"
+      person_id: "104674"
+    - department: "music"
+      role: "Conductor"
+      name: "Thomas Murray"
+      person_id: "104674"
     - department: "writing"
       role: "book writer"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -650,6 +784,82 @@ people:
       role: "Assistant Hair/Wig Designer"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Aaron Rhyne"
+      person_id: "497"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Colin McGurk"
+      person_id: "19331"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ricky Lurie"
+      person_id: "pbp-rickylurie"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Bart Cortright"
+      person_id: "8613"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jenna Carino"
+      person_id: "pbp-jennacarino"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Carmody"
+      person_id: "pbp-stephencarmody"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kina Park"
+      person_id: "pbp-kinapark"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brynn Almli"
+      person_id: "pbp-brynnalmli"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Margaret Peebles"
+      person_id: "pbp-margaretpeebles"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Nick Graci"
+      person_id: "pbp-nickgraci"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
   producers:
     - role: "producer"
       name: "Bill Taylor"
@@ -738,6 +948,21 @@ people:
     - role: "Executive Producer"
       name: "Eric Cornell"
       person_id: "31134"
+    - role: "Producer"
+      name: "50 Church Street Productions"
+      person_id: "ibdbp-50churchstreetproductions"
+    - role: "Producer"
+      name: "Elizabeth Dewberry & Ali Ahmet Kocabiyik"
+      person_id: "ibdbp-elizabethdewberryaliahmetkocabiyik"
+    - role: "Producer"
+      name: "Warner/Chappell Music"
+      person_id: "ibdbp-warnerchappellmusic"
+    - role: "Producer"
+      name: "Mark Lee & Ed Filipowski"
+      person_id: "ibdbp-markleeedfilipowski"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman/BlumeGreenspan"
+      person_id: "ibdbp-jayalixunajackmanblumegreenspan"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -823,6 +1048,18 @@ people:
     - role: "General Press Representative"
       name: "Maral Chouljian"
       person_id: "pbp-maralchouljian"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Steven Malone"
@@ -983,7 +1220,7 @@ people:
       character: "Swing"
     - role: "Replacement Performer"
       name: "Kenneth Michael Murray"
-      person_id: "pbp-kennethmichaelmurray"
+      person_id: "ibdbp-kennethmichaelmurray"
       character: "Swing"
     - role: "Replacement Performer"
       name: "Brian Munn"
@@ -2020,10 +2257,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2114,19 +2351,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alexei Romanov, Little Anastasia | Anika Lore Hatch | Understudy/Swing |
+| Alexei Romanov, Little Anastasia | Delilah Rose Pellow | Understudy/Swing |
 | Anya | Molly Rushing | Understudy/Swing |
 | Countess Lily | Lauren Blackman | Understudy/Swing |
+| Countess Lily | Gail Bennett | Understudy/Swing |
 | Dmitry | Zach Adkins | Understudy/Swing |
+| Dmitry | Colby Dezelick | Understudy/Swing |
 | Dmitry | Johnny Stellard | Understudy/Swing |
+| Dmitry | Bruce Landry | Understudy/Swing |
+| Dmitry | Justin Scott Brown | Understudy/Swing |
+| Dmitry, Dmitry | Kyle Brown | Understudy/Swing |
 | Dowager Empress | Beverly Ward | Understudy/Swing |
+| Dowager Empress, Dowager Empress | Jennifer Smith | Understudy/Swing |
 | Dowager Empress; Countess Lily | Janet Dickinson | Understudy/Swing |
+| Gleb | Tally Sessions | Understudy/Swing |
 | Gleb | Wes Hart | Understudy/Swing |
 | Gleb | Constantine Germanacos | Understudy/Swing |
+| Little Anastasia, Alexei Romanov | Julia Morgan | Understudy/Swing |
 | Little Anastasia; Alexei Romanov | Mckayla Twiggs | Understudy/Swing |
 | Swing | Dustin Layton | Understudy/Swing |
 | Swing | Kristen Smith Davis | Understudy/Swing |
 | Swing; Anya | Kathryn Boswell | Understudy/Swing |
 | Swing; Vlad | Ian Knauer | Understudy/Swing |
+| Understudy/Swing | Stephen Carrasco | Understudy/Swing |
+| Understudy/Swing | Kenneth Michael Murray | Understudy/Swing |
+| Understudy/Swing | Alexandra Pernice | Understudy/Swing |
+| Understudy/Swing | Alex Aquilino | Understudy/Swing |
+| Understudy/Swing | Brian Munn | Understudy/Swing |
+| Understudy/Swing | Lyrica Woodruff | Understudy/Swing |
+| Understudy/Swing | Stephen Brower | Understudy/Swing |
 | Vlad | Ken Krugman | Understudy/Swing |
 
 ## Cast Replacements
@@ -2170,11 +2424,16 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Steven Malone |
 | Associate Music Director | Steven Malone |
-| Conductor | Tom Murray |
+| Composer | Stephen Flaherty |
+| Conductor | Thomas Murray, Tom Murray |
+| Lyricist | Lynn Ahrens |
 | Music Director | Tom Murray |
-| Musical Supervisor | Tom Murray |
+| Music orchestrated by | Doug Besterman |
+| Musical Director | Thomas Murray |
+| Musical Supervisor | Thomas Murray, Tom Murray |
 | Orchestrations | Doug Besterman |
 | Vocal Arrangements | Stephen Flaherty |
+| Vocal arrangements by | Stephen Flaherty |
 | composer | Stephen Flaherty |
 | lyricist | Lynn Ahrens |
 | music supervisor and director/conductor | Thomas Murray |
@@ -2200,23 +2459,40 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brynn Almli |
 | Assistant Costume Designer | Brynn Almli |
+| Assistant Hair and Wig Design | Rachael Geier |
 | Assistant Hair/Wig Designer | Rachael Geier |
+| Assistant Lighting Design | Margaret Peebles |
 | Assistant Lighting Designer | Margaret Peebles |
+| Assistant Projection Design | Nick Graci |
 | Assistant Projection Designer | Nick Graci |
+| Assistant Scenic Design | Jenna Carino, Kina Park, Stephen Carmody |
 | Assistant Scenic Designer | Jenna Carino, Kina Park, Stephen Carmody |
+| Associate Costume Design | Ricky Lurie |
 | Associate Costume Designer | Ricky Lurie |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Projection Design | Bart Cortright |
 | Associate Projection Designer | Bart Cortright |
+| Associate Scenic Design | Colin McGurk |
 | Associate Scenic Designer | Colin McGurk |
+| Associate Sound Design | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Design | Linda Cho |
+| Costume Designer | Linda Cho |
+| Hair and Wig Design by | Charles G LaPointe |
 | Hair/Wig Design | Charles G LaPointe |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Make-up Designer | Joe Dulude II |
 | Makeup Design | Joe Dulude II |
 | Projection Design | Aaron Rhyne |
+| Projection Designer | Aaron Rhyne |
 | Scenic Design | Alexander Dodge |
+| Scenic Designer | Alexander Dodge |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | costume designer | Linda Cho |
 | hair and wig designer | Charles LaPointe |
 | lighting designer | Donald Holder |
@@ -2230,7 +2506,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Eric Cornell |
-| Producer | 42nd.Club/Phil Kenny, Bill Taylor, Broadway Asia/Umeda Arts Theater, Carl Daikeler, Carolyn and Marc Seriff/Bruno Wang, David Mirvish, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, Fifty Church Street Productions, Harriet Newman Leve, Hunter Arnold, Jay Alix &amp; Una Jackman/BlumeGreenspan, Judith Ann Abrams Productions, LD Entertainment/Sally Cade Holmes, Mark Lee &amp; Ed Filipowski, Michael Stotts, Peter May, Sandi Moran, Sara Beth Zivitz, Seoul Broadcasting System, Silva Theatrical Group/Adam Zell, Stage Entertainment, The Shubert Organization, Tom Kirdahy, Van Dean/Stephanie Rosenberg, Warner / Chappell Music, Inc. |
+| Producer | 42nd.Club/Phil Kenny, 50 Church Street Productions, Bill Taylor, Broadway Asia/Umeda Arts Theater, Carl Daikeler, Carolyn and Marc Seriff/Bruno Wang, David Mirvish, Elizabeth Dewberry & Ali Ahmet Kocabiyik, Elizabeth Dewberry &amp; Ali Ahmet Kocabiyik, Fifty Church Street Productions, Harriet Newman Leve, Hunter Arnold, Jay Alix & Una Jackman/BlumeGreenspan, Jay Alix &amp; Una Jackman/BlumeGreenspan, Judith Ann Abrams Productions, LD Entertainment/Sally Cade Holmes, Mark Lee & Ed Filipowski, Mark Lee &amp; Ed Filipowski, Michael Stotts, Peter May, Sandi Moran, Sara Beth Zivitz, Seoul Broadcasting System, Silva Theatrical Group/Adam Zell, Stage Entertainment, The Shubert Organization, Tom Kirdahy, Van Dean/Stephanie Rosenberg, Warner / Chappell Music, Inc., Warner/Chappell Music |
 | co-producer | Bruno Wang |
 | executive producer | Eric Cornell |
 | producer | Bill Taylor |
@@ -2243,10 +2519,13 @@ No guest appearances recorded.
 | Assistant Company Manager | Joel Glassman, Kimberly Jack |
 | Assistant Stage Manager | Lee Micklin, Sarah Helgesen |
 | Associate Company Manager | Joel Glassman |
-| Casting | Craig Burns, Telsey + Company |
+| Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Joel Glassman, Kimberly Kelley |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Jessica Johnson, Juliana Hannett, Lauren Murphy, Maral Chouljian, Matt Polk, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Press Representative | Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Trey Johnson |
 | assistant stage manager | Lee Micklin |
@@ -2384,6 +2663,7 @@ At the train station, Count Ipolitov recognizes Anya as Anastasia and kisses her
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anastasia (musical)](https://en.wikipedia.org/wiki/Anastasia_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anastasia-508711): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

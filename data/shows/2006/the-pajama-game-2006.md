@@ -327,8 +327,52 @@ people:
       role: "Vocal & Dance Arranger"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Vocal and Dance Arranger"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dick Lieb"
+      person_id: "23497"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Berman"
+      person_id: "93584"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Richard Bissell"
+      person_id: "92528"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard Bissell"
       person_id: "92528"
     - department: "direction"
@@ -407,6 +451,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -487,6 +535,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Michael Creason"
       person_id: "78555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Martin Lopez"
+      person_id: "pbp-martinlopez"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mike Creason"
+      person_id: "79579"
   producers:
     - role: "producer"
       name: "James Fuld Jr."
@@ -558,6 +646,18 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Production Stage Manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Gruse"
+      person_id: "101282"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "cello"
       performer: "Beth Sturdevant"
@@ -642,6 +742,14 @@ people:
     - instrument: "Violin"
       performer: "Marilyn Reynolds"
       person_id: "73871"
+      chair: null
+    - instrument: "Drums"
+      performer: "Paul Pizutti"
+      person_id: "87913"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jim Hershman"
+      person_id: "55488"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1216,10 +1324,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1317,11 +1425,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Chris Fenwick |
-| Conductor | Robert Berman |
+| Composer | Jerry Ross, Richard Adler |
+| Conductor | Rob Berman, Robert Berman |
+| Lyricist | Jerry Ross, Richard Adler |
 | Music Director | Robert Berman |
+| Music orchestrated by | Danny Troob, Dick Lieb |
+| Musical Director | Rob Berman |
 | Musical Supervisor | David Chase |
 | Orchestrations | Danny Troob, Dick Lieb |
 | Vocal & Dance Arranger | David Chase |
+| Vocal and Dance Arranger | David Chase |
 | lyricist | Jerry Ross |
 | musical director | Rob Berman |
 | musical supervisor | David Chase |
@@ -1338,6 +1451,7 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -1355,16 +1469,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Martin Lopez |
 | Assistant Costume Designer | Martin Lopez |
+| Assistant Lighting Design | Jennifer Schriever |
 | Assistant Lighting Designer | Jen Schriever |
+| Assistant Sound Design | Mike Creason |
 | Assistant Sound Designer | Michael Creason |
+| Associate Lighting Design | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
+| Associate Scenic Design | Shoko Kambara |
 | Associate Set Designer | Shoko Kambara |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Scenic Designer | Derek McLane |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant costume designer | Martin T Lopez |
 | assistant lighting designer | Jennifer Schriever |
 | assistant sound designer | Mike Creason |
@@ -1388,12 +1512,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
-| Assistant Stage Manager | Leslie C Lyter, Stephen R Gruse |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
+| Assistant Stage Manager | Leslie C Lyter, Stephen Gruse, Stephen R Gruse |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk, Shanna Marcus |
-| Production Stage Manager | David O'Brien |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk, Shanna Marcus |
+| Production Stage Manager | David John O'Brien, David O'Brien |
 | Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Leslie C Lyter |
@@ -1408,8 +1532,9 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Neal Caine |
 | Cello | Beth Sturdevant |
+| Drums | Paul Pizutti |
 | Drums/Percussion | Paul Pizzuti |
-| Guitar | James Hershman |
+| Guitar | James Hershman, Jim Hershman |
 | Piano | Chris Fenwick |
 | Reeds | John Winder, Steven Kenyon |
 | Trombone | Joe Barati, John Allred |
@@ -1525,6 +1650,7 @@ Back at the factory, the girls reassure Hines, who is personally offended by the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pajama Game](https://en.wikipedia.org/wiki/The_Pajama_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pajama-game-american-airlines-theatre-vault-0000010377): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pajama-game-403179): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

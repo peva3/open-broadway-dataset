@@ -543,6 +543,10 @@ people:
       role: "Director"
       name: "Michael Cacoyannis"
       person_id: "78515"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Peter Goldfarb"
+      person_id: "89177"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -573,6 +577,22 @@ people:
       person_id: "60857"
     - department: "design"
       role: "Hair Design"
+      name: "Phil Leto"
+      person_id: "89595"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
       name: "Phil Leto"
       person_id: "89595"
   producers:
@@ -634,6 +654,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Associate"
+      name: "Louise Weiner"
+      person_id: "69655"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -819,6 +842,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Peter Goldfarb |
 | Director | Michael Cacoyannis |
 | assistant to the director | Peter Goldfarb |
 | director | Michael Cacoyannis |
@@ -828,9 +852,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Hair Design | Phil Leto |
+| Hair Designer | Phil Leto |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Phil Leto |
 | lighting designer | Jules Fisher |
@@ -852,6 +880,7 @@ No music credits recorded.
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor, Max Gendel |
+| Press Associate | Louise Weiner |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Jake Hamilton |
 | advertising | Ingram Ash |
@@ -911,3 +940,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Devils (play)](https://en.wikipedia.org/wiki/The_Devils_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-devils-3265): opening-night credits, orchestra and understudies.

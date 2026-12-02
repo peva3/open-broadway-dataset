@@ -261,6 +261,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "Terry Burrell"
+      person_id: "103520"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Andrea Frierson"
+      person_id: "4577"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Jackie Lowe"
+      person_id: "50818"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -308,6 +326,38 @@ people:
       role: "Choral Arrangements"
       name: "Chapman Roberts"
       person_id: "15817"
+    - department: "music"
+      role: "Composer"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "music"
+      role: "Lyricist"
+      name: "Andy Razaf"
+      person_id: "4896"
+    - department: "music"
+      role: "Lyricist"
+      name: "FE Miller"
+      person_id: "33323"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jim Europe"
+      person_id: "ibdbp-jimeurope"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Neal Tate"
+      person_id: "84021"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Conductor"
+      name: "Vicki Carter"
+      person_id: "107093"
     - department: "direction"
       role: "choreographer"
       name: "Billy Wilson"
@@ -326,6 +376,14 @@ people:
       person_id: "11637"
     - department: "direction"
       role: "Choreography and Tap Choreography"
+      name: "Henry LeTang"
+      person_id: "46233"
+    - department: "direction"
+      role: "Choreography and Musical Staging by"
+      name: "Billy Wilson"
+      person_id: "11637"
+    - department: "direction"
+      role: "Choreography and Tap Choreography by"
       name: "Henry LeTang"
       person_id: "46233"
     - department: "design"
@@ -360,6 +418,26 @@ people:
       role: "Sound Design"
       name: "Lou Gonzales"
       person_id: "68889"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lou Gonzalez"
+      person_id: "68890"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Michael Craig Robinson"
+      person_id: "78552"
   producers:
     - role: "producer"
       name: "Ashton Springer"
@@ -404,6 +482,30 @@ people:
     - role: "Press Representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "General Manager"
+      name: "Theatre Management Associates, Inc."
+      person_id: "pbp-theatremanagementassociatesinc"
+    - role: "Company Manager"
+      name: "Robert Ossenfort"
+      person_id: "ibdbp-robertossenfort"
+    - role: "Production Stage Manager"
+      name: "Clifton Turner Davis"
+      person_id: "ibdbp-cliftonturnerdavis"
+    - role: "Stage Manager"
+      name: "Kimako"
+      person_id: "ibdbp-kimako"
+    - role: "Assistant Stage Manager"
+      name: "Terry Burrell"
+      person_id: "103520"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Assistant"
+      name: "Frances Trevens"
+      person_id: "ibdbp-francestrevens"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "trombone"
       performer: "Arthur Hamilton"
@@ -468,6 +570,14 @@ people:
     - instrument: "Trumpet, Flugel Horn"
       performer: "EV Perry"
       person_id: "26320"
+      chair: null
+    - instrument: "Guitar-Harmonica, Banjo"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+    - instrument: "Saxophone, Clarinet, Flute"
+      performer: "Zane Paul"
+      person_id: "112517"
       chair: null
   replacements: []
   guest_appearances: []
@@ -672,10 +782,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -743,6 +853,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Performer | Terry Burrell | Understudy/Swing |
+| Performer | Andrea Frierson | Understudy/Swing |
+| Performer | Jackie Lowe | Understudy/Swing |
 | Understudy | Skip Cunningham | Understudy/Swing |
 | Understudy | Carol Lynn Maillard | Understudy/Swing |
 | Understudy | David Jackson | Understudy/Swing |
@@ -766,8 +879,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Frank Anderson |
 | Choral Arrangements | Chapman Roberts |
-| Lyricist | Johnny Brandon |
+| Choral arrangements by | Chapman Roberts |
+| Composer | Eubie Blake |
+| Conductor | Vicki Carter |
+| Lyricist | Andy Razaf, FE Miller, Jim Europe, Johnny Brandon, Noble Sissle |
 | Music Orchestrations | Neal Tate |
+| Music orchestrated by | Neal Tate |
 | Musical Director | Vicki Carter |
 | Musical Supervisor | Danny Holgate |
 | composer | Eubie Blake |
@@ -781,7 +898,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Billy Wilson |
+| Choreography and Musical Staging by | Billy Wilson |
 | Choreography and Tap Choreography | Henry LeTang |
+| Choreography and Tap Choreography by | Henry LeTang |
 | Director | Julianne Boyd |
 | choreographer | Billy Wilson |
 | director | Julianne Boyd |
@@ -791,9 +910,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bernard Johnson |
+| Costume Designer | Bernard Johnson |
 | Lighting Design | William Mintzer |
+| Lighting Designer | William Mintzer |
+| Make-up Designer | Michael Craig Robinson |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | Sound Design | Lou Gonzales |
+| Sound Designer | Lou Gonzalez |
 | costume designer | Bernard Johnson |
 | lighting designer | William Mintzer |
 | scenic designer | Karl Eigsti |
@@ -813,9 +937,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Stage Manager | Terry Burrell |
+| Company Manager | Robert Ossenfort |
+| General Manager | Theatre Management Associates, Inc. |
+| General Press Representative | Max Eisen |
+| Press Assistant | Frances Trevens |
 | Press Representative | Francine L Trevens, Max Eisen |
-| Production Stage Manager | Donald Christy |
-| Stage Manager | Harrison Avery |
+| Production Stage Manager | Clifton Turner Davis, Donald Christy |
+| Stage Manager | Harrison Avery, Kimako |
 | company manager | Sheila R Phillips |
 | press representative | Max Eisen |
 | production stage manager | Donald Christy |
@@ -827,10 +957,11 @@ No guest appearances recorded.
 | --- | --- |
 | Bass, Tuba | Gregory Maker |
 | Drums | Percy Brice |
+| Guitar-Harmonica, Banjo | Rudy Stevenson |
 | Guitar-Harmonica, Banjo, Flute | Rudy Stevenson |
 | Lead Trumpet | Ernest Royal |
 | Piano | Frank Anderson, Vicki Carter |
-| Saxophone, Clarinet, Flute | Zane Paul Zacharoff |
+| Saxophone, Clarinet, Flute | Zane Paul, Zane Paul Zacharoff |
 | Trombone | Arthur Hamilton |
 | Trumpet, Flugel Horn | EV Perry |
 | bass, tuba | Gregory Maker |
@@ -902,5 +1033,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eubie!](https://en.wikipedia.org/wiki/Eubie%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/eubie-4068): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

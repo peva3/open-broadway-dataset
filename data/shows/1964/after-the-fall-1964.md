@@ -231,6 +231,10 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "Writer"
       name: "Arthur Miller"
@@ -271,6 +275,18 @@ people:
       role: "Costume Design"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -278,6 +294,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofrobertwhit"
   crew:
     - role: "general press representative"
       name: "Barry Hyams"
@@ -410,10 +429,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -495,6 +514,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
+| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
@@ -510,8 +530,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Jo Mielziner |
 
@@ -519,7 +542,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -586,5 +609,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After the Fall (play)](https://en.wikipedia.org/wiki/After_the_Fall_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/after-the-fall-13317): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

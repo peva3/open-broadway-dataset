@@ -122,6 +122,14 @@ people:
       role: "Costume Design"
       name: "Kathryn B Miller"
       person_id: "62580"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kathryn B Miller"
+      person_id: "62580"
   producers:
     - role: "producer (by arrangement with)"
       name: "EP Clift"
@@ -178,6 +186,12 @@ people:
     - role: "Press Assistant"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "Press Assistant"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,7 +357,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn B Miller |
+| Costume Designer | Kathryn B Miller |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -363,8 +379,8 @@ No music credits recorded.
 | Assistant Stage Manager | Rhoderick Walker |
 | Company Manager | Robert Hector |
 | General Manager | George Banyai |
-| Press Assistant | Lila Glaser King |
-| Press Representative | Lila Glaser King, Martin Shwartz, Richard Maney |
+| Press Assistant | Lila Glaser, Lila Glaser King |
+| Press Representative | Lila Glaser, Lila Glaser King, Martin Shwartz, Richard Maney |
 | Stage Manager | Richard Bender |
 | assistant stage manager | Rhoderick Walker |
 | company manager | Robert Hector |
@@ -424,4 +440,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Reluctant Debutante (play)](https://en.wikipedia.org/wiki/The_Reluctant_Debutante_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-reluctant-debutante-2567): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -150,6 +150,10 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "Writer"
       name: "Anton Chekhov"
@@ -178,6 +182,10 @@ people:
       role: "Managing Director"
       name: "Robert Bennett"
       person_id: "93759"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing"
+      name: "Stephen Adler"
+      person_id: "101186"
     - department: "design"
       role: "sound designer"
       name: "John Kilgore"
@@ -222,6 +230,30 @@ people:
       role: "Hair and Make-Up"
       name: "Michael T Costain"
       person_id: "79222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mimi Maxmen"
+      person_id: "80185"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair and Make-Up by"
+      name: "Michael Costain"
+      person_id: "ibdbp-michaelcostain"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -278,6 +310,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Circle in the Square General Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "Properties"
+      name: "Vera Aman"
+      person_id: "ibdbp-veraaman"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,12 +481,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Director of Marketing | Stephen Adler |
 | Co-Artistic Director | Josephine Abady, Theodore Mann |
 | Director | Braham Murray |
 | Managing Director | Robert Bennett |
@@ -457,11 +500,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mimi Maxmen |
+| Costume Designer | Mimi Maxmen |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Hair and Make-Up | Michael T Costain |
+| Hair and Make-Up by | Michael Costain |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Loren Sherman |
+| Scenic Designer | Loren Sherman |
 | Sound Design | John Kilgore |
+| Sound Designer | John Kilgore |
 | costume designer | Mimi Maxmen |
 | hair designer | Paul Huntley |
 | lighting designer | Tharon Musser |
@@ -480,12 +529,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Amy Schecter, Stuart Howard |
+| Circle in the Square General Manager | Don Roe |
 | Company Manager | Gordon G Forbes |
 | General Manager | Don Roe |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Wm. Hare |
+| Properties | Vera Aman |
 | Stage Manager | Cheryl Zoldowski |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Schecter |
@@ -561,4 +612,5 @@ Serebryakov proposes to solve the family's financial problems by selling the est
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/uncle-vanya-circle-in-the-square-theatre-vault-0000003235): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/uncle-vanya-4285): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

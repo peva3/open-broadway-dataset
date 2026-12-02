@@ -227,6 +227,18 @@ people:
       role: "Lighting Design"
       name: "James Trittipo"
       person_id: "52231"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Trittipo"
+      person_id: "52231"
   producers:
     - role: "producer (by arrangement with)"
       name: "Joel W Schenker"
@@ -237,6 +249,9 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
   crew:
     - role: "press representative"
       name: "Ben Kornzweig"
@@ -256,6 +271,9 @@ people:
     - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,22 +412,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Trittipo |
+| Costume Designer | James Trittipo |
 | Lighting Design | James Trittipo |
+| Lighting Designer | James Trittipo |
 | Scenic Design | James Trittipo |
+| Scenic Designer | James Trittipo |
 | lighting designer | James Trittipo |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Joel Schenker, The Theatre Guild |
+| Producer | Joel Schenker, Joel W Schenker, The Theatre Guild |
 | producer (by arrangement with) | Joel W Schenker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Kornzweig, Karl N Bernstein |
+| Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Loy Nilson |
 | press representative | Ben Kornzweig |
@@ -457,3 +478,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-captains-and-the-kings-2913): opening-night credits, orchestra and understudies.

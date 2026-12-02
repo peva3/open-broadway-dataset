@@ -187,6 +187,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tim Allgood"
+      performer: "David Bulasky"
+      person_id: "ibdbp-davidbulasky"
+      covers: null
+      start: null
+      end: null
+    - character: "Dotty Otley, Belinda Blair"
+      performer: "Catherine Byers"
+      person_id: "15323"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooke Ashton, Poppy Norton-Taylor"
+      performer: "Emily Heebner"
+      person_id: "ibdbp-emilyheebner"
+      covers: null
+      start: null
+      end: null
+    - character: "Dotty Otley, Belinda Blair"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Tim Allgood, Garry Lejeune"
+      performer: "Randle Mell"
+      person_id: "91318"
+      covers: null
+      start: null
+      end: null
+    - character: "Lloyd Dallas, Frederick Fellowes"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -228,6 +264,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Miss Loudon's Hair"
+      name: "Joe Domino"
+      person_id: "pbp-joedomino"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Miss Loudon's Hair by"
       name: "Joe Domino"
       person_id: "pbp-joedomino"
   producers:
@@ -310,6 +362,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -516,10 +574,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -582,10 +640,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Belinda Blair; Dotty Otley | Patricia Kilgarriff | Understudy/Swing |
+| Brooke Ashton, Poppy Norton-Taylor | Emily Heebner | Understudy/Swing |
 | Brooke Ashton; Poppy Norton-Taylor | Elizabeth Austin | Understudy/Swing |
+| Dotty Otley, Belinda Blair | Catherine Byers | Understudy/Swing |
+| Dotty Otley, Belinda Blair | Lucy Martin | Understudy/Swing |
 | Frederick Fellowes; Lloyd Dallas | Rudolph Willrich | Understudy/Swing |
 | Garry Lejeune; Tim Allgood | Patrick Clear | Understudy/Swing |
+| Lloyd Dallas, Frederick Fellowes | Rex Robbins | Understudy/Swing |
 | Selsdon Mowbray | Herb Foster | Understudy/Swing |
+| Tim Allgood | David Bulasky | Understudy/Swing |
+| Tim Allgood, Garry Lejeune | Randle Mell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -616,9 +680,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Annals |
+| Costume Designer | Michael Annals |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Miss Loudon's Hair | Joe Domino |
+| Miss Loudon's Hair by | Joe Domino |
 | Scenic Design | Michael Annals |
+| Scenic Designer | Michael Annals |
 | lighting designer | Martin Aronstein |
 | scenic designer | Michael Annals |
 
@@ -638,10 +706,10 @@ No music credits recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Company Manager | Tom Santopietro |
 | Assistant Stage Manager | Patrick Clear |
-| Casting | Feuer &amp; Ritzer |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | Company Manager | David Conte |
 | General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
 | advertising | Ash  LeDonne |
@@ -721,5 +789,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/noises-off-4244): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

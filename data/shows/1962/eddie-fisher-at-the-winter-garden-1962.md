@@ -113,6 +113,18 @@ people:
       role: "Orchestrator"
       name: "Jerry Fielding"
       person_id: "pbp-jerryfielding"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Van+Heusen"
+      person_id: "55714"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jerry Fielding"
+      person_id: "pbp-jerryfielding"
     - department: "direction"
       role: "director"
       name: "John Fearnley"
@@ -155,6 +167,18 @@ people:
       person_id: "91460"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -315,7 +339,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jimmy Van+Heusen |
 | Conductor | Pembroke Davenport |
+| Lyricist | Sammy Cahn |
+| Music orchestrated by | Jerry Fielding |
 | Orchestrator | Jerry Fielding |
 | conductor | Pembroke Davenport |
 | lyricist | Sammy Cahn |
@@ -334,8 +361,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ray Aghayan |
+| Costume Designer | Ray Aghayan |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ray Aghayan |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -405,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eddie Fisher at the Winter Garden](https://en.wikipedia.org/wiki/Eddie_Fisher_at_the_Winter_Garden) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/eddie-fisher-at-the-winter-garden-2788): opening-night credits, orchestra and understudies.

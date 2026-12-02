@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Charles West"
+      person_id: "pbp-charleswest"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Ted Keegan"
@@ -357,10 +364,30 @@ people:
       role: "Music Orchestrations"
       name: "Tony Cox"
       person_id: "pbp-tonycox"
+    - department: "music"
+      role: "Composer"
+      name: "Ad Van+Dijk"
+      person_id: "647"
+    - department: "music"
+      role: "Lyricist"
+      name: "Koen Van+Dijk"
+      person_id: "64091"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tony Cox"
+      person_id: "pbp-tonycox"
     - department: "writing"
       role: "source material (based on play)"
       name: "Edmond Rostand"
       person_id: "27264"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Koen Van+Dijk"
+      person_id: "64091"
     - department: "direction"
       role: "director"
       name: "Eddy Habbema"
@@ -469,6 +496,30 @@ people:
       role: "Associate Sound Design"
       name: "Steve Canyon Kennedy"
       person_id: "101493"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Gallis"
+      person_id: "87617"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Yan Tax"
+      person_id: "112219"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Reinier Tweebeeke"
+      person_id: "92091"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rogier Van Rossum"
+      person_id: "95473"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Winnie Gallis"
+      person_id: "112003"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Sjoerd Didden"
+      person_id: "100376"
   producers:
     - role: "producer"
       name: "Joop Van+Den+Ende"
@@ -525,6 +576,24 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Peter T. Kulok Enterprises, Inc."
+      person_id: "ibdbp-petertkulokenterprisesinc"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "Stage Manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+    - role: "Assistant Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Press Representative"
+      name: "Frimark & Thibodeau Associates"
+      person_id: "ibdbp-frimarkthibodeauassociates"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "cello"
       performer: "Alvin McCall"
@@ -641,6 +710,18 @@ people:
     - instrument: "Woodwinds"
       performer: "Don McGeen"
       person_id: "24038"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Ethyl Will"
+      person_id: "32267"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Milton Granger"
+      person_id: "80078"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Richard Clark"
+      person_id: "92599"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -938,6 +1019,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Lockyer |
 | Ensemble | Robin Skye |
 | Ensemble | Sam Scalamoni |
+| Ensemble | Charles West |
 | Le Bret | Paul Schoeffler |
 | Montfleury | Mark Agnes |
 | Performer | Ted Keegan |
@@ -977,8 +1059,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Ethyl Will |
+| Composer | Ad Van+Dijk |
 | Conductor | Constantine Kitsopoulos |
+| Lyricist | Koen Van+Dijk |
 | Music Orchestrations | Don Sebesky, Tony Cox |
+| Music orchestrated by | Don Sebesky, Tony Cox |
 | Musical Director | Constantine Kitsopoulos |
 | bookwriter/lyricist | Koen Van+Dijk |
 | composer | Ad Van+Dijk |
@@ -1007,11 +1092,17 @@ No guest appearances recorded.
 | Associate Scenic Design | Duke Durfee |
 | Associate Sound Design | Steve Canyon Kennedy |
 | Costume Design | Yan Tax |
+| Costume Designer | Yan Tax |
 | Hair and Wig Design | Winnie Gallis |
+| Hair and Wig Design by | Winnie Gallis |
 | Lighting Design | Reinier Tweebeeke |
+| Lighting Designer | Reinier Tweebeeke |
 | Make-Up Design | Sjoerd Didden |
+| Make-up Designer | Sjoerd Didden |
 | Scenic Design | Paul Gallis |
+| Scenic Designer | Paul Gallis |
 | Sound Design | Rogier Van Rossum |
+| Sound Designer | Rogier Van Rossum |
 | associate costume designer | Marcia K McDonald |
 | associate lighting designer | Brian Nason |
 | associate scenic designer | Durfee |
@@ -1038,13 +1129,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Assistant Stage Manager | Jon Krause |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Assistant Stage Manager | Ira Mont, Jon Krause |
 | Casting | Hughes / Moss Casting |
-| General Manager | Peter T Kulok |
-| Press Representative | Frimark &amp; Thibodeau Associates |
-| Production Stage Manager | Robert L Borod |
-| Stage Manager | David O'Brien |
+| General Manager | Peter T Kulok, Peter T. Kulok Enterprises, Inc. |
+| Press Representative | Frimark & Thibodeau Associates, Frimark &amp; Thibodeau Associates |
+| Production Stage Manager | Bob Borod, Robert L Borod |
+| Stage Manager | David John O'Brien, David O'Brien |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1061,8 +1152,9 @@ No guest appearances recorded.
 | French Horn | Katherine Canfield, Peter Gordon |
 | Guitar | Scott Kuney |
 | Keyboard | Ethyl Will, Milton Granger |
+| Keyboards | Ethyl Will, Milton Granger |
 | Percussion | Dean Witten, Louis Oddo |
-| Trombone | Dick Clark, Nathan Durham |
+| Trombone | Dick Clark, Nathan Durham, Richard Clark |
 | Trumpet | Neil Balm |
 | Viola | Rachel Evans |
 | Violin | Robert Shaw |
@@ -1166,5 +1258,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano: The Musical](https://en.wikipedia.org/wiki/Cyrano%3A_The_Musical) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-the-musical-4585): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

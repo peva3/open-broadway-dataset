@@ -223,6 +223,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Donna"
+      performer: "Katherine Hiler"
+      person_id: "62284"
+      covers: null
+      start: null
+      end: null
+    - character: "Artie, Phil"
+      performer: "Kevin Spacey"
+      person_id: "63721"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -282,6 +294,30 @@ people:
       role: "Sound Design"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Hair Consultant"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -307,6 +343,9 @@ people:
     - role: "Original Producer"
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
+    - role: "Producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -353,6 +392,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Gindi"
+      person_id: "95384"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,10 +535,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -553,9 +604,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Artie, Phil | Kevin Spacey | Understudy/Swing |
 | Artie; Phil | Harris Laskawy | Understudy/Swing |
 | Bonnie | Natalia Nogulich | Understudy/Swing |
 | Donna | Alison Bartlett | Understudy/Swing |
+| Donna | Katherine Hiler | Understudy/Swing |
 | Eddie; Mickey | John Christopher Jones | Understudy/Swing |
 
 ## Cast Replacements
@@ -583,9 +636,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair Consultant | J Roy Helland |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
+| Make-Up Consultant | J Roy Helland |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Ann Roth |
 | lighting designer | Jennifer Tipton |
 | make-up consultant | J Roy Helland |
@@ -598,7 +657,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | William P Suter |
 | Original Producer | The Goodman Theatre |
-| Producer | Frederick Zollo, Icarus Productions |
+| Producer | Frederick M Zollo, Frederick Zollo, Icarus Productions |
 | associate producer | William P Suter |
 | producer | Frederick M Zollo |
 | producer (in association with) | ERB Productions |
@@ -608,11 +667,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Fran Kumin, Meg Simon |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans &amp; Associates |
+| Company Manager | Roger Alan Gindi, Roger Gindi |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -678,5 +737,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hurlyburly](https://en.wikipedia.org/wiki/Hurlyburly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hurlyburly-ethel-barrymore-theatre-vault-0000004315): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hurlyburly-4342): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

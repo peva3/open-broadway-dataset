@@ -333,6 +333,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Williams Charles Macready"
+      performer: "Jeffrey Allan Chandler"
+      person_id: "54268"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -346,6 +352,14 @@ people:
       person_id: "12039"
     - department: "music"
       role: "Incidental Music"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Music orchestrated by"
       name: "Bob James"
       person_id: "12039"
     - department: "writing"
@@ -428,6 +442,26 @@ people:
       role: "Projection Design"
       name: "Gregory Meeh"
       person_id: "41991"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jeff Ladman"
+      person_id: "54192"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Greg Meeh"
+      person_id: "41894"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -723,10 +757,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -809,6 +843,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Peter Arnold; Thomas Fisher | David Andrew Macdonald | Understudy/Swing |
 | Scott | James Murtaugh | Understudy/Swing |
 | Williams Charles Macready | Jeffrey Alan Chandler | Understudy/Swing |
+| Williams Charles Macready | Jeffrey Allan Chandler | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -823,7 +858,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bob James |
+| Incidental music by | Bob James |
 | Music Orchestrations | Bob James |
+| Music orchestrated by | Bob James |
 | orchestrator | Bob James |
 
 ## Direction and Choreography
@@ -845,10 +882,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Projection Design | Gregory Meeh |
+| Projection Designer | Greg Meeh |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Jeff Ladman |
+| Sound Designer | Jeff Ladman |
 | costume designer | Jane Greenwood |
 | lighting designer | Jules Fisher |
 | scenic designer | David Jenkins |
@@ -959,6 +1001,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/two-shakespearean-actors-4656): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

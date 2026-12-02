@@ -247,6 +247,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dalesandro"
+      performer: "Joe Alfasa"
+      person_id: "56215"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois"
+      performer: "Kathryn Baumann"
+      person_id: "62584"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Dr. Wolf Axelrod"
       performer: "John Anania"
@@ -331,6 +345,18 @@ people:
       person_id: "52592"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -449,12 +475,14 @@ No pre-Broadway engagement recorded.
 | Carrie Bishop | Kim Hunter |
 | Clarence | Robert Delbert |
 | Contestant | Jack Valente |
+| Dalesandro | Joe Alfasa |
 | Dalesandro | Joseph Alfasa |
 | Dr. Wolf Axelrod | George Voskovec |
 | Frank Bishop | Dolph Sweet |
 | Howie Clevenger | Jon Korkes |
 | Inez Jackson | Avis McCarther |
 | Lois | K T Baumann |
+| Lois | Kathryn Baumann |
 | Margaret O. | Catherine Bacon |
 | Mr. Pitkin | John Anania |
 | Mrs. Mintz | Lois Holmes |
@@ -514,8 +542,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Jane Greenwood |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
@@ -576,3 +607,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-penny-wars-3296): opening-night credits, orchestra and understudies.

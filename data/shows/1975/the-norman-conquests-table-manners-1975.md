@@ -230,6 +230,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer (in association with)"
       name: "Martin Richards"
@@ -292,6 +304,9 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,8 +445,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Noel Taylor |
 | scenic designer | Robert Randolph |
 
@@ -447,7 +465,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Donegan Smith |
 | Associate to the General Managers | Nancy Simmons |
 | General Manager | Ira Bernstein, Joseph Harris |
@@ -505,3 +523,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-norman-conquests-table-manners-13041): opening-night credits, orchestra and understudies.

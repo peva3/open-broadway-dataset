@@ -139,6 +139,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lucifer, God"
+      performer: "Timothy Jerome"
+      person_id: "105071"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +154,10 @@ people:
       person_id: "100953"
     - department: "music"
       role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "writing"
@@ -192,6 +202,22 @@ people:
       person_id: "42888"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -332,6 +358,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Adam | Wayne Carson | Understudy/Swing |
 | Azrael; Cain; Chemuel; Raphael | Ira Lewis | Understudy/Swing |
 | God; Lucifer | Tim Jerome | Understudy/Swing |
+| Lucifer, God | Timothy Jerome | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -346,6 +373,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
@@ -360,9 +388,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hal George |
+| Costume Designer | Hal George |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Projection Design | Boris Aronson |
+| Projection Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Hal George |
 | lighting designer | Tharon Musser |
 | projection designer | Boris Aronson |
@@ -424,3 +456,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Creation of the World and Other Business](https://en.wikipedia.org/wiki/The_Creation_of_the_World_and_Other_Business) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-creation-of-the-world-and-other-business-3156): opening-night credits, orchestra and understudies.

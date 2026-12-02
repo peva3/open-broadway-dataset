@@ -283,6 +283,10 @@ people:
       role: "Playwright"
       name: "Reginald Rose"
       person_id: "92059"
+    - department: "writing"
+      role: "Writer"
+      name: "Reginald Rose"
+      person_id: "92059"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -343,6 +347,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -407,6 +415,38 @@ people:
       role: "Assistant Sound Designer"
       name: "Mike Farfalla"
       person_id: "79592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Palazzo"
+      person_id: "87894"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mike Farfalla"
+      person_id: "79592"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -414,6 +454,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -484,6 +527,12 @@ people:
     - role: "Stage Manager"
       name: "Jonathan Donahue"
       person_id: "59121"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -836,10 +885,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -935,6 +984,7 @@ No music credits recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -949,13 +999,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Design | Dale Knoth |
 | Assistant Lighting Designer | Dale Knoth |
+| Assistant Scenic Design | Warren Karp |
 | Assistant Set Designer | Warren Karp |
+| Assistant Sound Design | Mike Farfalla |
 | Assistant Sound Designer | Mike Farfalla |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Paul Palazzo |
+| Lighting Designer | Paul Palazzo |
+| Scenic Designer | Allen Moyer |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | Dale Knoth |
 | assistant scenic designer | Warren Karp |
@@ -970,18 +1028,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Casting | Mele Nagler |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Leslie C Lyter, Roy Harris |
 | Roundabout Associate General Manager | Jean Haring |
 | Roundabout General Manager | Sydney Beers |
@@ -1069,6 +1127,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/twelve-angry-men-american-airlines-theatre-vault-0000010380): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/twelve-angry-men-382999): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

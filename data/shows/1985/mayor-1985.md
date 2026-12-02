@@ -160,10 +160,30 @@ people:
       role: "Music Orchestrations"
       name: "Christopher Bankey"
       person_id: "18010"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Christopher Bankey"
+      person_id: "18010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "writing"
       role: "source material (based on book)"
       name: "Edward I Koch"
       person_id: "27991"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Warren Leight"
+      person_id: "109523"
     - department: "direction"
       role: "choreographer"
       name: "Barbara Siman"
@@ -198,6 +218,18 @@ people:
       person_id: "91349"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Winkler"
       person_id: "93268"
   producers:
@@ -235,7 +267,23 @@ people:
     - role: "Press Representative"
       name: "Henry Luhrman Associates"
       person_id: "46249"
-  orchestra: []
+  orchestra:
+    - instrument: "Piano"
+      performer: "Michael Kosarin"
+      person_id: "78859"
+      chair: null
+    - instrument: "Drums"
+      performer: "Michael Keller"
+      person_id: "78841"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bruce Samuels"
+      person_id: "13243"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Raymond Beckenstein"
+      person_id: "ibdbp-raymondbeckenstein"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -334,7 +382,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -423,8 +470,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Strouse |
 | Conductor | Michael Kosarin |
+| Lyricist | Charles Strouse |
 | Music Orchestrations | Christopher Bankey |
+| Music orchestrated by | Christopher Bankey |
+| Musical Director | Michael Kosarin |
 | musical director | Michael Kosarin |
 | orchestrator | Christopher Bankey |
 
@@ -442,8 +493,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | Randy Barcelo |
+| Scenic Designer | Randy Barcelo |
 | costume designer | Randy Barcelo |
 | lighting designer | Richard Winkler |
 
@@ -467,7 +521,12 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bruce Samuels |
+| Drums | Michael Keller |
+| Piano | Michael Kosarin |
+| Woodwinds | Raymond Beckenstein |
 
 ## Other Credits
 
@@ -506,7 +565,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -518,4 +576,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mayor (musical)](https://en.wikipedia.org/wiki/Mayor_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mayor-4382): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

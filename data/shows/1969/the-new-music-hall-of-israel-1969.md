@@ -72,12 +72,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Almonznimo"
+      person_id: "ibdbp-almonznimo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Boas"
+      person_id: "ibdbp-boas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Rafi Paz"
+      person_id: "90959"
+    - department: "music"
+      role: "Musical Director"
       name: "Rafi Paz"
       person_id: "90959"
     - department: "direction"
@@ -88,18 +106,46 @@ people:
       role: "director"
       name: "Jonathan Karmon"
       person_id: "59153"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gavri Levi"
+      person_id: "37819"
     - department: "design"
       role: "costume designer"
       name: "Lydia Pincus Gany"
       person_id: "70311"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lydia Pinkus Ganay"
+      person_id: "ibdbp-lydiapinkusganay"
   producers:
     - role: "producer"
+      name: "Leon H Gildin"
+      person_id: "66217"
+    - role: "Producer"
       name: "Leon H Gildin"
       person_id: "66217"
   crew:
     - role: "press representative"
       name: "David Lipsky"
       person_id: "21997"
+    - role: "General Manager"
+      name: "Bill Levine"
+      person_id: "11188"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Lisa Lipsky"
+      person_id: "68017"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -190,6 +236,8 @@ No pre-Broadway engagement recorded.
 | Performer | Geula Gill |
 | Performer | Karmon Dancers |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Performer | Almonznimo |
+| Performer | Boas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -209,12 +257,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Rafi Paz |
 | musical director | Rafi Paz |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gavri Levi |
+| Choreographer | Jonathan Karmon |
+| Director | Jonathan Karmon |
 | assistant director | Gavri Levi |
 | director | Jonathan Karmon |
 
@@ -222,18 +274,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Lydia Pinkus Ganay |
 | costume designer | Lydia Pincus Gany |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Leon H Gildin |
 | producer | Leon H Gildin |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Manager | Bill Levine |
+| Press Representative | David Lipsky, Lisa Lipsky |
 | press representative | David Lipsky |
 
 ## Orchestra
@@ -276,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-new-music-hall-of-israel-3461): opening-night credits, orchestra and understudies.

@@ -120,6 +120,22 @@ people:
       role: "Musical Director"
       name: "Jonathan Holtzman"
       person_id: "59150"
+    - department: "music"
+      role: "Composer"
+      name: "Jonathan Holtzman"
+      person_id: "59150"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jonathan Holtzman"
+      person_id: "59150"
+    - department: "music"
+      role: "Lyricist"
+      name: "Susan Cooper"
+      person_id: "pbp-susancooper"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hume Cronyn"
+      person_id: "47793"
     - department: "writing"
       role: "Writer"
       name: "Susan Cooper"
@@ -172,6 +188,26 @@ people:
       role: "Associate Lighting Design"
       name: "Jeff Davis"
       person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Louis Shapiro"
+      person_id: "69262"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
       name: "Robert Lussier"
@@ -188,6 +224,9 @@ people:
     - role: "Producer"
       name: "Sam Crothers"
       person_id: "98065"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc./Claire Nichtern"
+      person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -406,10 +445,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -471,6 +510,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jonathan Holtzman |
+| Lyricist | Hume Cronyn, Jonathan Holtzman, Susan Cooper |
 | Musical Director | Jonathan Holtzman |
 | lyricist | Jonathan Holtzman |
 | musical director | Jonathan Holtzman |
@@ -487,10 +528,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Jeff Davis |
+| Associate Lighting Designer | Jeff Davis |
 | Costume Design | Linda Fisher |
+| Costume Designer | Linda Fisher |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Louis Shapiro |
+| Sound Designer | Louis Shapiro |
 | costume designer | Linda Fisher |
 | lighting designer | Ken Billington |
 | scenic designer | David Mitchell |
@@ -500,7 +546,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Mary Lea Johnson, Robert Lussier, Sam Crothers, Warner Theatre Productions, Inc. |
+| Producer | Mary Lea Johnson, Robert Lussier, Sam Crothers, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc./Claire Nichtern |
 | producer | Robert Lussier |
 
 ## Stage Crew
@@ -590,5 +636,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/foxfire-4192): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

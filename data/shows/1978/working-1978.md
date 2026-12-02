@@ -347,6 +347,18 @@ people:
       role: "Vocal Arrangements"
       name: "Stephen Reinhardt"
       person_id: "101386"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stephen Reinhardt"
+      person_id: "101386"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
+      role: "Dance and incidental music by"
+      name: "Michele Brourman"
+      person_id: "pbp-michelebrourman"
     - department: "writing"
       role: "source material (based on book)"
       name: "Studs Terkel"
@@ -375,6 +387,10 @@ people:
       role: "Associate to the Choreographer"
       name: "Martin Allen"
       person_id: "75207"
+    - department: "direction"
+      role: "Dance and musical staging by"
+      name: "Onna White"
+      person_id: "86080"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -439,6 +455,26 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Whitney Blausen"
       person_id: "109802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Hector Garcia"
+      person_id: "44905"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -516,6 +552,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -752,10 +791,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -853,9 +892,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Kenneth Bichel |
 | Dance and Incidental Music | Michele Brourman |
+| Dance and incidental music by | Michele Brourman |
 | Musical Director | Stephen Reinhardt |
 | Orchestrations | Kirk Nurock |
+| Orchestrator | Kirk Nurock |
 | Vocal Arrangements | Stephen Reinhardt |
+| Vocal arrangements by | Stephen Reinhardt |
 | assistant conductor | Kenneth Bichel |
 | lyricist | James Taylor |
 | orchestrator | Kirk Nurock |
@@ -867,6 +909,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Director | Nina Faso |
 | Associate to the Choreographer | Martin Allen |
+| Dance and musical staging by | Onna White |
 | Dances and Musical Staging | Onna White |
 | Director | Stephen Schwartz |
 | associate director | Nina Faso |
@@ -880,10 +923,15 @@ No guest appearances recorded.
 | Assistant to the Scenic Designer | Lawrence Miller, Patricia Woodbridge, Victor Capecce |
 | Associate Lighting Design | Shirley Prendergast |
 | Costume Design | Marjorie Slaiman |
+| Costume Designer | Marjorie Slaiman |
 | Hair Design | Hector Garcia |
+| Hair Designer | Hector Garcia |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | associate lighting designer | Shirley Prendergast |
 | costume designer | Marjorie Slaiman |
 | hair designer | Hector Garcia |
@@ -908,7 +956,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Casting | Scott Rudin |
 | Company Manager | Douglas C Baker |
-| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
 | General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, Maria Cristina Pucci |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Richard Elkow, Ruth E Rinklin |
@@ -995,5 +1043,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Working (musical)](https://en.wikipedia.org/wiki/Working_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/working-4061): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

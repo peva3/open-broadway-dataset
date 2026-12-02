@@ -190,6 +190,18 @@ people:
       role: "Hair Stylist"
       name: "Gerry Leddy"
       person_id: "40115"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "associate producer"
       name: "Leslie Srager"
@@ -218,6 +230,9 @@ people:
     - role: "Associate Producer"
       name: "Leslie Srager"
       person_id: "66769"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -436,9 +451,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Falabella |
+| Costume Designer | John Falabella |
 | Hair Stylist | Gerry Leddy |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | John Falabella |
 | lighting designer | Richard Nelson |
 | scenic designer | Rouben Ter Arutunian |
@@ -448,7 +466,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Leslie Srager |
-| Producer | Hale Matthews, Lester Osterman Jr., Marc Howard, Richard Barr, Roger Berlind, Spencer H Berlin |
+| Producer | Hale Matthews, Lester Osterman, Lester Osterman Jr., Marc Howard, Richard Barr, Roger Berlind, Spencer H Berlin |
 | associate producer | Leslie Srager |
 | producer | Lester Osterman |
 
@@ -524,4 +542,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady from Dubuque](https://en.wikipedia.org/wiki/The_Lady_from_Dubuque) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lady-from-dubuque-morosco-theatre-vault-0000002383): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lady-from-dubuque-3681): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

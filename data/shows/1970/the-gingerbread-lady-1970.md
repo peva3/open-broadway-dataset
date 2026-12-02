@@ -185,6 +185,22 @@ people:
       role: "Hairstyling"
       name: "Phyllis Sagnelli"
       person_id: "pbp-phyllissagnelli"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hairstyling by"
+      name: "Phyllis Sagnelli"
+      person_id: "pbp-phyllissagnelli"
   producers:
     - role: "producer"
       name: "Arnold Saint Subber"
@@ -192,6 +208,12 @@ people:
     - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Nancy Enterprises, Inc."
+      person_id: "pbp-nancyenterprisesinc"
+    - role: "Producer"
+      name: "Footlight Productions, Inc."
+      person_id: "pbp-footlightproductionsinc"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -234,10 +256,16 @@ people:
       person_id: "17516"
     - role: "Press Secretary"
       name: "Edie Kean"
-      person_id: "pbp-ediekean"
+      person_id: "ibdbp-ediekean"
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,10 +367,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -425,9 +453,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Hairstyling | Phyllis Sagnelli |
+| Hairstyling by | Phyllis Sagnelli |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Frank Thompson |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Hays |
@@ -436,7 +468,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber |
+| Producer | Arnold Saint Subber, Footlight Productions, Inc., Nancy Enterprises, Inc. |
 | producer | Arnold Saint Subber |
 
 ## Stage Crew
@@ -447,7 +479,7 @@ No music credits recorded.
 | Casting | Linda Otto |
 | Company Manager | James Turner |
 | General Manager | C Edwin Knill |
-| Press Representative | Cheryl Sue Dolby |
+| Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Lee Solters |
 | Press Secretary | Edie Kean |
 | Production Stage Manager | Tom Porter |
 | Stage Manager | George Rondo |
@@ -510,5 +542,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gingerbread Lady](https://en.wikipedia.org/wiki/The_Gingerbread_Lady) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-gingerbread-lady-3569): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

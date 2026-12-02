@@ -288,10 +288,30 @@ people:
       role: "Orchestrator"
       name: "Buryl Red"
       person_id: "13588"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Burr"
+      person_id: "pbp-charlesburr"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Buryl Red"
+      person_id: "13588"
     - department: "writing"
       role: "bookwriter"
       name: "[uncredited]"
       person_id: "112663"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Roland Kibbee"
+      person_id: "95506"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "direction"
       role: "director/choreographer"
       name: "Albert Marre"
@@ -308,6 +328,10 @@ people:
       role: "Choreographic Assistant"
       name: "Michael Mann"
       person_id: "78934"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Dwight Frye"
+      person_id: "25977"
     - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
@@ -334,6 +358,26 @@ people:
       person_id: "91501"
     - department: "design"
       role: "Miss Diener's Hairstyles"
+      name: "Wayne Herndon"
+      person_id: "pbp-wayneherndon"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Miss Diener's Hairstyles by"
       name: "Wayne Herndon"
       person_id: "pbp-wayneherndon"
   producers:
@@ -383,6 +427,18 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Wolsk  Azenberg"
+      person_id: "112089"
+    - role: "Stage Manager"
+      name: "Gregory A. Hirsch"
+      person_id: "ibdbp-gregoryahirsch"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -527,7 +583,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Terrill Jory |
-| Lyricist | Forman Brown |
+| Composer | Mitch Leigh |
+| Lyricist | Charles Burr, Forman Brown |
+| Music orchestrated by | Buryl Red |
 | Musical Director | Ross Reimueller |
 | Orchestrator | Buryl Red |
 | associate conductor | Terrill Jory |
@@ -540,6 +598,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Dwight Frye |
 | Choreographic Assistant | Michael Mann |
 | Director | Albert Marre |
 | Musical Staging | Albert Marre |
@@ -550,9 +609,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Howard Bay, Ray Diffen |
+| Costume Designer | Howard Bay, Ray Diffen |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Miss Diener's Hairstyles | Wayne Herndon |
+| Miss Diener's Hairstyles by | Wayne Herndon |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ray Diffen |
 | lighting designer | Howard Bay |
 
@@ -567,12 +630,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting | Dwight Frye |
-| General Manager | Wolsk &amp; Azenberg |
-| General Press Representative | Betty Lee Hunt |
+| General Manager | Wolsk  Azenberg, Wolsk &amp; Azenberg |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Press Representative | Ruth Cage |
-| Stage Manager | Gregory Allen Hirsch, Patrick Horrigan |
+| Stage Manager | Gregory A. Hirsch, Gregory Allen Hirsch, Patrick Horrigan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Dwight Frye |
 | general manager | Wolsk  Azenberg |
@@ -628,3 +691,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Home Sweet Homer](https://en.wikipedia.org/wiki/Home_Sweet_Homer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/home-sweet-homer-3783): opening-night credits, orchestra and understudies.

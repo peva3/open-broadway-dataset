@@ -184,6 +184,22 @@ people:
       role: "Hair Design"
       name: "Joseph Dal Corso"
       person_id: "59522"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
   producers:
     - role: "producer (co-producer)"
       name: "Bernard Gersten"
@@ -198,6 +214,9 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co - Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -392,9 +411,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Joseph Dal Corso |
+| Hair Designer | Joseph Dal Corso |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Patricia Zipprodt |
 | hair designer | Joseph Dal Corso |
 | lighting designer | Allen Lee Hughes |
@@ -405,7 +428,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Bernard Gersten |
-| Producer | Alexander H Cohen, Hildy Parks |
+| Producer | Alexander H Cohen, Bernard Gersten, Hildy Parks |
 | producer | Hildy Parks |
 | producer (co-producer) | Bernard Gersten |
 
@@ -477,4 +500,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Accidental Death of an Anarchist](https://en.wikipedia.org/wiki/Accidental_Death_of_an_Anarchist) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/accidental-death-of-an-anarchist-4352): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

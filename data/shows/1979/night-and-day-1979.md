@@ -116,7 +116,7 @@ people:
       note: null
     - character: "Jacob Milne"
       performer: "Peter Evans"
-      person_id: "pbp-peterevans"
+      person_id: "ibdbp-peterevans"
       billing: null
       start: null
       end: null
@@ -201,6 +201,22 @@ people:
       role: "Miss Smith's hair styles"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Miss Smith's hair styles by"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -272,6 +288,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,10 +398,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -462,9 +487,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carl Toms |
+| Costume Designer | Carl Toms |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Miss Smith's hair styles | Patrik D Moreton |
+| Miss Smith's hair styles by | Patrik D Moreton |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Carl Toms |
 | special effects designer | Chic Silber |
@@ -483,11 +512,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Leslie Lyles |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Gustafson |
-| General Press Representative | Solters &amp; Roskin, Inc., Tom Trenkle |
+| General Press Representative | Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc., Tom Trenkle |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Jay Adler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -552,5 +581,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night and Day (play)](https://en.wikipedia.org/wiki/Night_and_Day_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/night-and-day-3821): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

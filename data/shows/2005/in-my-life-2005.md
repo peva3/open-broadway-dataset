@@ -223,8 +223,32 @@ people:
       role: "Orchestrations"
       name: "Kinny Landrum"
       person_id: "63891"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Brooks"
+      person_id: "59443"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph Brooks"
+      person_id: "59443"
+    - department: "music"
+      role: "Musical Director"
+      name: "Henry Aronson"
+      person_id: "45987"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kinny Landrum"
+      person_id: "63891"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gregory Dlugos"
+      person_id: "41960"
     - department: "writing"
       role: "bookwriter"
+      name: "Joseph Brooks"
+      person_id: "59443"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joseph Brooks"
       person_id: "59443"
     - department: "direction"
@@ -379,6 +403,66 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Kathleen Dobbins"
       person_id: "62466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Charles Calvert"
+      person_id: "82666"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Ruppert Bohle"
+      person_id: "96892"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael J Spadaro"
+      person_id: "78801"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer"
       name: "Watch Hill Productions"
@@ -459,6 +543,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Devin Keudell"
+      person_id: "23202"
+    - role: "Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Casting"
+      name: "Dave Clemmons Casting"
+      person_id: "21396"
+    - role: "Press Agent"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -507,6 +615,14 @@ people:
     - instrument: "Keyboard"
       performer: "Fran Minarik"
       person_id: "pbp-franminarik"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Gregory Dlugos"
+      person_id: "41960"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Maggie Torres"
+      person_id: "71658"
       chair: null
   replacements: []
   guest_appearances: []
@@ -696,9 +812,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Gregory J Dlugos |
+| Associate Conductor | Gregory Dlugos, Gregory J Dlugos |
+| Composer | Joseph Brooks |
 | Conductor | Henry Aronson |
+| Lyricist | Joseph Brooks |
 | Music Director | Henry Aronson |
+| Music orchestrated by | Kinny Landrum |
+| Musical Director | Henry Aronson |
 | Orchestrations | Kinny Landrum |
 | conductor | Henry Aronson |
 | lyricist | Joseph Brooks |
@@ -721,21 +841,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael Zecker |
 | Assistant Costume Designer | Michael Zecker |
 | Assistant to the Costume Designer | Abby Taylor Redmond |
 | Assistant to the Lighting Designer | Kathleen Dobbins |
+| Associate Costume Design | David Newell |
 | Associate Costume Designer | David Newell |
+| Associate Lighting Design | Michael J Spadaro |
 | Associate Lighting Designer | Michael Spadaro |
+| Associate Projection Design | Zachary Borovay |
 | Associate Projection Designer | Zachary Borovay |
+| Associate Scenic Design | Charles Calvert, Warren Karp |
 | Associate Scenic Designer | Charles Calvert, Warren Karp |
+| Associate Sound Design | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projection Programmer | Ruppert Bohle |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | assistant costume designer | Michael Zecker |
 | associate costume design | David Newell |
 | associate lighting designer | Michael J Spadaro |
@@ -762,16 +896,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jason J Carroll |
 | Associate Company Manager | Shaun Moorman |
-| Casting | Dave Clemmons |
-| Company Manager | Edward J Nelson |
+| Casting | Dave Clemmons, Dave Clemmons Casting |
+| Company Manager | Edward J Nelson, Edward Nelson |
+| General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | HHC Marketing |
+| Press Agent | Richard Kornberg +Associates |
 | Press Representative | Don Summa, Laura Kaplow-Goldman, Richard Kornberg |
-| Production Manager | Arthur P Siccardi |
-| Production Stage Manager | Jane Grey-Jones |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Nancy Wernick |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jason J Carroll |
@@ -790,7 +926,7 @@ No guest appearances recorded.
 | Bass | Randy Landau |
 | Drums | Brian Brake |
 | Guitar | Bruce Uchitel, JJ McGeehan |
-| Keyboard | Fran Minarik, Gregory J Dlugos, Maggie Torre, Ted Kooshian |
+| Keyboard | Fran Minarik, Gregory Dlugos, Gregory J Dlugos, Maggie Torre, Maggie Torres, Ted Kooshian |
 | bass | Randy Landau |
 | drums | Brian Brake |
 | guitar | Bruce Uchitel |
@@ -855,4 +991,5 @@ The story centers around a love story between two people: Jenny, who works at th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In My Life (musical)](https://en.wikipedia.org/wiki/In_My_Life_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/in-my-life-397825): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

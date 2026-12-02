@@ -58,12 +58,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nick Brown's Hawaii '73 - Dancer"
+      performer: "Cindy Curtin"
+      person_id: "ibdbp-cindycurtin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Brown's Hawaii '73 - Dancer"
+      performer: "Helen Estol"
+      person_id: "ibdbp-helenestol"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Brown's Hawaii '73 - Vocals"
+      performer: "Jimmy Kaina"
+      person_id: "ibdbp-jimmykaina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Brown's Hawaii '73 - Dancer"
+      performer: "Betty Kawamura"
+      person_id: "10671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nick Brown's Hawaii '73 - Toere"
+      performer: "Marvin Stein"
+      person_id: "ibdbp-marvinstein"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Barry Manilow"
+      person_id: "8566"
+    - department: "music"
+      role: "Musical Director"
       name: "Barry Manilow"
       person_id: "8566"
     - department: "direction"
@@ -78,6 +117,18 @@ people:
       role: "Choreographer"
       name: "Andre De Shields"
       person_id: "4528"
+    - department: "direction"
+      role: "Lighting Director"
+      name: "John Tedesco"
+      person_id: "58670"
+    - department: "direction"
+      role: "Assistant Lighting Director"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Don Stern"
+      person_id: "ibdbp-donstern"
     - department: "design"
       role: "lighting designer"
       name: "John Tedesco"
@@ -102,6 +153,14 @@ people:
       role: "Lighting Design"
       name: "John Tedesco"
       person_id: "58670"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Mason"
+      person_id: "92963"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert De Mora"
+      person_id: "93968"
   producers:
     - role: "producer"
       name: "Aaron Russo"
@@ -112,8 +171,30 @@ people:
     - role: "Producer"
       name: "Aaron Russo"
       person_id: "499"
-  crew: []
-  orchestra: []
+  crew:
+    - role: "General Manager"
+      name: "Brian Avnet"
+      person_id: "ibdbp-brianavnet"
+    - role: "Press Representative"
+      name: "Howard Newman"
+      person_id: "47494"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Luther Rix"
+      person_id: "70257"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Frank Vento"
+      person_id: "ibdbp-frankvento"
+      chair: null
+    - instrument: "Bass"
+      performer: "Will Lee"
+      person_id: "109996"
+      chair: null
+    - instrument: "Organ"
+      performer: "Don Grolnick"
+      person_id: "ibdbp-dongrolnick"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -155,8 +236,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -197,6 +276,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Nick Brown's Hawaii '73 - Dancer | Betty Kawamura |
+| Nick Brown's Hawaii '73 - Dancer | Cindy Curtin |
+| Nick Brown's Hawaii '73 - Dancer | Helen Estol |
+| Nick Brown's Hawaii '73 - Toere | Marvin Stein |
+| Nick Brown's Hawaii '73 - Vocals | Jimmy Kaina |
 | Performer | Bette Midler |
 | Performer | Charlotte Crossley |
 | Performer | Robin Grean |
@@ -220,13 +304,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Barry Manilow |
 | musical director | Barry Manilow |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Director | Michael Brown |
 | Choreographer | Andre De Shields, Michael Bennett |
+| Lighting Director | John Tedesco |
+| Technical Director | Don Stern |
 | choreographer | Michael Bennett |
 
 ## Design
@@ -234,8 +322,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert De Mora |
+| Costume Designer | Robert De Mora |
 | Lighting Design | John Tedesco |
 | Scenic Design | Richard Mason |
+| Scenic Designer | Richard Mason |
 | costume designer | Robert De Mora |
 | lighting designer | John Tedesco |
 | scenic designer | Richard Mason |
@@ -250,11 +340,19 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Brian Avnet |
+| Press Representative | Howard Newman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Will Lee |
+| Drums | Luther Rix |
+| Guitar | Frank Vento |
+| Organ | Don Grolnick |
 
 ## Other Credits
 
@@ -284,8 +382,6 @@ Bette Midler performs an evening of pop standards, rock and other music on Broad
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -297,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/productions/bette-midler-palace-theatre-vault-0000009172): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bette-midler-3662): opening-night credits, orchestra and understudies.

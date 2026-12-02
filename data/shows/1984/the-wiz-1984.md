@@ -453,6 +453,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Glinda, Tornado"
+      performer: "Sharon Brooks"
+      person_id: "99515"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -492,12 +498,32 @@ people:
       role: "Vocal Arrangements"
       name: "Charles H Coleman"
       person_id: "16392"
+    - department: "music"
+      role: "Composer"
+      name: "Charlie Smalls"
+      person_id: "17239"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charlie Smalls"
+      person_id: "17239"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Charles H Coleman"
+      person_id: "16392"
     - department: "writing"
       role: "source material (based on novel)"
       name: "L Frank Baum"
       person_id: "64339"
     - department: "writing"
       role: "bookwriter"
+      name: "William F Brown"
+      person_id: "110576"
+    - department: "writing"
+      role: "Book Writer"
       name: "William F Brown"
       person_id: "110576"
     - department: "direction"
@@ -524,6 +550,18 @@ people:
       role: "Director"
       name: "Geoffrey Holder"
       person_id: "38199"
+    - department: "direction"
+      role: "Choreography and musical numbers staged by"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Leo Holder"
+      person_id: "66089"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Roumel Reaux"
+      person_id: "96435"
     - department: "design"
       role: "sound designer"
       name: "Gary M Stocker"
@@ -564,6 +602,30 @@ people:
       role: "Make-Up Design"
       name: "Joseph McDevitt"
       person_id: "59835"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Sullivan"
+      person_id: "88034"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Ray Iagnocco"
+      person_id: "91545"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joseph McDevitt"
+      person_id: "59835"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary M Stocker"
+      person_id: "37735"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
@@ -773,6 +835,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aunt Em | Ann Duquesnay | Understudy/Swing |
 | Dorothy | Ada Dyer | Understudy/Swing |
 | Evillene | Juanita Fleming | Understudy/Swing |
+| Glinda, Tornado | Sharon Brooks | Understudy/Swing |
 | Glinda; Tornado | Sharon K Brooks | Understudy/Swing |
 | Lion | Sam Harkness | Understudy/Swing |
 | Scarecrow | Germaine Edwards | Understudy/Swing |
@@ -795,9 +858,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | John Simmons |
+| Composer | Charlie Smalls |
+| Lyricist | Charlie Smalls |
 | Music Orchestrations | Harold Wheeler |
+| Music orchestrated by | Harold Wheeler |
 | Musical Director | Charles H Coleman |
 | Vocal Arrangements | Charles H Coleman |
+| Vocal arrangements by | Charles H Coleman |
 | assistant musical director | John Simmons |
 | composer (additional) | Luther Vandross |
 | dance music arranger | Timothy Graphenreed |
@@ -808,7 +875,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Leo Holder |
+| Assistant. to the Choreographer | Roumel Reaux |
 | Choreography and Musical Numbers Staged | George Faison |
+| Choreography and musical numbers staged by | George Faison |
 | Director | Geoffrey Holder |
 | assistant to the choreographer | Roumel Reaux |
 | assistant to the director | Leo Holder |
@@ -820,11 +890,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Geoffrey Holder |
+| Costume Designer | Geoffrey Holder |
 | Hair and Wig Design | Ray Iagnocco |
+| Hair and Wig Design by | Ray Iagnocco |
 | Lighting Design | Paul Sullivan |
+| Lighting Designer | Paul Sullivan |
 | Make-Up Design | Joseph McDevitt |
+| Make-up Designer | Joseph McDevitt |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | Sound Design | Gary M Stocker |
+| Sound Designer | Gary M Stocker |
 | costume designer | Geoffrey Holder |
 | hair and wig designer | Ray Iagnocco |
 | make-up designer | Joseph McDevitt |
@@ -918,3 +994,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wiz](https://en.wikipedia.org/wiki/The_Wiz) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-wiz-lunt-fontanne-theatre-vault-0000005036): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-wiz-4339): opening-night credits, orchestra and understudies.

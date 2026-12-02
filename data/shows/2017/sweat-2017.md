@@ -190,6 +190,10 @@ people:
       role: "Playwright"
       name: "Lynn Nottage"
       person_id: "70461"
+    - department: "writing"
+      role: "Writer"
+      name: "Lynn Nottage"
+      person_id: "70461"
     - department: "direction"
       role: "director"
       name: "Kate Whoriskey"
@@ -306,6 +310,58 @@ people:
       role: "Associate Sound Designer"
       name: "Joanna Lynne Staub"
       person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Christopher Metzger"
+      person_id: "18119"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rob Sambrato"
+      person_id: "93625"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Daniel Vatsky"
+      person_id: "21086"
   producers:
     - role: "producer (world premiere produced by)"
       name: "Oregon+Shakespeare+Festival"
@@ -392,6 +448,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Casting"
+      name: "Jordan Thaler, C.S.A."
+      person_id: "ibdbp-jordanthalercsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -717,10 +788,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -814,17 +885,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Rob Sambrato |
 | Assistant Lighting Designer | Robert Sambrato |
+| Assistant Projection Design | Daniel Vatsky |
 | Assistant Projection Designer | Daniel Vatsky |
+| Associate Costume Design | Christopher Metzger |
 | Associate Costume Designer | Christopher Metzger |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | Jennifer Moeller |
+| Costume Designer | Jennifer Moeller |
+| Hair Designer | Leah J Loukas |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Make-up Designer | Leah J Loukas |
 | Makeup & Hair Design | Leah J Loukas |
 | Projection Design | Jeff Sugg |
+| Projection Designer | Jeff Sugg |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | assistant lighting designer | Rob Sambrato |
 | assistant projection designer | Daniel Vatsky |
 | associate costume designer | Christopher Metzger |
@@ -849,11 +932,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
 | Company Manager | Daniel Hoyos |
+| General Manager | Thompson Turner Productions |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
+| Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau |
 | Production Stage Manager | Donald Fried |
 | Stage Manager | Alexandra Hall |
 | company manager | Daniel Hoyos |
@@ -935,6 +1019,7 @@ The play also examines the disintegration of a friendship, after two of the wome
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweat (play)](https://en.wikipedia.org/wiki/Sweat_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweat-studio-54-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweat-512126): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

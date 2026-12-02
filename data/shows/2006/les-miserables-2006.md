@@ -662,6 +662,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Matt Clemens"
+      person_id: "76562"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Doug Kreeger"
+      person_id: "25590"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Becca Ayers"
+      person_id: "8961"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Don Brewer"
+      person_id: "23918"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert, Jean Valjean"
+      performer: "Ben Crawford"
+      person_id: "9160"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Anderson Davis"
+      person_id: "pbp-andersondavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Rona Figueroa"
+      person_id: "95709"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert, Thénardier"
+      performer: "Michael Minarik"
+      person_id: "78991"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Carly Rose Sonenclar"
+      person_id: "14581"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Cortney Wolfson"
+      person_id: "pbp-cortneywolfson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -729,6 +789,22 @@ people:
       role: "Musical Supervisor"
       name: "Stephen Brooker"
       person_id: "101213"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herbert Kretzmer"
+      person_id: "46650"
+    - department: "music"
+      role: "New Orchestrations by"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "John Cameron"
+      person_id: "57064"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
     - department: "writing"
       role: "bookwriter (original french text)"
       name: "Jean Marc Natel"
@@ -753,6 +829,10 @@ people:
       role: "Orchestral Adaptation"
       name: "Stephen Brooker"
       person_id: "101213"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alain Boublil"
+      person_id: "1729"
     - department: "direction"
       role: "associate casting director"
       name: "Dunja Vitolic"
@@ -781,6 +861,10 @@ people:
       role: "Associate Director"
       name: "Fred Hanson"
       person_id: "36433"
+    - department: "direction"
+      role: "Associate Casting Director"
+      name: "Dunja Vitolic"
+      person_id: "25942"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -885,6 +969,66 @@ people:
       role: "Assistant Sound Designer"
       name: "Jason Strangfeld"
       person_id: "53194"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Lighting Design by"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Costume Design by"
+      name: "Rick Kelly"
+      person_id: "93334"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Assistant Scenic Design by"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Assistant Lighting Design by"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Assistant Sound Design by"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Sue Jenkinson DiAmico"
+      person_id: "101929"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Matt Kinley"
+      person_id: "76593"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Elise Napier"
+      person_id: "pbp-elisenapier"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -983,6 +1127,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Associate Company Manager"
+      name: "Christopher D'Angelo"
+      person_id: "18053"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "flute/piccolo/alto flute/alto recorder"
       performer: "Bob Bush"
@@ -1783,19 +1936,29 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Cosette | Idara Victor | Understudy/Swing |
+| Enjolras | Don Brewer | Understudy/Swing |
 | Enjolras | Drew Sarich | Understudy/Swing |
+| Enjolras | Anderson Davis | Understudy/Swing |
 | Eponine | Megan McGinnis | Understudy/Swing |
+| Eponine | Cortney Wolfson | Understudy/Swing |
 | Fantine | Haviland Stillwell | Understudy/Swing |
 | Fantine | Nikki Renee Daniels | Understudy/Swing |
+| Fantine | Rona Figueroa | Understudy/Swing |
+| Gavroche | Carly Rose Sonenclar | Understudy/Swing |
 | Javert | Robert Hunt | Understudy/Swing |
+| Javert, Jean Valjean | Ben Crawford | Understudy/Swing |
+| Javert, Thénardier | Michael Minarik | Understudy/Swing |
 | Jean Valjean | Victor W Hawks | Understudy/Swing |
 | Jean Valjean | Jeff Kready | Understudy/Swing |
 | Madame Thénardier | Karen Elliott | Understudy/Swing |
+| Madame Thénardier | Becca Ayers | Understudy/Swing |
 | Marius | Daniel Bogart | Understudy/Swing |
+| Marius | Doug Kreeger | Understudy/Swing |
 | Swing | Stephen Trafton | Understudy/Swing |
 | Swing | Q Smith | Understudy/Swing |
 | Swing; Eponine | Marissa McGowan | Understudy/Swing |
 | Thénardier | James Chip Leonard | Understudy/Swing |
+| Understudy/Swing | Matt Clemens | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1848,10 +2011,14 @@ No guest appearances recorded.
 | Associate Conductor | Paul Raiman |
 | Co-Orchestrator | Stephen Metcalfe |
 | Conductor | Kevin Stites |
+| Lyricist | Herbert Kretzmer |
 | Music Director | Kevin Stites |
+| Musical Director | Kevin Stites |
 | Musical Supervisor | Stephen Brooker |
 | New Orchestrations | Christopher Jahnke |
+| New Orchestrations by | Christopher Jahnke |
 | Original Orchestrations | John Cameron |
+| Original orchestrations by | John Cameron |
 | associate conductor | Paul Raiman |
 | composer | Claude Michel Schönberg |
 | conductor | Kevin Stites |
@@ -1864,6 +2031,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Casting Director | Dunja Vitolic |
 | Associate Director | Fred Hanson, Shaun Kerrison |
 | Director | John Caird, Trevor Nunn |
 | associate casting director | Dunja Vitolic |
@@ -1874,18 +2042,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design by | Mark T Simpson |
 | Assistant Lighting Designer | Mark T Simpson |
+| Assistant Scenic Design by | Josh Zangen |
 | Assistant Scenic Designer | Josh Zangen |
+| Assistant Sound Design by | Jason Strangfeld |
 | Assistant Sound Designer | Jason Strangfeld |
+| Associate Costume Design | Elise Napier |
+| Associate Costume Design by | Rick Kelly |
 | Associate Costume Designer | Rick Kelly |
 | Associate Costume Designer (UK) | Elise Napier |
+| Associate Lighting Design by | Ted Mather |
 | Associate Lighting Designer | Ted Mather |
+| Associate Scenic Design | Matt Kinley, Sue Jenkinson DiAmico |
 | Associate Scenic Designer (UK) | Matt Kinley, Sue Jenkinson DiAmico |
 | Costume Design | Andreane Neofitou |
+| Costume Designer | Andreane Neofitou |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Original Sound Design | Andrew Bruce |
+| Scenic Designer | John Napier |
 | Sound Design | Autograph, Jon Weston |
+| Sound Designer | Andrew Bruce, Autograph, Jon Weston |
 | assistant lighting designer | Mark T Simpson |
 | assistant scenic designer | Josh Zangen |
 | assistant scenic designer (uk) | Matt Kinley |
@@ -1913,9 +2093,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Associate Company Manager | Steve Greer |
-| Casting | The TRC Company |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Associate Company Manager | Christopher D'Angelo, Steve Greer |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Abra Stanley Leonard |
 | General Manager | Alan Wasser Associates, Allan Williams, Robert Nolan |
 | General Press Representative | The Publicity Office |
@@ -2050,5 +2230,6 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-miserables-broadhurst-theatre-vault-0000001991): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/les-miserables-413358): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

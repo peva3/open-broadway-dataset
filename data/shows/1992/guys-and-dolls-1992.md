@@ -694,6 +694,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Randy Bettis"
+      person_id: "pbp-randybettis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Chase"
+      person_id: "pbp-michellechase"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dale Hensley"
+      person_id: "20521"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kirk Ryder"
+      person_id: "pbp-kirkryder"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicely-Nicely Johnson, Benny Southstreet"
+      performer: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown, Agatha"
+      performer: "Kim Crosby"
+      person_id: "63787"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty Charlie"
+      performer: "R F Daley"
+      person_id: "90656"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright"
+      performer: "Louisa Flaningam"
+      person_id: "69320"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Adelaide, General Matilda B. Cartwright"
+      performer: "Susann Fletcher"
+      person_id: "102229"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Adelaide, Sarah Brown, General Matilda B. Cartwright, Agatha"
+      performer: "Leah Hocking"
+      person_id: "65494"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Adelaide, General Matilda B. Cartwright, Agatha"
+      performer: "Heather Lee"
+      person_id: "44871"
+      covers: null
+      start: null
+      end: null
+    - character: "Rusty Charlie"
+      performer: "John MacInnis"
+      person_id: "58035"
+      covers: null
+      start: null
+      end: null
+    - character: "Mimi"
+      performer: "Greta Martin"
+      person_id: "42047"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown"
+      performer: "Mari Nelson"
+      person_id: "73045"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Brown, Agatha, Martha"
+      performer: "Marni Nelson"
+      person_id: "pbp-marninelson"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Detroit"
+      performer: "Steve Ryan"
+      person_id: "101584"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "Jere Shea"
+      person_id: "54697"
+      covers: null
+      start: null
+      end: null
+    - character: "Hot Box MC"
+      performer: "Jerome Vivona"
+      person_id: "54859"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "Wade Williams"
+      person_id: "pbp-wadewilliams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -753,6 +867,34 @@ people:
       role: "Musical Supervisor"
       name: "Edward Strauss"
       person_id: "28320"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Dance music by"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "Orchestrator"
+      name: "George Bassman"
+      person_id: "38349"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "\"The Crapshooters' Dance\" orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "writing"
       role: "source material (based on material)"
       name: "Damon Runyon"
@@ -761,6 +903,14 @@ people:
       role: "bookwriter"
       name: "Jo Swerling"
       person_id: "55783"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Chadman"
@@ -789,6 +939,10 @@ people:
       role: "Assistant Director"
       name: "Lori Steinberg"
       person_id: "68654"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Linda Haberman"
+      person_id: "67755"
     - department: "design"
       role: "assistant scenic designer"
       name: "Ann Waugh"
@@ -877,6 +1031,38 @@ people:
       role: "Assistant to Hair Designer"
       name: "Linda Rice"
       person_id: "67813"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Robert Jared"
+      person_id: "94302"
+    - department: "design"
+      role: "Assistant to Sound Designer"
+      name: "Richard P Strong"
+      person_id: "93030"
+    - department: "design"
+      role: "Assistant to Hair Designer"
+      name: "Linda C Rice"
+      person_id: "67723"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -914,6 +1100,12 @@ people:
     - role: "Associate Producer"
       name: "David B. Brode"
       person_id: "pbp-davidbbrode"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -984,6 +1176,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Violin"
       performer: "Melanie Baker"
@@ -2264,10 +2462,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2399,16 +2597,35 @@ Roles are alphabetical; the source does not preserve billing order.
 | Benny Southstreet; Harry the Horse; Nathan Detroit | Jeff Brooks | Understudy/Swing |
 | Big Jule | Michael Goz | Understudy/Swing |
 | General Matilda B. Cartwright | Eleanor Glockner | Understudy/Swing |
+| General Matilda B. Cartwright | Louisa Flaningam | Understudy/Swing |
 | Harry the Horse | Leslie Feagan | Understudy/Swing |
+| Hot Box MC | Jerome Vivona | Understudy/Swing |
 | Lt. Brannigan | Kenneth Kantor | Understudy/Swing |
 | Lt. Brannigan; Nicely-Nicely Johnson | Timothy Shew | Understudy/Swing |
 | Martha | Nancy Lemenager | Understudy/Swing |
 | Mimi | Tina Marie DeLeone | Understudy/Swing |
+| Mimi | Greta Martin | Understudy/Swing |
+| Miss Adelaide, General Matilda B. Cartwright | Susann Fletcher | Understudy/Swing |
+| Miss Adelaide, General Matilda B. Cartwright, Agatha | Heather Lee | Understudy/Swing |
+| Miss Adelaide, Sarah Brown, General Matilda B. Cartwright, Agatha | Leah Hocking | Understudy/Swing |
+| Nathan Detroit | Steve Ryan | Understudy/Swing |
+| Nicely-Nicely Johnson, Benny Southstreet | Michael Brian | Understudy/Swing |
+| Rusty Charlie | John MacInnis | Understudy/Swing |
+| Rusty Charlie | R F Daley | Understudy/Swing |
 | Rusty Charlie | Scott Wise | Understudy/Swing |
+| Sarah Brown | Mari Nelson | Understudy/Swing |
+| Sarah Brown, Agatha | Kim Crosby | Understudy/Swing |
+| Sarah Brown, Agatha, Martha | Marni Nelson | Understudy/Swing |
+| Sky Masterson | Jere Shea | Understudy/Swing |
 | Sky Masterson | Robert Michael Baker | Understudy/Swing |
+| Sky Masterson | Wade Williams | Understudy/Swing |
 | Swing | Susan Misner | Understudy/Swing |
 | Swing; Benny Southstreet; Nathan Detroit; Nicely-Nicely Johnson | Larry Cahn | Understudy/Swing |
 | Swing; Calvin | Steven Sofia | Understudy/Swing |
+| Understudy/Swing | Dale Hensley | Understudy/Swing |
+| Understudy/Swing | Kirk Ryder | Understudy/Swing |
+| Understudy/Swing | Michelle Chase | Understudy/Swing |
+| Understudy/Swing | Randy Bettis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2463,11 +2680,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "The Crapshooters' Dance" Orchestrator | Michael Gibson |
+| "The Crapshooters' Dance" orchestrated by | Michael Gibson |
 | Assistant Conductor | Lawrence Yurman, Steven Tyler |
+| Composer | Frank Loesser |
 | Conductor | Edward Strauss, Lawrence Yurman |
 | Dance Music | Mark Hummel |
+| Dance music by | Mark Hummel |
+| Lyricist | Frank Loesser |
 | Music Orchestrator | George Bassman, Michael Starobin, Ted Royal |
 | Musical Supervisor | Edward Strauss |
+| Orchestrator | George Bassman, Michael Starobin, Ted Royal |
 | assistant conductor | Lawrence Yurman |
 | composer | Frank Loesser |
 | dance music | Mark Hummel |
@@ -2477,6 +2699,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Linda Haberman |
 | Assistant Director | Lori Steinberg |
 | Choreographer | Christopher Chadman |
 | Director | Jerry Zaks |
@@ -2490,16 +2713,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Ann Waugh |
-| Assistant to Hair Designer | Linda Rice |
-| Assistant to Lighting Designer | Bob Jared |
+| Assistant to Hair Designer | Linda C Rice, Linda Rice |
+| Assistant to Lighting Designer | Bob Jared, Robert Jared |
+| Assistant to Sound Designer | Richard P Strong |
 | Associate Costume Design | Sue Gandy |
 | Associate Lighting Design | Michael Lincoln |
 | Associate Scenic Design | Stephan Olson |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant scenic designer | Ann Waugh |
 | assistant to hair designer | Linda C Rice |
 | assistant to lighting designer | Robert Jared |
@@ -2518,7 +2747,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | David B. Brode, Playhouse Square Center |
 | Executive Producer | David, Strong, Warner, Inc. |
-| Producer | Jujamcyn Theaters, Kardana Productions, TV Asahi, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
+| Producer | Dodger Productions, Jujamcyn Theaters, Kardana Productions, Roger Berlind, TV Asahi, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Playhouse Square Center |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -2528,13 +2757,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | David O'Brien, Joe Deer, Terrence J Witter |
 | Casting | Johnson Liff Associates |
 | Company Manager | Marcia Goldberg |
 | First Assistant Stage Manager | Frank Marino |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Clifford Schwartz, Steven Beckler |
 | Stage Manager | Clifford Schwartz, Debora F Porazzi |
@@ -2650,6 +2879,7 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/guys-and-dolls-4679): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

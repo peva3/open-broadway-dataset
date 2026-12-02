@@ -306,6 +306,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -498,8 +510,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ming Cho Lee |
@@ -569,4 +584,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All God's Chillun Got Wings (play)](https://en.wikipedia.org/wiki/All_God%27s_Chillun_Got_Wings_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/all-gods-chillun-got-wings-3738): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -226,6 +226,26 @@ people:
       role: "Hair Design"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Martin Starger"
@@ -239,6 +259,9 @@ people:
     - role: "Producer"
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
+    - role: "Producer"
+      name: "The Really Useful Theatre Company Ltd."
+      person_id: "ibdbp-thereallyusefultheatrecompanyltd"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -285,6 +308,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -910,10 +939,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1002,10 +1031,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | costume designer | William Ivey Long |
 | hair designer | Angela Gari |
 | lighting designer | Paul Gallo |
@@ -1016,15 +1050,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | LW Entertainment, Martin Starger, The Shubert Organization |
+| Producer | LW Entertainment, Martin Starger, The Really Useful Theatre Company Ltd., The Shubert Organization |
 | producer | Martin Starger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Kamlot |
 | General Press Representative | The Joshua Ellis Office |
@@ -1116,6 +1150,7 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lend Me a Tenor](https://en.wikipedia.org/wiki/Lend_Me_a_Tenor) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lend-me-a-tenor-4535): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

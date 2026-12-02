@@ -173,6 +173,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nina Leeds"
+      performer: "Joanne Dorian"
+      person_id: "56122"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Amos Evans"
+      performer: "Mary Hara"
+      person_id: "75837"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Evans"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +200,10 @@ people:
       person_id: "9362"
     - department: "music"
       role: "Incidental Music"
+      name: "Benedict Mason"
+      person_id: "9362"
+    - department: "music"
+      role: "Incidental music by"
       name: "Benedict Mason"
       person_id: "9362"
     - department: "writing"
@@ -238,6 +260,26 @@ people:
       person_id: "3786"
     - department: "design"
       role: "Sound Design"
+      name: "Valerie Spradling"
+      person_id: "106627"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Voytek"
+      person_id: "pbp-voytek"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Levine"
+      person_id: "78896"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Designer"
       name: "Valerie Spradling"
       person_id: "106627"
   producers:
@@ -314,6 +356,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Kingwill & Goossen, Inc."
+      person_id: "ibdbp-kingwillgoosseninc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -486,10 +534,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -555,6 +603,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gordon Evans | Tim Choate | Understudy/Swing |
 | Gordon Evans (as a child) | Jordan Marder | Understudy/Swing |
 | Madeline Arnold | Jane Fleiss | Understudy/Swing |
+| Mrs. Amos Evans | Mary Hara | Understudy/Swing |
+| Nina Leeds | Joanne Dorian | Understudy/Swing |
+| Sam Evans | Peter McRobbie | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -573,6 +624,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Benedict Mason |
+| Incidental music by | Benedict Mason |
 | composer (incidental music) | Benedict Mason |
 
 ## Direction and Choreography
@@ -587,9 +639,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Deirdre Clancy |
+| Costume Designer | Deirdre Clancy |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Michael Levine, Voytek |
+| Scenic Designer | Michael Levine, Voytek |
 | Sound Design | Valerie Spradling |
+| Sound Designer | Valerie Spradling |
 | costume designer | Deirdre Clancy |
 | lighting designer | Allen Lee Hughes |
 | poster designer | Daniel Geisler |
@@ -608,10 +664,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Leonard A Mulhern |
-| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
 | General Press Representative | Marilynn LeVine, Meg Gordean, Merle Frimark, PR Partners |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Wm. Hare |
@@ -679,5 +735,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Strange Interlude](https://en.wikipedia.org/wiki/Strange_Interlude) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/strange-interlude-4360): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

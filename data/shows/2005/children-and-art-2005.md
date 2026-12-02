@@ -1119,6 +1119,42 @@ people:
       role: "Additional Orchestrations"
       name: "Mat Eisenstein"
       person_id: "76504"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Wayne Barker"
+      person_id: "109587"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Laura Karpman"
+      person_id: "pbp-laurakarpman"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Siegel"
+      person_id: "22287"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Mat Eisenstein"
+      person_id: "76504"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
     - department: "direction"
       role: "assistant choreographer"
       name: "Collette Simmons"
@@ -1139,6 +1175,14 @@ people:
       role: "Associate Choreographer"
       name: "Collette Simmons"
       person_id: "19370"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Collette Simmons"
+      person_id: "19370"
+    - department: "direction"
+      role: "Associate Chorus Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
     - department: "design"
       role: "assistant lighting designer"
       name: "Cecilia Durbin"
@@ -1239,6 +1283,12 @@ people:
     - role: "Press Representative"
       name: "Jeremy Shaffer"
       person_id: "54753"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee Lai"
+      person_id: "106606"
+    - role: "Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
   orchestra:
     - instrument: "harp"
       performer: "Barbara Biggers"
@@ -1411,6 +1461,22 @@ people:
     - instrument: "Violin"
       performer: "Dale Stuckenbruck"
       person_id: "20546"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Larry DiBello"
+      person_id: "64681"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randy Andos"
+      person_id: "91347"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt"
+      person_id: "22745"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1661,7 +1727,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Mat Eisenstein |
+| Additional Orchestrations by | Mat Eisenstein |
+| Composer | Stephen Sondheim |
 | Conductor | Kevin Stites |
+| Lyricist | Stephen Sondheim |
+| Music orchestrated by | Brad Haak, David Siegel, Larry Hochman, Laura Karpman, Michael Starobin, Wayne Barker |
 | Musical Director | Kevin Stites |
 | Orchestrations | Brad Haak, Dave Siegel, Larry Hochman, Laura Karpman, Michael Starobin, Wayne Barker |
 | The Young People's Chorus of New York City Music Director | Francisco Nunez |
@@ -1674,7 +1744,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Collette Simmons |
 | Associate Choreographer | Collette Simmons |
+| Associate Chorus Director | Annbritt duChateau |
 | Choreographic Advisor | Lisa Shriver |
 | Director | Richard Maltby Jr. |
 | assistant choreographer | Collette Simmons |
@@ -1704,7 +1776,7 @@ No guest appearances recorded.
 | Associate General Manager | Kim Sellon |
 | Press Representative | Jeremy Shaffer |
 | Production Stage Manager | Mark Dobrow |
-| Stage Manager | Angelique Villegas, Bart Kahn, Chad Lewis, Charlene Speyerer, James Valletti, Kenneth J McGee, Kerry B. Riffle, Larry Baker, Mary Kathryn Flynt, Matthew Aaron Stern, Michael Wilhoite, Rachel Wolff, Renee Rimland, Samuel-Moses Jones, Sherry Cohen, Susan Davison, Valerie Lau Kee |
+| Stage Manager | Angelique Villegas, Bart Kahn, Chad Lewis, Charlene Speyerer, James Valletti, Kenneth J McGee, Kenneth McGee, Kerry B. Riffle, Larry Baker, Mary Kathryn Flynt, Matthew Aaron Stern, Michael Wilhoite, Rachel Wolff, Renee Rimland, Samuel-Moses Jones, Sherry Cohen, Susan Davison, Valerie Lau Kee, Valerie Lau Kee Lai |
 | press representative | Jeremy Shaffer |
 | production stage manager | Mark Dobrow |
 | stage manager | Rachel Wolff |
@@ -1716,13 +1788,13 @@ No guest appearances recorded.
 | Bass | Peter Donovan |
 | Cello | Charles duChateau, Clay C Ruede, Sarah Seiver |
 | Drums / Percussion | Billy Miller, Damien Bassman |
-| French Horn | Lawrence DiBello, Theresa MacDonnell |
+| French Horn | Larry DiBello, Lawrence DiBello, Theresa MacDonnell |
 | Harp | Barbara Biggers |
 | Keyboard | Paul Raiman |
 | Reeds | David Young, John J Moses, Leslie Scott, Mark Thrasher, Vincent DellaRocca |
-| Trombone | Jeffrey Nelson, Keith O'Quinn |
-| Trumpet | Don Downs, Robert Millikan, Timothy Schadt |
-| Viola | Alison Gordon, Jessica Troy, Maxine Roach |
+| Trombone | Jeffrey Nelson, Keith O'Quinn, Randy Andos |
+| Trumpet | Bob Millikan, Don Downs, Robert Millikan, Timothy Schadt |
+| Viola | Alison Gordon, Debra Shufelt, Jessica Troy, Maxine Roach |
 | Violin | Belinda Whitney, Conrad Harris, Dale Stuckenbruck, Debbie Lim, Eric DeGioia, Martin Agee, Max Moston, Nina Evtuhov, Pauline Kim, Rick Dolan |
 | bass | Peter Donovan |
 | cello | Sarah J Seiver |
@@ -1786,3 +1858,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/children-and-art-393414): opening-night credits, orchestra and understudies.

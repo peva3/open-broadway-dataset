@@ -262,6 +262,10 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paddy Cunneen"
+      person_id: "86546"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
@@ -330,6 +334,26 @@ people:
       role: "Assistant Set Designer"
       name: "Mike Britton"
       person_id: "pbp-mikebritton"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John A Leonard"
+      person_id: "56723"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aura Sound Design, Ltd."
+      person_id: "ibdbp-aurasounddesignltd"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -410,6 +434,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -816,10 +843,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -909,6 +936,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Paddy Cunneen |
 | composer (incidental music) | Paddy Cunneen |
 
 ## Direction and Choreography
@@ -929,9 +957,13 @@ No guest appearances recorded.
 | Associate Costume Designer | Lynette Mauro |
 | Associate Lighting Designer | Bobby Harrell |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | John Leonard |
+| Sound Designer | Aura Sound Design, Ltd., John A Leonard |
 | costume designer | Bob Crowley |
 | lighting designer | Mark Henderson |
 | sound designer | John A Leonard |
@@ -954,7 +986,7 @@ No guest appearances recorded.
 | Company Manager | Edward J Nelson |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Michael Hartman, Steven Padla |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, Michael Hartman, Steven Padla |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Rolt Smith |
 | casting | Jay Binder |
@@ -1045,6 +1077,7 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-iceman-cometh-7300): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

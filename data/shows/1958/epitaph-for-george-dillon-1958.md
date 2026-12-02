@@ -197,6 +197,10 @@ people:
       role: "Staging"
       name: "William Gaskill"
       person_id: "110665"
+    - department: "direction"
+      role: "Director"
+      name: "William Gaskill"
+      person_id: "110665"
     - department: "design"
       role: "costume designer"
       name: "Helene Pons"
@@ -219,6 +223,18 @@ people:
       person_id: "45824"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stephen Doncaster"
+      person_id: "101247"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -289,6 +305,9 @@ people:
     - role: "Associate Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -440,6 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Gaskill |
 | Staging | William Gaskill |
 | director (staging) | William Gaskill |
 
@@ -448,8 +468,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Stephen Doncaster |
+| Scenic Designer | Stephen Doncaster |
 | costume designer | Helene Pons |
 | lighting designer | Ralph Alswang |
 | scenic designer | Stephen Doncaster |
@@ -470,7 +493,7 @@ No music credits recorded.
 | Associate Press Representative | Robert Ganshaw |
 | Company Manager | Harold Kusell |
 | General Manager | Jack Schlissel, Roy A Somlyo |
-| Press Representative | Ben Kornzweig, David Powers, Harvey B Sabinson, Karl N Bernstein, Robert E Feinberg |
+| Press Representative | Ben Kornzweig, David Powers, Harvey B Sabinson, Harvey Sabinson, Karl N Bernstein, Robert E Feinberg |
 | Production Stage Manager | Leonard Patrick |
 | Stage Manager | Cameron MacCardell |
 | company manager | Harold Kusell |
@@ -520,3 +543,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Epitaph for George Dillon](https://en.wikipedia.org/wiki/Epitaph_for_George_Dillon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/epitaph-for-george-dillon-2712): opening-night credits, orchestra and understudies.

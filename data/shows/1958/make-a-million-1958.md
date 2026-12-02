@@ -215,6 +215,10 @@ people:
       role: "Staging"
       name: "Jerome Chodorov"
       person_id: "54786"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -235,6 +239,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Joel Spector"
@@ -279,6 +295,9 @@ people:
     - role: "Press Representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -409,6 +428,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Chodorov |
 | Staging | Jerome Chodorov |
 | director (staging) | Jerome Chodorov |
 
@@ -417,8 +437,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Ann Roth |
 | lighting designer | Paul Morrison |
 
@@ -435,7 +458,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Harry Essex |
 | General Manager | Paul Vroom |
-| Press Representative | David Lipsky, Phillip Bloom |
+| Press Representative | David Lipsky, Philip Bloom, Phillip Bloom |
 | Production Stage Manager | Bruce Laffey |
 | Stage Manager | Edgar Hess |
 | assistant stage manager | Edgar Hess |
@@ -484,3 +507,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/make-a-million-2705): opening-night credits, orchestra and understudies.

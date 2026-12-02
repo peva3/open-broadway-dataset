@@ -471,6 +471,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Camille Yarborough"
+      person_id: "ibdbp-camilleyarborough"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Eve"
       performer: "Elizabeth Hubbard"
@@ -565,8 +572,32 @@ people:
       role: "Music Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Musical and Choral Direction by"
+      name: "Colin Romoff"
+      person_id: "19336"
     - department: "writing"
       role: "bookwriter"
+      name: "Robert Alan Aurthur"
+      person_id: "93679"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert Alan Aurthur"
       person_id: "93679"
     - department: "direction"
@@ -593,6 +624,14 @@ people:
       role: "Choreographer"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Judd Mathison"
+      person_id: "60646"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mavis Ray"
+      person_id: "77282"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -619,6 +658,22 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Wig Design"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Wig Designer"
       name: "Bob Kelly"
       person_id: "12050"
   producers:
@@ -832,6 +887,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Myrna White |
 | Dancer | Pepsi Bethel |
 | Dancer | Phillip Stamps |
+| Dancer | Camille Yarborough |
 | Dancer; Policeman | Edward Thomas |
 | Dancer; Policeman | Ronald Platts |
 | Drummer | Montego Joe |
@@ -898,8 +954,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | John Berkman |
 | Choral Assistant to Mr. Romoff | Joseph Crawford |
+| Composer | Richard Adler |
+| Lyricist | Richard Adler |
 | Music Orchestrations | Irwin Kostal, Sid Ramin |
+| Music orchestrated by | Irwin Kostal, Sid Ramin |
 | Musical and Choral Direction | Colin Romoff |
+| Musical and Choral Direction by | Colin Romoff |
 | assistant conductor | John Berkman |
 | lyricist | Richard Adler |
 | musical director | Colin Romoff |
@@ -909,6 +969,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Judd Mathison |
+| Assistant. to the Choreographer | Mavis Ray |
 | Choreographer | Agnes de+Mille |
 | Director | Robert Lewis |
 | assistant to the choreographer | Mavis Ray |
@@ -921,9 +983,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | Wig Design | Bob Kelly |
+| Wig Designer | Bob Kelly |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Will Steven Armstrong |
 | wig designer | Bob Kelly |
@@ -1015,4 +1081,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kwamina](https://en.wikipedia.org/wiki/Kwamina) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kwamina-2889): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

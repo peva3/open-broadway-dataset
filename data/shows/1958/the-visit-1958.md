@@ -274,6 +274,10 @@ people:
       role: "Director"
       name: "Peter Brook"
       person_id: "89048"
+    - department: "direction"
+      role: "Lunt-Fontanne Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "production designer"
       name: "Teo Otto"
@@ -349,6 +353,15 @@ people:
     - role: "Company Manager"
       name: "Oscar E Olesen"
       person_id: "86216"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Associate Press Representative"
+      name: "Bob Ullman"
+      person_id: "12171"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -517,10 +530,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -617,6 +630,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Peter Brook |
+| Lunt-Fontanne Managing Director | Louis A Lotito |
 | director | Peter Brook |
 
 ## Design
@@ -636,11 +650,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
+| Advertising | Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Frank Hamilton, Howard Fischer, Jonathan Anderson, Lesley Hunt, Michael Chase |
+| Associate Press Representative | Bob Ullman |
 | Casting | Terry Fay |
 | Company Manager | Harold Kusell, Oscar E Olesen |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | John Maxtone Graham |
@@ -717,5 +732,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Visit (play)](https://en.wikipedia.org/wiki/The_Visit_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-visit-2690): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

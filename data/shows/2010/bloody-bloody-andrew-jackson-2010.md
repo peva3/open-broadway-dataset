@@ -319,12 +319,40 @@ people:
       role: "Associate Conductor"
       name: "Charlie Rosen"
       person_id: "17233"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Friedman"
+      person_id: "78676"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Friedman"
+      person_id: "78676"
+    - department: "music"
+      role: "Musical Director"
+      name: "Justin Levine"
+      person_id: "61580"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Friedman"
+      person_id: "78676"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gabriel Kahane"
+      person_id: "ibdbp-gabrielkahane"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Justin Levine"
+      person_id: "61580"
     - department: "writing"
       role: "bookwriter"
       name: "Alex Timbers"
       person_id: "2555"
     - department: "writing"
       role: "Writer"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alex Timbers"
       person_id: "2555"
     - department: "direction"
@@ -451,6 +479,38 @@ people:
       role: "Assistant Sound Designer"
       name: "Emma Wilk"
       person_id: "30924"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bart Fasbender"
+      person_id: "8616"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jon Collins"
+      person_id: "59017"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -515,6 +575,27 @@ people:
     - role: "Associate Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "Producer"
+      name: "Norton Herrick & Herrick Entertainment"
+      person_id: "ibdbp-nortonherrickherrickentertainment"
+    - role: "Producer"
+      name: "Susan Quint Gallin/Mary Lu Roffe/Jennifer Manocherian"
+      person_id: "ibdbp-susanquintgallinmaryluroffejennifermanocherian"
+    - role: "Producer"
+      name: "Universal Pictures Stage Productions"
+      person_id: "ibdbp-universalpicturesstageproductions"
+    - role: "Producer"
+      name: "Nancy C. Paduano/Harold Thau"
+      person_id: "ibdbp-nancycpaduanoharoldthau"
+    - role: "Producer"
+      name: "Toula C. Phillips"
+      person_id: "ibdbp-toulacphillips"
+    - role: "Associate Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "assistant stage manager"
       name: "Alaina Taylor"
@@ -582,6 +663,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing and Web Design"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "bass"
       performer: "Charlie Rosen"
@@ -778,10 +868,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -877,8 +967,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Charlie Rosen |
+| Composer | Michael Friedman |
 | Conductor | Justin Levine |
+| Lyricist | Michael Friedman |
 | Music Director | Justin Levine |
+| Music orchestrated by | Gabriel Kahane, Justin Levine, Michael Friedman |
+| Musical Director | Justin Levine |
 | composer | Michael Friedman |
 | orchestrator | Justin Levine |
 
@@ -901,17 +995,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Jon Collins |
 | Assistant Set Designer | Jonathan Collins |
 | Assistant Sound Designer | Emma Wilk |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Scenic Design | Michael Carnahan |
 | Associate Set Designer | Michael Carnahan |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Emily Rebholz |
+| Costume Designer | Emily Rebholz |
 | First Assistant Lighting Designer | Greg Bloxham |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Scenic Design | Donyale Werle |
+| Scenic Designer | Donyale Werle |
 | Second Assistant Lighting Designer | Carl Faber |
 | Sound Design | Bart Fasbender |
+| Sound Designer | Bart Fasbender |
 | assistant lighting designer | Carl Faber |
 | assistant scenic designer | Jon Collins |
 | associate costume designer | Sarah Laux |
@@ -927,9 +1029,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jeremy Scott Blaustein, John Johnson, Mandy Hackett, Michael Crea, Sue Wagner |
+| Associate Producer | Jeremy Scott Blaustein, John Johnson, Mandy Hackett, Michael Crea, SD Wagner, Sue Wagner |
 | Executive Producer | Joey Parnes |
-| Producer | Center Theatre Group, Harold Thau, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Mary Lu Roffe, Nancy C. Paduano, Norton Herrick &amp; Herrick Entertainment, Stewart F. Lane/Bonnie Comley, Susan Quint Gallin, The Public Theater |
+| Producer | Center Theatre Group, Harold Thau, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Mary Lu Roffe, Nancy C. Paduano, Nancy C. Paduano/Harold Thau, Norton Herrick & Herrick Entertainment, Norton Herrick &amp; Herrick Entertainment, Stewart F. Lane/Bonnie Comley, Susan Quint Gallin, Susan Quint Gallin/Mary Lu Roffe/Jennifer Manocherian, The Joseph Papp Public Theater / New York Shakespeare Festival, The Public Theater, Toula C. Phillips, Universal Pictures Stage Productions |
 | associate producer | SD Wagner |
 | executive producer | Joey Parnes |
 | producer | Jeffrey Richards |
@@ -939,16 +1041,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Madeline Felix |
 | Assistant Stage Manager | Alaina Taylor |
 | Casting | Carrie Gardner |
 | Company Manager | David Van+Zyll+de+Jong |
 | General Manager | Joey Parnes |
 | General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing and Web Design | SPOTCo, Inc. |
 | Interactive Marketing and Website Design | SpotCo |
 | Press Associate | Diana Rissetto, Elon Rutberg |
-| Press Representative | Alana Karpoff, Irene Gandy |
+| Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
 | advertising | Inc. Spotco |
@@ -1046,6 +1149,7 @@ Once in office, Jackson is faced with a plethora of problems, ranging from the N
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bloody Bloody Andrew Jackson](https://en.wikipedia.org/wiki/Bloody_Bloody_Andrew_Jackson) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bloody-bloody-andrew-jackson-bernard-b-jacobs-theatre-vault-0000013661): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bloody-bloody-andrew-jackson-488478): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

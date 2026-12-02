@@ -165,6 +165,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Chiambuane"
+      performer: "Harold Surratt"
+      person_id: "ibdbp-haroldsurratt"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -178,6 +184,10 @@ people:
       person_id: "78805"
     - department: "writing"
       role: "Playwright"
+      name: "Michael Jacobs"
+      person_id: "78805"
+    - department: "writing"
+      role: "Writer"
       name: "Michael Jacobs"
       person_id: "78805"
     - department: "direction"
@@ -316,6 +326,78 @@ people:
       role: "Assistant Projection Designer"
       name: "Dan Ozminkowski"
       person_id: "20721"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine McCarthy"
+      person_id: "28909"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Vita Tzykun"
+      person_id: "108096"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Shawn Duan"
+      person_id: "pbp-shawnduan"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Dan Ozminkowski"
+      person_id: "20721"
   producers:
     - role: "producer"
       name: "Ostar Productions"
@@ -389,6 +471,21 @@ people:
     - role: "Producer"
       name: "Richard Jordan"
       person_id: "92859"
+    - role: "Producer"
+      name: "Matt Murphy/Suisman-Gasparian"
+      person_id: "ibdbp-mattmurphysuismangasparian"
+    - role: "Producer"
+      name: "Philip Geier/Donald Keough"
+      person_id: "ibdbp-philipgeierdonaldkeough"
+    - role: "Producer"
+      name: "Jennifer Manocherian/Wendy Federman"
+      person_id: "ibdbp-jennifermanocherianwendyfederman"
+    - role: "Producer"
+      name: "Barbara Freitag/Ergo Entertainment"
+      person_id: "ibdbp-barbarafreitagergoentertainment"
+    - role: "Producer"
+      name: "Max Onstage/Hugh Hysell/Richard Jordan"
+      person_id: "ibdbp-maxonstagehughhysellrichardjordan"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -450,6 +547,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -617,6 +720,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ben Joplin; Douglas Finch | Neal Bledsoe | Understudy/Swing |
 | Chiambuane | Harold J Surratt | Understudy/Swing |
+| Chiambuane | Harold Surratt | Understudy/Swing |
 | Douglas Finch; Thomas Buckle | Stevie Ray Dallimore | Understudy/Swing |
 | Julia Davidson; Katharine Keenan | Henny Russell | Understudy/Swing |
 | Nicole Halladay | Elizabeth Olsen | Understudy/Swing |
@@ -647,19 +751,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell, Patrick Bevilacqua |
 | Assistant Costume Designer | David Newell, Nicole Moody, Patrick Bevilacqua |
+| Assistant Projection Design | Dan Ozminkowski, Shawn Duan |
 | Assistant Projection Designer | Dan Ozminkowski, Shawn Duan |
+| Assistant Scenic Design | Frank McCullough, Lauren Alvarez |
 | Assistant Set Designer | Frank McCullough, Lauren Alvarez |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Projection Design | Austin Switser, Shawn E Boyle, Vita Tzykun |
 | Associate Projection Designer | Austin Switser, Shawn E Boyle, Vita Tzykun |
+| Associate Scenic Design | Orit Carroll |
 | Associate Set Designer | Orit Jacoby Carroll |
+| Associate Sound Design | Ashley Hanson |
 | Associate Sound Designer | Ashley Hanson |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine McCarthy |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | assistant costume designer | David Newell |
 | assistant projection designer | Dan Ozminkowski |
 | assistant scenic designer | Frank McCullough |
@@ -678,17 +795,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Freitag, Broadway+Across+America, Chase Mishkin, Donald Keough, Elsa Daspin Suisman, Ergo Entertainment, Eric Falkenstein, Hugh Hysell, Jamie deRoy, Jennifer Manocherian, Martha R. Gasparian, Matt Murphy, Max OnStage, Michael Filerman, Morris Berchard, Ostar Productions, Philip Geier, Randall L Wreghitt, Richard Jordan, Roy Furman, Stephanie P McClelland, Thomas S. Murphy, Wendy Federman |
+| Producer | Barbara Freitag, Barbara Freitag/Ergo Entertainment, Broadway+Across+America, Chase Mishkin, Donald Keough, Elsa Daspin Suisman, Ergo Entertainment, Eric Falkenstein, Hugh Hysell, Jamie deRoy, Jennifer Manocherian, Jennifer Manocherian/Wendy Federman, Martha R. Gasparian, Matt Murphy, Matt Murphy/Suisman-Gasparian, Max OnStage, Max Onstage/Hugh Hysell/Richard Jordan, Michael Filerman, Morris Berchard, Ostar Productions, Philip Geier, Philip Geier/Donald Keough, Randall L Wreghitt, Richard Jordan, Roy Furman, Stephanie P McClelland, Thomas S. Murphy, Wendy Federman |
 | producer | Ostar Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Laura Stanczyk |
 | Company Manager | Steven Lukens |
 | General Manager | 101 Productions, Ltd. |
+| General Press Representative | Boneau  Bryan Brown |
 | Marketing | HHC Marketing |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Production Manager | Juniper Street Productions |
@@ -758,4 +876,5 @@ The setting is the small art gallery of Katharine Keenan, where Thomas Buckle ha
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Impressionism (play)](https://en.wikipedia.org/wiki/Impressionism_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/impressionism-482092): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

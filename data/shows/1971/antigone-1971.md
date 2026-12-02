@@ -151,12 +151,54 @@ people:
       note: null
     - character: "Chorus"
       performer: "George Van Den Houten"
-      person_id: "pbp-georgevandenhouten"
+      person_id: "ibdbp-georgevandenhouten"
       billing: null
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Teiresias"
+      performer: "Ray Fry"
+      person_id: "91512"
+      covers: null
+      start: null
+      end: null
+    - character: "Ismene"
+      performer: "Diana Kirkwood"
+      person_id: "23288"
+      covers: null
+      start: null
+      end: null
+    - character: "Choragos"
+      performer: "Macon McCalman"
+      person_id: "71213"
+      covers: null
+      start: null
+      end: null
+    - character: "Haemon"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Antigone, Female Chorus Leader"
+      performer: "Myra Rubin"
+      person_id: "83138"
+      covers: null
+      start: null
+      end: null
+    - character: "Creon"
+      performer: "George Van Den Houten"
+      person_id: "ibdbp-georgevandenhouten"
+      covers: null
+      start: null
+      end: null
+    - character: "Chorus"
+      performer: "Frank T Wells"
+      person_id: "36004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -166,6 +208,10 @@ people:
       person_id: "70157"
     - department: "music"
       role: "Incidental Music"
+      name: "Lukas Foss"
+      person_id: "70157"
+    - department: "music"
+      role: "Incidental music by"
       name: "Lukas Foss"
       person_id: "70157"
     - department: "writing"
@@ -208,6 +254,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -215,6 +273,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -222,6 +283,9 @@ people:
     - role: "Production Stage Manager"
       name: "Barbara Mae Phillips"
       person_id: "8431"
+    - role: "Stage Manager"
+      name: "Jean-Daniel Noland"
+      person_id: "pbp-jeandanielnoland"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -273,11 +337,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -344,7 +406,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antigone, Female Chorus Leader | Myra Rubin | Understudy/Swing |
+| Choragos | Macon McCalman | Understudy/Swing |
+| Chorus | Frank T Wells | Understudy/Swing |
+| Creon | George Van Den Houten | Understudy/Swing |
+| Haemon | Robert Phalen | Understudy/Swing |
+| Ismene | Diana Kirkwood | Understudy/Swing |
+| Teiresias | Ray Fry | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -359,6 +429,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lukas Foss |
+| Incidental music by | Lukas Foss |
 | composer (incidental music) | Lukas Foss |
 
 ## Direction and Choreography
@@ -373,8 +444,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Jane Greenwood |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -383,7 +457,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -391,6 +465,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Jean-Daniel Noland |
 | production stage manager | Barbara Mae Phillips |
 
 ## Orchestra
@@ -429,16 +504,16 @@ As Antigone mourns her brothers who have murdered each other in a civil war, she
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/antigone-vivian-beaumont-theatre-vault-0000011287): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/antigone-3605): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

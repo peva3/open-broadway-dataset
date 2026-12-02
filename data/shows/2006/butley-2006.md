@@ -170,6 +170,10 @@ people:
       role: "Playwright"
       name: "Simon Gray"
       person_id: "100283"
+    - department: "writing"
+      role: "Writer"
+      name: "Simon Gray"
+      person_id: "100283"
     - department: "direction"
       role: "assistant director"
       name: "Michael Matthews"
@@ -190,6 +194,10 @@ people:
       role: "Huntington Theatre Company Managing Director"
       name: "Michael Maso"
       person_id: "pbp-michaelmaso"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Matthews"
+      person_id: "78945"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -270,6 +278,46 @@ people:
       role: "Assistant Wig Designer"
       name: "Carole Morales"
       person_id: "14874"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David S Baker"
+      person_id: "22233"
+    - department: "design"
+      role: "Assistant Wig Design"
+      name: "Carole Morales"
+      person_id: "14874"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
@@ -319,6 +367,18 @@ people:
     - role: "Assistant Producer"
       name: "Sue Wagner"
       person_id: "101953"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
+    - role: "Producer"
+      name: "Barbara Manocherian/Larry Hirschhorn"
+      person_id: "ibdbp-barbaramanocherianlarryhirschhorn"
+    - role: "Producer"
+      name: "Jeffrey Sine/Frederick Zollo"
+      person_id: "ibdbp-jeffreysinefrederickzollo"
+    - role: "Assistant Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -386,6 +446,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Stage Manager"
+      name: "Elizabeth Miller"
+      person_id: "29680"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,6 +679,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Matthews |
 | Director | Nicholas Martin |
 | Huntington Theatre Company Artistic Director | Nicholas Martin |
 | Huntington Theatre Company Managing Director | Michael Maso |
@@ -620,16 +690,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michelle Matland |
 | Assistant Costume Designer | Michelle Matland |
 | Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Scenic Design | Kevin Judge |
 | Assistant Set Designer | Kevin Judge |
+| Assistant Sound Design | David S Baker |
 | Assistant Sound Designer | David S Baker |
+| Assistant Wig Design | Carole Morales |
 | Assistant Wig Designer | Carole Morales |
+| Associate Lighting Design | Stephen Boulmetis |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Scenic Design | Alexander Dodge |
+| Scenic Designer | Alexander Dodge |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | Wig Design | David Brian Brown |
 | assistant costume designer | Michelle Matland |
 | assistant scenic designer | Kevin Judge |
@@ -645,10 +725,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | Sue Wagner |
+| Assistant Producer | SD Wagner, Sue Wagner |
 | Associate Producer | Tommy DeMaio |
 | Executive Producer | Joey Parnes |
-| Producer | Barbara Freitag, Barbara Manocherian, Chase Mishkin, Debra Black, Elizabeth I McCann, Eric Falkenstein, Frederick Zollo, Huntington Theatre Company, Jeffrey A. Sine, Larry Hirschhorn, Stephanie P McClelland |
+| Producer | Barbara Freitag, Barbara Manocherian, Barbara Manocherian/Larry Hirschhorn, Chase Mishkin, Debra Black, Elizabeth I McCann, Eric Falkenstein, Frederick Zollo, Huntington Theatre Company, Jeffrey A. Sine, Jeffrey Sine/Frederick Zollo, Larry Hirschhorn, Stephanie McClelland, Stephanie P McClelland |
 | executive producer | Joey Parnes |
 | producer | Frederick Zollo |
 
@@ -656,16 +736,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kit Ingui |
 | Assistant General Manager | John Johnson |
 | Assistant Stage Manager | Elizabeth Miller |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Kim Sellon |
 | General Manager | Joey Parnes |
-| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Matt Ross |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jackie Green, Matt Ross |
 | Marketing | TMG - The Marketing Group |
 | Production Stage Manager | Michael McGoff |
+| Stage Manager | Elizabeth Miller |
 | advertising | Inc. Spotco |
 | assistant company manager | Kit Ingui |
 | casting | Jack Bowdan |
@@ -738,5 +819,6 @@ Butley, a university professor, shares his office and his flat with his former s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Butley (play)](https://en.wikipedia.org/wiki/Butley_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/butley-booth-theatre-vault-0000001658): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/butley-428680): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

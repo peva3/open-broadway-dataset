@@ -216,6 +216,14 @@ people:
       role: "New Adaptation"
       name: "Wendy Kesselman"
       person_id: "pbp-wendykesselman"
+    - department: "writing"
+      role: "Writer"
+      name: "Frances Goodrich"
+      person_id: "34643"
+    - department: "writing"
+      role: "Writer"
+      name: "Albert Hackett"
+      person_id: "2097"
     - department: "direction"
       role: "director"
       name: "James Lapine"
@@ -304,6 +312,26 @@ people:
       role: "Survivors of the Shoah Visual History Foundation Founder and Chairman"
       name: "Steven Spielberg"
       person_id: "101713"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "James D Stern"
@@ -332,6 +360,12 @@ people:
     - role: "Associate Producer"
       name: "James D Stern"
       person_id: "51385"
+    - role: "Producer"
+      name: "Amy Nederlander-Case"
+      person_id: "ibdbp-amynederlandercase"
+    - role: "Assistant to the Producer"
+      name: "Jeff Klein"
+      person_id: "54190"
   crew:
     - role: "assistant stage manager"
       name: "Bart Kahn"
@@ -393,6 +427,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Stage Manager"
+      name: "Greg Schanuel"
+      person_id: "41908"
+    - role: "Casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -731,10 +780,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -834,11 +883,16 @@ No music credits recorded.
 | Assistant Set Designer | James C. Feng, Nancy Thun |
 | Assistant Sound Designer | Michael Creason |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-up Design | Kathy Pomerantz |
 | Scenic Design | Adrianne Lobel |
+| Scenic Designer | Adrianne Lobel |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Survivors of the Shoah Visual History Foundation Founder and Chairman | Steven Spielberg |
 | Wig Design | Paul Huntley |
 | costume designer | Martin Pakledinaz |
@@ -851,8 +905,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Jeff Klein |
 | Associate Producer | Harriet Newman Leve, James D Stern |
-| Producer | Amy Nederlander, David Stone, Hal Luftig, Jon B Platt, Jujamcyn Theaters |
+| Producer | Amy Nederlander, Amy Nederlander-Case, David Stone, Hal Luftig, Jon B Platt, Jujamcyn Theaters |
 | assistant to the producer | Jeff Klein |
 | producer (in association with) | James D Stern |
 
@@ -860,15 +915,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Ilene Starger |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Marcia Goldberg |
-| General Manager | Stuart Thompson Productions |
+| General Manager | Stuart Thompson, Stuart Thompson Productions |
 | General Press Representative | The Publicity Office |
 | Marketing | FourFront, Inc. |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | David Hyslop |
-| Stage Manager | Gregory Schanuel |
+| Stage Manager | Greg Schanuel, Gregory Schanuel |
 | advertising | Inc. Spotco |
 | assistant stage manager | Bart Kahn |
 | casting | Ilene Starger |
@@ -954,6 +1009,7 @@ Frances Goodrich and Albert Hackett's play is based on the true story of a young
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-diary-of-anne-frank-4764): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -351,6 +351,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Count Fosco"
+      performer: "Norman Large"
+      person_id: "85432"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -402,10 +408,46 @@ people:
       role: "Orchestrations"
       name: "David Cullen"
       person_id: "21650"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Zippel"
+      person_id: "22452"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Orchestration Supervised by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Simon Lee"
+      person_id: "100288"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "music"
+      role: "Conductor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Wilkie Collins"
       person_id: "109910"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charlotte Jones"
+      person_id: "17320"
     - department: "direction"
       role: "u.k. fight director"
       name: "Malcom Ranson"
@@ -438,6 +480,14 @@ people:
       role: "UK Fight Director"
       name: "Malcolm Ranson"
       person_id: "pbp-malcolmranson"
+    - department: "direction"
+      role: "U.K. Fight Director"
+      name: "Malcolm Ranson"
+      person_id: "pbp-malcolmranson"
+    - department: "direction"
+      role: "U.S. Fight Director"
+      name: "Tom Schall"
+      person_id: "105601"
     - department: "design"
       role: "u.k. associate lighting designer"
       name: "David Howe"
@@ -542,6 +592,62 @@ people:
       role: "Assistant Sound Designer"
       name: "Jeremy Lee"
       person_id: "54741"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "U.S. Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "U.K. Associate Lighting Design"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jared Sayeg"
+      person_id: "53072"
+    - department: "design"
+      role: "U.S. Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "U.K. Associate Costume Design"
+      name: "Margie Bailey"
+      person_id: "72806"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Paul Gatehouse"
+      person_id: "87626"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Projection Realisation and System Design by"
+      name: "Mesmer"
+      person_id: "78333"
   producers:
     - role: "producer (in association with)"
       name: "Clear Channel Entertainment"
@@ -588,6 +694,12 @@ people:
     - role: "Associate Producer"
       name: "Stage Entertainment"
       person_id: "pbp-stageentertainment"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Bernie Abrams"
+      person_id: "ibdbp-bernieabrams"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -655,6 +767,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "percussion"
       performer: "Daniel Haskins"
@@ -751,6 +869,18 @@ people:
     - instrument: "Viola"
       performer: "Debra Shufelt Dine"
       person_id: "22746"
+      chair: null
+    - instrument: "Horn"
+      performer: "Russ Rizner"
+      person_id: "96907"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Flute/ Piccolo/ Alto Flute/ Bass Flute"
+      performer: "Kathleen Nester"
+      person_id: "62537"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1001,10 +1131,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1083,6 +1213,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anne Catherick | Elizabeth Loyacano | Understudy/Swing |
 | Count Fosco | Daniel Marcus | Understudy/Swing |
 | Count Fosco | Norman A Large | Understudy/Swing |
+| Count Fosco | Norman Large | Understudy/Swing |
 | Laura Fairlie | Elena Shaddow | Understudy/Swing |
 | Laura Fairlie | Jennifer Hope Wills | Understudy/Swing |
 | Marian Halcombe | Lisa Brescia | Understudy/Swing |
@@ -1112,8 +1243,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Mat Eisenstein |
 | Associate Conductor | Milton Granger |
-| Conductor | Kristen Allen Blodgette |
-| Musical Director | Kristen Allen Blodgette |
+| Associate Musical Supervisor | Kristen Blodgette |
+| Composer | Andrew Lloyd+Webber |
+| Conductor | Kristen Allen Blodgette, Kristen Blodgette |
+| Lyricist | David Zippel |
+| Music orchestrated by | David Cullen |
+| Musical Director | Kristen Allen Blodgette, Kristen Blodgette |
+| Musical Supervisor | Simon Lee |
+| Orchestration Supervised by | Andrew Lloyd+Webber |
 | Orchestration Supervisor | Andrew Lloyd+Webber |
 | Orchestrations | David Cullen |
 | assistant conductor | Mat Eisenstein |
@@ -1130,6 +1267,8 @@ No guest appearances recorded.
 | Director | Trevor Nunn |
 | Fight Director | Thomas Schall |
 | Movement Director | Wayne McGregor |
+| U.K. Fight Director | Malcolm Ranson |
+| U.S. Fight Director | Tom Schall |
 | UK Fight Director | Malcolm Ranson |
 | choreographer | Wayne McGregor |
 | director | Trevor Nunn |
@@ -1140,15 +1279,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert J Martin |
 | Assistant Costume Designer | Robert J Martin |
+| Assistant Lighting Design | Jared Sayeg |
 | Assistant Lighting Designer | Jared Sayeg |
+| Assistant Sound Design | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
+| Associate Sound Design | Paul Gatehouse |
 | Associate Sound Designer | Paul Gatehouse |
 | Costume Design | William Dudley |
+| Costume Designer | William Dudley |
 | Lighting Design | Paul Pyant |
+| Lighting Designer | Paul Pyant |
 | Projection Realisation and System Design | Mesmer |
+| Projection Realisation and System Design by | Mesmer |
+| Scenic Designer | William Dudley |
 | Sound Design | Mick Potter |
+| Sound Designer | Mick Potter |
+| U.K. Associate Costume Design | Margie Bailey |
+| U.K. Associate Lighting Design | David Howe |
+| U.S. Associate Costume Design | Scott Traugott |
+| U.S. Associate Lighting Design | Vivien Leone |
 | UK Associate Costume Designer | Margie Bailey |
 | UK Associate Lighting Designer | David Howe |
 | US Associate Costume Designer | Scott Traugott |
@@ -1172,7 +1325,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Stage Entertainment |
-| Producer | Bernard Abrams, Bill Rollnick, Bob Boyett, Clear Channel Entertainment, Jon Avnet, Lawrence Horowitz, Michael Speyer, Nederlander Presentations Inc, Ostar Productions, Ralph Guild, Sonia Friedman Productions, The Really Useful White Company, Inc. |
+| Producer | Bernard Abrams, Bernie Abrams, Bill Rollnick, Bob Boyett, Boyett Ostar Productions, Clear Channel Entertainment, Jon Avnet, Lawrence Horowitz, Michael Speyer, Nederlander Presentations Inc, Ostar Productions, Ralph Guild, Sonia Friedman Productions, The Really Useful White Company, Inc. |
 | producer | Michael Speyer |
 | producer (in association with) | Clear Channel Entertainment |
 
@@ -1180,7 +1333,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Megan Trice |
 | Assistant Stage Manager | Kevin Bertolacci |
 | Casting | Jim Carnahan |
@@ -1188,7 +1341,7 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing |
-| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Lisa Dawn Cave |
 | advertising | Inc. Serino Coyne |
@@ -1208,10 +1361,12 @@ No guest appearances recorded.
 | Bassoon | Michael Green |
 | Cello | Dorothy Lawson, Sarah Seiver |
 | Clarinet/Bass Clarinet | Paul Garment |
+| Flute/ Piccolo/ Alto Flute/ Bass Flute | Kathleen Nester |
 | Flute/Piccolo/Alto Flute/Bass Flute | Kathleen Nester |
-| Horn | Russell Rizner, Shelagh Abate |
+| Horn | Russ Rizner, Russell Rizner, Shelagh Abate |
 | Keyboard | Ann Gerschefski, Mat Eisenstein, Milton Granger |
 | Oboe/E. Horn | David Young |
+| Oboe/English Horn | David Young |
 | Percussion | Daniel Haskins |
 | Viola | David Blinn, Debra Shufelt Dine |
 | acoustic bass/electric bass | Jeff Cooper |
@@ -1318,6 +1473,7 @@ Marian shortly is woken up by Count Fosco, who tells her that Laura was walking 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Woman in White (musical)](https://en.wikipedia.org/wiki/The_Woman_in_White_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-woman-in-white-400390): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

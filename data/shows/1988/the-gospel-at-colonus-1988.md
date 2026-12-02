@@ -227,6 +227,18 @@ people:
       role: "lyricist"
       name: "Bob Telson"
       person_id: "12165"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Telson"
+      person_id: "12165"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Breuer"
+      person_id: "65573"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lee Breuer"
+      person_id: "65573"
     - department: "direction"
       role: "director"
       name: "Lee Breuer"
@@ -261,6 +273,22 @@ people:
       person_id: "pbp-davidhewitt"
     - department: "design"
       role: "Sound Design"
+      name: "Ron Lorman"
+      person_id: "95646"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ghretta Hynd"
+      person_id: "40404"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Julie Archer"
+      person_id: "61134"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Hewitt"
+      person_id: "pbp-davidhewitt"
+    - department: "design"
+      role: "Sound Designer"
       name: "Ron Lorman"
       person_id: "95646"
   producers:
@@ -300,6 +328,9 @@ people:
     - role: "Original Producer"
       name: "Brooklyn Academy of Music"
       person_id: "pbp-brooklynacademyofmusic"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
   crew:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -337,7 +368,50 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-  orchestra: []
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+  orchestra:
+    - instrument: "Guitar"
+      performer: "Sam Butler Jr."
+      person_id: "98047"
+      chair: null
+    - instrument: "Drums"
+      performer: "Leroy Clouden"
+      person_id: "ibdbp-leroyclouden"
+      chair: null
+    - instrument: "Organ"
+      performer: "Butch Heyward"
+      person_id: "ibdbp-butchheyward"
+      chair: null
+    - instrument: "Piano and Synthesizer"
+      performer: "Bob Telson"
+      person_id: "12165"
+      chair: null
+    - instrument: "Trombone"
+      performer: "David Sacks"
+      person_id: "ibdbp-davidsacks"
+      chair: null
+    - instrument: "Saxophones"
+      performer: "John Hagen"
+      person_id: "ibdbp-johnhagen"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Chris Royal"
+      person_id: "ibdbp-chrisroyal"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lincoln Schleifer"
+      person_id: "ibdbp-lincolnschleifer"
+      chair: null
+    - instrument: "Alto Saxophone and Slide Guitar"
+      performer: "Josh Shneider"
+      person_id: "ibdbp-joshshneider"
+      chair: null
+    - instrument: "Harmonica"
+      performer: "Don Brooks"
+      person_id: "ibdbp-donbrooks"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -399,7 +473,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -501,6 +574,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bob Telson |
+| Lyricist | Lee Breuer |
 | lyricist | Bob Telson |
 
 ## Direction and Choreography
@@ -515,8 +590,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ghretta Hynd |
+| Costume Designer | Ghretta Hynd |
 | Lighting Design | Julie Archer |
+| Lighting Designer | Julie Archer |
 | Sound Design | David Hewitt, Ron Lorman |
+| Sound Designer | David Hewitt, Ron Lorman |
 | costume designer | Ghretta Hynd |
 | lighting designer | Julie Archer |
 | sound designer | Ron Lorman |
@@ -528,7 +606,7 @@ No guest appearances recorded.
 | Associate Producer | The Boys' and Girls' Club of Newark, Inc. |
 | Executive Producer | David, Strong, Warner, Inc. |
 | Original Producer | Brooklyn Academy of Music |
-| Producer | Fifth Avenue Productions, Liza Lorwin, Louis Busch Hager, Playhouse Square Center, The+Dodgers |
+| Producer | Dodger Productions, Fifth Avenue Productions, Liza Lorwin, Louis Busch Hager, Playhouse Square Center, The+Dodgers |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Fifth Avenue Productions |
@@ -538,7 +616,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dwight R. B. Cook |
 | Company Manager | Douglas C Baker |
 | General Press Representative | The Joshua Ellis Office |
@@ -553,7 +631,18 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Alto Saxophone and Slide Guitar | Josh Shneider |
+| Bass | Lincoln Schleifer |
+| Drums | Leroy Clouden |
+| Guitar | Sam Butler Jr. |
+| Harmonica | Don Brooks |
+| Organ | Butch Heyward |
+| Piano and Synthesizer | Bob Telson |
+| Saxophones | John Hagen |
+| Trombone | David Sacks |
+| Trumpet | Chris Royal |
 
 ## Other Credits
 
@@ -609,7 +698,6 @@ Soulful and stirring, The Gospel at Colonus reimagines the story of Oedipus as t
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -618,5 +706,6 @@ Soulful and stirring, The Gospel at Colonus reimagines the story of Oedipus as t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gospel at Colonus](https://en.wikipedia.org/wiki/The_Gospel_at_Colonus) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-gospel-at-colonus-lunt-fontanne-theatre-vault-0000005030): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-gospel-at-colonus-4498): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

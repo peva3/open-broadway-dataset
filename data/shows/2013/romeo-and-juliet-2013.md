@@ -280,6 +280,10 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -408,6 +412,58 @@ people:
       role: "Assistant Hair Designer"
       name: "Troy Beard"
       person_id: "pbp-troybeard"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Veronica Spink"
+      person_id: "107045"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Sexton"
+      person_id: "22266"
   producers:
     - role: "producer"
       name: "Jon B Platt"
@@ -457,6 +513,12 @@ people:
     - role: "Associate Producer"
       name: "David &amp; Michelle Williams"
       person_id: "pbp-davidampmichellewilliams"
+    - role: "Associate Producer"
+      name: "Willette Klausner"
+      person_id: "ibdbp-willetteklausner"
+    - role: "Associate Producer"
+      name: "David & Michelle Williams"
+      person_id: "ibdbp-davidmichellewilliams"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -503,6 +565,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra:
     - instrument: "cello"
       performer: "Tahirah Whittington"
@@ -758,18 +823,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Holly Cain |
 | Assistant Costume Designer | Holly Cain |
 | Assistant Hair Designer | Troy Beard |
+| Assistant Lighting Design | David Sexton |
 | Assistant Lighting Designer | David Sexton |
+| Assistant Scenic Design | Jerome Martin, Lauren Alvarez, Veronica Spink |
 | Assistant Scenic Designer | Jerome Martin, Lauren Alvarez, Veronica Spink |
+| Associate Lighting Design | Rob Ross |
 | Associate Lighting Designer | Rob Ross |
+| Associate Scenic Design | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Fabio Toblini |
+| Costume Designer | Fabio Toblini |
+| Hair Designer | David Brian Brown |
 | Hair/Wig Design | David Brian Brown |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Original Music & Sound Design | David Van+Tieghem |
 | Scenic Design | Jesse Poleshuck |
+| Scenic Designer | Jesse Poleshuck |
+| Sound Designer | David Van+Tieghem |
 | assistant costume designer | Holly Cain |
 | assistant lighting designer | David Sexton |
 | assistant scenic designer | Veronica Spink |
@@ -786,7 +862,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Andrew Carlberg, David &amp; Michelle Williams, Marvet Britto, Willette Murphy Klausner |
+| Associate Producer | Andrew Carlberg, David & Michelle Williams, David &amp; Michelle Williams, Marvet Britto, Willette Klausner, Willette Murphy Klausner |
 | Producer | Alia Jones-Harvey, James L Nederlander, Jon B Platt, Merritt Forrest Baer, Paula Marie Black, Stephen C. Byrd, Stewart F. Lane/Bonnie Comley, Susan Bristow LLC, Terry Allen Kramer |
 | associate producer | Michelle Williams |
 | producer | Jon B Platt |
@@ -800,7 +876,7 @@ No guest appearances recorded.
 | Company Manager | Bobby Driggers |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | The Hartman Group |
-| Press Representative | Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
+| Press Representative | Michael Hartman, Nicole Capatasto, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Robert Witherow |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -883,4 +959,5 @@ Friar John, however, is unable to deliver the message about Juliet to Romeo beca
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-richard-rodgers-theatre-vault-0000014005): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/romeo-and-juliet-494555): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

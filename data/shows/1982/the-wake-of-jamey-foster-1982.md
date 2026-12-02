@@ -151,6 +151,10 @@ people:
       role: "Director"
       name: "Ulu Grosbard"
       person_id: "106405"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John Gilliss"
+      person_id: "57557"
     - department: "design"
       role: "sound designer"
       name: "David Rapkin"
@@ -181,6 +185,22 @@ people:
       person_id: "54612"
     - department: "design"
       role: "Sound Design"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
       name: "David Rapkin"
       person_id: "22182"
   producers:
@@ -251,6 +271,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,6 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John Gilliss |
 | Director | Ulu Grosbard |
 | assistant to the director | John Gilliss |
 
@@ -379,9 +403,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | David Rapkin |
+| Sound Designer | David Rapkin |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Santo Loquasto |
@@ -400,7 +428,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | McCorkle/Sturtevant |
 | Company Manager | Susan Bell |
 | General Manager | James Walsh |
@@ -456,3 +484,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wake-of-jamey-foster-4188): opening-night credits, orchestra and understudies.

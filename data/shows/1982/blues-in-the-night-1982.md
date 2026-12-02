@@ -138,6 +138,26 @@ people:
       role: "Vocal Arrangements"
       name: "Chapman Roberts"
       person_id: "15817"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Additional Vocal Arrangements by"
+      name: "Sy Johnson"
+      person_id: "102446"
+    - department: "music"
+      role: "Conductor"
+      name: "Charles Coleman"
+      person_id: "16100"
     - department: "direction"
       role: "assistant to the director"
       name: "Gary Easterling"
@@ -150,6 +170,10 @@ people:
       role: "Director"
       name: "Sheldon Epps"
       person_id: "99678"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gary Easterling"
+      person_id: "37692"
     - department: "design"
       role: "sound designer"
       name: "Bill Merrill"
@@ -190,6 +214,22 @@ people:
       role: "Associate Lighting Design"
       name: "Jeff Davis"
       person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bill Merrill"
+      person_id: "11211"
   producers:
     - role: "producer"
       name: "Alan J Schuster"
@@ -212,6 +252,12 @@ people:
     - role: "Associate Producer"
       name: "Joshua Silver"
       person_id: "60375"
+    - role: "Producer"
+      name: "Alan J Schuster"
+      person_id: "1846"
+    - role: "Associate Producer"
+      name: "Elaine Brownstein"
+      person_id: "ibdbp-elainebrownstein"
   crew:
     - role: "stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -261,6 +307,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Stage Manager"
+      name: "Zoya Wyeth"
+      person_id: "112642"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,12 +450,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Sy Johnson |
+| Additional Vocal Arrangements by | Sy Johnson |
 | Co-Musical Director | Sy Johnson |
-| Conductor | Charles H Coleman |
+| Conductor | Charles Coleman, Charles H Coleman |
 | Music Orchestrations | Sy Johnson |
-| Musical Director | Chapman Roberts |
+| Musical Director | Chapman Roberts, Sy Johnson |
 | Musical Supervisor | Chapman Roberts |
+| Orchestrator | Sy Johnson |
 | Vocal Arrangements | Chapman Roberts |
+| Vocal arrangements by | Chapman Roberts |
 | conductor | Charles Coleman |
 | music arranger | Sy Johnson |
 
@@ -411,6 +466,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Gary Easterling |
 | Director | Sheldon Epps |
 | assistant to the director | Gary Easterling |
 | director | Sheldon Epps |
@@ -421,9 +477,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Jeff Davis |
 | Costume Design | David Murin |
+| Costume Designer | David Murin |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | John Falabella |
+| Scenic Designer | John Falabella |
 | Sound Design | Bill Merrill |
+| Sound Designer | Bill Merrill |
 | associate lighting designer | "ii" Jeff Davis |
 | costume designer | David Murin |
 | lighting designer | Ken Billington |
@@ -434,8 +494,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Joshua Silver |
-| Producer | Alan Schuster, Fred H. Krones, Mitchell Maxwell, M² Entertainment, Inc. |
+| Associate Producer | Elaine Brownstein, Joshua Silver |
+| Producer | Alan J Schuster, Alan Schuster, Fred H. Krones, Mitchell Maxwell, M² Entertainment, Inc. |
 | associate producer | Joshua Silver |
 | producer | Alan J Schuster |
 
@@ -443,13 +503,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | David Brunetti |
 | Casting | Chapman Roberts, Jim Pitt |
 | Company Manager | Paul Matwiow |
 | General Manager | M² Entertainment, Inc. |
 | General Press Representative | Jacksina and Freedman |
-| Production Stage Manager | Zoya Kachadurian |
+| Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | Stage Manager | William D. Buxton, Jr. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | David Brunetti |
@@ -513,4 +573,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blues in the Night (musical)](https://en.wikipedia.org/wiki/Blues_in_the_Night_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blues-in-the-night-rialto-theatre-vault-0000010025): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blues-in-the-night-4860): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

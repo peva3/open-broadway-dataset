@@ -139,6 +139,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Judge Omar Gaffney, William R. Chumley, M.D."
+      performer: "Jeffrey Hayenga"
+      person_id: "54301"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +154,10 @@ people:
       person_id: "75666"
     - department: "writing"
       role: "Playwright"
+      name: "Mary Chase"
+      person_id: "75666"
+    - department: "writing"
+      role: "Writer"
       name: "Mary Chase"
       person_id: "75666"
     - department: "direction"
@@ -198,6 +208,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "Thomas Mygatt"
+      person_id: "pbp-thomasmygatt"
     - department: "design"
       role: "set designer"
       name: "David Rockwell"
@@ -262,6 +280,46 @@ people:
       role: "Assistant to the Scenic Designer"
       name: "Charles Corcoran"
       person_id: "16117"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Hawthorn"
+      person_id: "2495"
   producers:
     - role: "producer"
       name: "Don Gregory"
@@ -315,6 +373,15 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,6 +551,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Duane Wilson; Lyman Sanderson, M.D.; E.J. Lofgren | Matt Harrington | Understudy/Swing |
+| Judge Omar Gaffney, William R. Chumley, M.D. | Jeffrey Hayenga | Understudy/Swing |
 | Judge Omar Gaffney; William R. Chumley, M.D. | Jeff Hayenga | Understudy/Swing |
 | Myrtle Mae Simmons; Ruth Kelly, R.N. | Emily Althaus | Understudy/Swing |
 | Veta Louise Simmons; Mrs. Ethel Chauvenet; Betty Chumley | Glynis Bell | Understudy/Swing |
@@ -504,6 +572,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director | Scott Ellis |
 | Assistant Director | Lee Kasper |
 | Director | Scott Ellis |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
@@ -512,6 +581,7 @@ No music credits recorded.
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
 | Roundabout Director of Marketing & Sales Promotion | Thomas Mygatt |
+| Roundabout Director of Marketing and Sales Promotion | Thomas Mygatt |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -522,15 +592,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Scenic Designer | Charles Corcoran, TJ Greenway |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Design | Dick Jaris |
 | Associate Scenic Designer | Richard Jaris |
+| Associate Sound Design | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music & Sound Design | Obadiah Eaves |
+| Scenic Designer | David Rockwell |
+| Sound Designer | Obadiah Eaves |
 | costumes designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
 | lighting designer | Kenneth Posner |
@@ -548,13 +628,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan, Stephen Kopel |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | James Lawson |
 | General Manager | Maggie Cantrick, Sydney Beers |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
 | production stage manager | Arthur Gaffin |
@@ -616,4 +696,5 @@ When Elwood shows up at the sanitarium looking for his lost friend Harvey, it se
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harvey (play)](https://en.wikipedia.org/wiki/Harvey_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/harvey-491285): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

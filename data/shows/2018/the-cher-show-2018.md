@@ -359,6 +359,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colleen"
+      performer: "Marija Juliette Abney"
+      person_id: "ibdbp-marijajulietteabney"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Star; Lady"
       performer: "Dee Roscioli"
@@ -438,6 +445,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Michal Kolaczkowski"
+      person_id: "ibdbp-michalkolaczkowski"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Colby Q. Lindeman"
+      person_id: "pbp-colbyqlindeman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kristin Yancy"
+      person_id: "pbp-kristinyancy"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -481,6 +506,22 @@ people:
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrew Resnick"
+      person_id: "4784"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rick Elice"
+      person_id: "93317"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -537,6 +578,30 @@ people:
       role: "Associate Choreographer"
       name: "Mark Myars"
       person_id: "74743"
+    - department: "direction"
+      role: "Finale Co-Choreographer"
+      name: "Jon Rua"
+      person_id: "59062"
+    - department: "direction"
+      role: "Finale Co-Choreographer"
+      name: "Nick Kenkel"
+      person_id: "84677"
+    - department: "direction"
+      role: "Finale Co-Choreographer"
+      name: "Karla Garcia"
+      person_id: "ibdbp-karlagarcia"
+    - department: "direction"
+      role: "Finale Co-Choreographer"
+      name: "Grady McLeod Bowman"
+      person_id: "41753"
+    - department: "direction"
+      role: "Finale Co-Choreographer"
+      name: "Olivia Cipolla"
+      person_id: "pbp-oliviacipolla"
+    - department: "direction"
+      role: "Finale Co-Choreographer"
+      name: "Martha Nichols"
+      person_id: "pbp-marthanichols"
     - department: "design"
       role: "costume designer"
       name: "Bob Mackie"
@@ -649,6 +714,90 @@ people:
       role: "Associate Makeup Designer"
       name: "Joya Giambrone"
       person_id: "pbp-joyagiambrone"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mary Hamrick Williamson"
+      person_id: "ibdbp-maryhamrickwilliamson"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Associate Makeup Design"
+      name: "Joya Giambrone"
+      person_id: "pbp-joyagiambrone"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Meriwether Snipes"
+      person_id: "ibdbp-meriwethersnipes"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Connor Wang"
+      person_id: "pbp-connorwang"
   producers:
     - role: "producer"
       name: "Flody Suarez"
@@ -723,6 +872,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Haley Wilson"
       person_id: "pbp-haleywilson"
+    - role: "General Manager"
+      name: "Baseline Theatrical"
+      person_id: "8650"
+    - role: "General Manager"
+      name: "Andy Jones"
+      person_id: "pbp-andyjones"
+    - role: "General Manager"
+      name: "Nick Lugo"
+      person_id: "84688"
+    - role: "Casting"
+      name: "Patrick Goodwin C.S.A."
+      person_id: "87185"
+    - role: "Press Representative"
+      name: "Rubenstein"
+      person_id: "pbp-rubenstein"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Andrew Resnick"
@@ -791,6 +955,18 @@ people:
     - instrument: "Bass"
       performer: "Julia Adamy"
       person_id: "pbp-juliaadamy"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Thad DeBrock"
+      person_id: "103631"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin 2"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1302,10 +1478,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1351,6 +1527,7 @@ No pre-Broadway engagement recorded.
 | Bridget; Ensemble | Carleigh Bettiol |
 | Cherelle; Ensemble | Jennifer Rias |
 | Cherelle; Female ET Reporter; Ensemble | Angel Reda |
+| Colleen | Marija Juliette Abney |
 | Colleen; Ensemble | Marija Abney |
 | Dave Clark Five; Digby the Writer; Ensemble | Christopher Vo |
 | Dave Clark Five; Ensemble | Charlie Williams |
@@ -1408,6 +1585,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Babe | Tory Trowbridge | Understudy/Swing |
 | Swing; Bob Mackie; Robert Altman; Frank; Gregg Allman; John Southall | Ryan Worsing | Understudy/Swing |
 | Swing; Sonny Bono; Rob Camilletti; Lee | Michael Tacconi | Understudy/Swing |
+| Understudy/Swing | Michal Kolaczkowski | Understudy/Swing |
+| Understudy/Swing | Colby Q. Lindeman | Understudy/Swing |
+| Understudy/Swing | Kristin Yancy | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1432,6 +1612,9 @@ No guest appearances recorded.
 | Conductor | Andrew Resnick |
 | Dance Music Arrangements | Daryl Waters, Zane Mark |
 | Music Director | Andrew Resnick |
+| Music orchestrated by | Daryl Waters |
+| Musical Director | Andrew Resnick |
+| Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
 | music director | Andrew Resnick |
 | orchestrations and arrangements | Daryl Waters |
@@ -1451,6 +1634,7 @@ No guest appearances recorded.
 | Co-Choreographer of "Strong Enough" | Nick Kenkel |
 | Co-Choreographer of "Woman's World" | Olivia Cipolla |
 | Director | Jason Moore |
+| Finale Co-Choreographer | Grady McLeod Bowman, Jon Rua, Karla Garcia, Martha Nichols, Nick Kenkel, Olivia Cipolla |
 | associate choreographer | Mark Myars |
 | associate director | Travis Greisler |
 | choreographer | Christopher Gattelli |
@@ -1460,23 +1644,40 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Jenks, Meriwether Snipes, Michelle Ridley |
 | Assistant Costume Designer | Amanda Jenks, M. Meriwether Snipes, Michelle Ridley |
+| Assistant Lighting Design | Timothy Reed |
 | Assistant Lighting Designer | Timothy Reed |
+| Assistant Scenic Design | A Ram Kim |
 | Assistant Set Designer | A Ram Kim |
+| Assistant Sound Design | Connor Wang |
 | Assistant Sound Designer | Connor Wang |
 | Assistant Video Designer | Johnny Moreno |
+| Associate Costume Design | Brian J Bustos, Sarah Laux |
 | Associate Costume Designer | Brian J Bustos, Sarah Laux |
+| Associate Hair and Wig Design | Rachael Geier |
+| Associate Lighting Design | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
+| Associate Makeup Design | Joya Giambrone |
 | Associate Makeup Designer | Joya Giambrone |
+| Associate Scenic Design | Mary Hamrick Williamson |
 | Associate Set Designer | Mary Hamrick |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Associate Video Designer | Brian McMullen |
 | Associate Wig & Hair Designer | Rachael Geier |
 | Costume Design | Bob Mackie |
+| Costume Designer | Bob Mackie |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
+| Make-up Designer | Cookie Jordan |
 | Makeup Designer | Cookie Jordan |
+| Projection Designer | Darrel Maloney |
+| Scenic Designer | Brett J Banakis, Christine Jones |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | Video & Projection Design | Darrel Maloney |
 | costume designer | Bob Mackie |
 | hair and wig design | Charles G LaPointe |
@@ -1501,10 +1702,11 @@ No guest appearances recorded.
 | Advertising | RPM |
 | Assistant Company Manager | Andrew Fick |
 | Assistant Stage Manager | Haley Wilson, Tiffany N. Robinson |
-| Casting | Patrick Goodwin, Telsey + Company |
+| Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Roseanna Sharrow |
+| General Manager | Andy Jones, Baseline Theatrical, Nick Lugo |
 | General Press Representative | Rubenstein |
-| Press Representative | Alexis Reynolds, Amy Jacobs, Brady Littlefield, Juliana Hannett, Nicole Suder |
+| Press Representative | Alexis Reynolds, Amy Jacobs, Brady Littlefield, Juliana Hannett, Nicole Suder, Rubenstein |
 | Production Stage Manager | Frank Lombardi, Michael J Passaro |
 | Stage Manager | Michelle Bosch |
 | general manager | Baseline Theatrical |
@@ -1518,7 +1720,7 @@ No guest appearances recorded.
 | Cello | Eleanor Norton |
 | Drums | Dan Weiner |
 | Guitar 1 | Steve Bargonetti |
-| Guitar 2 | Thad C. DeBrock |
+| Guitar 2 | Thad C. DeBrock, Thad DeBrock |
 | Keyboard 1 | Andrew Resnick |
 | Keyboard 2 | Sinai Tabak |
 | Percussion | Matt Smallcomb |
@@ -1526,7 +1728,9 @@ No guest appearances recorded.
 | Trombone | Natalie Cressman |
 | Trumpet 1 | Barry Danielian |
 | Trumpet 2 | Jim Hynes, Manuel Ruiz |
+| Violin | Paul Woodiel |
 | Violin (IHC) | Paul Woodiel |
+| Violin 2 | Kiku Enomoto |
 | Violin 2/Viola | Kiku Enomoto |
 
 ## Other Credits
@@ -1614,6 +1818,7 @@ The Cher Show is based on the life of Cherilyn Sarkisian La Piere Bono Allman or
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cher Show (musical)](https://en.wikipedia.org/wiki/The_Cher_Show_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cher-show-518460): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

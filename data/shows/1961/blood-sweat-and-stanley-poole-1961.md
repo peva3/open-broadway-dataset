@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Pfc. Rooney"
+      performer: "Gene Roche"
+      person_id: "ibdbp-generoche"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,6 +196,18 @@ people:
       role: "Costume Design"
       name: "J Michael Travis"
       person_id: "49640"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -333,6 +352,7 @@ No pre-Broadway engagement recorded.
 | Performer | John McMartin |
 | Performer | Peg Murray |
 | Performer | Peter Fonda |
+| Pfc. Rooney | Gene Roche |
 | Pfc. Rooney | Gene Roch |
 | Pvt. Robert Oglethorpe | Peter Fonda |
 
@@ -365,8 +385,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | J Michael Travis |
 | lighting designer | Donald Oenslager |
 
@@ -432,4 +455,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blood, Sweat and Stanley Poole](https://en.wikipedia.org/wiki/Blood%2C_Sweat_and_Stanley_Poole) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/blood-sweat-and-stanley-poole-2880): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -365,6 +365,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tootles, Slightly, Curly"
+      performer: "Janet Kay Higgins"
+      person_id: "52886"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -408,6 +414,26 @@ people:
       role: "Music Supervisor"
       name: "Kevin Farrell"
       person_id: "63636"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Composer"
+      name: "Moose Charlap"
+      person_id: "81769"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kevin Farrell"
+      person_id: "63636"
+    - department: "music"
+      role: "Conductor"
+      name: "Brian Tidwell"
+      person_id: "12964"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mark Mitchell"
+      person_id: "74734"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -436,6 +462,10 @@ people:
       role: "Choreographer"
       name: "Marilyn Magness"
       person_id: "73855"
+    - department: "direction"
+      role: "Original production conceived, directed, and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "costume designer"
       name: "Mariann Verheyen"
@@ -474,6 +504,30 @@ people:
       person_id: "89144"
     - department: "design"
       role: "Wig"
+      name: "Rick Geyer"
+      person_id: "93323"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mariann Verheyen"
+      person_id: "73266"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Wig Designer"
       name: "Rick Geyer"
       person_id: "93323"
   producers:
@@ -541,6 +595,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -673,10 +733,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -771,6 +831,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Peter Pan | Cindy Robinson | Understudy/Swing |
 | Swing | Jim Alexander | Understudy/Swing |
 | Tiger Lily; Wendy Darling | Courtney Wyn | Understudy/Swing |
+| Tootles, Slightly, Curly | Janet Kay Higgins | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -784,8 +845,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mark Mitchell |
+| Composer | Moose Charlap |
+| Conductor | Brian Tidwell |
+| Lyricist | Carolyn Leigh |
 | Music Supervisor | Kevin Farrell |
 | Musical Director | Brian Tidwell |
+| Musical Supervisor | Kevin Farrell |
 | assistant conductor | Mark Mitchell |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
@@ -803,6 +869,7 @@ No guest appearances recorded.
 | Director | Fran Soeder |
 | Original Production Director | Jerome Robbins |
 | Original production choreographed | Jerome Robbins |
+| Original production conceived, directed, and choreographed by | Jerome Robbins |
 | choreographer | Marilyn Magness |
 | director | Fran Soeder |
 
@@ -811,10 +878,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mariann Verheyen |
+| Costume Designer | Mariann Verheyen |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Michael J Hotopp, Paul dePass |
+| Scenic Designer | Michael J Hotopp, Paul dePass |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | Wig | Rick Geyer |
+| Wig Designer | Rick Geyer |
 | costume designer | Mariann Verheyen |
 | lighting designer | Natasha Katz |
 | sound designer | Peter J Fitzgerald |
@@ -832,11 +904,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Jim Dawson |
 | Company Manager | David Jannone |
 | General Manager | Lonn Entertainment, Ltd. |
-| General Press Representative | Shirley Herz |
+| General Press Representative | Shirley Herz, Shirley+Herz+Associates |
 | National Press Representative | Lonn Entertainment, Ltd. |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Eric Insko |
@@ -926,6 +998,7 @@ The boy who would not grow up visits the Darling children and takes them on a ma
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/peter-pan-minskoff-theatre-vault-0000002337): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-12564): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

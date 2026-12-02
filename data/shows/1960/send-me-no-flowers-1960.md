@@ -126,6 +126,10 @@ people:
       role: "Incidental Music"
       name: "Will Lorin"
       person_id: "110000"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Will Lorin"
+      person_id: "110000"
     - department: "writing"
       role: "playwright"
       name: "Carroll Moore"
@@ -158,6 +162,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Courtney Burr"
@@ -187,6 +199,9 @@ people:
     - role: "Press Representative"
       name: "John L Toohey"
       person_id: "57932"
+    - role: "Stage Manager"
+      name: "Bob Paschall"
+      person_id: "12112"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,6 +326,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Will Lorin |
+| Incidental music by | Will Lorin |
 | composer (incidental music) | Will Lorin |
 
 ## Direction and Choreography
@@ -325,7 +341,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -340,7 +358,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Abner D Klipstein, John L Toohey |
-| Stage Manager | Charles Durand, Robert Paschall |
+| Stage Manager | Bob Paschall, Charles Durand, Robert Paschall |
 | press representative | John L Toohey |
 | stage manager | Robert Paschall |
 
@@ -392,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Send Me No Flowers](https://en.wikipedia.org/wiki/Send_Me_No_Flowers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/send-me-no-flowers-2276): opening-night credits, orchestra and understudies.

@@ -61,12 +61,24 @@ people:
       role: "\"Wasn't It Romantic\" orchestrated"
       name: "Joseph Gianono"
       person_id: "59615"
+    - department: "music"
+      role: "\"Wasn't It Romantic\" orchestrated by"
+      name: "Joseph Gianono"
+      person_id: "59615"
+    - department: "music"
+      role: "Conductor"
+      name: "Elliott Finkel"
+      person_id: "30072"
     - department: "direction"
       role: "director (staging)"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "direction"
       role: "Staging"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Director"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "design"
@@ -93,6 +105,18 @@ people:
       role: "Sound Design"
       name: "Tom Sorce"
       person_id: "105622"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Sorce"
+      person_id: "105622"
   producers:
     - role: "associate producer"
       name: "Jonathan Scharer"
@@ -108,7 +132,7 @@ people:
       person_id: "59192"
     - role: "Associate Producer"
       name: "Peter Kapp"
-      person_id: "pbp-peterkapp"
+      person_id: "ibdbp-peterkapp"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -336,6 +360,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Wasn't It Romantic" orchestrated | Joseph Gianono |
+| "Wasn't It Romantic" orchestrated by | Joseph Gianono |
+| Conductor | Elliott Finkel |
 | Musical Director | David Spear |
 | Special orchestrations | Ian Finkel |
 | musical director | David Spear |
@@ -345,6 +371,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Chadman |
 | Staging | Christopher Chadman |
 | director (staging) | Christopher Chadman |
 
@@ -353,8 +380,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Tom Sorce |
+| Sound Designer | Tom Sorce |
 | lighting designer | Beverly Emmons |
 | scenic designer | Andrew Jackness |
 | sound designer | Tom Sorce |
@@ -456,4 +486,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/michael-feinstein-in-concert-4502): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

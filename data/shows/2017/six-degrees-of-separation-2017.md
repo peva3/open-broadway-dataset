@@ -230,6 +230,10 @@ people:
       role: "Playwright"
       name: "John Guare"
       person_id: "57601"
+    - department: "writing"
+      role: "Writer"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "producer (director, lincoln center theater)"
       name: "Gregory Mosher"
@@ -346,6 +350,62 @@ people:
       role: "Assistant Wig Designer"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michelle Ridley"
+      person_id: "79447"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Olivia Sebesky"
+      person_id: "86025"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sylvania Hardesty"
+      person_id: "pbp-sylvaniahardesty"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Stephen Dee"
+      person_id: "pbp-stephendee"
+    - department: "design"
+      role: "Assistant Wig Design"
+      name: "Ashley Callahan"
+      person_id: "ibdbp-ashleycallahan"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
@@ -435,6 +495,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "General Manager"
+      name: "Toni Marie Davis"
+      person_id: "pbp-tonimariedavis"
+    - role: "Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Assistant Stage Manager"
+      name: "Morgan R Holbrook"
+      person_id: "81807"
+    - role: "Casting"
+      name: "Daniel Swee, C.S.A."
+      person_id: "ibdbp-danielsweecsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -636,10 +720,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -736,20 +820,34 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sylvania Hardesty |
 | Assistant Costume Designer | Sylvania Hardesty |
+| Assistant Scenic Design | Rachel Nemec |
 | Assistant Scenic Designer | Rachel Nemec |
+| Assistant Sound Design | Stephen Dee |
 | Assistant Sound Designer | Stephen Dee |
+| Assistant Wig Design | Ashley Callahan |
 | Assistant Wig Designer | Ashley Rae Callahan |
+| Associate Costume Design | Michelle Ridley |
 | Associate Costume Designer | Michelle Ridley |
+| Associate Lighting Design | Ken Elliott |
 | Associate Lighting Designer | Ken Elliott |
+| Associate Projection Design | Olivia Sebesky |
 | Associate Projection Designer | Olivia Sebesky |
+| Associate Scenic Design | A Ram Kim |
 | Associate Scenic Designer | A Ram Kim |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Clint Ramos |
+| Costume Designer | Clint Ramos |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Projection Design | Lucy Mackinnon |
+| Projection Designer | Lucy Mackinnon |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | Wig Designer | Charles G LaPointe |
 | associate costume designer | Michelle Ridley |
 | associate lighting designer | Ken Elliott |
@@ -775,11 +873,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Daniel Swee |
-| Company Manager | Edward J Nelson |
-| General Manager | David Turner |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Morgan R Holbrook |
+| Casting | Daniel Swee, Daniel Swee, C.S.A. |
+| Company Manager | Edward J Nelson, Edward Nelson |
+| General Manager | David Turner, Thompson Turner Productions, Toni Marie Davis |
 | General Press Representative | Aperture Public Relations, Chris Boneau, Kelly Guiod, Susanne Tighe |
+| Press Representative | Boneau  Bryan Brown |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
 | company manager | Edward Nelson |
@@ -854,6 +955,7 @@ I read somewhere that everybody on this planet is separated by only six other pe
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six Degrees of Separation (play)](https://en.wikipedia.org/wiki/Six_Degrees_of_Separation_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/six-degrees-of-separation-ethel-barrymore-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/six-degrees-of-separation-511243): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

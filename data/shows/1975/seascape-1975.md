@@ -144,6 +144,26 @@ people:
       role: "Costume Design"
       name: "Fred Voelpel"
       person_id: "36679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Miss Kerr's hair designed by"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "ibdbp-paulhuntleyproductionsinc"
+    - department: "design"
+      role: "Miss Anderman's and Mr. Langella's make-up created by"
+      name: "Carl Fullerton"
+      person_id: "pbp-carlfullerton"
   producers:
     - role: "producer"
       name: "Charles Woodward"
@@ -206,6 +226,12 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Press Associate"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,10 +408,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -463,8 +489,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
+| Miss Anderman's and Mr. Langella's make-up created by | Carl Fullerton |
+| Miss Kerr's hair designed by | Paul Huntley Productions, Inc. |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Fred Voelpel |
 | scenic designer | James Tilton |
 
@@ -479,11 +510,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | Michael O'Rand |
 | General Manager | Michael Kasdan |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
-| Press Associate | Maria Cristina Pucci |
+| Press Associate | Maria Cristina Pucci, Stanley F. Kaminsky |
 | Press Representative | Stanley F Kamkinsky |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Charles Kindl |
@@ -551,5 +582,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seascape (play)](https://en.wikipedia.org/wiki/Seascape_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seascape-3722): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -289,6 +289,10 @@ people:
       role: "Composer"
       name: "Ilona Sekacz"
       person_id: "48151"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Ilona Sekacz"
+      person_id: "48151"
     - department: "writing"
       role: "adaptation"
       name: "Caca Rosset"
@@ -299,6 +303,10 @@ people:
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -353,6 +361,22 @@ people:
       role: "Assistant Lighting Designer"
       name: "Joe Saint"
       person_id: "pbp-joesaint"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Slocombe"
+      person_id: "87994"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -436,6 +460,15 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Production Manager"
+      name: "Geoff Locker"
+      person_id: "38173"
+    - role: "Production Stage Manager"
+      name: "Eric Lumsden"
+      person_id: "31197"
+    - role: "U.S. Tour Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -632,10 +665,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -727,6 +760,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Ilona Sekacz |
+| Incidental music by | Ilona Sekacz |
 | composer | William Penn |
 | composer (incidental music) | Ilona Sekacz |
 
@@ -745,9 +779,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Designer | Joe Saint |
 | Costume Design | Anthony Ward |
+| Costume Designer | Anthony Ward |
 | Lighting Design | Chris Parry |
+| Lighting Designer | Chris Parry |
 | Scenic Design | Anthony Ward |
+| Scenic Designer | Anthony Ward |
 | Sound Design | Paul Slocombe |
+| Sound Designer | Paul Slocombe |
 | U.S. Sound Design | Duncan Edwards |
 | lighting designer | Chris Parry |
 | scenic designer | Anthony Ward |
@@ -771,12 +809,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | CA Clark |
 | Company Manager | Diana L Fairbanks |
 | General Manager | Roy Gabay |
+| Production Manager | Geoff Locker |
+| Production Stage Manager | Eric Lumsden |
 | RSC Marketing (Development) | Michael Simmons |
 | RSC Production Manager | Geoff Locker |
 | RSC Production Stage Manager | Eric Lumsden |
 | Stage Manager | Kate Vinnicombe |
 | U.S. Tour General Press Representative | Aperture Public Relations |
-| U.S. Tour Press Representative | Adrian Bryan Brown, Bob Fennell, Cindy Valk |
+| U.S. Tour Press Representative | Adrian Bryan Brown, Bob Fennell, Boneau  Bryan Brown, Cindy Valk |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Diana L Fairbanks |
 | general manager | Roy Gabay |
@@ -855,6 +895,7 @@ Most of the action occurs in the woodland realm of Fairyland, under the light of
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-midsummer-nights-dream-lunt-fontanne-theatre-vault-0000005016): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-midsummer-nights-dream-4272): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -85,6 +85,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John"
+      performer: "John Curless"
+      person_id: "57198"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +100,10 @@ people:
       person_id: "19490"
     - department: "writing"
       role: "Playwright"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "writing"
+      role: "Writer"
       name: "Conor McPherson"
       person_id: "19490"
     - department: "direction"
@@ -164,6 +174,10 @@ people:
       role: "MTC Director of Artistic Production"
       name: "Michael Bush"
       person_id: "78508"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -244,6 +258,42 @@ people:
       role: "Hair & Make-Up Supervisor"
       name: "Marion M. Geist"
       person_id: "pbp-marionmgeist"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael J Spadaro"
+      person_id: "78801"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mark Huang"
+      person_id: "74668"
   producers:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
@@ -321,6 +371,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,10 +558,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -539,6 +610,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ian; Laurence | Chris Genebach | Understudy/Swing |
+| John | John Curless | Understudy/Swing |
 | Neasa | Fiana Toibin | Understudy/Swing |
 
 ## Cast Replacements
@@ -566,7 +638,7 @@ No music credits recorded.
 | MTC Director of Artistic Production | Michael Bush |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jill Turner Lloyd |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | assistant director | Henry Wishcamper |
 | director | Robert Falls |
 | mtc director of artistic development | Paige Evans |
@@ -579,16 +651,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Laux |
 | Assistant Costume Designer | Sarah Laux |
+| Assistant Lighting Design | Michael J Spadaro |
 | Assistant Lighting Designer | Michael Spadaro |
+| Assistant Scenic Design | Wilson Chin |
 | Assistant Scenic Designer | Wilson Chin |
+| Assistant Sound Design | Mark Huang |
 | Assistant Sound Designer | Mark Huang |
+| Associate Scenic Design | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
 | Costume Design | Kaye Voyce |
+| Costume Designer | Kaye Voyce |
 | Hair & Make-Up Supervisor | Marion M. Geist |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Obadiah Eaves |
+| Sound Designer | Obadiah Eaves |
 | Wigs | Tom Watson |
 | assistant costume designer | Sarah Laux |
 | assistant lighting designer | Michael J Spadaro |
@@ -613,13 +694,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
 | Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Heath Schwartz, Jim Byk |
+| Press Associate | Aaron Meier, Heath Schwartz, Jim Byk |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Jim Byk |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Francesca Russell |
 | advertising | Inc. Spotco |
@@ -698,6 +781,7 @@ A recent widower who believes he sees his late wife wafting about their home con
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shining City](https://en.wikipedia.org/wiki/Shining_City) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/shining-city-biltmore-theatre-vault-0000001517): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shining-city-405825): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -254,6 +254,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Governor of Indiana"
+      performer: "Mitchell Edmond"
+      person_id: "ibdbp-mitchelledmond"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,6 +269,22 @@ people:
       role: "bookwriter/composer/lyricist"
       name: "Don Tucker"
       person_id: "24126"
+    - department: "music"
+      role: "Composer"
+      name: "Don Tucker"
+      person_id: "24126"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Tucker"
+      person_id: "24126"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Tucker"
+      person_id: "24126"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jay Broad"
+      person_id: "53251"
     - department: "direction"
       role: "director"
       name: "Don Tucker"
@@ -294,6 +317,18 @@ people:
       role: "Lighting Design"
       name: "Richard Casler"
       person_id: "92584"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Casler"
+      person_id: "92584"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -305,6 +340,9 @@ people:
       name: "William Domnitz"
       person_id: "pbp-williamdomnitz"
     - role: "Producer"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - role: "Associate Producer"
       name: "Arthur Miller"
       person_id: "7189"
   crew:
@@ -419,6 +457,7 @@ No pre-Broadway engagement recorded.
 | General of the Armies | Gary Gage |
 | Girl from New Left | Arlene Nadel |
 | Governor of Indiana | Mitchell Edmonds |
+| Governor of Indiana | Mitchell Edmond |
 | Lester Maddox | Jay Garner |
 | Little Mary Sue | Judy Schoen |
 | Performer | Bettye Malone |
@@ -460,6 +499,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Don Tucker |
+| Lyricist | Don Tucker |
 | bookwriter/composer/lyricist | Don Tucker |
 
 ## Direction and Choreography
@@ -474,8 +515,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Chapman |
+| Costume Designer | David Chapman |
 | Lighting Design | Richard Casler |
+| Lighting Designer | Richard Casler |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | lighting designer | Richard Casler |
 | scenic designer | David Chapman |
 
@@ -483,7 +527,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | William Domnitz |
+| Associate Producer | Arthur Miller, William Domnitz |
 | Producer | Arthur Miller, Edward Padula |
 | producer | Edward Padula |
 
@@ -538,3 +582,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Red, White and Maddox](https://en.wikipedia.org/wiki/Red%2C_White_and_Maddox) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/red-white-and-maddox-3452): opening-night credits, orchestra and understudies.

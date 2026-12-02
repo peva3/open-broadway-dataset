@@ -492,6 +492,34 @@ people:
       role: "Make-Up Design"
       name: "Bob Laden"
       person_id: "12061"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Marlies Termine Vallant"
+      person_id: "74883"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Bob Laden"
+      person_id: "12061"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -724,11 +752,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | J Roy Helland, Marlies Termine Vallant |
+| Hair Designer | J Roy Helland, Marlies Termine Vallant |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Make-Up Design | Bob Laden |
+| Make-up Designer | Bob Laden |
 | Projection Design | Jules Fisher |
+| Projection Designer | Jules Fisher |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Santo Loquasto |
 | hair designer | Marlies Termine Vallant |
 | lighting designer | Jules Fisher |
@@ -804,4 +838,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/golda-4026): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

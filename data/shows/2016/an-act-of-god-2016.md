@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Voice of God Recorded voice only"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Standby"
       performer: "Peter Husmann"
@@ -61,12 +68,24 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Adam Schlesinger"
+      person_id: "822"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Javerbaum"
+      person_id: "21885"
     - department: "writing"
       role: "writer"
       name: "David Javerbaum"
       person_id: "21885"
     - department: "writing"
       role: "Playwright"
+      name: "David Javerbaum"
+      person_id: "21885"
+    - department: "writing"
+      role: "Writer"
       name: "David Javerbaum"
       person_id: "21885"
     - department: "direction"
@@ -145,6 +164,50 @@ people:
       role: "Associate Special Effects Designer"
       name: "Megan Lang"
       person_id: "pbp-meganlang"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Delilah"
+      person_id: "ibdbp-delilah"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -212,6 +275,9 @@ people:
     - role: "Assistant Producer"
       name: "Valerie Novakoff"
       person_id: "106619"
+    - role: "Producer"
+      name: "Jay & Cindy Gutterman"
+      person_id: "ibdbp-jaycindygutterman"
   crew:
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
@@ -241,6 +307,12 @@ people:
       name: "Colgan McNeil"
       person_id: "pbp-colganmcneil"
     - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Digital Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra:
@@ -417,6 +489,7 @@ No pre-Broadway engagement recorded.
 | Gabriel | James Gleason |
 | God | Sean Hayes |
 | Michael | David Josefsberg |
+| Voice of God Recorded voice only | Patrick Page |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -436,7 +509,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Adam Schlesinger |
+| Lyricist | David Javerbaum |
 
 ## Direction and Choreography
 
@@ -449,18 +525,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jacob A Climer |
 | Assistant Costume Designer | Jacob A Climer |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
 | Associate Projections Designer | Christopher Ash |
+| Associate Scenic Design | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design | Shannon Slaton |
 | Associate Sound Designer | Shannon Slaton |
 | Associate Special Effects Designer | Megan Lang |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
+| Hair Designer | Delilah |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | David Zinn |
 | lighting designer | Hugh Vanstone |
 | projection designer | Peter Nigrini |
@@ -473,7 +560,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Producer | Valerie Novakoff |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Adam Zotovich, Bob Boyett, Caiola Productions, Douglas L. Meyer, Grove Entertainment, James D Stern, Jamie Kaye-Phillips, Jamie deRoy/Adam Roebuck, Jay and Cindy Gutterman, Jeffrey Finn, John Frost/Suzanne Jones, Larry Magid, Marc David Levine/Lauren Stein, Marco Gomez, Richard Winkler, Roy Putrino, The Denver Center for the Performing Arts, The Shubert Organization |
+| Producer | Adam Zotovich, Bob Boyett, Caiola Productions, Douglas L. Meyer, Grove Entertainment, James D Stern, Jamie Kaye-Phillips, Jamie deRoy/Adam Roebuck, Jay & Cindy Gutterman, Jay and Cindy Gutterman, Jeffrey Finn, John Frost/Suzanne Jones, Larry Magid, Marc David Levine/Lauren Stein, Marco Gomez, Richard Winkler, Roy Putrino, The Denver Center for the Performing Arts, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
@@ -485,8 +572,9 @@ No music credits recorded.
 | Associate General Manager | Ron Gubin |
 | Casting | Caparelliotis Casting |
 | Company Manager | Lizbeth Cone |
+| Digital Marketing | Serino Coyne |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk, Polk  Co |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
 
@@ -550,4 +638,5 @@ Based on a satirical book and twitter account, An Act of God is a 90- minute con
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Act of God](https://en.wikipedia.org/wiki/An_Act_of_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/15003): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-act-of-god-506458): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

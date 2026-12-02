@@ -258,6 +258,14 @@ people:
       role: "Musical Director"
       name: "Roland Gagnon"
       person_id: "95495"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bertolt Brecht"
+      person_id: "10069"
     - department: "writing"
       role: "adaptation"
       name: "Michael Feingold"
@@ -324,6 +332,26 @@ people:
       person_id: "87283"
     - department: "design"
       role: "Make-Up Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Patrik D Moreton"
       person_id: "87283"
   producers:
@@ -516,10 +544,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -602,6 +630,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | David Krane |
+| Composer | Kurt Weill |
+| Lyricist | Bertolt Brecht |
 | Musical Director | Roland Gagnon |
 | bookwriter/lyricist | Bertolt Brecht |
 | musical director | Roland Gagnon |
@@ -620,10 +650,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Make-Up Design | Patrik D Moreton |
+| Make-up Designer | Patrik D Moreton |
 | Scenic Design | Robert U Taylor |
+| Scenic Designer | Robert U Taylor |
 | costume designer | Carrie F Robbins |
 | lighting designer | Jennifer Tipton |
 | make-up designer | Patrik D Moreton |
@@ -715,5 +750,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/happy-end-4000): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

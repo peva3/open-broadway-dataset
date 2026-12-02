@@ -122,12 +122,52 @@ people:
       role: "composer"
       name: "Dov Seltzer"
       person_id: "25778"
+    - department: "music"
+      role: "Composer"
+      name: "Dov Seltzer"
+      person_id: "25778"
+    - department: "music"
+      role: "Lyricist"
+      name: "Shmuel Bunim"
+      person_id: "99980"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hayim Hefer"
+      person_id: "44686"
+    - department: "music"
+      role: "Lyricist"
+      name: "Itzik Manger"
+      person_id: "pbp-itzikmanger"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dov Seltzer"
+      person_id: "25778"
     - department: "writing"
       role: "Adaptation"
       name: "Samuel Bunim"
       person_id: "98311"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Shmuel Bunim"
+      person_id: "99980"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hayim Hefer"
+      person_id: "44686"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Itzik Manger"
+      person_id: "pbp-itzikmanger"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dov Seltzer"
+      person_id: "25778"
     - department: "direction"
       role: "director"
+      name: "Shmuel Bunim"
+      person_id: "99980"
+    - department: "direction"
+      role: "Director"
       name: "Shmuel Bunim"
       person_id: "99980"
   producers:
@@ -260,12 +300,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dov Seltzer |
+| Lyricist | Dov Seltzer, Hayim Hefer, Itzik Manger, Shmuel Bunim |
 | composer | Dov Seltzer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Shmuel Bunim |
 | director | Shmuel Bunim |
 
 ## Design
@@ -329,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-megilla-of-itzik-manger-2863): opening-night credits, orchestra and understudies.

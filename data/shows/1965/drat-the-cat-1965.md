@@ -297,6 +297,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mayor"
+      performer: "Alfred Spindelman"
+      person_id: "ibdbp-alfredspindelman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -337,8 +344,36 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Schafer"
+      person_id: "80134"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Clare Grundman"
+      person_id: "18568"
+    - department: "music"
+      role: "Dance music by"
+      name: "Genevieve Pitot"
+      person_id: "38123"
     - department: "writing"
       role: "bookwriter"
+      name: "Ira Levin"
+      person_id: "48363"
+    - department: "writing"
+      role: "Book Writer"
       name: "Ira Levin"
       person_id: "48363"
     - department: "direction"
@@ -385,6 +420,22 @@ people:
       role: "Hair Design"
       name: "Joe Tubens"
       person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
       name: "Norman Rosemont"
@@ -426,6 +477,9 @@ people:
     - role: "Press Representative"
       name: "Barry Kobrin"
       person_id: "8554"
+    - role: "Assistant Stage Manager"
+      name: "Robert Borod"
+      person_id: "93788"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,10 +568,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -572,6 +626,7 @@ No pre-Broadway engagement recorded.
 | Mallet | Gene Varrone |
 | Matilda Van Guilder | Jane Connell |
 | Mayor | Alfred Spindleman |
+| Mayor | Alfred Spindelman |
 | Mayor's Wife | Marian Haraldson |
 | Minister | Al Lanti |
 | Minister; Patrolman | Al Lanti |
@@ -609,10 +664,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Milton Schafer |
 | Dance music | Genevieve Pitot |
+| Dance music by | Genevieve Pitot |
+| Lyricist | Ira Levin |
 | Music Orchestrations | Clare Grundman, Hershy Kay |
+| Music orchestrated by | Clare Grundman, Hershy Kay |
 | Musical Director | Herbert Grossman |
 | Vocal Arrangements | Herbert Grossman |
+| Vocal arrangements by | Herbert Grossman |
 | composer | Milton Schafer |
 | dance music | Genevieve Pitot |
 | musical director | Herbert Grossman |
@@ -632,9 +692,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Fred Voelpel |
 | hair designer | Joe Tubens |
 | lighting designer | David Hays |
@@ -650,7 +714,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Robert L Borod |
+| Assistant Stage Manager | Robert Borod, Robert L Borod |
 | Press Representative | Barry Kobrin, Mike Merrick, Ruth Cage |
 | Production Stage Manager | George Thorn |
 | Stage Manager | Tom Porter |
@@ -709,5 +773,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Drat! The Cat!](https://en.wikipedia.org/wiki/Drat%21_The_Cat%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/drat-the-cat-3251): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -416,6 +416,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gypsy Rose Lee"
+      performer: "Debbie Shapiro Gravitte"
+      person_id: "ibdbp-debbieshapirogravitte"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mike Todd"
       performer: "P J Benjamin"
@@ -483,6 +490,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gypsy Rose Lee"
+      performer: "Mimi Cichanowicz Quillin"
+      person_id: "80171"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -530,10 +543,34 @@ people:
       role: "Vocal Arrangements"
       name: "Neil Warner"
       person_id: "84176"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Neil Warner"
+      person_id: "84176"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Christopher Bankey"
+      person_id: "18010"
     - department: "writing"
       role: "bookwriter"
       name: "Thomas Meehan"
       person_id: "104650"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lee Adams"
+      person_id: "65547"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Kelli Barclay"
@@ -554,6 +591,10 @@ people:
       role: "Choreographer"
       name: "Randy Skinner"
       person_id: "91391"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Kelli Barclay"
+      person_id: "63053"
     - department: "design"
       role: "associate scenic designer"
       name: "Brian Webb"
@@ -646,6 +687,30 @@ people:
       role: "Assistant Projection Design"
       name: "Howard Werner"
       person_id: "47564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Masarone"
+      person_id: "76420"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Masarone"
+      person_id: "76420"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -684,6 +749,9 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "Bass"
       performer: "Raymond Kilday"
@@ -821,10 +889,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -870,6 +938,7 @@ No pre-Broadway engagement recorded.
 | Floyd; Ensemble | Patrick Wetzel |
 | Frankie; The President & His Cabinet I "Of The People," Part I; Ensemble | Scott Fowler |
 | Gypsy Rose Lee | Debbie Gravitte |
+| Gypsy Rose Lee | Debbie Shapiro Gravitte |
 | Harriet Popkin | Alix Korey |
 | Herbie | Jerold Goldstein |
 | Herbie; Lindy's Waiter; The President & His Cabinet I "Of The People," Part I; Ensemble | Jerold Goldstein |
@@ -919,6 +988,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bobby Clark; Jaeger | Jerold Goldstein | Understudy/Swing |
 | Dexter Leslie | Merwin Goldsmith | Understudy/Swing |
+| Gypsy Rose Lee | Mimi Cichanowicz Quillin | Understudy/Swing |
 | Gypsy Rose Lee | Mimi Quillin | Understudy/Swing |
 | Harriet Popkin | Ginger Prince | Understudy/Swing |
 | Joan Blondell | Beverly Britton | Understudy/Swing |
@@ -941,11 +1011,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mitch Leigh |
 | Conductor | Nicholas Archer |
+| Lyricist | Lee Adams |
 | Music Orchestrations | Christopher Bankey |
+| Music orchestrated by | Christopher Bankey |
 | Musical Director | Nicholas Archer |
 | Musical Supervisor | Neil Warner |
 | Vocal Arrangements | Neil Warner |
+| Vocal arrangements by | Neil Warner |
 | composer | Mitch Leigh |
 | dance music arranger | Scot Woolley |
 | lyricist | Lee Adams |
@@ -957,6 +1031,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Kelli Barclay |
 | Choreographer | Randy Skinner |
 | Director | Scott Harris |
 | assistant to the choreographer | Kelli Barclay |
@@ -974,11 +1049,17 @@ No guest appearances recorded.
 | Associate Lighting Design | Jason Kantrowitz |
 | Associate Scenic Design | Brian Webb |
 | Costume Design | Suzy Benzinger |
+| Costume Designer | Suzy Benzinger |
 | Hair Design | Jerry Masarone |
+| Hair Designer | Masarone |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Jerry Masarone |
+| Make-up Designer | Masarone |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | assistant costume designer | Patrick Chevillot |
 | assistant lighting designer | Howard Werner |
 | assistant scenic designer | Nancy Winters |
@@ -1001,7 +1082,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Gayle Kenerson |
 | General Manager | Peter H Russell |
 | Press Representative | Fred Nathan |
@@ -1082,6 +1163,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aint-broadway-grand-4713): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

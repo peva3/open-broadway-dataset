@@ -168,6 +168,10 @@ people:
       role: "Playwright"
       name: "Neil Simon"
       person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -256,6 +260,46 @@ people:
       role: "Assistant Costume Designer"
       name: "John Glaser"
       person_id: "57560"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshi Tanokura"
+      person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "John Glaser"
+      person_id: "57560"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
@@ -287,6 +331,9 @@ people:
     - role: "Associate Producer"
       name: "Jay Binder"
       person_id: "53242"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -336,6 +383,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Jason Ferguson"
       person_id: "pbp-jasonferguson"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -653,17 +709,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | John Glaser |
 | Assistant Costume Designer | John Glaser |
+| Assistant Scenic Design | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
+| Associate Sound Design | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant costume designer | John Glaser |
 | associate lighting designer | Philip S Rosenberg |
 | associate scenic designer | Eric Renschler |
@@ -677,7 +743,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jay Binder, Roy Furman |
-| Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Scott Nederlander |
+| Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Jeffrey Sine, Max Cooper, Scott Nederlander |
 | associate producer | Roy Furman |
 | producer | Ben Sprecher |
 
@@ -685,13 +751,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jason Ferguson |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | John E Gendron |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph |
+| Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Stage Manager | Jill Cordle, William Joseph Barnes |
 | Stage Manager | Jill Cordle, Richard Costabile |
 | advertising | Inc. Serino Coyne |
@@ -758,4 +824,5 @@ Two suddenly single pals — a sloppy sportswriter and a fastidious news writer 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Odd Couple (play)](https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-odd-couple-brooks-atkinson-theatre-vault-0000007985): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-odd-couple-394870): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

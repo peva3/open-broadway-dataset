@@ -434,6 +434,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Banjo"
+      performer: "Herb Fields"
+      person_id: "46489"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -453,12 +459,28 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Lipton"
+      person_id: "51816"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "writing"
       role: "source material (based on play)"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lipton"
+      person_id: "51816"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lipton"
       person_id: "51816"
     - department: "direction"
@@ -469,6 +491,10 @@ people:
       role: "Director"
       name: "Morton DaCosta"
       person_id: "81930"
+    - department: "direction"
+      role: "Staging and Direction Supervised by"
+      name: "Joe Layton"
+      person_id: "56380"
     - department: "design"
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
@@ -485,6 +511,18 @@ people:
       role: "Costume Design"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Lee Guber"
@@ -680,6 +718,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Banjo | Herb Fields | Understudy/Swing |
 | Banjo | Herbert Fields | Understudy/Swing |
 | Bert Jefferson | Del Hinkley | Understudy/Swing |
 | Beverly Carlton | Duane Morris | Understudy/Swing |
@@ -704,8 +743,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Laurence Rosenthal |
+| Lyricist | James Lipton |
 | Musical Director | Jay Blackton |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | composer | Laurence Rosenthal |
 | musical director | Jay Blackton |
 
@@ -714,6 +756,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Morton DaCosta |
+| Staging and Direction Supervised by | Joe Layton |
 | choreographer | Joe Layton |
 
 ## Design
@@ -721,8 +764,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | "ii" Robert Mackintosh |
 
 ## Producing and Management
@@ -795,3 +841,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sherry!](https://en.wikipedia.org/wiki/Sherry%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sherry-3073): opening-night credits, orchestra and understudies.

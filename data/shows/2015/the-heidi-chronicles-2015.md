@@ -161,6 +161,10 @@ people:
       role: "Playwright"
       name: "Wendy Wasserstein"
       person_id: "109717"
+    - department: "writing"
+      role: "Writer"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
     - department: "direction"
       role: "director"
       name: "Pam McKinnon"
@@ -249,6 +253,62 @@ people:
       role: "Assistant Projection Designer"
       name: "Grant McDonald"
       person_id: "pbp-grantmcdonald"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "JAX Messenger"
+      person_id: "pbp-jaxmessenger"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Grant McDonald"
+      person_id: "pbp-grantmcdonald"
   producers:
     - role: "associate producer"
       name: "Steven Strauss"
@@ -316,6 +376,15 @@ people:
     - role: "Associate Producer"
       name: "Steven Strauss"
       person_id: "101716"
+    - role: "Producer"
+      name: "Susan Gallin"
+      person_id: "ibdbp-susangallin"
+    - role: "Producer"
+      name: "Grimaldi & WSProductions"
+      person_id: "ibdbp-grimaldiwsproductions"
+    - role: "Producer"
+      name: "Jamie deRoy & friends"
+      person_id: "ibdbp-jamiederoyfriends"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -352,13 +421,55 @@ people:
       person_id: "1973"
     - role: "Marketing/Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Marketing/Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Michelle H Tamagawa"
+      person_id: "79422"
+    - role: "Stage Manager"
+      name: "Sara Cox Bradley"
+      person_id: "pbp-saracoxbradley"
+    - role: "Casting"
+      name: "Daniel Swee, C.S.A."
+      person_id: "ibdbp-danielsweecsa"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Marketing"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Marketing"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Marketing"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Marketing"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Marketing/Insights"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -570,10 +681,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -658,19 +769,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | JAX Messenger |
 | Assistant Lighting Designer | JAX Messenger |
+| Assistant Projection Design | Grant McDonald |
 | Assistant Projection Designer | Grant McDonald |
+| Associate Costume Design | Heather Lockard |
 | Associate Costume Designer | Heather Lockard |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Projection Design | C. Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Jessica Pabst |
+| Costume Designer | Jessica Pabst |
+| Hair Designer | Leah J Loukas |
 | Hair and Make-Up Design | Leah J Loukas |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Make-up Designer | Leah J Loukas |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | costume design | Jessica Pabst |
 | hair and make-up design | Leah J Loukas |
 | lighting design | Japhy Weideman |
@@ -683,7 +808,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kathy Henderson, Steven Strauss |
-| Producer | Amy Kaissar, Eagle Productions LLC, Ed Goldstone, Gabrielle Palitz, Grimaldi &amp; WSProductions, Jamie deRoy &amp; friends, Jeffrey Richards, Jerry Frankel, Jessica Genick, Ken Greiner, LTPS Productions, Mary Lu Roffe, Rebecca Gold, Sally Horchow, Stacy Jacobs, Susan Quint Gallin, Suzanne Friedman, Will Trice |
+| Producer | Amy Kaissar, Eagle Productions LLC, Ed Goldstone, Gabrielle Palitz, Grimaldi & WSProductions, Grimaldi &amp; WSProductions, Jamie deRoy & friends, Jamie deRoy &amp; friends, Jeffrey Richards, Jerry Frankel, Jessica Genick, Ken Greiner, LTPS Productions, Mary Lu Roffe, Rebecca Gold, Sally Horchow, Stacy Jacobs, Susan Gallin, Susan Quint Gallin, Suzanne Friedman, Will Trice |
 | associate producer | Steven Strauss |
 | producer | Will Trice |
 
@@ -693,12 +818,18 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Stage Manager | Sara Cox Bradley |
-| Casting | Daniel Swee |
-| Company Manager | Michelle Tamagawa |
+| Casting | Daniel Swee, Daniel Swee, C.S.A. |
+| Company Manager | Michelle H Tamagawa, Michelle Tamagawa |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Broadway's+Best+Shows |
+| Marketing | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Marketing/Insights | AKA |
 | Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Charles M. Turner III |
+| Stage Manager | Sara Cox Bradley |
 | casting | Daniel Swee |
 | general manager | Bespoke Theatricals |
 | props supervisor | Buist Bickley |
@@ -772,6 +903,7 @@ Heidi realizes that remaining unmarried does not mean she cannot be a mother, an
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-heidi-chronicles-498692): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

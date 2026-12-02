@@ -323,6 +323,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Christian Wertenbaker, A News Vendor"
+      performer: "José Greco"
+      person_id: "60418"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Allen"
+      performer: "Karen Thorsell"
+      person_id: "61845"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -368,6 +380,14 @@ people:
       person_id: "27129"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Lutyens Bel Geddes"
+      person_id: "ibdbp-edithlutyensbelgeddes"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -429,6 +449,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -579,12 +602,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | A News Vendor; Christian Wertenbaker | Alan Howard | Understudy/Swing |
 | Carlos; Dr. Barcet; Dr. Martinez | Guy Danfort | Understudy/Swing |
 | Charles Christian Wertenbaker | John MacKay | Understudy/Swing |
+| Christian Wertenbaker, A News Vendor | José Greco | Understudy/Swing |
 | Daniel Stein | Leo Bloom | Understudy/Swing |
 | Dr. Cartier | Sol Frieder | Understudy/Swing |
 | Lael Tucker Wertenbaker | Marian Seldes | Understudy/Swing |
 | Michel Etchegarry; Timberlake Wertenbaker | Sindee Ann Richards | Understudy/Swing |
 | Mirentchu Etchegarry; Miss Wills; Susan Loring | Ann Draper | Understudy/Swing |
 | Mrs. Allen | Carol Joplin | Understudy/Swing |
+| Mrs. Allen | Karen Thorsell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -615,7 +640,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens Bel Geddes |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | costume designer | Edith Lutyens |
 | lighting designer | Jean Rosenthal |
 | production designer | Boris Aronson |
@@ -632,7 +659,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Peter Levin |
 | Associate Press Representative | Leo Stern |
 | Casting | Helen Clayton |
@@ -702,4 +729,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-gift-of-time-2767): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

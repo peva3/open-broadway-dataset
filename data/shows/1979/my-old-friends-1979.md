@@ -175,6 +175,34 @@ people:
       role: "Assistant Musical Supervisor"
       name: "Thom Janusz"
       person_id: "104308"
+    - department: "music"
+      role: "Composer"
+      name: "Mel Mandel"
+      person_id: "78016"
+    - department: "music"
+      role: "Composer"
+      name: "Norman Sachs"
+      person_id: "85489"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mel Mandel"
+      person_id: "78016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Norman Sachs"
+      person_id: "85489"
+    - department: "music"
+      role: "Conductor"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mel Mandel"
+      person_id: "78016"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Norman Sachs"
+      person_id: "85489"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Tucker"
@@ -191,6 +219,10 @@ people:
       role: "Musical Staging"
       name: "Robert Tucker"
       person_id: "94909"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bob Tucker"
+      person_id: "12169"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
@@ -213,6 +245,18 @@ people:
       person_id: "38627"
     - department: "design"
       role: "Lighting Design"
+      name: "Barry Arnold"
+      person_id: "8507"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leon Munier"
+      person_id: "66250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "George Drew"
+      person_id: "38627"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Barry Arnold"
       person_id: "8507"
   producers:
@@ -381,10 +425,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -459,6 +503,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Supervisor | Thom Janusz |
+| Composer | Mel Mandel, Norman Sachs |
+| Conductor | Larry Hochman |
+| Lyricist | Mel Mandel, Norman Sachs |
 | Musical Supervisor | Norman Sachs |
 | musical supervisor | Norman Sachs |
 
@@ -467,7 +514,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Philip Rose |
-| Musical Staging | Robert Tucker |
+| Musical Staging | Bob Tucker, Robert Tucker |
 | choreographer (musical staging) | Bob Tucker |
 | director | Philip Rose |
 
@@ -476,8 +523,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Drew |
+| Costume Designer | George Drew |
 | Lighting Design | Barry Arnold |
+| Lighting Designer | Barry Arnold |
 | Scenic Design | Leon Munier |
+| Scenic Designer | Leon Munier |
 | costume designer | George Drew |
 | lighting designer | Barry Arnold |
 | scenic designer | Leon Munier |
@@ -570,5 +620,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Old Friends (musical)](https://en.wikipedia.org/wiki/My_Old_Friends_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-old-friends-3934): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

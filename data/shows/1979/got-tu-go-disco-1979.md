@@ -399,8 +399,116 @@ people:
       role: "Incidental Music"
       name: "Mitch Kerper"
       person_id: "pbp-mitchkerper"
+    - department: "music"
+      role: "Composer"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Composer"
+      name: "John Davis"
+      person_id: "57237"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Chew"
+      person_id: "pbp-raychew"
+    - department: "music"
+      role: "Composer"
+      name: "Nat Adderley, Jr."
+      person_id: "pbp-natadderleyjr"
+    - department: "music"
+      role: "Composer"
+      name: "Thomas Jones"
+      person_id: "pbp-thomasjones"
+    - department: "music"
+      role: "Composer"
+      name: "Wayne Morrison"
+      person_id: "pbp-waynemorrison"
+    - department: "music"
+      role: "Composer"
+      name: "Steve Boston"
+      person_id: "pbp-steveboston"
+    - department: "music"
+      role: "Composer"
+      name: "Eugene Narmore"
+      person_id: "pbp-eugenenarmore"
+    - department: "music"
+      role: "Composer"
+      name: "Betty Rowland"
+      person_id: "10797"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Powell"
+      person_id: "pbp-jerrypowell"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Davis"
+      person_id: "57237"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ray Chew"
+      person_id: "pbp-raychew"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nat Adderley, Jr."
+      person_id: "pbp-natadderleyjr"
+    - department: "music"
+      role: "Lyricist"
+      name: "Thomas Jones"
+      person_id: "pbp-thomasjones"
+    - department: "music"
+      role: "Lyricist"
+      name: "Wayne Morrison"
+      person_id: "pbp-waynemorrison"
+    - department: "music"
+      role: "Lyricist"
+      name: "Steve Boston"
+      person_id: "pbp-steveboston"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eugene Narmore"
+      person_id: "pbp-eugenenarmore"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Rowland"
+      person_id: "10797"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Powell"
+      person_id: "pbp-jerrypowell"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ray Chew"
+      person_id: "pbp-raychew"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "John Davis"
+      person_id: "57237"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Brad Baker"
+      person_id: "pbp-bradbaker"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kenny Lehman"
+      person_id: "63499"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mitch Kerper"
+      person_id: "pbp-mitchkerper"
     - department: "writing"
       role: "bookwriter"
+      name: "John Zodrow"
+      person_id: "58882"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Zodrow"
       person_id: "58882"
     - department: "direction"
@@ -461,6 +569,22 @@ people:
       person_id: "97690"
     - department: "design"
       role: "Sound Design"
+      name: "Lenny Will"
+      person_id: "65985"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Hamilton"
+      person_id: "51615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joe Eula"
+      person_id: "56312"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Sound Designer"
       name: "Lenny Will"
       person_id: "65985"
   producers:
@@ -686,8 +810,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Betty Rowland, Eugene Narmore, Jerry Powell, John Davis, Kenny Lehman, Nat Adderley, Jr., Ray Chew, Steve Boston, Thomas Jones, Wayne Morrison |
 | Incidental Music | Kenny Lehman, Mitch Kerper |
+| Incidental music by | Kenny Lehman, Mitch Kerper |
+| Lyricist | Betty Rowland, Eugene Narmore, Jerry Powell, John Davis, Kenny Lehman, Nat Adderley, Jr., Ray Chew, Steve Boston, Thomas Jones, Wayne Morrison |
 | Music Orchestrations | John Davis, Kenny Lehman, Ray Chew |
+| Music orchestrated by | Brad Baker, John Davis, Kenny Lehman, Ray Chew |
 | Musical Director | Kenny Lehman |
 | Musical Supervisor | Kenny Lehman |
 | Orchestrator | Brad Baker |
@@ -710,9 +838,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joe Eula |
+| Costume Designer | Joe Eula |
 | Lighting Design | SA Cohen |
+| Lighting Designer | Robby Monk |
 | Scenic Design | James Hamilton |
+| Scenic Designer | James Hamilton |
 | Sound Design | Lenny Will |
+| Sound Designer | Lenny Will |
 | costume designer | Joe Eula |
 | lighting designer | SA Cohen |
 | sound designer | Lenny Will |
@@ -797,3 +929,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Got tu Go Disco](https://en.wikipedia.org/wiki/Got_tu_Go_Disco) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/got-tu-go-disco-3802): opening-night credits, orchestra and understudies.

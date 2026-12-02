@@ -49,6 +49,10 @@ people:
       role: "Incidental Music"
       name: "Stephen Lawrence"
       person_id: "101321"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stephen Lawrence"
+      person_id: "101321"
     - department: "writing"
       role: "playwright"
       name: "Brooke Allen"
@@ -137,6 +141,34 @@ people:
       role: "Associate Lighting Design"
       name: "Howard Werner"
       person_id: "47564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Projection Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Kevin Haney"
+      person_id: "63644"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -193,6 +225,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,6 +370,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stephen Lawrence |
+| Incidental music by | Stephen Lawrence |
 | composer (incidental music) | Stephen Lawrence |
 
 ## Direction and Choreography
@@ -345,12 +387,19 @@ No guest appearances recorded.
 | Associate Lighting Design | Howard Werner |
 | Associate Scenic Design | Evelyn Sakash |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Kevin Haney |
+| Make-up Designer | Kevin Haney |
 | Projection Design | David Mitchell |
+| Projection Designer | David Mitchell |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | associate lighting designer | Howard Werner |
 | associate scenic designer | Evelyn Sakash |
 | costume designer | Jane Greenwood |
@@ -372,12 +421,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Tom Santopietro |
 | General Manager | Stuart Thompson |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Dianne Trulock |
-| Stage Manager | Jane Grey-Jones |
+| Stage Manager | Jane Grey, Jane Grey-Jones |
 | advertising | Inc. Serino Coyne |
 | company manager | Tom Santopietro |
 | general manager | Stuart Thompson |
@@ -438,4 +487,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-big-love-4634): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

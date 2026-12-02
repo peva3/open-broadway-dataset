@@ -156,6 +156,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "scenic designer"
       name: "Kenneth Foy"
@@ -178,6 +182,18 @@ people:
       person_id: "92829"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Richard Hornung"
+      person_id: "92829"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Gallo"
       person_id: "87618"
   producers:
@@ -215,6 +231,9 @@ people:
     - role: "Press Representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -349,6 +368,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Michael Cristofer |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -360,8 +380,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Richard Hornung |
+| Costume Designer | Richard Hornung |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Kenneth Foy |
+| Scenic Designer | Kenneth Foy |
 | costume designer | Richard Hornung |
 | lighting designer | Paul Gallo |
 | scenic designer | Kenneth Foy |
@@ -380,7 +403,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Allison Mackie |
 | company manager | William Conn |
 | press representative | David Roggensack |
@@ -430,3 +453,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candida (play)](https://en.wikipedia.org/wiki/Candida_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candida-4135): opening-night credits, orchestra and understudies.

@@ -215,6 +215,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Linda"
+      performer: "Helen Harrelson"
+      person_id: "45260"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -224,6 +230,10 @@ people:
       person_id: "20006"
     - department: "music"
       role: "Incidental Music"
+      name: "Craig Wasson"
+      person_id: "20006"
+    - department: "music"
+      role: "Incidental music by"
       name: "Craig Wasson"
       person_id: "20006"
     - department: "writing"
@@ -282,6 +292,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Arthur Boccia"
+      person_id: "6865"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -329,6 +351,9 @@ people:
     - role: "Circle in the Square Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Circle in the Square Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -471,6 +496,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Biff; Happy | Bruce Weitz | Understudy/Swing |
 | Howard Wagner; Stanley | Michael Durrell | Understudy/Swing |
 | Letta; Miss Forsythe | Katherine De Hetre | Understudy/Swing |
+| Linda | Helen Harrelson | Understudy/Swing |
 | Willy Loman | Roy Poole | Understudy/Swing |
 
 ## Cast Replacements
@@ -488,6 +514,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Craig Wasson |
+| Incidental music by | Craig Wasson |
 | composer (incidental music) | Craig Wasson |
 
 ## Direction and Choreography
@@ -506,8 +533,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Arthur Boccia |
+| Costume Designer | Arthur Boccia |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Kellogg |
 | costume designer | Arthur Boccia |
 | lighting designer | Thomas Skelton |
 | scenic designer | Marjorie Kellogg |
@@ -523,7 +553,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Circle in the Square Advertising | Don Josephson, The Blaine Thompson Agency |
+| Circle in the Square Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Circle in the Square General Press Representative | Merle Debuskey |
 | Company Manager | William Conn |
 | Press Representative | Susan L Schulman |
@@ -584,4 +614,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-circle-in-the-square-theatre-vault-0000003296): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/death-of-a-salesman-3751): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

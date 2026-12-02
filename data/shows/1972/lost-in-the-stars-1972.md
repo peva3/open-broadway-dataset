@@ -530,6 +530,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eland"
+      performer: "Alex Reed"
+      person_id: "2535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -561,10 +567,26 @@ people:
       role: "Music Orchestrator"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Maxwell Anderson"
+      person_id: "77521"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Alan Paton"
       person_id: "1904"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Maxwell Anderson"
+      person_id: "77521"
     - department: "direction"
       role: "director"
       name: "Gene Frankel"
@@ -595,6 +617,18 @@ people:
       person_id: "87092"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Sullivan"
+      person_id: "88034"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Sullivan"
       person_id: "88034"
   producers:
@@ -747,10 +781,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -858,6 +892,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Answerer | Edna Husband | Understudy/Swing |
 | Arthur Jarvis; James Jarvis | Mark Dempsey | Understudy/Swing |
 | Edward Jarvis | Riley Mills | Understudy/Swing |
+| Eland | Alex Reed | Understudy/Swing |
 | Eland | Alexander Reed | Understudy/Swing |
 | Grace Kumalo | Lee Hooper | Understudy/Swing |
 | Irina; Linda | Judy Gibson | Understudy/Swing |
@@ -878,8 +913,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
+| Lyricist | Maxwell Anderson |
 | Music Orchestrations | Kurt Weill |
 | Music Orchestrator | Kurt Weill |
+| Music orchestrated by | Kurt Weill |
 | Musical Director | Karen Gustafson |
 | composer | Kurt Weill |
 | lyricist | Maxwell Anderson |
@@ -900,8 +938,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Quinn Stuart |
+| Costume Designer | Patricia Quinn Stuart |
 | Lighting Design | Paul Sullivan |
+| Lighting Designer | Paul Sullivan |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Patricia Quinn Stuart |
 
 ## Producing and Management
@@ -977,5 +1018,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in the Stars (1949 musical)](https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lost-in-the-stars-imperial-theatre-vault-0000006045): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lost-in-the-stars-3532): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

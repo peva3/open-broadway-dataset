@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Williams"
+      performer: "Al Henderson"
+      person_id: "ibdbp-alhenderson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Lt. Col. N. P. Chipman"
       performer: "Robert Burr"
@@ -314,6 +321,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "George W. Gray"
+      performer: "Al Henderson"
+      person_id: "ibdbp-alhenderson"
+      covers: null
+      start: null
+      end: null
+    - character: "Otis H. Baker"
+      performer: "William Hussung"
+      person_id: "110889"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -325,12 +344,24 @@ people:
       role: "Incidental Music"
       name: "Henry Nemo"
       person_id: "46300"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Henry Nemo"
+      person_id: "46300"
+    - department: "music"
+      role: "Lyricist"
+      name: "Henry Nemo"
+      person_id: "46300"
     - department: "writing"
       role: "playwright"
       name: "Saul Levitt"
       person_id: "98869"
     - department: "writing"
       role: "Playwright"
+      name: "Saul Levitt"
+      person_id: "98869"
+    - department: "writing"
+      role: "Writer"
       name: "Saul Levitt"
       person_id: "98869"
     - department: "direction"
@@ -345,6 +376,10 @@ people:
       role: "Director"
       name: "José Ferrer"
       person_id: "60417"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Vincent Donahue"
+      person_id: "107412"
     - department: "design"
       role: "assistant to the designer"
       name: "Peter Wingate"
@@ -365,6 +400,14 @@ people:
       role: "Assistant to the Designer"
       name: "Peter Wingate"
       person_id: "89483"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "Eleanore Saidenberg"
@@ -381,6 +424,9 @@ people:
     - role: "Producer"
       name: "Daniel Hollywood"
       person_id: "pbp-danielhollywood"
+    - role: "Assistant to the Producer"
+      name: "Shirley Farmer"
+      person_id: "99908"
   crew:
     - role: "press representative"
       name: "Ben Washer"
@@ -415,6 +461,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Henry Miller's Theatre General Manager"
+      name: "George Banyai"
+      person_id: "38339"
+    - role: "Production Stage Manager"
+      name: "Morty Halpern"
+      person_id: "81961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,6 +576,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ambrose Spencer | Moultrie Patten |
 | Captain Williams | Albert Henderson |
+| Captain Williams | Al Henderson |
 | Colonel Allcock | Archie Smith |
 | Colonel Stibbs | Freeman Meskimen |
 | Dr. C. M. Ford | Douglas Herrick |
@@ -565,12 +618,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. John C. Bates | John Leslie | Understudy/Swing |
 | General Lew Wallace | Owen Pavitt | Understudy/Swing |
 | George W. Gray | Albert Henderson | Understudy/Swing |
+| George W. Gray | Al Henderson | Understudy/Swing |
 | Henry Wirz | Reuben Singer | Understudy/Swing |
 | James H. Davidson | Archie Smith | Understudy/Swing |
 | Jasper Culver | Lou Frizzell | Understudy/Swing |
 | Louis Schade; Lt. Col. Handler | Richard Poston | Understudy/Swing |
 | Lt. Col. N. P. Chipman | Robert Burr | Understudy/Swing |
 | Otis H. Baker | Will Hussung | Understudy/Swing |
+| Otis H. Baker | William Hussung | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -585,12 +640,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Henry Nemo |
+| Incidental music by | Henry Nemo |
+| Lyricist | Henry Nemo |
 | composer (incidental music) | Henry Nemo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Vincent Donahue |
 | Director | José Ferrer |
 | assistant to the director | Vincent Donahue |
 | director | José Ferrer |
@@ -601,7 +659,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Designer | Peter Wingate |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | assistant to the designer | Peter Wingate |
 | scenic designer | Will Steven Armstrong |
 
@@ -609,6 +669,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Shirley Farmer |
 | Producer | Daniel Hollywood, Eleanore Saidenberg, William Darrid |
 | assistant to the producer | Shirley Farmer |
 | producer | Eleanore Saidenberg |
@@ -619,8 +680,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | General Manager | Irving Cooper |
+| Henry Miller's Theatre General Manager | George Banyai |
 | Press Representative | Ben Washer, Frank Goodman |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer V Halpern, Morty Halpern |
 | Stage Manager | Julian Barry |
 | advertising | Ingram Ash |
 | general manager | Irving Cooper |
@@ -675,4 +737,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Andersonville Trial](https://en.wikipedia.org/wiki/The_Andersonville_Trial) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-andersonville-trial-2874): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

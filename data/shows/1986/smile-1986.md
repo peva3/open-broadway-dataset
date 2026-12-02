@@ -471,6 +471,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Robin Gibson"
+      performer: "Mana Allen"
+      person_id: "71842"
+      covers: null
+      start: null
+      end: null
+    - character: "Doria Hudson, Maria Gonzales"
+      performer: "Donna Marie Elio"
+      person_id: "24462"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -518,6 +530,38 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Ashman"
+      person_id: "47350"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dick Hazard"
+      person_id: "ibdbp-dickhazard"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ronald Melrose"
+      person_id: "95783"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Heifner"
@@ -526,6 +570,10 @@ people:
       role: "source material (based on screenplay)"
       name: "Jerry Belson"
       person_id: "54886"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Ashman"
+      person_id: "47350"
     - department: "direction"
       role: "director"
       name: "Howard Ashman"
@@ -554,6 +602,10 @@ people:
       role: "Assistant Choreographer"
       name: "Liza Gennaro"
       person_id: "68152"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Liza Gennaro Evans"
+      person_id: "68153"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -590,6 +642,26 @@ people:
       role: "Hair Design"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "associate producer"
       name: "Barbara Livitz"
@@ -615,6 +687,9 @@ people:
     - role: "Associate Producer"
       name: "Barbara Balser"
       person_id: "pbp-barbarabalser"
+    - role: "Producer"
+      name: "Sidney L Shlenker"
+      person_id: "100119"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -667,6 +742,15 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Gindi"
+      person_id: "95384"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -809,10 +893,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -906,9 +990,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Big Bob Freelander | Jeffrey Wilkins | Understudy/Swing |
 | Dale Wilson-Shears; Ted Farley | KC Wilson | Understudy/Swing |
+| Doria Hudson, Maria Gonzales | Donna Marie Elio | Understudy/Swing |
 | Doria Hudson; Maria Gonzales | Donna Marie Asbury | Understudy/Swing |
 | Doria Hudson; Shawn Christianson | Deanna D Wells | Understudy/Swing |
 | Maria Gonzales | Nikki Rene | Understudy/Swing |
+| Robin Gibson | Mana Allen | Understudy/Swing |
 | Robin Gibson | Marianna Allen | Understudy/Swing |
 | Sandra-Kay Macaffee | Cindy Oakes | Understudy/Swing |
 | Shawn Christianson | Lauren Goler | Understudy/Swing |
@@ -932,9 +1018,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ronald Melrose |
+| Composer | Marvin Hamlisch |
+| Lyricist | Howard Ashman |
 | Music Orchestrations | Bill Byers, Richard Hazard, Sid Ramin, Torrie Zito |
+| Music orchestrated by | Bill Byers, Dick Hazard, Sid Ramin, Torrie Zito |
 | Musical Director | Paul Gemignani |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | associate conductor | Ronald Melrose |
 | composer | Marvin Hamlisch |
 | lyricist | Carolyn Leigh |
@@ -945,7 +1036,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Liza Gennaro |
+| Assistant Choreographer | Liza Gennaro, Liza Gennaro Evans |
 | Assistant Director | Albert Tavares |
 | Director | Howard Ashman |
 | Musical Staging | Mary Kyte |
@@ -958,10 +1049,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | William Ivey Long |
 | hair designer | Angela Gari |
 | poster designer | Jeffrey Adams |
@@ -972,7 +1068,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Barbara Balser, Barbara Livitz, Ronald Balser |
-| Producer | Lawrence Gordon, Richard M Kagan, Sidney Shlenker |
+| Producer | Lawrence Gordon, Richard M Kagan, Sidney L Shlenker, Sidney Shlenker |
 | associate producer | Barbara Livitz |
 | producer | Sidney L Shlenker |
 
@@ -983,9 +1079,9 @@ No guest appearances recorded.
 | Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Betsy Nicholson, Paul Mills Holmes |
 | Casting | Albert Tavares |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| Company Manager | Roger Alan Gindi, Roger Gindi |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1066,6 +1162,7 @@ Synopsis follows the plot of the revised licensed version.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Smile (musical)](https://en.wikipedia.org/wiki/Smile_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/smile-lunt-fontanne-theatre-vault-0000005032): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/smile-4433): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

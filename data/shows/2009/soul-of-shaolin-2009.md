@@ -251,6 +251,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Zhou Chenglong"
+      person_id: "pbp-zhouchenglong"
     - department: "direction"
       role: "Director"
       name: "Liu Tongbiao"
@@ -283,6 +287,10 @@ people:
       role: "Shanghai Marketing Director"
       name: "Wang Zaiping"
       person_id: "pbp-wangzaiping"
+    - department: "direction"
+      role: "Director & Stage Supervisor"
+      name: "Wang Zhenpeng"
+      person_id: "pbp-wangzhenpeng"
     - department: "design"
       role: "Scenic Design"
       name: "Xie Tongmiao"
@@ -311,6 +319,30 @@ people:
       role: "Associate Lighting Designer"
       name: "Joyce Liao"
       person_id: "pbp-joyceliao"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Xie Tongmiao"
+      person_id: "pbp-xietongmiao"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Huang Gengying"
+      person_id: "pbp-huanggengying"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Song Tianjiao"
+      person_id: "pbp-songtianjiao"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Wu Feifei"
+      person_id: "pbp-wufeifei"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Chen Meiping"
+      person_id: "pbp-chenmeiping"
   producers:
     - role: "Shanghai Producer"
       name: "Wang Jingbo"
@@ -327,6 +359,9 @@ people:
     - role: "Executive Producer"
       name: "Robert Nederlander, Jr."
       person_id: "pbp-robertnederlanderjr"
+    - role: "Producer"
+      name: "Eastern Shanghai Cultural Film & Television Group"
+      person_id: "ibdbp-easternshanghaiculturalfilmtelevisiongroup"
   crew:
     - role: "Shanghai Production Manager"
       name: "Fang Yongnian"
@@ -364,6 +399,36 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Donald Frantz"
+      person_id: "24244"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "Margery Singer Company"
+      person_id: "72796"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Barbara Eliran"
+      person_id: "8205"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - role: "Advertising"
+      name: "Sasha DeFazio"
+      person_id: "98849"
+    - role: "Asian Marketing"
+      name: "Wei Zhou"
+      person_id: "pbp-weizhou"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,7 +600,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Zhou Chenglong |
 
 ## Direction and Choreography
 
@@ -544,6 +611,7 @@ No music credits recorded.
 | Chief Martial Arts Director | Jiao Hongbo |
 | Choreographer | Liu Tongbiao |
 | Director | Liu Tongbiao, Wang Zhenpeng |
+| Director & Stage Supervisor | Wang Zhenpeng |
 | Executive Director | Xue Weijun |
 | Martial Arts Director | Jiang Dongxu, Zhu Huayin |
 | Shanghai Marketing Director | Wang Zaiping |
@@ -554,27 +622,36 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Designer | Joyce Liao |
 | Costume Design | Huang Gengying |
+| Costume Designer | Huang Gengying |
 | Lighting Design | Song Tianjiao |
+| Lighting Designer | Song Tianjiao |
 | Make-Up Design | Chen Meiping |
+| Make-up Designer | Chen Meiping |
 | Scenic Design | Xie Tongmiao |
+| Scenic Designer | Xie Tongmiao |
 | Sound Design | Keith Caggiano, Wu Feifei |
+| Sound Designer | Keith Caggiano, Wu Feifei |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Executive Producer | Fang Jun, Robert Nederlander, Jr. |
-| Producer | Eastern Shanghai International Culture Film &amp; Television Group, Nederlander Worldwide Productions |
+| Producer | Eastern Shanghai Cultural Film & Television Group, Eastern Shanghai International Culture Film &amp; Television Group, Nederlander Worldwide Productions |
 | Shanghai Producer | Wang Jingbo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Barbara Eliran, Eliran Murphy Group, Frank Verlizzo, Jon Bierman, Sasha DeFazio, The Eliran Murphy Group, Ltd. |
+| Asian Marketing | Wei Zhou |
 | Chinese Marketing Consultant | Wei Zhou |
-| General Manager | Donald B. Frantz, Laurie Brown, Town Square Productions |
+| General Manager | Donald B. Frantz, Donald Frantz, Laurie Brown, Town Square Productions |
+| General Press Representative | Boneau  Bryan Brown |
+| Marketing | Margery Singer Company |
 | Marketing Agency | Margery Singer Company |
+| Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver |
 | Shanghai General Manager | Li Zhixiang |
 | Shanghai Production Manager | Fang Yongnian |
@@ -641,5 +718,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Soul of Shaolin](https://en.wikipedia.org/wiki/Soul_of_Shaolin) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/soul-of-shaolin-481614): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

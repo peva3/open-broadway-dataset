@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Greg"
+      performer: "Jonny Orsini"
+      person_id: "ibdbp-jonnyorsini"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Brenda Drexel"
       performer: "Kathleen McNenny"
@@ -275,6 +282,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jay Leventhal, Doctor Meyers, Doctor Stiles"
+      performer: "David Beach"
+      person_id: "21527"
+      covers: null
+      start: null
+      end: null
+    - character: "Norman Drexel, Arthur Drexel"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Fabiana Melendez, Nurse Ramirez"
+      performer: "Jené"
+      person_id: "pbp-jene"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Drexel, Rose Kanter"
+      performer: "Janet Sarno"
+      person_id: "52940"
+      covers: null
+      start: null
+      end: null
+    - character: "Stewie Drexel"
+      performer: "Jeff Still"
+      person_id: "54229"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,6 +321,10 @@ people:
       person_id: "64673"
     - department: "writing"
       role: "Playwright"
+      name: "Larry David"
+      person_id: "64673"
+    - department: "writing"
+      role: "Writer"
       name: "Larry David"
       person_id: "64673"
     - department: "direction"
@@ -386,6 +427,62 @@ people:
       role: "Assistant Scenic Designer"
       name: "Reuben Lucas"
       person_id: "pbp-reubenlucas"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Alan D'Angerio"
+      person_id: "1795"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Courtney O’Neill"
+      person_id: "pbp-courtneyoneill"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Irma Brainard"
+      person_id: "pbp-irmabrainard"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Reuben Lucas"
+      person_id: "pbp-reubenlucas"
+    - department: "design"
+      role: "Projection Content and Programming"
+      name: "Brad Peterson"
+      person_id: "12581"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Brian Strumwasser"
+      person_id: "12957"
   producers:
     - role: "associate producer"
       name: "Jason Sack"
@@ -437,7 +534,7 @@ people:
       person_id: "pbp-jeandoumanian"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "pbp-soniafriedman"
+      person_id: "ibdbp-soniafriedman"
     - role: "Producer"
       name: "TulchinBartner Productions"
       person_id: "106307"
@@ -462,6 +559,12 @@ people:
     - role: "Associate Producer"
       name: "Jason Sack"
       person_id: "53185"
+    - role: "Producer"
+      name: "Catherine & Fred Adler"
+      person_id: "ibdbp-catherinefredadler"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "Production Stage Manager"
       name: "Rolt Smith"
@@ -502,6 +605,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Bowerman"
       person_id: "56246"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -759,6 +868,7 @@ No pre-Broadway engagement recorded.
 | Fabiana Melendez | Rosie Perez |
 | Gloria Drexel | Jayne Houdyshell |
 | Greg | Jon Orsini |
+| Greg | Jonny Orsini |
 | Harry Kanter | Kenneth Tigar |
 | Jay Leventhal | Jeff Still |
 | Jerry Adler | Jerry Adler |
@@ -786,11 +896,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Brenda Drexel | Kathleen McNenny | Understudy/Swing |
 | Diego Melendez; Greg | Daniel Molina | Understudy/Swing |
 | Fabiana Melendez | Maria Elena Ramirez | Understudy/Swing |
+| Fabiana Melendez, Nurse Ramirez | Jené | Understudy/Swing |
+| Gloria Drexel, Rose Kanter | Janet Sarno | Understudy/Swing |
 | Gloria Drexel; Rose Kanter | Diane J. Findlay | Understudy/Swing |
+| Jay Leventhal, Doctor Meyers, Doctor Stiles | David Beach | Understudy/Swing |
 | Jay Leventhal; Doctor Meyers; Doctor Stiles | Greg Stuhr | Understudy/Swing |
 | Michelle; Nurse Ramirez | Alexandra Henrikson | Understudy/Swing |
 | Natalie Drexel; Jessica Drexel | Ali Rose Dachis | Understudy/Swing |
+| Norman Drexel, Arthur Drexel | Tony Carlin | Understudy/Swing |
 | Sidney Drexel; Harry Kanter; Stewie Drexel | Joel Rooks | Understudy/Swing |
+| Stewie Drexel | Jeff Still | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -823,17 +938,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Reuben Lucas, Scott Davis |
 | Assistant Scenic Designer | Reuben Lucas, Scott Adam Davis |
+| Associate Costume Design | Irma Brainard, Sarah Cubbage |
 | Associate Costume Designer | Irma Brainard, Sarah Cubbage |
+| Associate Lighting Design | Benjamin Travis |
 | Associate Lighting Designer | Benjamin Travis |
+| Associate Scenic Design | Courtney O’Neill |
 | Associate Scenic Designer | Courtney O’Neill, Mike Kaukl |
+| Associate Sound Design | Christopher Cronin, Josh Liebert |
 | Associate Sound Designer | Christopher Cronin, Josh Liebert |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-up Designer | Brian Strumwasser |
 | Makeup Design | Brian Strumwasser |
+| Projection Content and Programming | Brad Peterson |
 | Scenic Design | Todd Rosenthal |
+| Scenic Designer | Todd Rosenthal |
 | Sound Designer | Michael Bodeen, Rob Milburn |
 | Wig Design | Alan D'Angerio |
+| Wig Designer | Alan D'Angerio |
 | costume design | Ann Roth |
 | lighting design | Brian MacDevitt |
 | scenic design | Todd Rosenthal |
@@ -846,7 +972,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jason Sack |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Catherine &amp; Fred Adler, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jean Doumanian, Jon B Platt, Lloyd Braun, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, The Shubert Organization, True Love Productions, TulchinBartner Productions, William Berlind |
+| Producer | Catherine & Fred Adler, Catherine &amp; Fred Adler, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jean Doumanian, Jon B Platt, Lloyd Braun, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, The Shubert Organization, True Love Productions, TulchinBartner Productions, William Berlind |
 | associate producer | Jason Sack |
 | executive producer | Sue Wagner |
 | producer | Scott Rudin |
@@ -855,13 +981,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Mike McLinden |
 | Assistant Stage Manager | Joe Bowerman |
 | Casting | Caparelliotis Casting |
 | Company Manager | Penelope Daulton |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Julia P Jones, Rolt Smith |
 | Stage Manager | Julia P Jones |
 
@@ -924,4 +1051,5 @@ The play opens in a hospital waiting room.  Sidney Drexel, the family patriarch,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fish in the Dark](https://en.wikipedia.org/wiki/Fish_in_the_Dark) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fish-in-the-dark-cort-theatre-vault-0000014078): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fish-in-the-dark-497971): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

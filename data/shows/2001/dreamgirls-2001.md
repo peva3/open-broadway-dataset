@@ -507,6 +507,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Kate Coffman-Lloyd"
+      person_id: "ibdbp-katecoffmanlloyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Stepp Sisters\""
+      performer: "Kyra Little DaCosta"
+      person_id: "ibdbp-kyralittledacosta"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -539,8 +553,24 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Eyen"
+      person_id: "105381"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "bookwriter"
+      name: "Tom Eyen"
+      person_id: "105381"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tom Eyen"
       person_id: "105381"
     - department: "direction"
@@ -619,6 +649,14 @@ people:
       role: "Associate Sound Designer"
       name: "Janet Smith"
       person_id: "52948"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "MAC Cosmetics"
+      person_id: "70888"
   producers:
     - role: "executive producer"
       name: "Catherine Cooke"
@@ -656,6 +694,9 @@ people:
     - role: "Original Broadway Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "The Actors'+Fund of+America"
+      person_id: "103664"
   crew:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
@@ -699,6 +740,15 @@ people:
     - role: "Press Representative"
       name: "John Barlow"
       person_id: "56842"
+    - role: "Stage Manager"
+      name: "Stephen Gruse"
+      person_id: "101282"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Trombone"
       performer: "Charles Gordon"
@@ -914,6 +964,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ric Ryder |
 | Ensemble | Sara Ramirez |
 | Ensemble | Shoshana Bean |
+| Ensemble | Kate Coffman-Lloyd |
 | Ensemble; One of "Les Style" | Brandi Chavonne Massey |
 | Film Executive | Brad Oscar |
 | Film Executive | Malcolm Gets |
@@ -944,6 +995,7 @@ No pre-Broadway engagement recorded.
 | One of "The Stepp Sisters" | Deidre Goodwin |
 | One of "The Stepp Sisters" | Kyra DaCosta |
 | One of "The Stepp Sisters" | Rosa Curry |
+| One of "The Stepp Sisters" | Kyra Little DaCosta |
 | One of "The Stepp Sisters" | Kena Tangi Dorsey |
 | One of "The Sweethearts" | Emily Skinner |
 | One of "The Sweethearts" | Alice Ripley |
@@ -969,7 +1021,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Henry Krieger |
 | Conductor | Seth Rudetsky |
+| Lyricist | Tom Eyen |
+| Music orchestrated by | Harold Wheeler |
 | Musical Director | Seth Rudetsky |
 | Orchestrations | Harold Wheeler |
 | composer | Henry Krieger |
@@ -997,7 +1052,9 @@ No guest appearances recorded.
 | Associate Lighting Designer | Philip S Rosenberg |
 | Associate Sound Designer | Janet Smith |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-up Consultant | MAC Cosmetics |
+| Make-up Designer | MAC Cosmetics |
 | Sound Designer | Peter Fitzgerald |
 | lighting designer | Paul Gallo |
 | make-up designer | MAC Cosmetics |
@@ -1011,7 +1068,7 @@ No guest appearances recorded.
 | Associate Producer | Andrew Kato, Tim Pinckney |
 | Executive Producer | Catherine Cooke |
 | Original Broadway Producer | Bob Avian, Geffen Records, Michael Peters, The Shubert Organization |
-| Producer | The Entertainment Community Fund |
+| Producer | The Actors'+Fund of+America, The Entertainment Community Fund |
 | associate producer | Tim Pinckney |
 | executive producer | Catherine Cooke |
 | producer | The Actors'+Fund of+America |
@@ -1020,10 +1077,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Beverly Jenkins |
-| Stage Manager | Evan Ensign, Mahlon Kruse, Marci Glotzer, Stephen R Gruse |
+| Stage Manager | Evan Ensign, Mahlon Kruse, Marci Glotzer, Stephen Gruse, Stephen R Gruse |
 | Wardrobe Supervisor | Nanette Golia |
 | advertising | Inc. Serino Coyne |
 | press representative | Barlow Hartman Public Relations |
@@ -1099,3 +1156,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dreamgirlsbroadway-lyric-theatre-2001): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dreamgirls-13277): opening-night credits, orchestra and understudies.

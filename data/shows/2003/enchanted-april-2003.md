@@ -134,6 +134,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rose Arnott"
+      performer: "Isabel Keating"
+      person_id: "48910"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +149,10 @@ people:
       person_id: "76659"
     - department: "writing"
       role: "Playwright"
+      name: "Matthew Barber"
+      person_id: "76659"
+    - department: "writing"
+      role: "Writer"
       name: "Matthew Barber"
       person_id: "76659"
     - department: "direction"
@@ -165,6 +175,10 @@ people:
       role: "Assistant Director"
       name: "Max Williams"
       person_id: "77441"
+    - department: "direction"
+      role: "Assistant Director/Dramaturg"
+      name: "Eric Amburg"
+      person_id: "pbp-ericamburg"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -245,6 +259,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Charles Corcoran"
       person_id: "16117"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "assistant to the producer"
       name: "Eric Sanders"
@@ -315,6 +345,21 @@ people:
     - role: "Producer"
       name: "Jim Loeks"
       person_id: "pbp-jimloeks"
+    - role: "Producer"
+      name: "Tonja Walker Davidson"
+      person_id: "pbp-tonjawalkerdavidson"
+    - role: "Producer"
+      name: "Terry E Schnuck"
+      person_id: "103533"
+    - role: "Producer"
+      name: "Dramatic Forces"
+      person_id: "pbp-dramaticforces"
+    - role: "Associate Producer"
+      name: "Samuel V. Goekjian"
+      person_id: "ibdbp-samuelvgoekjian"
+    - role: "Assistant to the Producer"
+      name: "Eric Sanders"
+      person_id: "31241"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -382,6 +427,21 @@ people:
     - role: "Company Manager"
       name: "A Scott Falk"
       person_id: "335"
+    - role: "Production Manager"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Production Manager"
+      name: "John Kontogiannis"
+      person_id: "ibdbp-johnkontogiannis"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -757,10 +817,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -817,6 +877,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Antony Wilding; Frederick Arnott; Mellersh Wilton | John Feltch | Understudy/Swing |
 | Costanza; Mrs. Graves; Servant | Jill Tanner | Understudy/Swing |
+| Rose Arnott | Isabel Keating | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -837,6 +898,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Eric Amburg, Max Williams |
+| Assistant Director/Dramaturg | Eric Amburg |
 | Director | Michael Wilson |
 | assistant director | Max Williams |
 | director | Michael Wilson |
@@ -851,10 +913,14 @@ No music credits recorded.
 | Associate Scenic Design | Todd Potter |
 | Associate Sound Design | Michael Creason |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
 | Make-up Design | Angelina Avallone |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | John Gromada |
 | Wig Design | Paul Huntley |
 | associate costume designer | Alejo Vietti |
@@ -870,9 +936,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jack W. Batman, Lionel Goldfrank III, Tonja Walker Davidson |
+| Assistant to the Producer | Eric Sanders |
+| Associate Producer | Jack W. Batman, Lionel Goldfrank III, Samuel V. Goekjian, Tonja Walker Davidson |
 | Original Producer | Hartford Stage |
-| Producer | Barrie Loeks, Dori Berinstein, Ellen Berman, Frederic B. Vogel, Howard R. Berlin, Irving Welzer, Jeffrey Richards, Jerry Frankel, Jim Loeks, Les Goldman, Libby Adler Mages, Mari Glick, Pearl Berman Greenwald, Raymond J Greenwald, Richard Gross, Terry Schnuck |
+| Producer | Barrie Loeks, Dori Berinstein, Dramatic Forces, Ellen Berman, Frederic B. Vogel, Howard R. Berlin, Irving Welzer, Jeffrey Richards, Jerry Frankel, Jim Loeks, Les Goldman, Libby Adler Mages, Mari Glick, Pearl Berman Greenwald, Raymond J Greenwald, Richard Gross, Terry E Schnuck, Terry Schnuck, Tonja Walker Davidson |
 | assistant to the producer | Eric Sanders |
 | associate producer | Lionel Goldfrank III |
 | producer | Irving Welzer |
@@ -881,14 +948,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | A Scott Falk, Michael Lonergan |
 | General Manager | Laura Heller |
 | General Press Representative | Irene Gandy |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Michael Dressel, Michelle Patrick |
-| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
+| Press Representative | Irene Gandy, Michael Dressel, Michelle Patrick |
+| Production Manager | Colleen Houlehen, John Kontogiannis, Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Katherine Lee Boyer |
 | Stage Manager | Matthew Aaron Stern |
 | advertising | Inc. Serino Coyne |
@@ -976,6 +1043,7 @@ Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enchanted April (play)](https://en.wikipedia.org/wiki/Enchanted_April_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/enchanted-april-13487): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

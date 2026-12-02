@@ -61,6 +61,14 @@ people:
       role: "Sound Design"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -68,6 +76,9 @@ people:
     - role: "Producer"
       name: "The+Dodgers"
       person_id: "103739"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -99,6 +110,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Tour Marketing / Press Representation"
+      name: "Catherine Major"
+      person_id: "pbp-catherinemajor"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -212,7 +235,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Eric Cornwell |
+| Lighting Designer | Eric Cornwell |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | lighting designer | Eric Cornwell |
 | puppet designer | Jim Nadeaux |
 | sound designer | Otts Munderloh |
@@ -221,18 +246,19 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The+Dodgers |
+| Producer | Dodger Theatricals, The+Dodgers |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Dodger Management Group |
-| General Press Representative | Aperture Public Relations |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| General Manager | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Dodger Marketing |
 | Production Manager | Eric Cornwell |
+| Tour Marketing / Press Representation | Catherine Major |
 | Tour Marketing/Press Representation | Catherine Major |
 | advertising | Inc. Serino Coyne |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -287,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mandy-patinkin-in-concert-13091): opening-night credits, orchestra and understudies.

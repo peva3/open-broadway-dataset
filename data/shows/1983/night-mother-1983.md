@@ -118,6 +118,18 @@ people:
       role: "Hairdresser"
       name: "Gerry Leddy"
       person_id: "40115"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -149,6 +161,9 @@ people:
     - role: "Original Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -192,6 +207,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -367,10 +388,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -444,9 +465,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Heidi Ettinger |
+| Costume Designer | Heidi Landesman |
 | Hairdresser | Gerry Leddy |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Landesman |
 | costume designer | Heidi Landesman |
 | lighting designer | James F Ingalls |
 | special effects designer | Chic Silber |
@@ -457,7 +481,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | William P Suter |
 | Original Producer | American Repertory Theater |
-| Producer | Dann Byck, Frederick Zollo, Nicholas Paleologos, The Shubert Organization, Wendell Cherry |
+| Producer | Dann Byck, Frederick M Zollo, Frederick Zollo, Nicholas Paleologos, The Shubert Organization, Wendell Cherry |
 | associate producer | William P Suter |
 | producer | Frederick M Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -466,10 +490,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Mary Colquhoun |
 | Company Manager | Sam Pagliaro |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Jack Gianino |
@@ -538,5 +562,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — ['night, Mother](https://en.wikipedia.org/wiki/%27night%2C_Mother) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/night-mother-4214): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

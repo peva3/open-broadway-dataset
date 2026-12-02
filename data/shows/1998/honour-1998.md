@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Joanna Murray Smith"
       person_id: "56095"
+    - department: "writing"
+      role: "Writer"
+      name: "Joanna Murray Smith"
+      person_id: "56095"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -177,6 +181,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -254,6 +278,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,10 +433,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -487,10 +514,15 @@ No music credits recorded.
 | Associate Costume Designer | Ilona Somogyi |
 | Associate Sound Designer | Jim van Bergen |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | costume designer | Jane Greenwood |
 | lighting designer | Peter Kaczorowski |
 | make-up designer | Angelina Avallone |
@@ -510,7 +542,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Nick Kaledin |
 | General Manager | Roy Gabay |
@@ -591,6 +623,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/honour-belasco-theatre-vault-0000010764): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/honour-4868): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

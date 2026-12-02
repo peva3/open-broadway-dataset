@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Bob Stein"
+      person_id: "12158"
     - department: "writing"
       role: "playwright"
       name: "Robert Klein"
@@ -64,8 +68,36 @@ people:
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
-  crew: []
-  orchestra: []
+  crew:
+    - role: "Circle in the Square Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "The Golden Group"
+      person_id: "103779"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Bob Stein"
+      person_id: "12158"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Chuck Loeb"
+      person_id: "ibdbp-chuckloeb"
+      chair: null
+    - instrument: "Bass"
+      performer: "Zev Katz"
+      person_id: "112586"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -107,8 +139,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -168,7 +198,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Bob Stein |
 
 ## Direction and Choreography
 
@@ -190,11 +222,21 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | The Golden Group |
+| Circle in the Square Company Manager | Susan Elrod |
+| Circle in the Square Press Representative | Leo Stern |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Zev Katz |
+| Drums | Dave Ratajczak |
+| Guitar | Chuck Loeb |
+| Keyboards | Bob Stein |
 
 ## Other Credits
 
@@ -220,8 +262,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -233,3 +273,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-robert-klein-4510): opening-night credits, orchestra and understudies.

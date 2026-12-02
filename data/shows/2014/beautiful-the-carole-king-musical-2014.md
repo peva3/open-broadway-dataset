@@ -233,6 +233,186 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Tynia Brandon"
+      person_id: "pbp-tyniabrandon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Saint Aubyn"
+      person_id: "pbp-saintaubyn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andrew Brewer"
+      person_id: "pbp-andrewbrewer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rebecca E Covington"
+      person_id: "91860"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matt Faucher"
+      person_id: "pbp-mattfaucher"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Laurel Harris"
+      person_id: "65051"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jessie Hooker-Bailey"
+      person_id: "pbp-jessiehookerbailey"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Aisha Jackson"
+      person_id: "1513"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mike Longo"
+      person_id: "ibdbp-mikelongo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rob Marnell"
+      person_id: "93608"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Noah J Ricketts"
+      person_id: "85059"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kris Roberts"
+      person_id: "pbp-krisroberts"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Housso Sémon"
+      person_id: "pbp-houssosemon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kimber Sprawl"
+      person_id: "ibdbp-kimbersprawl"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Caliaf St. Aubyn"
+      person_id: "ibdbp-caliafstaubyn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Yasmeen Sulieman"
+      person_id: "pbp-yasmeensulieman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daniel Torres"
+      person_id: "21079"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie Klein"
+      performer: "Suzanne Grodner"
+      person_id: "102339"
+      covers: null
+      start: null
+      end: null
+    - character: "Carole King, Genie Klein"
+      performer: "Sarah Bockel"
+      person_id: "pbp-sarahbockel"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerry Goffin"
+      performer: "Doug Carpenter"
+      person_id: "ibdbp-dougcarpenter"
+      covers: null
+      start: null
+      end: null
+    - character: "Carole King, Cynthia Weil, Genie Klein"
+      performer: "Kennedy Caughell"
+      person_id: "pbp-kennedycaughell"
+      covers: null
+      start: null
+      end: null
+    - character: "Barry Mann, Barry Mann"
+      performer: "John Michael Dias"
+      person_id: "pbp-johnmichaeldias"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerry Goffin"
+      performer: "Adam Dietlein"
+      person_id: "pbp-adamdietlein"
+      covers: null
+      start: null
+      end: null
+    - character: "Carole King, Cynthia Weil, Carole King, Cynthia Weil, Genie Klein"
+      performer: "Julia Knitel"
+      person_id: "60979"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Weil"
+      performer: "Stephanie Martignetti"
+      person_id: "101155"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Weil"
+      performer: "Chelsea Packard"
+      person_id: "pbp-chelseapackard"
+      covers: null
+      start: null
+      end: null
+    - character: "Carole King, Cynthia Weil, Genie Klein"
+      performer: "Elena Ricardo"
+      person_id: "pbp-elenaricardo"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerry Goffin, Don Kirshner"
+      performer: "Nathan Scherich"
+      person_id: "pbp-nathanscherich"
+      covers: null
+      start: null
+      end: null
+    - character: "Barry Mann"
+      performer: "Ryan Vona"
+      person_id: "97571"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Weil"
+      performer: "DeLaney Westfall"
+      person_id: "22529"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -272,8 +452,56 @@ people:
       role: "Orchestrations"
       name: "Steve Sidwell"
       person_id: "101594"
+    - department: "music"
+      role: "Composer"
+      name: "Gerry Goffin"
+      person_id: "pbp-gerrygoffin"
+    - department: "music"
+      role: "Composer"
+      name: "Carole King"
+      person_id: "pbp-caroleking"
+    - department: "music"
+      role: "Composer"
+      name: "Barry Mann"
+      person_id: "pbp-barrymann"
+    - department: "music"
+      role: "Composer"
+      name: "Cynthia Weil"
+      person_id: "20241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gerry Goffin"
+      person_id: "pbp-gerrygoffin"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carole King"
+      person_id: "pbp-caroleking"
+    - department: "music"
+      role: "Lyricist"
+      name: "Barry Mann"
+      person_id: "pbp-barrymann"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cynthia Weil"
+      person_id: "20241"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Steve Sidwell"
+      person_id: "101594"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Steve Sidwell"
+      person_id: "101594"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jason Howland"
+      person_id: "53134"
     - department: "writing"
       role: "bookwriter"
+      name: "Douglas McGrath"
+      person_id: "25712"
+    - department: "writing"
+      role: "Book Writer"
       name: "Douglas McGrath"
       person_id: "25712"
     - department: "direction"
@@ -448,6 +676,66 @@ people:
       role: "Associate Wig & Hair Designer"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Aimee Dombo"
+      person_id: "ibdbp-aimeedombo"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Keri Thibodeau"
+      person_id: "63548"
   producers:
     - role: "executive producer"
       name: "Christine Russell"
@@ -548,6 +836,24 @@ people:
     - role: "Executive Producer"
       name: "Christine Russell"
       person_id: "17972"
+    - role: "Producer"
+      name: "Harriet N. Leve/Elaine Krauss"
+      person_id: "ibdbp-harrietnleveelainekrauss"
+    - role: "Producer"
+      name: "Patty Baker/Good Productions"
+      person_id: "pbp-pattybakergoodproductions"
+    - role: "Producer"
+      name: "Fakston Productions/Mary Solomon"
+      person_id: "ibdbp-fakstonproductionsmarysolomon"
+    - role: "Producer"
+      name: "William Court Cohen"
+      person_id: "ibdbp-williamcourtcohen"
+    - role: "Producer"
+      name: "BarLor Productions"
+      person_id: "ibdbp-barlorproductions"
+    - role: "Producer"
+      name: "Brunish & Trinchero"
+      person_id: "ibdbp-brunishtrinchero"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -666,6 +972,15 @@ people:
     - role: "Press Representative"
       name: "Pete Sanders"
       person_id: "88982"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "drums"
       performer: "Clint DeGanon"
@@ -778,6 +1093,18 @@ people:
     - instrument: "Guitars"
       performer: "Kevin Ramessar"
       person_id: "pbp-kevinramessar"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Dillon Kondor"
+      person_id: "23582"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Billy Jay Stein"
+      person_id: "11545"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2888,10 +3215,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2956,14 +3283,44 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Barry Mann | Ryan Vona | Understudy/Swing |
+| Barry Mann, Barry Mann | John Michael Dias | Understudy/Swing |
 | Barry Mann; Don Kirshner | Kevin Duda | Understudy/Swing |
+| Carole King, Cynthia Weil, Carole King, Cynthia Weil, Genie Klein | Julia Knitel | Understudy/Swing |
+| Carole King, Cynthia Weil, Genie Klein | Elena Ricardo | Understudy/Swing |
+| Carole King, Cynthia Weil, Genie Klein | Kennedy Caughell | Understudy/Swing |
+| Carole King, Genie Klein | Sarah Bockel | Understudy/Swing |
 | Carole King; Cynthia Weil | Rebecca LaChance | Understudy/Swing |
+| Cynthia Weil | Stephanie Martignetti | Understudy/Swing |
+| Cynthia Weil | DeLaney Westfall | Understudy/Swing |
 | Cynthia Weil | Sara King | Understudy/Swing |
+| Cynthia Weil | Chelsea Packard | Understudy/Swing |
+| Genie Klein | Suzanne Grodner | Understudy/Swing |
 | Gerry Goffin | Josh Davis | Understudy/Swing |
+| Gerry Goffin | Doug Carpenter | Understudy/Swing |
+| Gerry Goffin | Adam Dietlein | Understudy/Swing |
+| Gerry Goffin, Don Kirshner | Nathan Scherich | Understudy/Swing |
 | Swing | Gabrielle Reid | Understudy/Swing |
 | Swing | Melvin Tunstall | Understudy/Swing |
 | Swing; Carole King; Genie Klein | Sara Sheperd | Understudy/Swing |
 | Swing; Gerry Goffin; Barry Mann; Don Kirshner | Chris Peluso | Understudy/Swing |
+| Understudy/Swing | Aisha Jackson | Understudy/Swing |
+| Understudy/Swing | Daniel Torres | Understudy/Swing |
+| Understudy/Swing | Laurel Harris | Understudy/Swing |
+| Understudy/Swing | Noah J Ricketts | Understudy/Swing |
+| Understudy/Swing | Rebecca E Covington | Understudy/Swing |
+| Understudy/Swing | Rob Marnell | Understudy/Swing |
+| Understudy/Swing | Caliaf St. Aubyn | Understudy/Swing |
+| Understudy/Swing | Kimber Sprawl | Understudy/Swing |
+| Understudy/Swing | Mike Longo | Understudy/Swing |
+| Understudy/Swing | Andrew Brewer | Understudy/Swing |
+| Understudy/Swing | Housso Sémon | Understudy/Swing |
+| Understudy/Swing | Jessie Hooker-Bailey | Understudy/Swing |
+| Understudy/Swing | Kris Roberts | Understudy/Swing |
+| Understudy/Swing | Matt Faucher | Understudy/Swing |
+| Understudy/Swing | Saint Aubyn | Understudy/Swing |
+| Understudy/Swing | Tynia Brandon | Understudy/Swing |
+| Understudy/Swing | Yasmeen Sulieman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3030,8 +3387,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jeff Tanski, Nick Williams |
+| Composer | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
 | Conductor | Jason Howland |
+| Lyricist | Barry Mann, Carole King, Cynthia Weil, Gerry Goffin |
+| Music orchestrated by | Steve Sidwell |
+| Musical Supervisor | Jason Howland |
 | Orchestrations | Steve Sidwell |
+| Vocal arrangements by | Steve Sidwell |
 | composer (additional music) | Gerald Wexler |
 | lyricist | Cynthia Weil |
 | lyricist (additional lyrics) | Jack Yellen |
@@ -3055,20 +3417,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Leon Dobkowski |
 | Assistant Costume Designer | Leon Dobkowski |
+| Assistant Lighting Design | Gina Scherr, Keri Thibodeau |
 | Assistant Lighting Designer | Gina Scherr, Keri Thibodeau |
+| Assistant Scenic Design | Aimee Dombo, Shoko Kambara |
 | Assistant Scenic Designer | Aimee B Dombo, Shoko Kambara |
 | Assistant to the Costume Designer | Jayoung Yoon |
+| Associate Costume Design | Rory Powers |
 | Associate Costume Designer | Rory Powers |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Associate Wig & Hair Designer | Ashley Rae Callahan, Liz Printz |
 | Costume Design | Alejo Vietti |
+| Costume Designer | Alejo Vietti |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Wig and Hair Design | Charles G LaPointe |
 | assistant costume designer | Leon Dobkowski |
 | assistant lighting designer | Keri Thibodeau |
@@ -3089,7 +3464,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Christine Russell, Sherry Kondor |
-| Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Elaine Krauss, Fakston Productions, Harriet Newman Leve, Jeffrey A. Sine, Jeremiah J Harris, Joel Hyatt, John Gore, Kit Seidel, Larry Magid, Lawrence S Toppall, Loraine Alterman Boyle, Marianne Mills, Mary Solomon, Matthew C. Blank, Michael J. Moritz, Jr., Mike Bosner, Orin Wolf, Patty Baker, Paul Blake, Richard A Smith, Roger Faxon, SonyATV+Music+Publishing, StylesFour Productions, Terry Schnuck, Tim Hogue, William C. Cohen |
+| Producer | BarLor Productions, Barbara Freitag, Brisa Trinchero, Brunish & Trinchero, Corey Brunish, Elaine Krauss, Fakston Productions, Fakston Productions/Mary Solomon, Harriet N. Leve/Elaine Krauss, Harriet Newman Leve, Jeffrey A. Sine, Jeremiah J Harris, Joel Hyatt, John Gore, Kit Seidel, Larry Magid, Lawrence S Toppall, Loraine Alterman Boyle, Marianne Mills, Mary Solomon, Matthew C. Blank, Michael J. Moritz, Jr., Mike Bosner, Orin Wolf, Patty Baker, Patty Baker/Good Productions, Paul Blake, Richard A Smith, Roger Faxon, SonyATV+Music+Publishing, StylesFour Productions, Terry Schnuck, Tim Hogue, William C. Cohen, William Court Cohen |
 | executive producer | Christine Russell |
 | producer | Orin Wolf |
 
@@ -3101,12 +3476,13 @@ No guest appearances recorded.
 | Assistant Company Manager | Allison Dufford, Todd Piskin |
 | Assistant Stage Manager | Lisa Buxbaum, Stacey Zaloga |
 | Associate Company Manager | Andrew Lieberman, Claire Trempe, Heather Losey, Todd Piskin |
-| Casting | Stephen Kopel |
+| Casting | Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Claire Trempe, Scott M Ellis |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | DKC/O&amp;M |
+| Interactive Marketing | Situation Interactive |
 | Marketing | Serino Coyne |
-| Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, Pete Sanders, Rick Miramontez, Sammy Wolfin |
+| Press Representative | Aaron Meier, Chelsea Nachman, Molly Barnett, O+M Co, Pete Sanders, Rick Miramontez, Sammy Wolfin |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Jon Krause, Peter Hanson |
 | Stage Manager | Douglas Lyons, Jon Krause, Stacey Zaloga |
@@ -3129,7 +3505,9 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Zev Katz |
 | Drums | Clint de Ganon |
+| Guitar | Dillon Kondor, John Benthal |
 | Guitars | Dillon Kondor, Freddy Hall, John Benthal, Kevin Ramessar, Matt Beck, Paul Livant, ira Siegel |
+| Keyboard Programmer | Billy Jay Stein |
 | Keyboards | Jason Howland, Jeff Tanski, Nick Cheng, Nick Williams |
 | Percussion | Joe Passaro |
 | Reeds | Dave Riekenberg, David Mann |
@@ -3250,6 +3628,7 @@ From the Beautiful: The Carole King Musical cast recording booklet
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beautiful: The Carole King Musical](https://en.wikipedia.org/wiki/Beautiful%3A_The_Carole_King_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/beautiful-the-carole-king-musical-stephen-sondheim-theatre-vault-0000014036): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beautiful-the-carole-king-musical-495178): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

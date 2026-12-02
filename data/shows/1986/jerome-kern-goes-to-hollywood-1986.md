@@ -109,8 +109,20 @@ people:
       role: "Musical Director"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Arnold Gross"
+      person_id: "6711"
     - department: "writing"
       role: "bookwriter"
+      name: "Dick Vosburgh"
+      person_id: "23538"
+    - department: "writing"
+      role: "Book Writer"
       name: "Dick Vosburgh"
       person_id: "23538"
     - department: "direction"
@@ -159,6 +171,26 @@ people:
       person_id: "105935"
     - department: "design"
       role: "Hair Design"
+      name: "Gerry Leddy"
+      person_id: "40115"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Colin Pigott"
+      person_id: "pbp-colinpigott"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christine Robinson"
+      person_id: "17969"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
       name: "Gerry Leddy"
       person_id: "40115"
   producers:
@@ -217,7 +249,23 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
-  orchestra: []
+  orchestra:
+    - instrument: "Bass"
+      performer: "Bruce Samuels"
+      person_id: "13243"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tony Tedesco"
+      person_id: "105979"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Uscher"
+      person_id: "101605"
+      chair: null
+    - instrument: "Clarinet, Flute"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -300,7 +348,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -315,10 +362,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -377,6 +424,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Arnold Gross |
+| Composer | Jerome Kern |
 | Musical Director | Peter Howard |
 | assistant conductor | Arnold Gross |
 | composer | Jerome Kern |
@@ -395,10 +444,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Christine Robinson |
+| Costume Designer | Christine Robinson |
 | Hair Design | Gerry Leddy |
+| Hair Designer | Gerry Leddy |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Colin Pigott |
+| Scenic Designer | Colin Pigott |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | Christine Robinson |
 | hair designer | Gerry Leddy |
 | lighting designer | Ken Billington |
@@ -432,7 +486,12 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Bruce Samuels |
+| Clarinet, Flute | Les Scott |
+| Drums | Tony Tedesco |
+| Guitar | Steve Uscher |
 
 ## Other Credits
 
@@ -488,7 +547,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -498,6 +556,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jerome-kern-goes-to-hollywood-4395): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

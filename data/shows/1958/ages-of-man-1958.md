@@ -60,6 +60,10 @@ people:
       role: "Lighting Design"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Jerry Leider"
@@ -82,6 +86,9 @@ people:
     - role: "Associate Producer"
       name: "Sanford Leigh"
       person_id: "98574"
+    - role: "Assistant to the Producer"
+      name: "Robert Schear"
+      person_id: "94783"
   crew:
     - role: "company manager"
       name: "Clifford Hayman"
@@ -113,6 +120,12 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -227,12 +240,14 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | lighting designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Robert Schear |
 | Associate Producer | Bret Adams, Sanford Leigh |
 | Producer | Jerry Leider |
 | assistant to the producer | Robert Schear |
@@ -244,9 +259,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Company Manager | Clifford Hayman |
 | General Manager | Elias Goldin |
-| Press Representative | David Powers, Harvey B Sabinson, Ted Goldsmith |
+| Press Representative | David Powers, Harvey B Sabinson, Harvey Sabinson, Ted Goldsmith |
 | Stage Manager | David Haber |
 | company manager | Clifford Hayman |
 | general manager | Elias Goldin |
@@ -297,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ages-of-man-2733): opening-night credits, orchestra and understudies.

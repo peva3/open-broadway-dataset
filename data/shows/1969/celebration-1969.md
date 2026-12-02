@@ -270,6 +270,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Orphan"
+      performer: "Stephen deGhelder"
+      person_id: "pbp-stephendeghelder"
+      covers: null
+      start: null
+      end: null
+    - character: "Revelers"
+      performer: "Clyde Laurents"
+      person_id: "19218"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -277,8 +289,20 @@ people:
       role: "composer"
       name: "Harvey Schmidt"
       person_id: "44594"
+    - department: "music"
+      role: "Composer"
+      name: "Harvey Schmidt"
+      person_id: "44594"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Jones"
+      person_id: "105459"
     - department: "writing"
       role: "bookwriter"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tom Jones"
       person_id: "105459"
     - department: "direction"
@@ -307,6 +331,18 @@ people:
       person_id: "26647"
     - department: "design"
       role: "Lighting Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ed Wittstein"
       person_id: "26647"
   producers:
@@ -549,7 +585,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | A Reveler | Nina Trasoff | Understudy/Swing |
 | Angel | Pamela Peadon | Understudy/Swing |
 | Orphan | Hal Watters | Understudy/Swing |
+| Orphan | Stephen deGhelder | Understudy/Swing |
 | Potemkin | John Boni | Understudy/Swing |
+| Revelers | Clyde Laurents | Understudy/Swing |
 | Rich | David Sabin | Understudy/Swing |
 
 ## Cast Replacements
@@ -567,6 +605,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harvey Schmidt |
+| Lyricist | Tom Jones |
 | composer | Harvey Schmidt |
 
 ## Direction and Choreography
@@ -582,8 +622,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ed Wittstein |
+| Costume Designer | Ed Wittstein |
 | Lighting Design | Ed Wittstein |
+| Lighting Designer | Ed Wittstein |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | costume designer | Ed Wittstein |
 
 ## Producing and Management
@@ -672,3 +715,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Celebration (musical)](https://en.wikipedia.org/wiki/Celebration_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/celebration-3451): opening-night credits, orchestra and understudies.

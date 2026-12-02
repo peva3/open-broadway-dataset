@@ -460,6 +460,26 @@ people:
       role: "Vocal Arrangements"
       name: "Liza Redfield"
       person_id: "68159"
+    - department: "music"
+      role: "Composer"
+      name: "Steve Allen"
+      person_id: "101464"
+    - department: "music"
+      role: "Lyricist"
+      name: "Steve Allen"
+      person_id: "101464"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Liza Redfield"
+      person_id: "68159"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Arthur Beck"
+      person_id: "pbp-arthurbeck"
     - department: "writing"
       role: "bookwriter"
       name: "Phillip Pruneau"
@@ -468,6 +488,10 @@ people:
       role: "source material (based on the life of)"
       name: "Sophie Tucker"
       person_id: "100631"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Phillip Pruneau"
+      person_id: "89930"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -512,6 +536,22 @@ people:
       role: "Hair Design"
       name: "Colleen O'Connor"
       person_id: "19362"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Colleen O'Connor"
+      person_id: "19362"
   producers:
     - role: "producer"
       name: "Hal Grossman"
@@ -528,6 +568,9 @@ people:
     - role: "Producer"
       name: "Hal Grossman"
       person_id: "42893"
+    - role: "Assistant to the Producer"
+      name: "James Nygren"
+      person_id: "51984"
   crew:
     - role: "company manager"
       name: "Boris Bernardi"
@@ -550,6 +593,9 @@ people:
     - role: "General Press Representative"
       name: "Marvin Kohn"
       person_id: "75471"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -709,9 +755,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Steve Allen |
+| Lyricist | Steve Allen |
 | Music Orchestrations | Arthur Beck, Sid Ramin |
+| Music orchestrated by | Arthur Beck, Sid Ramin |
 | Musical Director | Liza Redfield |
 | Vocal Arrangements | Liza Redfield |
+| Vocal arrangements by | Liza Redfield |
 | composer | Steve Allen |
 | dance music arranger | Genevieve Pitot |
 | musical director | Liza Redfield |
@@ -731,9 +781,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Hair Design | Colleen O'Connor |
+| Hair Designer | Colleen O'Connor |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Fred Voelpel |
 | hair designer | Colleen O'Connor |
 | lighting designer | Robert Randolph |
@@ -742,6 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | James Nygren |
 | Producer | Hal Grossman, Len Bedsow |
 | assistant to the producer | James Nygren |
 | producer | Hal Grossman |
@@ -753,7 +808,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Boris Bernardi |
 | General Press Representative | Marvin Kohn |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Julian Barry |
 | company manager | Boris Bernardi |
 | general press representative | Marvin Kohn |
@@ -806,3 +861,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sophie-3004): opening-night credits, orchestra and understudies.

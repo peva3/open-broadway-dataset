@@ -40,7 +40,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Lewis Black"
+      person_id: "66996"
   producers:
     - role: "associate producer"
       name: "Ben Brewer"
@@ -64,6 +68,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Cyberlaff Inc."
+      person_id: "ibdbp-cyberlaffinc"
+    - role: "Press Representative"
+      name: "Glenn Schwartz"
+      person_id: "ibdbp-glennschwartz"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -189,7 +199,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Press Representative | Cyberlaff Inc./Glenn Schwartz, Eve Sadof |
+| Press Representative | Cyberlaff Inc., Cyberlaff Inc./Glenn Schwartz, Eve Sadof, Glenn Schwartz |
 
 ## Orchestra
 
@@ -246,3 +256,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/lewis-black-black-to-the-future-marquis-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-to-the-future-508588): opening-night credits, orchestra and understudies.

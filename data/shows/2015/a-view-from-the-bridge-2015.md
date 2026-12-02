@@ -148,6 +148,10 @@ people:
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -216,6 +220,34 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Designer"
+      name: "An D'Huys"
+      person_id: "4462"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Gibbons"
+      person_id: "105402"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "producer"
       name: "JFL Theatricals"
@@ -264,7 +296,7 @@ people:
       person_id: "pbp-scottmdelman"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "pbp-soniafriedman"
+      person_id: "ibdbp-soniafriedman"
     - role: "Producer"
       name: "John Gore"
       person_id: "pbp-johngore"
@@ -298,6 +330,12 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
+    - role: "Producer"
+      name: "JFL Theatricals"
+      person_id: "50026"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -337,7 +375,7 @@ people:
       person_id: "pbp-amandakaus"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
@@ -356,6 +394,21 @@ people:
     - role: "Stage Manager"
       name: "Dean R Greer"
       person_id: "22589"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "UK Casting"
+      name: "Julia Horan CDG"
+      person_id: "ibdbp-juliahorancdg"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -727,10 +780,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -818,13 +871,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
+| Associate Scenic Design | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | An D'Huys |
+| Costume Designer | An D'Huys |
 | Lighting Design | Jan Versweyveld |
+| Lighting Designer | Jan Versweyveld |
 | Scenic & Lighting Design | Jan Versweyveld |
+| Scenic Designer | Jan Versweyveld |
 | Sound Design | Tom Gibbons |
+| Sound Designer | Tom Gibbons |
 | costume designer | An D'Huys |
 | scenic and lighting designer | Jan Versweyveld |
 | sound design | Tom Gibbons |
@@ -834,7 +894,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Amanda Lipitz, Daryl Roth, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, John Gore, Jon B Platt, Just+For+Laughs+Theatricals, Lincoln Center Theater, Peter May, Robert G Bartner, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, Stephanie P McClelland, The Young Vic, William Berlind |
+| Producer | Amanda Lipitz, Daryl Roth, Eli Bush, Heni Koenigsberg, JFL Theatricals, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore, Jon B Platt, Just+For+Laughs+Theatricals, Lincoln Center Theater, Peter May, Robert G Bartner, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, Stephanie P McClelland, The Young Vic, William Berlind |
 | executive producer | Sue Wagner |
 | producer | JFL Theatricals |
 | producer (originally produced by) | Young Vic |
@@ -843,16 +903,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Katie Titley |
-| Casting | Heidi Griffiths |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A. |
 | Company Manager | Katrina Elliott |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Amanda Kaus, Christopher Pineda, Juliana Hannett, Philip Rinaldi, Steven Rowe, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Martha Donaldson, Sherry Cohen |
 | Stage Manager | Dean R Greer, Sherry Cohen |
-| UK Casting | Julia Horan |
+| UK Casting | Julia Horan, Julia Horan CDG |
 | general manager | Joey+Parnes+Productions |
 
 ## Orchestra
@@ -927,6 +988,7 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-view-from-the-bridge-501195): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

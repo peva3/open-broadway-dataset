@@ -191,10 +191,42 @@ people:
       role: "Vocal Arrangements"
       name: "David Pogue"
       person_id: "22147"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "AE Hotchner"
+      person_id: "393"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Pogue"
+      person_id: "22147"
+    - department: "music"
+      role: "Conductor"
+      name: "David Pogue"
+      person_id: "22147"
     - department: "writing"
       role: "bookwriter"
       name: "A E Hotchner"
       person_id: "168"
+    - department: "writing"
+      role: "Book Writer"
+      name: "AE Hotchner"
+      person_id: "393"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Patricia Birch"
@@ -255,6 +287,26 @@ people:
       role: "Hair Design"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -276,7 +328,7 @@ people:
       person_id: "20159"
     - role: "Producer"
       name: "William H. Kessler, Jr."
-      person_id: "pbp-williamhkesslerjr"
+      person_id: "ibdbp-williamhkesslerjr"
     - role: "Producer"
       name: "Michael M Weatherly"
       person_id: "78921"
@@ -341,6 +393,9 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra:
     - instrument: "Keyboards"
       performer: "David Pogue"
@@ -377,6 +432,10 @@ people:
     - instrument: "Reeds"
       performer: "Ken Hitchcock"
       person_id: "63166"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Ratajczak"
+      person_id: "22184"
       chair: null
   replacements: []
   guest_appearances: []
@@ -499,10 +558,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -577,9 +636,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Donald Sosin |
+| Composer | Cy Coleman |
+| Conductor | David Pogue |
+| Lyricist | AE Hotchner, Cy Coleman |
 | Music Orchestrations | Doug Katsaros |
+| Music orchestrated by | Doug Katsaros |
 | Musical Director | David Pogue |
 | Vocal Arrangements | Cy Coleman, David Pogue |
+| Vocal arrangements by | Cy Coleman, David Pogue |
 | assistant conductor | Donald Sosin |
 | composer/lyricist | AE Hotchner |
 | lyricist | A E Hotchner |
@@ -600,10 +664,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | William Ivey Long |
 | hair designer | Angela Gari |
 | lighting designer | Tharon Musser |
@@ -627,7 +696,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Assistant Stage Manager | Victor Lukas |
 | Casting | Deborah Aquila, Don Pemrick |
 | Company Manager | Paul B Berkowsky |
@@ -652,7 +721,7 @@ No guest appearances recorded.
 | Cello | Arnold Schween, Marisol Espada |
 | Guitar | Bob Rose |
 | Keyboards | David Pogue, Donald Sosin, Lee Musiker |
-| Percussion | Dave Ratajczak |
+| Percussion | Dave Ratajczak, David Ratajczak |
 | Reeds | Ken Hitchcock |
 
 ## Other Credits
@@ -718,6 +787,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Welcome to the Club (musical)](https://en.wikipedia.org/wiki/Welcome_to_the_Club_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/welcome-to-the-club-4540): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

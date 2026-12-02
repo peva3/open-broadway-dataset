@@ -73,6 +73,14 @@ people:
       role: "Lighting Design"
       name: "Dennis Parichy"
       person_id: "23065"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Emmons"
+      person_id: "21706"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
   producers:
     - role: "producer (in association with)"
       name: "Jeffrey Wachtel"
@@ -229,7 +237,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | David Emmons |
+| Scenic Designer | David Emmons |
 | lighting designer | Dennis Parichy |
 | scenic designer | David Emmons |
 
@@ -299,3 +309,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/banjo-dancing-3972): opening-night credits, orchestra and understudies.

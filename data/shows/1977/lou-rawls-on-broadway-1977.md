@@ -49,6 +49,10 @@ people:
       role: "Lighting Design"
       name: "Fred Allison"
       person_id: "36286"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Allison"
+      person_id: "36286"
   producers:
     - role: "producer"
       name: "Larry Tarnofsky"
@@ -171,6 +175,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Fred Allison |
+| Lighting Designer | Fred Allison |
 | lighting designer | Fred Allison |
 
 ## Producing and Management
@@ -225,3 +230,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lou-rawls-on-broadway-4029): opening-night credits, orchestra and understudies.

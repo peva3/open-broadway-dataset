@@ -138,6 +138,10 @@ people:
       role: "Staging"
       name: "E J Blunkall"
       person_id: "26124"
+    - department: "direction"
+      role: "Director"
+      name: "E J Blunkall"
+      person_id: "26124"
   producers:
     - role: "producer"
       name: "Inc. Cast Productions"
@@ -266,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | E J Blunkall |
 | Staging | E J Blunkall |
 | director (staging) | E J Blunkall |
 
@@ -325,3 +330,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/scalawag-10268): opening-night credits, orchestra and understudies.

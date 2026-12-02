@@ -492,6 +492,10 @@ people:
       role: "Incidental Music"
       name: "Michael Smith"
       person_id: "79188"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael Smith"
+      person_id: "79188"
     - department: "direction"
       role: "director"
       name: "Frank Galati"
@@ -544,6 +548,22 @@ people:
       role: "Associate Lighting Design"
       name: "Howard Werner"
       person_id: "47564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Erin Quigley"
+      person_id: "31388"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
   producers:
     - role: "producer"
       name: "Suntory International Corporation"
@@ -560,6 +580,9 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "The Steppenwolf Theatre Company"
+      person_id: "ibdbp-thesteppenwolftheatrecompany"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -600,6 +623,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Mitchell A Weiss"
+      person_id: "81183"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
   orchestra:
     - instrument: "harmonica, saw, jaw harp, banjo"
       performer: "LJ Slavin"
@@ -636,6 +671,14 @@ people:
     - instrument: "Harmonica, Saw, Jaw Harp, Banjo"
       performer: "LJ Slavin"
       person_id: "64429"
+      chair: null
+    - instrument: "Accordian, Bass"
+      performer: "William Schwarz"
+      person_id: "111471"
+      chair: null
+    - instrument: "Accordian, Bass"
+      performer: "Jeremiah Birkett"
+      person_id: "54701"
       chair: null
   replacements: []
   guest_appearances: []
@@ -960,10 +1003,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1087,6 +1130,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michael Smith |
+| Incidental music by | Michael Smith |
 | Musical Director | Michael Smith |
 
 ## Direction and Choreography
@@ -1104,9 +1148,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Howard Werner |
 | Costume Design | Erin Quigley |
+| Costume Designer | Erin Quigley |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Scenic Design | Kevin Rigdon |
+| Scenic Designer | Kevin Rigdon |
 | Sound Design | Rob Milburn |
+| Sound Designer | Rob Milburn |
 | associate lighting designer | Howard Werner |
 | costume designer | Erin Quigley |
 | lighting designer | Kevin Rigdon |
@@ -1116,17 +1164,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Jujamcyn Theaters, Steppenwolf Theatre Company, Suntory International Corporation, The Shubert Organization |
+| Producer | Jujamcyn Theaters, Steppenwolf Theatre Company, Suntory International Corporation, The Shubert Organization, The Steppenwolf Theatre Company |
 | producer | Suntory International Corporation |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mitchell Weiss |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Company Manager | Mitchell A Weiss, Mitchell Weiss |
 | General Manager | Albert Poland |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Press Representative | Ellen Levene |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | Janet Friedman, Robyn Karen Taylor |
 | advertising | Inc. Serino Coyne |
@@ -1140,6 +1189,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Accordian, Bass | Jeremiah Birkett, William Schwarz |
 | Accordion, Bass | Jeremiah Birkett, William Schwarz |
 | Guitar | Michael Smith |
 | Harmonica | Steve Ramsey |
@@ -1220,5 +1270,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Grapes of Wrath (play)](https://en.wikipedia.org/wiki/The_Grapes_of_Wrath_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-grapes-of-wrath-cort-theatre-vault-0000003488): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-grapes-of-wrath-4557): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

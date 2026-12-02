@@ -66,6 +66,14 @@ people:
       role: "composer"
       name: "Cy Coleman"
       person_id: "20159"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "writing"
       role: "bookwriter"
       name: "Fred Ebb"
@@ -98,11 +106,21 @@ people:
       role: "Lighting Design"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
   producers:
     - role: "Producer"
       name: "HMT Associates"
       person_id: "pbp-hmtassociates"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Earl Hughes"
+      person_id: "ibdbp-earlhughes"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -146,7 +164,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -211,6 +228,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cy Coleman |
+| Lyricist | Dorothy Fields |
 | composer | Cy Coleman |
 
 ## Direction and Choreography
@@ -226,6 +245,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | costume designer | Stanley Simmons |
 | lighting designer | Richard Winkler |
 
@@ -237,7 +257,10 @@ No guest appearances recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Michael Alpert Public Relations |
+| Stage Manager | Earl Hughes |
 
 ## Orchestra
 
@@ -273,7 +296,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -285,3 +307,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shirley-maclaine-3985): opening-night credits, orchestra and understudies.

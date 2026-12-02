@@ -158,6 +158,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "associate producer"
       name: "Larry Rosen"
@@ -322,8 +334,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | costume designer | Joseph G Aulisi |
 | lighting designer | John Gleason |
 | scenic designer | Ed Wittstein |
@@ -388,3 +403,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tough-to-get-help-3541): opening-night credits, orchestra and understudies.

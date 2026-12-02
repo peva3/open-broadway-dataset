@@ -162,6 +162,10 @@ people:
       role: "Playwright"
       name: "Brian Friel"
       person_id: "12854"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director of production (the mccarter theatre center)"
       name: "David York"
@@ -234,6 +238,30 @@ people:
       role: "Director of Production for the McCarter Theatre Company"
       name: "David York"
       person_id: "22446"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "Producing Director for the McCarter Theatre Center"
+      name: "Mara Isaacs"
+      person_id: "71952"
+    - department: "direction"
+      role: "Director of Production for the McCarter Theatre Center"
+      name: "David York"
+      person_id: "22446"
     - department: "design"
       role: "lighting designer"
       name: "Davy Cunningham"
@@ -278,6 +306,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Miriam Crowe"
       person_id: "80386"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Davy Cunningham"
+      person_id: "22472"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Leonard"
+      person_id: "57972"
   producers:
     - role: "producer"
       name: "McCarter Theatre Company"
@@ -291,6 +335,9 @@ people:
     - role: "Producer"
       name: "McCarter Theatre"
       person_id: "pbp-mccartertheatre"
+    - role: "Producer"
+      name: "The McCarter Theatre Company"
+      person_id: "ibdbp-themccartertheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -370,6 +417,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -506,10 +574,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -594,9 +662,15 @@ No guest appearances recorded.
 | Director of Artistic Operations | Mandy Greenfield |
 | Director of Development | Jill Turner Lloyd |
 | Director of Marketing | Debra Waxman Pilla |
+| Director of Production for the McCarter Theatre Center | David York |
 | Director of Production for the McCarter Theatre Company | David York |
 | Drama League Assistant Director | Gaye Taylor Upchurch |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra A Waxman |
 | Managing Director for the McCarter Theatre Company | Jeffrey Woodward |
+| Producing Director for the McCarter Theatre Center | Mara Isaacs |
 | Producing Director for the McCarter Theatre Company | Mara Isaacs |
 | director | Garry Hynes |
 | director of production (the mccarter theatre center) | David York |
@@ -613,9 +687,13 @@ No guest appearances recorded.
 | Assistant Lighting Design | Miriam Crowe |
 | Assistant Scenic Design | Peter R Feuchtwanger |
 | Costume Design | Francis O'Connor |
+| Costume Designer | Francis O'Connor |
 | Lighting Design | Davy Cunningham |
+| Lighting Designer | Davy Cunningham |
 | Scenic Design | Francis O'Connor |
+| Scenic Designer | Francis O'Connor |
 | Sound Design | John Leonard |
+| Sound Designer | John Leonard |
 | assistant lighting designer | Miriam Crowe |
 | assistant scenic designer | Peter R Feuchtwanger |
 | lighting designer | Davy Cunningham |
@@ -627,20 +705,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Barry Grove |
-| Producer | Manhattan+Theatre+Club, McCarter Theatre |
+| Producer | Manhattan+Theatre+Club, McCarter Theatre, The McCarter Theatre Company |
 | producer | McCarter Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Bridget Markov |
 | Casting | David Caparelliotis, Laura Stanczyk, Nancy Piccione |
 | Company Manager | Seth Shepsle |
 | General Manager | Florie Seery |
 | General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
+| MTC General Manager | Florie Seery |
+| Press Associate | Aaron Meier, Christine Olver, Heath Schwartz, Jim Byk |
+| Press Representative | Boneau  Bryan Brown |
 | Production Manager | Ryan McMahon |
 | Production Stage Manager | Richard Costabile |
 | Stage Manager | Kasey Ostopchuck |
@@ -718,6 +799,7 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Translations (play)](https://en.wikipedia.org/wiki/Translations_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/translations-biltmore-theatre-vault-0000001515): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/translations-446110): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

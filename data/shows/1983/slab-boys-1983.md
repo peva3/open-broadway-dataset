@@ -113,6 +113,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Willie Currie"
+      performer: "Joel Kramer"
+      person_id: "56591"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +178,26 @@ people:
       role: "Wig Design"
       name: "Charles LoPresto"
       person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Thomas Bracconeri"
+      person_id: "104368"
   producers:
     - role: "producer (in association with)"
       name: "Jay D Kramer"
@@ -228,6 +254,9 @@ people:
     - role: "General Press Representative"
       name: "Jacksina and Freedman"
       person_id: "50842"
+    - role: "Production Stage Manager"
+      name: "Thomas Kelly"
+      person_id: "104583"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,6 +357,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Alan Downie; George "Spanky" Farrell; Hector McKenzie; Jack Hogg; Phil McCann | Ron Fassler | Understudy/Swing |
 | Lucille Bentley; Sadie | Barrie Moss | Understudy/Swing |
+| Willie Currie | Joel Kramer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -353,10 +383,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Wojewodski |
+| Costume Designer | Robert Wojewodski |
 | Hair Design | Thomas Bracconeri |
+| Hair Designer | Thomas Bracconeri |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | Ray Recht |
+| Scenic Designer | Ray Recht |
 | Wig Design | Charles LoPresto |
+| Wig Designer | Charles LoPresto |
 | costume designer | Robert Wojewodski |
 | hair designer | Thomas Bracconeri |
 | lighting designer | Arden Fingerhut |
@@ -379,7 +414,7 @@ No music credits recorded.
 | Company Manager | Malcolm Allen |
 | General Manager | Paul B Berkowsky |
 | General Press Representative | Jacksina and Freedman |
-| Production Stage Manager | Thomas A Kelly |
+| Production Stage Manager | Thomas A Kelly, Thomas Kelly |
 | Stage Manager | Barrie Moss |
 | casting | Lois Planco |
 | company manager | Malcolm Allen |
@@ -431,3 +466,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/slab-boys-4209): opening-night credits, orchestra and understudies.

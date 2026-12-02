@@ -380,6 +380,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tootles, Slightly"
+      performer: "Janet Kay Higgins"
+      person_id: "52886"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -427,6 +433,14 @@ people:
       role: "Musical Supervisor"
       name: "Kevin Farrell"
       person_id: "63636"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Composer"
+      name: "Moose Charlap"
+      person_id: "81769"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -451,6 +465,10 @@ people:
       role: "Choreographer"
       name: "Marilyn Magness"
       person_id: "73855"
+    - department: "direction"
+      role: "Original production conceived, directed, and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "costume designer"
       name: "Mariann Verheyen"
@@ -485,6 +503,22 @@ people:
       person_id: "89144"
     - department: "design"
       role: "Wig Design"
+      name: "Rick Geyer"
+      person_id: "93323"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mariann Verheyen"
+      person_id: "73266"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Wig Designer"
       name: "Rick Geyer"
       person_id: "93323"
   producers:
@@ -561,6 +595,15 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Company Manager"
+      name: "Stephen Arnold"
+      person_id: "101192"
+    - role: "General Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -772,6 +815,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Slightly; Tootles | Janet Higgins | Understudy/Swing |
 | Swing | Jim Alexander | Understudy/Swing |
 | Tiger Lily; Wendy Darling | Courtney Wyn | Understudy/Swing |
+| Tootles, Slightly | Janet Kay Higgins | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -786,7 +830,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Brian Tidwell |
+| Composer | Moose Charlap |
 | Conductor | Kevin Farrell |
+| Lyricist | Carolyn Leigh |
 | Musical Director | Kevin Farrell |
 | Musical Supervisor | Kevin Farrell |
 | assistant conductor | Brian Tidwell |
@@ -804,6 +850,7 @@ No guest appearances recorded.
 | Choreographer | Marilyn Magness |
 | Director | Fran Soeder |
 | Original Production Direction and Choreography | Jerome Robbins |
+| Original production conceived, directed, and choreographed by | Jerome Robbins |
 | choreographer | Marilyn Magness |
 | director | Fran Soeder |
 
@@ -812,9 +859,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mariann Verheyen |
+| Costume Designer | Mariann Verheyen |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | Wig Design | Rick Geyer |
+| Wig Designer | Rick Geyer |
 | costume designer | Mariann Verheyen |
 | lighting designer | Natasha Katz |
 | scenic designer | Michael J Hotopp |
@@ -835,12 +886,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Stage Manager | Lewis Wilkenfeld |
 | Casting Consultant | Jay Binder |
-| Company Manager | Stephen H Arnold |
+| Company Manager | Stephen Arnold, Stephen H Arnold |
 | General Manager | Lonn Entertainment, Ltd. |
-| General Press Representative | Shirley+Herz+Associates |
+| General Press Representative | Miller Wright, Shirley+Herz+Associates |
 | National Press Representative | Lonn Entertainment, Ltd. |
 | Production Stage Manager | John M Galo |
 | Stage Manager | Eric Insko |
@@ -923,4 +974,5 @@ The boy who would not grow up visits the Darling children and takes them on a ma
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/peter-pan-lunt-fontanne-theatre-vault-0000005023): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-12558): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

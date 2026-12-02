@@ -412,6 +412,34 @@ people:
       role: "Music Orchestrations"
       name: "Bill Byers"
       person_id: "11063"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Composer"
+      name: "Larry Grossman"
+      person_id: "64709"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "choreographer"
       name: "Larry Fuller"
@@ -468,6 +496,34 @@ people:
       role: "Make-Up Design"
       name: "Richard Allen"
       person_id: "92466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer (in association with)"
       name: "Harold Prince"
@@ -505,6 +561,9 @@ people:
     - role: "Associate Producer"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Sidney L Shlenker"
+      person_id: "100119"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -551,6 +610,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Press Associate"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -682,10 +747,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -793,7 +858,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Tom Fay |
+| Composer | Larry Grossman |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Bill Byers |
+| Music orchestrated by | Bill Byers |
 | Musical Director | Paul Gemignani |
 | composer | Larry Grossman |
 | lyricist | Adolph Green |
@@ -813,11 +882,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Richard Allen |
+| Make-up Designer | Richard Allen |
 | Scenic Design | Tazeena Firth, Timothy O'Brien |
+| Scenic Designer | Tazeena Firth, Timothy O'Brien |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Florence Klotz |
 | lighting designer | Ken Billington |
 | make-up designer | Richard Allen |
@@ -828,7 +903,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Howard Haines, Ruth Mitchell |
-| Producer | James M Nederlander, Joseph Harris, Martin Richards, Mary Lea Johnson, Robert Fryer, Sidney Shlenker, Warner Theatre Productions, Inc. |
+| Producer | James M Nederlander, Joseph Harris, Martin Richards, Mary Lea Johnson, Robert Fryer, Sidney L Shlenker, Sidney Shlenker, Warner Theatre Productions, Inc. |
 | associate producer | Ruth Mitchell |
 | producer | Sidney L Shlenker |
 | producer (in association with) | Harold Prince |
@@ -837,11 +912,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Apprentice Company Manager | Nina Skriloff |
 | Assistant Stage Manager | Steven Kelley |
 | Casting | Joanna Merlin |
 | General Manager | Howard Haines |
+| Press Associate | Becky Flora |
 | Press Representative | Mary Bryant |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Richard Evans |
@@ -914,5 +990,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's Life](https://en.wikipedia.org/wiki/A_Doll%27s_Life) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-life-mark-hellinger-theatre-vault-0000005781): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-dolls-life-4183): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

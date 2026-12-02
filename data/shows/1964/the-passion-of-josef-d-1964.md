@@ -475,6 +475,10 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "Paddy Chayefsky"
@@ -521,6 +525,22 @@ people:
       person_id: "23864"
     - department: "design"
       role: "Make-Up Design"
+      name: "Richard Corson"
+      person_id: "92618"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Richard Corson"
       person_id: "92618"
   producers:
@@ -585,6 +605,9 @@ people:
     - role: "Advertising"
       name: "Brownstone Associates"
       person_id: "13110"
+    - role: "Assistant Stage Manager"
+      name: "Don Wesley"
+      person_id: "24139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -758,6 +781,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
+| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
@@ -773,9 +797,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Domingo A Rodriguez |
+| Costume Designer | Domingo A Rodriguez |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Make-Up Design | Richard Corson |
+| Make-up Designer | Richard Corson |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Domingo A Rodriguez |
 | make-up designer | Richard Corson |
 | scenic designer | Will Steven Armstrong |
@@ -793,7 +821,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Brownstone Associates |
-| Assistant Stage Manager | Donald Wesley |
+| Assistant Stage Manager | Don Wesley, Donald Wesley |
 | Company Manager | Harold Kusell |
 | Press Assistant | Angela Nardelli |
 | Press Representative | Arthur Solomon, Tony Geiss |
@@ -852,3 +880,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Passion of Josef D.](https://en.wikipedia.org/wiki/The_Passion_of_Josef_D.) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-passion-of-josef-d-2818): opening-night credits, orchestra and understudies.

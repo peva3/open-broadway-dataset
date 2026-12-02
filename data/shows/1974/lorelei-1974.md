@@ -484,6 +484,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Esmond, Lord Francis Beekman, Robert Lemanteur"
+      performer: "Joe Bratcher"
+      person_id: "pbp-joebratcher"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Francis Beekman"
+      performer: "Paul Eichel"
+      person_id: "87581"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Gregg Harlan"
+      person_id: "41936"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorelei Lee"
+      performer: "Brenda Holmes"
+      person_id: "12718"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Lemanteur"
+      performer: "Randy Hugill"
+      person_id: "91373"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -537,6 +567,30 @@ people:
       person_id: "47705"
     - department: "music"
       role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Vocal arrangements by"
       name: "Buster Davis"
       person_id: "13598"
     - department: "writing"
@@ -603,6 +657,34 @@ people:
       role: "Make-up and additional hair styles"
       name: "Michael Gottfried"
       person_id: "78716"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair styles by"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-up and additional hair styles by"
+      name: "Michael Gottfried"
+      person_id: "78716"
+    - department: "design"
+      role: "Miss Channing's hairstyles created by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Designer to Mr. Gleason"
+      name: "Spencer Mosse"
+      person_id: "100687"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -670,7 +752,7 @@ people:
       person_id: "80119"
     - role: "General Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -686,6 +768,15 @@ people:
     - role: "Company Manager"
       name: "David Lawlor"
       person_id: "21963"
+    - role: "Company Manager"
+      name: "Milton M Pollack"
+      person_id: "80107"
+    - role: "Assistant to General Managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "Production Stage Manager"
+      name: "Ben D Kranz"
+      person_id: "9162"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -924,11 +1015,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dessert; Lorelei Lee | Sherrill Harper | Understudy/Swing |
 | Dorothy Shaw | Gina Ramsel | Understudy/Swing |
 | Engineer; Frank; George; Louis Lemanteur | Jonathan Miele | Understudy/Swing |
+| George | Gregg Harlan | Understudy/Swing |
 | Gus Esmond; Josephus Gage | Raymond Cox | Understudy/Swing |
 | Henry Spofford | Wayne Mattson | Understudy/Swing |
 | Lady Phyllis Beekman; Mrs. Ella Spofford | Marian Haraldson | Understudy/Swing |
 | Lord Francis Beekman | David Neuman | Understudy/Swing |
+| Lord Francis Beekman | Paul Eichel | Understudy/Swing |
+| Lorelei Lee | Brenda Holmes | Understudy/Swing |
+| Louis Lemanteur | Randy Hugill | Understudy/Swing |
 | Mr. Esmond | Bob Daley | Understudy/Swing |
+| Mr. Esmond, Lord Francis Beekman, Robert Lemanteur | Joe Bratcher | Understudy/Swing |
 | Robert Lemanteur | Robert Riker | Understudy/Swing |
 
 ## Cast Replacements
@@ -961,9 +1057,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Robert Stanley |
+| Composer | Jule Styne |
+| Lyricist | Leo Robin |
 | Music Orchestrations | Don Walker, Philip J Lang |
+| Music orchestrated by | Don Walker, Philip J Lang |
 | Musical Director | Milton Rosenstock |
 | Vocal Arrangements | Buster Davis, Hugh Martin |
+| Vocal arrangements by | Buster Davis, Hugh Martin |
 | assistant conductor | Robert Stanley |
 | composer | Jule Styne |
 | dance music arranger | Jay Thompson |
@@ -985,12 +1085,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer to Mr. Gleason | Spencer Mosse |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair styles | Ernest Adler |
+| Hair styles by | Ernest Adler |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Make-up and additional hair styles | Michael Gottfried |
+| Make-up and additional hair styles by | Michael Gottfried |
+| Miss Channing's hairstyles created by | Paul Huntley |
 | Miss Channing\'s hairstyles created | Paul Huntley |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | Alvin Colt |
 | lighting designer | John Gleason |
 | scenic designer | John Conklin |
@@ -1010,11 +1117,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Jim McCormick, Tract Advertising |
 | Assistant Stage Manager | David Neuman, Jamie Haskins |
-| Company Manager | David Lawlor, Milton Pollack |
+| Assistant to General Managers | Nancy Simmons |
+| Company Manager | David Lawlor, Milton M Pollack, Milton Pollack |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
 | Press Representative | Milly Schoenbaum |
-| Production Stage Manager | Ben Kranz, Tom Porter |
+| Production Stage Manager | Ben D Kranz, Ben Kranz, Tom Porter |
 | Stage Manager | George Boyd |
 | advertising | Jim McCormick |
 | assistant stage manager | David Neuman |
@@ -1093,4 +1201,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lorelei (musical)](https://en.wikipedia.org/wiki/Lorelei_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lorelei-3699): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

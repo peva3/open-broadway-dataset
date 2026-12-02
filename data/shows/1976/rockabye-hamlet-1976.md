@@ -380,6 +380,22 @@ people:
       role: "Vocal Arrangements"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
+    - department: "music"
+      role: "Composer"
+      name: "Cliff Jones"
+      person_id: "19040"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cliff Jones"
+      person_id: "19040"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Cliff Jones"
+      person_id: "19040"
     - department: "direction"
       role: "choreographer"
       name: "Gower Champion"
@@ -404,6 +420,14 @@ people:
       role: "Co-Choreographer"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Larry Carpenter"
+      person_id: "64662"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -460,6 +484,34 @@ people:
       role: "Make-Up Design"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Set Projections by"
+      name: "Mark Ravitz"
+      person_id: "74767"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. Champlain Productions"
@@ -476,6 +528,9 @@ people:
     - role: "Producer"
       name: "Joseph Kipness"
       person_id: "59728"
+    - role: "Producer"
+      name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
+      person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -522,6 +577,15 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -679,8 +743,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Bill Schneider |
+| Composer | Cliff Jones |
+| Lyricist | Cliff Jones |
 | Musical Director | Gordon Lowry Harrell |
 | Vocal Arrangements | Gordon Lowry Harrell |
+| Vocal arrangements by | Gordon Lowry Harrell |
 | associate conductor | Bill Schneider |
 | dance music arranger | Doug Katsaros |
 | lyricist | Cliff Jones |
@@ -689,7 +756,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Gower Champion |
+| Assistant to the Director | Larry Carpenter |
+| Choreographer | Gower Champion, Tony Stevens |
 | Co-Choreographer | Tony Stevens |
 | Director | Gower Champion |
 | assistant to the director | Larry Carpenter |
@@ -701,12 +769,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Make-Up Design | Ted Azar |
+| Make-up Designer | Ted Azar |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert F Lundell |
 | Set Projections | Mark Ravitz |
+| Set Projections by | Mark Ravitz |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Joseph G Aulisi |
 | hair designer | Ted Azar |
 | lighting designer | Jules Fisher |
@@ -719,7 +794,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Joseph Kipness, Lester Osterman Productions |
+| Producer | Joseph Kipness, Lester Osterman Productions, Lester Osterman Productions (Lester Osterman, Richard Horner) |
 | producer | Lester Osterman Productions |
 | producer (by arrangement with) | Ltd. Champlain Productions |
 | producer (in association with) | Marilyn Strauss |
@@ -728,11 +803,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Tony Manzi |
-| Casting | Feuer &amp; Ritzer |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | General Manager | Leonard Soloway |
-| General Press Representative | Betty Lee Hunt |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | David Taylor |
 | Stage Manager | Bethe Ward |
 | advertising | Matthew Serino |
@@ -805,3 +880,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rockabye Hamlet](https://en.wikipedia.org/wiki/Rockabye_Hamlet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rockabye-hamlet-3790): opening-night credits, orchestra and understudies.

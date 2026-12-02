@@ -215,6 +215,10 @@ people:
       role: "Playwright"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "director"
       name: "Debbie Allen"
@@ -303,6 +307,42 @@ people:
       role: "Associate Sound Designer"
       name: "David Patridge"
       person_id: "22123"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William H. Grant III"
+      person_id: "110747"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Temishia Johnson"
+      person_id: "103385"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
   producers:
     - role: "producer"
       name: "Alia M Jones"
@@ -325,6 +365,9 @@ people:
     - role: "Associate Producer"
       name: "Terrie Williams"
       person_id: "103510"
+    - role: "Producer"
+      name: "Alia M Jones"
+      person_id: "3114"
   crew:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -410,12 +453,25 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Peter Wise & Associates"
+      person_id: "ibdbp-peterwiseassociates"
+    - role: "Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "saxophone"
       performer: "Gerald Hayes"
       person_id: "39892"
       chair: null
     - instrument: "Saxophone"
+      performer: "Gerald Hayes"
+      person_id: "39892"
+      chair: null
+    - instrument: "Saxophone Player"
       performer: "Gerald Hayes"
       person_id: "39892"
       chair: null
@@ -685,15 +741,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Design | Temishia Johnson |
 | Associate Lighting Designer | Temishia Johnson |
+| Associate Scenic Design | Randall Parsons |
 | Associate Scenic Designer | Randall Parsons |
+| Associate Sound Design | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Charles G LaPointe |
+| Hair Designer | Charles G LaPointe |
 | Lighting Design | William H. Grant III |
+| Lighting Designer | William H. Grant III |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Temishia Johnson |
 | associate scenic designer | Randall Parsons |
@@ -711,7 +776,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Beatrice L. Rangel, Terrie Williams |
 | Co-Producer | Alia Jones-Harvey |
-| Producer | Front Row Productions, Stephen C. Byrd |
+| Producer | Alia M Jones, Front Row Productions, Stephen C. Byrd |
 | associate producer | Terrie Williams |
 | producer | Alia M Jones |
 
@@ -719,14 +784,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Elizabeth M Talmadge |
-| Casting | Peter Wise |
+| Casting | Peter Wise, Peter Wise & Associates |
 | Company Manager | Paul Morer |
 | General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Springer Associates PR |
 | Group Sales/Marketing | Marcia Pendelton, Walk Tall Girl Productions |
-| Press Representative | D'Arcy Drollinger, Ethnee Lea, Gary Springer, Jennifer Blum, Joe Trentacosta, Shane Marshall Brown |
+| Press Representative | D'Arcy Drollinger, Ethnee Lea, Gary Springer, Jennifer Blum, Joe Trentacosta, Shane Marshall Brown, Springer Associates, Inc. |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | Charles Underhill |
 | advertising | Inc. Spotco |
@@ -746,6 +811,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Saxophone | Gerald Hayes |
+| Saxophone Player | Gerald Hayes |
 | saxophone | Gerald Hayes |
 
 ## Other Credits
@@ -813,5 +879,6 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cat-on-a-hot-tin-roof-broadhurst-theatre-vault-0000001990): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cat-on-a-hot-tin-roof-474986): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

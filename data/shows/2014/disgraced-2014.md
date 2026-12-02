@@ -115,6 +115,10 @@ people:
       role: "Playwright"
       name: "Ayad Akhtar"
       person_id: "7869"
+    - department: "writing"
+      role: "Writer"
+      name: "Ayad Akhtar"
+      person_id: "7869"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -195,6 +199,38 @@ people:
       role: "Makeup & Special Effect Design"
       name: "Angelina Avallone"
       person_id: "5008"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Leslie Bernstein"
+      person_id: "pbp-lesliebernstein"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Dave Sanderson"
+      person_id: "21446"
   producers:
     - role: "associate producer"
       name: "Gregg Christenson"
@@ -262,6 +298,12 @@ people:
     - role: "Executive Producer"
       name: "Marisa Sechrest"
       person_id: "74265"
+    - role: "Producer"
+      name: "Alden & Bergson/Rachel Weinstein"
+      person_id: "ibdbp-aldenbergsonrachelweinstein"
+    - role: "Producer"
+      name: "Darren DeVerna/Jere Harris"
+      person_id: "ibdbp-darrendevernajereharris"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -308,6 +350,30 @@ people:
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
+    - role: "Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Interactive Marketing"
+      name: "Jim Glaub"
+      person_id: "pbp-jimglaub"
+    - role: "Interactive Marketing"
+      name: "Kevin Keating"
+      person_id: "ibdbp-kevinkeating"
+    - role: "Interactive Marketing"
+      name: "Hailey Barton"
+      person_id: "ibdbp-haileybarton"
+    - role: "Interactive Marketing"
+      name: "Patrick Mediate"
+      person_id: "pbp-patrickmediate"
+    - role: "Interactive Marketing"
+      name: "Jeff Miele"
+      person_id: "ibdbp-jeffmiele"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -516,10 +582,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -602,15 +668,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Leslie Bernstein |
 | Associate Costume Designer | Leslie Bernstein |
+| Associate Lighting Design | Paul Hackenmueller |
 | Associate Lighting Designer | Paul Hackenmueller |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Makeup & Special Effect Design | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | costume design | Jennifer Von+Mayrhauser |
 | lighting design | Ken Posner |
 | sound design | Jill DuBoff |
@@ -621,7 +695,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Gregg Christenson |
 | Executive Producer | Marisa Sechrest |
-| Producer | Alden &amp; Bergson/Rachel Weinstein, Amanda Watkins, Carl Levin/Ashley DeSimone/TNTDynamite Productions, David Merrick Arts Foundation, Greenleaf Productions, Jenifer Evans, Jeremiah J. Harris &amp; Darren P. Deverna, Jessica Genick, Jonathan Reinis, Lincoln Center Theater, Richard Winkler, Rodger Hess, Stephanie P McClelland, Steven Suskin, The Araca Group, The Shubert Organization, TulchinBartner Productions |
+| Producer | Alden & Bergson/Rachel Weinstein, Alden &amp; Bergson/Rachel Weinstein, Amanda Watkins, Carl Levin/Ashley DeSimone/TNTDynamite Productions, Darren DeVerna/Jere Harris, David Merrick Arts Foundation, Greenleaf Productions, Jenifer Evans, Jeremiah J. Harris &amp; Darren P. Deverna, Jessica Genick, Jonathan Reinis, Lincoln Center Theater, Richard Winkler, Rodger Hess, Stephanie P McClelland, Steven Suskin, The Araca Group, The Shubert Organization, TulchinBartner Productions |
 | associate producer | Gregg Christenson |
 | executive producer | Marisa Sechrest |
 | producer | Richard Winkler |
@@ -633,12 +707,14 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Laurie Goldfeder |
 | Casting | Caparelliotis Casting |
-| Company Manager | Eduardo Castro, Edward J Nelson |
+| Company Manager | Eduardo Castro, Edward J Nelson, Edward Nelson |
 | General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jackie Green |
+| Interactive Marketing | Hailey Barton, Jeff Miele, Jim Glaub, Kevin Keating, Patrick Mediate |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jackie Green |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Laurie Goldfeder |
 | Strategic Marketing | On the Rialto |
 | general manager | Allan Williams |
 
@@ -710,6 +786,7 @@ The play jumps ahead a period of time. Amir is packing his belongings and prepar
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Disgraced](https://en.wikipedia.org/wiki/Disgraced) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/disgraced-lyceum-theatre-vault-0000014067): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/disgraced-497477): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

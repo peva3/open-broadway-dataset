@@ -329,6 +329,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rosencrantz"
+      performer: "Roger Kemp"
+      person_id: "95405"
+      covers: null
+      start: null
+      end: null
+    - character: "The King"
+      performer: "Walter Beery"
+      person_id: "108931"
+      covers: null
+      start: null
+      end: null
+    - character: "A Spy"
+      performer: "Stephen Bernstein"
+      person_id: "101201"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred"
+      performer: "Gaetano Bongiovanni"
+      person_id: "37492"
+      covers: null
+      start: null
+      end: null
+    - character: "Gertrude"
+      performer: "Margaret Braidwood"
+      person_id: "72310"
+      covers: null
+      start: null
+      end: null
+    - character: "Ophelia"
+      performer: "Elizabeth Eis"
+      person_id: "29556"
+      covers: null
+      start: null
+      end: null
+    - character: "The Poisoner"
+      performer: "Frank Georgianna"
+      person_id: "pbp-frankgeorgianna"
+      covers: null
+      start: null
+      end: null
+    - character: "Polonius"
+      performer: "William Grannell"
+      person_id: "110702"
+      covers: null
+      start: null
+      end: null
+    - character: "A Spy, Hamlet"
+      performer: "Michael Holmes"
+      person_id: "78774"
+      covers: null
+      start: null
+      end: null
+    - character: "Ophelia"
+      performer: "Linda Kampley"
+      person_id: "pbp-lindakampley"
+      covers: null
+      start: null
+      end: null
+    - character: "A Spy"
+      performer: "Edward Marshall"
+      person_id: "28115"
+      covers: null
+      start: null
+      end: null
+    - character: "Polonius"
+      performer: "Ted Pezzulo"
+      person_id: "103263"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -348,6 +420,10 @@ people:
       role: "Musical Supervisor"
       name: "Robert Mandell"
       person_id: "94487"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Marc Wilkinson"
+      person_id: "72069"
     - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
@@ -390,6 +466,18 @@ people:
       person_id: "23182"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Pilbrow"
       person_id: "93041"
   producers:
@@ -731,10 +819,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -819,9 +907,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| A Spy | Stephen Bernstein | Understudy/Swing |
+| A Spy | Edward Marshall | Understudy/Swing |
+| A Spy, Hamlet | Michael Holmes | Understudy/Swing |
+| Alfred | Gaetano Bongiovanni | Understudy/Swing |
+| Gertrude | Margaret Braidwood | Understudy/Swing |
 | Guildenstern | Garnett Smith | Understudy/Swing |
+| Ophelia | Elizabeth Eis | Understudy/Swing |
+| Ophelia | Linda Kampley | Understudy/Swing |
+| Polonius | Ted Pezzulo | Understudy/Swing |
+| Polonius | William Grannell | Understudy/Swing |
 | Rosencrantz | Jonathan Reynolds | Understudy/Swing |
+| Rosencrantz | Roger Kemp | Understudy/Swing |
+| The King | Walter Beery | Understudy/Swing |
 | The Player | William Countryman | Understudy/Swing |
+| The Poisoner | Frank Georgianna | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -849,6 +949,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Marc Wilkinson |
+| Incidental music by | Marc Wilkinson |
 | Musical Supervisor | Robert Mandell |
 | composer (incidental music) | Marc Wilkinson |
 | musical supervisor | Robert Mandell |
@@ -867,8 +968,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Desmond Heeley |
+| Costume Designer | Desmond Heeley |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Scenic Design | Desmond Heeley |
+| Scenic Designer | Desmond Heeley |
 | lighting designer | Richard Pilbrow |
 | scenic designer | Desmond Heeley |
 
@@ -976,5 +1080,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rosencrantz and Guildenstern Are Dead](https://en.wikipedia.org/wiki/Rosencrantz_and_Guildenstern_Are_Dead) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/rosencrantz-and-guildenstern-are-dead-alvin-theatre-vault-0000000888): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rosencrantz-and-guildenstern-are-dead-2959): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

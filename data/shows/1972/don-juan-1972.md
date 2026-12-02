@@ -257,6 +257,10 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "writing"
       role: "playwright"
       name: "Molière"
@@ -279,6 +283,10 @@ people:
       person_id: "101373"
     - department: "direction"
       role: "Fight Sequence Staging"
+      name: "David Dukes"
+      person_id: "21685"
+    - department: "direction"
+      role: "Fight Sequence Staging by"
       name: "David Dukes"
       person_id: "21685"
     - department: "design"
@@ -305,10 +313,25 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New Phoenix Repertory Co."
+      person_id: "pbp-newphoenixrepertoryco"
   crew:
     - role: "press representative"
       name: "Dan Langan"
@@ -491,6 +514,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Conrad Susa |
+| Incidental music by | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
@@ -499,6 +523,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Stephen Porter |
 | Fight Sequence Staging | David Dukes |
+| Fight Sequence Staging by | David Dukes |
 | Produced by New Phoenix Repertory Co. (T. Edward Hambleton, Michael Montel: managing directors; Harold Prince, Stephen Porter: artistic directors); <br> Directed | Stephen Porter |
 | director | Stephen Porter |
 
@@ -507,8 +532,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | John J. Moore |
+| Scenic Designer | John J. Moore |
 | costume designer | Nancy Potts |
 | lighting designer | Tharon Musser |
 | scenic designer | John Jay Moore |
@@ -517,6 +545,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | New Phoenix Repertory Co. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -574,4 +603,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don Juan](https://en.wikipedia.org/wiki/Don_Juan) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/don-juan-3158): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

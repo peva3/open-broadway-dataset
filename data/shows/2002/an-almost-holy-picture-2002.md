@@ -63,6 +63,10 @@ people:
       role: "Incidental Music"
       name: "Mitch Greenhill"
       person_id: "81167"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mitch Greenhill"
+      person_id: "81167"
     - department: "writing"
       role: "playwright"
       name: "Heather McDonald"
@@ -131,6 +135,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Stanton"
@@ -179,6 +187,34 @@ people:
       role: "Assistant Lighting Designer"
       name: "Brad Lowery"
       person_id: "pbp-bradlowery"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brad Lowery"
+      person_id: "pbp-bradlowery"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -189,6 +225,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -226,6 +265,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,6 +453,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Mitch Greenhill |
+| Incidental music by | Mitch Greenhill |
 | composer (incidental music) | Mitch Greenhill |
 
 ## Direction and Choreography
@@ -416,6 +465,7 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
@@ -431,11 +481,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Stanton, Brad Lowery |
 | Assistant Lighting Designer | Ben Stanton, Brad Lowery |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
 | Sound Design | Robert Kaplowitz, Scott Myers |
+| Sound Designer | Robert Kaplowitz, Scott Myers |
 | assistant lighting designer | Ben Stanton |
 | costume designer | Michael Krass |
 | lighting designer | Kevin Adams |
@@ -446,7 +501,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Roy Gabay |
 
@@ -454,11 +509,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Jean Haring |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Roy Harris |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Kimberly Russell |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
@@ -527,5 +582,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-almost-holy-picture-13283): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

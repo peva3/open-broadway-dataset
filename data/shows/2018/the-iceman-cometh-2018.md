@@ -280,6 +280,10 @@ people:
       role: "Playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -360,6 +364,54 @@ people:
       role: "Associate Sound Designer"
       name: "Joshua Reid"
       person_id: "60369"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Mia M Neal"
+      person_id: "78377"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Kathleen Brown"
+      person_id: "62445"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joshua D. Reid"
+      person_id: "ibdbp-joshuadreid"
   producers:
     - role: "producer"
       name: "Candy Spelling"
@@ -445,6 +497,18 @@ people:
     - role: "Associate Producer"
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Stephen C. Byrd & Alia Jones-Harvey"
+      person_id: "ibdbp-stephencbyrdaliajonesharvey"
+    - role: "Producer"
+      name: "Wendy Federman & Heni Koenigsberg"
+      person_id: "ibdbp-wendyfedermanhenikoenigsberg"
+    - role: "Producer"
+      name: "Benjamin Lowy & Adrian Salpeter"
+      person_id: "ibdbp-benjaminlowyadriansalpeter"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -478,7 +542,7 @@ people:
       person_id: "pbp-dkcoampm"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Marie Bshara"
       person_id: "pbp-mariebshara"
@@ -494,6 +558,27 @@ people:
     - role: "Advertising"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Production Stage Manager"
+      name: "Narda E Alcorn"
+      person_id: "83700"
+    - role: "Casting"
+      name: "Jordan Thaler, C.S.A."
+      person_id: "ibdbp-jordanthalercsa"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano Thumping"
       performer: "Lawrence Yurman"
@@ -807,16 +892,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costumer Designer | Matthew Pachtman |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
+| Associate Sound Design | Joshua D. Reid |
 | Associate Sound Designer | Joshua Reid |
 | Co-Lighting Design | Jules Fisher, Peggy Eisenhauer |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair and Wig Design | Mia Neal |
+| Hair and Wig Design by | Mia M Neal |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
+| Make-up Designer | Kathleen Brown |
 | Makeup Design | Kathleen Brown |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Ann Roth |
 | hair & wig designer | Mia M Neal |
 | lighting designer | Jules Fisher |
@@ -829,7 +924,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Candy Spelling, Dan Frishwasser, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gavin Kalin Productions, James L Nederlander, Jason Blum, John Gore Organization, Patty Baker, Peter May, Scott Rudin, Stephanie P McClelland, Stephen C. Byrd &amp; Alia Jones-Harvey, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
+| Producer | Barry Diller, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Candy Spelling, Dan Frishwasser, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gavin Kalin Productions, James L Nederlander, Jason Blum, John Gore Organization, Patty Baker, Peter May, Scott Rudin, Stephanie P McClelland, Stephen C. Byrd & Alia Jones-Harvey, Stephen C. Byrd &amp; Alia Jones-Harvey, The John Gore Organization, Universal Theatrical Group, Wendy Federman & Heni Koenigsberg, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Candy Spelling |
@@ -838,15 +933,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Matthew Matulewicz |
 | Associate Company Manager | Jessica Fried |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
 | Company Manager | Daniel Hoyos |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
+| Press Representative | Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
-| Production Stage Manager | Narda Alcorn |
+| Production Stage Manager | Narda Alcorn, Narda E Alcorn |
 | Stage Manager | Anne McPherson |
 | general manager | Joey+Parnes+Productions |
 
@@ -915,5 +1011,6 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-iceman-cometh-515678): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

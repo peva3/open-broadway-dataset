@@ -41,6 +41,9 @@ people:
     - role: "Producer"
       name: "Theater 1968"
       person_id: "pbp-theater1968"
+    - role: "Producer"
+      name: "Theater 1968 (Richard Barr, Charles Woodward, Clinton Wilder)"
+      person_id: "ibdbp-theater1968richardbarrcharleswoodwardclintonwilder"
   crew: []
   orchestra: []
   replacements: []
@@ -157,7 +160,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Theater 1968 |
+| Producer | Theater 1968, Theater 1968 (Richard Barr, Charles Woodward, Clinton Wilder) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -206,3 +209,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paul-taylor-dancers-3107): opening-night credits, orchestra and understudies.

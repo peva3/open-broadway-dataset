@@ -346,6 +346,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Tom Offt"
+      person_id: "pbp-tomofft"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sharon Talbot"
+      person_id: "99552"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -389,6 +401,18 @@ people:
       role: "Music Orchestrations"
       name: "Elman Anderson"
       person_id: "30138"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Elman Anderson"
+      person_id: "30138"
     - department: "writing"
       role: "bookwriter"
       name: "Max Wilk"
@@ -425,6 +449,10 @@ people:
       role: "Assistant Choreographer"
       name: "Steven Boockvor"
       person_id: "101628"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Janet O'Morrison"
+      person_id: "52922"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -453,6 +481,22 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "associate producer"
       name: "Merle D King"
@@ -506,6 +550,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -652,6 +699,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | For Lillian Gish | Marcia Brushingham | Understudy/Swing |
 | For Patrice Munsel | Estella Munson | Understudy/Swing |
 | For Tammy Grimes | Jeanne Lehman | Understudy/Swing |
+| Understudy/Swing | Sharon Talbot | Understudy/Swing |
+| Understudy/Swing | Tom Offt | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -671,6 +720,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Woody Kessler |
 | Music Orchestrations | Elman Anderson, Philip J Lang |
+| Music orchestrated by | Elman Anderson, Hershy Kay, Philip J Lang |
 | Musical Director | John Lesko |
 | Musical Supervisor | Lehman Engel |
 | Orchestrator | Hershy Kay |
@@ -684,6 +734,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Steven Boockvor |
+| Assistant to the Director | Janet O'Morrison |
 | Choreographer | Robert Tucker |
 | Director | Morton DaCosta |
 | assistant choreographer | Steven Boockvor |
@@ -696,8 +747,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | costume designer | Donald Brooks |
 | lighting designer | Thomas Skelton |
 | scenic designer | Herbert Senn |
@@ -719,6 +773,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | James Frasher |
 | General Manager | Victor Samrock |
 | Press | Joe Wolhandler |
+| Press Representative | Joe Wolhandler Associates |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Marnel Sumner |
 | advertising | Lawrence Weiner And Associates |
@@ -774,3 +829,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-musical-jubilee-3770): opening-night credits, orchestra and understudies.

@@ -181,6 +181,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mame, The Vocalist, Cleo, Lena George"
+      performer: "Deborah Burrell Cleveland"
+      person_id: "22668"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -220,6 +226,54 @@ people:
       role: "Vocal Arrangements"
       name: "Barry Levitt"
       person_id: "8557"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Burke"
+      person_id: "58913"
+    - department: "music"
+      role: "Composer"
+      name: "Johnny Burke"
+      person_id: "58913"
+    - department: "music"
+      role: "Composer"
+      name: "Joe Bushkin"
+      person_id: "56258"
+    - department: "music"
+      role: "Composer"
+      name: "Erroll Garner"
+      person_id: "pbp-errollgarner"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Haggart"
+      person_id: "ibdbp-roberthaggart"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Johnston"
+      person_id: "7101"
+    - department: "music"
+      role: "Composer"
+      name: "James Monaco"
+      person_id: "ibdbp-jamesmonaco"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Spina"
+      person_id: "43438"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Van+Heusen"
+      person_id: "55714"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Barry Levitt"
+      person_id: "8557"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Barry Levitt"
+      person_id: "8557"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Leeds"
+      person_id: "78889"
     - department: "direction"
       role: "choreographer"
       name: "Kathleen Marshall"
@@ -308,6 +362,38 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan Chute"
       person_id: "102059"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Deborah Edelman"
+      person_id: "22678"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Bettie Rogers"
+      person_id: "10435"
+    - department: "design"
+      role: "Dedicated to Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -403,6 +489,15 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "General Press Representative"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Stuart Ginsberg"
+      person_id: "101832"
   orchestra:
     - instrument: "Piano"
       performer: "Barry Levitt"
@@ -410,7 +505,7 @@ people:
       chair: null
     - instrument: "Bass"
       performer: "Mark Minkler"
-      person_id: "pbp-markminkler"
+      person_id: "ibdbp-markminkler"
       chair: null
     - instrument: "Drums/ Percussion"
       performer: "Brian Grice"
@@ -422,7 +517,11 @@ people:
       chair: null
     - instrument: "Trumpet"
       performer: "Gary Guzio"
-      person_id: "pbp-garyguzio"
+      person_id: "ibdbp-garyguzio"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Brian Grice"
+      person_id: "12861"
       chair: null
   replacements: []
   guest_appearances: []
@@ -659,10 +758,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -726,6 +825,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Betty; Dorothy; Jeannie; Vicky Voyay | Naomi Naughton | Understudy/Swing |
 | Bing; Bob; Buddy; Eddie | Joe Joyce | Understudy/Swing |
 | Cleo; Lena George; Mame; The Vocalist | Deborah Burrell | Understudy/Swing |
+| Mame, The Vocalist, Cleo, Lena George | Deborah Burrell Cleveland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -741,10 +841,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Ron Drotos |
 | Associate Conductor | Ron Drotos |
+| Composer | Arthur Johnston, Erroll Garner, Harold Spina, James Monaco, Jimmy Van+Heusen, Joe Bushkin, Johnny Burke, Robert Haggart |
 | Conductor | Barry Levitt |
+| Lyricist | Johnny Burke |
 | Music Orchestrations | Barry Levitt |
+| Music orchestrated by | Barry Levitt |
 | Musical Director | Barry Levitt |
 | Vocal Arrangements | Barry Levitt |
+| Vocal arrangements by | Barry Levitt |
 | composer | Jimmy Van+Heusen |
 | conductor | Barry Levitt |
 | dance music arranger | Peter Howard |
@@ -763,14 +867,21 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Melissa Crawford |
 | Assistant Lighting Design | Susan Chute |
-| Assistant Scenic Design | Robert John Andrusko |
+| Assistant Scenic Design | Deborah Edelman, Robert John Andrusko |
 | Associate Costume Design | Deborah Edelman |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
+| Dedicated to Costume Designer | Judy Dearing |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Projection Design | batwin + robin productions |
+| Projection Designer | Batwin & Robin Productions, Inc. |
 | Scenic Design | James Youmans |
+| Scenic Designer | James Youmans |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | Wig Design | Bettie Rogers |
+| Wig Designer | Bettie Rogers |
 | assistant costume designer | Melissa Crawford |
 | assistant lighting designer | Susan Chute |
 | associate costume designer | Deborah Edelman |
@@ -802,7 +913,8 @@ No guest appearances recorded.
 | Casting | Pat McCorkle, Tim Sutton |
 | Company Manager | Peter Bogyo |
 | General Manager | Paul B Berkowsky |
-| General Press Representative | Keith Sherman &amp; Associates |
+| General Press Representative | Keith Sherman &amp; Associates, Keith Sherman Associates |
+| Press Associate | Jim Byk, Stuart Ginsberg |
 | Press Representative | Jim Byk, Stuart Ginsberg |
 | Production Stage Manager | Mary Porter Hall |
 | Stage Manager | R Wade Jackson |
@@ -821,6 +933,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Mark Minkler |
 | Drums/ Percussion | Brian Grice |
+| Drums/Percussion | Brian Grice |
 | Piano | Barry Levitt |
 | Saxophone | Bill Easley |
 | Trumpet | Gary Guzio |
@@ -897,6 +1010,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Swinging on a Star (musical)](https://en.wikipedia.org/wiki/Swinging_on_a_Star_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/swinging-on-a-star-4309): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

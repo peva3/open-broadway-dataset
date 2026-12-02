@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Lennie"
+      performer: "Ludie Claire"
+      person_id: "70072"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -133,6 +140,18 @@ people:
       role: "Costume Design"
       name: "Gene Coffin"
       person_id: "37914"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gene Coffin"
+      person_id: "37914"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Eddie Rich"
@@ -162,6 +181,9 @@ people:
     - role: "General Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,6 +307,7 @@ No pre-Broadway engagement recorded.
 | John Nedlow | Howard St John |
 | Martin | Robert Hardy |
 | Miss Lennie | Ludi Claire |
+| Miss Lennie | Ludie Claire |
 | Mrs. Danecourt | Norah Howard |
 | Vera Nedlow | Jessie Royce Landis |
 
@@ -318,8 +341,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gene Coffin |
+| Costume Designer | Gene Coffin |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Gene Coffin |
 | lighting designer | Ben Edwards |
 
@@ -336,7 +362,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Roger Hamilton |
 | General Manager | Al Goldin |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| General Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Joseph Olney |
 | assistant stage manager | Roger Hamilton |
 | production stage manager | Joseph Olney |
@@ -389,4 +415,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Someone Waiting](https://en.wikipedia.org/wiki/Someone_Waiting) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/someone-waiting-2404): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

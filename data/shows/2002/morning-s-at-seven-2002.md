@@ -317,6 +317,26 @@ people:
       role: "Assistant Sound Design"
       name: "Dave Myers"
       person_id: "21431"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -373,6 +393,15 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -805,10 +834,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -912,10 +941,15 @@ No music credits recorded.
 | Assistant Sound Design | Dave Myers |
 | Associate Lighting Design | Jane Cox |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Myers |
+| Sound Designer | Scott Myers |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Charles Pennebaker |
 | assistant scenic designer | Eric Renschler |
@@ -939,12 +973,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Assistant Stage Manager | Denise Yaney |
 | Company Manager | LA Glassburn |
 | LCT Assistant Production Manager | Paul Smithyman |
+| LCT Casting | Daniel Swee |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
+| LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
 | assistant stage manager | Denise Yaney |
@@ -1034,6 +1070,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mornings-at-seven-13304): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

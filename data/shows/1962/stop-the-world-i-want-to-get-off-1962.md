@@ -211,6 +211,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Boy"
+      performer: "Paul Rufo"
+      person_id: "87958"
+      covers: null
+      start: null
+      end: null
+    - character: "Member of the Chorus"
+      performer: "Carol Guilford"
+      person_id: "pbp-carolguilford"
+      covers: null
+      start: null
+      end: null
+    - character: "Member of the Chorus"
+      performer: "Joseph Lamberta"
+      person_id: "pbp-josephlamberta"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -254,6 +272,46 @@ people:
       role: "Orchestrator"
       name: "Gordon Langford"
       person_id: "pbp-gordonlangford"
+    - department: "music"
+      role: "Composer"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "music"
+      role: "Composer"
+      name: "Anthony Newley"
+      person_id: "6222"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anthony Newley"
+      person_id: "6222"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Lindup"
+      person_id: "ibdbp-davidlindup"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Burt Rhodes"
+      person_id: "13559"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gordon Langford"
+      person_id: "pbp-gordonlangford"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anthony Newley"
+      person_id: "6222"
     - department: "direction"
       role: "director"
       name: "Anthony Newley"
@@ -278,6 +336,10 @@ people:
       role: "Choreography Re-staged"
       name: "Virginia Mason"
       person_id: "107956"
+    - department: "direction"
+      role: "Choreography re-staged by"
+      name: "Virginia Mason"
+      person_id: "107956"
     - department: "design"
       role: "scenic designer"
       name: "Sean Kenny"
@@ -288,6 +350,14 @@ people:
       person_id: "99145"
     - department: "design"
       role: "Lighting Design"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Sean Kenny"
       person_id: "99145"
   producers:
@@ -343,6 +413,15 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "General Stage Manager"
+      name: "Ben Strobach"
+      person_id: "9311"
+    - role: "Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -553,7 +632,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anya; Evie; Ginnie; Ilse | Joan Eastman | Understudy/Swing |
+| Boy | Paul Rufo | Understudy/Swing |
 | Littlechap | Kenneth Nelson | Understudy/Swing |
+| Member of the Chorus | Carol Guilford | Understudy/Swing |
+| Member of the Chorus | Joseph Lamberta | Understudy/Swing |
 | Schoolgirl | Patience Jarvis | Understudy/Swing |
 
 ## Cast Replacements
@@ -572,6 +654,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Anthony Newley, Leslie Bricusse |
+| Lyricist | Anthony Newley, Leslie Bricusse |
+| Music orchestrated by | Burt Rhodes, David Lindup, Gordon Langford, Ian Fraser |
 | Musical Director | Milton Rosenstock |
 | Musical Supervisor | Ian Fraser |
 | Orchestrator | Burt Rhodes, Dave Lindup, Gordon Langford, Ian Fraser |
@@ -586,6 +671,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | John Broome |
 | Choreography Re-staged | Virginia Mason |
+| Choreography re-staged by | Virginia Mason |
 | Director | Anthony Newley |
 | choreographer | John Broome |
 | choreographer (recreation) | Virginia Mason |
@@ -596,7 +682,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Sean Kenny |
+| Lighting Designer | Sean Kenny |
 | Scenic Design | Sean Kenny |
+| Scenic Designer | Sean Kenny |
 | scenic designer | Sean Kenny |
 
 ## Producing and Management
@@ -611,11 +699,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
+| General Stage Manager | Ben Strobach |
 | Press Representative | David Powers, Harvey B Sabinson, Lee Solters |
-| Stage Manager | Ben Strobach |
+| Stage Manager | Ben Strobach, May Muth |
 | advertising | Fred Golden |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
@@ -679,4 +768,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stop the World – I Want to Get Off](https://en.wikipedia.org/wiki/Stop_the_World_%E2%80%93_I_Want_to_Get_Off) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/stop-the-world-i-want-to-get-off-shubert-theatre-vault-0000010489): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stop-the-world-i-want-to-get-off-2917): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

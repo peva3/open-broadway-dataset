@@ -288,6 +288,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Man, Escort for the Woman in Gold"
+      performer: "Kenneth Ard"
+      person_id: "63281"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Buddy Balou"
+      person_id: "13404"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman, Woman in Blue, A Single"
+      performer: "Mindy Cooper"
+      person_id: "80227"
+      covers: null
+      start: null
+      end: null
+    - character: "A customer, Man, A man from the streets"
+      performer: "Jackie Jay Patterson"
+      person_id: "50809"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman in Blue, A Single, Woman"
+      performer: "Lynne Savage"
+      person_id: "70516"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,8 +353,28 @@ people:
       role: "Musical Supervisor"
       name: "John Mauceri"
       person_id: "58079"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
     - department: "writing"
       role: "American adaptation"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "writing"
+      role: "American adaptation by"
       name: "Richard Maltby Jr."
       person_id: "92949"
     - department: "direction"
@@ -379,6 +429,22 @@ people:
       role: "Sound Design"
       name: "Martin Levan"
       person_id: "75302"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -407,6 +473,9 @@ people:
     - role: "Producer"
       name: "F. W. M. Producing Group"
       person_id: "pbp-fwmproducinggroup"
+    - role: "Producer"
+      name: "Cameron Mackintosh, Inc."
+      person_id: "ibdbp-cameronmackintoshinc"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -456,6 +525,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Mitchell Lemsky"
       person_id: "81201"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Gindi"
+      person_id: "95384"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Assistant"
+      name: "Dennis Crowley"
+      person_id: "23021"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -955,12 +1039,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | A Single; Woman; Woman in Blue; Woman in Gold | Valerie Wright | Understudy/Swing |
 | A Single; Woman; Woman in grey flannel | Denise Faye | Understudy/Swing |
 | A Single; Woman; Woman in grey flannel | Mary Ann Lamb | Understudy/Swing |
+| A customer, Man, A man from the streets | Jackie Jay Patterson | Understudy/Swing |
 | A customer; Man | Ramon Galindo | Understudy/Swing |
 | A man from the streets; Man | Bruce Anthony Davis | Understudy/Swing |
 | Emma | Maureen Moore | Understudy/Swing |
 | Escort for the Woman in Gold; Man | Ken Ard | Understudy/Swing |
 | Joe | Bruce Falco | Understudy/Swing |
+| Joe | Buddy Balou | Understudy/Swing |
 | Joe | Scott Wise | Understudy/Swing |
+| Man, Escort for the Woman in Gold | Kenneth Ard | Understudy/Swing |
+| Woman in Blue, A Single, Woman | Lynne Savage | Understudy/Swing |
+| Woman, Woman in Blue, A Single | Mindy Cooper | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -978,7 +1067,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Andrew Lloyd+Webber |
+| Lyricist | Don Black |
 | Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
+| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | John Mauceri |
 | Musical Supervisor | John Mauceri |
 | composer | Andrew Lloyd+Webber |
@@ -1000,9 +1092,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | costume designer | Willa Kim |
 | lighting designer | Jules Fisher |
 | poster designer | Limited Dewynters |
@@ -1014,7 +1110,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
-| Producer | Cameron Mackintosh, F. W. M. Producing Group, The Shubert Organization |
+| Producer | Cameron Mackintosh, Cameron Mackintosh, Inc., F. W. M. Producing Group, The Shubert Organization |
 | executive producer | Peter Neufeld |
 | producer | The Shubert Organization |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Ltd. Really Useful Company |
@@ -1023,12 +1119,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Mitchell Lemsky |
 | Casting | Johnson Liff Associates |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| Company Manager | Roger Alan Gindi, Roger Gindi |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Press Assistant | Dennis Crowley |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Richard Jay Alexander |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1116,5 +1213,6 @@ Dance explores the story of the younger man, his various relationships and his c
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Song and Dance](https://en.wikipedia.org/wiki/Song_and_Dance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/song-and-dance-4377): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

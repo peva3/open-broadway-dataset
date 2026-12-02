@@ -364,6 +364,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "lighting designer"
       name: "\"ii\" Jeff Davis"
@@ -390,6 +394,22 @@ people:
       person_id: "pbp-jeffdavis"
     - department: "design"
       role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -434,6 +454,12 @@ people:
       name: "William Conn"
       person_id: "110412"
     - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Featuring \"What Am I to Do,\" written expressly for this play as a gift to the authors, by"
+      name: "Cole Porter"
+      person_id: "19271"
+    - role: "Circle in the Square Press Representative"
       name: "David Roggensack"
       person_id: "22206"
   orchestra: []
@@ -626,6 +652,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Stephen Porter |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -637,9 +664,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Zack Brown |
+| Costume Designer | Zack Brown |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jeff Davis |
+| Lighting Designer | Jeff Davis |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | "ii" Jeff Davis |
@@ -657,8 +688,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Robert O'Rourke |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Featuring "What Am I to Do" (Written expressly for this play as a gift to the authors) | Cole Porter |
+| Featuring "What Am I to Do," written expressly for this play as a gift to the authors, by | Cole Porter |
 | Press Representative | David Roggensack |
 | Stage Manager | Nicholas Russiyan, Randall Brooks |
 | assistant stage manager | Robert O'Rourke |
@@ -720,4 +753,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-man-who-came-to-dinner-circle-in-the-square-theatre-vault-0000003277): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-man-who-came-to-dinner-3962): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

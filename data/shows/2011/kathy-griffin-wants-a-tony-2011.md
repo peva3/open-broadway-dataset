@@ -53,6 +53,14 @@ people:
       role: "Sound Design"
       name: "Matt Kraus"
       person_id: "76594"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt Kraus"
+      person_id: "76594"
   producers:
     - role: "producer"
       name: "Eva Price"
@@ -79,6 +87,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Sunshine, Sachs & Associates"
+      person_id: "ibdbp-sunshinesachsassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -203,7 +214,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Matt Berman |
+| Lighting Designer | Matt Berman |
 | Sound Design | Matt Kraus |
+| Sound Designer | Matt Kraus |
 
 ## Producing and Management
 
@@ -218,7 +231,7 @@ No direction and choreography credits recorded.
 | Advertising | Serino Coyne |
 | Associate General Manager | Holly Sutton |
 | General Manager | Niko Companies, Ltd. |
-| Press Representative | Sunshine Sachs &amp; Associates, Whitney Tancred |
+| Press Representative | Sunshine Sachs &amp; Associates, Sunshine, Sachs & Associates, Whitney Tancred |
 | Production Manager | Jason T. Vanderwoude |
 | general press representative | Sachs & Associates Sunshine |
 
@@ -278,4 +291,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kathy-griffin-wants-a-tony-489723): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -592,6 +592,26 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Lyricist"
+      name: "Timothy Mason"
+      person_id: "105082"
+    - department: "music"
+      role: "Composer"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
     - department: "writing"
       role: "source material (based on book)"
       name: "Seuss"
@@ -600,6 +620,10 @@ people:
       role: "Writer"
       name: "Theodor Seuss Geisel"
       person_id: "104095"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Timothy Mason"
+      person_id: "105082"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Bob Richard"
@@ -648,6 +672,18 @@ people:
       role: "Assistant Director"
       name: "Caitlin Moon"
       person_id: "13978"
+    - department: "direction"
+      role: "Director"
+      name: "Matt August"
+      person_id: "76545"
+    - department: "direction"
+      role: "Original Choreography by"
+      name: "John DeLuca"
+      person_id: "57249"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Richard"
+      person_id: "12130"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -776,6 +812,42 @@ people:
       role: "Assistant Special Effects Designer"
       name: "Jeremy Chernick"
       person_id: "54717"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Thomas Augustine"
+      person_id: "104342"
+    - department: "design"
+      role: "1st Assistant Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "2nd Assistant Lighting Designer"
+      name: "Lauren Phillips"
+      person_id: "65089"
   producers:
     - role: "executive producer"
       name: "James Sanna"
@@ -834,6 +906,12 @@ people:
     - role: "Original Producer"
       name: "The Children's Theatre Company"
       person_id: "pbp-thechildrenstheatrecompany"
+    - role: "Producer"
+      name: "Maximum Entertainment"
+      person_id: "ibdbp-maximumentertainment"
+    - role: "Associate Producer"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -919,6 +997,15 @@ people:
     - role: "VP Marketing"
       name: "Tomm Miller"
       person_id: "105699"
+    - role: "1st Assistant Stage Manager"
+      name: "James D Latus"
+      person_id: "51382"
+    - role: "Press Representative"
+      name: "Alison Brod Public Relations"
+      person_id: "pbp-alisonbrodpublicrelations"
+    - role: "Marketing & Advertising"
+      name: "Running Subway"
+      person_id: "96866"
   orchestra:
     - instrument: "trumpet"
       performer: "Christian Jaudes"
@@ -1003,6 +1090,26 @@ people:
     - instrument: "Woodwinds"
       performer: "Terrence Cook"
       person_id: "103487"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Robert Fournier"
+      person_id: "pbp-robertfournier"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1236,12 +1343,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Mark Mitchell |
 | Associate Conductor | Sue Anschutz |
+| Composer | Mel Marvin |
 | Conductor | Joshua Rosenblum |
 | Dance Music Arrangements | David Krane |
 | Incidental Music | Joshua Rosenblum |
+| Incidental music by | Joshua Rosenblum |
+| Lyricist | Timothy Mason |
 | Music Orchestrations | Michael Starobin |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Joshua Rosenblum |
 | Vocal Arrangements | Joshua Rosenblum |
+| Vocal arrangements by | Joshua Rosenblum |
 | associate conductor | Sue Anschutz |
 | composer | Mel Marvin |
 | composer (additional) | Albert Hague |
@@ -1256,9 +1368,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Caitlin Moon |
 | Associate Choreographer to Mr. Richard | Shane Rhoades |
+| Choreographer | Bob Richard |
 | Co-Choreographer | Bob Richard |
-| Director | Mathew August |
+| Director | Mathew August, Matt August |
 | Original Choreography | John DeLuca |
+| Original Choreography by | John DeLuca |
 | Original Director | Jack O'Brien |
 | assistant director | Caitlin Moon |
 | associate choreographer (to mr. richard) | Shane Rhoades |
@@ -1272,8 +1386,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 1st Assistant Lighting Design | Benjamin Travis |
+| 1st Assistant Lighting Designer | Benjamin Travis |
 | 1st assistant lighting designer | Benjamin Travis |
 | 2nd Assistant Lighting Design | Lauren Phillips |
+| 2nd Assistant Lighting Designer | Lauren Phillips |
 | 2nd assistant lighting designer | Lauren Phillips |
 | Assistant Costume Design | Sarah Smith |
 | Assistant Scenic Design | Yoshinori Tanokura |
@@ -1282,11 +1398,17 @@ No guest appearances recorded.
 | Associate Costume Design | Nancy Palmatier |
 | Associate Lighting Design | D M Wood |
 | Costume Design | Robert Morgan |
+| Costume Designer | Robert Morgan |
 | Hair Design | Thomas Augustine |
+| Hair and Wig Design by | Thomas Augustine |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | Special Effects Designer | Gregory Meeh |
 | Wig Design | Thomas Augustine |
 | assistant costume designer | Sarah Smith |
@@ -1308,10 +1430,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Audrey Geisel |
+| Associate Producer | Audrey Geisel, Joshua Rosenblum |
 | Executive Producer | James Sanna |
 | Original Producer | The Children's Theatre Company, The Old Globe Theatre |
-| Producer | Allen Spivak, Amy Jen Sharyn, Aubrey Dan, Bernard Abrams, EMI Music Publishing, Janet Pailet, Joshua Rosenblum, MEP, Michael Speyer, P2 Creations, Running Subway, Spark Productions |
+| Producer | Allen Spivak, Amy Jen Sharyn, Aubrey Dan, Bernard Abrams, EMI Music Publishing, Janet Pailet, Joshua Rosenblum, MEP, Maximum Entertainment, Michael Speyer, P2 Creations, Running Subway, Spark Productions |
 | executive producer | James Sanna |
 | original producer | The Children's Theatre |
 | producer | Running Subway |
@@ -1320,7 +1442,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 1st Assistant Stage Manager | James Latus |
+| 1st Assistant Stage Manager | James D Latus, James Latus |
 | 1st assistant stage manager | James D Latus |
 | 2nd Assistant Stage Manager | Nancy Elizabeth Vest, Pamela Edington |
 | 2nd assistant stage manager | Nancy Elizabeth West |
@@ -1331,7 +1453,8 @@ No guest appearances recorded.
 | General Manager | David Waggett, Running Subway |
 | General Press Representative | Alison Brod Public Relations |
 | Marketing | Running Subway |
-| Press Representative | Alison Brod, Annabelle Abouab, Jen Roche, Jodi Hassan |
+| Marketing & Advertising | Running Subway |
+| Press Representative | Alison Brod, Alison Brod Public Relations, Annabelle Abouab, Jen Roche, Jodi Hassan |
 | Production Stage Manager | Daniel S Rosokoff |
 | VP Marketing | Tomm Miller |
 | assistant company manager | Bruce Perry |
@@ -1351,7 +1474,9 @@ No guest appearances recorded.
 | Drums | Gregory Landes |
 | Keyboards | Mark Mitchell, Sue Anschutz |
 | Percussion | Dave Roth |
+| Trombone | Robert Fournier, Wayne Goodman |
 | Trombones | Robert Fournier, Wayne Goodman |
+| Trumpet | Christian Jaudes, Phil Granger, Wayne duMaine |
 | Trumpets | Christian Jaudes, Phil Granger, Wayne duMaine |
 | Woodwinds | John Winder, Robert DeBellis, Steven Kenyon, Terrence Cook |
 | bass | Louis Bruno |
@@ -1429,4 +1554,5 @@ Dr. Seuss’s How the Grinch Stole Christmas! is a wonderful, whimsical musical 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dr. Seuss' How the Grinch Stole Christmas! The Musical](https://en.wikipedia.org/wiki/Dr._Seuss%27_How_the_Grinch_Stole_Christmas%21_The_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-st-james-theatre-vault-0000004169): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dr-seuss-how-the-grinch-stole-christmas-460652): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

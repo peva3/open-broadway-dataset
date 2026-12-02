@@ -271,6 +271,46 @@ people:
       role: "Assistant to the Set Designer"
       name: "Ted LeFevre"
       person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gail Brassard"
+      person_id: "37509"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Cindy Demand"
+      person_id: "18263"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Steven Perry"
+      person_id: "101696"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Edmund A. Lefevre Jr."
+      person_id: "27272"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "John Shimrock"
+      person_id: "58551"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Steven Rust"
+      person_id: "101703"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "David Brooks"
+      person_id: "21565"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Charlotte Yetman"
+      person_id: "17403"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -562,11 +602,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Scenic Designer | Steven Perry |
+| Assistant to the Costume Designer | Charlotte Yetman, David Brooks |
+| Assistant to the Lighting Designer | Steven Rust |
+| Assistant to the Scenic Designer | Edmund A. Lefevre Jr., John Shimrock |
 | Assistant to the Set Designer | Ted LeFevre |
 | Costume Design | Gail Brassard |
+| Costume Designer | Gail Brassard |
 | Hair Design | Cynthia Demand |
+| Hair Designer | Cindy Demand |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Scenic Design | James Morgan |
+| Scenic Designer | James Morgan |
 | assistant to scenic designer | Steven Perry |
 | assistant to the costume designer | Charlotte Yetman |
 | assistant to the lighting designer | Steven Rust |
@@ -668,5 +716,6 @@ Harpagon sees Cléante kissing Mariane's hand and suspects that something is hap
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miser](https://en.wikipedia.org/wiki/The_Miser) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-miser-circle-in-the-square-theatre-vault-0000003248): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-miser-4614): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -421,6 +421,26 @@ people:
       role: "Music Orchestrations"
       name: "Manny Albam"
       person_id: "71879"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Hague"
+      person_id: "2098"
+    - department: "music"
+      role: "Lyricist"
+      name: "Allan Sherman"
+      person_id: "3713"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Manny Albam"
+      person_id: "71879"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Allan Sherman"
+      person_id: "3713"
     - department: "direction"
       role: "choreographer"
       name: "Eddie Gasper"
@@ -461,6 +481,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "Producer"
       name: "Joseph Harris"
@@ -493,6 +525,9 @@ people:
     - role: "Press Representative"
       name: "Lisa Lipsky"
       person_id: "68017"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,10 +615,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -691,7 +726,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Albert Hague |
+| Conductor | Jack Lee |
+| Lyricist | Allan Sherman |
 | Music Orchestrations | Manny Albam |
+| Music orchestrated by | Manny Albam |
 | Musical Director | Abba Bogin |
 | composer | Albert Hague |
 | conductor | Jack Lee |
@@ -713,8 +752,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
@@ -730,7 +772,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | David Lipsky, Lisa Lipsky |
-| Production Stage Manager | Terence J. Little |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Wallace Engelhardt |
 | press representative | Lisa Lipsky |
 | production stage manager | Terence Little |
@@ -789,5 +831,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Fig Leaves Are Falling](https://en.wikipedia.org/wiki/The_Fig_Leaves_Are_Falling) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-fig-leaves-are-falling-3446): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

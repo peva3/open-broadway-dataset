@@ -140,6 +140,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Robert"
+      performer: "Peter Benson"
+      person_id: "89024"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabriella, Gloria, Gretchen"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabriella, Gloria, Gretchen"
+      performer: "Jessica Bogart"
+      person_id: "pbp-jessicabogart"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Liam Craig"
+      person_id: "ibdbp-liamcraig"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -153,6 +183,10 @@ people:
       person_id: "71989"
     - department: "writing"
       role: "Playwright"
+      name: "Marc Camoletti"
+      person_id: "71989"
+    - department: "writing"
+      role: "Writer"
       name: "Marc Camoletti"
       person_id: "71989"
     - department: "direction"
@@ -247,6 +281,46 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lawrence Boyette"
+      person_id: "65256"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Erica Whelan"
+      person_id: "pbp-ericawhelan"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "associate producer"
       name: "Douglas G Smith"
@@ -299,6 +373,18 @@ people:
     - role: "Associate Producer for Robert Boyett Theatricals"
       name: "Tim Levy"
       person_id: "104963"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "Susan Gallin/Mary Lu Roffe"
+      person_id: "ibdbp-susangallinmaryluroffe"
+    - role: "Associate Producer for RBT"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Associate Producer"
+      name: "Douglas G Smith"
+      person_id: "25668"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -375,6 +461,15 @@ people:
     - role: "Stage Manager"
       name: "Carolyn Kelson"
       person_id: "15026"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -790,10 +885,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -848,9 +943,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bernard | Tom Galantich | Understudy/Swing |
 | Bernard | Ray Virta | Understudy/Swing |
 | Berthe | Pippa Pearthree | Understudy/Swing |
+| Gabriella, Gloria, Gretchen | Roxanna Hope | Understudy/Swing |
+| Gabriella, Gloria, Gretchen | Jessica Bogart | Understudy/Swing |
 | Gabriella; Gloria; Gretchen | Roxanna Hope Radja | Understudy/Swing |
+| Robert | Peter Benson | Understudy/Swing |
+| Robert | Liam Craig | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -882,16 +982,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Brian Russman |
 | Associate Costume Designer | Brian Russman |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Design | Ted LeFevre |
 | Associate Scenic Designer | Ted LeFevre |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Rob Howell |
+| Costume Designer | Rob Howell |
 | Hair Design | Lawrence Boyette |
+| Hair Designer | Lawrence Boyette |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Erica Whelan |
+| Make-up Designer | Erica Whelan |
 | Scenic Design | Rob Howell |
+| Scenic Designer | Rob Howell |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
 | associate costume designer | Brian Russman |
 | associate lighting designer | Anthony Pearson |
 | associate scenic designer | Edmund A. Lefevre Jr. |
@@ -905,9 +1015,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Douglas Smith, Jill Lenhart |
+| Associate Producer | Douglas G Smith, Douglas Smith, Jill Lenhart |
+| Associate Producer for RBT | Tim Levy |
 | Associate Producer for Robert Boyett Theatricals | Tim Levy |
-| Producer | ACT Productions, Bob Boyett, Broadway+Across+America, Mary Lu Roffe, Matthew Byam Shaw, Robert G Bartner, Sonia Friedman Productions, Susan Quint Gallin, The Araca Group, Tulchin/Jenkins/DSM, Weinstein Live Entertainment |
+| Producer | ACT Productions, Bob Boyett, Broadway+Across+America, Mary Lu Roffe, Matthew Byam Shaw, Robert G Bartner, Sonia Friedman Productions, Susan Gallin/Mary Lu Roffe, Susan Quint Gallin, The Araca Group, The Weinstein Company, Tulchin/Jenkins/DSM, Weinstein Live Entertainment |
 | associate producer | Douglas G Smith |
 | associate producer (for rbt) | Tim Levy |
 | producer | Matthew Byam Shaw |
@@ -916,16 +1027,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Cassidy J Briggs |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
+| Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Robert Witherow, William Joseph Barnes |
 | Sales and Marketing | On the Rialto |
 | Stage Manager | Carolyn Kelson, Robert Witherow |
-| U.S. Casting | Jim Carnahan |
+| U.S. Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | advertising | Inc. Spotco |
 | casting (us) | Jim Carnahan |
 | company manager | Cassidy J Briggs |
@@ -1012,6 +1123,7 @@ The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Boeing-Boeing (play)](https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/boeing-boeing-477454): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

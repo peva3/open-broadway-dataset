@@ -177,6 +177,10 @@ people:
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "casting director"
       name: "Cindy Tolan"
@@ -281,6 +285,46 @@ people:
       role: "Associate Projection Design"
       name: "Brian Beasley"
       person_id: "12801"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Anderson"
+      person_id: "87424"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carolyn Downing"
+      person_id: "15001"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Mesmer"
+      person_id: "78333"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Finn Ross"
+      person_id: "33771"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "associate producer"
       name: "Adam Zotovich"
@@ -345,6 +389,9 @@ people:
     - role: "Associate Producer"
       name: "Nicholas Sopkin"
       person_id: "pbp-nicholassopkin"
+    - role: "Producer"
+      name: "Scott Delman"
+      person_id: "98955"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -412,6 +459,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing Associate"
+      name: "Abigail Rose Solomon"
+      person_id: "592"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -644,12 +700,19 @@ No music credits recorded.
 | Associate Costume Design | Amy Clark |
 | Associate Lighting Design | Lauren Phillips |
 | Associate Projection Design | Brian Beasley |
+| Associate Scenic Design | Frank McCullough, Lauren Alvarez |
 | Costume Design | Tom Pye |
+| Costume Designer | Tom Pye |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Paul Anderson |
+| Lighting Designer | Paul Anderson |
 | Projection Design | Finn Ross, Mesmer |
+| Projection Designer | Finn Ross, Mesmer |
 | Scenic Design | Tom Pye |
+| Scenic Designer | Tom Pye |
 | Sound Design | Carolyn Downing, Christopher Shutt |
+| Sound Designer | Carolyn Downing, Christopher Shutt |
+| Wig Designer | Paul Huntley |
 | assistant projection designer | Brian Beasley |
 | associate costume designer | Amy Clark |
 | associate lighting designer | Lauren Phillips |
@@ -665,7 +728,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Adam Zotovich, Andrew Asnes, Cindy Tolan, Hal Luftig, Jamie deRoy, Jane Bergère, Lauren Stevens, Marianne Mills, Nicholas Sopkin, Scott Kluge |
-| Producer | Barbara Freitag, Blue Spruce Productions, Eric Falkenstein, Ostar Productions, Roy Furman, Ruth Hendel, Scott M. Delman, Stephanie P McClelland |
+| Producer | Barbara Freitag, Blue Spruce Productions, Eric Falkenstein, Ostar Productions, Roy Furman, Ruth Hendel, Scott Delman, Scott M. Delman, Stephanie P McClelland |
 | associate producer | Adam Zotovich |
 | producer | Ostar Productions |
 | producer (in association with) | Hal Luftig |
@@ -674,11 +737,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | John E Gendron |
 | Company Manager | Kimberly Kelley |
 | General Manager | RichardsCliman Inc |
+| General Press Representative | Boneau  Bryan Brown |
 | Marketing | Type A Marketing |
+| Marketing Associate | Abigail Rose Solomon |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
 | Production Manager | Nick Schwartz Hall |
 | Production Stage Manager | Andrea J Testani |
@@ -758,4 +823,5 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All My Sons](https://en.wikipedia.org/wiki/All_My_Sons) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/all-my-sons-gerald-schoenfeld-theatre-vault-0000009539): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/all-my-sons-479544): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

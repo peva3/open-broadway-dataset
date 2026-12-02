@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Albert Stephenson"
+      person_id: "2251"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -119,6 +126,10 @@ people:
       role: "Musical Director"
       name: "Tom Nygaard"
       person_id: "105538"
+    - department: "music"
+      role: "Conductor"
+      name: "Tom Nygaard"
+      person_id: "105538"
     - department: "direction"
       role: "director (staging)"
       name: "Ron Lewis"
@@ -129,6 +140,10 @@ people:
       person_id: "95643"
     - department: "direction"
       role: "Choreographer"
+      name: "Ron Lewis"
+      person_id: "95643"
+    - department: "direction"
+      role: "Director"
       name: "Ron Lewis"
       person_id: "95643"
     - department: "design"
@@ -157,6 +172,22 @@ people:
       person_id: "106141"
     - department: "design"
       role: "Hair Design and Supervision"
+      name: "Pinky Babajian"
+      person_id: "pbp-pinkybabajian"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Billy Morris"
+      person_id: "11585"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jerry Grollnek"
+      person_id: "54937"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Trevor Jordan"
+      person_id: "106141"
+    - department: "design"
+      role: "Hair Design and Supervision by"
       name: "Pinky Babajian"
       person_id: "pbp-pinkybabajian"
   producers:
@@ -197,6 +228,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,6 +325,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dancer | Bruce Lea |
+| Dancer | Albert Stephenson |
 | Dancer | Albert Stevenson |
 | Dancer | Gene Myers |
 | Dancer | Joel Blum |
@@ -320,6 +355,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Tom Nygaard |
 | Musical Director | Tom Nygaard |
 | musical director | Tom Nygaard |
 
@@ -328,6 +364,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Ron Lewis |
+| Director | Ron Lewis |
 | Staging | Ron Lewis |
 | director (staging) | Ron Lewis |
 
@@ -336,9 +373,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design and Supervision | Pinky Babajian |
+| Hair Design and Supervision by | Pinky Babajian |
 | Lighting Design | Jerry Grollnek |
+| Lighting Designer | Jerry Grollnek |
 | Scenic Design | Billy Morris |
+| Scenic Designer | Billy Morris |
 | Sound Design | Trevor Jordan |
+| Sound Designer | Trevor Jordan |
 | lighting designer | Jerry Grollnek |
 | scenic designer | Billy Morris |
 | sound designer | Trevor Jordan |
@@ -354,7 +395,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | John Springer Associates |
 | Press Representative | Louis Sica |
@@ -413,3 +454,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Debbie Reynolds](https://en.wikipedia.org/wiki/Debbie_Reynolds) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/debbie-minskoff-theatre-vault-0000002366): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/debbie-3855): opening-night credits, orchestra and understudies.

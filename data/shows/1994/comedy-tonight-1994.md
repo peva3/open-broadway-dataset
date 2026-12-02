@@ -125,6 +125,26 @@ people:
       role: "Sound Design"
       name: "Bruce D Cameron"
       person_id: "13148"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bruce D Cameron"
+      person_id: "13148"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Gottlieb"
+      person_id: "78717"
   producers:
     - role: "associate producer"
       name: "Hildy Parks"
@@ -175,6 +195,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra:
     - instrument: "bass"
       performer: "Bruce Samuels"
@@ -207,6 +233,10 @@ people:
     - instrument: "Drums"
       performer: "Michael Keller"
       person_id: "78841"
+      chair: null
+    - instrument: "Guitar, Banjo"
+      performer: "Vincent Bell"
+      person_id: "107393"
       chair: null
   replacements: []
   guest_appearances: []
@@ -340,10 +370,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Michael Gottlieb |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | Bruce D Cameron |
+| Sound Designer | Bruce D Cameron |
 | costume designer | Alvin Colt |
 | lighting designer | Richard Nelson |
 | scenic designer | Ray Klausen |
@@ -362,12 +397,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Company Manager | Ken Silverman |
 | General Manager | Marvin A Krauss |
 | General Press Agent | Merle Debuskey |
 | Marketing | Leanne Schanzer Promotions |
-| Production Stage Manager | Robert L Borod |
+| Production Stage Manager | Bob Borod, Robert L Borod |
 | advertising | Grey Entertainment & Media |
 | company manager | Ken Silverman |
 | general manager | Marvin A Krauss |
@@ -382,6 +417,7 @@ No guest appearances recorded.
 | Bass | Bruce Samuels |
 | Drums | Michael Keller |
 | Guitar | Vinnie Bell |
+| Guitar, Banjo | Vincent Bell |
 | Piano | Peter Howard |
 | bass | Bruce Samuels |
 | drums | Michael Keller |
@@ -439,4 +475,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/comedy-tonight-4281): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

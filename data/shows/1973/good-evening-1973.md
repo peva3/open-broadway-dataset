@@ -76,6 +76,10 @@ people:
       role: "Scenic Design"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -92,6 +96,9 @@ people:
     - role: "Producer"
       name: "Bernard Delfont"
       person_id: "9581"
+    - role: "Assistant to the Producer"
+      name: "Julie Hughes"
+      person_id: "61193"
   crew:
     - role: "production stage manager"
       name: "Alan Coleridge"
@@ -238,12 +245,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | scenic designer | Robert Randolph |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Julie Hughes |
 | Producer | Alexander H Cohen, Bernard Delfont |
 | assistant to the producer | Julie Hughes |
 | producer | Bernard Delfont |
@@ -310,3 +319,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/good-evening-plymouth-theatre-vault-0000009582): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-evening-3658): opening-night credits, orchestra and understudies.

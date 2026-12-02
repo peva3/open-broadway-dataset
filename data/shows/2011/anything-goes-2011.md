@@ -437,6 +437,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chastity"
+      performer: "Kimberly Fauré"
+      person_id: "ibdbp-kimberlyfaure"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Margot de+la+Barre"
@@ -504,6 +511,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lawrence Alexander"
+      person_id: "65243"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Ledbetter"
+      person_id: "74704"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Loucadoux"
+      person_id: "79428"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Vanessa Sonon"
+      person_id: "pbp-vanessasonon"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Evangeline Harcourt"
+      performer: "Leslie Becker"
+      person_id: "66654"
+      covers: null
+      start: null
+      end: null
+    - character: "Purser, Luke"
+      performer: "Brandon Bieber"
+      person_id: "12645"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Andrew Cao"
+      person_id: "4668"
+      covers: null
+      start: null
+      end: null
+    - character: "Reno Sweeney"
+      performer: "Janine DiVita"
+      person_id: "53020"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Evelyn Oakleigh, Billy Crocker"
+      performer: "Derek Hanson"
+      person_id: "23119"
+      covers: null
+      start: null
+      end: null
+    - character: "Elisha J. Whitney, Moonface Martin, Captain"
+      performer: "Gary Lindemann"
+      person_id: "pbp-garylindemann"
+      covers: null
+      start: null
+      end: null
+    - character: "Erma"
+      performer: "Shina Ann Morris"
+      person_id: "99866"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Harcourt"
+      performer: "Mary Michael Patterson"
+      person_id: "pbp-marymichaelpatterson"
+      covers: null
+      start: null
+      end: null
+    - character: "Reno Sweeney"
+      performer: "Kiira Schmidt"
+      person_id: "63764"
+      covers: null
+      start: null
+      end: null
+    - character: "Reno Sweeney"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -557,6 +660,26 @@ people:
       person_id: "93597"
     - department: "music"
       role: "Vocal Arrangements"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Bill Elliott"
+      person_id: "11116"
+    - department: "music"
+      role: "Vocal arrangements by"
       name: "Rob Fisher"
       person_id: "93597"
     - department: "writing"
@@ -659,6 +782,10 @@ people:
       role: "Roundabout Associate Managing Director"
       name: "Greg Backstrom"
       person_id: "41875"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -751,6 +878,54 @@ people:
       role: "Assistant Sound Designer"
       name: "John Emmett O'Brien"
       person_id: "57391"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "John Emmett O'Brien"
+      person_id: "57391"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -849,6 +1024,12 @@ people:
     - role: "Company Manager"
       name: "Karl Baudendistel"
       person_id: "61878"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "percussion"
       performer: "Bill Hayes"
@@ -957,6 +1138,22 @@ people:
     - instrument: "Trombone"
       performer: "Mark Patterson"
       person_id: "74757"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Ken Rampton"
+      person_id: "pbp-kenrampton"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Robert Fornier"
+      person_id: "ibdbp-robertfornier"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1941,10 +2138,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1986,6 +2183,7 @@ No pre-Broadway engagement recorded.
 | Charity | Jennifer Savelli |
 | Chastity | Kim Faure |
 | Chastity | Kimberly FaurÃ© |
+| Chastity | Kimberly Fauré |
 | Crew | Brandon Rubendall |
 | Crew | Josh Franklin |
 | Crew | Adam Perry |
@@ -2047,15 +2245,31 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Billy Crocker; Lord Evelyn Oakleigh | Josh Franklin | Understudy/Swing |
 | Captain; Elisha Whitney | William Ryall | Understudy/Swing |
+| Elisha J. Whitney, Moonface Martin, Captain | Gary Lindemann | Understudy/Swing |
 | Erma | Joyce Chittick | Understudy/Swing |
+| Erma | Shina Ann Morris | Understudy/Swing |
 | Hope Harcourt | Nikki Renee Daniels | Understudy/Swing |
+| Hope Harcourt | Mary Michael Patterson | Understudy/Swing |
+| John | Andrew Cao | Understudy/Swing |
 | John; Luke | Daniel J Edwards | Understudy/Swing |
+| Lord Evelyn Oakleigh, Billy Crocker | Derek Hanson | Understudy/Swing |
 | Moonface Martin | Robert Creighton | Understudy/Swing |
+| Mrs. Evangeline Harcourt | Leslie Becker | Understudy/Swing |
 | Mrs. Evangeline Harcourt | Linda Mugleston | Understudy/Swing |
 | Purser | Clyde Alves | Understudy/Swing |
+| Purser, Luke | Brandon Bieber | Understudy/Swing |
 | Reno Sweeney | Tari Kelly | Understudy/Swing |
+| Reno Sweeney | Janine DiVita | Understudy/Swing |
+| Reno Sweeney | Kiira Schmidt | Understudy/Swing |
+| Reno Sweeney | Kristen Beth Williams | Understudy/Swing |
 | Swing | Justin Greer | Understudy/Swing |
 | Swing | Margot de+la+Barre | Understudy/Swing |
+| Understudy/Swing | Hayley Podschun | Understudy/Swing |
+| Understudy/Swing | Lawrence Alexander | Understudy/Swing |
+| Understudy/Swing | Mark Ledbetter | Understudy/Swing |
+| Understudy/Swing | Michelle Loucadoux | Understudy/Swing |
+| Understudy/Swing | Michelle Lookadoo | Understudy/Swing |
+| Understudy/Swing | Vanessa Sonon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2093,12 +2307,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Bill Elliott |
+| Additional orchestrations by | Bill Elliott |
 | Associate Conductor | David Gursky |
+| Composer | Cole Porter |
 | Conductor | James Lowe |
+| Lyricist | Cole Porter |
 | Musical Director | James Lowe |
 | Musical Supervisor | Rob Fisher |
 | Original Orchestrations | Michael Gibson |
+| Original orchestrations by | Michael Gibson |
 | Vocal Arrangements | Rob Fisher |
+| Vocal arrangements by | Rob Fisher |
 | composer | Cole Porter |
 | dance music arranger | David Chase |
 | musical director | James Lowe |
@@ -2121,6 +2340,7 @@ No guest appearances recorded.
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen, Thomas Mygatt |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -2136,18 +2356,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Gina Scherr |
 | Assistant Lighting Designer | Gina Scherr |
+| Assistant Scenic Design | Erica Hemminger |
 | Assistant Set Designer | Erica Hemminger |
+| Assistant Sound Design | John Emmett O'Brien |
 | Assistant Sound Designer | John Emmett O'Brien |
+| Associate Costume Design | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
 | Associate Wig and Hair Designer | Giovanna Calabretta |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant scenic designer | Erica Hemminger |
 | assistant sound designer | John Emmett O'Brien |
 | associate costume designer | Sara Jean Tosetti |
@@ -2173,12 +2405,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Dave Solomon |
 | Assistant Stage Manager | Rachel Bauder |
 | Casting | Jim Carnahan, Stephen Kopel |
 | Company Manager | Doug Gaeta, Karl Baudendistel |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges |
 | Production Stage Manager | Peter Hanson |
@@ -2205,8 +2437,9 @@ No guest appearances recorded.
 | Percussion | Bill Hayes |
 | Piano | David Gursky |
 | Reeds | David Young, Giuseppe Fusco, James Ercole, John Winder, Ralph Olsen, Ronald Jannelli |
-| Trombone | Larry Farrell, Mark Patterson, Robert Fournier, Wayne Goodman |
+| Trombone | Larry Farrell, Mark Patterson, Robert Fornier, Robert Fournier, Wayne Goodman |
 | Trumpet | Earl Gardner, Ken Rampton, Stu Satalof |
+| Trumpets | Earl Gardner, Ken Rampton, Stu Satalof |
 | bass | Jeffrey Carney |
 | drums | John Redsecker |
 | guitar | Eric Davis |
@@ -2321,6 +2554,7 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anything-goes-488371): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

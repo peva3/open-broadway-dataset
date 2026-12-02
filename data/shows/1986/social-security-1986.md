@@ -153,6 +153,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "David Kahn"
+      performer: "Jim Borrelli"
+      person_id: "55443"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -220,6 +226,30 @@ people:
       role: "Make-Up Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "David Geffen"
@@ -282,6 +312,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -693,6 +729,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Barbara Kahn; Trudy Heyman | Caroline Aaron | Understudy/Swing |
+| David Kahn | Jim Borrelli | Understudy/Swing |
 | David Kahn; Martin Heyman | John Rothman | Understudy/Swing |
 | Maurice Koenig | Joseph Leon | Understudy/Swing |
 | Sophie Greengrass | Ruth Vool | Understudy/Swing |
@@ -723,11 +760,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Marilyn Rennagel |
+| Lighting Designer | Marilyn Rennagel |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Ann Roth |
 | lighting designer | Marilyn Rennagel |
 | logo designer | Burt Kleeger |
@@ -748,11 +791,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Ellen Lewis |
 | Company Manager | Leonard Soloway |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -825,5 +868,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Social Security (play)](https://en.wikipedia.org/wiki/Social_Security_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/social-security-4407): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

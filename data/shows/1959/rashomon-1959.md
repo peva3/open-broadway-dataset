@@ -135,6 +135,10 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
     - department: "writing"
       role: "playwright"
       name: "Fay Kanin"
@@ -163,6 +167,10 @@ people:
       role: "Fight Director"
       name: "Torao Mori"
       person_id: "pbp-toraomori"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
     - department: "design"
       role: "lighting designer"
       name: "Jo Mielziner"
@@ -181,6 +189,18 @@ people:
       person_id: "85981"
     - department: "design"
       role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oliver Messel"
+      person_id: "85981"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
@@ -346,10 +366,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -419,6 +439,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Laurence Rosenthal |
+| Incidental music by | Laurence Rosenthal |
 | composer | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
@@ -426,6 +447,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | Fight Director | Torao Mori |
 | Staging | Peter Glenville |
 | director (staging) | Peter Glenville |
@@ -435,8 +457,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Oliver Messel |
+| Costume Designer | Oliver Messel |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Oliver Messel |
+| Scenic Designer | Oliver Messel |
 | lighting designer | Jo Mielziner |
 | scenic designer | Oliver Messel |
 
@@ -519,5 +544,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rashomon](https://en.wikipedia.org/wiki/Rashomon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rashomon-2068): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

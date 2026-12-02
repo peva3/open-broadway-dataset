@@ -254,6 +254,10 @@ people:
       role: "Playwright"
       name: "Robert Bolt"
       person_id: "93785"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Bolt"
+      person_id: "93785"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -366,6 +370,38 @@ people:
       role: "Assistant to the Sound Designer"
       name: "brandon wolcott"
       person_id: "112665"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Justin Partier"
+      person_id: "61588"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -419,6 +455,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -672,17 +723,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Justin Partier |
 | Assistant Lighting Designer | Justin Partier |
 | Assistant to the Sound Designer | brandon wolcott |
+| Associate Scenic Design | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
+| Associate Sound Design | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Catherine Zuber |
 | Costume Design Assistant | David Newell, Lindsey Jones |
+| Costume Designer | Catherine Zuber |
 | First Costume Design Assistant | Nicole Moody |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | David Lander |
+| Lighting Designer | David J. Lander |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | costume designer | Catherine Zuber |
 | hair and wig designer | Tom Watson |
 | lighting designer | "iii" David Lander |
@@ -699,12 +758,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan C.S.A. |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Interactive, Situation Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | James FitzSimmons |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -771,5 +830,6 @@ Robert Bolt's historical drama follows Sir Thomas More, the 16th-century Chancel
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Man for All Seasons (play)](https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-man-for-all-seasons-american-airlines-theatre-vault-0000010370): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-man-for-all-seasons-479103): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

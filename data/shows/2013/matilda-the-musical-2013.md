@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bruce Alternate"
+      performer: "Luke Kolbe Mannikus"
+      person_id: "pbp-lukekolbemannikus"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Erica Simone Barnett"
@@ -531,6 +538,174 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Clay Thomson"
+      person_id: "18916"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wormwood, Mrs. Phelps"
+      performer: "Tamika Sonja Lawrence"
+      person_id: "103011"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Noah Baird"
+      person_id: "pbp-noahbaird"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Timothy TV Cao"
+      person_id: "pbp-timothytvcao"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marcus D'Angelo"
+      person_id: "pbp-marcusdangelo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gregory Diaz IV"
+      person_id: "pbp-gregorydiaziv"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott Difford"
+      person_id: "pbp-scottdifford"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cole Alex Edelstein"
+      person_id: "pbp-colealexedelstein"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ashley Elizabeth Hale"
+      person_id: "7476"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Amanda LaMotte"
+      person_id: "4184"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Grace Matwijec"
+      person_id: "pbp-gracematwijec"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Trey Middleton"
+      person_id: "pbp-treymiddleton"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brooklyn Nelson"
+      person_id: "13081"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sofia Roma Rubino"
+      person_id: "100449"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Analise Scarpaci"
+      person_id: "4478"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michaeljon Slinger"
+      person_id: "79322"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Madison Smith"
+      person_id: "71484"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kathryn Zimmer"
+      person_id: "pbp-kathrynzimmer"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Wormwood, Miss Trunchbull"
+      performer: "Richard H Blake"
+      person_id: "92782"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Phelps, Miss Honey"
+      performer: "Jennifer Bowles"
+      person_id: "pbp-jenniferbowles"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wormwood"
+      performer: "Wesley Faucher"
+      person_id: "pbp-wesleyfaucher"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Trunchbull, Mr. Wormwood"
+      performer: "Chris Hoch"
+      person_id: "17717"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wormwood, Mrs. Phelps"
+      performer: "Marisa Kennedy"
+      person_id: "pbp-marisakennedy"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wormwood, Miss Honey"
+      performer: "Lauralyn Mcclelland"
+      person_id: "65044"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Trunchbull, Mr. Wormwood"
+      performer: "Michael Minarik"
+      person_id: "78991"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Trunchbull, Mr. Wormwood"
+      performer: "Sean Montgomery"
+      person_id: "99157"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Trunchbull, Mr. Wormwood"
+      performer: "Geoff Packard"
+      person_id: "38174"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Wormwood"
+      performer: "Cassie Silva"
+      person_id: "pbp-cassiesilva"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -610,6 +785,22 @@ people:
       role: "Additional Orchestrations"
       name: "Laurie Perkins"
       person_id: "65197"
+    - department: "music"
+      role: "Composer"
+      name: "Tim Minchin"
+      person_id: "104972"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Minchin"
+      person_id: "104972"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Christopher Nightingale"
+      person_id: "18125"
     - department: "writing"
       role: "bookwriter"
       name: "Dennis Kelly"
@@ -622,6 +813,10 @@ people:
       role: "Writer"
       name: "Roald Dahl"
       person_id: "93575"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dennis Kelly"
+      person_id: "23045"
     - department: "direction"
       role: "voice director"
       name: "Andrew Wade"
@@ -742,6 +937,14 @@ people:
       role: "Resident Choreographer"
       name: "Sara Brians"
       person_id: "98609"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Darling"
+      person_id: "89096"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Jessica Ludwig"
+      person_id: "55182"
     - department: "design"
       role: "associate scenic designer (uk)"
       name: "Alex Eales"
@@ -836,6 +1039,66 @@ people:
       person_id: "pbp-christinemeyers"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "UK Associate Set Designer"
+      name: "Bec Chippendale"
+      person_id: "ibdbp-becchippendale"
+    - department: "design"
+      role: "UK Associate Set Designer"
+      name: "Alex Eales"
+      person_id: "2478"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Christine Meyers"
+      person_id: "pbp-christinemeyers"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "UK Associate Lighting Designer"
+      name: "Tim Lutkin"
+      person_id: "104965"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Evan F Adamson"
+      person_id: "32704"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Craig Stelzenmuller"
       person_id: "19997"
   producers:
@@ -972,6 +1235,27 @@ people:
     - role: "Associate Company Manager"
       name: "Michael Altbaum"
       person_id: "78412"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Nora Brennan C.S.A."
+      person_id: "ibdbp-norabrennancsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing Assistant"
+      name: "Tony Lance"
+      person_id: "105916"
+    - role: "Marketing Manager"
+      name: "Jessica Morris"
+      person_id: "55185"
   orchestra:
     - instrument: "trumpet 2"
       performer: "CJ Camerieri"
@@ -1100,6 +1384,10 @@ people:
     - instrument: "Violin"
       performer: "Rachel Golub"
       person_id: "pbp-rachelgolub"
+      chair: null
+    - instrument: "Flute, Clarinet, Alto Sax"
+      performer: "Steve Kenyon"
+      person_id: "101534"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2831,10 +3119,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2875,6 +3163,7 @@ No pre-Broadway engagement recorded.
 | Bruce | Jack Broderick |
 | Bruce | Judah Bellamy |
 | Bruce | Sawyer Nunes |
+| Bruce Alternate | Luke Kolbe Mannikus |
 | Doctor | John Arthur Greene |
 | Ensemble | Tamika Sonja Lawrence |
 | Ensemble | Thayne Jasperson |
@@ -2932,11 +3221,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lavender [Alternate] | Emma Howard | Lavender [Alternate] |
 | Lavender [Alternate] | Erica Simone Barnett | Lavender [Alternate] |
 | Lavender [Alternate] | Heather Tepe | Lavender [Alternate] |
+| Miss Trunchbull, Mr. Wormwood | Chris Hoch | Understudy/Swing |
+| Miss Trunchbull, Mr. Wormwood | Geoff Packard | Understudy/Swing |
+| Miss Trunchbull, Mr. Wormwood | Michael Minarik | Understudy/Swing |
+| Miss Trunchbull, Mr. Wormwood | Sean Montgomery | Understudy/Swing |
 | Miss Trunchbull; Mr. Wormwood | John Sanders | Understudy/Swing |
 | Miss Trunchbull; Mr. Wormwood | Ben Thompson | Understudy/Swing |
 | Mr. Wormwood | John Arthur Greene | Understudy/Swing |
+| Mr. Wormwood, Miss Trunchbull | Richard H Blake | Understudy/Swing |
+| Mrs. Phelps, Miss Honey | Jennifer Bowles | Understudy/Swing |
 | Mrs. Phelps; Miss Honey | Samantha Sturm | Understudy/Swing |
 | Mrs. Wormwood | Betsy Struxness | Understudy/Swing |
+| Mrs. Wormwood | Cassie Silva | Understudy/Swing |
+| Mrs. Wormwood | Wesley Faucher | Understudy/Swing |
+| Mrs. Wormwood, Miss Honey | Lauralyn Mcclelland | Understudy/Swing |
+| Mrs. Wormwood, Mrs. Phelps | Tamika Sonja Lawrence | Understudy/Swing |
+| Mrs. Wormwood, Mrs. Phelps | Marisa Kennedy | Understudy/Swing |
 | Mrs. Wormwood; Mrs. Phelps | Tamika Lawrence | Understudy/Swing |
 | Nigel [Alternate] | Ted Wilson | Nigel [Alternate] |
 | Nigel [Alternate] | Heather Tepe | Nigel [Alternate] |
@@ -2954,6 +3254,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Mrs. Phelps | Celia Mei Rubin | Understudy/Swing |
 | Tommy [Alternate] | Heather Tepe | Tommy [Alternate] |
 | Tommy [Alternate] | Sawyer Nunes | Tommy [Alternate] |
+| Understudy/Swing | Sofia Roma Rubino | Understudy/Swing |
+| Understudy/Swing | Brooklyn Nelson | Understudy/Swing |
+| Understudy/Swing | Clay Thomson | Understudy/Swing |
+| Understudy/Swing | Amanda LaMotte | Understudy/Swing |
+| Understudy/Swing | Analise Scarpaci | Understudy/Swing |
+| Understudy/Swing | Madison Smith | Understudy/Swing |
+| Understudy/Swing | Ashley Elizabeth Hale | Understudy/Swing |
+| Understudy/Swing | Michaeljon Slinger | Understudy/Swing |
+| Understudy/Swing | Cole Alex Edelstein | Understudy/Swing |
+| Understudy/Swing | Grace Matwijec | Understudy/Swing |
+| Understudy/Swing | Gregory Diaz IV | Understudy/Swing |
+| Understudy/Swing | Kathryn Zimmer | Understudy/Swing |
+| Understudy/Swing | Marcus D'Angelo | Understudy/Swing |
+| Understudy/Swing | Noah Baird | Understudy/Swing |
+| Understudy/Swing | Scott Difford | Understudy/Swing |
+| Understudy/Swing | Timothy TV Cao | Understudy/Swing |
+| Understudy/Swing | Trey Middleton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3033,8 +3350,12 @@ No guest appearances recorded.
 | Associate Conductor | Michael Gacetta, Sue Anschutz |
 | Associate Music Supervisor | David Holcenberg |
 | Children's Music Director | Deborah Abramson |
+| Composer | Tim Minchin |
 | Conductor | David Holcenberg, Michael Gacetta |
+| Lyricist | Tim Minchin |
+| Music orchestrated by | Christopher Nightingale |
 | Musical Director | David Holcenberg, Michael Gacetta |
+| Musical Supervisor | Christopher Nightingale |
 | Orchestrations | Chris Nightingale |
 | assistant conductor | Sue Anschutz |
 | associate conductor | Michael Gacetta |
@@ -3053,8 +3374,10 @@ No guest appearances recorded.
 | Associate Choreographer | Ellen Kane, Kate Dunn |
 | Associate Director | Lotte Wakeham, Luke Sheppard, Thomas Caruso |
 | Casting Director | Jim Carnahan, Nora Brennan |
+| Choreographer | Peter Darling |
 | Choreography | Peter Darling |
 | Director | Matthew Warchus |
+| Director of Marketing | Jessica Ludwig |
 | RSC Artistic Director | Gregory Doran |
 | RSC Executive Director | Catherine Mallyon |
 | Resident Choreographer | Sara Brians |
@@ -3077,16 +3400,28 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Design | Craig Stelzenmuller |
 | Assistant Lighting Designer | Craig Stelzenmuller |
+| Assistant Scenic Design | Evan F Adamson |
+| Associate Costume Design | Christine Meyers, Daryl A Stone, Rachel Attridge |
 | Associate Costume Designer | Daryl A Stone, Nancy Palmatier |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
+| Associate Sound Design | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design Assistant | Christine Meyers |
+| Costume Designer | Rob Howell |
 | Hair, Wigs and Makeup | Campbell Young Associates |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
+| Scenic Designer | Rob Howell |
 | Set and Costume Design | Rob Howell |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
+| UK Associate Lighting Designer | Tim Lutkin |
+| UK Associate Set Designer | Alex Eales, Bec Chippendale |
 | assistant lighting designer | Craig Stelzenmuller |
 | assistant scenic designer | Evan F Adamson |
 | associate costume designer | Daryl A Stone |
@@ -3114,16 +3449,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Michael Altbaum |
 | Assistant Stage Manager | Amy Marsico, Andrew C. Gottlieb, Carolyn Kelson, Katelynn Cooper, Melissa M Spengler, Michael Krug, Samantha Preiss |
 | Associate Company Manager | Michael Altbaum |
+| Casting | Jim Carnahan C.S.A., Nora Brennan C.S.A. |
 | Company Manager | Kimberly Kelley, Michael Altbaum, Tim Sulka |
 | Digital Marketing | AKA |
 | General Manager | Dodger Management Group |
-| Marketing | Dodger Marketing |
+| Marketing | AKA, Dodger Marketing |
+| Marketing Assistant | Tony Lance |
+| Marketing Manager | Jessica Morris |
 | National Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Michelle Farabaugh |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod, Michelle Farabaugh |
 | Production Stage Manager | David Lober, Kelly A Martindale |
 | Stage Manager | Andrew C. Gottlieb, David Lober, Michael Krug |
 | assistant company manager | Michael Altbaum |
@@ -3147,7 +3486,7 @@ No guest appearances recorded.
 | Clarinet, Bass Clarinet, Tenor Sax | Eric Weidman, Hideaki Aomori |
 | Concertmaster | Elizabeth Lim Dutton, Jonathan Dinklage |
 | Drums/Percussion | Howard Joines |
-| Flute, Clarinet, Alto Sax | Steven Kenyon |
+| Flute, Clarinet, Alto Sax | Steve Kenyon, Steven Kenyon |
 | Guitars | Eric B Davis |
 | Keyboard 1 | Chris Haberl, Michael Gacetta, Sue Anschutz |
 | Keyboard 2 | Chris Haberl, Sue Anschutz |
@@ -3311,6 +3650,7 @@ Mr. Wormwood is pleased because he tricked his Russian customers ("I'm So Clever
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Matilda the Musical](https://en.wikipedia.org/wiki/Matilda_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/matilda-the-musical-shubert-theatre-vault-0000013970): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/matilda-the-musical-493194): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

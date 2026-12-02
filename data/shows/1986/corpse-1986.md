@@ -151,7 +151,23 @@ people:
     - department: "design"
       role: "Ms. Flanagan's Hair Design"
       name: "Paul Huntley Productions, Inc."
-      person_id: "pbp-paulhuntleyproductionsinc"
+      person_id: "ibdbp-paulhuntleyproductionsinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lowell Detweiler"
+      person_id: "69691"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Ms. Flanagan's hair designed by"
+      name: "Paul Huntley, Inc."
+      person_id: "ibdbp-paulhuntleyinc"
   producers:
     - role: "Producer"
       name: "Martin Markinson"
@@ -205,6 +221,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,9 +461,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lowell Detweiler |
+| Costume Designer | Lowell Detweiler |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Ms. Flanagan's Hair Design | Paul Huntley Productions, Inc. |
+| Ms. Flanagan's hair designed by | Paul Huntley, Inc. |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | costume designer | Lowell Detweiler |
 | lighting designer | Richard Winkler |
 | scenic designer | Alan Tagg |
@@ -459,7 +482,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Myers  Teschner |
 | Company Manager | Marshall B Purdy |
 | General Manager | Brent Peek Productions |
@@ -533,5 +556,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/corpse-4393): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -547,8 +547,32 @@ people:
       role: "Dance Music Arrangements"
       name: "John Berkman"
       person_id: "56897"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Dance Music Arranger"
+      name: "John Berkman"
+      person_id: "56897"
     - department: "writing"
       role: "bookwriter"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Goldman"
       person_id: "51569"
     - department: "direction"
@@ -663,6 +687,66 @@ people:
       role: "Chairman of the Kennedy Center"
       name: "David M. Rubenstein"
       person_id: "pbp-davidmrubenstein"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Irma Escobar"
+      person_id: "ibdbp-irmaescobar"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
   producers:
     - role: "producer"
       name: "Inc. Nederlander Presentations"
@@ -679,6 +763,9 @@ people:
     - role: "Producer"
       name: "Adrienne Arsht"
       person_id: "pbp-adriennearsht"
+    - role: "Producer"
+      name: "HRH Foundation"
+      person_id: "pbp-hrhfoundation"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -722,6 +809,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Assistant Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Keyboard"
       performer: "Marvin Laird"
@@ -858,6 +963,62 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"
       person_id: "91355"
+      chair: null
+    - instrument: "Violins"
+      performer: "Ashley Horn"
+      person_id: "ibdbp-ashleyhorn"
+      chair: null
+    - instrument: "Violins"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Violins"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Violins"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violins"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Violas"
+      performer: "Kenneth Burward Hoy"
+      person_id: "63303"
+      chair: null
+    - instrument: "Violas"
+      performer: "David Creswell"
+      person_id: "21644"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Vincent Fanuele"
+      person_id: "107419"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1432,10 +1593,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1566,9 +1727,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Vincent Fanuele |
 | Associate Conductor | Marvin Laird |
+| Composer | Stephen Sondheim |
 | Conductor | James Moore |
 | Dance Music Arrangements | John Berkman |
+| Dance Music Arranger | John Berkman |
+| Lyricist | Stephen Sondheim |
 | Music Director | James Moore |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | James Moore |
 | Orchestrations | Jonathan Tunick |
 | composer | Stephen Sondheim |
 | musical director | "i" James Moore |
@@ -1589,21 +1755,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Irma Escobar, Sky Switser |
 | Assistant Costume Designer | Irma Brainard, Sky Switser |
+| Assistant Lighting Design | Joel Shier |
 | Assistant Lighting Designer | Joel Shier |
+| Assistant Scenic Design | Brett Banakis |
 | Assistant Scenic Designer | Brett J Banakis |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
 | Associate Hair/Wig Designer | Richard Orton |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design | Erica Hemminger, Shoko Kambara |
 | Associate Scenic Designer | Erica Hemminger, Shoko Kambara |
+| Associate Sound Design | Jana Hoglund |
 | Associate Sound Designer | Jana Hoglund |
 | Chairman of the Kennedy Center | David M. Rubenstein |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair & Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Kai Harada |
+| Sound Designer | Kai Harada |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Gregg Barnes |
 | lighting designer | Natasha Katz |
@@ -1615,7 +1794,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Allan Williams |
-| Producer | Adrienne Arsht, Nederlander Presentations Inc, The John F. Kennedy Center for the Performing Arts |
+| Producer | Adrienne Arsht, HRH Foundation, Nederlander Presentations Inc, The John F. Kennedy Center for the Performing Arts |
 | producer | Inc. Nederlander Presentations |
 
 ## Stage Crew
@@ -1624,22 +1803,25 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Michael Altbaum |
+| Assistant Stage Manager | Jamie Greathouse |
 | Casting | Laura Stanczyk |
 | Company Manager | Kimberly Kelley |
 | First Assistant Stage Manager | Laurie Goldfeder |
+| General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Type A Marketing |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Michael Strassheim |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Michael Strassheim |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arthur Gaffin |
 | Second Assistant Stage Manager | Jamie Greathouse |
+| Stage Manager | Laurie Goldfeder |
 | press representative | Boneau  Bryan Brown |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Cello | Laura Bontrager, Sarah Hewitt Roth |
 | Concertmaster | Rick Dolan |
 | Drums | Rich Rosenzweig |
@@ -1650,9 +1832,13 @@ No guest appearances recorded.
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Charles Descarfino, Kory Grossman |
 | Trombone | Dan Levine, Keith O'Quinn, Timothy Sessions, Vincent Fanuele |
+| Trombones | Dan Levine, Keith O'Quinn, Vincent Fanuele |
 | Trumpet | Jeff Wilfore, Jeremy Miloszewicz, Matthew Peterson, Trevor Neumann |
+| Trumpets | Jeremy Miloszewicz, Matthew Peterson, Trevor Neumann |
 | Viola | David Creswell, Kenneth Burward Hoy |
+| Violas | David Creswell, Kenneth Burward Hoy |
 | Violin | Ashley Horne, Elizabeth Lim Dutton, Karl Kawahara, Kiku Enomoto, Robert Shaw, Una Tone |
+| Violins | Ashley Horn, Karl Kawahara, Kiku Enomoto, Robert Shaw, Una Tone |
 | Woodwinds | Chad Smith, Dave Noland, John Winder, Les Scott, Rick Heckman, Todd Groves |
 
 ## Other Credits
@@ -1750,6 +1936,7 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/follies-marquis-theatre-vault-0000013739): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/follies-490537): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

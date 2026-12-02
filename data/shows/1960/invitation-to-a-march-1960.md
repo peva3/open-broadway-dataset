@@ -176,6 +176,10 @@ people:
       role: "Incidental Music"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stephen Sondheim"
+      person_id: "101404"
     - department: "writing"
       role: "playwright"
       name: "Arthur Laurents"
@@ -224,6 +228,18 @@ people:
       role: "Assistant Costume Design"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Guild"
@@ -265,6 +281,9 @@ people:
     - role: "Press Representative"
       name: "Walter Alford"
       person_id: "108912"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,10 +366,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -422,6 +441,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stephen Sondheim |
+| Incidental music by | Stephen Sondheim |
 | composer (incidental music) | Stephen Sondheim |
 
 ## Direction and Choreography
@@ -437,8 +457,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Florence Klotz |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | William Pitkin |
+| Scenic Designer | William Pitkin |
 | assistant costume designer | Florence Klotz |
 | costume designer | Lucinda Ballard |
 | lighting designer | Paul Morrison |
@@ -458,7 +481,7 @@ No guest appearances recorded.
 | Company Manager | Milton Baron |
 | General Manager | Herman Bernstein |
 | Press Representative | Reginald Denenholz, Walter Alford |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Michael Gleason |
 | company manager | Milton Baron |
 | general manager | Herman Bernstein |
@@ -512,5 +535,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/invitation-to-a-march-2266): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

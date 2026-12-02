@@ -333,6 +333,26 @@ people:
       role: "Sound Design"
       name: "Roger Jay"
       person_id: "95401"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Roger Jay"
+      person_id: "95401"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -346,6 +366,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "production manager"
       name: "Andrew Minock"
@@ -398,6 +421,9 @@ people:
     - role: "Advertising"
       name: "Case &amp; McGrath"
       person_id: "pbp-caseampmcgrath"
+    - role: "Advertising"
+      name: "Case  McGrath"
+      person_id: "15228"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,10 +575,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Make-Up Design | Randy Barcelo |
+| Make-up Designer | Randy Barcelo |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | Sound Design | Roger Jay |
+| Sound Designer | Roger Jay |
 | costume designer | Randy Barcelo |
 | lighting designer | John McLain |
 | scenic designer | John Conklin |
@@ -563,7 +594,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -571,7 +602,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case &amp; McGrath |
+| Advertising | Case  McGrath, Case &amp; McGrath |
 | Assistant Stage Manager | Ron Capozzoli |
 | Company Manager | Maurice Schaded |
 | NYSF General Manager | Robert Kamlot |
@@ -637,3 +668,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-leaf-people-3758): opening-night credits, orchestra and understudies.

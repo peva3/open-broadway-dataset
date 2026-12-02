@@ -183,6 +183,10 @@ people:
       role: "Playwright"
       name: "William Inge"
       person_id: "110894"
+    - department: "writing"
+      role: "Writer"
+      name: "William Inge"
+      person_id: "110894"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -247,6 +251,18 @@ people:
       role: "Associate Artistic Director/Production"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Associate Artistic Director/Production"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "associate sound designer"
       name: "Ashley Hanson"
@@ -307,6 +323,38 @@ people:
       role: "Assistant Costume Designer"
       name: "Suzanne Chesney"
       person_id: "102317"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Patrick Tennant"
+      person_id: "87262"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Suzanne Chesney"
+      person_id: "102317"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ashley Hanson"
+      person_id: "7479"
   producers:
     - role: "Producer"
       name: "Manhattan+Theatre+Club"
@@ -378,6 +426,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,10 +612,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -641,8 +704,10 @@ No guest appearances recorded.
 | Fight Director | J David Brimmer |
 | MTC Acting Artistic Director 2007-08 Season | Daniel Sullivan |
 | MTC Artistic Director | Lynne Meadow |
+| MTC Associate Artistic Director/Production | Mandy Greenfield |
+| MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jill Turner Lloyd |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | assistant director | Jose Zayas |
 | director | Michael Pressman |
 | fight director | J David Brimmer |
@@ -655,14 +720,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Suzanne Chesney |
 | Assistant Costume Designer | Suzanne Chesney |
+| Assistant Scenic Design | Patrick Tennant |
 | Assistant Scenic Designer | Patrick Tennant |
+| Associate Lighting Design | Josh Epstein |
 | Associate Lighting Designer | Josh Epstein |
+| Associate Sound Design | Ashley Hanson |
 | Associate Sound Designer | Ashley Hanson |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | Obadiah Eaves |
+| Sound Designer | Obadiah Eaves |
 | assistant costume designer | Suzanne Chesney |
 | assistant scenic designer | Patrick Tennant |
 | associate lighting designer | Josh Epstein |
@@ -682,12 +755,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
 | General Press Representative | Aperture Public Relations |
 | MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz |
+| Press Associate | Aaron Meier, Christine Olver, Heath Schwartz |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Heath Schwartz |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Bryce McDonald |
@@ -770,6 +844,7 @@ The title refers to Lola's missing dog, who disappeared before the play's openin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/come-back-little-sheba-biltmore-theatre-vault-0000001512): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/come-back-little-sheba-467373): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -128,6 +128,10 @@ people:
       role: "Playwright"
       name: "Samuel Beckett"
       person_id: "98304"
+    - department: "writing"
+      role: "Writer"
+      name: "Samuel Beckett"
+      person_id: "98304"
     - department: "direction"
       role: "assistant director"
       name: "Andrew Britt"
@@ -228,6 +232,58 @@ people:
       role: "Associate Projection Designer"
       name: "Caite Hevner"
       person_id: "13967"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Caite Hevner Kemp"
+      person_id: "ibdbp-caitehevnerkemp"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -253,6 +309,9 @@ people:
     - role: "Associate Producer"
       name: "Kevin Emrick"
       person_id: "63635"
+    - role: "Producer"
+      name: "Elizabeth Williams/Jack M. Dalgleish"
+      person_id: "ibdbp-elizabethwilliamsjackmdalgleish"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -320,6 +379,36 @@ people:
     - role: "Stage Manager"
       name: "Michelle Heller"
       person_id: "pbp-michelleheller"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "Marshall B Purdy"
+      person_id: "74969"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Casting"
+      name: "Zoe E. Rotter, C.S.A."
+      person_id: "ibdbp-zoeerottercsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "Julie Wechsler"
+      person_id: "61251"
+    - role: "Marketing"
+      name: "Kristen Rathbun"
+      person_id: "ibdbp-kristenrathbun"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -474,16 +563,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | China Lee |
 | Associate Costume Designer | China Lee |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Projection Design | Caite Hevner Kemp |
 | Associate Projection Designer | Caite Hevner |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
+| Costume Designer | Stephen Brimson Lewis |
 | Hair & Make-up Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Make-up Designer | Tom Watson |
 | Original Music & Sound Design | Michael Bodeen, Rob Milburn |
 | Projection Design | Zachary Borovay |
+| Projection Designer | Zachary Borovay |
+| Scenic Designer | Stephen Brimson Lewis |
 | Scenic and Costume Design | Stephen Brimson Lewis |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | associate costume designer | China Lee |
 | associate lighting designer | Gina Scherr |
 | associate projection designer | Caite Hevner |
@@ -499,7 +600,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kevin Emrick |
-| Producer | Elizabeth Williams, Jack M. Dalgleish, Jon B Platt, NOMANGO Productions, Stuart Thompson |
+| Producer | Elizabeth Williams, Elizabeth Williams/Jack M. Dalgleish, Jack M. Dalgleish, Jon B Platt, NOMANGO Productions, Stuart Thompson |
 | associate producer | Kevin Emrick |
 | producer | Elizabeth Williams |
 
@@ -507,12 +608,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Ilene Starger, Zoe E Rotter |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Ilene Starger, Ilene Starger C.S.A., Zoe E Rotter, Zoe E. Rotter, C.S.A. |
 | Company Manager | Megan Curren |
+| General Manager | Marshall B Purdy, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
-| Marketing | SpotCo |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
+| Marketing | Julie Wechsler, Kristen Rathbun, SpotCo |
+| Press Associate | Christine Olver |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Susanne Tighe |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder, Michelle Heller |
 | advertising | Inc. Spotco |
@@ -587,4 +691,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-for-godot-cort-theatre-vault-0000014013): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/waiting-for-godot-494777): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

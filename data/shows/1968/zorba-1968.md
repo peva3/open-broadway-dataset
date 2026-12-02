@@ -440,6 +440,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Carle"
+      person_id: "93851"
+      covers: null
+      start: null
+      end: null
+    - character: "Leader"
+      performer: "Jill Diamond"
+      person_id: "pbp-jilldiamond"
+      covers: null
+      start: null
+      end: null
+    - character: "Nikos"
+      performer: "Alfred Toigo"
+      person_id: "3067"
+      covers: null
+      start: null
+      end: null
+    - character: "Belly Dancer"
+      performer: "Miriam Welch"
+      person_id: "80452"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -471,6 +495,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -479,6 +515,10 @@ people:
       role: "source material (based on novel)"
       name: "Nikos Kazantzakis"
       person_id: "84879"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -503,6 +543,10 @@ people:
       role: "Associate Choreographer"
       name: "Tom Rolla"
       person_id: "105588"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ronald Field"
+      person_id: "95752"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -551,6 +595,26 @@ people:
       role: "Associate Lighting Design"
       name: "David Jenkins"
       person_id: "21887"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Hair Designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dick Smith"
+      person_id: "23525"
   producers:
     - role: "Producer"
       name: "Harold Prince"
@@ -604,6 +668,9 @@ people:
     - role: "Press Representative"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "Press Representative"
+      name: "David Rothenberg"
+      person_id: "22220"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -860,10 +927,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -955,16 +1022,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alexis; Loukas | Richard Nieves | Understudy/Swing |
+| Belly Dancer | Miriam Welch | Understudy/Swing |
 | Konstandi | Martin Meyers | Understudy/Swing |
 | Leader | Peggy Cooper | Understudy/Swing |
+| Leader | Jill Diamond | Understudy/Swing |
 | Madame Hortense | Nina Dova | Understudy/Swing |
 | Manolakas | Johnny La Motta | Understudy/Swing |
 | Mavrodani | David Wilder | Understudy/Swing |
 | Mimiko | Louis Garcia | Understudy/Swing |
+| Nikos | Alfred Toigo | Understudy/Swing |
 | Nikos | Loukas Skipitaris | Understudy/Swing |
 | Swing | Terry Violino | Understudy/Swing |
 | Swing | Anna Maria Fanizzi | Understudy/Swing |
 | The Widow | Lee Hooper | Understudy/Swing |
+| Understudy/Swing | Robert Carle | Understudy/Swing |
 | Zorba | James Luisi | Understudy/Swing |
 
 ## Cast Replacements
@@ -985,7 +1056,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
 | composer | John Kander |
 | dance music arranger | Dorothea Freitag |
@@ -998,7 +1072,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Choreographer | Tom Rolla |
-| Choreographer | Ron Field |
+| Choreographer | Ron Field, Ronald Field |
 | Director | Harold Prince |
 | associate choreographer | Tom Rolla |
 | choreographer | Ronald Field |
@@ -1010,10 +1084,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | David Jenkins |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | D Rusty Bonaccorso |
+| Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Make-Up Design | Dick Smith |
+| Make-up Designer | Dick Smith |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | associate lighting designer | David Jenkins |
 | costume designer | Patricia Zipprodt |
 | hair designer | D Rusty Bonaccorso |
@@ -1035,7 +1114,7 @@ No guest appearances recorded.
 | Casting | Shirley Rich |
 | Company Manager | Warren O'Hara |
 | General Manager | Carl Fisher |
-| Press Representative | David P Rothenberg, Ellen Levene, Mary Bryant |
+| Press Representative | David P Rothenberg, David Rothenberg, Ellen Levene, Mary Bryant |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | James Bronson |
 | assistant stage manager | Bob Burland |
@@ -1115,5 +1194,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Zorba (musical)](https://en.wikipedia.org/wiki/Zorba_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/zorba-imperial-theatre-vault-0000006050): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/zorba-3434): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

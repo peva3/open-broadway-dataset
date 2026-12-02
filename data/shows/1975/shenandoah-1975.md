@@ -325,6 +325,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam"
+      performer: "Gordon Halliday"
+      person_id: "ibdbp-gordonhalliday"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; John; Nathan"
       performer: "Matt Gavin"
@@ -416,6 +423,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gabriel"
+      performer: "Brent Carter"
+      person_id: "12754"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Paul Myrvold"
+      person_id: "87864"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabriel"
+      performer: "Christopher Blount"
+      person_id: "18018"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny"
+      performer: "Suzy Brabeau"
+      person_id: "pbp-suzybrabeau"
+      covers: null
+      start: null
+      end: null
+    - character: "Engineer"
+      performer: "James Bryan"
+      person_id: "pbp-jamesbryan"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
+      performer: "Richard Flanders"
+      person_id: "pbp-richardflanders"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Gibby Gibson"
+      person_id: "40420"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Kathleen Gordon"
+      person_id: "pbp-kathleengordon"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Mark Zimmerman"
+      person_id: "74853"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -459,10 +520,34 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Lynn Crigler"
+      person_id: "70421"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "James Lee Barrett"
       person_id: "51798"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Lee Barrett"
+      person_id: "51798"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Philip Rose"
+      person_id: "89832"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Tucker"
@@ -511,6 +596,26 @@ people:
       role: "Hair Design"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "C Murawski"
+      person_id: "13804"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "producer"
       name: "Gloria Sher"
@@ -524,6 +629,9 @@ people:
     - role: "Producer"
       name: "Louis K Sher"
       person_id: "69145"
+    - role: "Producer"
+      name: "Gloria Sher"
+      person_id: "41134"
   crew:
     - role: "stage manager"
       name: "Arturo E Porazzi"
@@ -579,6 +687,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Assistant to General Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "Production Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -973,10 +1090,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1052,6 +1169,7 @@ No pre-Broadway engagement recorded.
 | Robert | Jeffrey Rea |
 | Robert | Joseph Shapiro |
 | Sam | Gordan Halliday |
+| Sam | Gordon Halliday |
 | Sergeant Johnson | Edward Penn |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -1061,18 +1179,27 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anne | Kay Coleman | Understudy/Swing |
+| Anne | Kathleen Gordon | Understudy/Swing |
 | Carol | J Kevin Scannell | Understudy/Swing |
 | Charlie Anderson | Edward Penn | Understudy/Swing |
 | Corporal; Henry; John | Robert Johanson | Understudy/Swing |
+| Engineer | James Bryan | Understudy/Swing |
 | Engineer; Marauder | E Allen Stevens | Understudy/Swing |
+| Gabriel | Brent Carter | Understudy/Swing |
+| Gabriel | Christopher Blount | Understudy/Swing |
 | Henry; Nathan | Craig Lucas | Understudy/Swing |
 | Jacob | Gene Masoner | Understudy/Swing |
+| James | Mark Zimmerman | Understudy/Swing |
 | James | Marshall Thomas | Understudy/Swing |
+| James | Paul Myrvold | Understudy/Swing |
 | Jenny | Betsy Beard | Understudy/Swing |
+| Jenny | Suzy Brabeau | Understudy/Swing |
 | Lieutenant | Tedd Carrere | Understudy/Swing |
 | Reverend Byrd; Tinkham | Ed Preble | Understudy/Swing |
+| Robert | Gibby Gibson | Understudy/Swing |
 | Robert | Jeffrey Rea | Understudy/Swing |
 | Sam | Robert Rosen | Understudy/Swing |
+| Sam | Richard Flanders | Understudy/Swing |
 | Sergeant Johnson | Casper Roos | Understudy/Swing |
 | Swing; John; Nathan | Matt Gavin | Understudy/Swing |
 
@@ -1123,7 +1250,10 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Richard Hayman |
 | Composer | Gary Geld |
+| Conductor | Lynn Crigler |
+| Lyricist | Peter Udell |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Lynn Crigler |
 | associate conductor | Richard Hayman |
 | composer | Gary Geld |
@@ -1145,9 +1275,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner, Winn Morton |
+| Costume Designer | Pearl Somner, Winn Morton |
 | Hair Design | Werner Sherer |
+| Hair Designer | Werner Sherer |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | C Murawski |
+| Scenic Designer | C Murawski |
 | costume designer | Pearl Somner |
 | hair designer | Werner Sherer |
 | lighting designer | Thomas Skelton |
@@ -1157,20 +1291,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Gloria Hope Sher, Louis K Sher, Philip Rose |
+| Producer | Gloria Hope Sher, Gloria Sher, Louis K Sher, Philip Rose |
 | producer | Gloria Sher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Sherry Lambert |
+| Assistant to General Manager | Steven Suskin |
 | Casting | Lynda Watson |
 | General Manager | Helen Richards |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
-| Production Stage Manager | Steven Zweigbaum |
+| Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 | advertising | Matthew Serino |
 | assistant stage manager | Sherry Lambert |
@@ -1246,5 +1381,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shenandoah (musical)](https://en.wikipedia.org/wiki/Shenandoah_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shenandoah-3718): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

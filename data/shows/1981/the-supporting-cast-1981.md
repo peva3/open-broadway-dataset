@@ -143,6 +143,22 @@ people:
       role: "Hair Design"
       name: "John D Quaglia"
       person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -193,6 +209,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,9 +336,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | John D Quaglia |
+| Hair Designer | John D Quaglia |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Jane Greenwood |
 | hair designer | John D Quaglia |
 | lighting designer | Richard Nelson |
@@ -333,9 +359,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | General Manager | Max Allentuck |
-| General Press Representative | Bill Evans &amp; Associates, Howard Atlee, Sandra Manley |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Howard Atlee, Sandra Manley |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Wayne Carson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -391,3 +417,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-supporting-cast-biltmore-theatre-vault-0000001534): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-supporting-cast-4127): opening-night credits, orchestra and understudies.

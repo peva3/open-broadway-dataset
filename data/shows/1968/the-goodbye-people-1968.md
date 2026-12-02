@@ -144,6 +144,18 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Ernest H Martin"
@@ -322,8 +334,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Alvin Colt |
 | lighting designer | David Hays |
 
@@ -390,4 +405,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goodbye People](https://en.wikipedia.org/wiki/The_Goodbye_People) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-goodbye-people-3440): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

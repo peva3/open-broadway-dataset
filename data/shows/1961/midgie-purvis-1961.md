@@ -168,6 +168,10 @@ people:
       role: "Incidental Music"
       name: "Sol Kaplan"
       person_id: "100470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sol Kaplan"
+      person_id: "100470"
     - department: "writing"
       role: "playwright"
       name: "Mary Chase"
@@ -204,6 +208,18 @@ people:
       role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -386,6 +402,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sol Kaplan |
+| Incidental music by | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
@@ -400,8 +417,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Kent |
+| Costume Designer | Guy Kent |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Guy Kent |
 | lighting designer | Ben Edwards |
 
@@ -472,4 +492,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Midgie Purvis](https://en.wikipedia.org/wiki/Midgie_Purvis) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/midgie-purvis-2289): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

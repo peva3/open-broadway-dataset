@@ -140,6 +140,14 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -178,6 +186,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -304,10 +318,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -385,7 +399,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Howard Bay |
 | scenic designer | Alan Tagg |
@@ -401,9 +417,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | General Manager | Jack Schlissel |
-| Press Representative | Harvey B Sabinson, Lewis Harmon, Sol Jacobson |
+| Press Representative | Harvey B Sabinson, Harvey Sabinson, Lewis Harmon, Sol Jacobson |
 | Stage Manager | Howard Stone |
 | advertising | Fred Golden |
 | press representative | Harvey B Sabinson |
@@ -472,5 +488,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Look Back in Anger](https://en.wikipedia.org/wiki/Look_Back_in_Anger) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/look-back-in-anger-lyceum-theatre-vault-0000007174): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/look-back-in-anger-2641): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -269,6 +269,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sally Follet"
+      performer: "Bronia Stefan"
+      person_id: "13055"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -316,6 +322,18 @@ people:
       role: "Costume Design"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer (in association with)"
       name: "Arthur Cantor"
@@ -538,10 +556,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -618,6 +636,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jim-Wilson | Robert Ader | Understudy/Swing |
 | Mary Follet | Lenka Peterson | Understudy/Swing |
 | Rufus | Christopher Month | Understudy/Swing |
+| Sally Follet | Bronia Stefan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -645,8 +664,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raymond Sovey |
+| Costume Designer | Raymond Sovey |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Raymond Sovey |
 | scenic designer | David Hays |
 
@@ -739,5 +761,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All the Way Home (play)](https://en.wikipedia.org/wiki/All_the_Way_Home_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/all-the-way-home-belasco-theatre-vault-0000010812): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-the-way-home-2273): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

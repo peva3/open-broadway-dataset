@@ -143,6 +143,10 @@ people:
       role: "Playwright"
       name: "Donald Margulies"
       person_id: "24317"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -211,6 +215,10 @@ people:
       role: "MTC Director of Artistic Production"
       name: "Michael Bush"
       person_id: "78508"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "lighting designer"
       name: "Chris Parry"
@@ -261,6 +269,34 @@ people:
       person_id: "57259"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Cricket S Myers"
+      person_id: "20033"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Michael Roth"
+      person_id: "79129"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stacey Galloway"
+      person_id: "100740"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Cricket S Myers"
       person_id: "20033"
   producers:
@@ -355,6 +391,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Marketing Consultants"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,7 +636,7 @@ No music credits recorded.
 | MTC Director of Artistic Production | Michael Bush |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jennifer Zaslow |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | MTC Technical Director | William Mohney |
 | assistant director | Jeremy Lewit |
 | mtc director of artistic development | Paige Evans |
@@ -592,11 +649,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Stacey Galloway |
 | Assistant Costume Designer | Stacey Galloway |
+| Assistant Lighting Design | John Demous |
 | Assistant Lighting Designer | John Demous |
+| Assistant Sound Design | Cricket S Myers |
 | Assistant Sound Designer | Cricket S Myers |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Chris Parry |
+| Lighting Designer | Chris Parry |
+| Original Music and Sound Design | Michael Roth |
+| Scenic Designer | Ralph Funicello |
 | Sound Design | Michael Roth |
 | assistant costume designer | Stacey Galloway |
 | assistant lighting designer | John Demous |
@@ -619,16 +683,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Joanne DeNaut |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | David Caparelliotis, Joanne DeNaut, Nancy Piccione |
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Seth Shepsle |
 | MTC Associate Production Manager | Bridget Markov |
 | MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Ryan McMahon |
-| Marketing Consultants | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
+| Marketing Consultants | TMG - The Marketing Group, The Marketing Group |
+| Press Associate | Aaron Meier, Jim Byk |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | advertising | Inc. Spotco |
@@ -707,5 +772,6 @@ His father lies ill in Maimonides Hospital, Jewish Brooklyn's version of the riv
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brooklyn Boy](https://en.wikipedia.org/wiki/Brooklyn_Boy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brooklyn-boy-383006): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

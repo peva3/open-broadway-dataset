@@ -518,6 +518,38 @@ people:
       role: "Original Vocal Arrangements"
       name: "Lyn Murray"
       person_id: "70363"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Original Orchestrations by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Original Orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Larry Moore"
+      person_id: "64757"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Berman"
+      person_id: "93584"
     - department: "writing"
       role: "script adaptation"
       name: "Arthur Perlman"
@@ -536,6 +568,18 @@ people:
       person_id: "7236"
     - department: "writing"
       role: "Original Adaptation for <i>Encores!</i>"
+      name: "David Ives"
+      person_id: "21876"
+    - department: "writing"
+      role: "Book Writer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
+    - department: "writing"
+      role: "Original adaptation for New York City Center Encores! by"
       name: "David Ives"
       person_id: "21876"
     - department: "direction"
@@ -682,6 +726,66 @@ people:
       role: "Assistant Wig & Hair Designer"
       name: "Jorie Mars Malan"
       person_id: "59291"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Wendy Parson"
+      person_id: "109706"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Wendy Parson"
+      person_id: "109706"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Neno Russell"
+      person_id: "84416"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nicky Tobolski"
+      person_id: "84741"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christopher Mueller"
+      person_id: "pbp-christophermueller"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Jorie Mars Malan"
+      person_id: "59291"
   producers:
     - role: "producer (2009 production)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -737,6 +841,9 @@ people:
     - role: "Executive Producer"
       name: "Nicole Kastrinos"
       person_id: "84782"
+    - role: "Producer"
+      name: "Debbie Bisno/Myla Lerner"
+      person_id: "ibdbp-debbiebisnomylalerner"
   crew:
     - role: "general press representative"
       name: "Don Summa"
@@ -813,6 +920,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "General Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "General Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Internet Marketing & Website Design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -957,6 +1079,62 @@ people:
     - instrument: "Assistant Keyboard Programmer"
       performer: "Bryan Crook"
       person_id: "13292"
+      chair: null
+    - instrument: "Violins"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violins"
+      performer: "Kristina Musser"
+      person_id: "64176"
+      chair: null
+    - instrument: "Violins"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violas"
+      performer: "Shelley Holland Moritz"
+      person_id: "99715"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Cellos"
+      performer: "Deborah Assael"
+      person_id: "22662"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Kenneth Adams"
+      person_id: "ibdbp-kennethadams"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Dave Stahl"
+      person_id: "21450"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Ken Rampton"
+      person_id: "pbp-kenrampton"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Wayne Goodman"
+      person_id: "109599"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Robert Suttmann"
+      person_id: "94862"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Leise Anschuetz Ballou"
+      person_id: "pbp-leiseanschuetzballou"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Nancy Billmann"
+      person_id: "83428"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Randy Cohen"
+      person_id: "91355"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1327,10 +1505,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1449,14 +1627,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Larry Moore |
+| Additional Orchestrations by | Larry Moore |
 | Assistant Conductor | Joshua Clayton |
 | Associate Conductor | David Gursky |
-| Conductor | Robert Berman |
+| Composer | Burton Lane |
+| Conductor | Rob Berman, Robert Berman |
+| Lyricist | EY Harburg |
 | Music Supervisor | Robert Berman |
+| Musical Supervisor | Rob Berman |
 | Original Dance Music Arrangements | Trude Rittman |
 | Original Orchestrations | Don Walker, Robert Russell Bennett |
+| Original Orchestrations by | Don Walker, Robert Russell Bennett |
 | Original Vocal Arrangements | Lyn Murray |
 | Vocal Arrangements | Robert Berman |
+| Vocal arrangements by | Rob Berman |
 | assistant conductor | Joshua Clayton |
 | associate conductor | David Gursky |
 | dance music arranger (original) | Trude Rittman |
@@ -1483,18 +1667,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bonnie McCoy, Christopher Mueller, Nicky Tobolski |
 | Assistant Costume Designer | Bonnie McCoy, Christopher Mueller, Nicole Tobolski |
+| Assistant Hair and Wig Design | Jorie Mars Malan |
+| Assistant Lighting Design | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Scenic Design | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Design | Ashley Hanson |
 | Assistant Sound Designer | Ashley Hanson |
 | Assistant Wig & Hair Designer | Jorie Mars Malan |
+| Associate Costume Design | Neno Russell |
 | Associate Costume Designer | Neno Russell |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
+| Hair and Wig Design by | Wendy Parson |
 | Hair, Wig & Make-Up Design | Wendy Parson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
+| Make-up Designer | Wendy Parson |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant costume designer | Nicky Tobolski |
 | assistant hair and wig designer | Jorie Mars Malan |
 | assistant lighting designer | Jonathan Spencer |
@@ -1515,7 +1712,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Andrew Hartman, Gail Lawrence |
 | Executive Producer | Nicole Kastrinos |
-| Producer | Alan D. Marks, Bernard Abrams, David M. Milch, David Richenthal, Debbie Bisno, Jack Viertel, Jujamcyn Theaters, Michael Speyer, Myla Lerner, Stephen Moore |
+| Producer | Alan D. Marks, Bernard Abrams, David M. Milch, David Richenthal, Debbie Bisno, Debbie Bisno/Myla Lerner, Jack Viertel, Jujamcyn Theaters, Michael Speyer, Myla Lerner, Stephen Moore |
 | associate producer | Gail Lawrence |
 | executive producer | Nicole Kastrinos |
 | producer | Jack Viertel |
@@ -1526,13 +1723,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Thomas J Gates |
 | Associate Company Manager | Maia Sutton |
 | Casting | Jay Binder, Nikole Vallins |
 | Company Manager | Kathy Lowe |
-| General Press Representative | Richard Kornberg &amp; Associates |
+| General Manager | Frankel Green Theatrical Management |
+| General Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
 | Internet Marketing & Web Design | Art Meets Commerce |
+| Internet Marketing & Website Design | Art Meets Commerce |
 | Marketing | Type A Marketing |
 | Press Representative | Billy Zavelson, Don Summa, Richard Kornberg, Tommy Wesely |
 | Production Stage Manager | Tripp Phillips |
@@ -1555,16 +1754,23 @@ No guest appearances recorded.
 | Assistant Keyboard Programmer | Bryan Crook |
 | Bass | John Beal |
 | Cello | Deborah Assael Migliore, Roger Shell |
+| Cellos | Deborah Assael, Roger Shell |
 | Drums and Percussion | Billy Miller |
 | French Horn | Leise Anschuetz Ballou, Nancy Billmann |
+| French Horns | Leise Anschuetz Ballou, Nancy Billmann |
 | Harp | Anna Reinersman |
 | Keyboard Programmer | Randy Cohen |
+| Keyboard Programming | Randy Cohen |
 | Keyboards | David Gursky, Joshua Clayton |
 | Trombone | Robert Suttmann, Wayne Goodman |
+| Trombones | Robert Suttmann, Wayne Goodman |
 | Trumpet | David Stahl, Ken Rampton |
+| Trumpets | Dave Stahl, Ken Rampton |
 | Viola | Richard Brice, Shelley Holland Moritz |
+| Violas | Shelley Holland Moritz |
 | Violin | Kristina Musser Gitterman, Maura Giannini, Mineko Yajima |
-| Woodwinds | Dennis Anderson, James Ercole, John Winder, Ken Adams, Steven Kenyon |
+| Violins | Kristina Musser, Maura Giannini, Mineko Yajima |
+| Woodwinds | Dennis Anderson, James Ercole, John Winder, Ken Adams, Kenneth Adams, Steven Kenyon |
 | bass | John Beal |
 | cello | Roger Shell |
 | drums and percussion | Billy Miller |
@@ -1674,6 +1880,7 @@ The sharecroppers begin unpacking extravagant gifts to themselves from their new
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/finians-rainbow-484496): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

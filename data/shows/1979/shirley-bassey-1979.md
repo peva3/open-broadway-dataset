@@ -40,9 +40,34 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Greenslade"
+      person_id: "ibdbp-arthurgreenslade"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+  producers:
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
+  crew:
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -85,7 +110,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -156,7 +180,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Arthur Greenslade |
+| Musical Supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
@@ -164,15 +191,23 @@ No direction and choreography credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Richard Winkler |
+| Sound Designer | Abe Jacob |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ron Delsener |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Concerts on the Green Advertising |
+| General Manager | Marvin A. Krauss Associates, Inc. |
 
 ## Orchestra
 
@@ -203,7 +238,6 @@ No plot summary recorded.
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -216,3 +250,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shirley Bassey](https://en.wikipedia.org/wiki/Shirley_Bassey) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shirley-bassey-13104): opening-night credits, orchestra and understudies.

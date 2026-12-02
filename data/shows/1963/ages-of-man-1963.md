@@ -57,6 +57,10 @@ people:
       role: "Lighting Design"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -80,6 +84,9 @@ people:
     - role: "Press Representative"
       name: "Robin Rudd"
       person_id: "95174"
+    - role: "General Press Representative"
+      name: "David P Rothenberg"
+      person_id: "22119"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -205,6 +212,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | lighting designer | Ben Edwards |
 
 ## Producing and Management
@@ -219,6 +227,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Roy A Somlyo |
+| General Press Representative | David P Rothenberg |
 | Press Representative | David P Rothenberg, Michael Alpert, Robin Rudd |
 | general manager | Roy A Somlyo |
 
@@ -266,3 +275,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ages of Man (play)](https://en.wikipedia.org/wiki/The_Ages_of_Man_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ages-of-man-3003): opening-night credits, orchestra and understudies.

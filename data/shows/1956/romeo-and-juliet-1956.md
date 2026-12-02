@@ -327,12 +327,20 @@ people:
       role: "Incidental Music"
       name: "Brian Easdale"
       person_id: "12847"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Brian Easdale"
+      person_id: "12847"
     - department: "writing"
       role: "adaptation"
       name: "Rob Barron"
       person_id: "93580"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -369,6 +377,14 @@ people:
       person_id: "68960"
     - department: "design"
       role: "Costume Design"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Costume Designer"
       name: "Loudon Sainthill"
       person_id: "68960"
   producers:
@@ -589,6 +605,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Arthur Lief |
 | Incidental Music | Brian Easdale |
+| Incidental music by | Brian Easdale |
 | composer | Michael Friedman |
 | composer (incidental music) | Brian Easdale |
 | conductor | Arthur Lief |
@@ -608,7 +625,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Loudon Sainthill |
+| Costume Designer | Loudon Sainthill |
 | Scenic Design | Loudon Sainthill |
+| Scenic Designer | Loudon Sainthill |
 | costume designer | Loudon Sainthill |
 
 ## Producing and Management
@@ -695,3 +714,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-winter-garden-theatre-vault-0000011582): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/romeo-and-juliet-2572): opening-night credits, orchestra and understudies.

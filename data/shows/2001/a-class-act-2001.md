@@ -146,6 +146,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ed"
+      performer: "Adam Heller"
+      person_id: "786"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -185,8 +191,32 @@ people:
       role: "Incidental Music"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Composer"
+      name: "Edward Kleban"
+      person_id: "28043"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Kleban"
+      person_id: "28043"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Todd Ellison"
+      person_id: "105223"
     - department: "writing"
       role: "bookwriter"
+      name: "Lonny Price"
+      person_id: "68495"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Linda Kline"
+      person_id: "pbp-lindakline"
+    - department: "writing"
+      role: "Book Writer"
       name: "Lonny Price"
       person_id: "68495"
     - department: "direction"
@@ -229,6 +259,10 @@ people:
       role: "Technical Director"
       name: "David Benken"
       person_id: "21536"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ben Rimalower"
+      person_id: "9277"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -297,6 +331,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ben Stanton"
       person_id: "9304"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jane Epperson"
+      person_id: "52558"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gary May"
+      person_id: "pbp-garymay"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Charlene Alexis Gross"
+      person_id: "pbp-charlenealexisgross"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Harry Nadal"
+      person_id: "44265"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Geoff Zink"
+      person_id: "38177"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -329,6 +411,9 @@ people:
       name: "East Egg Entertainment"
       person_id: "pbp-easteggentertainment"
     - role: "Original Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
   crew:
@@ -395,6 +480,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Donald Frantz"
+      person_id: "24244"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
   orchestra:
     - instrument: "keyboards"
       performer: "Dan Riddle"
@@ -451,6 +548,18 @@ people:
     - instrument: "Woodwind"
       performer: "William Sneddon"
       person_id: "111515"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Eddie Salkin"
+      person_id: "26813"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hollis Burridge"
+      person_id: "47132"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -745,10 +854,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -806,6 +915,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bobby; Charley; Lehman | Jonathan Hadley | Understudy/Swing |
+| Ed | Adam Heller | Understudy/Swing |
 | Ed; Lehman | Danny Burstein | Understudy/Swing |
 | Felicia; Lucy; Sophie | Ann Van Cleave | Understudy/Swing |
 | Mona | Jamie Chandler Torns | Understudy/Swing |
@@ -825,9 +935,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Dan Riddle |
+| Composer | Edward Kleban |
 | Conductor | David Loud |
 | Incidental Music | Todd Ellison |
+| Incidental music by | Todd Ellison |
+| Lyricist | Edward Kleban |
 | Music Orchestrations | Larry Hochman |
+| Music orchestrated by | Larry Hochman |
 | Musical Director | David Loud |
 | composer (incidental music) | Todd Ellison |
 | conductor | David Loud |
@@ -839,6 +953,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Jennifer Hamilton |
+| Assistant to the Director | Ben Rimalower |
 | Associate Director | Stafford Arima |
 | Choreographer | Marguerite Derricks |
 | Director | Lonny Price |
@@ -853,13 +968,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Stanton |
 | Assistant Lighting Designer | Ben Stanton |
+| Assistant Scenic Design | Gary May, Jane Epperson, William Moser |
 | Assistant Set Designer | Gary May, Jane Epperson, William Moser |
+| Assistant to the Costume Designer | Charlene Alexis Gross, Harry Nadal |
+| Associate Sound Design | Geoff Zink |
 | Associate Sound Designer | Geoff Zink |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant lighting designer | Ben Stanton |
 | assistant scenic designer | William Moser |
 | assistant to the costume designer | Harry Nadal |
@@ -876,7 +999,7 @@ No guest appearances recorded.
 | Associate Producer | Kumiko Yoshii, Robyn Goodman, Tokyo Broadcasting System Intl., Inc. |
 | Executive Producer | East Egg Entertainment |
 | Original Producer | Manhattan+Theatre+Club |
-| Producer | Arielle Tepper, Chase Mishkin, Marty Bell |
+| Producer | Arielle Tepper, Chase Mishkin, Manhattan+Theatre+Club, Marty Bell |
 | associate producer | Kumiko Yoshii |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Chase Mishkin |
@@ -885,14 +1008,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jamie Chandler Torns |
 | Casting | Jay Binder |
 | Company Manager | Richard Biederman |
-| General Manager | Donald B. Frantz |
+| General Manager | Donald B. Frantz, Donald Frantz |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Don Summa, Richard Kornberg, Tom D'Ambrosio |
+| Marketing | TMG - The Marketing Group, The Marketing Group |
+| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Stage Manager | Jeffrey M Markowitz |
 | Stage Manager | Heather Fields |
 | advertising | Inc. Spotco |
@@ -909,12 +1032,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Drums | Peter Grant |
 | Keyboards | Dan Riddle, David Loud |
 | Trombone | Patrick Hallaran |
-| Trumpet | Bud Burridge, Matthew Peterson |
-| Woodwind | Edward Salkin, William Sneddon |
+| Trumpet | Bud Burridge, Hollis Burridge, Matthew Peterson |
+| Woodwind | Eddie Salkin, Edward Salkin, William Sneddon |
 | bass | Ray Kilday |
 | drums | Peter Grant |
 | keyboards | Dan Riddle |
@@ -992,6 +1115,7 @@ In 1988, a memorial service to Ed Kleban is being held at the Shubert Theatre.  
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Class Act](https://en.wikipedia.org/wiki/A_Class_Act) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-class-act-12818): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -77,6 +77,22 @@ people:
       role: "Associate Lighting Designer"
       name: "Anthony Pearson"
       person_id: "6235"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "Larry A Thompson Organization"
@@ -99,6 +115,9 @@ people:
     - role: "Producer"
       name: "Larry A. Thompson"
       person_id: "pbp-larryathompson"
+    - role: "Producer"
+      name: "Innovation Arts & Entertainment"
+      person_id: "ibdbp-innovationartsentertainment"
   crew:
     - role: "Production Stage Manager"
       name: "Paul J Smith"
@@ -121,6 +140,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,10 +279,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Edward Pierce |
+| Scenic Designer | Edward Pierce |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | lighting designer | Ken Billington |
 | scenic designer | Edward Hibbert |
 | sound designer | Peter Fitzgerald |
@@ -263,17 +295,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Troy Epstein, Innovation Arts &amp; Entertainment, Josh Sherman, Larry A Thompson Organization, Larry A. Thompson, Seth Keyes |
+| Producer | Adam Troy Epstein, Innovation Arts & Entertainment, Innovation Arts &amp; Entertainment, Josh Sherman, Larry A Thompson Organization, Larry A. Thompson, Seth Keyes |
 | producer | Larry A Thompson Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Heidi Neven |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michael Strassheim |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michael Strassheim |
 | Production Stage Manager | Paul J Smith |
 
 ## Orchestra
@@ -332,4 +365,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/shatners-world-we-just-live-in-it-491532): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

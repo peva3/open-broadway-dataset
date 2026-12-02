@@ -462,6 +462,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Smitty, Miss Jones"
+      performer: "Carla Renata Williams"
+      person_id: "14436"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Susann Fletcher"
+      person_id: "102229"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jerold Goldstein"
+      person_id: "54777"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John MacInnis"
+      person_id: "58035"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andrew Palermo"
+      person_id: "4773"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Prescott"
+      person_id: "54585"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch, Bud Frump"
+      performer: "John Bolton"
+      person_id: "56925"
+      covers: null
+      start: null
+      end: null
+    - character: "Smitty, Miss Jones"
+      performer: "Tracy Nicole Chapman"
+      person_id: "106083"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -517,6 +565,34 @@ people:
       role: "Incidental Music Arrangements"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "David Siegel"
+      person_id: "22287"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Weinstock"
@@ -525,6 +601,18 @@ people:
       role: "source material (based on book)"
       name: "Shepherd Mead"
       person_id: "99751"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Willie Gilbert"
+      person_id: "pbp-williegilbert"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -589,6 +677,26 @@ people:
       role: "Hair Design"
       name: "David H Lawrence"
       person_id: "21808"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -626,6 +734,9 @@ people:
     - role: "Original Producer"
       name: "LaJolla Playhouse"
       person_id: "64469"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
   crew:
     - role: "casting"
       name: "Barry Moss"
@@ -690,6 +801,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Terrence J Witter"
       person_id: "103490"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing Consultant"
+      name: "Margery Singer"
+      person_id: "72795"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "West Coast casting by"
+      name: "Mary Margiotta"
+      person_id: "pbp-marymargiotta"
+    - role: "West Coast casting by"
+      name: "Karen Margiotta"
+      person_id: "pbp-karenmargiotta"
   orchestra:
     - instrument: "cello"
       performer: "Adam Grabois"
@@ -826,6 +952,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Chuck Wilson"
       person_id: "18236"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mike Migliore"
+      person_id: "79617"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1421,10 +1551,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1525,13 +1655,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bud Frump; J. Pierrepont Finch | Randl Ask | Understudy/Swing |
 | Hedy La Rue | Rebecca Holt | Understudy/Swing |
 | J. Pierrepont Finch | Martin Moran | Understudy/Swing |
+| J. Pierrepont Finch, Bud Frump | John Bolton | Understudy/Swing |
 | J.B. Biggley | William Ryall | Understudy/Swing |
 | Miss Jones; Smitty | Carla Renata | Understudy/Swing |
 | Rosemary Pilkington | Kristi Lynes | Understudy/Swing |
+| Smitty, Miss Jones | Tracy Nicole Chapman | Understudy/Swing |
+| Smitty, Miss Jones | Carla Renata Williams | Understudy/Swing |
 | Swing | Tom Flagg | Understudy/Swing |
 | Swing | Jeffry Denman | Understudy/Swing |
 | Swing; Hedy La Rue | Pamela Gold | Understudy/Swing |
 | Twimble; Wally Womper | Jay Aubrey Jones | Understudy/Swing |
+| Understudy/Swing | Susann Fletcher | Understudy/Swing |
+| Understudy/Swing | Andrew Palermo | Understudy/Swing |
+| Understudy/Swing | Jennifer Prescott | Understudy/Swing |
+| Understudy/Swing | Jerold Goldstein | Understudy/Swing |
+| Understudy/Swing | John MacInnis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1563,12 +1701,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Dave Siegel, Robert Ginzler |
+| Additional orchestrations by | David Siegel, Robert Ginzler |
 | Associate Conductor | Todd Ellison |
+| Composer | Frank Loesser |
 | Conductor | Ted Sperling |
 | Incidental Music Arrangements | Ted Sperling |
+| Incidental music arranged by | Ted Sperling |
+| Lyricist | Frank Loesser |
+| Music orchestrated by | Danny Troob |
 | Musical Director | Ted Sperling |
 | Orchestrator | Danny Troob |
 | Vocal Arrangements | Ted Sperling |
+| Vocal arrangements by | Ted Sperling |
 | composer | Frank Loesser |
 | dance music arranger | Jeanine Tesori |
 | musical director | Ted Sperling |
@@ -1591,10 +1735,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | costume designer | Susan Hilferty |
 | hair designer | David H Lawrence |
 | lighting designer | Howell Binkley |
@@ -1608,7 +1757,7 @@ No guest appearances recorded.
 | Associate Producer | Whistlin' Dixie |
 | Executive Producer | David, Strong, Warner, Inc. |
 | Original Producer | LaJolla Playhouse |
-| Producer | Kardana Productions, The John F. Kennedy Center for the Performing Arts, The Nederlander Organization, The+Dodgers |
+| Producer | Dodger Productions, Kardana Productions, The John F. Kennedy Center for the Performing Arts, The Nederlander Organization, The+Dodgers |
 | Producer, Kardana Productions | Kardana Productions |
 | associate producer | Whistlin' Dixie |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1619,15 +1768,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Terrence J Witter |
 | Casting | Barry Moss, Julie Hughes, Karen Margiotta, Mary Margiotta |
 | Company Manager | Marcia Goldberg |
 | Marketing | Margery Singer |
+| Marketing Consultant | Margery Singer |
 | Press Associate | John Barlow, Susanne Tighe |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Diane DiVita |
+| West Coast casting by | Karen Margiotta, Mary Margiotta |
 | advertising | Inc. Serino Coyne |
 | casting | Barry Moss |
 | company manager | Marcia Goldberg |
@@ -1652,7 +1803,7 @@ No guest appearances recorded.
 | Trombone | Herb Besson, Keith O'Quinn |
 | Trumpet | Byron Stripling, Glenn Drewes, Larry Lunetta |
 | Violin | Michael Roth, Nam Sook Lee, Robert Shaw |
-| Woodwinds | Chuck Wilson, Ken Hitchcock, Michael Migliore, Rick Heckman, Roger Rosenberg |
+| Woodwinds | Chuck Wilson, Ken Hitchcock, Michael Migliore, Mike Migliore, Rick Heckman, Roger Rosenberg |
 | bass | John Babich |
 | cello | Adam Grabois |
 | drums | Ray Marchica |
@@ -1750,6 +1901,7 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/how-to-succeed-in-business-without-really-trying-4288): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

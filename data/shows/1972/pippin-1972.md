@@ -358,6 +358,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Leading Player"
+      performer: "Danny Beard"
+      person_id: "21147"
+      covers: null
+      start: null
+      end: null
+    - character: "Theo"
+      performer: "David Dewlow"
+      person_id: "pbp-daviddewlow"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Joy Franz"
+      person_id: "60441"
+      covers: null
+      start: null
+      end: null
+    - character: "Pippin"
+      performer: "Dean Pitchford"
+      person_id: "22587"
+      covers: null
+      start: null
+      end: null
+    - character: "Berthe"
+      performer: "Fay Sappington"
+      person_id: "33529"
+      covers: null
+      start: null
+      end: null
+    - character: "Fastrada"
+      performer: "Mitzi Hamilton"
+      person_id: "81232"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -385,10 +421,30 @@ people:
       role: "Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "bookwriter"
       name: "Roger O Hirson"
       person_id: "95437"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Roger O Hirson"
+      person_id: "95437"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -445,6 +501,26 @@ people:
       role: "Wigs"
       name: "Bob Kelly"
       person_id: "12050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -500,7 +576,7 @@ people:
       person_id: "83590"
     - role: "General Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press Representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
@@ -522,6 +598,12 @@ people:
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "Advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "woodwinds"
       performer: "Daniel Trimboli"
@@ -581,7 +663,7 @@ people:
       chair: null
     - instrument: "Guitars"
       performer: "Charles Macey"
-      person_id: "pbp-charlesmacey"
+      person_id: "ibdbp-charlesmacey"
       chair: null
     - instrument: "Guitars"
       performer: "Don Thomas"
@@ -646,6 +728,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Seymour Red Press"
       person_id: "99389"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Seymour Press"
+      person_id: "99388"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1100,10 +1186,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1185,16 +1271,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Berthe | Fay Sappington | Understudy/Swing |
 | Berthe | Lucie Lancaster | Understudy/Swing |
 | Catherine | Ann Reinking | Understudy/Swing |
+| Catherine | Joy Franz | Understudy/Swing |
 | Charles | Roger Hamilton | Understudy/Swing |
 | Dance Alternate | Cheryl Clark | Understudy/Swing |
 | Dance Alternate | Roger Bigelow | Understudy/Swing |
 | Fastrada | Candy Brown | Understudy/Swing |
+| Fastrada | Mitzi Hamilton | Understudy/Swing |
+| Leading Player | Danny Beard | Understudy/Swing |
 | Leading Player | Gene Foote | Understudy/Swing |
 | Leading Player | Northern J Calloway | Understudy/Swing |
 | Pippin | Walter Willison | Understudy/Swing |
+| Pippin | Dean Pitchford | Understudy/Swing |
 | Theo | Will McMillan | Understudy/Swing |
+| Theo | David Dewlow | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1230,6 +1322,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Schwartz |
+| Lyricist | Stephen Schwartz |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Stanley Lebowsky |
 | Orchestrations | Ralph Burns |
 | composer | Stephen Schwartz |
@@ -1250,10 +1345,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | Wigs | Bob Kelly |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
@@ -1272,7 +1372,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Jeffrey Ash, The Blaine Thompson Agency |
+| Advertising | Ingram Ash, Jeff Ash, Jeffrey Ash, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant to the General Managers | Nancy Simmons |
 | Casting Consultant | Michael Shurtleff |
 | General Manager | Ira Bernstein, Joseph Harris |
@@ -1299,7 +1399,7 @@ No guest appearances recorded.
 | Keyboards | Edward Strauss, Michael Alterman |
 | Percussion | Bernie Karl, Maurice Mark, Stanley Koor |
 | Strings | Al Fishman, Fred Manzella, Marvin Morgenstern, Maurice Bialkin, Ronald Lipscomb |
-| Woodwinds | Daniel Trimboli, John Campo, Sampson Giat, Seymour Red Press |
+| Woodwinds | Daniel Trimboli, John Campo, Sampson Giat, Seymour Press, Seymour Red Press |
 | brass | Tony Salvatori |
 | guitars | Don Thomas |
 | harp | Nancy Brennand |
@@ -1394,5 +1494,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pippin (musical)](https://en.wikipedia.org/wiki/Pippin_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pippin-imperial-theatre-vault-0000006044): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/pippin-3096): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

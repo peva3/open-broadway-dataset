@@ -1453,6 +1453,1188 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eponine, Cosette"
+      performer: "Gretchen Kingsley Weihe"
+      person_id: "42077"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert, Thénardier"
+      performer: "Norman Large"
+      person_id: "85432"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop of Digne"
+      performer: "Steve Shocket"
+      person_id: "101592"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Anny De Gange"
+      person_id: "6104"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rich Hebert"
+      person_id: "92438"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nina Hennessey"
+      person_id: "84938"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leslie Klein"
+      person_id: "66714"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kim Lindsay"
+      person_id: "63803"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jessica Molaskey"
+      person_id: "55184"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sam Scalamoni"
+      person_id: "98191"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Stephen Bogardus"
+      person_id: "101205"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Cissy Lee Cates"
+      person_id: "ibdbp-cissyleecates"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Daisy Eagan"
+      person_id: "20457"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Willy Falk"
+      person_id: "111826"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine, Madame Thénardier"
+      performer: "Jean Fitzgibbons"
+      person_id: "pbp-jeanfitzgibbons"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Lisa Ann Grant"
+      person_id: "67950"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Adam Heller"
+      person_id: "786"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "David Jon"
+      person_id: "pbp-davidjon"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Bruce Kuhn"
+      person_id: "pbp-brucekuhn"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Janene Lovullo"
+      person_id: "pbp-janenelovullo"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Olga Merediz"
+      person_id: "85775"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Cissy Rebich"
+      person_id: "18298"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Joel Robertson"
+      person_id: "56606"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "John Ruess"
+      person_id: "58466"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Anne Marie Runolfsson"
+      person_id: "5866"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras, Marius"
+      performer: "Raymond Saar"
+      person_id: "pbp-raymondsaar"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Marcie Shaw"
+      person_id: "72200"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "J.C. Sheets"
+      person_id: "pbp-jcsheets"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "John Norman Thomas"
+      person_id: "58244"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Greggory Brandt"
+      person_id: "ibdbp-greggorybrandt"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Don Brewer"
+      person_id: "23918"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Angela DeCicco"
+      person_id: "pbp-angeladecicco"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ana Del Castillo"
+      person_id: "pbp-anadelcastillo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Diane DiCroce"
+      person_id: "pbp-dianedicroce"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Teri Furr"
+      person_id: "103469"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Randy Glass"
+      person_id: "91365"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lorraine Goodman"
+      person_id: "68729"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Haggerty"
+      person_id: "pbp-johnhaggerty"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Hardy"
+      person_id: "74652"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Julia Haubner"
+      person_id: "pbp-juliahaubner"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dave Hugo"
+      person_id: "pbp-davehugo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christa Justus"
+      person_id: "17797"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott Logsdon"
+      person_id: "pbp-scottlogsdon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Lubliner"
+      person_id: "pbp-alexlubliner"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gary Moss"
+      person_id: "37748"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cathy Nichols"
+      person_id: "pbp-cathynichols"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Aaron Paul"
+      person_id: "pbp-aaronpaul"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marla Schaffel"
+      person_id: "74869"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Wayne Scherzer"
+      person_id: "pbp-waynescherzer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "William Solo"
+      person_id: "pbp-williamsolo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kerrianne Spellman"
+      person_id: "pbp-kerriannespellman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Claude Tessier"
+      person_id: "18806"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bruce Thompson"
+      person_id: "pbp-brucethompson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Clif Thorn"
+      person_id: "pbp-clifthorn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alice Vienneau"
+      person_id: "pbp-alicevienneau"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeffrey Scott Watkins"
+      person_id: "pbp-jeffreyscottwatkins"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Betsy Werbel"
+      person_id: "pbp-betsywerbel"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sharon Wheatley"
+      person_id: "99558"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Ana Maria Andricain"
+      person_id: "4467"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Ann Arvia"
+      person_id: "5187"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop of Digne, Enjolras"
+      performer: "Paul A. Avedisian"
+      person_id: "pbp-paulaavedisian"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Kristen Behrendt"
+      person_id: "64127"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier, Javert"
+      performer: "David Benoit"
+      person_id: "21539"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Michael Berry"
+      person_id: "78467"
+      covers: null
+      start: null
+      end: null
+    - character: "Female Ensemble, Madame Thénardier"
+      performer: "Nicola Boyer"
+      person_id: "pbp-nicolaboyer"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean, Thénardier"
+      performer: "Kelly Briggs"
+      person_id: "pbp-kellybriggs"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Anne Buelteman"
+      person_id: "pbp-annebuelteman"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Diana Caperello"
+      person_id: "pbp-dianacaperello"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean, Thénardier"
+      performer: "John Capes"
+      person_id: "pbp-johncapes"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Lisa Capps"
+      person_id: "pbp-lisacapps"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Bill Carmichael"
+      person_id: "11074"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Joseph Cassidy"
+      person_id: "59480"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Lacey Chabert"
+      person_id: "pbp-laceychabert"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Sarah Dacey Charles"
+      person_id: "pbp-sarahdaceycharles"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "John-Andrew Clark"
+      person_id: "ibdbp-johnandrewclark"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Dave Clemmons"
+      person_id: "21395"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Jeffrey Clonts"
+      person_id: "pbp-jeffreyclonts"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Stephen Collela"
+      person_id: "pbp-stephencollela"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Daniel C. Cooney"
+      person_id: "ibdbp-danielccooney"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Holly Jo Crane"
+      person_id: "pbp-hollyjocrane"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "John Cudia"
+      person_id: "pbp-johncudia"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine, Cosette"
+      performer: "Melissa Anne Davis"
+      person_id: "pbp-melissaannedavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette, Eponine"
+      performer: "Danielle De Niese"
+      person_id: "pbp-danielledeniese"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Madeleine Doherty"
+      person_id: "71250"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Kevin Earley"
+      person_id: "63634"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Mike Eldred"
+      person_id: "79588"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Karen Elliott"
+      person_id: "61777"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Richard Falzone"
+      person_id: "pbp-richardfalzone"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine, Cosette"
+      performer: "Gina Feliccia"
+      person_id: "pbp-ginafeliccia"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Heather Ferguson"
+      person_id: "44854"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Rona Figueroa"
+      person_id: "95709"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Dann Fink"
+      person_id: "pbp-dannfink"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Sam Fontana"
+      person_id: "pbp-samfontana"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Sutton Foster"
+      person_id: "102288"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Alexandra Foucard"
+      person_id: "pbp-alexandrafoucard"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "David Gagnon"
+      person_id: "pbp-davidgagnon"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Robert Gallagher"
+      person_id: "94138"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Peter Gantenbein"
+      person_id: "pbp-petergantenbein"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Jessica Grové"
+      person_id: "55163"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Peter Gunther"
+      person_id: "pbp-petergunther"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Mary Gutzi"
+      person_id: "pbp-marygutzi"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Cliffton Hall"
+      person_id: "ibdbp-clifftonhall"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Kimberly Hannon"
+      person_id: "pbp-kimberlyhannon"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Marsh Hanson"
+      person_id: "pbp-marshhanson"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Robert Hunt"
+      person_id: "94273"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Scott Hunt"
+      person_id: "pbp-scotthunt"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Adam Hunter"
+      person_id: "787"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Kristin Huxhold"
+      person_id: "pbp-kristinhuxhold"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Alicia Irving"
+      person_id: "3530"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette, Eponine"
+      performer: "Tammy Jacobs"
+      person_id: "pbp-tammyjacobs"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Philip Johnson"
+      person_id: "89755"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Edward Juvier"
+      person_id: "pbp-edwardjuvier"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche, Young Eponine"
+      performer: "Alexis Kalehoff"
+      person_id: "pbp-alexiskalehoff"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Kevin Kern"
+      person_id: "63653"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Melisa Klausner"
+      person_id: "pbp-melisaklausner"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Audrey Klinger"
+      person_id: "7625"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Russell Arden Koplin"
+      person_id: "pbp-russellardenkoplin"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Kurt Kovalenko"
+      person_id: "pbp-kurtkovalenko"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Ken Krugman"
+      person_id: "63179"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Connie Kunkle"
+      person_id: "pbp-conniekunkle"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette, Eponine"
+      performer: "Gina Lamparella"
+      person_id: "40590"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Bryan Landrine"
+      person_id: "13303"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Jodie Langel"
+      person_id: "56197"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette, Eponine"
+      performer: "Megan Lawrence"
+      person_id: "77963"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Tony Lawson"
+      person_id: "pbp-tonylawson"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "James Chip Leonard"
+      person_id: "51329"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "John Leone"
+      person_id: "57975"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette, Eponine"
+      performer: "Stephanie Likes"
+      person_id: "pbp-stephanielikes"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine, Cosette"
+      performer: "Sarah Litzsinger"
+      person_id: "98759"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Angela Lockett"
+      person_id: "4965"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Gary Lynch"
+      person_id: "pbp-garylynch"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Nora Mae Lyng"
+      person_id: "85203"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Crysta Macalush"
+      person_id: "20068"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Erika MacLeod"
+      person_id: "pbp-erikamacleod"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Kimberly Mahon"
+      person_id: "63857"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Robert D. Mammana"
+      person_id: "pbp-robertdmammana"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine, Cosette"
+      performer: "Candese Marchese"
+      person_id: "pbp-candesemarchese"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Kipp Marcus"
+      person_id: "ibdbp-kippmarcus"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Michael L. Marra"
+      person_id: "pbp-michaellmarra"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Frank Mastrone"
+      person_id: "35737"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Neal Mayer"
+      person_id: "pbp-nealmayer"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Matt McClanahan"
+      person_id: "pbp-mattmcclanahan"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert, Thénardier"
+      performer: "David McDonald"
+      person_id: "22051"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean, Thénardier"
+      performer: "Kevin McGuire"
+      person_id: "pbp-kevinmcguire"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette, Eponine"
+      performer: "Dana Meller"
+      person_id: "pbp-danameller"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Lea Michele"
+      person_id: "65474"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Gina Milo"
+      person_id: "pbp-ginamilo"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Melissa Minyard"
+      person_id: "pbp-melissaminyard"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Kenny Morris"
+      person_id: "63504"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Alicia Morton"
+      person_id: "pbp-aliciamorton"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Cyndi Neal"
+      person_id: "pbp-cyndineal"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Marnie Nicolella"
+      person_id: "pbp-marnienicolella"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Liam O'Brien"
+      person_id: "67112"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Kevin Odekirk"
+      person_id: "pbp-kevinodekirk"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Lydia Ooghe"
+      person_id: "pbp-lydiaooghe"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Alan Osburn"
+      person_id: "pbp-alanosburn"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Joe Paparella"
+      person_id: "56455"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette, Eponine"
+      performer: "Jennifer Paz"
+      person_id: "pbp-jenniferpaz"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Mary Jayne Raleigh"
+      person_id: "pbp-maryjayneraleigh"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Jessie Janet Richards"
+      person_id: "pbp-jessiejanetrichards"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Darren Ritchie"
+      person_id: "21333"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Ivan Rutherford"
+      person_id: "pbp-ivanrutherford"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Kathy Santen"
+      person_id: "pbp-kathysanten"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Nicolas F. Saverine"
+      person_id: "pbp-nicolasfsaverine"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Roger Seyer"
+      person_id: "pbp-rogerseyer"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Rohn Seykell"
+      person_id: "95477"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Elena L Shaddow"
+      person_id: "29247"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Ron Sharpe"
+      person_id: "95688"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Bart Shatto"
+      person_id: "8622"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Jessica Sheridan"
+      person_id: "55204"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Allan Snyder"
+      person_id: "pbp-allansnyder"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Susan Spencer"
+      person_id: "pbp-susanspencer"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Gregory Calvin Stone"
+      person_id: "pbp-gregorycalvinstone"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Doug Storm"
+      person_id: "25613"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Douglas Storm"
+      person_id: "25753"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosette"
+      performer: "Rena Strober"
+      person_id: "pbp-renastrober"
+      covers: null
+      start: null
+      end: null
+    - character: "Gavroche"
+      performer: "Christen Tassin"
+      person_id: "17802"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Anne Tolpegin"
+      person_id: "5930"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Paul Truckey"
+      person_id: "pbp-paultruckey"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine, Cosette"
+      performer: "Betsy True"
+      person_id: "pbp-betsytrue"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine, Cosette"
+      performer: "Lucy Vance"
+      person_id: "pbp-lucyvance"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Andrew Varela"
+      person_id: "4814"
+      covers: null
+      start: null
+      end: null
+    - character: "Enjolras"
+      performer: "Robert Vernon"
+      person_id: "94930"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Richard Vida"
+      person_id: "93221"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Max von Essen"
+      person_id: "77447"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Douglas Webster"
+      person_id: "pbp-douglaswebster"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier"
+      performer: "Craig Wells"
+      person_id: "20007"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Wade Williams"
+      person_id: "pbp-wadewilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Kevin R. Wright"
+      person_id: "pbp-kevinrwright"
+      covers: null
+      start: null
+      end: null
+    - character: "Javert"
+      performer: "Tom Zemon"
+      person_id: "105686"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Jennifer Zimmerman"
+      person_id: "pbp-jenniferzimmerman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1540,6 +2722,14 @@ people:
       role: "Musical Supervisor"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herbert Kretzmer"
+      person_id: "46650"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John Cameron"
+      person_id: "57064"
     - department: "writing"
       role: "bookwriter (original french text)"
       name: "Jean Marc Natel"
@@ -1664,6 +2854,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sarah Lambert"
+      person_id: "pbp-sarahlambert"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Keith Gonzales"
+      person_id: "62978"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1813,6 +3039,18 @@ people:
     - role: "Press Representative"
       name: "Michael S Borowski"
       person_id: "79137"
+    - role: "Stage Manager"
+      name: "Fredric Hanson"
+      person_id: "37121"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising and Logo Design by"
+      name: "Dewynters, Limited"
+      person_id: "pbp-dewynterslimited"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -2044,7 +3282,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Richard Henrickson"
-      person_id: "pbp-richardhenrickson"
+      person_id: "ibdbp-richardhenrickson"
       chair: null
     - instrument: "Violin"
       performer: "Lori Miller"
@@ -7992,10 +9230,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -8223,25 +9461,222 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bishop of Digne | Steve Shocket | Understudy/Swing |
 | Bishop of Digne | John Dewar | Understudy/Swing |
+| Bishop of Digne, Enjolras | Paul A. Avedisian | Understudy/Swing |
+| Cosette | Cissy Rebich | Understudy/Swing |
+| Cosette | Elena L Shaddow | Understudy/Swing |
+| Cosette | Heather Ferguson | Understudy/Swing |
 | Cosette | Jane Bodle | Understudy/Swing |
+| Cosette | Cissy Lee Cates | Understudy/Swing |
+| Cosette | Kristin Huxhold | Understudy/Swing |
+| Cosette | Melissa Minyard | Understudy/Swing |
+| Cosette | Rena Strober | Understudy/Swing |
+| Cosette, Eponine | Gina Lamparella | Understudy/Swing |
+| Cosette, Eponine | Megan Lawrence | Understudy/Swing |
+| Cosette, Eponine | Dana Meller | Understudy/Swing |
+| Cosette, Eponine | Danielle De Niese | Understudy/Swing |
+| Cosette, Eponine | Jennifer Paz | Understudy/Swing |
+| Cosette, Eponine | Stephanie Likes | Understudy/Swing |
+| Cosette, Eponine | Tammy Jacobs | Understudy/Swing |
 | Cosette; Eponine | Gretchen Kingsley | Understudy/Swing |
+| Enjolras | Darren Ritchie | Understudy/Swing |
+| Enjolras | Doug Storm | Understudy/Swing |
+| Enjolras | Douglas Storm | Understudy/Swing |
+| Enjolras | Kevin Earley | Understudy/Swing |
+| Enjolras | Michael Berry | Understudy/Swing |
+| Enjolras | Robert Vernon | Understudy/Swing |
+| Enjolras | John-Andrew Clark | Understudy/Swing |
+| Enjolras | Allan Snyder | Understudy/Swing |
+| Enjolras | Dann Fink | Understudy/Swing |
+| Enjolras | David Gagnon | Understudy/Swing |
+| Enjolras | Kurt Kovalenko | Understudy/Swing |
+| Enjolras | Peter Gunther | Understudy/Swing |
+| Enjolras, Marius | Raymond Saar | Understudy/Swing |
 | Enjolras; Jean Valjean | Paul Harman | Understudy/Swing |
 | Enjolras; Marius | Joseph Kolinski | Understudy/Swing |
+| Eponine | Sutton Foster | Understudy/Swing |
+| Eponine | Jessica Grové | Understudy/Swing |
+| Eponine | Jodie Langel | Understudy/Swing |
+| Eponine | Lisa Ann Grant | Understudy/Swing |
+| Eponine | Rona Figueroa | Understudy/Swing |
+| Eponine | Gina Milo | Understudy/Swing |
+| Eponine | Marnie Nicolella | Understudy/Swing |
+| Eponine | Russell Arden Koplin | Understudy/Swing |
+| Eponine, Cosette | Gretchen Kingsley Weihe | Understudy/Swing |
+| Eponine, Cosette | Sarah Litzsinger | Understudy/Swing |
+| Eponine, Cosette | Betsy True | Understudy/Swing |
+| Eponine, Cosette | Candese Marchese | Understudy/Swing |
+| Eponine, Cosette | Gina Feliccia | Understudy/Swing |
+| Eponine, Cosette | Lucy Vance | Understudy/Swing |
+| Eponine, Cosette | Melissa Anne Davis | Understudy/Swing |
 | Eponine; Gavroche | Kelli James | Understudy/Swing |
+| Fantine | Alicia Irving | Understudy/Swing |
+| Fantine | Ana Maria Andricain | Understudy/Swing |
+| Fantine | Angela Lockett | Understudy/Swing |
 | Fantine | Ann Crumb | Understudy/Swing |
 | Fantine | Joanna Glushak | Understudy/Swing |
+| Fantine | Anne Marie Runolfsson | Understudy/Swing |
+| Fantine | Kristen Behrendt | Understudy/Swing |
+| Fantine | Audrey Klinger | Understudy/Swing |
+| Fantine | Alexandra Foucard | Understudy/Swing |
+| Fantine | Connie Kunkle | Understudy/Swing |
+| Fantine | Cyndi Neal | Understudy/Swing |
+| Fantine | Diana Caperello | Understudy/Swing |
+| Fantine | Erika MacLeod | Understudy/Swing |
+| Fantine | Holly Jo Crane | Understudy/Swing |
+| Fantine | Janene Lovullo | Understudy/Swing |
+| Fantine | Jennifer Zimmerman | Understudy/Swing |
+| Fantine | Jessie Janet Richards | Understudy/Swing |
+| Fantine | Lisa Capps | Understudy/Swing |
+| Fantine | Mary Gutzi | Understudy/Swing |
+| Fantine | Mary Jayne Raleigh | Understudy/Swing |
+| Fantine | Susan Spencer | Understudy/Swing |
+| Fantine, Madame Thénardier | Jean Fitzgibbons | Understudy/Swing |
+| Female Ensemble, Madame Thénardier | Nicola Boyer | Understudy/Swing |
+| Gavroche | Christen Tassin | Understudy/Swing |
+| Gavroche | Crysta Macalush | Understudy/Swing |
+| Gavroche | Daisy Eagan | Understudy/Swing |
+| Gavroche | Kimberly Mahon | Understudy/Swing |
+| Gavroche | Lea Michele | Understudy/Swing |
 | Gavroche | R D Robb | Understudy/Swing |
+| Gavroche | Alicia Morton | Understudy/Swing |
+| Gavroche | David Jon | Understudy/Swing |
+| Gavroche | Kimberly Hannon | Understudy/Swing |
+| Gavroche | Lacey Chabert | Understudy/Swing |
+| Gavroche | Lydia Ooghe | Understudy/Swing |
+| Gavroche, Young Eponine | Alexis Kalehoff | Understudy/Swing |
+| Javert | Stephen Bogardus | Understudy/Swing |
+| Javert | Tom Zemon | Understudy/Swing |
 | Javert | Anthony Crivello | Understudy/Swing |
+| Javert | Merwin Foard | Understudy/Swing |
+| Javert | Michael X Martin | Understudy/Swing |
+| Javert | Robert Gallagher | Understudy/Swing |
+| Javert | Robert Hunt | Understudy/Swing |
+| Javert | Alan Osburn | Understudy/Swing |
+| Javert | Gary Lynch | Understudy/Swing |
+| Javert | Paul Truckey | Understudy/Swing |
+| Javert | Robert D. Mammana | Understudy/Swing |
+| Javert | Wade Williams | Understudy/Swing |
+| Javert, Thénardier | David McDonald | Understudy/Swing |
+| Javert, Thénardier | Norman Large | Understudy/Swing |
 | Javert; Thénardier | Norman A Large | Understudy/Swing |
+| Jean Valjean | Bryan Landrine | Understudy/Swing |
+| Jean Valjean | Dave Clemmons | Understudy/Swing |
+| Jean Valjean | Frank Mastrone | Understudy/Swing |
+| Jean Valjean | Andrew Varela | Understudy/Swing |
+| Jean Valjean | Joel Robertson | Understudy/Swing |
+| Jean Valjean | Joseph Cassidy | Understudy/Swing |
 | Jean Valjean | Kevin Marcum | Understudy/Swing |
+| Jean Valjean | Mike Eldred | Understudy/Swing |
+| Jean Valjean | Bart Shatto | Understudy/Swing |
+| Jean Valjean | Ron Sharpe | Understudy/Swing |
+| Jean Valjean | Douglas Webster | Understudy/Swing |
+| Jean Valjean | Gregory Calvin Stone | Understudy/Swing |
+| Jean Valjean | Ivan Rutherford | Understudy/Swing |
+| Jean Valjean | J.C. Sheets | Understudy/Swing |
+| Jean Valjean | Jeffrey Clonts | Understudy/Swing |
+| Jean Valjean | John Cudia | Understudy/Swing |
+| Jean Valjean | Roger Seyer | Understudy/Swing |
+| Jean Valjean, Thénardier | John Capes | Understudy/Swing |
+| Jean Valjean, Thénardier | Kelly Briggs | Understudy/Swing |
+| Jean Valjean, Thénardier | Kevin McGuire | Understudy/Swing |
 | Madame Thénardier | Susan Goodman | Understudy/Swing |
 | Madame Thénardier | Cindy Benson | Understudy/Swing |
+| Madame Thénardier | Ann Arvia | Understudy/Swing |
+| Madame Thénardier | Jessica Sheridan | Understudy/Swing |
+| Madame Thénardier | Anne Tolpegin | Understudy/Swing |
+| Madame Thénardier | Karen Elliott | Understudy/Swing |
+| Madame Thénardier | Liz McCartney | Understudy/Swing |
+| Madame Thénardier | Madeleine Doherty | Understudy/Swing |
+| Madame Thénardier | Marcie Shaw | Understudy/Swing |
+| Madame Thénardier | Nora Mae Lyng | Understudy/Swing |
+| Madame Thénardier | Olga Merediz | Understudy/Swing |
+| Madame Thénardier | Anne Buelteman | Understudy/Swing |
+| Madame Thénardier | Kathy Santen | Understudy/Swing |
+| Madame Thénardier | Melisa Klausner | Understudy/Swing |
+| Madame Thénardier | Sarah Dacey Charles | Understudy/Swing |
+| Marius | Willy Falk | Understudy/Swing |
+| Marius | David Josefsberg | Understudy/Swing |
+| Marius | Hunter Foster | Understudy/Swing |
+| Marius | John Leone | Understudy/Swing |
+| Marius | John Ruess | Understudy/Swing |
+| Marius | Kevin Kern | Understudy/Swing |
 | Marius | Marcus Lovett | Understudy/Swing |
+| Marius | Max von Essen | Understudy/Swing |
+| Marius | Adam Hunter | Understudy/Swing |
+| Marius | Rohn Seykell | Understudy/Swing |
+| Marius | Cliffton Hall | Understudy/Swing |
+| Marius | Daniel C. Cooney | Understudy/Swing |
+| Marius | Kipp Marcus | Understudy/Swing |
+| Marius | Edward Juvier | Understudy/Swing |
+| Marius | Kevin Odekirk | Understudy/Swing |
+| Marius | Kevin R. Wright | Understudy/Swing |
+| Marius | Marsh Hanson | Understudy/Swing |
+| Marius | Matt McClanahan | Understudy/Swing |
+| Marius | Peter Gantenbein | Understudy/Swing |
+| Marius | Scott Hunt | Understudy/Swing |
 | Swing | Diane Della Piazza | Understudy/Swing |
 | Swing | Jordan Leeds | Understudy/Swing |
 | Swing | Patrick A'Hearn | Understudy/Swing |
+| Thénardier | Bill Carmichael | Understudy/Swing |
+| Thénardier | Craig Wells | Understudy/Swing |
+| Thénardier | James Chip Leonard | Understudy/Swing |
+| Thénardier | Joe Paparella | Understudy/Swing |
 | Thénardier | John Norman | Understudy/Swing |
+| Thénardier | John Norman Thomas | Understudy/Swing |
+| Thénardier | Ken Krugman | Understudy/Swing |
+| Thénardier | Kenny Morris | Understudy/Swing |
+| Thénardier | Liam O'Brien | Understudy/Swing |
+| Thénardier | Adam Heller | Understudy/Swing |
+| Thénardier | Philip Johnson | Understudy/Swing |
+| Thénardier | Richard Vida | Understudy/Swing |
+| Thénardier | Bruce Kuhn | Understudy/Swing |
+| Thénardier | Michael L. Marra | Understudy/Swing |
+| Thénardier | Neal Mayer | Understudy/Swing |
+| Thénardier | Nicolas F. Saverine | Understudy/Swing |
+| Thénardier | Richard Falzone | Understudy/Swing |
+| Thénardier | Sam Fontana | Understudy/Swing |
+| Thénardier | Stephen Collela | Understudy/Swing |
+| Thénardier | Tony Lawson | Understudy/Swing |
+| Thénardier, Javert | David Benoit | Understudy/Swing |
+| Understudy/Swing | Teri Furr | Understudy/Swing |
+| Understudy/Swing | Catherine Brunell | Understudy/Swing |
+| Understudy/Swing | Christa Justus | Understudy/Swing |
+| Understudy/Swing | Claude Tessier | Understudy/Swing |
+| Understudy/Swing | Don Brewer | Understudy/Swing |
+| Understudy/Swing | Gary Moss | Understudy/Swing |
+| Understudy/Swing | Jessica Molaskey | Understudy/Swing |
+| Understudy/Swing | Anny De Gange | Understudy/Swing |
+| Understudy/Swing | Kim Lindsay | Understudy/Swing |
+| Understudy/Swing | Leslie Klein | Understudy/Swing |
+| Understudy/Swing | Lorraine Goodman | Understudy/Swing |
+| Understudy/Swing | Mark Hardy | Understudy/Swing |
+| Understudy/Swing | Marla Schaffel | Understudy/Swing |
+| Understudy/Swing | Nina Hennessey | Understudy/Swing |
+| Understudy/Swing | Randy Glass | Understudy/Swing |
+| Understudy/Swing | Rich Hebert | Understudy/Swing |
+| Understudy/Swing | Sam Scalamoni | Understudy/Swing |
+| Understudy/Swing | Sharon Wheatley | Understudy/Swing |
+| Understudy/Swing | Greggory Brandt | Understudy/Swing |
+| Understudy/Swing | Aaron Paul | Understudy/Swing |
+| Understudy/Swing | Alex Lubliner | Understudy/Swing |
+| Understudy/Swing | Alice Vienneau | Understudy/Swing |
+| Understudy/Swing | Ana Del Castillo | Understudy/Swing |
+| Understudy/Swing | Angela DeCicco | Understudy/Swing |
+| Understudy/Swing | Betsy Werbel | Understudy/Swing |
+| Understudy/Swing | Bruce Thompson | Understudy/Swing |
+| Understudy/Swing | Cathy Nichols | Understudy/Swing |
+| Understudy/Swing | Clif Thorn | Understudy/Swing |
+| Understudy/Swing | Dave Hugo | Understudy/Swing |
+| Understudy/Swing | Diane DiCroce | Understudy/Swing |
+| Understudy/Swing | Jeffrey Scott Watkins | Understudy/Swing |
+| Understudy/Swing | John Haggerty | Understudy/Swing |
+| Understudy/Swing | Julia Haubner | Understudy/Swing |
+| Understudy/Swing | Kerrianne Spellman | Understudy/Swing |
+| Understudy/Swing | Scott Logsdon | Understudy/Swing |
+| Understudy/Swing | Wayne Scherzer | Understudy/Swing |
+| Understudy/Swing | William Solo | Understudy/Swing |
 | Young Cosette | Chrissie McDonald | Understudy/Swing |
 | Young Cosette; Young Eponine | Brandy Brown | Understudy/Swing |
 
@@ -8549,8 +9984,10 @@ No guest appearances recorded.
 | Associate Conductor | Dan Riddle, Jim Laev, Matthew Sklar, Rob Meffe |
 | Associate Musical Director | Jeffrey Silverman |
 | Conductor | Constantine Kitsopoulos, Dale Rieling, Jason Howland, Robert Billig |
+| Lyricist | Herbert Kretzmer |
 | Musical Director | Robert Billig |
 | Musical Supervisor | Robert Billig |
+| Orchestrator | John Cameron |
 | assistant conductor | Sariva Goetz |
 | associate conductor | Matthew Sklar |
 | composer | Claude Michel Schönberg |
@@ -8574,14 +10011,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Richard Schurkamp |
 | Assistant Costume Designer | Noel Howard, Richard Schurkamp |
+| Assistant Lighting Design | Sarah Lambert |
 | Assistant Lighting Designer | Ted Mather |
+| Associate Scenic Design | Keith Gonzales |
 | Associate Scenic Designer | Keith Gonzales |
+| Associate Sound Design | Abe Jacob |
 | Associate Sound Designer | Abe Jacob, Mark Menard |
 | Costume Design | Andreane Neofitou |
+| Costume Designer | Andreane Neofitou |
 | Hair and Wig Coordinator | Helen Gregor |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
+| Scenic Designer | John Napier |
 | Sound Design | Andrew Bruce, Autograph |
+| Sound Designer | Andrew Bruce, Autograph |
 | assistant costume designer | Richard Schurkamp |
 | assistant lighting designer | Ted Mather |
 | associate scenic designer | Keith Gonzales |
@@ -8609,8 +10054,9 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Bryan Landrine |
 | 1st assistant stage manager | Bryan Landrine |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Advertising and Logo Design | Dewynters, Limited |
+| Advertising and Logo Design by | Dewynters, Limited |
 | Assistant Company Manager | Beth Riedmann |
 | Assistant to the General Manager | Thom Mitchell |
 | Associate General Manager | Allan Williams, Barbara Seinfeld |
@@ -8619,12 +10065,12 @@ No guest appearances recorded.
 | Casting Associate | Andrew M. Zerman |
 | Company Manager | Gordon G Forbes, Robert Nolan |
 | General Manager | Alan Wasser |
-| General Press Representative | Anne S. Abrams, Fred Nathan &amp; Associates, The Publicity Office |
+| General Press Representative | Anne S. Abrams, Fred Nathan &amp; Associates, The Fred Nathan Company, Inc., The Publicity Office |
 | Press Assistant | Dennis Crowley |
 | Press Associate | Bert Fink, Dennis Crowley, Marc Thibodeau, Merle Frimark |
 | Press Representative | Michael S Borowski |
 | Production Stage Manager | Gregg N Kirsopp, Marybeth Abel, Sam Stickler |
-| Stage Manager | Brent Peterson, Fred Hanson, Jim Athens, Mitchell Lemsky |
+| Stage Manager | Brent Peterson, Fred Hanson, Fredric Hanson, Jim Athens, Mitchell Lemsky |
 | Technical Production Manager | John H. Paull, III |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Beth Riedmann |
@@ -8799,6 +10245,7 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/les-miserables-4443): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

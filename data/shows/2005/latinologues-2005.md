@@ -163,6 +163,26 @@ people:
       role: "Assistant Lighting Designer"
       name: "Aaron Sporer"
       person_id: "505"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santiago"
+      person_id: "98587"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jonathan Solari"
+      person_id: "59202"
   producers:
     - role: "producer (in association with)"
       name: "AEG Live"
@@ -179,6 +199,9 @@ people:
     - role: "Associate Producer"
       name: "Kevin Benson"
       person_id: "63590"
+    - role: "Producer"
+      name: "Tate Entertainment Group, Inc."
+      person_id: "ibdbp-tateentertainmentgroupinc"
   crew:
     - role: "production stage manager"
       name: "Arabella Powell"
@@ -234,6 +257,27 @@ people:
     - role: "Advertising/Marketing"
       name: "Daniel Hastings"
       person_id: "pbp-danielhastings"
+    - role: "General Manager"
+      name: "Morer/Bowman Productions"
+      person_id: "pbp-morerbowmanproductions"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Jim Weiner"
+      person_id: "55588"
+    - role: "Advertising"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
+    - role: "Marketing"
+      name: "Jim Weiner"
+      person_id: "55588"
+    - role: "Marketing"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -448,11 +492,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jonathan Solari |
+| Assistant Lighting Design | Aaron Sporer |
 | Assistant Lighting Designer | Aaron Sporer |
 | Associate Video Designer | Kevin Frech, Marc Gamboa |
 | Costume Design | Santiago |
+| Costume Designer | Santiago |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | assistant costume designer | Jonathan Solari |
 | assistant lighting designer | Aaron Sporer |
 | associate video designer | Marc Gamboa |
@@ -466,7 +515,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kevin Benson |
-| Producer | Tate Entertainment Group |
+| Producer | Tate Entertainment Group, Tate Entertainment Group, Inc. |
 | associate producer | Kevin Benson |
 | producer | Tate Entertainment Group |
 | producer (in association with) | AEG Live |
@@ -475,11 +524,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Jim Weiner, Weiner Associates |
 | Advertising/Marketing | Daniel Hastings, Jim Weiner, Lawrence Weiner And Associates |
 | Casting | Elsie Stark, Stark Naked Productions |
 | Company Manager | Jill Bowman |
+| General Manager | Morer/Bowman Productions |
 | General Press Representative | Bill Evans &amp; Associates, Jim Randolph |
-| Press Representative | Susie Albin, Trina Bardusco |
+| Marketing | Jim Weiner, Weiner Associates |
+| Press Representative | Bill Evans +Associates, Jim Randolph, Susie Albin, Trina Bardusco |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Pat Sosnow |
 | casting | Elsie Stark |
@@ -548,4 +600,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Latinologues](https://en.wikipedia.org/wiki/Latinologues) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/latinologues-401915): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

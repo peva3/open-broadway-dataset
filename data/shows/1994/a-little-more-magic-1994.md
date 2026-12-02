@@ -262,6 +262,14 @@ people:
       role: "Associate Lighting Design"
       name: "John McKernon"
       person_id: "58124"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,6 +277,9 @@ people:
     - role: "Producer"
       name: "Famous People Players"
       person_id: "pbp-famouspeopleplayers"
+    - role: "Producer"
+      name: "Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director)"
+      person_id: "ibdbp-famouspeopleplayersdianelynndupuycmfounderandartisticdirecto"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -300,6 +311,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,7 +475,9 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Design | John McKernon |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | associate lighting designer | John McKernon |
 | lighting designer | Ken Billington |
 | sound designer | Tony Meola |
@@ -467,17 +486,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Famous People Players |
+| Producer | Famous People Players, Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Peter Bogyo |
 | General Manager | Gindi Theatrical Management |
-| General Press Representative | Shirley+Herz+Associates |
+| General Press Representative | Miller Wright, Shirley+Herz+Associates |
 | Stage Manager | Phil Chart |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peter Bogyo |
@@ -542,4 +561,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-little-more-magic-4596): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

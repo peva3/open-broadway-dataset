@@ -158,6 +158,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Amy Lynn"
@@ -211,6 +223,9 @@ people:
     - role: "West Coast Press Representative"
       name: "Frank Liberman"
       person_id: "pbp-frankliberman"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,8 +370,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -375,7 +393,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Irving Cooper |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Ben Kornzweig |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | Paul Bertelsen |
@@ -440,4 +458,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lord-pengo-2934): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

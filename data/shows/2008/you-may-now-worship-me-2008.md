@@ -81,8 +81,20 @@ people:
       role: "Orchestrations"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tom Kitt"
+      person_id: "105470"
     - department: "writing"
       role: "bookwriter"
+      name: "Sherie Rene Scott"
+      person_id: "99772"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dick Scanlan"
+      person_id: "23520"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sherie Rene Scott"
       person_id: "99772"
     - department: "direction"
@@ -129,6 +141,22 @@ people:
       role: "Sound Design"
       name: "Signature Sound"
       person_id: "100220"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Francis Elers"
+      person_id: "pbp-franciselers"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Signature Sound"
+      person_id: "100220"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -195,6 +223,10 @@ people:
     - instrument: "Violin"
       performer: "Katherine Livolsi-Landau"
       person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi"
+      person_id: "62320"
       chair: null
   replacements: []
   guest_appearances: []
@@ -302,6 +334,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music orchestrated by | Tom Kitt |
 | Musical Director | Tom Kitt |
 | Orchestrations | Tom Kitt |
 | orchestrator | Tom Kitt |
@@ -320,8 +353,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Francis Elers, Signature Sound |
+| Sound Designer | Francis Elers, Signature Sound |
 | lighting designer | Kevin Adams |
 | scenic designer | Scott Pask |
 | sound designer | Signature Sound |
@@ -352,7 +388,7 @@ No guest appearances recorded.
 | Drums | Gary Seligson |
 | Guitar | Kenny Brescia |
 | Trumpet | Bud Burridge |
-| Violin | Katherine Livolsi-Landau |
+| Violin | Katherine Livolsi, Katherine Livolsi-Landau |
 | bass | Gary Bristol |
 | drums | Gary Seligson |
 | guitar | Kenny Brescia |
@@ -401,3 +437,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/you-may-now-worship-me-478493): opening-night credits, orchestra and understudies.

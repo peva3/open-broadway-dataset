@@ -483,8 +483,32 @@ people:
       role: "Vocal Arrangements"
       name: "Joyce Brown"
       person_id: "60489"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Brush"
+      person_id: "11947"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Musical Conductor"
+      name: "Mark Hummel"
+      person_id: "74669"
     - department: "writing"
       role: "bookwriter"
+      name: "Joel Siegel"
+      person_id: "56615"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joel Siegel"
       person_id: "56615"
     - department: "direction"
@@ -507,6 +531,10 @@ people:
       role: "Technical Director"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - department: "design"
       role: "costume designer"
       name: "Carrie Robbins"
@@ -539,6 +567,22 @@ people:
       role: "Sound Design"
       name: "Louis Shapiro"
       person_id: "69262"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Louis Shapiro"
+      person_id: "69262"
   producers:
     - role: "associate producer"
       name: "Roger Luby"
@@ -558,6 +602,9 @@ people:
     - role: "Associate Producer"
       name: "Roger Luby"
       person_id: "95416"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -610,6 +657,21 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "James G Mennen"
+      person_id: "51535"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Whitham"
+      person_id: "98824"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
   orchestra:
     - instrument: "cello"
       performer: "Anne Callahan"
@@ -863,10 +925,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -983,10 +1045,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Mark Hummel |
+| Composer | Bob Brush |
 | Conductor | Joyce Brown |
+| Lyricist | Martin Charnin |
 | Music Orchestrations | Luther Henderson |
+| Music orchestrated by | Luther Henderson |
+| Musical Conductor | Mark Hummel |
 | Musical Supervisor | Luther Henderson |
 | Vocal Arrangements | Joyce Brown |
+| Vocal arrangements by | Joyce Brown |
 | assistant conductor | Mark Hummel |
 | composer | Bob Brush |
 | lyricist | Martin Charnin |
@@ -999,7 +1066,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Alan Johnson |
 | Director | Martin Charnin |
-| Technical Director | Arthur P Siccardi |
+| Technical Director | Arthur P Siccardi, Arthur Siccardi |
 | director | Martin Charnin |
 | technical director | Arthur Siccardi |
 
@@ -1008,9 +1075,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | Sound Design | Louis Shapiro |
+| Sound Designer | Louis Shapiro |
 | costume designer | Carrie Robbins |
 | lighting designer | Marc B Weiss |
 | scenic designer | David Chapman |
@@ -1021,7 +1092,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Roger Luby |
-| Producer | Michael Harvey, Neil Bogart, Peter A. Bobley, Zev Buffman |
+| Producer | Michael Harvey, Neil Bogart, Peter A. Bobley, Zev Buffman, Zev Bufman |
 | associate producer | Roger Luby |
 
 ## Stage Crew
@@ -1029,11 +1100,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Assistant Stage Manager | David Blackwell, Sarah Whitman |
-| Casting | Simon &amp; Kumin Casting, Inc. |
-| Company Manager | James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| Assistant Stage Manager | David Blackwell, Sarah Whitham, Sarah Whitman |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Company Manager | James G Mennen, James Mennen |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Ash  LeDonne |
@@ -1128,5 +1199,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The First (musical)](https://en.wikipedia.org/wiki/The_First_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-first-4145): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

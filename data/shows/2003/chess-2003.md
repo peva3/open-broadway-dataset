@@ -1143,6 +1143,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Kate Coffman-Lloyd"
+      person_id: "ibdbp-katecoffmanlloyd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "CHESS Choir"
+      performer: "Lawrence E. Street"
+      person_id: "ibdbp-lawrenceestreet"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -1191,6 +1205,22 @@ people:
       role: "Music Supervisor"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - department: "music"
+      role: "Composer"
+      name: "Benny Andersson"
+      person_id: "pbp-bennyandersson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "music"
+      role: "Music Preparation / Additional Orchestrations / Synthesizer Programmer"
+      name: "Jesse C Vargas"
+      person_id: "55097"
     - department: "writing"
       role: "bookwriter"
       name: "Richard Nelson"
@@ -1283,6 +1313,18 @@ people:
       role: "Associate Lighting Designer"
       name: "Mike Berelson"
       person_id: "79568"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
   producers:
     - role: "coordinating producer"
       name: "Andrew Kato"
@@ -1305,6 +1347,9 @@ people:
     - role: "Executive Producer"
       name: "Catherine Cooke"
       person_id: "15346"
+    - role: "Producer"
+      name: "The Actors'+Fund of+America"
+      person_id: "103664"
   crew:
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
@@ -1354,6 +1399,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Stage Manager"
+      name: "Stephen Gruse"
+      person_id: "101282"
+    - role: "Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Violin"
       performer: "Jorge Avila"
@@ -1581,6 +1638,7 @@ No pre-Broadway engagement recorded.
 | CHESS Choir | Ryan Dietz |
 | CHESS Choir | Schele Williams |
 | CHESS Choir | Shelley Thomas |
+| CHESS Choir | Lawrence E. Street |
 | Choir | Stephen Alexander Horst |
 | Choir | Wysandria Woolsey |
 | Choir | Yassmin Alers |
@@ -1638,6 +1696,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | MaryAnn Hu |
 | Ensemble | Adam Hunter |
 | Ensemble | Richard Waits |
+| Ensemble | Kate Coffman-Lloyd |
 | Ensemble | Richard E. Waits |
 | Florence | Julia Murney |
 | Florence Vassey, Freddie's second lover | Julia Murney |
@@ -1723,9 +1782,13 @@ No guest appearances recorded.
 | Additional Orchestrations | Jesse C Vargas |
 | Assistant Musical Director | Jesse C Vargas |
 | Associate Musical Director | Steve Marzullo |
+| Composer | Benny Andersson |
 | Conductor | Seth Rudetsky |
+| Lyricist | Tim Rice |
 | Music Director | Seth Rudetsky |
+| Music Preparation / Additional Orchestrations / Synthesizer Programmer | Jesse C Vargas |
 | Music Supervisor | Seth Rudetsky |
+| Musical Director | Seth Rudetsky |
 | assistant musical director | Jesse C Vargas |
 | associate musical director | Steve Marzullo |
 | composer | BjÃ¶rn Ulvaeus |
@@ -1752,9 +1815,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Designer | Aaron Spivey, Mike Berelson |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Make-up Consultant | MAC Cosmetics |
 | Scenic Design | Paul Weimer |
+| Scenic Designer | Paul Weimer |
 | Sound Design | Cynthia J Hawkins |
+| Sound Designer | Cynthia J Hawkins |
 | lighting designer | Jeff Croiter |
 | make-up consultant | MAC Cosmetics |
 | scenic designer | Paul Weimer |
@@ -1768,7 +1834,7 @@ No guest appearances recorded.
 | Associate Producer | Tim Pinckney |
 | Coordinating Producer | Andrew Kato |
 | Executive Producer | Catherine Cooke |
-| Producer | The Entertainment Community Fund |
+| Producer | The Actors'+Fund of+America, The Entertainment Community Fund |
 | coordinating producer | Andrew Kato |
 | executive producer | Catherine Cooke |
 
@@ -1776,11 +1842,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| General Press Representative | Barlow Hartman |
+| Advertising | SPOTCo, Inc., SpotCo |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Press Representative | John Barlow, Michael Hartman |
 | Production Stage Manager | Sherry Cohen |
-| Stage Manager | Beverly Jenkins, James Valletti, Jenny Dewar, Kenneth J McGee, Mahlon Kruse, Marci Glotzer, Stephen R Gruse |
+| Stage Manager | Beverly Jenkins, James Valletti, Jenny Dewar, Kenneth J McGee, Kenneth McGee, Mahlon Kruse, Marci Glotzer, Stephen Gruse, Stephen R Gruse |
 | advertising | Inc. Spotco |
 | general press representative | Barlow Hartman Public Relations |
 | production stage manager | Sherry Cohen |
@@ -1862,3 +1928,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chess (musical)](https://en.wikipedia.org/wiki/Chess_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/chessbroadway-new-amsterdam-theatre-2003): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chess-13503): opening-night credits, orchestra and understudies.

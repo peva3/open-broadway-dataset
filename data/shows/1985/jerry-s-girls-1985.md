@@ -168,6 +168,30 @@ people:
       role: "Musical Supervisor"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Christopher Bankey"
+      person_id: "18010"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Joseph Gianono"
+      person_id: "59615"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Maida Libkin"
+      person_id: "71688"
     - department: "direction"
       role: "director"
       name: "Larry Alford"
@@ -240,6 +264,30 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hal Tiné"
+      person_id: "42943"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Original costume design for \"Hello, Dolly!\" Harmonia Gardens gown by"
+      name: "Freddy Wittop"
+      person_id: "36774"
   producers:
     - role: "producer"
       name: "Kenneth John Productions"
@@ -250,6 +298,9 @@ people:
     - role: "Producer"
       name: "Kenneth John Productions"
       person_id: "63486"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -302,6 +353,24 @@ people:
     - role: "Advertising"
       name: "Fisher / Feld, Inc."
       person_id: "pbp-fisherfeldinc"
+    - role: "Company Manager"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "Stage Manager"
+      name: "Brenna Krupa Holden"
+      person_id: "ibdbp-brennakrupaholden"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Associate"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,7 +510,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Maida Libkin |
+| Composer | Jerry Herman |
+| Lyricist | Jerry Herman |
 | Music Orchestrations | Christopher Bankey, Jim Tyler, Joseph Gianono |
+| Music orchestrated by | Christopher Bankey, Jim Tyler, Joseph Gianono |
 | Musical Director | Janet Glazener |
 | Musical Supervisor | Donald Pippin |
 | associate conductor | Maida Libkin |
@@ -468,11 +541,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Original costume design for "Hello, Dolly!" Harmonia Gardens gown | Freddy Wittop |
+| Original costume design for "Hello, Dolly!" Harmonia Gardens gown by | Freddy Wittop |
 | Scenic Design | Harold Tine |
+| Scenic Designer | Hal Tiné |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Florence Klotz |
 | hair designer | Phyllis Della |
 | lighting designer | Tharon Musser |
@@ -483,7 +562,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Kenneth John Productions, Zev Buffman |
+| Producer | Kenneth John Productions, Zev Buffman, Zev Bufman |
 | producer | Kenneth John Productions |
 
 ## Stage Crew
@@ -492,11 +571,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fisher / Feld, Inc. |
 | Casting | Mark Reiner |
-| Company Manager | Sally Campbell Morse |
+| Company Manager | Sally Campbell, Sally Campbell Morse |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Shirley Herz |
+| General Press Representative | Shirley Herz, Shirley+Herz+Associates |
+| Press Associate | David Roggensack, Pete Sanders, Peter Cromarty |
 | Production Stage Manager | Patrick Horrigan |
-| Stage Manager | Barbara Schneider, Brenna Krupa, Larry Bussard |
+| Stage Manager | Barbara Schneider, Brenna Krupa, Brenna Krupa Holden, Larry Bussard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mark Reiner |
 | company manager | Sally Campbell |
@@ -564,4 +644,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jerry's Girls](https://en.wikipedia.org/wiki/Jerry%27s_Girls) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jerrys-girls-4389): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

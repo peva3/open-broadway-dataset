@@ -45,6 +45,10 @@ people:
       role: "bookwriter"
       name: "Iva Kitchell"
       person_id: "49083"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Iva Kitchell"
+      person_id: "49083"
     - department: "direction"
       role: "director"
       name: "Gene Perlowin"
@@ -63,6 +67,10 @@ people:
       person_id: "38015"
     - department: "design"
       role: "Costume Design"
+      name: "Iva Kitchell"
+      person_id: "49083"
+    - department: "design"
+      role: "Costume Designer"
       name: "Iva Kitchell"
       person_id: "49083"
   producers:
@@ -194,6 +202,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Iva Kitchell |
+| Costume Designer | Iva Kitchell |
 
 ## Producing and Management
 
@@ -252,3 +261,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/that-girl-at-the-bijou-2580): opening-night credits, orchestra and understudies.

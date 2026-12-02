@@ -288,6 +288,14 @@ people:
       role: "Incidental Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "playwright"
       name: "S J Perelman"
@@ -312,6 +320,14 @@ people:
       role: "Choreographer"
       name: "Jonathan Lucas"
       person_id: "59162"
+    - department: "direction"
+      role: "Gorilla choreography by"
+      name: "Jonathan Lucas"
+      person_id: "59162"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Walter Perner Jr."
+      person_id: "109251"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -338,6 +354,22 @@ people:
       person_id: "4089"
     - department: "design"
       role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
   producers:
@@ -405,7 +437,14 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
-  orchestra: []
+    - role: "General Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+  orchestra:
+    - instrument: "Organ and pianos courtesy of"
+      performer: "The Wurlitzer Company"
+      person_id: "ibdbp-thewurlitzercompany"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -474,7 +513,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -583,6 +621,8 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Don Walker |
 | Incidental Music Orchestrations | Don Walker |
+| Incidental music by | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Abba Bogin |
 | composer | Don Walker |
 | musical director | Abba Bogin |
@@ -592,8 +632,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Walter Perner Jr. |
 | Choreographer | Jonathan Lucas |
 | Director | Noel Willman |
+| Gorilla choreography by | Jonathan Lucas |
 | assistant to the director | Walter Perner Jr. |
 | director | Noel Willman |
 
@@ -602,9 +644,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | William Pitkin |
+| Lighting Designer | William Pitkin |
 | Scenic Design | William Pitkin |
+| Scenic Designer | William Pitkin |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
 | lighting designer | William Pitkin |
@@ -626,7 +672,7 @@ No guest appearances recorded.
 | Casting | Jerri Kenneally |
 | Company Manager | Leonard A Mulhern |
 | General Manager | Elias Goldin |
-| General Press Representative | Bob Ullman |
+| General Press Representative | Bob Ullman, Robert Ullman |
 | Press Representative | Anne Woll |
 | Production Stage Manager | Perry Bruskin |
 | Stage Manager | Bruce Laffey |
@@ -642,7 +688,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Organ and pianos courtesy of | The Wurlitzer Company |
 
 ## Other Credits
 
@@ -680,7 +728,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -692,4 +739,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beauty Part](https://en.wikipedia.org/wiki/The_Beauty_Part) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-beauty-part-2974): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

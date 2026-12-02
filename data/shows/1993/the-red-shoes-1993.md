@@ -471,6 +471,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alexies Sânchez"
+      person_id: "2800"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -514,6 +520,34 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marsha Norman"
+      person_id: "74954"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Stryker"
+      person_id: "88033"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William D Brohn"
+      person_id: "110457"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Ginger Thatcher"
@@ -538,6 +572,14 @@ people:
       role: "Choreographer"
       name: "Lar Lubovitch"
       person_id: "64610"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ginger Thatcher"
+      person_id: "40623"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Susana Tubert"
+      person_id: "102228"
     - department: "design"
       role: "assistant scenic designer"
       name: "Anna Louizos"
@@ -650,6 +692,34 @@ people:
       role: "Assistant Sound Design"
       name: "Jeremy Grody"
       person_id: "54728"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Principal Associate Lighting Designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer (in association with)"
       name: "James M Nederlander"
@@ -718,6 +788,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Frimark & Thibodeau Associates"
+      person_id: "ibdbp-frimarkthibodeauassociates"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "cello"
       performer: "Beverly Lauridsen"
@@ -1111,6 +1187,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | James Hadley | Understudy/Swing |
 | Swing | Kellye Gordon | Understudy/Swing |
 | Swing; Grisha Ljubov; Ivan Boleslavsky | Alex Sanchez | Understudy/Swing |
+| Understudy/Swing | Alexies Sânchez | Understudy/Swing |
 | Victoria Page | Christina Johnson | Understudy/Swing |
 | Victoria Page | Amy Wilder | Understudy/Swing |
 
@@ -1127,9 +1204,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Bryan Louiselle |
+| Composer | Jule Styne |
+| Lyricist | Marsha Norman, Paul Stryker |
 | Music Orchestrations | Sid Ramin, William David Brohn |
+| Music orchestrated by | Sid Ramin, William D Brohn |
 | Musical Director | Donald Pippin |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | assistant conductor | Bryan Louiselle |
 | composer | Jule Styne |
 | lyricist | Paul Stryker |
@@ -1140,6 +1221,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ginger Thatcher |
+| Assistant to the Director | Susana Tubert |
 | Choreographer | Lar Lubovitch |
 | Director | Stanley Donen |
 | assistant to the choreographer | Ginger Thatcher |
@@ -1158,12 +1241,19 @@ No guest appearances recorded.
 | Associate Lighting Design | John McKernon |
 | Associate Scenic Design | Joel Reynolds |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Patrik D Moreton |
+| Make-up Designer | Patrik D Moreton |
 | Principal Associate Lighting Design | Jason Kantrowitz |
+| Principal Associate Lighting Designer | Jason Kantrowitz |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Landesman |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant costume designer | Laura Drawbaugh |
 | assistant scenic designer | Anna Louizos |
 | assistant sound designer | Jeremy Grody |
@@ -1189,12 +1279,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Richard Hester |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Bruce Klinger |
 | General Manager | Robert Kamlot |
-| Press Representative | Frimark &amp; Thibodeau Associates |
+| Press Representative | Frimark & Thibodeau Associates, Frimark &amp; Thibodeau Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Frank Lombardi |
 | advertising | Inc. Serino Coyne |
@@ -1301,5 +1391,6 @@ In 1921-1922 the Russian Ballet Lermontov company performs in London, Paris and 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Red Shoes (musical)](https://en.wikipedia.org/wiki/The_Red_Shoes_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-red-shoes-4591): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

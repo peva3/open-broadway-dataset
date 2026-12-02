@@ -186,6 +186,22 @@ people:
       role: "Orchestrations"
       name: "David Martin"
       person_id: "22042"
+    - department: "music"
+      role: "Composer"
+      name: "David Martin"
+      person_id: "22042"
+    - department: "music"
+      role: "Lyricist"
+      name: "Langston Hughes"
+      person_id: "64592"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Martin"
+      person_id: "22042"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Langston Hughes"
+      person_id: "64592"
     - department: "direction"
       role: "Director"
       name: "Joshua Shelley"
@@ -200,6 +216,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Lighting Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -228,6 +252,12 @@ people:
     - role: "Press Representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "Company Manager"
+      name: "Nat Parnes"
+      person_id: "ibdbp-natparnes"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,6 +391,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Martin |
+| Lyricist | Langston Hughes |
+| Music orchestrated by | David Martin |
 | Musical Director | Sticks Evans |
 | Orchestrations | David Martin |
 | bookwriter/lyricist | Langston Hughes |
@@ -376,7 +409,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Raymond Sovey |
+| Lighting Designer | Raymond Sovey |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
@@ -389,7 +424,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Lipsky, Phillip Bloom |
+| Company Manager | Nat Parnes |
+| Press Representative | David Lipsky, Philip Bloom, Phillip Bloom |
 | Production Stage Manager | Larry Parker |
 | Stage Manager | Laurence Olvin |
 | press representative | David Lipsky |
@@ -449,3 +485,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Simply Heavenly](https://en.wikipedia.org/wiki/Simply_Heavenly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/simply-heavenly-playhouse-theatre-vault-0000009356): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/simply-heavenly-2636): opening-night credits, orchestra and understudies.

@@ -123,6 +123,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Don Herbert"
@@ -167,6 +179,9 @@ people:
     - role: "Press Representative"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,8 +312,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Paul Morrison |
 | scenic designer | Boris Aronson |
@@ -318,7 +336,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Thomas V Bodkin |
 | Press Representative | Mae Lyons, Reginald Denenholz, Walter Alford, William Fields |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Christopher Cary |
 | press representative | William Fields |
 | production stage manager | James Gelb |
@@ -366,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flowering Cherry](https://en.wikipedia.org/wiki/Flowering_Cherry) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flowering-cherry-2790): opening-night credits, orchestra and understudies.

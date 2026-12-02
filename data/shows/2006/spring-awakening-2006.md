@@ -367,6 +367,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Robert L Devaney"
+      person_id: "94364"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendla, Ilse"
+      performer: "Phoebe Strole"
+      person_id: "89981"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matt Doyle"
+      person_id: "76572"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jesse Swenson"
+      person_id: "pbp-jesseswenson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jenna Ushkowitz"
+      person_id: "pbp-jennaushkowitz"
+      covers: null
+      start: null
+      end: null
+    - character: "The Adult Men"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Moritz"
+      performer: "Andrew Durand"
+      person_id: "4692"
+      covers: null
+      start: null
+      end: null
+    - character: "The Adult Men"
+      performer: "Glenn Fleshler"
+      person_id: "40965"
+      covers: null
+      start: null
+      end: null
+    - character: "Moritz, Georg, Hanschen, Ernst, Otto"
+      performer: "Morgan Karr"
+      person_id: "pbp-morgankarr"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendla"
+      performer: "Emily Kinney"
+      person_id: "pbp-emilykinney"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendla, Anna, Thea"
+      performer: "Alice Lee"
+      person_id: "pbp-alicelee"
+      covers: null
+      start: null
+      end: null
+    - character: "The Adult Men"
+      performer: "Ken Marks"
+      person_id: "63192"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendla, Ilse, Anna, Thea, Martha"
+      performer: "Eryn Murman"
+      person_id: "pbp-erynmurman"
+      covers: null
+      start: null
+      end: null
+    - character: "Moritz, Georg, Hanschen, Otto, Ernst"
+      performer: "Zach Reiner-Harris"
+      person_id: "pbp-zachreinerharris"
+      covers: null
+      start: null
+      end: null
+    - character: "Melchior, Georg, Hanschen, Otto, Ernst"
+      performer: "Matt Shingledecker"
+      person_id: "pbp-mattshingledecker"
+      covers: null
+      start: null
+      end: null
+    - character: "Wendla"
+      performer: "Alexandra Socha"
+      person_id: "2764"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -426,10 +522,30 @@ people:
       role: "Vocal Arrangements"
       name: "AnnMarie Milazzo"
       person_id: "5475"
+    - department: "music"
+      role: "Composer"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Lyricist"
+      name: "Steven Sater"
+      person_id: "101704"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
     - department: "writing"
       role: "source material (based on play)"
       name: "Frank Wedekind"
       person_id: "36078"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Steven Sater"
+      person_id: "101704"
     - department: "direction"
       role: "associate director"
       name: "Beatrice Terry"
@@ -532,6 +648,38 @@ people:
       person_id: "505"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Coco"
+      person_id: "27773"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "David Stollings"
       person_id: "22320"
   producers:
@@ -643,6 +791,27 @@ people:
     - role: "Associate Producer"
       name: "Joan Cullman"
       person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
+    - role: "Producer"
+      name: "Mort Swinsky"
+      person_id: "ibdbp-mortswinsky"
+    - role: "Producer"
+      name: "Cindy Gutterman"
+      person_id: "ibdbp-cindygutterman"
+    - role: "Producer"
+      name: "Jay Gutterman"
+      person_id: "ibdbp-jaygutterman"
+    - role: "Producer"
+      name: "Terry E Schnuck"
+      person_id: "103533"
+    - role: "Producer"
+      name: "Jennifer Maloney/Tamara Tunie/Joe Cilibrasi/StyleFour Productions"
+      person_id: "ibdbp-jennifermaloneytamaratuniejoecilibrasistylefourproductions"
+    - role: "Associate Producer"
+      name: "Joan Cullman Productions"
+      person_id: "55877"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -764,6 +933,27 @@ people:
     - role: "National Press Consultant"
       name: "Patrick Paris"
       person_id: "pbp-patrickparis"
+    - role: "Marketing and Promotions, Website Design/Web Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Marketing and Promotions, Website Design/Web Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Marketing and Promotions, Website Design/Web Marketing"
+      name: "Steve Tate"
+      person_id: "101602"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "National Press Consultant"
+      name: "Rubenstein Communications"
+      person_id: "96704"
+    - role: "Press Associate"
+      name: "Mark Barber"
+      person_id: "ibdbp-markbarber"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
   orchestra:
     - instrument: "cello"
       performer: "Benjamin Kalb"
@@ -820,6 +1010,26 @@ people:
     - instrument: "String and Additional Orchestrations"
       performer: "Simon Hale"
       person_id: "100284"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Thad DeBrock"
+      person_id: "103631"
+      chair: null
+    - instrument: "Drums"
+      performer: "Trey Files"
+      person_id: "106154"
+      chair: null
+    - instrument: "Cello"
+      performer: "Benjamin Kalb"
+      person_id: "9416"
+      chair: null
+    - instrument: "Violin and Guitar"
+      performer: "Oliver Manchon"
+      person_id: "ibdbp-olivermanchon"
+      chair: null
+    - instrument: "Viola"
+      performer: "Hiroko Taguchi"
+      person_id: "47090"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1949,10 +2159,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2044,7 +2254,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ernst; Georg; Hanschen; Moritz; Otto | Gerard Canonico | Understudy/Swing |
 | Georg; Moritz | Brian Charles Johnson | Understudy/Swing |
 | Melchior | Jonathan B Wright | Understudy/Swing |
+| Melchior, Georg, Hanschen, Otto, Ernst | Matt Shingledecker | Understudy/Swing |
+| Moritz | Andrew Durand | Understudy/Swing |
+| Moritz, Georg, Hanschen, Ernst, Otto | Morgan Karr | Understudy/Swing |
+| Moritz, Georg, Hanschen, Otto, Ernst | Zach Reiner-Harris | Understudy/Swing |
 | Swing; The Adult Women | Frances Mercanti Anthony | Understudy/Swing |
+| The Adult Men | Tony Carlin | Understudy/Swing |
+| The Adult Men | Glenn Fleshler | Understudy/Swing |
+| The Adult Men | Ken Marks | Understudy/Swing |
+| Understudy/Swing | Matt Doyle | Understudy/Swing |
+| Understudy/Swing | Robert L Devaney | Understudy/Swing |
+| Understudy/Swing | Jenna Ushkowitz | Understudy/Swing |
+| Understudy/Swing | Jesse Swenson | Understudy/Swing |
+| Wendla | Alexandra Socha | Understudy/Swing |
+| Wendla | Emily Kinney | Understudy/Swing |
+| Wendla, Anna, Thea | Alice Lee | Understudy/Swing |
+| Wendla, Ilse | Phoebe Strole | Understudy/Swing |
+| Wendla, Ilse, Anna, Thea, Martha | Eryn Murman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2078,10 +2304,14 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Trey Files |
 | Associate Musical Director | Deborah Abramson |
+| Composer | Duncan Sheik |
 | Conductor | Adam Ben David, Kimberly Grigsby |
+| Lyricist | Steven Sater |
+| Music orchestrated by | Duncan Sheik |
 | Musical Director | Kimberly Grigsby |
 | Orchestrations | Duncan Sheik |
 | Vocal Arrangements | AnnMarie Milazzo |
+| Vocal arrangements by | AnnMarie Milazzo |
 | arranger (additional arrangements) | Simon Hale |
 | associate conductor | Trey Files |
 | associate musical director | Deborah Abramson |
@@ -2109,14 +2339,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | David Stollings |
 | Assistant Sound Designer | David Stollings |
+| Associate Costume Design | Maiko Matsushima |
 | Associate Costume Designer | Maiko Matsushima |
+| Associate Lighting Design | Aaron Sporer |
 | Associate Lighting Designer | Aaron Sporer |
+| Associate Scenic Design | Edward Coco |
 | Associate Set Designer | Edward Coco |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | Christine Jones |
+| Scenic Designer | Christine Jones |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant sound designer | David Stollings |
 | associate costume designer | Maiko Matsushima |
 | associate lighting designer | Aaron Sporer |
@@ -2130,9 +2368,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Joan Cullman, Patricia Flicker Addiss |
+| Associate Producer | Joan Cullman, Joan Cullman Productions, Patricia Flicker Addiss |
 | Original Producer | Atlantic Theater Company |
-| Producer | Amanda Dubois, Aron Bergson Productions, Atlantic Theater Company, CarJac Productions, Cold Spring Productions, Elizabeth Eynon Wetherell, Freddy De Mann, Harold Thau, Ira Pittelman, Jay and Cindy Gutterman, Jeffrey A. Sine, Jeffrey Richards, Jennifer Maloney-Prezioso, Jennifer Manocherian, Jerry Frankel, Joe Cilibrasi, Joe McGinnis, Judith Ann Abrams, Lee Genick, Max Cooper, Morton Swinsky, Robert Bailenson, Stefany Bergson, StylesFour Productions, Tamara Tunie, Ted Snowdon, Terry Schnuck, Tom Hulce, Tracy Aron, ZenDog Productions |
+| Producer | Amanda Dubois, Aron Bergson Productions, Atlantic Theater Company, CarJac Productions, Cindy Gutterman, Cold Spring Productions, Elizabeth Eynon Wetherell, Freddy De Mann, Harold Thau, Ira Pittelman, Jay Gutterman, Jay and Cindy Gutterman, Jeffrey A. Sine, Jeffrey Richards, Jeffrey Sine, Jennifer Maloney-Prezioso, Jennifer Maloney/Tamara Tunie/Joe Cilibrasi/StyleFour Productions, Jennifer Manocherian, Jerry Frankel, Joe Cilibrasi, Joe McGinnis, Judith Ann Abrams, Lee Genick, Max Cooper, Mort Swinsky, Morton Swinsky, Robert Bailenson, Stefany Bergson, StylesFour Productions, Tamara Tunie, Ted Snowdon, Terry E Schnuck, Terry Schnuck, Tom Hulce, Tracy Aron, ZenDog Productions |
 | associate producer | Joan Cullman Productions |
 | original producer | Atlantic Theatre Company |
 | producer | Elizabeth Eynon Wetherell |
@@ -2141,7 +2379,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Chelsea Salyer, Christopher A. Recker, Scott Turowsky |
 | Assistant Stage Manager | Bethany Russell, Bryan Landrine, Gregg N Kirsopp |
 | Casting | Carrie Gardner, Jim Carnahan |
@@ -2149,7 +2387,9 @@ No guest appearances recorded.
 | General Manager | Abbie M Strassler |
 | General Press Representative | Irene Gandy, Jeffrey Richards Associates, Michael Dressel |
 | Marketing and Promotions | Situation Interactive |
-| National Press Consultant | Alice McGillion, Amy Jacobs, Andy Shearer, Cory Martin, Fifteen Minutes Public Relations, Patrick Paris, Pete Sanders, Rubenstein Communications, Inc. |
+| Marketing and Promotions, Website Design/Web Marketing | Damian Bazadona, Situation Marketing, Steve Tate |
+| National Press Consultant | Alice McGillion, Amy Jacobs, Andy Shearer, Cory Martin, Fifteen Minutes Public Relations, Patrick Paris, Pete Sanders, Rubenstein Communications, Rubenstein Communications, Inc. |
+| Press Associate | Elon Rutberg, Mark Barber |
 | Production Stage Manager | Bryan Landrine, Heather Cousens |
 | Stage Manager | Bethany Russell, Bryan Landrine, Richard Rauscher, Rick Steiger |
 | advertising | Inc. Serino Coyne |
@@ -2168,12 +2408,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | George Farmer |
-| Cello | Ben Kalb |
-| Guitars | Thad C. DeBrock |
+| Cello | Ben Kalb, Benjamin Kalb |
+| Drums | Trey Files |
+| Guitars | Thad C. DeBrock, Thad DeBrock |
 | Keyboards | Adam Ben David, Kimberly Grigsby |
 | Percussion | Trey Files |
 | String and Additional Orchestrations | Simon Hale |
+| Viola | Hiroko Taguchi |
 | Violin | Hiroko Taguchi |
+| Violin and Guitar | Oliver Manchon |
 | Violin/Guitar | Olivier Manchon |
 | bass | George Farmer |
 | cello | Benjamin Kalb |
@@ -2291,6 +2534,7 @@ Martha accidentally admits to her friends that her father abuses her physically 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spring Awakening (musical)](https://en.wikipedia.org/wiki/Spring_Awakening_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/spring-awakening-448811): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

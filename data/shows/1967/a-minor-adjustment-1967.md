@@ -156,6 +156,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Saul Bolasni"
+      person_id: "pbp-saulbolasni"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "R Mirvish"
@@ -316,8 +328,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Saul Bolasni |
+| Costume Designer | Saul Bolasni |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Leo B Meyer |
+| Scenic Designer | Leo B Meyer |
 | costume designer | Bolasni |
 | scenic designer | Leo B Meyer |
 
@@ -375,3 +390,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Minor Adjustment](https://en.wikipedia.org/wiki/A_Minor_Adjustment) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-minor-adjustment-2953): opening-night credits, orchestra and understudies.

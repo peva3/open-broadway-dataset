@@ -497,6 +497,22 @@ people:
       role: "Vocal Arrangements"
       name: "Kay Cameron"
       person_id: "62816"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Pomahac"
+      person_id: "13234"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Kay Cameron"
+      person_id: "62816"
     - department: "writing"
       role: "bookwriter"
       name: "Louis Mattioli"
@@ -509,6 +525,14 @@ people:
       role: "source material (based on novel)"
       name: "Phil Stong"
       person_id: "89633"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Tom Briggs"
+      person_id: "pbp-tombriggs"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Louis Mattioli"
+      person_id: "69191"
     - department: "direction"
       role: "choreographer"
       name: "Randy Skinner"
@@ -531,6 +555,18 @@ people:
       person_id: "61211"
     - department: "direction"
       role: "Assistant to the Choreographer"
+      name: "Kelli Barclay"
+      person_id: "63053"
+    - department: "direction"
+      role: "Director"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - department: "direction"
+      role: "Director"
+      name: "Randy Skinner"
+      person_id: "91391"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Kelli Barclay"
       person_id: "63053"
     - department: "design"
@@ -575,6 +611,30 @@ people:
       person_id: "12938"
     - department: "design"
       role: "Hair Design"
+      name: "George M Fraggos"
+      person_id: "39066"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Bottari"
+      person_id: "pbp-michaelbottari"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ronald Case"
+      person_id: "95732"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Designer"
       name: "George M Fraggos"
       person_id: "39066"
   producers:
@@ -647,6 +707,15 @@ people:
     - role: "Original Producer"
       name: "The Theatre Guild"
       person_id: "pbp-thetheatreguild"
+    - role: "Pre-Broadway National Tour associate producer"
+      name: "David Young"
+      person_id: "22448"
+    - role: "Pre-Broadway National Tour associate producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Executive Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
   crew:
     - role: "stage manager"
       name: "Anita Ross"
@@ -705,6 +774,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Anita Ross"
+      person_id: "5152"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Marketing"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Keyboard"
       performer: "Robert Berman"
@@ -793,6 +871,38 @@ people:
     - instrument: "Woodwinds"
       performer: "Don McGeen"
       person_id: "24038"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gregory L. Gisbert"
+      person_id: "ibdbp-gregorylgisbert"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Rock Ciccarone"
+      person_id: "pbp-rockciccarone"
+      chair: null
+    - instrument: "French Horns"
+      performer: "David Wakefield"
+      person_id: "pbp-davidwakefield"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Leise Anschuetz Paer"
+      person_id: "65867"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steve Kenyon"
+      person_id: "101534"
+      chair: null
+    - instrument: "Violins"
+      performer: "Cecilia Hobbs Gardner"
+      person_id: "15668"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt"
+      person_id: "22745"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1029,10 +1139,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1151,10 +1261,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Robert Berman |
+| Composer | Richard Rodgers |
 | Conductor | Kay Cameron |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | Bruce Pomahac |
+| Music orchestrated by | Bruce Pomahac |
 | Musical Director | Kay Cameron |
 | Vocal Arrangements | Kay Cameron |
+| Vocal arrangements by | Kay Cameron |
 | associate conductor | Rob Berman |
 | composer | Richard Rodgers |
 | dance music arranger | Scot Woolley |
@@ -1168,8 +1282,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Choreographer | Kelli Barclay |
 | Assistant to the Directors | Julie Lira |
+| Assistant. to the Choreographer | Kelli Barclay |
 | Choreographer | Randy Skinner |
 | Co-Director | James Hammerstein, Randy Skinner |
+| Director | James Hammerstein, Randy Skinner |
 | choreographer | Randy Skinner |
 
 ## Design
@@ -1177,10 +1293,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Bottari, Ronald Case |
+| Costume Designer | Michael Bottari, Ronald Case |
 | Hair Design | George M Fraggos |
+| Hair Designer | George M Fraggos |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | James Leonard Joy |
+| Scenic Designer | James Leonard Joy |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | Ronald Case |
 | hair designer | George M Fraggos |
 | lighting designer | Natasha Katz |
@@ -1192,8 +1313,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Celia Lipton Productions, Inc., David Young, Mark N Sirangelo, Norma Langworthy, PGI Entertainment Company |
-| Executive Producer | Tom Viertel |
+| Executive Producer | Thomas Viertel, Tom Viertel |
 | Original Producer | The Theatre Guild |
+| Pre-Broadway National Tour associate producer | David Young, Norma Langworthy |
 | Producer | David Merrick, Gordon Smith, Jonathan C. Herzog, Meredith Blair, Natalie Lloyd, Philip Langner, Robert Franz |
 | Tour Co-Producer | Bonnie Nelson Schwartz, Matt Garfield, Ron Kumin, Sonny Everett, Stevens Center of the North Carolina School of the Arts |
 | executive producer | Thomas Viertel |
@@ -1205,16 +1327,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Joka Kops |
 | Assistant Stage Manager | Anita Ross |
 | Casting | Caro Jones, Pat McCorkle |
 | Company Manager | Tom Domenici |
 | General Manager | Ralph Roseman |
 | General Press Representative | Susan L Schulman |
-| Marketing | Aperture Public Relations |
+| Marketing | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Warren Crane |
-| Stage Manager | Donald Christy |
+| Stage Manager | Anita Ross, Donald Christy |
 | advertising | Inc. Serino Coyne |
 | casting | Pat McCorkle |
 | company manager | Tom Domenici |
@@ -1232,16 +1354,18 @@ No guest appearances recorded.
 | Cello | Daniel D Miller |
 | Drums | Rich Rosenzweig |
 | French Horn | David Wakefield, Leise Anschuetz Paer |
+| French Horns | David Wakefield, Leise Anschuetz Paer |
 | Harp | Park Stickney |
 | Keyboard | Pam Sumner, Robert Berman |
 | Percussion | Louis Oddo |
 | Trombone | Larry Farrell, Rock Ciccarone |
-| Trumpet | Gregory Gisbert, Peter Olstad, Phil Granger |
+| Trombones | Larry Farrell, Rock Ciccarone |
+| Trumpet | Gregory Gisbert, Gregory L. Gisbert, Peter Olstad, Phil Granger |
 | Tuba | Marcus Rojas |
-| Viola | Debra Shufelt Dine |
+| Viola | Debra Shufelt, Debra Shufelt Dine |
 | Violin | Cecilia Hobbs Gardner |
-| Violins | Robert Shaw |
-| Woodwinds | Charles Pillow, Don McGeen, Scott Shachter, Steven Kenyon |
+| Violins | Cecilia Hobbs Gardner, Robert Shaw |
+| Woodwinds | Charles Pillow, Don McGeen, Scott Shachter, Steve Kenyon, Steven Kenyon |
 
 ## Other Credits
 
@@ -1327,6 +1451,7 @@ It is now Friday, the last day of the fair. Despite Harry's presence, Pat and Ma
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [State Fair (musical)](https://en.wikipedia.org/wiki/State_Fair_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/state-fair-4270): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

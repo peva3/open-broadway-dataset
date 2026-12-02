@@ -119,6 +119,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sister Aloysius"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Flynn"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Muller"
+      performer: "Lynda Gravátt"
+      person_id: "70373"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -132,6 +150,10 @@ people:
       person_id: "58311"
     - department: "writing"
       role: "Playwright"
+      name: "John Patrick Shanley"
+      person_id: "58311"
+    - department: "writing"
+      role: "Writer"
       name: "John Patrick Shanley"
       person_id: "58311"
     - department: "direction"
@@ -218,6 +240,30 @@ people:
       role: "Assistant Sound Design"
       name: "Walter Trarbach"
       person_id: "109339"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanakura"
+      person_id: "112316"
   producers:
     - role: "executive producer"
       name: "Greg Holland"
@@ -316,6 +362,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Erika Creagh"
+      person_id: "ibdbp-erikacreagh"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1077,10 +1135,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1133,8 +1191,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Father Flynn | Stevie Ray Dallimore | Understudy/Swing |
 | Father Flynn | Chris McGarry | Understudy/Swing |
 | Mrs. Muller | Caroline Stefanie Clay | Understudy/Swing |
+| Mrs. Muller | Lynda Gravátt | Understudy/Swing |
+| Sister Aloysius | Lizbeth MacKay | Understudy/Swing |
 | Sister James | Nadia Bowers | Understudy/Swing |
 
 ## Cast Replacements
@@ -1170,10 +1231,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Yoshinori Tanakura |
 | Assistant Sound Design | Walter Trarbach |
 | Associate Lighting Design | D M Wood |
+| Associate Scenic Design | Eric Renschler |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
+| Original Music and Sound Design | David Van+Tieghem |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | David Van+Tieghem |
 | assistant scenic designer | Yoshinori Tanakura |
 | assistant sound designer | Walter Trarbach |
@@ -1196,13 +1263,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Bobby Driggers |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Jim Byk |
+| Press Associate | Erika Creagh, Jim Byk |
+| Press Representative | Boneau  Bryan Brown, Jim Byk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
@@ -1310,6 +1378,7 @@ After hearing the news, Aloysius reveals to Sister James that the decisive phone
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doubt: A Parable](https://en.wikipedia.org/wiki/Doubt%3A_A_Parable) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/doubt-392488): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

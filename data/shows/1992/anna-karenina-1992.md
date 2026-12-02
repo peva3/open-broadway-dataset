@@ -345,6 +345,26 @@ people:
       role: "Music Orchestrations"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Kellogg"
+      person_id: "89266"
+    - department: "music"
+      role: "Composer"
+      name: "Daniel Levine"
+      person_id: "20982"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "David Geist"
+      person_id: "21763"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Kellogg"
+      person_id: "89266"
     - department: "direction"
       role: "circle in the square director of development"
       name: "Craig Raia"
@@ -419,6 +439,26 @@ people:
       person_id: "34477"
     - department: "design"
       role: "Hair Design"
+      name: "Michael T Costain"
+      person_id: "79222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fox and Perla"
+      person_id: "34477"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michael T Costain"
       person_id: "79222"
   producers:
@@ -637,10 +677,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -737,9 +777,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | David Geist |
+| Composer | Daniel Levine |
 | Conductor | Nicholas Archer |
+| Lyricist | Peter Kellogg |
 | Music Orchestrations | Peter Matz |
 | Musical Director | Nicholas Archer |
+| Orchestrator | Peter Matz |
 | assistant conductor | David Geist |
 | composer | Daniel Levine |
 | lyricist | Peter Kellogg |
@@ -765,10 +809,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Hair Design | Michael T Costain |
+| Hair Designer | Michael T Costain |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Scenic Design | James Morgan |
+| Scenic Designer | James Morgan |
 | Sound Design | Fox and Perla |
+| Sound Designer | Fox and Perla |
 | costume designer | Carrie Robbins |
 | hair designer | Michael T Costain |
 | lighting designer | Mary Jo Dondlinger |
@@ -870,6 +919,7 @@ Anna's choice of love over duty leads to tragedy:  Her affair with Vronsky is re
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Karenina (musical)](https://en.wikipedia.org/wiki/Anna_Karenina_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anna-karenina-4692): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

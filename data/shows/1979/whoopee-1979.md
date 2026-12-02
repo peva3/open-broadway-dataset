@@ -296,6 +296,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Henry Williams"
+      performer: "Tommy Breslin"
+      person_id: "105717"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Custer, Harriet Underwood"
+      performer: "Spring Fairbank"
+      person_id: "100711"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Morgan"
+      performer: "Sophie Schwab"
+      person_id: "100627"
+      covers: null
+      start: null
+      end: null
+    - character: "Black Eagle, Mort, Judson Morgan, Andy Nab"
+      performer: "Christopher Wynkoop"
+      person_id: "18180"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,12 +347,28 @@ people:
       role: "Music Orchestrator"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gus Kahn"
+      person_id: "42191"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Donaldson"
+      person_id: "109020"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Warner"
+      person_id: "97010"
     - department: "writing"
       role: "source material (based on play)"
       name: "Owen Davis"
       person_id: "86400"
     - department: "writing"
       role: "bookwriter"
+      name: "William Anthony McGuire"
+      person_id: "110182"
+    - department: "writing"
+      role: "Book Writer"
       name: "William Anthony McGuire"
       person_id: "110182"
     - department: "direction"
@@ -399,6 +439,26 @@ people:
       role: "Hair Design"
       name: "Jerry Masarone"
       person_id: "pbp-jerrymasarone"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter M Ehrhardt"
+      person_id: "89306"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Warren E Jenkins"
+      person_id: "109495"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Masarone"
+      person_id: "76420"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -491,6 +551,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "John Bonanni"
+      person_id: "56926"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -576,10 +639,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -652,11 +715,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Andy Nab; Chester Underwood | Rick Pessagno | Understudy/Swing |
+| Black Eagle, Mort, Judson Morgan, Andy Nab | Christopher Wynkoop | Understudy/Swing |
 | Black Eagle; Mort | Brent Saunders | Understudy/Swing |
 | Harriet Underwood | Susan Stroman | Understudy/Swing |
 | Henry Williams | Steven Gelfer | Understudy/Swing |
+| Henry Williams | Tommy Breslin | Understudy/Swing |
 | Jerome Underwood; Judson Morgan | Bill Rowley | Understudy/Swing |
 | Mary Custer | Candy Darling | Understudy/Swing |
+| Mary Custer, Harriet Underwood | Spring Fairbank | Understudy/Swing |
+| Sally Morgan | Sophie Schwab | Understudy/Swing |
 | Sally Morgan | Robin Black | Understudy/Swing |
 | Sheriff Bob Wells | Al Micacchion | Understudy/Swing |
 | Wanenis | Paul M Elkin | Understudy/Swing |
@@ -673,8 +740,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Walter Donaldson |
+| Lyricist | Gus Kahn |
 | Music Orchestrator | Russell Warner |
 | Musical Director | Lynn Crigler |
+| Orchestrator | Russell Warner |
 | composer | Walter Donaldson |
 | dance music arranger | Russell Warner |
 | lyricist | Gus Kahn |
@@ -697,10 +767,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Hair Design | Jerry Masarone |
+| Hair Designer | Masarone |
 | Lighting Design | Peter M Ehrhardt |
+| Lighting Designer | Peter M Ehrhardt |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Warren E Jenkins |
+| Sound Designer | Warren E Jenkins |
 | costume designer | David Toser |
 | hair designer | Masarone |
 | lighting designer | Peter M Ehrhardt |
@@ -729,7 +804,7 @@ No guest appearances recorded.
 | General Manager | Theatre Management Associates, Inc. |
 | General Press Representative | Max Eisen |
 | Press Representative | Francine L Trevens, Irene Gandy |
-| Production Stage Manager | John J Bonanni |
+| Production Stage Manager | John Bonanni, John J Bonanni |
 | Stage Manager | John Beven |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Jo Ann Cifala |
@@ -801,5 +876,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whoopee!](https://en.wikipedia.org/wiki/Whoopee%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/whoopee-3920): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

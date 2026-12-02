@@ -77,6 +77,9 @@ people:
     - role: "Producer"
       name: "Contemporary Productions, Inc., an SFX Entertainment company"
       person_id: "pbp-contemporaryproductionsincansfxentertainmentcompany"
+    - role: "Producer"
+      name: "Contemporary Productions, Inc."
+      person_id: "ibdbp-contemporaryproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -102,6 +105,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Press Representative"
+      name: "Frimark & Thibodeau Associates"
+      person_id: "ibdbp-frimarkthibodeauassociates"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -796,16 +805,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Contemporary Productions, Inc., an SFX Entertainment company |
+| Producer | Contemporary Productions, Inc., Contemporary Productions, Inc., an SFX Entertainment company |
 | producer | Inc. Contemporary Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Todd Grove |
 | General Press Representative | Merle Frimark |
+| Press Representative | Frimark & Thibodeau Associates |
 | Production Stage Manager | Jason Lindhorst |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Todd Grove |
@@ -870,4 +880,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rob-beckers-defending-the-caveman-4290): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

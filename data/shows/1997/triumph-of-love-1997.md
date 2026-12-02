@@ -161,6 +161,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hesione"
+      performer: "Michele Pawk"
+      person_id: "79390"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,8 +210,32 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Jeffrey Stock"
+      person_id: "54357"
+    - department: "music"
+      role: "Lyricist"
+      name: "Susan Birkenhead"
+      person_id: "102034"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick S Brady"
+      person_id: "87255"
     - department: "writing"
       role: "bookwriter"
+      name: "James Magruder"
+      person_id: "51855"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Magruder"
       person_id: "51855"
     - department: "direction"
@@ -260,6 +290,14 @@ people:
       role: "Yale Repertory Theatre Managing Director"
       name: "Victoria Nolan"
       person_id: "107308"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Frances Craig"
+      person_id: "34580"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -348,6 +386,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Emile LaFargue"
       person_id: "30612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wig & Hair Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ruth Pongstaphone"
+      person_id: "97361"
+    - department: "design"
+      role: "Ms. Buckely's Make-Up Design by"
+      name: "B.J. Giwan"
+      person_id: "ibdbp-bjgiwan"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Emile LaFargue"
+      person_id: "30612"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Michael Gottlieb"
+      person_id: "78717"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -455,6 +545,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Associate"
+      name: "Andy Shearer"
+      person_id: "4905"
   orchestra:
     - instrument: "woodwind"
       performer: "Chuck Wilson"
@@ -523,6 +631,14 @@ people:
     - instrument: "Woodwind"
       performer: "Chuck Wilson"
       person_id: "18236"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Patrick S Brady"
+      person_id: "87255"
+      chair: null
+    - instrument: "Horn"
+      performer: "Katie Dennis"
+      person_id: "62748"
       chair: null
   replacements: []
   guest_appearances: []
@@ -729,10 +845,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -793,6 +909,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Agis; Dimas; Harlequin | Tom Plotkin | Understudy/Swing |
 | Corine; Princess Léonide | Christianne Tisdale | Understudy/Swing |
 | Dimas; Harlequin; Hermocrates | Paul Harman | Understudy/Swing |
+| Hesione | Michele Pawk | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -807,7 +924,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Larry Spivack |
-| Conductor | Patrick Brady |
+| Composer | Jeffrey Stock |
+| Conductor | Patrick Brady, Patrick S Brady |
+| Lyricist | Susan Birkenhead |
+| Music Supervisor | Michael Kosarin |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Patrick Brady |
 | Musical Supervisor | Michael Kosarin |
 | Orchestrations | Bruce Coughlin |
@@ -822,11 +943,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Kevin Moriarty |
+| Assistant. to the Choreographer | Frances Craig |
 | Center Stage Artistic Director | Irene Lewis |
 | Center Stage Managing Director | Peter W. Culman |
 | Choreographer | Doug Varone |
 | Director | Michael Mayer |
 | Director of Marketing | Keith Hurd |
+| Marketing Director | Keith Hurd |
 | Yale Repertory Theatre Artistic Director | Stan Wojewodski, Jr. |
 | Yale Repertory Theatre Managing Director | Victoria Nolan |
 | assistant director | Kevin Moriarty |
@@ -839,17 +962,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Fabio Toblini |
 | Assistant Costume Designer | Fabio Toblini |
+| Assistant Lighting Design | Philip Rosenberg |
 | Assistant Lighting Designer | Philip S Rosenberg |
+| Assistant Sound Design | Emile LaFargue |
 | Assistant Sound Designer | Emile LaFargue |
+| Assistant to the Lighting Designer | Michael Gottlieb |
+| Associate Lighting Design | David Weiner |
 | Associate Lighting Designer | David Weiner |
+| Associate Scenic Design | Richard Jaris |
 | Associate Scenic Designer | Richard Jaris |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | Paul Huntley |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-up Design | Ruth Pongstaphone |
+| Make-up Designer | Ruth Pongstaphone |
+| Ms. Buckely's Make-Up Design by | B.J. Giwan |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Ettinger |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
+| Wig & Hair Design by | Paul Huntley |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Fabio Toblini |
 | assistant lighting designer | Philip S Rosenberg |
@@ -877,13 +1013,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Cori Gardner |
 | Casting | Jay Binder |
 | Company Manager | David Auster |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Amy Jacobs, Andy Shearer, Chris Boneau, Jackie Green, John Barlow |
+| Press Associate | Amy Jacobs, Andy Shearer, Jackie Green, John Barlow |
+| Press Representative | Amy Jacobs, Andy Shearer, Boneau  Bryan Brown, Chris Boneau, Jackie Green, John Barlow |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
@@ -905,8 +1042,8 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | William Sloat |
 | Cello | Chungsun Kim |
-| Horn | Kate Dennis |
-| Keyboard | Patrick Brady |
+| Horn | Kate Dennis, Katie Dennis |
+| Keyboard | Patrick Brady, Patrick S Brady |
 | Percussion | Larry Spivack |
 | Trumpet | Terry Szor |
 | Viola | Richard Brice |
@@ -996,6 +1133,7 @@ Resembling a chamber musical more than a traditional book musical, it is based o
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Triumph of Love (musical)](https://en.wikipedia.org/wiki/Triumph_of_Love_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/triumph-of-love-4756): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

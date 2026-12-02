@@ -128,7 +128,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Walter Bagley"
+      performer: "Lee Bergere"
+      person_id: "65564"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew McIntire, Sanford Rutchik"
+      performer: "Humphrey Davis"
+      person_id: "47797"
+      covers: null
+      start: null
+      end: null
+    - character: "Myra Bagley"
+      performer: "Joan de Marrais"
+      person_id: "56066"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Gorshin"
+      performer: "Ray Fulmer"
+      person_id: "pbp-rayfulmer"
+      covers: null
+      start: null
+      end: null
+    - character: "Chuck Kinsey, Jerry Ramsey"
+      performer: "Simm Landres"
+      person_id: "100268"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrea Clithero, Karen Kinsey"
+      performer: "Kelly Wood"
+      person_id: "63114"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -174,6 +210,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Larry Reehling"
+      person_id: "64779"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Harvey"
       person_id: "57667"
   producers:
@@ -238,10 +286,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -314,7 +360,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andrea Clithero, Karen Kinsey | Kelly Wood | Understudy/Swing |
+| Andrew McIntire, Sanford Rutchik | Humphrey Davis | Understudy/Swing |
+| Chuck Kinsey, Jerry Ramsey | Simm Landres | Understudy/Swing |
+| Myra Bagley | Joan de Marrais | Understudy/Swing |
+| Phil Gorshin | Ray Fulmer | Understudy/Swing |
+| Walter Bagley | Lee Bergere | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -340,8 +393,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Larry Reehling |
+| Scenic Designer | Larry Reehling |
 | costume designer | Ann Roth |
 | lighting designer | John Harvey |
 | scenic designer | Larry Reehling |
@@ -389,16 +445,16 @@ A young lawyer buys a Rolls Royce for his pushy wife. In the back is a young fem
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happiness Is Just a Little Thing Called a Rolls Royce](https://en.wikipedia.org/wiki/Happiness_Is_Just_a_Little_Thing_Called_a_Rolls_Royce) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happiness-is-just-a-little-thing-called-a-rolls-royce-3397): opening-night credits, orchestra and understudies.

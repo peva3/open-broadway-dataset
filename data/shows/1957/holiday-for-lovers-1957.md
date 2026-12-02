@@ -125,6 +125,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mary Dean, Connie McDougal"
+      performer: "Ludie Claire"
+      person_id: "70072"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,6 +170,18 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
   producers:
     - role: "Producer"
       name: "Shepard Traube"
@@ -303,6 +321,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Betsy Dean; Margaret Dean | Emily Horsley | Understudy/Swing |
 | Connie McDougal; Mary Dean | Ludi Claire | Understudy/Swing |
 | Henri Berchat; Joe McDougal; Robert Dean | Alan Furlan | Understudy/Swing |
+| Mary Dean, Connie McDougal | Ludie Claire | Understudy/Swing |
 | Paul Gattalin | Robert Drew | Understudy/Swing |
 
 ## Cast Replacements
@@ -329,8 +348,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | John Robert Lloyd |
+| Lighting Designer | John Robert Lloyd |
 | Scenic Design | John Robert Lloyd |
+| Scenic Designer | John Robert Lloyd |
 | costume designer | Helene Pons |
 | scenic designer | John Robert Lloyd |
 
@@ -392,3 +414,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday for Lovers (play)](https://en.wikipedia.org/wiki/Holiday_for_Lovers_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/holiday-for-lovers-2614): opening-night credits, orchestra and understudies.

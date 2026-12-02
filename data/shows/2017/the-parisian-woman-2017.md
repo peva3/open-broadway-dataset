@@ -116,6 +116,10 @@ people:
       role: "Playwright"
       name: "Beau Willimon"
       person_id: "8944"
+    - department: "writing"
+      role: "Writer"
+      name: "Beau Willimon"
+      person_id: "8944"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -212,6 +216,62 @@ people:
       role: "Associate Sound Designer"
       name: "Ken Goodwin"
       person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Broken Chord"
+      person_id: "13052"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tony DiBernardo"
+      person_id: "pbp-tonydibernardo"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Genevieve Beller"
+      person_id: "pbp-genevievebeller"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Brian McMullen"
+      person_id: "pbp-brianmcmullen"
   producers:
     - role: "associate producer"
       name: "Jennifer Ashley Tepper"
@@ -293,6 +353,24 @@ people:
       name: "Chris Boneau"
       person_id: "pbp-chrisboneau"
     - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "FGTM/Joe Watson"
+      person_id: "ibdbp-fgtmjoewatson"
+    - role: "Props Supervisor"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Props Supervisor"
+      name: "Propstar"
+      person_id: "ibdbp-propstar"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Interactive Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra: []
@@ -517,20 +595,34 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Genevieve Beller |
 | Assistant Costume Designer | Genevieve Beller |
+| Assistant Projection Design | Brian McMullen |
 | Assistant Projection Designer | Brian McMullen |
+| Assistant Scenic Design | Tony DiBernardo |
 | Assistant Scenic Designer | Tony DiBernardo |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design | Ken Goodwin |
 | Associate Sound Designer | Ken Goodwin |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-up Design | Tommy Kurzman |
+| Make-up Designer | Tommy Kurzman |
+| Projection Designer | Darrel Maloney |
 | Projections Design | Darrel Maloney |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design and Original Composition | Broken Chord |
+| Sound Designer | Broken Chord |
 | costume design | Jane Greenwood |
 | hair design | Tom Watson |
 | lighting design | Peter Kaczorowski |
@@ -557,11 +649,13 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Alexandra Wolfe |
 | Associate Props Supervisor | John Estep |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Sammy Ledbetter |
-| General Press Representative | Aperture Public Relations, Chris Boneau, Jackie Green, Michelle Farabaugh |
+| General Manager | FGTM/Joe Watson |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jackie Green, Michelle Farabaugh |
+| Interactive Marketing | Serino Coyne |
 | Production Stage Manager | Charles M. Turner III |
-| Props Supervisor | Kathy FabianPropstar |
+| Props Supervisor | Kathy Fabian, Kathy FabianPropstar, Propstar |
 | Stage Manager | William H Lang |
 
 ## Orchestra
@@ -622,4 +716,5 @@ Chloe, a socialite armed with charm and wit, comes to terms with politics, her p
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Parisian Woman](https://en.wikipedia.org/wiki/The_Parisian_Woman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/parisianwomanopening): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-parisian-woman-515423): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

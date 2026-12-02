@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Capt. Allard"
+      performer: "H. Richard Young"
+      person_id: "ibdbp-hrichardyoung"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "John \"Ice\" Walker; Omar Blinker"
       performer: "Hollis Barnes"
@@ -243,6 +250,30 @@ people:
       role: "Hair Design"
       name: "Dorman Allison"
       person_id: "24782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Martino"
+      person_id: "87817"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - department: "design"
+      role: "Principal Designer for NYSF"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Principal Costume Designer for NYSF"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -256,6 +287,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "advertising"
       name: "Don Josephson"
@@ -311,6 +345,9 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,10 +478,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -481,6 +518,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Blanca | Chu Chu Malave |
 | Capt. Allard | Richard H Young |
+| Capt. Allard | H. Richard Young |
 | Charlie "Longshoe" Murphy | Joseph Carberry |
 | Clark Davis | William Carden |
 | Clark Davis | David Hausman |
@@ -535,9 +573,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Martino |
+| Costume Designer | Paul Martino |
 | Hair Design | Dorman Allison |
+| Hair Designer | Dorman Allison |
 | Lighting Design | Spencer Mosse |
+| Lighting Designer | Spencer Mosse |
+| Principal Costume Designer for NYSF | Theoni V Aldredge |
+| Principal Designer for NYSF | Santo Loquasto |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Paul Martino |
 | hair designer | Dorman Allison |
 | lighting designer | Spencer Mosse |
@@ -548,7 +592,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -556,7 +600,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Alan Chilly, Jeff Hamlin |
 | Company Manager | Patricia Carney |
 | General Manager | Robert Kamlot |
@@ -627,5 +671,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Short Eyes (play)](https://en.wikipedia.org/wiki/Short_Eyes_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/short-eyes-3467): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

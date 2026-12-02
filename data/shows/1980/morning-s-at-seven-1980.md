@@ -216,6 +216,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Esther Crampton"
+      performer: "Frances Helm"
+      person_id: "34663"
+      covers: null
+      start: null
+      end: null
+    - character: "Homer Bolton"
+      performer: "Robert Moberly"
+      person_id: "94556"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -271,6 +283,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
@@ -321,6 +349,24 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Barbara Darwall"
+      person_id: "8195"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -617,10 +663,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -690,7 +736,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Aaronetta Gibbs; Cora Swanson; Esther Crampton; Ida Bolton | Harriet Rogers | Understudy/Swing |
 | Carl Bolton; David Crampton; Theodore Swanson | Jonathan Farwell | Understudy/Swing |
+| Esther Crampton | Frances Helm | Understudy/Swing |
 | Homer Bolton | Daniel Ziske | Understudy/Swing |
+| Homer Bolton | Robert Moberly | Understudy/Swing |
 | Myrtle Brown | Martha Miller | Understudy/Swing |
 
 ## Cast Replacements
@@ -717,9 +765,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Linda Fisher |
+| Costume Designer | Linda Fisher |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Linda Fisher |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -737,10 +789,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
+| Company Manager | Barbara Darwall |
 | General Manager | Barbara Darwall |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Press Representative | Becky Flora, Cindy Valk, David LeShay |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Ellen Raphael |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -814,5 +868,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mornings-at-seven-3697): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

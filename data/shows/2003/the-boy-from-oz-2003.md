@@ -441,6 +441,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Peter Allen"
+      performer: "Michael Halling"
+      person_id: "78745"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Garland"
+      performer: "Victoria Lecta Cave"
+      person_id: "107293"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice the Rockette"
+      performer: "Kelly Crandall"
+      person_id: "63079"
+      covers: null
+      start: null
+      end: null
+    - character: "Member of Trio"
+      performer: "Naleah Dey"
+      person_id: "83336"
+      covers: null
+      start: null
+      end: null
+    - character: "Member of Trio, Alice the Rockette"
+      performer: "Pamela Jordan"
+      person_id: "86649"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy"
+      performer: "Jess LeProtto"
+      person_id: "55081"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -500,8 +536,28 @@ people:
       role: "Dance Music Arrangements"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Allen"
+      person_id: "88997"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Allen"
+      person_id: "88997"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Incidental music and vocal arranger"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
     - department: "writing"
       role: "bookwriter"
+      name: "Martin Sherman"
+      person_id: "75362"
+    - department: "writing"
+      role: "Book Writer"
       name: "Martin Sherman"
       person_id: "75362"
     - department: "direction"
@@ -532,6 +588,10 @@ people:
       role: "Technical Director"
       name: "David Benken"
       person_id: "21536"
+    - department: "direction"
+      role: "Director"
+      name: "Philip William McKinley"
+      person_id: "89874"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -652,6 +712,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Hilary Manners"
       person_id: "46961"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Patterson"
+      person_id: "79053"
   producers:
     - role: "producer"
       name: "Ben Gannon"
@@ -735,6 +823,15 @@ people:
     - role: "Company Manager"
       name: "Mark Shacket"
       person_id: "pbp-markshacket"
+    - role: "Casting"
+      name: "Dave Clemmons Casting"
+      person_id: "21396"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -863,6 +960,18 @@ people:
     - instrument: "Violin"
       performer: "Cecelia Hobbs Gardner"
       person_id: "15554"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randy Andos"
+      person_id: "91347"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ken Dybisz"
+      person_id: "63153"
+      chair: null
+    - instrument: "Guitars"
+      performer: "J McGeehan"
+      person_id: "49634"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1481,10 +1590,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1577,14 +1686,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alice the Rockette | Kelly Crandall | Understudy/Swing |
+| Boy | Jess LeProtto | Understudy/Swing |
 | Boy (Young Peter) | P J Verhoest | Understudy/Swing |
 | Dee Anthony; Dick Woolnough | Matthew Stocke | Understudy/Swing |
 | Greg Connell; Peter Allen | Brad Anderson | Understudy/Swing |
 | Greg Connell; Peter Allen | John Hill | Understudy/Swing |
 | Judy Garland | Stephanie Kurtzuba | Understudy/Swing |
+| Judy Garland | Victoria Lecta Cave | Understudy/Swing |
 | Judy Garland; Liza Minnelli | Heather Laws | Understudy/Swing |
 | Liza Minnelli | Tari Kelly | Understudy/Swing |
 | Marion Woolnough | Leslie Alexander | Understudy/Swing |
+| Member of Trio | Naleah Dey | Understudy/Swing |
+| Member of Trio, Alice the Rockette | Pamela Jordan | Understudy/Swing |
+| Peter Allen | Michael Halling | Understudy/Swing |
 | Peter Allen; Greg Connell | Kevin Spirtas | Understudy/Swing |
 | Swing | Todd Anderson | Understudy/Swing |
 | Swing | Jessica Hartman | Understudy/Swing |
@@ -1616,9 +1731,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jim Laev |
+| Composer | Peter Allen |
 | Conductor | Patrick Vaccariello |
 | Dance Music Arrangements | Mark Hummel |
 | Incidental Music and Vocal Arrangements | Patrick Vaccariello |
+| Incidental music and vocal arranger | Patrick Vaccariello |
+| Lyricist | Peter Allen |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Michael Gibson |
 | associate conductor | Jim Laev |
@@ -1636,7 +1755,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Jessica Hartman |
 | Choreographer | Joey McKneely |
-| Director | Philip Wm. McKinley |
+| Director | Philip William McKinley, Philip Wm. McKinley |
 | Technical Director | David Benken |
 | assistant choreographer | Jessica Hartman |
 | choreographer | Joey McKneely |
@@ -1647,16 +1766,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Brian Russman, Kevin Draves, Philip Heckman, Rachel Attridge |
-| Assistant Lighting Design | Hilary Manners, Michael Jones, Traci Klainer |
+| Assistant Lighting Design | Hilary Manners, Michael Jones, Michael Patterson, Traci Klainer |
 | Assistant Scenic Design | Atkin Pace, Evan Alexander, Thomas Peter Sarr |
 | Associate Costume Design | Scott Traugott |
 | Associate Lighting Design | Michelle Habeck |
 | Associate Scenic Design | David Peterson |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | Michael Patterson |
@@ -1681,15 +1805,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Tina M Newhauser |
 | Associate Company Manager | Connie Yung |
-| Casting | Dave Clemmons, Joseph McConnell |
+| Casting | Dave Clemmons, Dave Clemmons Casting, Joseph McConnell |
 | Company Manager | Lane Marsh, Mark Shacket |
 | General Manager | Albert Poland |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Joe Perrotta |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Joe Perrotta |
 | Production Stage Manager | Eileen F Haggerty |
 | Stage Manager | Richard Rauscher |
 | advertising | Inc. Serino Coyne |
@@ -1709,12 +1833,12 @@ No guest appearances recorded.
 | Bass | Cary Potts |
 | Cello | Mairi Dorman Phaneuf, Vivian Israel |
 | Drums | Brian Brake |
-| Guitars | JJ McGeehan |
+| Guitars | J McGeehan, JJ McGeehan |
 | Keyboards | Jim Laev, Mark Berman |
 | Lead Trumpet | Jeffrey Kievit |
 | Percussion | Dan McMillan |
-| Reeds | Ben Kono, Don McGeen, Kenneth Dybisz, Ted Nash |
-| Trombone | Clint Sharman |
+| Reeds | Ben Kono, Don McGeen, Ken Dybisz, Kenneth Dybisz, Ted Nash |
+| Trombone | Clint Sharman, Randy Andos |
 | Trombones | Randall Andos |
 | Trumpet | Earl Gardner, Tino Gagliardi |
 | Violin | Cecelia Hobbs Gardner, Fritz Krakowski, Nina Evtuhov, Victor Heifets, Wende Namkung |
@@ -1836,6 +1960,7 @@ Peter returns to Australia and tries to tell his mother about his illness, but u
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boy from Oz](https://en.wikipedia.org/wiki/The_Boy_from_Oz) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boy-from-oz-13424): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

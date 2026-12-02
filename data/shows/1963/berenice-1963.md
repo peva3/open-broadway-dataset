@@ -125,6 +125,14 @@ people:
       role: "Costume Design"
       name: "Diane Esmond"
       person_id: "23374"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Diane Esmond"
+      person_id: "23374"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Diane Esmond"
+      person_id: "23374"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -146,6 +154,9 @@ people:
       name: "Edy Nichola"
       person_id: "28629"
     - role: "Press"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "Press Representative"
       name: "Martin Feinstein"
       person_id: "75249"
   orchestra: []
@@ -280,7 +291,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Diane Esmond |
+| Costume Designer | Diane Esmond |
 | Scenic Design | Diane Esmond |
+| Scenic Designer | Diane Esmond |
 | scenic designer | Diane Esmond |
 
 ## Producing and Management
@@ -296,6 +309,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press | Martin Feinstein |
+| Press Representative | Martin Feinstein |
 | Stage Manager | Edy Nichola |
 | press representative | Martin Feinstein |
 | stage manager | Edy Nichola |
@@ -342,3 +356,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bérénice](https://en.wikipedia.org/wiki/B%C3%A9r%C3%A9nice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/berenice-3038): opening-night credits, orchestra and understudies.

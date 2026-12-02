@@ -123,6 +123,10 @@ people:
       role: "Hudson Guild Theatre Producing Director"
       name: "David Kerry Heefner"
       person_id: "21914"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Bonnie G Timmermann"
+      person_id: "12414"
     - department: "design"
       role: "costume designer"
       name: "David Murin"
@@ -163,6 +167,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Eduardo Sicangco"
       person_id: "27628"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
   producers:
     - role: "producer"
       name: "Ken Marsolais"
@@ -340,7 +360,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting Director | Bonnie Timmermann |
+| Casting Director | Bonnie G Timmermann, Bonnie Timmermann |
 | Director | Colleen Dewhurst |
 | Hudson Guild Theatre Producing Director | David Kerry Heefner |
 | casting director | Bonnie G Timmermann |
@@ -352,9 +372,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Eduardo Sicangco |
 | Costume Design | David Murin |
+| Costume Designer | David Murin |
 | Lighting Design | Robby Monk |
+| Lighting Designer | Robby Monk |
 | Scenic Design | James Leonard Joy |
+| Scenic Designer | James Leonard Joy |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant scenic designer | Eduardo Sicangco |
 | costume designer | David Murin |
 | lighting designer | Robby Monk |
@@ -433,3 +457,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ned-and-jack-4139): opening-night credits, orchestra and understudies.

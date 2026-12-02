@@ -200,6 +200,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Big Mama"
+      performer: "Patricia Grove"
+      person_id: "ibdbp-patriciagrove"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Baugh, Rev. Tooker"
+      performer: "Charles Kindl"
+      person_id: "16567"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret, Mae"
+      performer: "Sara Croft"
+      person_id: "ibdbp-saracroft"
+      covers: null
+      start: null
+      end: null
+    - character: "Dixie"
+      performer: "Diana Barrows"
+      person_id: "23246"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -243,6 +267,18 @@ people:
       role: "Lighting Design"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -256,6 +292,9 @@ people:
     - role: "Original Producer"
       name: "The American Shakespeare Theatre"
       person_id: "pbp-theamericanshakespearetheatre"
+    - role: "Producer"
+      name: "ANTA (Robert Whitehead, Managing Director)"
+      person_id: "ibdbp-antarobertwhiteheadmanagingdirector"
   crew:
     - role: "production stage manager"
       name: "Edward P Dimond"
@@ -296,6 +335,18 @@ people:
     - role: "Company Manager"
       name: "Richard E. Schneider"
       person_id: "pbp-richardeschneider"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Production Stage Manager"
+      name: "Edward P Dimond"
+      person_id: "28188"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "Associate Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,10 +447,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -464,10 +515,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Big Daddy | William Larsen | Understudy/Swing |
 | Big Mama | Carol Gustafson | Understudy/Swing |
+| Big Mama | Patricia Grove | Understudy/Swing |
 | Brick | Michael Zaslow | Understudy/Swing |
+| Dixie | Diana Barrows | Understudy/Swing |
 | Dixie | Amy Borress | Understudy/Swing |
+| Dr. Baugh, Rev. Tooker | Charles Kindl | Understudy/Swing |
 | Dr. Baugh; Rev. Tooker | Robert Horen | Understudy/Swing |
 | Mae; Maggie | Caroline McWilliams | Understudy/Swing |
+| Margaret, Mae | Sara Croft | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -493,8 +548,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | Jane Greenwood |
 | lighting designer | Marc B Weiss |
 | scenic designer | John Conklin |
@@ -504,7 +562,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The American Shakespeare Theatre |
-| Producer | The American National Theatre and Academy |
+| Producer | ANTA (Robert Whitehead, Managing Director), The American National Theatre and Academy |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -513,11 +571,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
-| Associate Press Representative | Patricia Krawitz |
+| Associate Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Company Manager | Richard E. Schneider |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Seymour Krawitz |
-| Stage Manager | Edward P Dimond, Robert Horen |
+| Production Stage Manager | Edward P Dimond |
+| Stage Manager | Charles Kindl, Edward P Dimond, Robert Horen |
 | advertising | Lawrence Weiner And Associates |
 | associate press representative | Patricia McLean Krawitz |
 | general manager | Oscar Olesen |
@@ -580,5 +639,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cat-on-a-hot-tin-roof-anta-playhouse-vault-0000005262): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cat-on-a-hot-tin-roof-3470): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -334,6 +334,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Macduff's Son"
+      performer: "Henry Hodges"
+      person_id: "46185"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -429,6 +435,22 @@ people:
       role: "Associate Sound Design"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Composition and Sound Design"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Video and Projection Design"
+      name: "Lorna Heavey"
+      person_id: "68686"
   producers:
     - role: "producer (original producer)"
       name: "Chichester Festival Theatre"
@@ -469,6 +491,12 @@ people:
     - role: "Producer"
       name: "Brooklyn Academy of Music"
       person_id: "pbp-brooklynacademyofmusic"
+    - role: "Producer"
+      name: "Terri & Timothy Childs"
+      person_id: "ibdbp-territimothychilds"
+    - role: "Producer"
+      name: "BAM"
+      person_id: "ibdbp-bam"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -542,6 +570,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -774,10 +808,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -856,6 +890,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lennox | Christopher Patrick Nolan | Understudy/Swing |
 | Macbeth | Tim Treloar | Understudy/Swing |
 | Macduff | Mark Rawlings | Understudy/Swing |
+| Macduff's Son | Henry Hodges | Understudy/Swing |
 | Ross; Second Murderer | Oliver Birch | Understudy/Swing |
 | Seyton, a Porter; Young Seyward | Hywel John | Understudy/Swing |
 | Witches | Sophie Hunter | Understudy/Swing |
@@ -894,12 +929,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Paul Miller |
 | Associate Lighting Design | Paul Miller |
 | Associate Sound Design | Christopher Cronin |
+| Composition and Sound Design | Adam Cork |
 | Costume Design | Anthony Ward |
 | Lighting Design | Howard Harrison |
+| Lighting Designer | Howard Harrison |
 | Sound Design | Adam Cork |
 | Video Art and Projection Design | Lorna Heavey |
+| Video and Projection Design | Lorna Heavey |
 | assistant lighting designer | Paul Miller |
 | lighting designer | Howard Harrison |
 | production designer | Anthony Ward |
@@ -909,7 +948,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adriana Mnuchin, Bill Ballard, Brooklyn Academy of Music, David Mirvish, Duncan C Weldon, Emanuel Azenberg, Jeffrey Archer, Paul Elliott, Rodger Hess, Terri B. Childs, Timothy Childs |
+| Producer | Adriana Mnuchin, BAM, Bill Ballard, Brooklyn Academy of Music, David Mirvish, Duncan C Weldon, Emanuel Azenberg, Jeffrey Archer, Paul Elliott, Rodger Hess, Terri & Timothy Childs, Terri B. Childs, Timothy Childs |
 | producer | Duncan C Weldon |
 | producer (original producer) | Chichester Festival Theatre |
 
@@ -918,12 +957,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Jack Bowdan, Jay Binder |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Laura Levis, Sarah Coates |
 | Company Manager | John E Gendron |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Jane Pole |
 | Stage Manager | Lorna Seymour |
 | UK Production Manager | Dan Watkins, The Production Desk, Ltd. |
@@ -1009,6 +1048,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-lyceum-theatre-vault-0000007082): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/macbeth-478134): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

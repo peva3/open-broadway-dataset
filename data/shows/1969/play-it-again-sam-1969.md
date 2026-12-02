@@ -180,6 +180,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bogey"
+      performer: "John Dark"
+      person_id: "pbp-johndark"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -189,6 +195,10 @@ people:
       person_id: "112112"
     - department: "writing"
       role: "Playwright"
+      name: "Woody Allen"
+      person_id: "112112"
+    - department: "writing"
+      role: "Writer"
       name: "Woody Allen"
       person_id: "112112"
     - department: "direction"
@@ -221,6 +231,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -282,6 +304,15 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -446,6 +477,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bogey | John Dark | Understudy/Swing |
 | Bogey; Dick Christie | Ted Tinling | Understudy/Swing |
 | Gina; Vanessa | Barbara Press | Understudy/Swing |
 | Nancy | Diana Walker | Understudy/Swing |
@@ -478,8 +510,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Ann Roth |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
@@ -498,12 +533,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Company Manager | Hugh McGauley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Assistant | Sandra Manley |
-| Press Representative | Leo Stern |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Ted Tinling |
 | advertising | Fred Golden |
@@ -563,4 +598,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Play It Again, Sam (play)](https://en.wikipedia.org/wiki/Play_It_Again%2C_Sam_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/play-it-again-sam-2849): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

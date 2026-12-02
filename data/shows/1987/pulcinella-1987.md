@@ -29,7 +29,126 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Pulcinella"
+      performer: "Massimo Ranieri"
+      person_id: "ibdbp-massimoranieri"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollina Biancolelli"
+      performer: "Aide Aste"
+      person_id: "ibdbp-aideaste"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Caterina"
+      performer: "Amalija Tomassini Barbarossa"
+      person_id: "ibdbp-amalijatomassinibarbarossa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrea Calcese"
+      performer: "Tommaso Bianco"
+      person_id: "ibdbp-tommasobianco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Renzino"
+      performer: "Salvatore Chiosi"
+      person_id: "ibdbp-salvatorechiosi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humpback"
+      performer: "Francesco De Rosa"
+      person_id: "ibdbp-francescoderosa"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guitar player"
+      performer: "Mauro Di Domenico"
+      person_id: "ibdbp-maurodidomenico"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Comic"
+      performer: "Orlando Forioso"
+      person_id: "ibdbp-orlandoforioso"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiberio Fiorilli"
+      performer: "Franco Javarone"
+      person_id: "ibdbp-francojavarone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flut player"
+      performer: "Domenico Maglionico"
+      person_id: "ibdbp-domenicomaglionico"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michel Baron"
+      performer: "Giuliano Manetti"
+      person_id: "ibdbp-giulianomanetti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angelica"
+      performer: "Antonella Monetti"
+      person_id: "ibdbp-antonellamonetti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aniello"
+      performer: "Vittorio Petito"
+      person_id: "ibdbp-vittoriopetito"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aniello"
+      performer: "Massimo Tisci"
+      person_id: "ibdbp-massimotisci"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giuseppe"
+      performer: "Beppe Tosco"
+      person_id: "ibdbp-beppetosco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Palmariello"
+      performer: "Luigi Uzzo"
+      person_id: "ibdbp-luigiuzzo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Calcese's Sister"
+      performer: "Anna Walter"
+      person_id: "ibdbp-annawalter"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -50,6 +169,18 @@ people:
       role: "Director"
       name: "Maurizio Scaparro"
       person_id: "77270"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roberto Francia"
+      person_id: "ibdbp-robertofrancia"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emanuele Luzzati"
+      person_id: "ibdbp-emanueleluzzati"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gino Potini"
+      person_id: "ibdbp-ginopotini"
   producers:
     - role: "producer"
       name: "Italian Cultural Institute"
@@ -66,7 +197,10 @@ people:
     - role: "Original Producer"
       name: "Teatro di Roma"
       person_id: "103154"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Amadeo Frati"
+      person_id: "ibdbp-amadeofrati"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -103,16 +237,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -152,7 +283,27 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Andrea Calcese | Tommaso Bianco |
+| Angelica | Antonella Monetti |
+| Aniello | Massimo Tisci |
+| Aniello | Vittorio Petito |
+| Apollina Biancolelli | Aide Aste |
+| Calcese's Sister | Anna Walter |
+| Caterina | Amalija Tomassini Barbarossa |
+| Comic | Orlando Forioso |
+| Flut player | Domenico Maglionico |
+| Giuseppe | Beppe Tosco |
+| Guitar player | Mauro Di Domenico |
+| Humpback | Francesco De Rosa |
+| Michel Baron | Giuliano Manetti |
+| Palmariello | Luigi Uzzo |
+| Pulcinella | Massimo Ranieri |
+| Renzino | Salvatore Chiosi |
+| Tiberio Fiorilli | Franco Javarone |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -179,7 +330,11 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Emanuele Luzzati |
+| Lighting Designer | Gino Potini |
+| Scenic Designer | Roberto Francia |
 
 ## Producing and Management
 
@@ -192,7 +347,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Amadeo Frati |
 
 ## Orchestra
 
@@ -221,18 +378,17 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pulcinella-4477): opening-night credits, orchestra and understudies.

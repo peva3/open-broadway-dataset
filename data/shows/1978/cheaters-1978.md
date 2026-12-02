@@ -168,6 +168,18 @@ people:
       role: "Lighting Design"
       name: "Ian Calderon"
       person_id: "47902"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence King"
+      person_id: "65331"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ian Calderon"
+      person_id: "47902"
   producers:
     - role: "associate producer"
       name: "Donald Tick"
@@ -233,6 +245,12 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "Advertising"
+      name: "Matthew Serino & Associates"
+      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,8 +378,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
 | Scenic Design | Lawrence S King |
+| Scenic Designer | Lawrence King |
 | costume designer | Jane Greenwood |
 | lighting designer | Ian Calderon |
 | scenic designer | Lawrence King |
@@ -379,9 +400,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino |
+| Advertising | Matthew Serino, Matthew Serino & Associates |
 | Casting Consultant | Elizabeth R Woodman |
-| Company Manager | Rob Wallner |
+| Company Manager | Rob Wallner, Robert H Wallner |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Arlene Grayson, Steve Scott |
@@ -437,3 +458,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cheaters-4037): opening-night credits, orchestra and understudies.

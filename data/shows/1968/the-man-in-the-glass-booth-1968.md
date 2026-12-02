@@ -230,6 +230,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jack, Marowski, Sam, Landau"
+      performer: "Walter Allen"
+      person_id: "108913"
+      covers: null
+      start: null
+      end: null
+    - character: "Durer, Guard"
+      performer: "Robert Anthony"
+      person_id: "93697"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge"
+      performer: "Clinton Atkinson"
+      person_id: "19153"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -273,6 +291,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer (in association with)"
       name: "Glasshouse Productions"
@@ -289,6 +319,9 @@ people:
     - role: "Producer"
       name: "Leslie Ogden"
       person_id: "66741"
+    - role: "Producer"
+      name: "Ivor David Balding & Associates, Ltd."
+      person_id: "ibdbp-ivordavidbaldingassociatesltd"
   crew:
     - role: "production stage manager"
       name: "John Drew Devereaux"
@@ -430,10 +463,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -505,6 +538,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arthur Goldman | John Coe | Understudy/Swing |
 | Charlie Cohn; Jack; Rudin; Tzelniker; Marowski | Ben Kapen | Understudy/Swing |
 | Dr. Kessel; Presiding Judge; Prosecutor | Martin Rudy | Understudy/Swing |
+| Durer, Guard | Robert Anthony | Understudy/Swing |
+| Jack, Marowski, Sam, Landau | Walter Allen | Understudy/Swing |
+| Judge | Clinton Atkinson | Understudy/Swing |
 | Mrs. Lehmann; Mrs. Rosen | Florence Tarlow | Understudy/Swing |
 
 ## Cast Replacements
@@ -535,8 +571,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
@@ -545,7 +584,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Edward M. Meyers, Ivor David Balding &amp; Associates, Ltd., Leslie Ogden |
+| Producer | Edward M. Meyers, Ivor David Balding & Associates, Ltd., Ivor David Balding &amp; Associates, Ltd., Leslie Ogden |
 | producer | Leslie Ogden |
 | producer (in association with) | Glasshouse Productions |
 
@@ -608,5 +647,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man in the Glass Booth](https://en.wikipedia.org/wiki/The_Man_in_the_Glass_Booth) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-in-the-glass-booth-3412): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

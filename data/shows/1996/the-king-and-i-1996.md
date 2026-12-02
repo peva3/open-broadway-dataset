@@ -771,6 +771,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Shawn Ku"
+      person_id: "99589"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Kam Cheng"
+      person_id: "61723"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Wesley Fine"
+      person_id: "pbp-wesleyfine"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marc Gwinn"
+      person_id: "pbp-marcgwinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Melissa Ashley Ho"
+      person_id: "pbp-melissaashleyho"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mayumi Saito"
+      person_id: "pbp-mayumisaito"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Yasushi Tanaka"
+      person_id: "pbp-yasushitanaka"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Zhang Zhenjun"
+      person_id: "pbp-zhangzhenjun"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Jeremy Chu"
+      person_id: "pbp-jeremychu"
+      covers: null
+      start: null
+      end: null
+    - character: "The King of Siam"
+      performer: "Randall Duk Kim"
+      person_id: "91289"
+      covers: null
+      start: null
+      end: null
+    - character: "The King of Siam, The Kralahome"
+      performer: "Ronobir Lahiri"
+      person_id: "pbp-ronobirlahiri"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Cornilla Luna"
+      person_id: "pbp-cornillaluna"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Doan MacKenzie"
+      person_id: "23683"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Orton"
+      performer: "Graeme Malcolm"
+      person_id: "41758"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Mary McGuinness"
+      person_id: "pbp-marymcguinness"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Kenji Miyata"
+      person_id: "63269"
+      covers: null
+      start: null
+      end: null
+    - character: "The Kralahome"
+      performer: "James Saito"
+      person_id: "52123"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Martín Solá"
+      person_id: "75439"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -822,10 +936,30 @@ people:
       role: "Musical Supervisor"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Landon"
       person_id: "72510"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director"
       name: "Christopher Renshaw"
@@ -870,6 +1004,18 @@ people:
       role: "Assistant to the Director"
       name: "Jonathan Bernstein"
       person_id: "59097"
+    - department: "direction"
+      role: "Jerome Robbins' choreography supervised by"
+      name: "Susan Kikuchi"
+      person_id: "102120"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Scott Rink"
+      person_id: "99044"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Rebecca Rigert"
+      person_id: "pbp-rebeccarigert"
     - department: "design"
       role: "scenic designer"
       name: "Brian Thomson"
@@ -946,6 +1092,34 @@ people:
       role: "Associate Sound Design"
       name: "Jason P Krueger"
       person_id: "53169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Brian Thomson"
+      person_id: "12963"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Roger Kirk"
+      person_id: "95406"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nigel Levings"
+      person_id: "84818"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -989,6 +1163,12 @@ people:
     - role: "Associate Producer"
       name: "Hal Luftig"
       person_id: "42913"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Executive Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1086,6 +1266,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Tripp Phillips"
       person_id: "106182"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Martindale"
+      person_id: "63094"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "bass"
       performer: "Bill Ellison"
@@ -1230,6 +1419,10 @@ people:
     - instrument: "Violin"
       performer: "Darryl Kubian"
       person_id: "pbp-darrylkubian"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Jeff Caswell"
+      person_id: "54152"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2290,10 +2483,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2427,23 +2620,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anna Leonowens | Kay McClelland | Understudy/Swing |
 | Anna Leonowens | Barbara McCulloh | Understudy/Swing |
+| Captain Orton | Graeme Malcolm | Understudy/Swing |
 | Captain Orton | Guy Paul | Understudy/Swing |
 | Lady Thiang | Yolanda Tolentino | Understudy/Swing |
+| Lun Tha | Doan MacKenzie | Understudy/Swing |
+| Lun Tha | Martín Solá | Understudy/Swing |
 | Lun Tha | Paolo Montalban | Understudy/Swing |
 | Lun Tha | Benjamin Bryant | Understudy/Swing |
 | Partial Swing | John Bantay | Understudy/Swing |
+| Partial Swing | Zhang Zhenjun | Understudy/Swing |
 | Partial Swing; Lady Thiang | Lydia Gaston | Understudy/Swing |
+| Prince Chulalongkorn | Kenji Miyata | Understudy/Swing |
+| Prince Chulalongkorn | Jeremy Chu | Understudy/Swing |
 | Sir Edward Ramsey | John Curless | Understudy/Swing |
 | Swing | Susan Kikuchi | Understudy/Swing |
 | Swing | Devanand N Janki | Understudy/Swing |
 | Swing | Joan Tsao | Understudy/Swing |
 | Swing; Louis Leonowens | Jonathan Giordano | Understudy/Swing |
+| The King of Siam | Randall Duk Kim | Understudy/Swing |
 | The King of Siam | Raul Aranas | Understudy/Swing |
+| The King of Siam, The Kralahome | Ronobir Lahiri | Understudy/Swing |
 | The King of Siam; The Kralahome | Paul Nakauchi | Understudy/Swing |
 | The Kralahome | Alan Muraoka | Understudy/Swing |
+| The Kralahome | James Saito | Understudy/Swing |
 | Tuptim | Carol To | Understudy/Swing |
+| Tuptim | Kam Cheng | Understudy/Swing |
+| Tuptim | Cornilla Luna | Understudy/Swing |
 | Tuptim | Kamryn Loy | Understudy/Swing |
+| Tuptim | Mary McGuinness | Understudy/Swing |
+| Understudy/Swing | Shawn Ku | Understudy/Swing |
+| Understudy/Swing | Marc Gwinn | Understudy/Swing |
+| Understudy/Swing | Mayumi Saito | Understudy/Swing |
+| Understudy/Swing | Melissa Ashley Ho | Understudy/Swing |
+| Understudy/Swing | Wesley Fine | Understudy/Swing |
+| Understudy/Swing | Yasushi Tanaka | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2504,9 +2716,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Bruce Coughlin |
+| Additional orchestrations by | Bruce Coughlin |
 | Associate Conductor | Cherie Rosen |
+| Composer | Richard Rodgers |
 | Conductor | Michael Rafter |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrator | Robert Russell Bennett |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Michael Rafter |
 | Musical Supervisor | Eric Stern |
 | composer | Richard Rodgers |
@@ -2522,9 +2738,11 @@ No guest appearances recorded.
 | --- | --- |
 | "Royal Dance Before The King" / "Procession of the White Elephant" Choreography | Lar Lubovitch |
 | Assistant to the Director | Jonathan Bernstein |
+| Assistant. to the Choreographer | Rebecca Rigert, Scott Rink |
 | Choreographer | Jerome Robbins |
 | Director | Christopher Renshaw |
 | Jerome Robbins' Choreography Supervisor | Susan Kikuchi |
+| Jerome Robbins' choreography supervised by | Susan Kikuchi |
 | Musical staging | Lar Lubovitch |
 | assistant to the choreographer | Scott Rink |
 | assistant to the director | Jonathan Bernstein |
@@ -2537,14 +2755,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Nancy Palmatier |
-| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
 | Associate Scenic Design | Patrick Fahey |
 | Associate Sound Design | Jason P Krueger |
 | Costume Design | Roger Kirk |
+| Costume Designer | Roger Kirk |
 | Hair and Wig Design | David H Lawrence |
+| Hair and Wig Design by | David H Lawrence |
 | Lighting Design | Nigel Levings |
+| Lighting Designer | Nigel Levings |
 | Scenic Design | Brian Thomson |
+| Scenic Designer | Brian Thomson |
 | Sound Design | Lewis Mead, Tony Meola |
+| Sound Designer | Lewis Mead, Tony Meola |
 | associate costume designer | Nancy Palmatier |
 | associate lighting designer | Michael Baldassari |
 | associate scenic designer | Patrick Fahey |
@@ -2560,8 +2783,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Abbey Butler, Hal Luftig, Melvyn J. Estrin |
-| Executive Producer | David, Strong, Warner, Inc. |
-| Producer | James M Nederlander, John Frost, Perseus Productions, The Adelaide Festival Centre, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
+| Executive Producer | David, Strong, Warner, Inc., Dodger Productions |
+| Producer | Dodger Productions, James M Nederlander, John Frost, Perseus Productions, The Adelaide Festival Centre, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | associate producer | Hal Luftig |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Perseus Productions |
@@ -2571,9 +2794,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Matthew Shepard |
-| Assistant Stage Manager | Donna A Drake, Kelly A Martindale, Tripp Phillips |
+| Assistant Stage Manager | Donna A Drake, Kelly A Martindale, Kelly Martindale, Tripp Phillips |
 | Associate General Manager | Robert C Strickstein |
 | Casting | Jay Binder |
 | Company Manager | Sandra Carlson |
@@ -2582,7 +2805,7 @@ No guest appearances recorded.
 | Hong Kong Casting | Patricia Kelly Pao |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Cindy Valk, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Cindy Valk, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein, Karen Armstrong |
 | Stage Manager | Karen Armstrong |
 | advertising | Inc. Serino Coyne |
@@ -2614,6 +2837,7 @@ No guest appearances recorded.
 | Oboe | Rich Dallessio |
 | Percussion | James Baker |
 | Trombone | Dick Clark, Jeff Caswell |
+| Trombone/Tuba | Jeff Caswell |
 | Trumpet | Alex Holten, Chuck Olsen |
 | Viola | Crystal Garner |
 | Violin | Darryl Kubian, Roy Lewis, Shinwon Kim |
@@ -2731,6 +2955,7 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-king-and-i-4673): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

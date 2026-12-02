@@ -137,12 +137,20 @@ people:
       role: "Composer"
       name: "Jason Carr"
       person_id: "53111"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jason Carr"
+      person_id: "53111"
     - department: "writing"
       role: "playwright"
       name: "Henrik Ibsen"
       person_id: "45979"
     - department: "writing"
       role: "Playwright"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "Writer"
       name: "Henrik Ibsen"
       person_id: "45979"
     - department: "direction"
@@ -209,6 +217,38 @@ people:
       role: "Associate Lighting Designer"
       name: "David Lander"
       person_id: "21954"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Henry Dunn"
+      person_id: "46101"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
   producers:
     - role: "producer"
       name: "Bill Kenwright"
@@ -265,6 +305,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Production Stage Manager"
+      name: "Sally J Jacobs"
+      person_id: "97938"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -616,10 +662,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -692,6 +738,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Jason Carr |
+| Incidental music by | Jason Carr |
 | composer (incidental music) | Jason Carr |
 
 ## Direction and Choreography
@@ -705,13 +752,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Mitchell Bloom |
 | Associate Costume Designer | Mitchell Bloom |
+| Associate Lighting Design | David J. Lander |
 | Associate Lighting Designer | David Lander |
+| Associate Scenic Design | Henry Dunn |
 | Associate Scenic Designer | Henry Dunn |
 | Costume Design | Deirdre Clancy |
+| Costume Designer | Deirdre Clancy |
 | Lighting Design | Peter Mumford |
+| Lighting Designer | Peter Mumford |
 | Scenic Design | Deirdre Clancy |
+| Scenic Designer | Deirdre Clancy |
 | Sound Design | John Owens, Scott Myers |
+| Sound Designer | John Owens, Scott Myers |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | "iii" David Lander |
 | associate scenic designer | Henry Dunn |
@@ -732,12 +786,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Associate Company Manager | Eric Muratalla |
 | Casting | Tim Sutton |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
-| Production Stage Manager | Sally Jacobs |
+| Production Stage Manager | Sally J Jacobs, Sally Jacobs |
 | Stage Manager | Tom Santopietro |
 | U. S. Casting | Pat McCorkle |
 | advertising | Grey Entertainment & Media |
@@ -826,6 +880,7 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-dolls-house-4742): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

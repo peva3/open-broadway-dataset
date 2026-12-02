@@ -148,6 +148,10 @@ people:
       role: "Incidental Dance Staging"
       name: "Ronald Young"
       person_id: "95829"
+    - department: "direction"
+      role: "Incidental Dance Staging by"
+      name: "Ronald Young"
+      person_id: "95829"
     - department: "design"
       role: "scenic designer"
       name: "Andrew Jackness"
@@ -190,6 +194,30 @@ people:
       person_id: "105023"
     - department: "design"
       role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Timmy Harris"
+      person_id: "105023"
+    - department: "design"
+      role: "Hair Designer"
       name: "Antonio Soddu"
       person_id: "6380"
   producers:
@@ -269,6 +297,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -387,10 +421,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -461,6 +495,7 @@ No music credits recorded.
 | --- | --- |
 | Director | Austin Pendleton |
 | Incidental Dance Staging | Ronald Young |
+| Incidental Dance Staging by | Ronald Young |
 | director | Austin Pendleton |
 
 ## Design
@@ -468,10 +503,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Hair Design | Antonio Soddu |
+| Hair Designer | Antonio Soddu |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Gary Harris, Timmy Harris |
+| Sound Designer | Gary Harris, Timmy Harris |
 | costume designer | Ruth Morley |
 | hair designer | Antonio Soddu |
 | lighting designer | Paul Gallo |
@@ -491,11 +531,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Wendy Orshan |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | J Anthony Magner |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | The Joshua Ellis Office |
 | Press Consultant | Richard Kornberg |
 | Press Representative | Adrian Bryan Brown, Susanne Tighe |
@@ -574,6 +614,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/spoils-of-war-4522): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

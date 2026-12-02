@@ -115,6 +115,10 @@ people:
       role: "Lighting Design"
       name: "Wesley France"
       person_id: "109745"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Wesley France"
+      person_id: "109745"
   producers:
     - role: "producer"
       name: "Kenneth Waissman"
@@ -174,6 +178,9 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
+    - role: "Production Stage Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -334,6 +341,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Wesley France |
+| Lighting Designer | Wesley France |
 | lighting designer | Wesley France |
 
 ## Producing and Management
@@ -352,7 +360,7 @@ No music credits recorded.
 | Associate General Manager | Karen Leahy |
 | General Manager | Waissman and Buckley Associates |
 | Press Representative | Jeffrey Richards Associates |
-| Production Stage Manager | Bruce A Hoover |
+| Production Stage Manager | Bruce A Hoover, Bruce Hoover |
 | Stage Manager | Judith Binus |
 | advertising | Inc. Attisano Levine |
 | associate general manager | Karen Leahy |
@@ -424,5 +432,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/asinamali-4467): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

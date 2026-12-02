@@ -130,7 +130,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Peter Evans"
-      person_id: "pbp-peterevans"
+      person_id: "ibdbp-peterevans"
       billing: null
       start: null
       end: null
@@ -193,6 +193,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sarah Norman"
+      performer: "A Linda Bove"
+      person_id: "269"
+      covers: null
+      start: null
+      end: null
+    - character: "Orin Dennis"
+      performer: "Patrick D'Avanzo"
+      person_id: "ibdbp-patrickdavanzo"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Franklin"
+      performer: "Mike Mearian"
+      person_id: "ibdbp-mikemearian"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Norman"
+      performer: "Bobbie Beth Scoggins"
+      person_id: "ibdbp-bobbiebethscoggins"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah Norman, Lydia"
+      performer: "Mary Vreeland"
+      person_id: "ibdbp-maryvreeland"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,6 +266,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas A Walsh"
+      person_id: "104330"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -270,6 +312,12 @@ people:
     - role: "Original Producer"
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
+    - role: "Associate Producer"
+      name: "Kenneth Brecher"
+      person_id: "ibdbp-kennethbrecher"
+    - role: "Assistant to the Producer"
+      name: "Leslie Butler"
+      person_id: "66662"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -570,10 +618,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -622,10 +670,10 @@ No pre-Broadway engagement recorded.
 | Sarah Norman | A Linda Bove |
 | Sarah Norman | Phyllis Frelich |
 | Unnamed role | Robert Steinberg |
+| Unnamed role | Peter Evans |
 | Unnamed role | David Ackroyd |
 | Unnamed role | James N. Stephens |
 | Unnamed role | Jo de Winter |
-| Unnamed role | Peter Evans |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -637,7 +685,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | James Leeds | Robert Steinberg | Understudy/Swing |
 | Lydia | Nanci Jagielski | Understudy/Swing |
 | Mr. Franklin | Howard Brunner | Understudy/Swing |
+| Mr. Franklin | Mike Mearian | Understudy/Swing |
 | Orin Dennis | Richard Kendall | Understudy/Swing |
+| Orin Dennis | Patrick D'Avanzo | Understudy/Swing |
+| Sarah Norman | A Linda Bove | Understudy/Swing |
+| Sarah Norman | Bobbie Beth Scoggins | Understudy/Swing |
+| Sarah Norman, Lydia | Mary Vreeland | Understudy/Swing |
 | Understudy | Linda Bove | Understudy/Swing |
 
 ## Cast Replacements
@@ -666,8 +719,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Thomas A Walsh |
+| Scenic Designer | Thomas A Walsh |
 | costume designer | Nancy Potts |
 | lighting designer | Tharon Musser |
 | scenic designer | Thomas A Walsh |
@@ -676,7 +732,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Kenneth S Brecher, William P Wingate |
+| Assistant to the Producer | Leslie Butler |
+| Associate Producer | Kenneth Brecher, Kenneth S Brecher, William P Wingate |
 | Original Producer | Center Theatre Group |
 | Producer | Dasha Epstein, Emanuel Azenberg, Ron Dante, The Shubert Organization |
 | assistant to the producer | Leslie Butler |
@@ -772,5 +829,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Children of a Lesser God (play)](https://en.wikipedia.org/wiki/Children_of_a_Lesser_God_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/children-of-a-lesser-god-longacre-theatre-vault-0000006882): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/children-of-a-lesser-god-3694/): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

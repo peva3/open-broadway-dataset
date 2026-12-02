@@ -152,6 +152,18 @@ people:
       role: "Costume Design"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Edwin Wilson"
@@ -300,8 +312,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Patton Campbell |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -360,3 +375,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/agatha-sue-i-love-you-3360): opening-night credits, orchestra and understudies.

@@ -320,6 +320,26 @@ people:
       role: "Sound Design"
       name: "Paul Arditti"
       person_id: "87427"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alison Chitty"
+      person_id: "3585"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alison Chitty"
+      person_id: "3585"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,6 +368,12 @@ people:
     - role: "Original Producer"
       name: "The Peter Hall Company"
       person_id: "pbp-thepeterhallcompany"
+    - role: "Producer"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
+    - role: "Assistant to the Producer"
+      name: "Thom Schilling"
+      person_id: "104313"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -385,7 +411,23 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-  orchestra: []
+    - role: "Properties"
+      name: "Richard Popock"
+      person_id: "ibdbp-richardpopock"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+  orchestra:
+    - instrument: "Guitar instructor for Mr. Anderson"
+      performer: "Hector Milia"
+      person_id: "ibdbp-hectormilia"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -522,7 +564,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -541,10 +582,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -649,9 +690,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alison Chitty |
+| Costume Designer | Alison Chitty |
 | Lighting Design | Neil Peter Jampolis, Paul Pyant |
+| Lighting Designer | Neil Peter Jampolis, Paul Pyant |
 | Scenic Design | Alison Chitty |
+| Scenic Designer | Alison Chitty |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | costume designer | Alison Chitty |
 | lighting designer | Paul Pyant |
 | mask designer | Naomi Jeffries |
@@ -662,9 +707,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Thom Schilling |
 | Associate Producer | Nicki Frei |
 | Original Producer | The Peter Hall Company |
-| Producer | Elizabeth I McCann, James M Nederlander |
+| Producer | Elizabeth I McCann, Elizabeth Ireland McCann, James M Nederlander |
 | assistant to the producer | Thom Schilling |
 | associate producer | Nicki Frei |
 | producer | James M Nederlander |
@@ -675,11 +721,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | General Manager | Barbara Darwall |
 | General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | William Dodds |
+| Properties | Richard Popock |
 | Stage Manager | Steven Shaw |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
@@ -690,7 +738,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitar instructor for Mr. Anderson | Hector Milia |
 
 ## Other Credits
 
@@ -752,7 +802,6 @@ In the final scene, Carol walks in the remains of the burnt-out emporium while a
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -761,6 +810,7 @@ In the final scene, Carol walks in the remains of the burnt-out emporium while a
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Orpheus Descending](https://en.wikipedia.org/wiki/Orpheus_Descending) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/orpheus-descending-neil-simon-theatre-vault-0000000861): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/orpheus-descending-4245): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

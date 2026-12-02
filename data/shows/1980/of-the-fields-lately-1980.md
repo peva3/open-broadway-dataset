@@ -109,6 +109,18 @@ people:
       role: "Lighting Design"
       name: "Richard Dorfman"
       person_id: "92670"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "J Robin Modereger"
+      person_id: "49737"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dolores Gamba"
+      person_id: "23803"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Dorfman"
+      person_id: "92670"
   producers:
     - role: "producer"
       name: "Patricia Flynn Peale"
@@ -254,8 +266,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dolores Gamba |
+| Costume Designer | Dolores Gamba |
 | Lighting Design | Richard Dorfman |
+| Lighting Designer | Richard Dorfman |
 | Scenic Design | J Robin Modereger |
+| Scenic Designer | J Robin Modereger |
 | costume designer | Dolores Gamba |
 | lighting designer | Richard Dorfman |
 | scenic designer | J Robin Modereger |
@@ -316,3 +331,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of the Fields, Lately](https://en.wikipedia.org/wiki/Of_the_Fields%2C_Lately) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/of-the-fields-lately-3956): opening-night credits, orchestra and understudies.

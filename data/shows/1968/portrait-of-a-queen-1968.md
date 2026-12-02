@@ -213,6 +213,18 @@ people:
       role: "Costume Design"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -226,6 +238,9 @@ people:
     - role: "Producer"
       name: "Hal James"
       person_id: "42905"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "company manager"
       name: "James Awe"
@@ -257,6 +272,9 @@ people:
     - role: "Press Representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,8 +436,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Marvin Reiss |
+| Lighting Designer | Marvin Reiss |
 | Scenic Design | Marvin Reiss |
+| Scenic Designer | Marvin Reiss |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Marvin Reiss |
 
@@ -427,7 +448,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden, H Clay Blaney, Hal James |
+| Producer | Albert Selden, Albert W Selden, H Clay Blaney, Hal James |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -437,7 +458,7 @@ No music credits recorded.
 | Company Manager | James Awe |
 | General Manager | Walter Fried |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | company manager | James Awe |
 | general manager | Walter Fried |
 | press representative | Violet Welles |
@@ -492,4 +513,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Portrait of a Queen](https://en.wikipedia.org/wiki/Portrait_of_a_Queen) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/portrait-of-a-queen-3145): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

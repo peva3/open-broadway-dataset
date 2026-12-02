@@ -494,6 +494,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lt. Stefan Kovacs, Paul"
+      performer: "Tom Lee Jones"
+      person_id: "105482"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -503,6 +509,10 @@ people:
       person_id: "65140"
     - department: "music"
       role: "Incidental Music"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Incidental music by"
       name: "Laurence Rosenthal"
       person_id: "65140"
     - department: "writing"
@@ -529,6 +539,10 @@ people:
       role: "Duel Staging"
       name: "Rod Colbin"
       person_id: "95254"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ronn Forella"
+      person_id: "95841"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -577,6 +591,30 @@ people:
       role: "Make-Up Design"
       name: "Richard Corson"
       person_id: "92618"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Corson"
+      person_id: "92618"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vincent Prestia"
+      person_id: "107458"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Hardcastle"
+      person_id: "105431"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -593,6 +631,9 @@ people:
     - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Assistant to the Producer"
+      name: "Helen Nickerson"
+      person_id: "45489"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -773,10 +814,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -884,6 +925,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hotel Head Waiter | James Dukas | Understudy/Swing |
 | Hotel Waiter; Steinbauer | Carl Jessop | Understudy/Swing |
 | Judge Advocate Jaroslav Kunz; Ludwig Max von Kupfer | John Kramer | Understudy/Swing |
+| Lt. Stefan Kovacs, Paul | Tom Lee Jones | Understudy/Swing |
 | Lt. Stefan Kovacs; Paul | Tommy Lee Jones | Understudy/Swing |
 | Shepherdess; Tsarina | John Handy | Understudy/Swing |
 
@@ -900,12 +942,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Laurence Rosenthal |
+| Incidental music by | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ronn Forella |
 | Director | Peter Glenville |
 | Duel Staging | Rod Colbin |
 | assistant to the director | Ronn Forella |
@@ -916,11 +960,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Hair Design | Vincent Prestia |
+| Hair Designer | Vincent Prestia |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Make-Up Design | Richard Corson |
+| Make-up Designer | Richard Corson |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Thomas R. Hardcastle |
+| Sound Designer | Tom Hardcastle |
 | costume designer | Freddy Wittop |
 | hair designer | Vincent Prestia |
 | lighting designer | Thomas Skelton |
@@ -932,6 +982,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Helen Nickerson |
 | Associate Producer | Samuel Liff |
 | Producer | David Merrick Arts Foundation |
 | assistant to the producer | Helen Nickerson |
@@ -1014,5 +1065,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Patriot for Me](https://en.wikipedia.org/wiki/A_Patriot_for_Me) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-patriot-for-me-3463): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

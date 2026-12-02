@@ -86,7 +86,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dame Edna"
+      performer: "Dame Edna Everage"
+      person_id: "ibdbp-dameednaeverage"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dame Edna"
+      performer: "Madge Allsop"
+      person_id: "71398"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -146,6 +159,30 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ed McCarthy"
       person_id: "26599"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stephen Adnitt"
+      person_id: "101188"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Cowles"
+      person_id: "101231"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
   producers:
     - role: "associate producer"
       name: "Allen Spivak"
@@ -167,10 +204,10 @@ people:
       person_id: "59181"
     - role: "Associate Producer"
       name: "Adam Friedson"
-      person_id: "pbp-adamfriedson"
+      person_id: "ibdbp-adamfriedson"
     - role: "Associate Producer"
       name: "David Friedson"
-      person_id: "pbp-davidfriedson"
+      person_id: "ibdbp-davidfriedson"
     - role: "Associate Producer"
       name: "Skylight Productions"
       person_id: "100407"
@@ -229,7 +266,17 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
-  orchestra: []
+    - role: "General Manager"
+      name: "Soloway  Levy"
+      person_id: "100505"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+  orchestra:
+    - instrument: "The Fingers on the Keyboards"
+      performer: "Andrew Ross"
+      person_id: "4788"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "David Gursky"
@@ -509,11 +556,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -563,6 +607,7 @@ No pre-Broadway engagement recorded.
 | Dame Edna | Edna Everage |
 | Dame Edna | Madge Allsop |
 | Dame Edna | Barry Humphries |
+| Dame Edna | Dame Edna Everage |
 | The Equally Gorgeous Ednaette #2 | Tamlyn Brooke Orlando |
 | The Fingers on the Keyboards | Andrew Ross |
 | The Gorgeous Ednaette #1 | Roxane Barlow |
@@ -572,7 +617,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dame Edna | Madge Allsop | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -599,12 +646,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ed McCarthy |
 | Assistant Lighting Designer | Ed McCarthy |
+| Assistant Scenic Design | Stephen Cowles |
 | Assistant Scenic Designer | Stephen Cowles |
 | Costume Design | Stephen Adnitt |
+| Costume Designer | Stephen Adnitt |
 | Lighting Design | Jason Kantrowitz |
+| Lighting Designer | Jason Kantrowitz |
 | Scenic Design | Kenneth Foy |
+| Scenic Designer | Kenneth Foy |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Stephen Adnitt |
 | lighting designer | Jason Kantrowitz |
 | scenic designer | Kenneth Foy |
@@ -624,10 +677,10 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
-| General Manager | Leonard Soloway, Steven M Levy |
+| General Manager | Leonard Soloway, Soloway  Levy, Steven M Levy |
 | Marketing | The Karpel Group |
 | Press Representative | Kevin P McAnarney |
-| Production Manager | Arthur P Siccardi |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | James W Gibbs |
 | Stage Manager | Michele M Trimble |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -640,7 +693,9 @@ No direction and choreography credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| The Fingers on the Keyboards | Andrew Ross |
 
 ## Other Credits
 
@@ -693,16 +748,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dame-edna-the-royal-tour-9683): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

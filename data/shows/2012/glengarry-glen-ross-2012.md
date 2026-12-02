@@ -291,7 +291,7 @@ people:
       person_id: "pbp-thomasraynor"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Laura Kaplow-Goldman"
       person_id: "pbp-laurakaplowgoldman"

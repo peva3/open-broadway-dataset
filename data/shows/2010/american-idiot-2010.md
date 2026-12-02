@@ -348,6 +348,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Bowles"
+      person_id: "pbp-jenniferbowles"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sydney James Harcourt"
+      person_id: "102546"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sean Michael Murray"
+      person_id: "pbp-seanmichaelmurray"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mikey Winslow"
+      person_id: "79660"
+      covers: null
+      start: null
+      end: null
+    - character: "Whatsername, The Extraordinary Girl"
+      performer: "Krystina Alabado"
+      person_id: "64199"
+      covers: null
+      start: null
+      end: null
+    - character: "Will, Tunny"
+      performer: "Jason Kappus"
+      person_id: "pbp-jasonkappus"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -379,8 +415,36 @@ people:
       role: "Music Supervisor"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Composer"
+      name: "Green Day"
+      person_id: "pbp-greenday"
+    - department: "music"
+      role: "Lyricist"
+      name: "Billie Joe Armstrong"
+      person_id: "pbp-billiejoearmstrong"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Tom Kitt"
+      person_id: "105470"
     - department: "writing"
       role: "bookwriter"
+      name: "Michael Mayer"
+      person_id: "78949"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Billie Joe Armstrong"
+      person_id: "pbp-billiejoearmstrong"
+    - department: "writing"
+      role: "Book Writer"
       name: "Michael Mayer"
       person_id: "78949"
     - department: "direction"
@@ -555,6 +619,70 @@ people:
       role: "Assistant Lighting Designer"
       name: "Benjamin Travis"
       person_id: "9453"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andrea Lauer"
+      person_id: "4588"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Video/Projection Design by"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Brandon Dailey"
+      person_id: "12646"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Leah Loukas"
+      person_id: "65503"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Amy Jean Wright"
+      person_id: "pbp-amyjeanwright"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Coco"
+      person_id: "27773"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Associate Video/Projection Design"
+      name: "Dan Scully"
+      person_id: "20743"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Damon Pelletier"
+      person_id: "20592"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Janice Lopez"
+      person_id: "52991"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Benjamin Travis"
+      person_id: "9453"
   producers:
     - role: "producer (in association with)"
       name: "John Pinckard"
@@ -646,6 +774,30 @@ people:
     - role: "Associate Producer"
       name: "Christopher Maring"
       person_id: "pbp-christophermaring"
+    - role: "Producer"
+      name: "Tom Hulce & Ira Pittelman"
+      person_id: "ibdbp-tomhulceirapittelman"
+    - role: "Producer"
+      name: "Ruth and Stephen Hendel"
+      person_id: "ibdbp-ruthandstephenhendel"
+    - role: "Producer"
+      name: "Vivek J. Tiwary and Gary Kaplan"
+      person_id: "ibdbp-vivekjtiwaryandgarykaplan"
+    - role: "Producer"
+      name: "Aged In Wood and Burnt Umber"
+      person_id: "ibdbp-agedinwoodandburntumber"
+    - role: "Producer"
+      name: "HOP Theatricals and Jeffrey Finn"
+      person_id: "ibdbp-hoptheatricalsandjeffreyfinn"
+    - role: "Producer"
+      name: "Bensinger Filerman and Moellenberg Taylor"
+      person_id: "ibdbp-bensingerfilermanandmoellenbergtaylor"
+    - role: "Producer"
+      name: "Allan S. Gordon and Elan V. McAllister"
+      person_id: "ibdbp-allansgordonandelanvmcallister"
+    - role: "Associate Producer"
+      name: "Lorenzo Thione and Jay Kuo"
+      person_id: "ibdbp-lorenzothioneandjaykuo"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -722,6 +874,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
   orchestra:
     - instrument: "guitar 2"
       performer: "Alec Berlin"
@@ -1329,10 +1490,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1421,8 +1582,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; St. Jimmy | Joshua Kobak | Understudy/Swing |
 | Swing; The Extraordinary Girl | Aspen Vincent | Understudy/Swing |
 | Tunny | Ben Thompson | Understudy/Swing |
+| Understudy/Swing | Sydney James Harcourt | Understudy/Swing |
+| Understudy/Swing | Mikey Winslow | Understudy/Swing |
+| Understudy/Swing | Jennifer Bowles | Understudy/Swing |
+| Understudy/Swing | Sean Michael Murray | Understudy/Swing |
 | Whatsername | Christina Sajous | Understudy/Swing |
+| Whatsername, The Extraordinary Girl | Krystina Alabado | Understudy/Swing |
 | Will | Declan Bennett | Understudy/Swing |
+| Will, Tunny | Jason Kappus | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1449,10 +1616,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jared Stein |
+| Composer | Green Day |
 | Conductor | Carmel Dean |
+| Lyricist | Billie Joe Armstrong |
 | Music Director | Carmel Dean |
 | Music Orchestrations | Tom Kitt |
 | Music Supervisor | Tom Kitt |
+| Music orchestrated by | Tom Kitt |
+| Musical Director | Carmel Dean |
+| Musical Supervisor | Tom Kitt |
 | associate conductor | Jared Stein |
 | music arranger | Tom Kitt |
 
@@ -1476,22 +1648,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Janice Lopez |
 | Assistant Costume Designer | Janice Lopez |
+| Assistant Lighting Design | Benjamin Travis |
 | Assistant Lighting Designer | Benjamin Travis |
+| Assistant Scenic Design | Damon Pelletier |
 | Assistant Set Designer | Damon Pelletier |
+| Associate Costume Design | Chloe Chapin |
 | Associate Costume Designer | Chloe Chapin |
+| Associate Lighting Design | Aaron Sporer |
 | Associate Lighting Designer | Aaron Sporer |
+| Associate Scenic Design | Edward Coco |
 | Associate Set Designer | Edward Coco |
+| Associate Sound Design | Ashley Hanson |
 | Associate Sound Designer | Ashley Hanson |
+| Associate Video/Projection Design | Dan Scully |
 | Associate Video/Projection Designer | Dan Scully |
 | Costume Design | Andrea Lauer |
+| Costume Designer | Andrea Lauer |
 | Hair Design | Brandon Dailey |
+| Hair Designer | Brandon Dailey |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Make-Up Design | Amy Jean Wright |
+| Make-up Designer | Amy Jean Wright |
 | Scenic Design | Christine Jones |
+| Scenic Designer | Christine Jones |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Video and Projection Design | Darrel Maloney |
+| Video/Projection Design by | Darrel Maloney |
 | Wig Design | Leah J Loukas |
+| Wig Designer | Leah Loukas |
 | assistant costume designer | Janice Lopez |
 | assistant lighting designer | Benjamin Travis |
 | assistant scenic designer | Damon Pelletier |
@@ -1513,8 +1701,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Christopher Maring, Jay Kuo, Lorenzo Thione, Pat Magnarella, SenovvA, Tix Productions, Tracy Straus and Barney Straus |
-| Producer | Aged in Wood, Allan S. Gordon, Berkeley Repertory Theatre, Burnt Umber Productions, Carl Moellenberg, Chris Bensinger, Deborah Barrera, Elan McAllister, Gary Kaplan, Hop Theatricals, Ira Pittelman, Jeffrey Finn, Larry Welk, Latitude Link, Michael Filerman, Ruth Hendel, Scott M. Delman, Stephen Hendel, Tom Hulce, Vivek J. Tiwary |
+| Associate Producer | Christopher Maring, Jay Kuo, Lorenzo Thione, Lorenzo Thione and Jay Kuo, Pat Magnarella, SenovvA, Tix Productions, Tracy Straus and Barney Straus |
+| Producer | Aged In Wood and Burnt Umber, Aged in Wood, Allan S. Gordon, Allan S. Gordon and Elan V. McAllister, Bensinger Filerman and Moellenberg Taylor, Berkeley Repertory Theatre, Burnt Umber Productions, Carl Moellenberg, Chris Bensinger, Deborah Barrera, Elan McAllister, Gary Kaplan, HOP Theatricals and Jeffrey Finn, Hop Theatricals, Ira Pittelman, Jeffrey Finn, Larry Welk, Latitude Link, Michael Filerman, Ruth Hendel, Ruth and Stephen Hendel, Scott M. Delman, Stephen Hendel, Tom Hulce, Tom Hulce & Ira Pittelman, Vivek J. Tiwary, Vivek J. Tiwary and Gary Kaplan |
 | associate producer | Tix Productions |
 | producer | Larry Welk |
 | producer (in association with) | John Pinckard |
@@ -1523,10 +1711,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Rachel Scheer |
 | Assistant Stage Manager | Bethany Russell |
-| Casting | Carrie Gardner, Jim Carnahan |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kimberly Helms |
 | General Manager | Abbie M Strassler |
 | General Press Representative | The Hartman Group |
@@ -1655,6 +1843,7 @@ Back in the city, Johnny refuses some dope from Jimmy and instead chooses to rev
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Idiot (musical)](https://en.wikipedia.org/wiki/American_Idiot_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/american-idiot-485578): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

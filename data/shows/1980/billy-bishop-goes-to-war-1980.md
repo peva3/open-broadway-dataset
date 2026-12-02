@@ -63,10 +63,22 @@ people:
       role: "Collaborating Lyricist"
       name: "Eric Peterson"
       person_id: "31224"
+    - department: "music"
+      role: "Composer"
+      name: "John Gray"
+      person_id: "57584"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Gray"
+      person_id: "57584"
     - department: "writing"
       role: "playwright"
       name: "Eric Peterson"
       person_id: "31224"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Gray"
+      person_id: "57584"
     - department: "direction"
       role: "Director"
       name: "John Gray"
@@ -91,6 +103,18 @@ people:
       role: "Lighting Design"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
   producers:
     - role: "producer (co-producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -107,6 +131,15 @@ people:
     - role: "Co-Producer"
       name: "Vancouver East Cultural Center"
       person_id: "pbp-vancouvereastculturalcenter"
+    - role: "Producer"
+      name: "Vancouver East Cultural Center (Christopher Wootten, executive producer)"
+      person_id: "ibdbp-vancouvereastculturalcenterchristopherwoottenexecutiveproduc"
+    - role: "Associate Producer"
+      name: "Stephen Graham"
+      person_id: "pbp-stephengraham"
+    - role: "Associate Producer"
+      name: "Ventures West Capital, Inc."
+      person_id: "pbp-ventureswestcapitalinc"
   crew:
     - role: "press representative"
       name: "David Powers"
@@ -123,6 +156,9 @@ people:
     - role: "Press Representative"
       name: "Barbara Carroll"
       person_id: "8167"
+    - role: "Production Stage Manager"
+      name: "George Gracey"
+      person_id: "38801"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -237,6 +273,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Collaborating Lyricist | Eric Peterson |
+| Composer | John Gray |
+| Lyricist | John Gray |
 | composer/lyricist | "ii" Eric Peterson |
 
 ## Direction and Choreography
@@ -250,7 +288,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
+| Sound Designer | Robert Kerzman |
 | lighting designer | Jennifer Tipton |
 | scenic designer | David Gropman |
 | sound designer | Robert Kerzman |
@@ -259,8 +300,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Stephen Graham, Ventures West Capital, Inc. |
 | Co-Producer | Vancouver East Cultural Center |
-| Producer | Lewis Allen, Mike Nichols |
+| Producer | Lewis Allen, Mike Nichols, Vancouver East Cultural Center (Christopher Wootten, executive producer) |
 | producer | Mike Nichols |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -269,6 +311,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Barbara Carroll, David Powers |
+| Production Stage Manager | George Gracey |
 | Stage Manager | George Gracey |
 | press representative | David Powers |
 | production stage manager | George Gracey |
@@ -321,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy Bishop Goes to War](https://en.wikipedia.org/wiki/Billy_Bishop_Goes_to_War) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/billy-bishop-goes-to-war-3957): opening-night credits, orchestra and understudies.

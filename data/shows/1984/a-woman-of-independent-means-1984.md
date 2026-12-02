@@ -49,6 +49,10 @@ people:
       role: "Incidental Music"
       name: "Henry Mancini"
       person_id: "46261"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Henry Mancini"
+      person_id: "46261"
     - department: "writing"
       role: "playwright"
       name: "Elizabeth Forsythe Hailey"
@@ -95,6 +99,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roy Christopher"
+      person_id: "96499"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Garland Riddle"
+      person_id: "37614"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jon Gottlieb"
       person_id: "59032"
   producers:
@@ -168,6 +188,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
+    - role: "General Press Representative"
+      name: "Louise Ment"
+      person_id: "69553"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,6 +310,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Henry Mancini |
+| Incidental music by | Henry Mancini |
 | composer (incidental music) | Henry Mancini |
 
 ## Direction and Choreography
@@ -295,9 +325,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Garland Riddle |
+| Costume Designer | Garland Riddle |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Roy Christopher |
+| Scenic Designer | Roy Christopher |
 | Sound Design | Jon Gottlieb |
+| Sound Designer | Jon Gottlieb |
 | costume designer | Garland Riddle |
 | lighting designer | Martin Aronstein |
 | scenic designer | Roy Christopher |
@@ -317,10 +351,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Susan Bell |
-| General Manager | Buckley &amp; Urbanski |
-| General Press Representative | Cindy Valk, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
+| General Press Representative | Cindy Valk, Joshua Ellis, Louise Ment, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Joanne Dalsass |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -376,3 +410,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Woman of Independent Means](https://en.wikipedia.org/wiki/A_Woman_of_Independent_Means) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-woman-of-independent-means-4336): opening-night credits, orchestra and understudies.

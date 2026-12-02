@@ -192,6 +192,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tanya"
+      performer: "Leslie Hendrix"
+      person_id: "66697"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +207,10 @@ people:
       person_id: "67969"
     - department: "writing"
       role: "Playwright"
+      name: "Lisa D'Amour"
+      person_id: "67969"
+    - department: "writing"
+      role: "Writer"
       name: "Lisa D'Amour"
       person_id: "67969"
     - department: "direction"
@@ -255,6 +265,10 @@ people:
       role: "MTC Director of Development"
       name: "Lynne Randall"
       person_id: "70514"
+    - department: "direction"
+      role: "MTC Assistant Director of Marketing"
+      name: "Andrew Darcey"
+      person_id: "ibdbp-andrewdarcey"
     - department: "design"
       role: "costume design"
       name: "David Zinn"
@@ -307,6 +321,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Andrew Rovner"
       person_id: "pbp-andrewrovner"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Andrew Rovner"
+      person_id: "pbp-andrewrovner"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -326,6 +376,9 @@ people:
     - role: "MTC Artistic Line Producer"
       name: "Barclay Stiff"
       person_id: "8440"
+    - role: "Producer"
+      name: "The Steppenwolf Theatre Company"
+      person_id: "ibdbp-thesteppenwolftheatrecompany"
   crew:
     - role: "casting"
       name: "Caparelliotis Casting"
@@ -393,6 +446,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "MTC Marketing Manager"
+      name: "Tony Lance"
+      person_id: "105916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -619,10 +693,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -687,6 +761,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Miss Ruby | Venida Evans | Understudy/Swing |
 | Sissy Na Na; Terry | Sekou Laidlow | Understudy/Swing |
 | Tanya | Leslie C Hendrix | Understudy/Swing |
+| Tanya | Leslie Hendrix | Understudy/Swing |
 | Zoe | Shannon Eagen | Understudy/Swing |
 
 ## Cast Replacements
@@ -710,6 +785,7 @@ No music credits recorded.
 | Director | Joe Mantello |
 | Fight Director | Thomas Schall |
 | MTC Artistic Director | Lynne Meadow |
+| MTC Assistant Director of Marketing | Andrew Darcey |
 | MTC Director of Artistic Operations | Amy Gilkes Loe |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Lynne Randall |
@@ -723,15 +799,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Andrew Rovner |
 | Assistant Sound Designer | Andrew Rovner |
+| Associate Costume Design | Justin Hall |
 | Associate Costume Designer | Justin Hall |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Make-up Designer | Angelina Avallone |
 | Makeup Designer | Angelina Avallone |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume design | David Zinn |
 | lighting design | Japhy Weideman |
 | original music and sound design | Fitz Patton |
@@ -743,7 +828,7 @@ No music credits recorded.
 | --- | --- |
 | MTC Artistic Line Producer | Barclay Stiff |
 | MTC Executive Producer | Barry Grove |
-| Producer | Manhattan+Theatre+Club, Steppenwolf Theatre Company |
+| Producer | Manhattan+Theatre+Club, Steppenwolf Theatre Company, The Steppenwolf Theatre Company |
 | producer | Steppenwolf Theatre Company |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 
@@ -751,16 +836,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Steven Dalton |
 | Associate General Manager | Lindsey Sag |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC General Manager | Florie Seery |
+| MTC Marketing Manager | Tony Lance |
 | MTC Production Manager | Bethany Weinstein Stewert, Joshua Helman |
 | New York Casting | Caparelliotis Casting |
 | Original Casting | Erica Daniels |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Production Manager | Bethany Weinstein, Joshua Helman |
 | Production Stage Manager | Diane DiVita |
 | Properties Supervisor | Scott Laule |
 | Stage Manager | Stephen Ravet |
@@ -836,6 +925,7 @@ Airline Highway takes place in the parking lot of The Hummingbird Motel, off the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Airline Highway (play)](https://en.wikipedia.org/wiki/Airline_Highway_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/airline-highway-samuel-j-friedman-theatre-vault-0000014081): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/airline-highway-497979): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

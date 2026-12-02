@@ -159,8 +159,20 @@ people:
       role: "Associate Musical Director"
       name: "Armin Hoffman"
       person_id: "6661"
+    - department: "music"
+      role: "Composer"
+      name: "Billy Barnes"
+      person_id: "11455"
+    - department: "music"
+      role: "Lyricist"
+      name: "Billy Barnes"
+      person_id: "11455"
     - department: "writing"
       role: "bookwriter"
+      name: "Bob Rodgers"
+      person_id: "12134"
+    - department: "writing"
+      role: "Book Writer"
       name: "Bob Rodgers"
       person_id: "12134"
     - department: "direction"
@@ -185,6 +197,14 @@ people:
       person_id: "40971"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Glenn Holse"
+      person_id: "40971"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -335,6 +355,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Armin Hoffman |
+| Composer | Billy Barnes |
+| Lyricist | Billy Barnes |
 | Musical Director | Billy Barnes |
 | associate musical director | Armin Hoffman |
 | lyricist | Billy Barnes |
@@ -352,7 +374,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Glenn Holse |
+| Scenic Designer | Glenn Holse |
 | lighting designer | Peggy Clark |
 | scenic designer | Glenn Holse |
 
@@ -422,3 +446,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/billy-barnes-revue-2745): opening-night credits, orchestra and understudies.

@@ -147,6 +147,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nina"
+      performer: "Liesel Allen Yeager"
+      person_id: "pbp-lieselallenyeager"
+      covers: null
+      start: null
+      end: null
+    - character: "Spike"
+      performer: "Walter Belenky"
+      person_id: "pbp-walterbelenky"
+      covers: null
+      start: null
+      end: null
+    - character: "Nina"
+      performer: "Amelia McClain"
+      person_id: "4268"
+      covers: null
+      start: null
+      end: null
+    - character: "Vanya"
+      performer: "Keith Reddin"
+      person_id: "63015"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -160,6 +184,10 @@ people:
       person_id: "18060"
     - department: "writing"
       role: "Playwright"
+      name: "Christopher Durang"
+      person_id: "18060"
+    - department: "writing"
+      role: "Writer"
       name: "Christopher Durang"
       person_id: "18060"
     - department: "direction"
@@ -192,6 +220,10 @@ people:
       person_id: "pbp-bryanhunt"
     - department: "direction"
       role: "Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Casting"
       name: "Daniel Swee"
       person_id: "21074"
     - department: "design"
@@ -244,6 +276,42 @@ people:
       person_id: "16096"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "Ren LaDassor"
+      person_id: "pbp-renladassor"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Chris Thielking"
+      person_id: "pbp-christhielking"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Costume Design"
       name: "Ren LaDassor"
       person_id: "pbp-renladassor"
   producers:
@@ -334,6 +402,39 @@ people:
     - role: "Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
+    - role: "Producer"
+      name: "Martin Platt & David Elliott"
+      person_id: "ibdbp-martinplattdavidelliott"
+    - role: "Producer"
+      name: "Pat Flicker Addiss"
+      person_id: "ibdbp-patflickeraddiss"
+    - role: "Producer"
+      name: "Jamie deRoy/Richard Winkler"
+      person_id: "ibdbp-jamiederoyrichardwinkler"
+    - role: "Producer"
+      name: "Cricket Hooper Jiranek/Michael Palitz"
+      person_id: "ibdbp-crickethooperjiranekmichaelpalitz"
+    - role: "Producer"
+      name: "Mark S. Golub & David S. Golub"
+      person_id: "ibdbp-marksgolubdavidsgolub"
+    - role: "Producer"
+      name: "Mary Cossette/Barbara Manocherian"
+      person_id: "ibdbp-marycossettebarbaramanocherian"
+    - role: "Producer"
+      name: "Megan Savage/Meredith Lynsey Schade"
+      person_id: "ibdbp-megansavagemeredithlynseyschade"
+    - role: "Producer"
+      name: "Hugh Hysell/Richard Jordan"
+      person_id: "ibdbp-hughhysellrichardjordan"
+    - role: "Producer"
+      name: "Cheryl Wiesenfeld/Ron Simons"
+      person_id: "ibdbp-cherylwiesenfeldronsimons"
+    - role: "Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "Production Stage Manager"
       name: "Denise Yaney"
@@ -359,6 +460,21 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -766,10 +882,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -827,8 +943,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Cassandra | Heather Alicia Simms | Understudy/Swing |
+| Nina | Amelia McClain | Understudy/Swing |
+| Nina | Liesel Allen Yeager | Understudy/Swing |
 | Sonia; Masha | Linda Marie Larson | Understudy/Swing |
 | Spike | Creed Garnick | Understudy/Swing |
+| Spike | Walter Belenky | Understudy/Swing |
+| Vanya | Keith Reddin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -856,6 +976,7 @@ No guest appearances recorded.
 | Assistant Director | Bryan Hunt |
 | Casting Director | Daniel Swee |
 | Director | Nicholas Martin |
+| LCT Director of Casting | Daniel Swee |
 | director | Nicholas Martin |
 | producer (artistic director, lincoln center theater) | Andre Bishop |
 | producer (artistic director, mccarter theatre center) | Emily Mann |
@@ -866,14 +987,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ren LaDassor |
 | Assistant Costume Designer | Ren LaDassor |
+| Associate Lighting Design | Chris Thielking |
 | Associate Lighting Designer | Chris Thielking |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Set Designer | Rod Lemmond |
+| Associate Sound Design | Charles Coes, Josh Liebert |
 | Associate Sound Designer | Charles Coes, Josh Liebert |
 | Costume Design | Emily Rebholz |
+| Costume Designer | Emily Rebholz |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Original Music and Sound Design | Mark Bennett |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
+| Sound Designer | Mark Bennett |
 | Wig Designer | Leah J Loukas |
 | costume designer | Emily Rebholz |
 | lighting designer | Justin Townsend |
@@ -883,7 +1012,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Manocherian, Catherine Adler, Cheryl Wiesenfeld, Cricket Hooper Jiranek, David Elliott, Hugh Hysell, Jamie deRoy, Joan Raffe &amp; Jhett Tolentino, Joey Parnes, John Johnson, John O'Boyle, Joshua Goodman, Larry Hirschhorn, Mark S. Golub &amp; David S. Golub, Martin Platt, Mary Cossette, Megan Savage, Meredith Lynsey Schade, Michael Palitz, Patricia Flicker Addiss, Radio Mouse Entertainment, Richard Jordan, Richard Winkler, ShadowCatcher Entertainment, Simon Says Entertainment, Sue Wagner |
+| Producer | Barbara Manocherian, Catherine Adler, Cheryl Wiesenfeld, Cheryl Wiesenfeld/Ron Simons, Cricket Hooper Jiranek, Cricket Hooper Jiranek/Michael Palitz, David Elliott, Hugh Hysell, Hugh Hysell/Richard Jordan, Jamie deRoy, Jamie deRoy/Richard Winkler, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Joey Parnes, John Johnson, John O'Boyle, Joshua Goodman, Larry Hirschhorn, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Martin Platt, Martin Platt & David Elliott, Mary Cossette, Mary Cossette/Barbara Manocherian, Megan Savage, Megan Savage/Meredith Lynsey Schade, Meredith Lynsey Schade, Michael Palitz, Pat Flicker Addiss, Patricia Flicker Addiss, Radio Mouse Entertainment, Richard Jordan, Richard Winkler, SD Wagner, ShadowCatcher Entertainment, Simon Says Entertainment, Sue Wagner |
 | producer | Richard Winkler |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 | producer (in association with) | McCarter Theatre Center |
@@ -892,10 +1021,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Company Manager | Kit Ingui |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, Marie Pace, Rick Miramontez |
+| Interactive Marketing | SPOTCo, Inc. |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Andy Snyder, Marie Pace, O+M Co, Rick Miramontez |
 | Production Stage Manager | Denise Yaney |
 | Stage Manager | M A Howard |
 
@@ -975,6 +1108,7 @@ Masha realizes that the person Spike is texting is her personal assistant, with 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vanya and Sonia and Masha and Spike](https://en.wikipedia.org/wiki/Vanya_and_Sonia_and_Masha_and_Spike) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/vanya-and-sonia-and-masha-and-spike-494053): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

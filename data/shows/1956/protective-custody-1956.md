@@ -130,6 +130,18 @@ people:
       role: "Lighting Design"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Anderson Lawler"
@@ -171,6 +183,9 @@ people:
     - role: "Press Representative"
       name: "Wilbur Pippin"
       person_id: "pbp-wilburpippin"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,8 +309,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peter Larkin |
+| Costume Designer | Peter Larkin |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Peter Larkin |
 | lighting designer | Lee Watson |
 
@@ -313,7 +331,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Lee Martinec |
 | General Manager | Samuel Schwartz |
-| Press Representative | David Lipsky, Phillip Bloom, Wilbur Pippin |
+| Press Representative | David Lipsky, Philip Bloom, Phillip Bloom, Wilbur Pippin |
 | Stage Manager | George Quick, Mitchell Erickson, Oliver Berg |
 | press representative | David Lipsky |
 | stage manager | George Quick |
@@ -360,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/protective-custody-2600): opening-night credits, orchestra and understudies.

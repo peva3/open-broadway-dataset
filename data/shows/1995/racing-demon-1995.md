@@ -217,6 +217,10 @@ people:
       role: "Incidental Music"
       name: "George Fenton"
       person_id: "38714"
+    - department: "music"
+      role: "Incidental music by"
+      name: "George Fenton"
+      person_id: "38714"
     - department: "writing"
       role: "playwright"
       name: "David Hare"
@@ -261,6 +265,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Christopher Wigle"
+      person_id: "18176"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -345,6 +353,34 @@ people:
       role: "Projections Programmer"
       name: "Paul Vershbow"
       person_id: "88064"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -567,10 +603,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -654,13 +690,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | George Fenton |
+| Incidental music by | George Fenton |
 | composer (incidental music) | George Fenton |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Christopher C Wigle |
+| Assistant Director | Christopher C Wigle, Christopher Wigle |
 | Director | Richard Eyre |
 | LCT Artistic Director | Andre Bishop |
 | LCT Director of Development | Hattie K Jutagir |
@@ -676,17 +713,23 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Jim Fulton |
 | Associate Costume Design | Mitchell Bloom |
-| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
 | Associate Scenic Design | Bryan Johnson |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Projections Associate | Sage Marie Carter |
 | Projections Photographer | Mark Douet |
 | Projections Programmer | Paul Vershbow |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Scott Myers |
+| Sound Designer | Scott Myers |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Michael Baldassari |
 | associate scenic designer | Bryan Johnson |
@@ -795,6 +838,7 @@ An older, spiritually doubting member of the Church of England's clergy competes
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Racing Demon (play)](https://en.wikipedia.org/wiki/Racing_Demon_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/racing-demon-4317): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -547,6 +547,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jack DeLon"
+      person_id: "50187"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -574,6 +580,22 @@ people:
       role: "Orchestrations"
       name: "Ronnie Monro"
       person_id: "pbp-ronniemonro"
+    - department: "music"
+      role: "Composer"
+      name: "Gerard Calvi"
+      person_id: "40027"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gerard Calvi"
+      person_id: "40027"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Billy Ternent"
+      person_id: "pbp-billyternent"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ronnie Monro"
+      person_id: "pbp-ronniemonro"
     - department: "writing"
       role: "sketches"
       name: "Robert Dhéry"
@@ -594,6 +616,10 @@ people:
       role: "Choreographer"
       name: "Colette Brosset"
       person_id: "19284"
+    - department: "direction"
+      role: "Director"
+      name: "Alec Shanks"
+      person_id: "2398"
     - department: "design"
       role: "scenic designer (for \"administration\")"
       name: "Lila de Nobili"
@@ -620,6 +646,30 @@ people:
       person_id: "67211"
     - department: "design"
       role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dignimont"
+      person_id: "ibdbp-dignimont"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Erté"
+      person_id: "pbp-erte"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alec Shanks"
+      person_id: "2398"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henri Pennec"
+      person_id: "45917"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lila de Nobili"
+      person_id: "67211"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -675,6 +725,12 @@ people:
     - role: "Press Representative"
       name: "Ruth Cage"
       person_id: "97082"
+    - role: "Company Manager"
+      name: "Ben Boyar"
+      person_id: "9147"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
   orchestra:
     - instrument: "bass"
       performer: "Aaron Juvelier"
@@ -868,10 +924,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -990,6 +1046,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Swing | C K Alexander | Understudy/Swing |
 | Swing | Edmond Varrato | Understudy/Swing |
+| Understudy/Swing | Jack DeLon | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1003,6 +1060,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gerard Calvi |
+| Music orchestrated by | Billy Ternent, Gerard Calvi, Ronnie Monro |
 | Musical Director | Gershon Kingsley |
 | Orchestrations | Billy Ternent, Gerard Calvi, Ronnie Monro |
 | composer | Gerard Calvi |
@@ -1013,7 +1072,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Colette Brosset |
-| Director | Robert Dhéry |
+| Director | Alec Shanks, Robert Dhéry |
 | Staging | Alec Shanks |
 | director | Alec Shanks |
 
@@ -1022,7 +1081,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Alec Shanks, Dignmont, Erté, Henri Pennec, Lila de Nobili |
+| Scenic Designer | Alec Shanks, Dignimont, Erté, Henri Pennec, Lila de Nobili |
 | scenic designer (for "administration") | Lila de Nobili |
 
 ## Producing and Management
@@ -1036,10 +1097,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Hal Halvorsen |
-| Company Manager | Ben A Boyar |
+| Company Manager | Ben A Boyar, Ben Boyar |
 | General Manager | Jack Schlissel |
 | Press Representative | Frank Goodman, Ruth Cage, Seymour Krawitz |
-| Production Stage Manager | Neil C Hartley |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Hal Halvorsen, Howard Stone |
 | assistant stage manager | Hal Halvorsen |
 | company manager | Ben Boyar |
@@ -1126,5 +1187,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Plume de Ma Tante](https://en.wikipedia.org/wiki/La_Plume_de_Ma_Tante) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-plume-de-ma-tante-2715): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

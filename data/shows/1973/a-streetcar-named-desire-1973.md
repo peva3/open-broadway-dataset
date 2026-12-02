@@ -267,6 +267,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Stanley Kowalski"
+      performer: "Dan Sullivan"
+      person_id: "20754"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman"
+      performer: "Alyce E Webb"
+      person_id: "4129"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -276,6 +288,10 @@ people:
       person_id: "8143"
     - department: "music"
       role: "Incidental Music"
+      name: "Cathy MacDonald"
+      person_id: "15523"
+    - department: "music"
+      role: "Incidental music by"
       name: "Cathy MacDonald"
       person_id: "15523"
     - department: "writing"
@@ -306,6 +322,18 @@ people:
       role: "Director"
       name: "Ellis Rabb"
       person_id: "30110"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joan Houseman"
+      person_id: "55932"
+    - department: "direction"
+      role: "Lincoln Center Public Relations Director"
+      name: "Susan Bloch"
+      person_id: "102039"
+    - department: "direction"
+      role: "Lincoln Center Casting Director"
+      name: "Frederick Brahms"
+      person_id: "36877"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -350,6 +378,30 @@ people:
       role: "Make-Up Design"
       name: "Jim Sullivan"
       person_id: "55570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -357,6 +409,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "general manager"
       name: "Alan Mandell"
@@ -391,6 +446,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -567,7 +628,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Harold Mitchell | John Newton | Understudy/Swing |
 | Mexican Man; Pablo Gonzales | Donald M Griffith | Understudy/Swing |
 | Pablo Gonzales; Steve Hubbell | Robert Phalen | Understudy/Swing |
+| Stanley Kowalski | Dan Sullivan | Understudy/Swing |
 | Stanley Kowalski | Daniel Sullivan | Understudy/Swing |
+| Woman | Alyce E Webb | Understudy/Swing |
 | Woman | Alyce Webb | Understudy/Swing |
 | Young Collector | Everett McGill | Understudy/Swing |
 
@@ -589,13 +652,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Cathy MacDonald |
+| Incidental music by | Cathy MacDonald |
 | Lyricist for Miss Lenoire's Songs | Barbara Bonfigli |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Joan Houseman |
 | Director | Ellis Rabb |
+| Lincoln Center Casting Director | Frederick Brahms |
+| Lincoln Center Public Relations Director | Susan Bloch |
 | assistant to the director | Joan Houseman |
 | director | Ellis Rabb |
 | lincoln center casting director | Frederick Brahms |
@@ -606,11 +673,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Hair Design | Jim Sullivan |
+| Hair Designer | Jim Sullivan |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Make-Up Design | Jim Sullivan |
+| Make-up Designer | Jim Sullivan |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Nancy Potts |
 | lighting designer | John Gleason |
 | make-up designer | Jim Sullivan |
@@ -621,16 +694,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
+| Advertising | Hy Jacobs, Lawrence Weiner, Lawrence Weiner And Associates |
 | General Manager | Alan Mandell |
-| Production Manager | Bruce A Hoover |
+| Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Patrick Horrigan |
 | advertising | Hy Jacobs |
@@ -702,4 +775,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-streetcar-named-desire-3190): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

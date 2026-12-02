@@ -211,6 +211,22 @@ people:
       role: "Miss Stapelton\\'s and Miss Oliver\\'s hair styling"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Miss Stapelton's and Miss Oliver's hair styling by"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -258,6 +274,9 @@ people:
     - role: "General Press Representative"
       name: "Arthur Cantor"
       person_id: "6901"
+    - role: "Assistant Stage Manager"
+      name: "William Hawley"
+      person_id: "110828"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -420,10 +439,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -522,9 +541,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
+| Miss Stapelton's and Miss Oliver's hair styling by | Ernest Adler |
 | Miss Stapelton\'s and Miss Oliver\'s hair styling | Ernest Adler |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ruth Morley |
 | scenic designer | Howard Bay |
 
@@ -539,6 +562,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Hawley |
 | Casting Consultant | Jane Broder |
 | Company Manager | Richard Seader |
 | General Press Representative | Arthur Cantor |
@@ -608,5 +632,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Toys in the Attic](https://en.wikipedia.org/wiki/Toys_in_the_Attic) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/toys-in-the-attic-2100): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

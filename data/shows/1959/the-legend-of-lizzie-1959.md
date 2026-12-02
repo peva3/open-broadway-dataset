@@ -321,6 +321,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Defense Attorney Johnson"
+      performer: "M Throne"
+      person_id: "70838"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -330,6 +336,10 @@ people:
       person_id: "110129"
     - department: "music"
       role: "Incidental Music"
+      name: "Willard Straight"
+      person_id: "110129"
+    - department: "music"
+      role: "Incidental music by"
       name: "Willard Straight"
       person_id: "110129"
     - department: "writing"
@@ -358,6 +368,14 @@ people:
       person_id: "pbp-ballou"
     - department: "design"
       role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -540,6 +558,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Assistant D. A. Cooper; Henry Appleton | Ed Printz | Understudy/Swing |
 | Bridget O'Hanlon; Lizzie Borden | Barbara Lester | Understudy/Swing |
 | Clara Buchanan; Emma Borden | Elsa Raven | Understudy/Swing |
+| Defense Attorney Johnson | M Throne | Understudy/Swing |
 | District Attorney Sewell | Lee Richardson | Understudy/Swing |
 | Dr. Stone; Judge | Alan MacAteer | Understudy/Swing |
 | Matron Keenan; Minnie Jameson; Mrs. Steers | Ruth Marion | Understudy/Swing |
@@ -561,6 +580,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Willard Straight |
+| Incidental music by | Willard Straight |
 | composer (incidental music) | Willard Straight |
 
 ## Direction and Choreography
@@ -574,7 +594,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Ballou |
+| Scenic Designer | Ballou |
 | lighting designer | Lee Watson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -641,4 +663,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-legend-of-lizzie-2073): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

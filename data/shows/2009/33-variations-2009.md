@@ -154,12 +154,20 @@ people:
       role: "Musical Director"
       name: "Diane Walsh"
       person_id: "23414"
+    - department: "music"
+      role: "Composer"
+      name: "Ludwig van+Beethoven"
+      person_id: "70097"
     - department: "writing"
       role: "playwright"
       name: "Moisés Kaufman"
       person_id: "81481"
     - department: "writing"
       role: "Playwright"
+      name: "Moisés Kaufman"
+      person_id: "81481"
+    - department: "writing"
+      role: "Writer"
       name: "Moisés Kaufman"
       person_id: "81481"
     - department: "direction"
@@ -194,6 +202,10 @@ people:
       role: "Tectonic Theater Project Executive Director"
       name: "Greg Reiner"
       person_id: "pbp-gregreiner"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Eric Schnall"
+      person_id: "31247"
     - department: "design"
       role: "assistant projection designer"
       name: "Adam Larsen"
@@ -314,6 +326,50 @@ people:
       role: "Assistant Projection Designer"
       name: "Jamie McElhinney"
       person_id: "pbp-jamiemcelhinney"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Janice Pytel"
+      person_id: "53001"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Adam Larsen"
+      person_id: "802"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -375,6 +431,15 @@ people:
     - role: "Tectonic Theater Project Senior Producer"
       name: "Jeff LaHoste"
       person_id: "pbp-jefflahoste"
+    - role: "Producer"
+      name: "Goldberg/Mills"
+      person_id: "ibdbp-goldbergmills"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "Willis/True Love Productions"
+      person_id: "ibdbp-willistrueloveproductions"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -442,6 +507,12 @@ people:
     - role: "Tectonic Theater Project General Manager"
       name: "Dominick Balletta"
       person_id: "pbp-dominickballetta"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -798,10 +869,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -872,6 +943,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ludwig van+Beethoven |
 | Musical Director | Diane Walsh |
 | composer | Ludwig van+Beethoven |
 | musical director | Diane Walsh |
@@ -883,6 +955,7 @@ No guest appearances recorded.
 | Assistant Director | Jimmy Maize |
 | Choreographer | Daniel Pelzig |
 | Director | Moisés Kaufman |
+| Director of Marketing | Eric Schnall |
 | Marketing Director | Eric Schnall |
 | Tectonic Theater Project Executive Director | Greg Reiner |
 | assistant director | Jimmy Maize |
@@ -893,19 +966,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design | Adam Larsen |
 | Assistant Projection Designer | Adam Larsen, Jamie McElhinney |
+| Assistant Sound Design | David Sanderson |
 | Assistant Sound Designer | David Sanderson |
+| Associate Costume Design | Amelia Dombrowski |
 | Associate Costume Designer | Amelia Dombrowski |
+| Associate Lighting Design | Justin Partier |
 | Associate Lighting Designer | Justin Partier |
+| Associate Scenic Design | Shoko Kambara |
 | Associate Set Designer | Shoko Kambara |
+| Associate Sound Design | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Janice Pytel |
+| Costume Designer | Janice Pytel |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Hair and Wig Designer for Ms. Fonda | Martial Corneville |
 | Lighting Design | David Lander |
+| Lighting Designer | David Lander |
 | Make-Up Designer for Ms. Fonda | Angelina Avallone |
 | Projection Design | Jeff Sugg |
+| Projection Designer | Jeff Sugg |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | André Pluess |
 | assistant projection designer | Adam Larsen |
 | assistant sound designer | David Sanderson |
@@ -930,7 +1014,7 @@ No guest appearances recorded.
 | Associate Producer | Paula Herold |
 | Original Producer | Tectonic Theater Project |
 | Premiere Producer | Arena Stage |
-| Producer | Arielle Tepper, Barbara Whitman, Bill Resnick, David Binder, Eric Schnall, Hal Goldberg, Jayne Baron Sherman, Latitude Link, Marianne Mills, Richard Willis, Ruth Hendel, True Love Productions |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Barbara Whitman, Bill Resnick, David Binder, Eric Schnall, Goldberg/Mills, Hal Goldberg, Jayne Baron Sherman, Latitude Link, Marianne Mills, Richard Willis, Ruth Hendel, True Love Productions, Willis/True Love Productions |
 | Tectonic Theater Project Senior Producer | Jeff LaHoste |
 | producer | Barbara Whitman |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -941,12 +1025,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Melissa M Spengler |
 | Casting | James Calleri |
 | Company Manager | Heidi Neven |
 | General Manager | 101 Productions, Ltd. |
-| Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Matt Polk |
+| Press Representative | Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Matt Polk |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Pat Sosnow |
@@ -1042,6 +1126,7 @@ The action takes place both in Beethoven's time and the present, switching back 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [33 Variations](https://en.wikipedia.org/wiki/33_Variations) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/33-variations-482128): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

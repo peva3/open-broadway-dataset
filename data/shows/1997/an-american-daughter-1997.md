@@ -302,6 +302,10 @@ people:
       role: "Playwright"
       name: "Wendy Wasserstein"
       person_id: "109717"
+    - department: "writing"
+      role: "Writer"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -338,6 +342,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "sound designer"
       name: "Donna Riley"
@@ -398,6 +406,26 @@ people:
       role: "Associate Lighting Designer"
       name: "Alexandra Pontone"
       person_id: "2762"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Donna Riley"
+      person_id: "24475"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -448,6 +476,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Company Manager"
+      name: "Mala Yee"
+      person_id: "71738"
+    - role: "Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -643,10 +677,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -749,6 +783,7 @@ No music credits recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
 | director | Daniel Sullivan |
 | lct casting director | Daniel Swee |
@@ -763,10 +798,14 @@ No music credits recorded.
 | Associate Lighting Designer | Alexandra Pontone |
 | Associate Set Designer | Eric Renschler, Shelley Barclay |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Antonio Soddu |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Donna Riley, Scott Lehrer |
+| Sound Designer | Donna Riley, Scott Lehrer |
 | Wigs | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Pat Collins |
@@ -787,11 +826,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Mary Fran Loftus |
-| Company Manager | Mala Yee Mosher |
+| Company Manager | Mala Yee, Mala Yee Mosher |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
+| Stage Manager | Roy Harris |
 | advertising | Russek Advertising |
 | assistant stage manager | Mary Fran Loftus |
 | company manager | Mala Yee |
@@ -863,6 +903,7 @@ Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be heade
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An American Daughter](https://en.wikipedia.org/wiki/An_American_Daughter) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-american-daughter-4744): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

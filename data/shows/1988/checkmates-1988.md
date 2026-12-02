@@ -122,6 +122,10 @@ people:
       role: "Playwright"
       name: "Ron Milner"
       person_id: "95655"
+    - department: "writing"
+      role: "Writer"
+      name: "Ron Milner"
+      person_id: "95655"
     - department: "direction"
       role: "director"
       name: "Woodie King Jr."
@@ -130,6 +134,10 @@ people:
       role: "Director"
       name: "Woodie King"
       person_id: "112102"
+    - department: "direction"
+      role: "Director"
+      name: "Woodie King Jr."
+      person_id: "112103"
     - department: "design"
       role: "scenic designer"
       name: "Edward Burbridge"
@@ -158,6 +166,18 @@ people:
       role: "Assistant Scenic Designer"
       name: "Donald F Jensen"
       person_id: "24236"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -475,7 +495,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Woodie King |
+| Director | Woodie King, Woodie King Jr. |
 | director | Woodie King Jr. |
 
 ## Design
@@ -484,8 +504,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Designer | Donald F Jensen |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | costume designer | Judy Dearing |
 | lighting designer | Ronald Wallace |
 | scenic designer | Edward Burbridge |
@@ -579,4 +602,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/checkmates-46th-street-theatre-vault-0000003087): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/checkmates-4515): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

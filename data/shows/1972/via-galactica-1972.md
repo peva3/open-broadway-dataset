@@ -497,7 +497,7 @@ people:
       person_id: "74908"
     - role: "Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press Representative"
       name: "Sandra Manley"
       person_id: "98497"

@@ -238,6 +238,10 @@ people:
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara M Groves"
+      person_id: "8301"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -280,6 +284,26 @@ people:
       person_id: "7757"
     - department: "design"
       role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Designer"
       name: "J Roy Helland"
       person_id: "49744"
   producers:
@@ -358,6 +382,10 @@ people:
       person_id: "101619"
   orchestra:
     - instrument: "Piano Music Arrangements and Recordings"
+      performer: "Rusty Magee"
+      person_id: "pbp-rustymagee"
+      chair: null
+    - instrument: "Piano music arranged and recorded by"
       performer: "Rusty Magee"
       person_id: "pbp-rustymagee"
       chair: null
@@ -776,10 +804,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -866,7 +894,7 @@ No music credits recorded.
 | --- | --- |
 | Director | Jerry Zaks |
 | LCT Artistic Director | Gregory Mosher |
-| LCT Director of Development | Barbara Groves |
+| LCT Director of Development | Barbara Groves, Barbara M Groves |
 | director | Jerry Zaks |
 | lct director of development | Barbara M Groves |
 
@@ -875,10 +903,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | Paul Gallo |
@@ -923,6 +956,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Piano Music Arrangements and Recordings | Rusty Magee |
+| Piano music arranged and recorded by | Rusty Magee |
 
 ## Other Credits
 
@@ -994,6 +1028,7 @@ On the day in 1965 that the Pope visits New York and masses of people line the s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The House of Blue Leaves](https://en.wikipedia.org/wiki/The_House_of_Blue_Leaves) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-house-of-blue-leaves-vivian-beaumont-theatre-vault-0000011257): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-house-of-blue-leaves-4411): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

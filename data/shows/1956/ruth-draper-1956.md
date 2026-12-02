@@ -69,6 +69,12 @@ people:
     - role: "Press Representative"
       name: "Harriette M. Kahrs"
       person_id: "pbp-harriettemkahrs"
+    - role: "General Press Representative"
+      name: "Joseph G Lustig"
+      person_id: "59606"
+    - role: "General Press Representative"
+      name: "Harriette M. Kahrs"
+      person_id: "pbp-harriettemkahrs"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -201,6 +207,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Edward A Blatt |
+| General Press Representative | Harriette M. Kahrs, Joseph G Lustig |
 | Press Representative | Harriette M. Kahrs, Joseph G Lustig |
 | Stage Manager | Gerald O'Brien |
 
@@ -245,3 +252,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ruth Draper](https://en.wikipedia.org/wiki/Ruth_Draper) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ruth-draper-2597): opening-night credits, orchestra and understudies.

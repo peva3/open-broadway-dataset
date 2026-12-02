@@ -130,6 +130,10 @@ people:
       role: "Playwright"
       name: "Richard Greenberg"
       person_id: "92776"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "mtc director of development"
       name: "Andrew D Hamingson"
@@ -186,6 +190,14 @@ people:
       role: "MTC Artistic Director"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "MTC Production Manager / Director of Capital Projects"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "lighting designer"
       name: "Donald Holder"
@@ -258,6 +270,46 @@ people:
       role: "Associate Special Effects Designer"
       name: "Patrick Boyd"
       person_id: "87150"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher H. Barreca"
+      person_id: "ibdbp-christopherhbarreca"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matt Downs McAdon"
+      person_id: "pbp-mattdownsmcadon"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Elizabeth Gaines"
+      person_id: "29574"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Bender"
+      person_id: "60285"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -323,6 +375,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Karalee Dawn"
+      person_id: "pbp-karaleedawn"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,7 +593,8 @@ No music credits recorded.
 | MTC Director of Artistic Development | Paige Evans |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Andrew D Hamingson |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
+| MTC Production Manager / Director of Capital Projects | Michael R Moody |
 | MTC Production Manager/ Director of Capital Projects | Michael R Moody |
 | director | Evan Yionoulis |
 | mtc director of artistic development | Paige Evans |
@@ -535,15 +606,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Junghyun Georgia Lee |
 | Assistant Costume Designer | Junghyun Georgia Lee |
+| Assistant Lighting Design | Elizabeth Gaines |
 | Assistant Lighting Designer | Elizabeth Gaines |
+| Assistant Scenic Design | Justin Townsend, Matt Downs McAdon |
 | Assistant Set Designer | Justin Townsend, Matt Downs McAdon |
+| Assistant Sound Design | Josh Bender |
 | Assistant Sound Designer | Josh Bender |
 | Associate Special Effects Designer | Patrick Boyd |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Scenic Designer | Christopher H. Barreca |
 | Sound Design | Scott Myers |
+| Sound Designer | Scott Myers |
 | Wig Design | Tom Watson |
+| Wig Designer | Tom Watson |
 | assistant costume designer | Junghyun Georgia Lee |
 | assistant lighting designer | Elizabeth Gaines |
 | assistant scenic designer | Justin Townsend |
@@ -566,11 +646,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Gilbert Medina |
 | MTC General Manager | Harold Wolpert |
-| Press Representative | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
+| Press Associate | Aaron Meier, Jim Byk, Karalee Dawn |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk, Karalee Dawn |
 | Production Stage Manager | Ed Fitzgerald |
 | Stage Manager | James FitzSimmons |
 | casting | Nancy Piccione |
@@ -647,5 +729,6 @@ The play takes place in New York in 1919. A young publisher named John Pace Seav
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Violet Hour](https://en.wikipedia.org/wiki/The_Violet_Hour) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-violet-hour-13505): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

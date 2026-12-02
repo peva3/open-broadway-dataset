@@ -363,6 +363,14 @@ people:
       role: "Incidental Music"
       name: "Louis Applebaum"
       person_id: "68985"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Penn"
+      person_id: "111303"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Louis Applebaum"
+      person_id: "68985"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -427,6 +435,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Daphne Dare"
+      person_id: "21232"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Brad Scott"
+      person_id: "12584"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -446,6 +478,12 @@ people:
     - role: "Associate Producer"
       name: "Melinda Howard"
       person_id: "78077"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
+    - role: "Producer"
+      name: "Garth H Drabinsky"
+      person_id: "37663"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -492,6 +530,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,10 +670,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -731,6 +772,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Louis Applebaum, William Penn |
+| Incidental music by | Louis Applebaum, William Penn |
 | composer (incidental music) | William Penn |
 
 ## Direction and Choreography
@@ -743,11 +785,17 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Make-Up Design | Brad Scott |
+| Make-up Designer | Brad Scott |
 | Scenic Design | Daphne Dare |
+| Scenic Designer | Daphne Dare |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | assistant lighting designer | Susan A White |
 | costume designer | Patricia Zipprodt |
 | hair designer | Patrik D Moreton |
@@ -761,7 +809,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Melinda Howard |
-| Producer | Barry &amp; Fran Weissler, Garth Drabinsky |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Garth Drabinsky, Garth H Drabinsky |
 | associate producer | Melinda Howard |
 | producer | Garth H Drabinsky |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -770,7 +818,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Pat McCorkle |
 | Company Manager | Michael Gill |
 | General Manager | Alecia Parker, Kevmar Productions, Inc. |
@@ -854,6 +902,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-mark-hellinger-theatre-vault-0000005766): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/macbeth-4503): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

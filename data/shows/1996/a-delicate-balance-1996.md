@@ -139,6 +139,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Claire, Edna"
+      performer: "Jane Cronin"
+      person_id: "52525"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -294,6 +300,38 @@ people:
       role: "Assistant to the Sound Designer"
       name: "David M Schulman"
       person_id: "22019"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Ms. Stritch's hair by"
+      name: "Vincent Roppatte"
+      person_id: "107463"
+    - department: "design"
+      role: "Ms. Stritch's Make-Up Design by"
+      name: "Vincent Roppatte"
+      person_id: "107463"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Michael Schweikhardt"
+      person_id: "79151"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -368,6 +406,12 @@ people:
     - role: "Company Manager"
       name: "Edward J Nelson"
       person_id: "28009"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Press Assistant"
+      name: "Brian Rubin"
+      person_id: "12940"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -758,10 +802,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -817,6 +861,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Agnes; Edna | Patricia Kilgarriff | Understudy/Swing |
+| Claire, Edna | Jane Cronin | Understudy/Swing |
 | Claire; Edna | Barbara Andres | Understudy/Swing |
 | Harry; Tobias | William Cain | Understudy/Swing |
 | Julia | Charlotte Maier | Understudy/Swing |
@@ -859,13 +904,20 @@ No music credits recorded.
 | Assistant Scenic Design | Eric Renschler, Michael Schweikhardt, Shelley Barclay |
 | Assistant to Costume Designer | Angelina Avallone |
 | Assistant to Lighting Designer | Alexandra Pontone |
+| Assistant to Scenic Designer | Eric Renschler, Michael Schweikhardt |
 | Assistant to the Sound Designer | David M Schulman |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Ms. Stritch's Make-Up Design | Vincent Roppatte |
+| Ms. Stritch's Make-Up Design by | Vincent Roppatte |
 | Ms. Stritch's hair | Vincent Roppatte |
+| Ms. Stritch's hair by | Vincent Roppatte |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Rita Kogler |
 | assistant scenic designer | Shelley Barclay |
@@ -900,6 +952,8 @@ No music credits recorded.
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Press | Philip Rinaldi |
+| Press Assistant | Brian Rubin |
+| Press Representative | Philip Rinaldi |
 | Stage Manager | Michael Brunner |
 | assistant company manager | Mala Yee |
 | assistant stage manager | Richard Hester |
@@ -984,6 +1038,7 @@ Suburban couple Agnes and Tobias, who live with Agnes's alcoholic sister Claire,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-delicate-balance-4676): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -428,6 +428,10 @@ people:
       role: "Staging"
       name: "Douglas Cleverdon"
       person_id: "25649"
+    - department: "direction"
+      role: "Director"
+      name: "Douglas Cleverdon"
+      person_id: "25649"
     - department: "design"
       role: "costume designer"
       name: "Kathryn B Miller"
@@ -442,6 +446,14 @@ people:
       person_id: "91802"
     - department: "design"
       role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
       name: "Kathryn B Miller"
       person_id: "62580"
   producers:
@@ -488,6 +500,12 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Company Manager"
+      name: "Joe Moss"
+      person_id: "ibdbp-joemoss"
+    - role: "Stage Manager"
+      name: "Bert Gruver"
+      person_id: "9865"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -659,6 +677,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Douglas Cleverdon |
 | Staging | Douglas Cleverdon |
 | director (staging) | Douglas Cleverdon |
 
@@ -667,7 +686,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn B Miller |
+| Costume Designer | Kathryn B Miller |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -682,11 +703,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Joseph Moss |
+| Company Manager | Joe Moss, Joseph Moss |
 | General Manager | George Banyai |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Richard Bender |
-| Stage Manager | Elbert Gruver, Eugene Stuckmann |
+| Stage Manager | Bert Gruver, Elbert Gruver, Eugene Stuckmann |
 | press representative | Martin Shwartz |
 | production stage manager | Richard Bender |
 | stage manager | Bert Gruver |
@@ -738,3 +759,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Under Milk Wood](https://en.wikipedia.org/wiki/Under_Milk_Wood) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/under-milk-wood-2646): opening-night credits, orchestra and understudies.

@@ -298,6 +298,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Merrick"
+      performer: "Tom Fitzsimmons"
+      person_id: "105387"
+      covers: null
+      start: null
+      end: null
+    - character: "John Merrick"
+      performer: "Benjamin Hendrickson"
+      person_id: "9404"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kendal"
+      performer: "Judith Barcroft"
+      person_id: "60669"
+      covers: null
+      start: null
+      end: null
+    - character: "John Merrick, Pinhead Manager, London Policeman, Will, Lord John"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Treves, Belgian Policeman"
+      performer: "Jeffrey Jones"
+      person_id: "54310"
+      covers: null
+      start: null
+      end: null
+    - character: "Cellist"
+      performer: "Laurence Lenske"
+      person_id: "pbp-laurencelenske"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kendal"
+      performer: "Concetta Tomei"
+      person_id: "19420"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Treves, Belgian Policeman"
+      performer: "John C Vennema"
+      person_id: "57051"
+      covers: null
+      start: null
+      end: null
+    - character: "Carr Gomm, Conductor, Bishop Walsham How, Ross, Snork, Orderly"
+      performer: "Peter Vogt"
+      person_id: "89458"
+      covers: null
+      start: null
+      end: null
+    - character: "John Merrick"
+      performer: "Peter Webster"
+      person_id: "pbp-peterwebster"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -333,6 +393,18 @@ people:
       role: "Incidental Music"
       name: "Heiss"
       person_id: "pbp-heiss"
+    - department: "music"
+      role: "Incidental music by"
+      name: "J S Bach"
+      person_id: "49746"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sammartini"
+      person_id: "pbp-sammartini"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Camille Saint Saëns"
+      person_id: "14095"
     - department: "writing"
       role: "playwright"
       name: "Bernard Pomerance"
@@ -379,6 +451,22 @@ people:
       person_id: "10931"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -467,6 +555,9 @@ people:
     - role: "Press Representative"
       name: "Becky Flora"
       person_id: "8977"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -858,10 +949,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -938,11 +1029,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Belgian Policeman; Frederick Treves | John Neville Andrews | Understudy/Swing |
+| Carr Gomm, Conductor, Bishop Walsham How, Ross, Snork, Orderly | Peter Vogt | Understudy/Swing |
 | Cellist | Michael Goldschlager | Understudy/Swing |
+| Cellist | Laurence Lenske | Understudy/Swing |
 | Countess; Miss Sandwich; Orderly; Pinhead; Princess Alexandra | JoAnne Belanger | Understudy/Swing |
 | Earl; London Policeman; Lord John; Pinhead Manager; Will | Dennis Creaghan | Understudy/Swing |
+| Frederick Treves, Belgian Policeman | Jeffrey Jones | Understudy/Swing |
+| Frederick Treves, Belgian Policeman | John C Vennema | Understudy/Swing |
+| John Merrick | Tom Fitzsimmons | Understudy/Swing |
 | John Merrick | Jack Wetherall | Understudy/Swing |
+| John Merrick | Benjamin Hendrickson | Understudy/Swing |
+| John Merrick | Peter Webster | Understudy/Swing |
+| John Merrick, Pinhead Manager, London Policeman, Will, Lord John | Munson Hicks | Understudy/Swing |
+| Mrs. Kendal | Concetta Tomei | Understudy/Swing |
 | Mrs. Kendal | Cordis Heard | Understudy/Swing |
+| Mrs. Kendal | Judith Barcroft | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -967,6 +1068,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Camille Saint Saëns, Gabriel Fauré, Heiss, Johann Sebastian Bach, Sammartini, Sir Edward Elgar |
+| Incidental music by | Camille Saint Saëns, J S Bach, Sammartini |
 | composer (incidental music) | Camille Saint Saëns |
 | music arranger | David Heiss |
 
@@ -982,9 +1084,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julie Weiss |
+| Costume Designer | Julie Weiss |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Julie Weiss |
 | lighting designer | Beverly Emmons |
 | scenic designer | David Jenkins |
@@ -1005,7 +1111,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting Consultant | Johnson Liff Associates |
 | Company Manager | Sam Pagliaro, Susan Gustafson |
 | General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
@@ -1104,5 +1210,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-elephant-man-3938): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

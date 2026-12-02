@@ -92,6 +92,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Reverend James Mavor Morell, Mr. Burgess, The Reverend Alexander Mill"
+      performer: "Noble Shropshire"
+      person_id: "85069"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -163,6 +169,38 @@ people:
       role: "Sound Design"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Maggie Morgan"
+      person_id: "71649"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amy Appleyard"
+      person_id: "4332"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -170,6 +208,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -207,6 +248,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,6 +419,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Candida; Miss Proserpine Garnett | Vivian Nesbitt | Understudy/Swing |
 | Eugene Marchbanks | Simon Brooking | Understudy/Swing |
+| The Reverend James Mavor Morell, Mr. Burgess, The Reverend Alexander Mill | Noble Shropshire | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -405,10 +450,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Maggie Morgan |
+| Assistant Lighting Design | Amy Appleyard |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
+| Hair Designer | Cynthia Demand, Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
 | costume designer | Jess Goldstein |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | David Jenkins |
@@ -418,7 +470,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -428,7 +480,7 @@ No music credits recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Assistant Stage Manager | Kathy J Faul |
 | Casting | McCorkleCole Casting |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -499,5 +551,6 @@ Marchbanks is in love with Candida and believes she deserves something more than
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candida (play)](https://en.wikipedia.org/wiki/Candida_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candida-4709): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

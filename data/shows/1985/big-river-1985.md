@@ -461,6 +461,90 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "George Merritt"
+      person_id: "39130"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Neal Jones"
+      person_id: "84014"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Russell Leib"
+      person_id: "96971"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "William McClary"
+      person_id: "111142"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Cameron Mitchell"
+      person_id: "57065"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jane Seaman"
+      person_id: "52749"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Sevra"
+      person_id: "94794"
+      covers: null
+      start: null
+      end: null
+    - character: "Huckleberry Finn, Ensemble"
+      performer: "Jon Ehrlich"
+      person_id: "pbp-jonehrlich"
+      covers: null
+      start: null
+      end: null
+    - character: "Huckleberry Finn, Ensemble"
+      performer: "Romain Frugé"
+      person_id: "95568"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble, Mary Jane Wilkes"
+      performer: "Susan Glaze"
+      person_id: "pbp-susanglaze"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Linda Kerns"
+      person_id: "67775"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim"
+      performer: "Jimmy Lockett"
+      person_id: "pbp-jimmylockett"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Yvonne Over"
+      person_id: "pbp-yvonneover"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke, Preacher"
+      performer: "William Youmans"
+      person_id: "111739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -512,12 +596,44 @@ people:
       role: "Vocal Arrangements"
       name: "Linda Twine"
       person_id: "67833"
+    - department: "music"
+      role: "Composer"
+      name: "Roger Miller"
+      person_id: "95426"
+    - department: "music"
+      role: "Lyricist"
+      name: "Roger Miller"
+      person_id: "95426"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Steven Margoshes"
+      person_id: "101686"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Dance and Incidental Music"
+      name: "John Richard Lewis"
+      person_id: "ibdbp-johnrichardlewis"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Kenneth Kosek"
+      person_id: "63378"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Mark Twain"
       person_id: "74829"
     - department: "writing"
       role: "bookwriter"
+      name: "William Hauptman"
+      person_id: "110824"
+    - department: "writing"
+      role: "Book Writer"
       name: "William Hauptman"
       person_id: "110824"
     - department: "direction"
@@ -628,6 +744,30 @@ people:
       role: "Associate Scenic Design"
       name: "Robert Shaw"
       person_id: "94803"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Riddell"
+      person_id: "93084"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ann Belsky"
+      person_id: "5196"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -665,6 +805,15 @@ people:
     - role: "Associate Producer"
       name: "TM Productions, Inc."
       person_id: "pbp-tmproductionsinc"
+    - role: "Producer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Associate Producer"
+      name: "Fred Mayerson"
+      person_id: "36542"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -747,7 +896,46 @@ people:
     - role: "Assistant Stage Manager"
       name: "Neal Jones"
       person_id: "84014"
-  orchestra: []
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+  orchestra:
+    - instrument: "Harmonica"
+      performer: "Don Brooks"
+      person_id: "ibdbp-donbrooks"
+      chair: null
+    - instrument: "Guitar, Banjo"
+      performer: "John Guth"
+      person_id: "ibdbp-johnguth"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Bonvissuto"
+      person_id: "13132"
+      chair: null
+    - instrument: "Drums"
+      performer: "Vinnie Johnson"
+      person_id: "ibdbp-vinniejohnson"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jeffrey Ganz"
+      person_id: "ibdbp-jeffreyganz"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lowell J. Hershey"
+      person_id: "ibdbp-lowelljhershey"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Robert Steen"
+      person_id: "94841"
+      chair: null
+    - instrument: "Piano"
+      performer: "Linda Twine"
+      person_id: "67833"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Kecia Lewis"
@@ -1836,7 +2024,6 @@ recordings: []
 flags: []
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1855,10 +2042,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1959,10 +2146,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Duke, Preacher | William Youmans | Understudy/Swing |
+| Ensemble | Linda Kerns | Understudy/Swing |
+| Ensemble | Yvonne Over | Understudy/Swing |
+| Ensemble, Mary Jane Wilkes | Susan Glaze | Understudy/Swing |
+| Huckleberry Finn, Ensemble | Romain Frugé | Understudy/Swing |
+| Huckleberry Finn, Ensemble | Jon Ehrlich | Understudy/Swing |
 | Jim | Elmore James | Understudy/Swing |
+| Jim | Jimmy Lockett | Understudy/Swing |
 | Swing | George Robert Merritt | Understudy/Swing |
 | Swing | Peggy Harmon | Understudy/Swing |
 | Swing; Huckleberry Finn | Andrew Hill Newman | Understudy/Swing |
+| Understudy/Swing | William McClary | Understudy/Swing |
+| Understudy/Swing | George Merritt | Understudy/Swing |
+| Understudy/Swing | Jane Seaman | Understudy/Swing |
+| Understudy/Swing | John Cameron Mitchell | Understudy/Swing |
+| Understudy/Swing | Neal Jones | Understudy/Swing |
+| Understudy/Swing | Robert Sevra | Understudy/Swing |
+| Understudy/Swing | Russell Leib | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1996,13 +2197,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Kenny Kosek |
+| Assistant Conductor | Kenneth Kosek, Kenny Kosek |
+| Composer | Roger Miller |
 | Dance Music | John Lewis |
+| Dance and Incidental Music | John Richard Lewis |
 | Incidental Music | John Lewis |
+| Lyricist | Roger Miller |
 | Music Orchestrations | Danny Troob, Steve Margoshes |
+| Music orchestrated by | Danny Troob, Steven Margoshes |
 | Musical Director | Linda Twine |
 | Musical Supervisor | Danny Troob |
 | Vocal Arrangements | Linda Twine |
+| Vocal arrangements by | Linda Twine |
 | assistant conductor | Kenneth Kosek |
 | lyricist | Roger Miller |
 | musical supervisor | Danny Troob |
@@ -2027,11 +2233,17 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Scenic Design | Robert Shaw |
 | Costume Design | Patricia McGourty |
+| Costume Designer | Patricia McGourty |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Richard Riddell |
+| Lighting Designer | Richard Riddell |
 | Make-Up Design | Ann Belsky |
+| Make-up Designer | Ann Belsky |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Landesman |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | assistant costume designer | Caroline Quiroga |
 | assistant hair and wig designer | Joyce Ann Litrell |
 | assistant lighting designer | John Viesta |
@@ -2049,8 +2261,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Arthur Katz, Emily Landau, Frederic H Mayerson, TM Productions, Inc. |
-| Producer | Heidi Ettinger, M. Anthony Fisher, Rick Steiner, Rocco Landesman, The+Dodgers |
+| Associate Producer | Arthur Katz, Emily Landau, Fred Mayerson, Frederic H Mayerson, TM Productions, Inc. |
+| Producer | Dodger Productions, Heidi Ettinger, Heidi Landesman, M. Anthony Fisher, Rick Steiner, Rocco Landesman, The+Dodgers |
 | associate producer | Fred Mayerson |
 | producer | Deaf West Theatre |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -2059,7 +2271,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Karen Armstrong, Marianne Cane, Neal Jones |
 | Casting | Jason La Padura, Stanley Soble |
 | Company Manager | Sandra Carlson |
@@ -2082,7 +2294,17 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Jeffrey Ganz |
+| Drums | Vinnie Johnson |
+| Guitar | Scott Kuney |
+| Guitar, Banjo | John Guth |
+| Harmonica | Don Brooks |
+| Piano | Linda Twine |
+| Trombone | Bruce Bonvissuto |
+| Trumpet | Lowell J. Hershey |
+| Woodwind | Robert Steen |
 
 ## Other Credits
 
@@ -2177,7 +2399,6 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -2186,6 +2407,7 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/big-river-4370): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

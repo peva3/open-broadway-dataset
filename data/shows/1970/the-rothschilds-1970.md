@@ -502,6 +502,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Solomon Rothschild"
+      performer: "Henry Brunjes"
+      person_id: "46028"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob Rothschild"
+      performer: "Chuck Beard"
+      person_id: "18201"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayer Rothschild"
+      performer: "Kenneth Bridges"
+      person_id: "63296"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Cohen"
+      performer: "Vicki Frederick"
+      person_id: "107097"
+      covers: null
+      start: null
+      end: null
+    - character: "Kalman Rothschild"
+      performer: "Dallas Johann"
+      person_id: "20559"
+      covers: null
+      start: null
+      end: null
+    - character: "Nathan Rothschild"
+      performer: "Ray LaManna"
+      person_id: "pbp-raylamanna"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -533,10 +569,30 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "writing"
       role: "source material (based on book)"
       name: "Frederic Morton"
       person_id: "36822"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sherman Yellen"
+      person_id: "99802"
     - department: "direction"
       role: "assistant to the director"
       name: "Janet O'Morrison"
@@ -561,6 +617,10 @@ people:
       role: "Publicity Director"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Janet O'Morrison"
+      person_id: "52922"
     - department: "design"
       role: "assistant costume designer"
       name: "Ann Curtis"
@@ -601,6 +661,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Molly Friedel"
       person_id: "81534"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Wigs and Make-up styled by"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer (original producer)"
       name: "Hillard Elkins"
@@ -614,6 +690,9 @@ people:
     - role: "Producer"
       name: "Robert Malina"
       person_id: "pbp-robertmalina"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "production stage manager"
       name: "Charlie Gray"
@@ -681,6 +760,12 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Company Manager"
+      name: "Edmonstone Thompson Jr."
+      person_id: "27270"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1108,13 +1193,19 @@ Roles are alphabetical; the source does not preserve billing order.
 | Budurus | Elliott Savage | Understudy/Swing |
 | First Urchin; Second Urchin; Third Urchin | Lee Franklin | Understudy/Swing |
 | Gutele (Mama) Rothschild | Nina Dova | Understudy/Swing |
+| Hannah Cohen | Vicki Frederick | Understudy/Swing |
 | Hannah Cohen | Jean Richards | Understudy/Swing |
 | Herries; Joseph Fouche; Prince Metternich; Prince William of Hesse | Roger Hamilton | Understudy/Swing |
 | Jacob Rothschild | Ted Pejovich | Understudy/Swing |
+| Jacob Rothschild | Chuck Beard | Understudy/Swing |
+| Kalman Rothschild | Dallas Johann | Understudy/Swing |
 | Kalman Rothschild | John Mineo | Understudy/Swing |
 | Mayer Rothschild | Howard Honig | Understudy/Swing |
+| Mayer Rothschild | Kenneth Bridges | Understudy/Swing |
 | Nathan Rothschild | Chris Sarandon | Understudy/Swing |
+| Nathan Rothschild | Ray LaManna | Understudy/Swing |
 | Solomon Rothschild | Hank Brunjes | Understudy/Swing |
+| Solomon Rothschild | Henry Brunjes | Understudy/Swing |
 | Young Amshel Rothschild; Young Jacob Rothschild; Young Nathan Rothschild; Young Solomon Rothschild | Kim Michels | Understudy/Swing |
 
 ## Cast Replacements
@@ -1160,9 +1251,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Frederick Vogelgesang |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Milton Greene |
 | Vocal Arrangements | Milton Greene |
+| Vocal arrangements by | Milton Greene |
 | assistant conductor | Frederick Vogelgesang |
 | dance music arranger | Clay Fullum |
 | orchestrator | Don Walker |
@@ -1171,6 +1266,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Janet O'Morrison |
 | Choreographer | Michael Kidd |
 | Director | Michael Kidd |
 | Publicity Director | Samuel J Friedman |
@@ -1185,9 +1281,13 @@ No guest appearances recorded.
 | Assistant Costume Design | Ann Curtis |
 | Assistant Lighting Design | Molly Friedel |
 | Costume Design | John Bury |
+| Costume Designer | John Bury |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | Wigs and Make-up styled | Bob Kelly |
+| Wigs and Make-up styled by | Bob Kelly |
 | assistant costume designer | Ann Curtis |
 | assistant lighting designer | Molly Friedel |
 | lighting designer | Richard Pilbrow |
@@ -1197,7 +1297,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lester Osterman Jr., Robert Malina |
+| Producer | Lester Osterman, Lester Osterman Jr., Robert Malina |
 | producer | Lester Osterman |
 | producer (original producer) | Hillard Elkins |
 
@@ -1205,9 +1305,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting Consultant | Linda Otto |
-| Company Manager | Edmonstone F. Thompson, Jr. |
+| Company Manager | Edmonstone F. Thompson, Jr., Edmonstone Thompson Jr. |
 | General Manager | Emanuel Azenberg |
 | Press Assistant | Rod Jacobsen |
 | Press Representative | Louise Weiner Ment, Shirley Herz |
@@ -1296,4 +1396,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rothschilds (musical)](https://en.wikipedia.org/wiki/The_Rothschilds_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rothschilds-3089): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

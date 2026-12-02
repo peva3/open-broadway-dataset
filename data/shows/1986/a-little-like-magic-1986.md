@@ -226,6 +226,14 @@ people:
       role: "Sound Design"
       name: "Lewis Mead"
       person_id: "67042"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lewis Mead"
+      person_id: "67042"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -233,6 +241,9 @@ people:
     - role: "Producer"
       name: "Famous People Players"
       person_id: "pbp-famouspeopleplayers"
+    - role: "Producer"
+      name: "Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director)"
+      person_id: "ibdbp-famouspeopleplayersdianelynndupuycmfounderandartisticdirecto"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -252,6 +263,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub Public Relations"
+      person_id: "pbp-markgoldstaubpublicrelations"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -431,7 +448,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Sound Design | Lewis Mead |
+| Sound Designer | Lewis Mead |
 | lighting designer | Ken Billington |
 | sound designer | Lewis Mead |
 
@@ -439,16 +458,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Famous People Players |
+| Producer | Famous People Players, Famous People Players (Diane Lynn Dupuy, C.M., Founder and Artistic Director) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | General Manager | Maria Productions, Inc. |
-| General Press Representative | Mark Goldstaub |
+| General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Maria Productions |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -509,4 +528,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-little-like-magic-4429): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

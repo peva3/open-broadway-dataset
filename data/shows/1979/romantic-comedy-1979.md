@@ -174,6 +174,18 @@ people:
       role: "Hair Dresser"
       name: "Ray Iagnocco"
       person_id: "91545"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Morton Gottlieb"
@@ -230,6 +242,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,9 +383,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Dresser | Ray Iagnocco |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Jane Greenwood |
 | lighting designer | Tharon Musser |
 | scenic designer | Douglas W Schmidt |
@@ -385,10 +406,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
-| General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| General Press Representative | Kevin Patterson, Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Wayne Carson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -441,3 +462,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romantic Comedy (play)](https://en.wikipedia.org/wiki/Romantic_Comedy_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/romantic-comedy-3817): opening-night credits, orchestra and understudies.

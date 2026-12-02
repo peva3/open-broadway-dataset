@@ -69,6 +69,18 @@ people:
       role: "Sound Design"
       name: "Bruce D Cameron"
       person_id: "13148"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bruce D Cameron"
+      person_id: "13148"
   producers:
     - role: "associate producer"
       name: "Jyll Rosenfeld"
@@ -116,7 +128,20 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-  orchestra: []
+    - role: "Company Manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
+    - role: "General Press Representative"
+      name: "Zarem Inc."
+      person_id: "pbp-zareminc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+  orchestra:
+    - instrument: "Piano by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -446,7 +471,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -521,8 +545,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | Sound Design | Bruce D Cameron |
+| Sound Designer | Bruce D Cameron |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Bruce D Cameron |
 
@@ -539,10 +566,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Tom Santopietro |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Company Manager | Thomas P Santopietro, Tom Santopietro |
 | General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | Patt Dale Associates |
+| General Press Representative | Patt Dale Associates, Zarem Inc. |
 | Production Stage Manager | Don Myers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Tom Santopietro |
@@ -552,7 +579,9 @@ No direction and choreography credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano by | Steinway & Sons |
 
 ## Other Credits
 
@@ -602,7 +631,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -612,5 +640,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jackie-masons-the-world-according-to-me-4506): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

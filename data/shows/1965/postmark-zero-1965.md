@@ -142,6 +142,18 @@ people:
       role: "Lighting Design"
       name: "Jack Blackman"
       person_id: "50087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jack Blackman"
+      person_id: "50087"
   producers:
     - role: "producer"
       name: "Triangle Prods"
@@ -174,6 +186,9 @@ people:
     - role: "Press Representative"
       name: "Robert Larkin"
       person_id: "94390"
+    - role: "Production Stage Manager"
+      name: "Norman Rothstein"
+      person_id: "ibdbp-normanrothstein"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -298,8 +313,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jack Blackman |
+| Costume Designer | Jack Blackman |
 | Lighting Design | Jack Blackman |
+| Lighting Designer | Jack Blackman |
 | Scenic Design | Jack Blackman |
+| Scenic Designer | Jack Blackman |
 | costume designer | Jack Blackman |
 
 ## Producing and Management
@@ -314,7 +332,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Robert Larkin |
-| Production Stage Manager | Norman E Rothstein |
+| Production Stage Manager | Norman E Rothstein, Norman Rothstein |
 | Stage Manager | Bud Coffey |
 | press representative | Robert Larkin |
 | production stage manager | Norman E Rothstein |
@@ -361,3 +379,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/postmark-zero-3259): opening-night credits, orchestra and understudies.

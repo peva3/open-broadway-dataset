@@ -335,6 +335,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hannah, Beverley / Annette & others, Diane & others, Beulah & others, Bonnie & others"
+      performer: "Happy McPartlin"
+      person_id: "pbp-happymcpartlin"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick / Doug & others, Claude & others, Oz & others, Bob & others"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Beverley / Annette & others, Diane & others, Janice & others, Beulah & others, Bonnie & others"
+      performer: "Julie Reiber"
+      person_id: "61233"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane & others, Janice & others, Hannah & others, Bonnie & others, Beulah & others"
+      performer: "Pearl Sun"
+      person_id: "88415"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jane Bunting"
+      person_id: "ibdbp-janebunting"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah, Diane, Beulah, Bonnie, Janice"
+      performer: "Holly Ann Butler"
+      person_id: "47137"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin J. / Ali & others, Kevin T. / Garth & others, Bob & others, Oz & others, Nick / Doug & others"
+      performer: "Kevin S McAllister"
+      person_id: "63711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -370,6 +412,38 @@ people:
       role: "Associate Music Supervisor"
       name: "Wendy Bobbitt Cavett"
       person_id: "109685"
+    - department: "music"
+      role: "Composer"
+      name: "Irene Sankoff"
+      person_id: "48547"
+    - department: "music"
+      role: "Composer"
+      name: "David Hein"
+      person_id: "pbp-davidhein"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irene Sankoff"
+      person_id: "48547"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Hein"
+      person_id: "pbp-davidhein"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ian Eisendrath"
+      person_id: "47911"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Irene Sankoff"
+      person_id: "48547"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Hein"
+      person_id: "pbp-davidhein"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -466,6 +540,50 @@ people:
       role: "Hair Design"
       name: "David Brian Brown"
       person_id: "21564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenna Carino"
+      person_id: "pbp-jennacarino"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nicky Tobolski"
+      person_id: "84741"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Sherrice Mojgani"
+      person_id: "pbp-sherricemojgani"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Russell Godwin"
+      person_id: "pbp-russellgodwin"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
   producers:
     - role: "producer"
       name: "Richard Winkler"
@@ -590,6 +708,54 @@ people:
     - role: "Producer"
       name: "Adam Blanshay Productions/Judith Ann Abrams Productions"
       person_id: "pbp-adamblanshayproductionsjudithannabramsproductions"
+    - role: "Producer"
+      name: "Smith & Brant Theatricals"
+      person_id: "ibdbp-smithbranttheatricals"
+    - role: "Producer"
+      name: "Steve & Paula Reynolds"
+      person_id: "ibdbp-stevepaulareynolds"
+    - role: "Producer"
+      name: "Michael Alden & Nancy Nagel Gibbs"
+      person_id: "ibdbp-michaelaldennancynagelgibbs"
+    - role: "Producer"
+      name: "Spencer Ross"
+      person_id: "ibdbp-spencerross"
+    - role: "Producer"
+      name: "Michael & Ellise Coit"
+      person_id: "ibdbp-michaelellisecoit"
+    - role: "Producer"
+      name: "Sheri & Les Biller"
+      person_id: "ibdbp-sherilesbiller"
+    - role: "Producer"
+      name: "Richard & Sherry Belkin"
+      person_id: "ibdbp-richardsherrybelkin"
+    - role: "Producer"
+      name: "Gary & Marlene Cohen"
+      person_id: "ibdbp-garymarlenecohen"
+    - role: "Producer"
+      name: "Allan Detsky & Rena Mendelson"
+      person_id: "ibdbp-allandetskyrenamendelson"
+    - role: "Producer"
+      name: "Barbara H. Freitag"
+      person_id: "ibdbp-barbarahfreitag"
+    - role: "Producer"
+      name: "Laura Little Theatricals"
+      person_id: "ibdbp-lauralittletheatricals"
+    - role: "Producer"
+      name: "Carl & Jennifer Pasbjerg"
+      person_id: "ibdbp-carljenniferpasbjerg"
+    - role: "Producer"
+      name: "Gwen Arment/Molly Morris & Terry McNicholas"
+      person_id: "ibdbp-gwenarmentmollymorristerrymcnicholas"
+    - role: "Producer"
+      name: "Maureen & Joel Benoliel/Marjorie & Ron Danz"
+      person_id: "ibdbp-maureenjoelbenolielmarjorierondanz"
+    - role: "Producer"
+      name: "Bill & Linda Potter/Rosemary & Kenneth Willman"
+      person_id: "ibdbp-billlindapotterrosemarykennethwillman"
+    - role: "Executive Producer"
+      name: "Junkyard+Dog+Productions"
+      person_id: "61547"
   crew:
     - role: "casting"
       name: "Rachel Hoffman CSA"
@@ -672,6 +838,18 @@ people:
     - role: "Associate Company Manager"
       name: "David Barnathan"
       person_id: "pbp-davidbarnathan"
+    - role: "General Manager"
+      name: "Alchemy Production Group"
+      person_id: "2346"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "Keyboard/Accordion/Harmonium"
       performer: "Ian Eisendrath"
@@ -2327,10 +2505,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2414,10 +2592,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Beverley / Annette & others, Diane & others, Janice & others, Beulah & others, Bonnie & others | Julie Reiber | Understudy/Swing |
+| Diane & others, Janice & others, Hannah & others, Bonnie & others, Beulah & others | Pearl Sun | Understudy/Swing |
+| Hannah, Beverley / Annette & others, Diane & others, Beulah & others, Bonnie & others | Happy McPartlin | Understudy/Swing |
+| Hannah, Diane, Beulah, Bonnie, Janice | Holly Ann Butler | Understudy/Swing |
 | Hannah; Bonnie; Beulah; Beverley; Diane | Susan Dunstan | Understudy/Swing |
 | Janice; Hannah; Bonnie; Beulah; Diane | Tamika Lawrence | Understudy/Swing |
+| Kevin J. / Ali & others, Kevin T. / Garth & others, Bob & others, Oz & others, Nick / Doug & others | Kevin S McAllister | Understudy/Swing |
 | Kevin T.; Kevin J.; Bob; Oz; Nick | Josh Breckenridge | Understudy/Swing |
 | Kevin T.; Kevin J.; Oz; Nick; Claude | Tony LePage | Understudy/Swing |
+| Nick / Doug & others, Claude & others, Oz & others, Bob & others | John Jellison | Understudy/Swing |
+| Understudy/Swing | Jane Bunting | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2442,8 +2627,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Music Director | Chris Ranney |
 | Associate Music Supervisor | Wendy Bobbitt Cavett |
+| Composer | David Hein, Irene Sankoff |
 | Conductor | Ian Eisendrath, Wendy Bobbitt Cavett |
+| Lyricist | David Hein, Irene Sankoff |
 | Music Director | Wendy Bobbitt Cavett |
+| Music orchestrated by | August Eriksmoen |
+| Musical Supervisor | Ian Eisendrath |
 | Orchestrations | August Eriksmoen |
 | music supervisor, musical arranger | Ian Eisendrath |
 | orchestrator | August Eriksmoen |
@@ -2464,16 +2653,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael Magaraci |
 | Assistant Costume Designer | Michael Magaraci |
+| Associate Costume Design | Nicky Tobolski |
 | Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Design | Ryan O'Gara, Sherrice Mojgani |
 | Associate Lighting Designer | Ryan O'Gara, Sherrice Mojgani |
+| Associate Scenic Design | Jenna Carino |
 | Associate Scenic Designer | Jenna Carino |
+| Associate Sound Design | Russell Godwin |
 | Associate Sound Designer | Russell Godwin |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair Design | David Brian Brown, Robert Charles Vallance |
+| Hair Designer | Robert Charles Vallance |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Gareth Owen |
+| Sound Designer | Gareth Owen |
 | costume designer | Toni Leslie James |
 | lighting designer | Howell Binkley |
 | scenic designer | Beowulf Boritt |
@@ -2483,7 +2682,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Blanshay Productions/Judith Ann Abrams Productions, Alhadeff Productions, Allan Detsky &amp; Rena Mendelson, Barbara Freitag, Bill &amp; Linda Potter/Rosemary &amp; Kenneth Willman, Carl &amp; Jennifer Pasbjerg, Cynthia Stroum, David Mirvish, Demos Bizar/Square 1 Theatrics, Gary &amp; Marlene Cohen, Gwen Arment/Molly Morris &amp; Terry McNicholas, Jerry Frankel, Joshua Goodman/Lauren Stevens, Junkyard+Dog+Productions, Just for Laughs Theatricals/Judith Ann Abrams Productions, LaJolla Playhouse, Latitude Link, Laura Little Productions, Lauren Doll, Maureen &amp; Joel Benoliel/Marjorie &amp; Ron Danz, Michael &amp; Ellise Coit, Michael Alden &amp; Nancy Nagel Gibbs, Michael Rubinoff, Pamela Cooper/Corey Brunish, Radio Mouse Entertainment, Richard &amp; Sherry Belkin, Richard Winkler, Rodney Rigby, Ronald Frankel, Sam Levy, Seattle Repertory Theatre, Sheri Biller &amp; Les Biller, Sheridan College, Smith &amp; Brant Theatricals, Spencer B. Ross, Steve &amp; Paula Reynolds, The Shubert Organization, TulchinBartner Productions, Wendy Gillespie, Yonge Street Theatricals |
+| Executive Producer | Junkyard+Dog+Productions |
+| Producer | Adam Blanshay Productions/Judith Ann Abrams Productions, Alhadeff Productions, Allan Detsky & Rena Mendelson, Allan Detsky &amp; Rena Mendelson, Barbara Freitag, Barbara H. Freitag, Bill & Linda Potter/Rosemary & Kenneth Willman, Bill &amp; Linda Potter/Rosemary &amp; Kenneth Willman, Carl & Jennifer Pasbjerg, Carl &amp; Jennifer Pasbjerg, Cynthia Stroum, David Mirvish, Demos Bizar/Square 1 Theatrics, Gary & Marlene Cohen, Gary &amp; Marlene Cohen, Gwen Arment/Molly Morris & Terry McNicholas, Gwen Arment/Molly Morris &amp; Terry McNicholas, Jerry Frankel, Joshua Goodman/Lauren Stevens, Junkyard+Dog+Productions, Just for Laughs Theatricals/Judith Ann Abrams Productions, LaJolla Playhouse, Latitude Link, Laura Little Productions, Laura Little Theatricals, Lauren Doll, Maureen & Joel Benoliel/Marjorie & Ron Danz, Maureen &amp; Joel Benoliel/Marjorie &amp; Ron Danz, Michael & Ellise Coit, Michael &amp; Ellise Coit, Michael Alden & Nancy Nagel Gibbs, Michael Alden &amp; Nancy Nagel Gibbs, Michael Rubinoff, Pamela Cooper/Corey Brunish, Radio Mouse Entertainment, Richard & Sherry Belkin, Richard &amp; Sherry Belkin, Richard Winkler, Rodney Rigby, Ronald Frankel, Sam Levy, Seattle Repertory Theatre, Sheri & Les Biller, Sheri Biller &amp; Les Biller, Sheridan College, Smith & Brant Theatricals, Smith &amp; Brant Theatricals, Spencer B. Ross, Spencer Ross, Steve & Paula Reynolds, Steve &amp; Paula Reynolds, The Shubert Organization, TulchinBartner Productions, Wendy Gillespie, Yonge Street Theatricals |
 | producer | Richard Winkler |
 
 ## Stage Crew
@@ -2494,12 +2694,14 @@ No guest appearances recorded.
 | Assistant Company Manager | Alex Stone, David Barnathan, Heather Cloud |
 | Assistant Stage Manager | Jennifer Kozumplik, Sandra M. Franck, Sarah G. Harris |
 | Associate Company Manager | David Barnathan, Joy Sims, Laura Eichholz |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Dave Ehle |
 | Digital Advertising and Marketing | ARTHOUSE |
+| General Manager | Alchemy Production Group |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Strategy and Direction | On the Rialto |
-| Press Representative | Colgan McNeil, Mary Parris, Matt Polk, Molly Wyatt, Nina Chae-Gordon, Saidu Sinlah, Wayne Wolfe |
+| Press Representative | Colgan McNeil, Mary Parris, Matt Polk, Molly Wyatt, Nina Chae-Gordon, Polk  Co, Saidu Sinlah, Wayne Wolfe |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson, Mark Dobrow |
 | casting | Rachel Hoffman CSA |
@@ -2619,6 +2821,7 @@ Ten years after the attacks, the townspeople and the passengers reunite in Gande
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come from Away](https://en.wikipedia.org/wiki/Come_from_Away) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-from-away-510272): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

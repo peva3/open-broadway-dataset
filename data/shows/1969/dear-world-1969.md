@@ -452,6 +452,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Busboy, The Juggler"
+      performer: "Gene Kelton"
+      person_id: "37971"
+      covers: null
+      start: null
+      end: null
+    - character: "Person of Paris"
+      performer: "Joe Nelson"
+      person_id: "56445"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -491,6 +503,26 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance and incidental music arrangements by"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - department: "writing"
       role: "source material (based on play)"
       name: "Jean Giraudoux"
@@ -507,6 +539,14 @@ people:
       role: "Based on the adaptation of <i>The Madwoman of Chaillot</i> by"
       name: "Maurice Valency"
       person_id: "77245"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
@@ -563,6 +603,30 @@ people:
       role: "Make-Up Design"
       name: "Dick Smith"
       person_id: "23525"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vincent Prestia"
+      person_id: "107458"
+    - department: "design"
+      role: "Make-up Consultant"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Liftin"
+      person_id: "94422"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -623,6 +687,12 @@ people:
       name: "Ted Goldsmith"
       person_id: "103209"
     - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Mark Hellinger Theatre General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
   orchestra: []
@@ -817,7 +887,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ensemble; Nina; The Housewife | Merrill Leighton | Understudy/Swing |
 | Ensemble; The Flowergirl | Barbara Blair | Understudy/Swing |
 | Julian | Ty McConnell | Understudy/Swing |
+| Person of Paris | Joe Nelson | Understudy/Swing |
 | Person of Paris | Joseph Nelson | Understudy/Swing |
+| The Busboy, The Juggler | Gene Kelton | Understudy/Swing |
 | The Busboy; The Juggler | Eugene Kelton | Understudy/Swing |
 | The Chairman of The Board | Clifford Fearl | Understudy/Swing |
 | The Doorman; The Prospector | Larry Merritt | Understudy/Swing |
@@ -841,9 +913,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Skip Redwine |
+| Composer | Jerry Herman |
+| Dance and incidental music arrangements by | Dorothea Freitag |
+| Lyricist | Jerry Herman |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Donald Pippin |
 | Orchestrations | Philip J Lang |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | assistant conductor | Skip Redwine |
 | composer | Jerry Herman |
 | dance/incidental music | Dorothea Freitag |
@@ -863,11 +940,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Hair Design | Vincent Prestia |
+| Hair Designer | Vincent Prestia |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Make-Up Design | Dick Smith |
+| Make-up Consultant | Dick Smith |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Robert Liftin |
+| Sound Designer | Robert Liftin |
 | costume designer | Freddy Wittop |
 | hair designer | Vincent Prestia |
 | lighting designer | Jean Rosenthal |
@@ -887,12 +970,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Advertising Representative | Ingram Ash |
 | Assistant Stage Manager | Sal Pernice |
 | Casting | Linda Otto |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
+| Mark Hellinger Theatre General Manager | Arthur Rubin |
 | Press Representative | Ted Goldsmith |
 | Stage Manager | Robert L Borod |
 | advertising | Ingram Ash |
@@ -974,4 +1059,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear World](https://en.wikipedia.org/wiki/Dear_World) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dear-world-mark-hellinger-theatre-vault-0000005799): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dear-world-3456): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

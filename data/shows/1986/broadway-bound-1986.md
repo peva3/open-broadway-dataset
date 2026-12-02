@@ -210,6 +210,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eugene"
+      performer: "Kurt Deutsch"
+      person_id: "pbp-kurtdeutsch"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack, Ben"
+      performer: "Ben Hammer"
+      person_id: "9201"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche, Kate"
+      performer: "Karen Ludwig"
+      person_id: "61808"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley, Eugene"
+      performer: "Murray Rubinstein"
+      person_id: "ibdbp-murrayrubinstein"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -233,6 +257,10 @@ people:
       role: "Director"
       name: "Gene Saks"
       person_id: "38031"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Bill Molloy"
+      person_id: "11216"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -271,6 +299,26 @@ people:
       person_id: "104668"
     - department: "design"
       role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Hair Designer"
       name: "J Roy Helland"
       person_id: "49744"
   producers:
@@ -320,6 +368,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -895,8 +952,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ben; Jack | Alan Manson | Understudy/Swing |
+| Blanche, Kate | Karen Ludwig | Understudy/Swing |
 | Blanche; Kate | Carol Locatell | Understudy/Swing |
+| Eugene | Kurt Deutsch | Understudy/Swing |
 | Eugene; Stanley | Peter Birkenhead | Understudy/Swing |
+| Jack, Ben | Ben Hammer | Understudy/Swing |
+| Stanley, Eugene | Murray Rubinstein | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -917,6 +978,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Bill Molloy |
 | Director | Gene Saks |
 | assistant director | Bill Molloy |
 | director | Gene Saks |
@@ -926,10 +988,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Joseph G Aulisi |
 | hair designer | J Roy Helland |
 | lighting designer | Tharon Musser |
@@ -947,11 +1014,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Steven Shaw |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Leslie Butler |
-| General Press Representative | Bill Evans |
+| General Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Henry Velez |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1029,5 +1096,6 @@ In the third and last play of Neil Simon's Brighton Beach trilogy, Eugene Jerome
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway Bound](https://en.wikipedia.org/wiki/Broadway_Bound) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/broadway-bound-4434): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

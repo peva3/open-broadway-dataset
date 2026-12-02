@@ -151,6 +151,18 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Michael Ellis"
@@ -171,6 +183,9 @@ people:
     - role: "General Press Representative"
       name: "Joel Kudler"
       person_id: "pbp-joelkudler"
+    - role: "General Press Representative"
+      name: "David Rothenberg"
+      person_id: "22220"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -296,8 +311,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
 | scenic designer | Jo Mielziner |
 
@@ -312,7 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | David P Rothenberg, Joel Kudler |
+| General Press Representative | David P Rothenberg, David Rothenberg, Joel Kudler |
 | Production Stage Manager | Perry Bruskin |
 | production stage manager | Perry Bruskin |
 
@@ -354,3 +372,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-paisley-convertible-3372): opening-night credits, orchestra and understudies.

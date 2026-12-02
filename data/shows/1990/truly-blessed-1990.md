@@ -73,6 +73,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mahalia Jackson"
+      performer: "Queen Esther Marrow"
+      person_id: "ibdbp-queenesthermarrow"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mahalia Jackson"
       performer: "Lynette G DuPré"
@@ -113,10 +120,30 @@ people:
       role: "Musical Supervisor"
       name: "Joseph Joubert"
       person_id: "59705"
+    - department: "music"
+      role: "Composer"
+      name: "Queen Esther Marrow"
+      person_id: "ibdbp-queenesthermarrow"
+    - department: "music"
+      role: "Lyricist"
+      name: "Queen Esther Marrow"
+      person_id: "ibdbp-queenesthermarrow"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Willard Meeks"
+      person_id: "ibdbp-willardmeeks"
     - department: "writing"
       role: "Writer"
       name: "Esther Marrow"
       person_id: "90565"
+    - department: "writing"
+      role: "Writer"
+      name: "Queen Esther Marrow"
+      person_id: "ibdbp-queenesthermarrow"
     - department: "direction"
       role: "choreographer"
       name: "Larry Vickers"
@@ -173,6 +200,30 @@ people:
       role: "Make-Up Design"
       name: "Michael Robinson"
       person_id: "79118"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Kolo"
+      person_id: "36502"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Kolo"
+      person_id: "36502"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Robinson"
+      person_id: "79118"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Michael Robinson"
+      person_id: "79118"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andrew B Marlay"
+      person_id: "4641"
   producers:
     - role: "producer (in association with)"
       name: "Frankie Hewitt"
@@ -241,7 +292,25 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
-  orchestra: []
+    - role: "General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+  orchestra:
+    - instrument: "Organ"
+      performer: "Willard Meeks"
+      person_id: "ibdbp-willardmeeks"
+      chair: null
+    - instrument: "Bass"
+      performer: "Konrad Adderly"
+      person_id: "ibdbp-konradadderly"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -309,7 +378,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -359,6 +427,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lynette G DuPré |
 | Mahalia Jackson | Tina Fabrique |
 | Mahalia Jackson | Esther Marrow |
+| Mahalia Jackson | Queen Esther Marrow |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -381,9 +450,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Willard Meeks |
+| Composer | Queen Esther Marrow |
 | Conductor | Aaron Graves |
+| Lyricist | Queen Esther Marrow |
 | Music Orchestrations | Joseph Joubert |
 | Musical Supervisor | Joseph Joubert |
+| Orchestrator | Joseph Joubert |
 | composer (additional music) | Reginald Royal |
 | conductor | Aaron Graves |
 | musical supervisor | Joseph Joubert |
@@ -402,11 +475,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Andrew B Marlay |
+| Costume Designer | Andrew B Marlay |
 | Hair Design | Michael Robinson |
+| Hair Designer | Michael Robinson |
 | Lighting Design | Fred Kolo |
+| Lighting Designer | Fred Kolo |
 | Make-Up Design | Michael Robinson |
+| Make-up Designer | Michael Robinson |
 | Scenic Design | Fred Kolo |
+| Scenic Designer | Fred Kolo |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Andrew B Marlay |
 | hair designer | Michael Robinson |
 | lighting designer | Fred Kolo |
@@ -429,8 +508,9 @@ No guest appearances recorded.
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Tina Fabrique |
 | Casting | Jillian Childers Hewitt |
-| General Manager | Charlotte W Wilcox |
+| General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | General Press Representative | The Joshua Ellis Office |
+| Press Representative | Jackie Green |
 | Production Stage Manager | Kenneth Hanson |
 | Stage Manager | Janice C Lane |
 | advertising | Russek Advertising |
@@ -443,7 +523,11 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Konrad Adderly |
+| Drums | Brian Grice |
+| Organ | Willard Meeks |
 
 ## Other Credits
 
@@ -500,7 +584,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -511,4 +594,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/truly-blessed-4561): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

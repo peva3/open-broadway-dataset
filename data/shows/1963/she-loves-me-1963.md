@@ -300,6 +300,22 @@ people:
       role: "Incidental Music"
       name: "Jack Elliott"
       person_id: "50224"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Jack Elliott"
+      person_id: "50224"
     - department: "writing"
       role: "bookwriter"
       name: "Joe Masteroff"
@@ -308,6 +324,10 @@ people:
       role: "source material (based on play)"
       name: "Miklos Laszlo"
       person_id: "79675"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Carol Haney"
@@ -344,6 +364,18 @@ people:
       role: "Hair Styles"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Harold Prince"
@@ -391,6 +423,9 @@ people:
     - role: "Press Representative"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Second Assistant Stage Manager"
+      name: "Jack Leigh"
+      person_id: "50413"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -612,8 +647,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Bock |
 | Incidental Music | Jack Elliott |
+| Incidental music arranged by | Jack Elliott |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
 | composer | Jerry Bock |
 | composer (incidental music) | Jack Elliott |
@@ -634,9 +673,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Styles | D Rusty Bonaccorso |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -656,6 +698,7 @@ No guest appearances recorded.
 | General Manager | Carl Fisher |
 | Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson, Warren Pincus |
 | Production Stage Manager | Ruth Mitchell |
+| Second Assistant Stage Manager | Jack Leigh |
 | Stage Manager | Tom Stone |
 | press representative | Sol Jacobson |
 | production stage manager | Ruth Mitchell |
@@ -724,4 +767,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/she-loves-me-eugene-oneill-theatre-vault-0000004735): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/she-loves-me-3007): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

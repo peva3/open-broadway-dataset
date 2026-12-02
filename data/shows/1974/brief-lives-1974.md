@@ -65,6 +65,10 @@ people:
       role: "Scenic Design"
       name: "Julia Trevelyan Oman"
       person_id: "61039"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Julia Trevelyan Oman"
+      person_id: "61039"
   producers:
     - role: "producer"
       name: "David Lonn"
@@ -266,6 +270,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Julia Trevelyan Oman |
+| Scenic Designer | Julia Trevelyan Oman |
 | scenic designer | Julia Trevelyan Oman |
 
 ## Producing and Management
@@ -335,4 +340,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brief Lives (play)](https://en.wikipedia.org/wiki/Brief_Lives_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brief-lives-3481): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

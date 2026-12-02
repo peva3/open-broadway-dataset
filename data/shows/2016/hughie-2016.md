@@ -69,12 +69,20 @@ people:
       role: "Composer & Sound Design"
       name: "Adam Cork"
       person_id: "766"
+    - department: "music"
+      role: "Composer"
+      name: "Adam Cork"
+      person_id: "766"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
     - department: "writing"
       role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
       name: "Eugene O'Neill"
       person_id: "32404"
     - department: "direction"
@@ -123,6 +131,42 @@ people:
       person_id: "40603"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Lee Newby"
+      person_id: "pbp-leenewby"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Daniel Mueller"
+      person_id: "pbp-danielmueller"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -177,6 +221,30 @@ people:
     - role: "Producer"
       name: "Falkenstein Simons LTD"
       person_id: "pbp-falkensteinsimonsltd"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "CJ E&M"
+      person_id: "ibdbp-cjem"
+    - role: "Producer"
+      name: "Seaview Productions"
+      person_id: "ibdbp-seaviewproductions"
+    - role: "Producer"
+      name: "Taylor Weinstein Theatricals"
+      person_id: "ibdbp-taylorweinsteintheatricals"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
   crew:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
@@ -206,6 +274,15 @@ people:
       name: "Colgan McNeil"
       person_id: "pbp-colganmcneil"
     - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising/Marketing/Digital"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra:
@@ -351,10 +428,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -415,6 +492,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Adam Cork |
 | Composer & Sound Design | Adam Cork |
 | composer and sound designer | Adam Cork |
 
@@ -430,13 +508,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Amanda Seymour |
 | Associate Costume Designer | Amanda Seymour |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Daniel Mueller, Lee Newby |
 | Associate Scenic Designer (U.K.) | Lee Newby |
 | Associate Scenic Designer (U.S.) | Daniel Mueller |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
+| Costume Designer | Christopher Oram |
 | Lighting Design | Neil Austin |
+| Lighting Designer | Neil Austin |
+| Scenic Designer | Christopher Oram |
 | Set & Costume Design | Christopher Oram |
+| Sound Designer | Adam Cork |
 | lighting designer | Neil Austin |
 | set and costume designer | Christopher Oram |
 
@@ -444,7 +530,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Zotovich, Arielle Tepper, Bob Boyett, CJ ENM, Darren Bagert, Debbie Bisno, Falkenstein Simons LTD, Hagemann Rosenthal Associates, Jeffrey Finn, Joan Raffe &amp; Jhett Tolentino, Julie Boardman, Martin McCallum, Michael Grandage Company, Seaview, Stacey Mindich |
+| Executive Producer | 101 Productions, Ltd. |
+| Producer | Adam Zotovich, Arielle Tepper, Arielle Tepper Madover, Bob Boyett, CJ E&M, CJ ENM, Darren Bagert, Debbie Bisno, Falkenstein Simons LTD, Hagemann Rosenthal Associates, Jeffrey Finn, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Julie Boardman, Martin McCallum, Michael Grandage Company, Michael Watt, Seaview, Seaview Productions, Stacey Mindich, Taylor Weinstein Theatricals, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
 
@@ -453,10 +540,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | AKA |
+| Advertising/Marketing/Digital | AKA |
 | Casting | Calleri Casting |
 | Company Manager | Lizbeth Cone |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
+| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Lisa Buxbaum |
@@ -527,6 +616,7 @@ A small-time gambler reminisces about a hotel clerk to the clerk's successor, in
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hughie](https://en.wikipedia.org/wiki/Hughie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hughie-booth-theatre-vault-0000014148): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hughie-503441): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

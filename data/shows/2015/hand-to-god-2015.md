@@ -137,6 +137,10 @@ people:
       role: "Playwright"
       name: "Robert Askins"
       person_id: "93705"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Askins"
+      person_id: "93705"
     - department: "direction"
       role: "producer (artistic director, mcc theater)"
       name: "Bernard Telsey"
@@ -225,6 +229,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Janie Bullard"
       person_id: "pbp-janiebullard"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sydney Maresca"
+      person_id: "102555"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Dave Sanderson"
+      person_id: "21446"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick M. Johnson"
+      person_id: "pbp-patrickmjohnson"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janie Bullard"
+      person_id: "pbp-janiebullard"
   producers:
     - role: "producer"
       name: "Broadway Global Ventures"
@@ -280,6 +332,15 @@ people:
     - role: "Associate Producer"
       name: "Lucas McMahon"
       person_id: "69742"
+    - role: "Producer"
+      name: "Mariano V. Tolentino Jr."
+      person_id: "ibdbp-marianovtolentinojr"
+    - role: "Producer"
+      name: "LAMS Productions"
+      person_id: "ibdbp-lamsproductions"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
   crew:
     - role: "general manager"
       name: "Llc Corker Group"
@@ -335,6 +396,24 @@ people:
     - role: "Company Manager"
       name: "Jeff Klein"
       person_id: "54190"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing/Insights"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing & Website"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing & Website"
+      name: "Crystal Chase"
+      person_id: "ibdbp-crystalchase"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -726,10 +805,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -813,16 +892,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick M. Johnson |
 | Assistant Costume Designer | Patrick M. Johnson |
+| Assistant Scenic Design | Jared Rutherford, Jason Lajka |
 | Assistant Set Designer | Jared Rutherford, Jason Lajka |
+| Assistant Sound Design | Janie Bullard |
 | Assistant Sound Designer | Janie Bullard |
+| Associate Lighting Design | Grant Wilcoxen, Jeremy Cunningham |
 | Associate Lighting Designer | Grant Wilcoxen, Jeremy Cunningham |
+| Associate Scenic Design | Alexis Distler |
 | Associate Set Designer | Alexis Distler |
+| Associate Sound Design | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Sydney Maresca |
+| Costume Designer | Sydney Maresca |
 | Lighting Design | Jason Lyons |
+| Lighting Designer | Jason Lyons |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | costume design | Sydney Maresca |
 | lighting design | Jason Lyons |
 | scenic design | Beowulf Boritt |
@@ -833,7 +922,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lucas McMahon |
-| Producer | Ayal Miodovnik, Broadway Global Ventures, CMC, DeSimone/Winkler, JAM Theatricals, Joan Raffe &amp; Jhett Tolentino, Kevin McCollum, LAMS Productions, Inc., Lily Fan, MCC Theater, Mariano Tolentino Jr., Morris Berchard, Stephanie Kramer, The Ensemble Studio Theatre, Timothy Laczynski |
+| Producer | Ayal Miodovnik, Broadway Global Ventures, CMC, DeSimone/Winkler, JAM Theatricals, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Kevin McCollum, LAMS Productions, LAMS Productions, Inc., Lily Fan, MCC Theater, Mariano Tolentino Jr., Mariano V. Tolentino Jr., Morris Berchard, Stephanie Kramer, The Ensemble Studio Theatre, Timothy Laczynski |
 | associate producer | Lucas McMahon |
 | producer | Broadway Global Ventures |
 
@@ -841,13 +930,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising/Marketing/Insights | AKA |
 | Assistant Stage Manager | Jenn McNeil |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Brig Berney, Jeff Klein, Jim Brady |
+| Digital Marketing & Website | AKA, Crystal Chase |
 | General Manager | Corker Group LLC, John S Corker |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Marketing/Insights | AKA |
+| Press Representative | Andrew Esposito, Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
 | Production Stage Manager | Charles M. Turner III, James FitzSimmons |
 | general manager | Llc Corker Group |
 
@@ -929,6 +1021,7 @@ The rest of the group gathers in …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hand to God (play)](https://en.wikipedia.org/wiki/Hand_to_God_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hand-to-god-booth-theatre-vault-0000014087): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hand-to-god-498573): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

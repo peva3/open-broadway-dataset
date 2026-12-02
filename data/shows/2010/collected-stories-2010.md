@@ -75,6 +75,10 @@ people:
       role: "Playwright"
       name: "Donald Margulies"
       person_id: "24317"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra Waxman Pilla"
@@ -219,6 +223,46 @@ people:
       role: "Assistant Scenic Designer"
       name: "Yoki Lai"
       person_id: "112282"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoki Lai"
+      person_id: "112282"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -293,6 +337,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -429,10 +485,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -517,17 +573,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Yoki Lai |
 | Assistant Scenic Designer | Yoki Lai |
+| Associate Costume Design | Wade Laboissonniere |
 | Associate Costume Designer | Wade Laboissonniere |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Design | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
+| Associate Sound Design | brandon wolcott |
 | Associate Sound Designer | brandon wolcott |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Angelina Avallone |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Obadiah Eaves |
+| Sound Designer | Obadiah Eaves |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant scenic designer | Yoki Lai |
 | associate costume designer | Wade Laboissonniere |
 | associate lighting designer | Aaron Spivey |
@@ -551,13 +617,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
+| Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Kurt Gardner |
 | Production Stage Manager | Laurie Goldfeder |
 | Stage Manager | Timothy R Semon |
 | advertising | Inc. Spotco |
@@ -630,6 +698,7 @@ Collected Stories was inspired by the literary scandal revealed through Stephen 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Collected Stories (play)](https://en.wikipedia.org/wiki/Collected_Stories_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/collected-stories-483662): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

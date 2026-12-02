@@ -176,6 +176,10 @@ people:
       role: "Incidental Music"
       name: "Jacques Urbont"
       person_id: "51044"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jacques Urbont"
+      person_id: "51044"
     - department: "writing"
       role: "playwright"
       name: "Irene Kamp"
@@ -216,6 +220,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "George W George"
@@ -223,6 +239,9 @@ people:
     - role: "Producer"
       name: "George W George"
       person_id: "39546"
+    - role: "Producer"
+      name: "Frank Granat"
+      person_id: "35501"
   crew:
     - role: "press representative"
       name: "Lee Solters"
@@ -370,6 +389,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jacques Urbont |
+| Incidental music by | Jacques Urbont |
 | composer (incidental music) | Jacques Urbont |
 
 ## Direction and Choreography
@@ -384,8 +404,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Noel Taylor |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -394,7 +417,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | George W George |
+| Producer | Frank Granat, George W George |
 | producer | George W George |
 
 ## Stage Crew
@@ -446,3 +469,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-indoors-3127): opening-night credits, orchestra and understudies.

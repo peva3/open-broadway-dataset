@@ -126,12 +126,20 @@ people:
       role: "composer (incidental music)"
       name: "George Fenton"
       person_id: "38714"
+    - department: "music"
+      role: "Incidental music by"
+      name: "George Fenton"
+      person_id: "38714"
     - department: "writing"
       role: "playwright"
       name: "David Hare"
       person_id: "21818"
     - department: "writing"
       role: "Playwright"
+      name: "David Hare"
+      person_id: "21818"
+    - department: "writing"
+      role: "Writer"
       name: "David Hare"
       person_id: "21818"
     - department: "direction"
@@ -172,6 +180,26 @@ people:
       person_id: "57972"
     - department: "design"
       role: "Associate Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John A Leonard"
+      person_id: "56723"
+    - department: "design"
+      role: "Associate Lighting Design"
       name: "Mike Baldassari"
       person_id: "79566"
   producers:
@@ -260,6 +288,18 @@ people:
     - role: "Stage Manager"
       name: "Tom Santopietro"
       person_id: "105598"
+    - role: "Casting"
+      name: "Patsy Pollack"
+      person_id: "ibdbp-patsypollack"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Assistant"
+      name: "Mara Grace"
+      person_id: "ibdbp-maragrace"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,6 +497,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | George Fenton |
 | composer (incidental music) | George Fenton |
 
 ## Direction and Choreography
@@ -470,11 +511,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Mike Baldassari |
 | Associate Lighting Designer | Mike Baldassari |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | John Leonard |
+| Sound Designer | John A Leonard |
 | costume designer | Bob Crowley |
 | lighting designer | Mark Henderson |
 | sound designer | John A Leonard |
@@ -492,12 +538,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Daniel Swee, Patsy Pollock |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Daniel Swee, Patsy Pollack, Patsy Pollock |
 | Company Manager | James Triner |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Ellen Levine, John Barlow, Susanne Tighe |
+| Press Assistant | Mara Grace |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Ellen Levine, John Barlow, Susanne Tighe |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys, Tom Santopietro |
 | advertising | Inc. Serino Coyne |
@@ -567,4 +614,5 @@ Wilde is doing the one thing his friends wanted him to avoid, namely reuniting w
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Judas Kiss (play)](https://en.wikipedia.org/wiki/The_Judas_Kiss_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-judas-kiss-4869): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

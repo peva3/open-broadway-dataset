@@ -323,6 +323,10 @@ people:
       role: "Musical Supervisor"
       name: "Edward Barnes"
       person_id: "27683"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Edward Barnes"
+      person_id: "27683"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -391,6 +395,26 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -407,6 +431,12 @@ people:
     - role: "Executive Producer"
       name: "McCann &amp; Nugent Productions, Inc."
       person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Producer"
+      name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
+      person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
+    - role: "Executive Producer"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -459,6 +489,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Stage Manager"
+      name: "Nancy Finn"
+      person_id: "83480"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "bassoon"
       performer: "Andrew Schwartz"
@@ -644,6 +680,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Edward Barnes |
 | Incidental Music | Edward Barnes |
+| Incidental music by | Edward Barnes |
 | Musical Supervisor | Edward Barnes |
 | composer (incidental music) | Edward Barnes |
 
@@ -661,9 +698,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Carrie Robbins |
 | lighting designer | John Gleason |
 | poster designer | Gilbert Lesser |
@@ -675,8 +716,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | McCann &amp; Nugent Productions, Inc. |
-| Producer | Lincoln Center Theater, Richmond Crinkley |
+| Executive Producer | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -684,14 +725,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Jean Passanante, Joey Parnes |
 | Assistant Stage Manager | Esquire Jauchem |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mario De Maria |
 | Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Robert Bennett |
-| Stage Manager | Nancy T Finn |
+| Stage Manager | Nancy Finn, Nancy T Finn |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jean Passanante |
 | assistant stage manager | Esquire Jauchem |
@@ -763,3 +804,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-vivian-beaumont-theatre-vault-0000011262): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/macbeth-4092): opening-night credits, orchestra and understudies.

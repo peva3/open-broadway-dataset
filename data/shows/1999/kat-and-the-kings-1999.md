@@ -157,6 +157,30 @@ people:
       role: "Associate Conductor"
       name: "Francisco Centeno"
       person_id: "35115"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Kramer"
+      person_id: "21931"
+    - department: "music"
+      role: "Composer"
+      name: "Taliep Petersen"
+      person_id: "102960"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeff Lams"
+      person_id: "54193"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Gary Hind"
+      person_id: "37714"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Francisco Contento"
+      person_id: "35116"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Kramer"
+      person_id: "21931"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "David Kramer"
@@ -175,6 +199,22 @@ people:
       person_id: "56205"
     - department: "direction"
       role: "Choreography"
+      name: "Loukmaan Adams"
+      person_id: "69674"
+    - department: "direction"
+      role: "Director"
+      name: "David Kramer"
+      person_id: "21931"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "David Kramer"
+      person_id: "21931"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jody J Abrahams"
+      person_id: "56205"
+    - department: "direction"
+      role: "Choreographer"
       name: "Loukmaan Adams"
       person_id: "69674"
     - department: "design"
@@ -221,6 +261,30 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jeffrey Whitsett"
       person_id: "54368"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Saul Radomsky"
+      person_id: "98873"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Saul Radomsky"
+      person_id: "98873"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Orbital Sound"
+      person_id: "86110"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sebastian Frost"
+      person_id: "99189"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Andrew Voeller"
+      person_id: "4815"
   producers:
     - role: "producer"
       name: "Judith Rosenbauer"
@@ -298,6 +362,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "US Casting"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Press Representative"
+      name: "Helene Davis"
+      person_id: "45776"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "bass"
       performer: "Francisco Centeno"
@@ -342,6 +415,18 @@ people:
     - instrument: "Trumpet"
       performer: "Ravi Best"
       person_id: "91454"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jeff Lams"
+      person_id: "54193"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jerome Harris"
+      person_id: "54803"
+      chair: null
+    - instrument: "Sax / Flute"
+      performer: "Mark Gross"
+      person_id: "74642"
       chair: null
   replacements: []
   guest_appearances: []
@@ -652,9 +737,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Francisco Centeno |
+| Associate Conductor | Francisco Centeno, Francisco Contento |
+| Composer | Taliep Petersen |
 | Conductor | Jeff Lams |
+| Lyricist | David Kramer |
 | Music Director | Jeff Lams |
+| Musical Director | Jeff Lams |
+| Musical Supervisor | Gary Hind |
 | associate conductor | Francisco Contento |
 | composer | Taliep Petersen |
 | lyricist | David Kramer |
@@ -666,8 +755,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jody J Abrahams, Loukmaan Adams |
 | Choreography | Jody J Abrahams, Loukmaan Adams |
 | Direction & Musical Staging | David Kramer |
+| Director | David Kramer |
+| Musical Staging | David Kramer |
 | choreographer | Loukmaan Adams |
 | choreographer (musical staging) | David Kramer |
 
@@ -676,11 +768,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Designer | Jeffrey Whitsett |
+| Associate Lighting Design | Andrew Voeller |
 | Associate Lighting Designer | Andrew Voeller |
 | Costume Design | Saul Radomsky |
+| Costume Designer | Saul Radomsky |
 | Lighting Design | Howard Harrison |
+| Lighting Designer | Howard Harrison |
 | Scenic Design | Saul Radomsky |
+| Scenic Designer | Saul Radomsky |
 | Sound Design | Orbital Sound, Sebastian Frost |
+| Sound Designer | Orbital Sound, Sebastian Frost |
 | associate lighting designer | Andrew Voeller |
 | costume designer | Saul Radomsky |
 | lighting designer | Howard Harrison |
@@ -701,16 +798,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Laurie Goldfeder |
 | Company Manager | Steven H David |
 | General Manager | David W. Caldwell, Richard Frankel Productions |
 | General Press Representative | Helene Davis |
-| Press Representative | Beth Stevens |
+| Press Representative | Beth Stevens, Helene Davis |
 | Production Stage Manager | Pat Sosnow |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Paul J Smith |
 | U.S. Casting | Jay Binder |
+| US Casting | Jay Binder |
 | advertising | Inc. Spotco |
 | company manager | Steven H David |
 | general manager | Richard Frankel Productions |
@@ -724,8 +822,11 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Francisco Centeno |
 | Drums | Warren Odze |
+| Guitar | Jerome Harris |
 | Guitars | Jerome Harris |
+| Keyboard | Jeff Lams |
 | Keyboards | Jeff Lams |
+| Sax / Flute | Mark Gross |
 | Sax/Flute | Mark Gross |
 | Trumpet | Ravi Best |
 | bass | Francisco Centeno |
@@ -806,5 +907,6 @@ A mixed-race doo-wop singing group becomes successful and then grows apart in 19
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kat and the Kings](https://en.wikipedia.org/wiki/Kat_and_the_Kings) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kat-and-the-kings-11795): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

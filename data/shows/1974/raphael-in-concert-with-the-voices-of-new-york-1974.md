@@ -50,6 +50,14 @@ people:
       role: "Lighting Design"
       name: "Jane Reisman"
       person_id: "52726"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
       name: "The Nederlander Organization"
@@ -170,7 +178,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jane Reisman |
+| Lighting Designer | Jane Reisman |
 | Scenic Design | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | lighting designer | Jane Reisman |
 | scenic designer | Neil Peter Jampolis |
 
@@ -227,3 +237,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/raphael-in-concert-with-the-voices-of-new-york-3710): opening-night credits, orchestra and understudies.

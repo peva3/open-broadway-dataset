@@ -127,6 +127,14 @@ people:
       role: "Musical Supervisor"
       name: "Joe Raposo"
       person_id: "56476"
+    - department: "music"
+      role: "Composer"
+      name: "Clark Gesner"
+      person_id: "18710"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clark Gesner"
+      person_id: "18710"
     - department: "writing"
       role: "source material (based on characters)"
       name: "Charles M Schulz"
@@ -135,6 +143,10 @@ people:
       role: "bookwriter (1999 broadway revival)"
       name: "Clark Gesner"
       person_id: "18710"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Gordon"
+      person_id: "57574"
     - department: "direction"
       role: "director"
       name: "Joseph Hardy"
@@ -165,6 +177,18 @@ people:
       person_id: "1858"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Kimmel"
+      person_id: "1858"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alan Kimmel"
+      person_id: "1858"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -317,6 +341,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Clark Gesner |
+| Lyricist | Clark Gesner |
 | Musical Director | Jack Holmes |
 | Musical Supervisor | Joe Raposo |
 | composer (additional music - 1999 broadway revival) | Andrew Lippa |
@@ -338,8 +364,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alan Kimmel |
+| Costume Designer | Alan Kimmel |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Alan Kimmel |
+| Scenic Designer | Alan Kimmel |
 | lighting designer | Jules Fisher |
 
 ## Producing and Management
@@ -417,3 +446,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You're a Good Man, Charlie Brown](https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/youre-a-good-man-charlie-brown-john-golden-theatre-vault-0000008426): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/youre-a-good-man-charlie-brown-3609): opening-night credits, orchestra and understudies.

@@ -115,6 +115,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,9 +338,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
+| Advertising | Lawrence Weiner And Associates, Weiner Associates |
 | General Manager | Max Allentuck |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Amy Pell |
 | advertising | Lawrence Weiner And Associates |
@@ -407,5 +413,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-petition-4408): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -404,6 +404,22 @@ people:
       role: "Orchestrations"
       name: "Hal Hidey"
       person_id: "pbp-halhidey"
+    - department: "music"
+      role: "Composer"
+      name: "Leon Pober"
+      person_id: "66256"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bud Freeman"
+      person_id: "13376"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hal Hidey"
+      person_id: "pbp-halhidey"
     - department: "writing"
       role: "bookwriter"
       name: "Bud Freeman"
@@ -412,6 +428,10 @@ people:
       role: "source material (based on story)"
       name: "Marvin Seiger"
       person_id: "75488"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bud Freeman"
+      person_id: "13376"
     - department: "direction"
       role: "director"
       name: "Billy Matthews"
@@ -432,6 +452,10 @@ people:
       role: "Choreographer"
       name: "Peter Hamilton"
       person_id: "89205"
+    - department: "direction"
+      role: "Director"
+      name: "Billy Matthews"
+      person_id: "11573"
     - department: "design"
       role: "Scenic Design"
       name: "Carter Morningstar"
@@ -442,6 +466,18 @@ people:
       person_id: "15198"
     - department: "design"
       role: "Lighting Design"
+      name: "Carter Morningstar"
+      person_id: "15198"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carter Morningstar"
+      person_id: "15198"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carter Morningstar"
+      person_id: "15198"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Carter Morningstar"
       person_id: "15198"
   producers:
@@ -638,6 +674,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leon Pober |
+| Lyricist | Bud Freeman |
+| Music orchestrated by | Hal Hidey, Peter Matz |
 | Musical Director | Hal Hidey |
 | Orchestrations | Hal Hidey, Peter Matz |
 | composer | Leon Pober |
@@ -648,7 +687,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Peter Hamilton |
-| Director | David Doyle |
+| Director | Billy Matthews, David Doyle |
 | Staging | Billy Matthews |
 | choreographer | Peter Hamilton |
 | director | Billy Matthews |
@@ -658,8 +697,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carter Morningstar |
+| Costume Designer | Carter Morningstar |
 | Lighting Design | Carter Morningstar |
+| Lighting Designer | Carter Morningstar |
 | Scenic Design | Carter Morningstar |
+| Scenic Designer | Carter Morningstar |
 
 ## Producing and Management
 
@@ -724,3 +766,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/beg-borrow-or-steal-2093): opening-night credits, orchestra and understudies.

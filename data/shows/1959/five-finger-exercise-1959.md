@@ -72,7 +72,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Walter Langer"
+      performer: "Jared Allen"
+      person_id: "pbp-jaredallen"
+      covers: null
+      start: null
+      end: null
+    - character: "Pamela Harrington"
+      performer: "Linda Libera"
+      person_id: "pbp-lindalibera"
+      covers: null
+      start: null
+      end: null
+    - character: "Clive Harrington"
+      performer: "Nigel McKeand"
+      person_id: "pbp-nigelmckeand"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Harrington"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -84,6 +108,10 @@ people:
       role: "Writer"
       name: "Peter Shaffer"
       person_id: "89429"
+    - department: "writing"
+      role: "Secretary to The Playwrights' Co"
+      name: "Jane Gilliland"
+      person_id: "ibdbp-janegilliland"
     - department: "direction"
       role: "director"
       name: "John Gielgud"
@@ -106,6 +134,14 @@ people:
       person_id: "85993"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -249,11 +285,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -271,10 +305,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -320,7 +354,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clive Harrington | Nigel McKeand | Understudy/Swing |
+| Pamela Harrington | Linda Libera | Understudy/Swing |
+| Stanley Harrington | Guy Spaull | Understudy/Swing |
+| Walter Langer | Jared Allen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -351,7 +390,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | lighting designer | Tharon Musser |
 | scenic designer | Oliver Smith |
 
@@ -425,17 +466,17 @@ Louise discovers Clive's deceit and spurns his apology in a heated argument. In 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Five Finger Exercise (play)](https://en.wikipedia.org/wiki/Five_Finger_Exercise_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/five-finger-exercise-2801): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

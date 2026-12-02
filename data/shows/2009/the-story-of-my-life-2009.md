@@ -104,6 +104,26 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Neil Bartram"
+      person_id: "pbp-neilbartram"
+    - department: "music"
+      role: "Lyricist"
+      name: "Neil Bartram"
+      person_id: "pbp-neilbartram"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Brian Hill"
+      person_id: "12873"
     - department: "direction"
       role: "director"
       name: "Richard Maltby Jr."
@@ -168,6 +188,46 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "James Milkey"
       person_id: "51919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Angrette McCloskey"
+      person_id: "pbp-angrettemccloskey"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Meeker"
+      person_id: "21006"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Cory Pattak"
+      person_id: "19858"
   producers:
     - role: "producer"
       name: "Chunsoo Shin"
@@ -230,6 +290,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Press Representative"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Barbara Eliran"
+      person_id: "8205"
+    - role: "Advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
+    - role: "Advertising"
+      name: "Elizabeth Findley"
+      person_id: "ibdbp-elizabethfindley"
   orchestra:
     - instrument: "Piano"
       performer: "David Holcenberg"
@@ -270,6 +345,10 @@ people:
     - instrument: "Violin"
       performer: "Elizabeth Lim Dutton"
       person_id: "29655"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Tom Sefcovic"
+      person_id: "105607"
       chair: null
   replacements: []
   guest_appearances: []
@@ -465,9 +544,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Sue Anschutz |
+| Composer | Neil Bartram |
 | Conductor | David Holcenberg |
+| Lyricist | Neil Bartram |
 | Music Director | David Holcenberg |
+| Musical Director | David Holcenberg |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 
 ## Direction and Choreography
 
@@ -481,15 +564,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Angrette McCloskey, Daniel Meeker, Dustin O'Neill |
 | Assistant Scenic Designer | Angrette McCloskey, Daniel Meeker, Dustin O'Neill |
 | Assistant to the Costume Designer | MaryAnn D Smith |
 | Assistant to the Lighting Designer | James Milkey |
+| Associate Lighting Design | Cory Pattak |
 | Associate Lighting Designer | Cory Pattak |
 | Costume Design | Wade Laboissonniere |
+| Costume Designer | Wade Laboissonniere |
 | Lighting Design | Ken Billington, Paul Toben |
+| Lighting Designer | Ken Billington, Paul Toben |
 | Projection Design | Dustin O'Neill |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Carl Casella, Peter Fitzgerald |
+| Sound Designer | Carl Casella, Peter Fitzgerald |
 
 ## Producing and Management
 
@@ -503,11 +592,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Barbara Eliran, Eliran Murphy Group, Elizabeth Findley, Frank Verlizzo, The Eliran Murphy Group, Ltd. |
 | Casting | Jay Binder, Sara Schatz |
 | Company Manager | Judith Drasner |
 | General Manager | Leonard Soloway |
-| General Press Representative | Brett Oberman, Glenna Freedman, Keith Sherman &amp; Associates, Matt Ross, Scott Klein |
+| General Press Representative | Brett Oberman, Glenna Freedman, Keith Sherman &amp; Associates, Keith Sherman Associates, Matt Ross, Scott Klein |
 | Marketing | Type A Marketing |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia |
@@ -518,7 +607,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Marc Schmied |
-| Bassoon | Thomas Sefcovic |
+| Bassoon | Thomas Sefcovic, Tom Sefcovic |
 | Cello | Sarah Seiver |
 | Clarinet | Les Scott |
 | Drums/Percussion | Bill Hayes |
@@ -593,5 +682,6 @@ Thomas begs Alvin to reveal the story of his death but Alvin tells him that this
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Story of My Life (musical)](https://en.wikipedia.org/wiki/The_Story_of_My_Life_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-story-of-my-life-481923): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

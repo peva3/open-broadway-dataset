@@ -197,6 +197,26 @@ people:
       role: "Hair Design"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -247,6 +267,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Stage Manager"
+      name: "Edward R Fitzgerald"
+      person_id: "28229"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,10 +400,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
 | Sound Design | Chuck London |
+| Sound Designer | Chuck London |
 | costume designer | Theoni V Aldredge |
 | hair designer | Lyn Quiyou |
 | lighting designer | Richard Nelson |
@@ -404,7 +432,7 @@ No music credits recorded.
 | General Manager | Alan Wasser |
 | General Press Representative | Arthur Cantor Associates |
 | Production Stage Manager | Frank Hartenstein |
-| Stage Manager | Ed Fitzgerald |
+| Stage Manager | Ed Fitzgerald, Edward R Fitzgerald |
 | advertising | Ash  LeDonne |
 | general manager | Alan Wasser |
 | general press representative | Arthur Cantor Associates |
@@ -455,3 +483,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-little-family-business-4198): opening-night credits, orchestra and understudies.

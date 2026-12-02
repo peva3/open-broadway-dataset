@@ -243,6 +243,10 @@ people:
       role: "Composer"
       name: "Willy Schwarz"
       person_id: "111832"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Willy Schwarz"
+      person_id: "111832"
     - department: "writing"
       role: "source material (based on translation)"
       name: "David Slavitt"
@@ -315,6 +319,26 @@ people:
       role: "Assistant Sound Designer"
       name: "Ken Travis"
       person_id: "63239"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Daniel Ostling"
+      person_id: "21030"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mara Blumenfeld"
+      person_id: "71947"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "TJ Gerckens"
+      person_id: "102796"
+    - department: "design"
+      role: "Sound Designer"
+      name: "André Pluess"
+      person_id: "4826"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ben Sussman"
+      person_id: "9313"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -410,6 +434,15 @@ people:
     - role: "Stage Manager"
       name: "Heather Fields"
       person_id: "44855"
+    - role: "General Manager"
+      name: "Roy Gabay+Theatrical Management"
+      person_id: "96535"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -896,10 +929,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -987,6 +1020,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Willy Schwarz |
+| Incidental music by | Willy Schwarz |
 | composer | Willy Schwartz |
 | composer (incidental music) | Willy Schwarz |
 
@@ -1006,9 +1040,13 @@ No guest appearances recorded.
 | Assistant Set Designer | Brenda Sabata |
 | Assistant Sound Designer | Ken Travis |
 | Costume Design | Mara Blumenfeld |
+| Costume Designer | Mara Blumenfeld |
 | Lighting Design | TJ Gerckens |
+| Lighting Designer | TJ Gerckens |
 | Scenic Design | Daniel Ostling |
+| Scenic Designer | Daniel Ostling |
 | Sound Design | André Pluess, Ben Sussman |
+| Sound Designer | André Pluess, Ben Sussman |
 | costume designer | Mara Blumenfeld |
 | lighting designer | TJ Gerckens |
 | scenic designer | Daniel Ostling |
@@ -1028,11 +1066,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
+| General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Don Summa, Tom D'Ambrosio |
+| Press Representative | Don Summa, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Stage Manager | Charles M. Turner III, Debra A Acquavella |
 | Stage Manager | Anjali Bidani, Heather Fields |
 | Sub-Assistant Stage Manager | Brendan Smith |
@@ -1118,6 +1156,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Metamorphoses (play)](https://en.wikipedia.org/wiki/Metamorphoses_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/metamorphoses-13324): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

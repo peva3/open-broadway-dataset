@@ -220,6 +220,18 @@ people:
       role: "Costume Design"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sam Leve"
+      person_id: "98138"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Sam Leve"
+      person_id: "98138"
   producers:
     - role: "producer (in association with)"
       name: "David Kaufman"
@@ -233,6 +245,9 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "press representative"
       name: "Ben Kornzweig"
@@ -253,6 +268,12 @@ people:
       name: "Karl N Bernstein"
       person_id: "61920"
     - role: "Press"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
   orchestra: []
@@ -391,8 +412,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Samuel Leve |
+| Lighting Designer | Sam Leve |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Sam Leve |
 | costume designer | Willa Kim |
 | lighting designer | Sam Leve |
 
@@ -400,7 +424,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Joseph Kipness, Richard W Krakauer |
+| Producer | Joseph Kipness, Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 | producer (in association with) | David Kaufman |
 
@@ -409,7 +433,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press | Ben Kornzweig |
-| Press Representative | Karl N Bernstein |
+| Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Richard B Shull |
 | Stage Manager | Tedd King |
 | press representative | Ben Kornzweig |
@@ -458,3 +482,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/have-i-got-a-girl-for-you-3047): opening-night credits, orchestra and understudies.

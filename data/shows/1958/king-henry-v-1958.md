@@ -359,6 +359,10 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -377,6 +381,14 @@ people:
       person_id: "7606"
     - department: "design"
       role: "Costume Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Costume Designer"
       name: "Audrey Cruddas"
       person_id: "7606"
   producers:
@@ -610,7 +622,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audrey Cruddas |
+| Costume Designer | Audrey Cruddas |
 | Scenic Design | Audrey Cruddas |
+| Scenic Designer | Audrey Cruddas |
 | scenic designer | Audrey Cruddas |
 
 ## Producing and Management
@@ -683,3 +697,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-henry-v-2732): opening-night credits, orchestra and understudies.

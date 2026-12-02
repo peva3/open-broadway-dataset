@@ -603,6 +603,96 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Kirkeby"
+      performer: "Bob Fitch"
+      person_id: "11987"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Kubelik"
+      performer: "Bonnie Brody"
+      person_id: "12402"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Kubelik"
+      performer: "Sandra Thornton"
+      person_id: "pbp-sandrathornton"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Eichelberger"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Kubelik"
+      performer: "Patti Davis"
+      person_id: "87344"
+      covers: null
+      start: null
+      end: null
+    - character: "Marge MacDougall"
+      performer: "Rei Golenor"
+      person_id: "pbp-reigolenor"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Kubelik"
+      performer: "Ilene Graff"
+      person_id: "48130"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Olson, Sylvia Gilhooley"
+      performer: "Carol Hanzel"
+      person_id: "14734"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kirkeby"
+      performer: "Dick Korthaze"
+      person_id: "23489"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivien Della Hoya"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kirkeby"
+      performer: "Gerry O'Hara"
+      person_id: "40121"
+      covers: null
+      start: null
+      end: null
+    - character: "Marge MacDougall, Peggy Olson"
+      performer: "Kay Oslin"
+      person_id: "62870"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Kubelik"
+      performer: "Frank Pietri"
+      person_id: "35858"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivien Della Hoya"
+      performer: "Julane Stites"
+      person_id: "60831"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Olson, Sylvia Gilhooley"
+      performer: "Lynne Taylor"
+      person_id: "pbp-lynnetaylor"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -642,12 +732,28 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Burt Bacharach"
+      person_id: "13537"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hal David"
+      person_id: "42875"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Billy Wilder"
       person_id: "11635"
     - department: "writing"
       role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Book Writer"
       name: "Neil Simon"
       person_id: "84165"
     - department: "direction"
@@ -678,6 +784,10 @@ people:
       role: "Assistant Choreographer"
       name: "Bob Avian"
       person_id: "11920"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Henry Sutton"
+      person_id: "46407"
     - department: "design"
       role: "sound designer"
       name: "Ltd. Admins"
@@ -716,6 +826,26 @@ people:
       person_id: "pbp-adminsltd"
     - department: "design"
       role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Admins, Ltd."
+      person_id: "pbp-adminsltd"
+    - department: "design"
+      role: "Hair Designer"
       name: "Joe Tubens"
       person_id: "56528"
   producers:
@@ -810,6 +940,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Casting Consultant"
+      name: "Alan Shayne Associates"
+      person_id: "1931"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1229,10 +1362,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1351,13 +1484,28 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Chuck Baxter; J.D. Sheldrake | Peter Lombard | Understudy/Swing |
 | Dr. Dreyfuss | Norman Shelly | Understudy/Swing |
+| Fran Kubelik | Bonnie Brody | Understudy/Swing |
+| Fran Kubelik | Ilene Graff | Understudy/Swing |
 | Fran Kubelik | Margo Sappington | Understudy/Swing |
+| Fran Kubelik | Patti Davis | Understudy/Swing |
+| Fran Kubelik | Sandra Thornton | Understudy/Swing |
 | Jesse Vanderhof; Mr. Eichelberger | Henry Sutton | Understudy/Swing |
+| Karl Kubelik | Frank Pietri | Understudy/Swing |
 | Karl Kubelik | Michael Vita | Understudy/Swing |
 | Marge MacDougall | Kelly Britt | Understudy/Swing |
+| Marge MacDougall | Rei Golenor | Understudy/Swing |
+| Marge MacDougall, Peggy Olson | Kay Oslin | Understudy/Swing |
 | Mr. Dobitch | Dick O'Neill | Understudy/Swing |
+| Mr. Eichelberger | Ronn Carroll | Understudy/Swing |
+| Mr. Kirkeby | Bob Fitch | Understudy/Swing |
+| Mr. Kirkeby | Dick Korthaze | Understudy/Swing |
+| Mr. Kirkeby | Gerry O'Hara | Understudy/Swing |
 | Mr. Kirkeby | Robert Fitch | Understudy/Swing |
 | Peggy Olson | Rita O'Connor | Understudy/Swing |
+| Peggy Olson, Sylvia Gilhooley | Carol Hanzel | Understudy/Swing |
+| Peggy Olson, Sylvia Gilhooley | Lynne Taylor | Understudy/Swing |
+| Vivien Della Hoya | Julane Stites | Understudy/Swing |
+| Vivien Della Hoya | Barbara Monte Britton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1415,7 +1563,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Arthur Azenzer |
+| Composer | Burt Bacharach |
+| Lyricist | Hal David |
 | Music Orchestrations | Jonathan Tunick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Arthur Azenzer, Harold Wheeler |
 | assistant conductor | Arthur Azenzer |
 | composer | Burt Bacharach |
@@ -1428,6 +1579,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Bob Avian |
+| Assistant to the Director | Henry Sutton |
 | Choreographer | Michael Bennett |
 | Director | Robert Moore |
 | assistant choreographer | Bob Avian |
@@ -1440,10 +1592,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Admins, Ltd. |
+| Sound Designer | Admins, Ltd. |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Martin Aronstein |
@@ -1466,6 +1623,7 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Peter Lombard, Robert St Clair |
 | Casting | Geri Windsor |
+| Casting Consultant | Alan Shayne Associates |
 | Company Manager | Richard Highley, Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
@@ -1562,5 +1720,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Promises, Promises (musical)](https://en.wikipedia.org/wiki/Promises%2C_Promises_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/promises-promises-shubert-theatre-vault-0000010478): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/promises-promises-3438): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

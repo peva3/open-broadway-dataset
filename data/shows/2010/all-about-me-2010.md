@@ -115,8 +115,28 @@ people:
       role: "Music Supervisor"
       name: "Rob Bowman"
       person_id: "93589"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "John Oddo"
+      person_id: "58267"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rob Bowman"
+      person_id: "93589"
     - department: "writing"
       role: "playwright"
+      name: "Barry Humphries"
+      person_id: "8542"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Durang"
+      person_id: "18060"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Feinstein"
+      person_id: "78656"
+    - department: "writing"
+      role: "Writer"
       name: "Barry Humphries"
       person_id: "8542"
     - department: "direction"
@@ -179,6 +199,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Domonic Sack"
       person_id: "23896"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mike Carnahan"
+      person_id: "ibdbp-mikecarnahan"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hillary Noxon"
+      person_id: "ibdbp-hillarynoxon"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Aimee B Dombo"
+      person_id: "1486"
   producers:
     - role: "producer"
       name: "Jeffrey Richards"
@@ -267,6 +327,24 @@ people:
     - role: "Associate Producer"
       name: "Rae Rothfield"
       person_id: "pbp-raerothfield"
+    - role: "Producer"
+      name: "Jamie deRoy/Remmel T. Dickinson"
+      person_id: "ibdbp-jamiederoyremmeltdickinson"
+    - role: "Producer"
+      name: "Richard Winkler/Dan Frishwasser"
+      person_id: "ibdbp-richardwinklerdanfrishwasser"
+    - role: "Producer"
+      name: "Christopher Hart Productions"
+      person_id: "ibdbp-christopherhartproductions"
+    - role: "Producer"
+      name: "Barry and Carole Kaye/Irv Welzer"
+      person_id: "ibdbp-barryandcarolekayeirvwelzer"
+    - role: "Producer"
+      name: "Stein & Gunderson Productions"
+      person_id: "ibdbp-steingundersonproductions"
+    - role: "Producer"
+      name: "WenSheJack Productions"
+      person_id: "ibdbp-wenshejackproductions"
   crew:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
@@ -313,6 +391,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
   orchestra:
     - instrument: "Piano"
       performer: "Rob Bowman"
@@ -361,6 +451,26 @@ people:
     - instrument: "Trumpet"
       performer: "Craig Johnson"
       person_id: "19972"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Kenny Rampton"
+      person_id: "pbp-kennyrampton"
+      chair: null
+    - instrument: "Trombones"
+      performer: "John Fedchock"
+      person_id: "pbp-johnfedchock"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Birch Johnson"
+      person_id: "11648"
       chair: null
   replacements: []
   guest_appearances: []
@@ -504,6 +614,8 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Rob Bowman |
 | Music Supervisor | Rob Bowman |
+| Music orchestrated by | John Oddo |
+| Musical Supervisor | Rob Bowman |
 | Orchestrations | John Oddo |
 
 ## Direction and Choreography
@@ -519,16 +631,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Aimee B Dombo |
 | Assistant Costume Designer | Aimee B Dombo |
+| Assistant Scenic Design | Hillary Noxon |
 | Assistant Scenic Designer | Hilary Noxon |
+| Assistant Sound Design | Domonic Sack |
 | Assistant Sound Designer | Domonic Sack |
+| Associate Costume Design | Heather Dunbar |
 | Associate Costume Designer | Heather Dunbar |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Mike Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
 | Costume Design | Anna Louizos |
+| Costume Designer | Anna Louizos |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant costume designer | Aimee B Dombo |
 
 ## Producing and Management
@@ -536,19 +658,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jeremy Scott Blaustein, Rae Rothfield |
-| Producer | Barry &amp; Carole Kaye, CTM Media Group, Cheryl Lachowicz, Chris Yegen, Christopher Hart, Dan Frishwasser, Eagle Productions LLC, Irving Welzer, Jacki Barlia Florin, James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon Bierman, Judith Resnick, Mallory Factor, Michael Filerman, Mickey Conlon, Remmel T. Dickinson, Richard Winkler, Sheila Steinberg, Stewart F. Lane/Bonnie Comley, Terrie J. Lootens, Terry Allen Kramer, Wendy Federman |
+| Producer | Barry &amp; Carole Kaye, Barry and Carole Kaye/Irv Welzer, CTM Media Group, Cheryl Lachowicz, Chris Yegen, Christopher Hart, Christopher Hart Productions, Dan Frishwasser, Eagle Productions LLC, Irving Welzer, Jacki Barlia Florin, James Gunderson, Jamie deRoy, Jamie deRoy/Remmel T. Dickinson, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon Bierman, Judith Resnick, Mallory Factor, Michael Filerman, Mickey Conlon, Remmel T. Dickinson, Richard Winkler, Richard Winkler/Dan Frishwasser, Sheila Steinberg, Stein & Gunderson Productions, Stewart F. Lane/Bonnie Comley, Terrie J. Lootens, Terry Allen Kramer, WenSheJack Productions, Wendy Federman |
 | producer | Jeffrey Richards |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Telsey + Company |
 | Company Manager | Cassidy J Briggs |
+| General Manager | Stuart Thompson Productions |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Situation Interactive |
+| Press Associate | Elon Rutberg |
 | Press Representative | Diana Rissetto, Elon Rutberg |
+| Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | James W Gibbs |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Francesca Russell |
@@ -565,7 +690,9 @@ No guest appearances recorded.
 | Piano | Rob Bowman |
 | Reeds | Aaron Heick, David Mann, Mark Vinci, Ronald Jannelli |
 | Trombone | Birch Johnson, John Fedchock |
+| Trombones | Birch Johnson, John Fedchock |
 | Trumpet | Brian Pareschi, Craig Johnson, Kenny Rampton |
+| Trumpets | Brian Pareschi, Craig Johnson, Kenny Rampton |
 
 ## Other Credits
 
@@ -629,4 +756,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/all-about-me-henry-millers-theatre-vault-0000013324): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/all-about-me-485454): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

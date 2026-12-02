@@ -497,6 +497,10 @@ people:
       role: "Music Orchestrations"
       name: "James Prime"
       person_id: "52036"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "James Prime"
+      person_id: "52036"
     - department: "direction"
       role: "choreographer"
       name: "Jonathan Vanderkolff"
@@ -577,6 +581,30 @@ people:
       role: "Assistant Sound Design"
       name: "Tucker Howard"
       person_id: "pbp-tuckerhoward"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Hood"
+      person_id: "pbp-markhood"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -602,6 +630,12 @@ people:
     - role: "Executive Producer"
       name: "Matt Olin"
       person_id: "pbp-mattolin"
+    - role: "Executive Producer"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "Executive Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
   crew:
     - role: "press associate"
       name: "Amy Jacobs"
@@ -672,6 +706,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "William Schaeffer"
+      person_id: "111456"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Associate"
+      name: "Adriana Douzos"
+      person_id: "pbp-adrianadouzos"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -994,6 +1046,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | James Prime |
+| Music orchestrated by | James Prime |
 | orchestrator | James Prime |
 
 ## Direction and Choreography
@@ -1012,9 +1065,13 @@ No guest appearances recorded.
 | Assistant Sound Design | Tucker Howard |
 | Associate Scenic Design | Nancy Thun |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Scenic Design | Mark Thompson |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Bobby Aitken, Mark Hood, Thomas Morse |
+| Sound Designer | Bobby Aitken, Mark Hood, Tom Morse |
 | UK Associate Lighting Design | Oliver Fenwick |
 | US Associate Lighting Design | Traci Klainer |
 | associate scenic designer | Nancy Thun |
@@ -1027,7 +1084,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Donnie Vandoren |
-| Executive Producer | Dodger Management Group, Matt Olin |
+| Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Dodger Theatricals, Matt Olin |
 | Producer | Cook Group Incorporated, Star of Indiana |
 | associate producer | Donnie Vandoren |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1037,14 +1094,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Janine Pangburn |
-| Company Manager | Bill Schaeffer |
+| Company Manager | Bill Schaeffer, William Schaeffer |
 | General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jackie Green, Susanne Tighe |
+| Press Associate | Adriana Douzos, Amy Jacobs, Jackie Green |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Boneau  Bryan Brown, Jackie Green, Susanne Tighe |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | William Coiner |
 | Stage Manager | Victor Lukas |
@@ -1122,5 +1180,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blast! (musical)](https://en.wikipedia.org/wiki/Blast%21_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blast-12839): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

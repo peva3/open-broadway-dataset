@@ -109,6 +109,22 @@ people:
       role: "Musical Director"
       name: "Steve Michaels"
       person_id: "101555"
+    - department: "music"
+      role: "Composer"
+      name: "Sandi Merle"
+      person_id: "pbp-sandimerle"
+    - department: "music"
+      role: "Composer"
+      name: "Steve Michaels"
+      person_id: "101555"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sandi Merle"
+      person_id: "pbp-sandimerle"
+    - department: "music"
+      role: "Lyricist"
+      name: "Steve Michaels"
+      person_id: "101555"
     - department: "direction"
       role: "director"
       name: "Sal Richards"
@@ -141,6 +157,18 @@ people:
       role: "Sound Design"
       name: "Raymond Schilke"
       person_id: "pbp-raymondschilke"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles E McCarry"
+      person_id: "16231"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Raymond D Schilke"
+      person_id: "91695"
   producers:
     - role: "producer"
       name: "Larry Spellman"
@@ -191,6 +219,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Michael Frazier Productions, Inc."
+      person_id: "ibdbp-michaelfrazierproductionsinc"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,6 +372,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sandi Merle, Steve Michaels |
+| Lyricist | Sandi Merle, Steve Michaels |
 | Musical Director | Steve Michaels |
 | lyricist | Steve Michaels |
 | musical director | Steve Michaels |
@@ -354,8 +390,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Phil Monat |
+| Lighting Designer | Phil Monat |
 | Scenic Design | Charles E McCarry |
+| Scenic Designer | Charles E McCarry |
 | Sound Design | Raymond Schilke |
+| Sound Designer | Raymond D Schilke |
 | lighting designer | Phil Monat |
 | scenic designer | Charles E McCarry |
 | sound designer | Raymond D Schilke |
@@ -371,9 +410,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Company Manager | Peter Bogyo |
-| General Manager | Michael Frazier |
+| General Manager | Michael Frazier, Michael Frazier Productions, Inc. |
 | General Press Representative | Judy Jacksina |
 | Production Stage Manager | Laura Kravets |
 | Stage Manager | Bern Gautier |
@@ -440,4 +479,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/3-from-brooklyn-4695): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

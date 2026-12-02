@@ -89,6 +89,10 @@ people:
       role: "Playwright"
       name: "Harold Pinter"
       person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -145,6 +149,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -225,6 +233,34 @@ people:
       role: "Assistant Sound Design"
       name: "Charlie Grieco"
       person_id: "17215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Myhrum"
+      person_id: "76744"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -232,6 +268,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -284,6 +323,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,10 +503,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -529,6 +577,7 @@ No music credits recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -545,12 +594,18 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Wade Laboissonniere |
 | Assistant Lighting Design | John Viesta, Scott Davis |
+| Assistant Scenic Design | Eric Renschler, Matthew Myhrum |
 | Assistant Sound Design | Charlie Grieco |
 | Associate Costume Design | Junghyun Georgia Lee |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant costume designer | Wade Laboissonniere |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Eric Renschler |
@@ -567,20 +622,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Associate General Manager | Greg Backstrom |
 | Company Manager | Jean Haring |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Matthew Silver |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Leslie C Lyter |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
@@ -678,6 +733,7 @@ It appears to Davies that "the damn light's gone now", but, it becomes clear tha
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caretaker (play)](https://en.wikipedia.org/wiki/The_Caretaker_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-caretaker-american-airlines-theatre-vault-0000010383): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-caretaker-13556): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

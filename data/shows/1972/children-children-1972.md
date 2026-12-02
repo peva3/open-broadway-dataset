@@ -199,6 +199,22 @@ people:
       role: "Hair Design"
       name: "Romaine Green"
       person_id: "95573"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Romaine Greene"
+      person_id: "95574"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -255,6 +271,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,9 +413,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Romaine Green |
+| Hair Designer | Romaine Greene |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ann Roth |
 | hair designer | Romaine Greene |
 | scenic designer | Jo Mielziner |
@@ -413,7 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Business Manager | Michael Kasdan |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Max Eisen |
@@ -471,3 +494,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Children! Children!](https://en.wikipedia.org/wiki/Children%21_Children%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/children-children-3646): opening-night credits, orchestra and understudies.

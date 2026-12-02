@@ -436,7 +436,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Auntie Mame, Vera Charles"
+      performer: "Haila Stoddard"
+      person_id: "42849"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -446,6 +452,10 @@ people:
       person_id: "98875"
     - department: "music"
       role: "Incidental Music"
+      name: "Saul Schechtman"
+      person_id: "98875"
+    - department: "music"
+      role: "Incidental music by"
       name: "Saul Schechtman"
       person_id: "98875"
     - department: "writing"
@@ -494,6 +504,18 @@ people:
       person_id: "88510"
     - department: "design"
       role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -552,6 +574,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Master Carpenter"
+      name: "Joseph Harbuck"
+      person_id: "ibdbp-josephharbuck"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -673,11 +698,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -695,10 +718,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -796,7 +819,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Auntie Mame, Vera Charles | Haila Stoddard | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -811,6 +836,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Saul Schechtman |
+| Incidental music by | Saul Schechtman |
 | composer (incidental music) | Saul Schechtman |
 
 ## Direction and Choreography
@@ -825,8 +851,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | costume designer | Noel Taylor |
 | hair designer | Ronald De Mann |
 | lighting designer | Peggy Clark |
@@ -846,6 +875,7 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Frank Roberts, Wally Mohr, Walter Riemer |
 | General Manager | Ben F Stein |
+| Master Carpenter | Joseph Harbuck |
 | Press Representative | Arthur Cantor |
 | Production Manager | Robert Linden |
 | Stage Manager | Duane Camp |
@@ -902,18 +932,18 @@ Roaring Twenties socialite Mame Dennis teaches her orphaned nephew the nature of
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Auntie Mame (play)](https://en.wikipedia.org/wiki/Auntie_Mame_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/auntie-mame-broadhurst-theatre-vault-0000002069): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/auntie-mame-2577): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -214,8 +214,32 @@ people:
       role: "Music Orchestrations"
       name: "Elizabeth Swados"
       person_id: "29770"
+    - department: "music"
+      role: "Lyricist"
+      name: "Garry Trudeau"
+      person_id: "37659"
+    - department: "music"
+      role: "Composer"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeff Waxman"
+      person_id: "54239"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeff Waxman"
+      person_id: "54239"
     - department: "writing"
       role: "source material (based on the comic strip by)"
+      name: "Garry Trudeau"
+      person_id: "37659"
+    - department: "writing"
+      role: "Book Writer"
       name: "Garry Trudeau"
       person_id: "37659"
     - department: "direction"
@@ -266,6 +290,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer (in association with)"
       name: "Universal Pictures"
@@ -319,7 +359,14 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
-  orchestra: []
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
+  orchestra:
+    - instrument: "Piano supplied by"
+      performer: "Baldwin"
+      person_id: "80500"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -432,7 +479,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -529,9 +575,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Steve Skinner |
-| Conductor | Jeffrey Waxman |
+| Composer | Elizabeth Swados |
+| Conductor | Jeff Waxman, Jeffrey Waxman |
+| Lyricist | Garry Trudeau |
 | Music Orchestrations | Elizabeth Swados |
-| Musical Director | Jeffrey Waxman |
+| Music orchestrated by | Elizabeth Swados |
+| Musical Director | Jeff Waxman, Jeffrey Waxman |
 | assistant conductor | Steve Skinner |
 | composer | Elizabeth Swados |
 | musical director | Jeff Waxman |
@@ -551,9 +600,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia McGourty |
+| Costume Designer | Patricia McGourty |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Patricia McGourty |
 | lighting designer | Beverly Emmons |
 | scenic designer | Peter Larkin |
@@ -570,7 +623,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Casting | Juliet Taylor |
 | Company Manager | Susan Bell |
 | General Manager | James Walsh |
@@ -586,7 +639,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano supplied by | Baldwin |
 
 ## Other Credits
 
@@ -648,7 +703,6 @@ Boopsie and B.D. attempt to discuss the future of their relationship when B.D. r
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -659,4 +713,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doonesbury (musical)](https://en.wikipedia.org/wiki/Doonesbury_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/doonesbury-4240): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

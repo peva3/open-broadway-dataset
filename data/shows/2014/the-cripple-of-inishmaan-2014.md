@@ -179,6 +179,10 @@ people:
       role: "Playwright"
       name: "Martin McDonagh"
       person_id: "75316"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "director"
       name: "Michael Grandage"
@@ -243,6 +247,42 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Alex Baranowski"
+      person_id: "2452"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim Mackabee"
+      person_id: "ibdbp-timmackabee"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "associate producer"
       name: "Just+For+Laughs+Theatricals"
@@ -283,6 +323,15 @@ people:
     - role: "Associate Producer"
       name: "Just+For+Laughs+Theatricals"
       person_id: "61553"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "L.T.D. Productions Inc."
+      person_id: "ibdbp-ltdproductionsinc"
+    - role: "Associate Producer"
+      name: "Just For Laughs"
+      person_id: "ibdbp-justforlaughs"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -323,6 +372,36 @@ people:
     - role: "Marketing and Interactive"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "U.K. Casting"
+      name: "Anne McNulty CDG"
+      person_id: "5873"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing and Interactive Associate"
+      name: "Mark Seeley"
+      person_id: "ibdbp-markseeley"
+    - role: "Marketing and Interactive Associate"
+      name: "Brian DeVito"
+      person_id: "pbp-briandevito"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -645,10 +724,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -741,15 +820,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Amanda Seymour |
 | Associate Costume Designer | Amanda Seymour |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Tim Mackabee |
 | Associate Scenic Designer | Timothy R Mackabee |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Christopher Oram |
+| Costume Designer | Christopher Oram |
+| Hair Designer | Campbell Young |
 | Hair and Make-up Design | Campbell Young Associates |
 | Lighting Design | Paule Constable |
+| Lighting Designer | Paule Constable |
 | Scenic Design | Christopher Oram |
+| Scenic Designer | Christopher Oram |
 | Sound Design | Alex Baranowski |
+| Sound Designer | Alex Baranowski |
 | hair and makeup design | Campbell Young Associates |
 | lighting design | Paule Constable |
 | scenic and costume design | Christopher Oram |
@@ -758,8 +846,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Just+For+Laughs+Theatricals |
-| Producer | Arielle Tepper, L.T.D. Productions, Martin McCallum, Michael Grandage Company, Scott M. Delman, Stacey Mindich, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, Zeilinger Productions |
+| Associate Producer | Just For Laughs, Just+For+Laughs+Theatricals |
+| Producer | Arielle Tepper, Arielle Tepper Madover, L.T.D. Productions, L.T.D. Productions Inc., Martin McCallum, Michael Grandage Company, Scott M. Delman, Stacey Mindich, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, Zeilinger Productions |
 | associate producer | Just+For+Laughs+Theatricals |
 | producer | Zeilinger Productions |
 
@@ -769,12 +857,18 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Company Manager | Thom Clay |
+| General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Serino Coyne |
+| Marketing | Serino Coyne |
 | Marketing and Interactive | Serino Coyne |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
+| Marketing and Interactive Associate | Brian DeVito, Mark Seeley |
+| Press Associate | Christine Olver, Jim Byk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Jim Byk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Lisa Buxbaum |
-| U.K. Casting | Anne McNulty |
+| U.K. Casting | Anne McNulty, Anne McNulty CDG |
 | U.S. Casting Consultant | Telsey + Company |
 | casting | Anne McNulty CDG |
 | general manager | Ltd. 101 Productions |
@@ -857,6 +951,7 @@ Billy is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cripple of Inishmaan](https://en.wikipedia.org/wiki/The_Cripple_of_Inishmaan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cripple-of-inishmaan-496113): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -479,6 +479,30 @@ people:
       role: "Vocal Arrangements"
       name: "Craig Barna"
       person_id: "19951"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Composer"
+      name: "Moose Charlap"
+      person_id: "81769"
+    - department: "music"
+      role: "Musical Director"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "Conductor"
+      name: "Craig Barna"
+      person_id: "19951"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Bruce Barnes"
+      person_id: "13123"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Michael Rice"
+      person_id: "79108"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -519,6 +543,10 @@ people:
       role: "Casting Director"
       name: "Julia Flores"
       person_id: "60944"
+    - department: "direction"
+      role: "Originally conceived, directed, and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "sound designer"
       name: "Francois Bergeron"
@@ -591,6 +619,30 @@ people:
       role: "Assistant Hair Design"
       name: "Joaquin Romaguera"
       person_id: "56151"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Shigeru Yaji"
+      person_id: "99860"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Francois Bergeron"
+      person_id: "35139"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Robert Cybula"
+      person_id: "93948"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jennifer Vogt"
+      person_id: "54619"
   producers:
     - role: "producer (in association with)"
       name: "J Lynn Singleton"
@@ -616,6 +668,9 @@ people:
     - role: "Associate Producer"
       name: "J Lynn Singleton"
       person_id: "49608"
+    - role: "Producer"
+      name: "McCoy Rigby Entertainment"
+      person_id: "77911"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -704,6 +759,21 @@ people:
     - role: "Boston Advertising"
       name: "Stevens Advertising"
       person_id: "pbp-stevensadvertising"
+    - role: "National Press Representative"
+      name: "David Balsom & Associates"
+      person_id: "ibdbp-davidbalsomassociates"
+    - role: "NY Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Marketing"
+      name: "FourFront, Inc."
+      person_id: "pbp-fourfrontinc"
+    - role: "NY Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Casting"
+      name: "Julia Flores"
+      person_id: "60944"
   orchestra:
     - instrument: "trombone"
       performer: "Bill Whitaker"
@@ -832,6 +902,62 @@ people:
     - instrument: "Violins"
       performer: "Sylvia D'Avanzo"
       person_id: "102628"
+      chair: null
+    - instrument: "Keyboard I"
+      performer: "Bruce Barnes"
+      person_id: "13123"
+      chair: null
+    - instrument: "Keyboard II"
+      performer: "Michael Rice"
+      person_id: "79108"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tod Barnard"
+      person_id: "pbp-todbarnard"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Margaret Jones"
+      person_id: "pbp-margaretjones"
+      chair: null
+    - instrument: "Violin"
+      performer: "Heidi Stubner"
+      person_id: "44936"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Pyatt"
+      person_id: "pbp-larrypyatt"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Joe Reardon"
+      person_id: "56478"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jason Ingram"
+      person_id: "pbp-jasoningram"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bill Whitaker"
+      person_id: "11321"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1081,9 +1207,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Ugg-a-Wugg" Orchestrations | Steve Bartosik |
+| Assistant Conductor | Michael Rice |
 | Assistant Conductor (Touring Orchestra) | Michael Rice |
+| Associate Conductor | Bruce Barnes |
 | Associate Conductor (Touring Orchestra) | Bruce Barnes |
+| Composer | Moose Charlap |
+| Conductor | Craig Barna |
 | Conductor (Touring Orchestra) | Craig Barna |
+| Lyricist | Carolyn Leigh |
+| Musical Director | Craig Barna |
 | Musical Director (Touring Orchestra) | Craig Barna |
 | New Dance Music Arrangements | Craig Barna, Kevin Farrell |
 | New Orchestrations | Brian Tidwell, Kevin Farrell, Michael Fauss |
@@ -1108,6 +1240,7 @@ No guest appearances recorded.
 | Choreographer | Patti Colombo |
 | Director | Glenn Casale |
 | Original Choreography | Jerome Robbins |
+| Originally conceived, directed, and choreographed by | Jerome Robbins |
 | Sword Choreographer | Jan Bryant |
 | associate choreographer | John Charron |
 | choreographer | Patti Colombo |
@@ -1119,12 +1252,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Hair Design | Joaquin Romaguera |
 | Assistant Lighting Design | Lawrence Metzler |
-| Assistant Scenic Design | Amy Shock, Jen Vogt, Jeremiah Small, Kevin Morrissey, Kis Knect, Tim Earls |
+| Assistant Scenic Design | Amy Shock, Jen Vogt, Jennifer Vogt, Jeremiah Small, Kevin Morrissey, Kis Knect, Tim Earls |
 | Costume Design | Shigeru Yaji |
+| Costume Designer | Shigeru Yaji |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | John Iacovelli |
+| Scenic Designer | John Iacovelli |
 | Sound Design | Francois Bergeron |
+| Sound Designer | Francois Bergeron |
 | Wig Design | Robert Cybula |
+| Wig Designer | Robert Cybula |
 | costume designer | Shigeru Yaji |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Iacovelli |
@@ -1137,7 +1275,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Al Nocciolino, J Lynn Singleton, Larry Payton |
 | Executive Producer | McCoy Rigby Entertainment |
-| Producer | La Mirada Theatre for the Performing Arts, The Nederlander Organization |
+| Producer | La Mirada Theatre for the Performing Arts, McCoy Rigby Entertainment, The Nederlander Organization |
 | producer | Nederlander Organization |
 | producer (in association with) | J Lynn Singleton |
 
@@ -1149,12 +1287,15 @@ No guest appearances recorded.
 | Assistant Stage Manager | Gina Farina |
 | Associate General Manager | David Auster |
 | Boston Advertising | Stevens Advertising |
+| Casting | Julia Flores |
 | Company Manager | Robert Tevyaw |
 | General Manager | 101 Productions, Ltd., Frank Scardino |
 | General Press Representative | The Pete Sanders Group |
-| NY Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Marketing | FourFront, Inc. |
+| NY Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | NY Marketing | FourFront, Inc. |
-| National Press Representative | David Balsom &amp; Associates |
+| NY Press Representative | The Pete Sanders Group |
+| National Press Representative | David Balsom & Associates, David Balsom &amp; Associates |
 | Press Associate | Glenna Freedman |
 | Press Representative | Clint Bond Jr., Glenna Freedman, Miguel Tuason, Pete Sanders |
 | Production Manager | David Benken |
@@ -1176,17 +1317,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Tom Mendel |
+| Cello | Deborah Assael Migliore, Roger Shell |
 | Cellos | Deborah Assael Migliore, Roger Shell |
-| Drums | Steve Bartosik |
+| Drums | Steve Bartosik, Tod Barnard |
 | Drums (Touring Orchestra) | Tod Barnard |
 | French Horn | Richard Tremarello |
 | Harp | Laura Sherman |
+| Keyboard I | Bruce Barnes |
 | Keyboard I (Touring Orchestra) | Bruce Barnes |
+| Keyboard II | Michael Rice |
 | Keyboard II (Touring Orchestra) | Michael Rice |
 | Percussion | Ed Shea |
 | Reeds | David Wechsler, Michael Migliore, Phil Chester, Tom Christensen, Tuck Lee |
+| Trombone | Bill Whitaker, Jason Ingram |
 | Trombones | Bill Whitaker, Jason Ingram |
+| Trumpet | Joe Reardon, Jon Owens, Larry Pyatt |
 | Trumpets | Joe Reardon, Jon Owens, Larry Pyatt |
+| Violin | Heidi Stubner, Margaret Jones, Maura Giannini, Sylvia D'Avanzo |
 | Violins | Heidi Stubner, Margaret Jones, Maura Giannini, Sylvia D'Avanzo |
 | bass | Tom Mendel |
 | cello | Roger Shell |
@@ -1270,5 +1417,6 @@ The boy who would not grow up visits the Darling children and takes them on a ma
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/peter-pan-marquis-theatre-vault-0000008186): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-12557): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

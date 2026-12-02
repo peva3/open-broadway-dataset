@@ -93,6 +93,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Saoirse"
+      performer: "Nikita Cassidy"
+      person_id: "ibdbp-nikitacassidy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiddle"
+      performer: "Giada Costenaro Cunningham"
+      person_id: "ibdbp-giadacostenarocunningham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dark Lord"
+      performer: "Tom Cunningham"
+      person_id: "pbp-tomcunningham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Erin the Goddess"
+      performer: "Sophie Evans"
+      person_id: "ibdbp-sophieevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiddle"
+      performer: "Valerie Gleeson"
+      person_id: "ibdbp-valeriegleeson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saoirse"
+      performer: "Caroline Gray"
+      person_id: "ibdbp-carolinegray"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Spirit"
+      performer: "Jess Judge"
+      person_id: "ibdbp-jessjudge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Dance"
+      performer: "Fergal Keaney"
+      person_id: "ibdbp-fergalkeaney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morrighan"
+      performer: "Andrea Kren"
+      person_id: "ibdbp-andreakren"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morrighan"
+      performer: "Brea McGaffey"
+      person_id: "ibdbp-breamcgaffey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Saoirse"
+      performer: "Erin Kate Mcilravey"
+      person_id: "ibdbp-erinkatemcilravey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dark Lord"
+      performer: "Nial McNally"
+      person_id: "ibdbp-nialmcnally"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dark Lord"
+      performer: "Zoltan Papp"
+      person_id: "ibdbp-zoltanpapp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Group Vocals"
+      performer: "Sean Costello"
+      person_id: "ibdbp-seancostello"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Group Vocals"
+      performer: "Terry Fahy"
+      person_id: "pbp-terryfahy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Group Vocals"
+      performer: "Chris Kelly"
+      person_id: "17726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Group Vocals"
+      performer: "Pascal Kennedy"
+      person_id: "pbp-pascalkennedy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Group Vocals"
+      performer: "John Lyons"
+      person_id: "58013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Group Vocals"
+      performer: "Frank Naughton"
+      person_id: "pbp-franknaughton"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,12 +234,36 @@ people:
       role: "composer"
       name: "Gerard Fahy"
       person_id: "40034"
+    - department: "music"
+      role: "Composer"
+      name: "Gerard Fahy"
+      person_id: "40034"
     - department: "direction"
       role: "creative director"
       name: "Niamh Flatley"
       person_id: "84523"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Flatley"
+      person_id: "78665"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Flatley"
+      person_id: "78665"
+    - department: "direction"
+      role: "Creative Director"
+      name: "Niamh Flatley"
+      person_id: "84523"
     - department: "design"
       role: "scenic & lighting designer"
+      name: "Paul Normandale"
+      person_id: "87876"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Normandale"
+      person_id: "87876"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Normandale"
       person_id: "87876"
   producers:
@@ -132,6 +289,21 @@ people:
     - role: "Press Representative"
       name: "Philip Carrubba"
       person_id: "89683"
+    - role: "General Manager"
+      name: "Giles Baxendale"
+      person_id: "40537"
+    - role: "Production Manager"
+      name: "Ben Isaac"
+      person_id: "ibdbp-benisaac"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Marketing"
+      name: "Live Nation"
+      person_id: "68118"
+    - role: "Marketing & Promotion Agent"
+      name: "Artist Group International"
+      person_id: "ibdbp-artistgroupinternational"
   orchestra:
     - instrument: "Flutes"
       performer: "Michael Flatley"
@@ -168,6 +340,26 @@ people:
     - instrument: "Oboe"
       performer: "David Agnew"
       person_id: "pbp-davidagnew"
+      chair: null
+    - instrument: "Flute"
+      performer: "Michael Flatley"
+      person_id: "78665"
+      chair: null
+    - instrument: "Pipes, Whistles, Bouzouki, Bass, Piano, Vocals, Programming"
+      performer: "Gerard Fahy"
+      person_id: "40034"
+      chair: null
+    - instrument: "Drums"
+      performer: "Robbie Casserly"
+      person_id: "ibdbp-robbiecasserly"
+      chair: null
+    - instrument: "Piano, Keyboards"
+      performer: "Willie Dunne"
+      person_id: "ibdbp-williedunne"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "John Colohan"
+      person_id: "ibdbp-johncolohan"
       chair: null
   replacements: []
   guest_appearances: []
@@ -295,6 +487,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Dark Lord | Nial McNally |
+| Dark Lord | Zoltan Papp |
+| Dark Lord | Tom Cunningham |
+| Erin the Goddess | Sophie Evans |
+| Fiddle | Giada Costenaro Cunningham |
+| Fiddle | Valerie Gleeson |
+| Little Spirit | Jess Judge |
+| Lord of the Dance | Fergal Keaney |
+| Male Group Vocals | Chris Kelly |
+| Male Group Vocals | John Lyons |
+| Male Group Vocals | Sean Costello |
+| Male Group Vocals | Frank Naughton |
+| Male Group Vocals | Pascal Kennedy |
+| Male Group Vocals | Terry Fahy |
+| Morrighan | Andrea Kren |
+| Morrighan | Brea McGaffey |
 | Performer | Cathal Keaney |
 | Performer | James Keegan |
 | Performer | Michael Flatley |
@@ -304,6 +512,9 @@ No pre-Broadway engagement recorded.
 | Performer | Michael St. James Flatley |
 | Performer | Mitchell Disimone |
 | Performer | Rachel Galligan |
+| Saoirse | Caroline Gray |
+| Saoirse | Erin Kate Mcilravey |
+| Saoirse | Nikita Cassidy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -323,18 +534,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gerard Fahy |
 | composer | Gerard Fahy |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Michael Flatley |
+| Creative Director | Niamh Flatley |
+| Director | Michael Flatley |
 | creative director | Niamh Flatley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | Paul Normandale |
+| Scenic Designer | Paul Normandale |
 | scenic & lighting designer | Paul Normandale |
 
 ## Producing and Management
@@ -348,7 +565,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Andy Snyder, Philip Carrubba, Rick Miramontez, Scott Braun |
+| General Manager | Giles Baxendale |
+| Marketing | Live Nation |
+| Marketing & Promotion Agent | Artist Group International |
+| Press Representative | Andy Snyder, O+M Co, Philip Carrubba, Rick Miramontez, Scott Braun |
+| Production Manager | Ben Isaac |
 | general manager | Giles Baxendale |
 
 ## Orchestra
@@ -356,11 +577,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bodhran, Accordion | Yvonne Fahy |
-| Drums | Terry Fahy |
-| Electric Guitar | Barry Conboy, Frankie Colohan, Joe Egan, Ray Diamond |
+| Drums | Robbie Casserly, Terry Fahy |
+| Electric Guitar | Barry Conboy, Frankie Colohan, Joe Egan, John Colohan, Ray Diamond |
+| Flute | Michael Flatley |
 | Flutes | Michael Flatley |
 | Oboe | David Agnew |
+| Piano, Keyboards | Willie Dunne |
 | Piano, Keyboards, Bass, Electric Guitar | Peter Maher |
+| Pipes, Whistles, Bouzouki, Bass, Piano, Vocals, Programming | Gerard Fahy |
 
 ## Other Credits
 
@@ -420,4 +644,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/lord-of-the-dance-dangerous-games-lyric-theatre-vault-0000014144): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lord-of-the-dance-dangerous-games-502664): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

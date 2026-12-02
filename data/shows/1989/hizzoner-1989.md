@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Music Arranger / Pianist"
+      name: "Dennis Buck"
+      person_id: "23008"
     - department: "writing"
       role: "playwright"
       name: "Paul Shyre"
@@ -65,6 +69,10 @@ people:
       role: "Technical Director"
       name: "Jeremiah Harris Associates"
       person_id: "54703"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah J. Harris Associates, Inc."
+      person_id: "ibdbp-jeremiahjharrisassociatesinc"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -97,6 +105,26 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patrizia von+Brandenstein"
+      person_id: "87287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Graphics Designer"
+      name: "John A. Hamelin"
+      person_id: "ibdbp-johnahamelin"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,6 +141,9 @@ people:
     - role: "Executive Producer"
       name: "Patricia B. Snyder"
       person_id: "pbp-patriciabsnyder"
+    - role: "Executive Producer"
+      name: "Patricia Di Benedetto"
+      person_id: "86967"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -153,6 +184,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -275,14 +309,16 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music Arranger / Pianist | Dennis Buck |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Director | John Going |
-| Technical Director | Jeremiah Harris Associates |
+| Technical Director | Jeremiah Harris Associates, Jeremiah J. Harris Associates, Inc. |
 | director | John Going |
 | technical director | Jeremiah Harris Associates |
 
@@ -291,9 +327,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patrizia von+Brandenstein |
+| Costume Designer | Patrizia von+Brandenstein |
+| Graphics Designer | John A. Hamelin |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Patrizia Von Brandenstein |
 | lighting designer | John McLain |
 | scenic designer | Eldon Elder |
@@ -303,7 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Patricia B. Snyder |
+| Executive Producer | Patricia B. Snyder, Patricia Di Benedetto |
 | Producer | Unicorn Entertainment, Inc. |
 | executive producer | Patricia Di Benedetto |
 | producer | Inc. Unicorn Entertainment |
@@ -313,7 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Betsy Nicholson |
 | Company Manager | Alan R Markinson |
 | General Manager | Ralph Roseman |
@@ -388,4 +429,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hizzoner-4532): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

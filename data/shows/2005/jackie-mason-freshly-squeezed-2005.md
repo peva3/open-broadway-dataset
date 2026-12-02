@@ -45,8 +45,16 @@ people:
       role: "playwright"
       name: "Jackie Mason"
       person_id: "50820"
+    - department: "writing"
+      role: "Writer"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "direction"
       role: "director"
+      name: "Jackie Mason"
+      person_id: "50820"
+    - department: "direction"
+      role: "Director"
       name: "Jackie Mason"
       person_id: "50820"
     - department: "design"
@@ -57,10 +65,27 @@ people:
       role: "sound designer"
       name: "Peter Hylenski"
       person_id: "89234"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
   producers:
     - role: "producer"
       name: "Jon Stoll"
       person_id: "59067"
+    - role: "Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+    - role: "Producer"
+      name: "Jon Stoll"
+      person_id: "59067"
+    - role: "Producer"
+      name: "James Scibelli"
+      person_id: "pbp-jamesscibelli"
   crew:
     - role: "production stage manager"
       name: "Don Myers"
@@ -80,6 +105,24 @@ people:
     - role: "general manager"
       name: "Production Group"
       person_id: "103990"
+    - role: "General Manager"
+      name: "Theatre Production Group"
+      person_id: "pbp-theatreproductiongroup"
+    - role: "Company Manager"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "Production Stage Manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "General Press Representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
+    - role: "Marketing"
+      name: "Keith Hurd"
+      person_id: "62987"
+    - role: "Advertising"
+      name: "Echo Advertising"
+      person_id: "26516"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,12 +362,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jackie Mason |
 | director | Jackie Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | Paul Miller |
+| Sound Designer | Peter Hylenski |
 | lighting designer | Paul Miller |
 | sound designer | Peter Hylenski |
 
@@ -332,12 +378,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | James Scibelli, Jon Stoll, Jyll Rosenfeld |
 | producer | Jon Stoll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Echo Advertising |
+| Company Manager | G Eric Muratalla |
+| General Manager | Theatre Production Group |
+| General Press Representative | Larry Weinberg |
+| Marketing | Keith Hurd |
+| Production Stage Manager | Don Myers |
 | advertising | Echo Advertising |
 | company manager | G Eric Muratalla |
 | general manager | Production Group |
@@ -399,4 +452,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jackie-mason-freshly-squeezed-392187): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -256,6 +256,18 @@ people:
       role: "Lighting Design"
       name: "F Mitchell Dana"
       person_id: "33240"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alicia Finkel"
+      person_id: "3526"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
   producers:
     - role: "producer"
       name: "Konrad Matthaei"
@@ -263,6 +275,9 @@ people:
     - role: "Producer"
       name: "Konrad Matthaei"
       person_id: "64098"
+    - role: "Producer"
+      name: "Hale Matthews"
+      person_id: "42960"
   crew:
     - role: "company manager"
       name: "James Walsh"
@@ -438,8 +453,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alicia Finkel |
+| Costume Designer | Alicia Finkel |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | costume designer | Alicia Finkel |
 | lighting designer | F Mitchell Dana |
 | scenic designer | David Jenkins |
@@ -448,7 +466,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Konrad Matthaei |
+| Producer | Hale Matthews, Konrad Matthaei |
 | producer | Konrad Matthaei |
 
 ## Stage Crew
@@ -505,3 +523,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Freedom of the City](https://en.wikipedia.org/wiki/The_Freedom_of_the_City) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-freedom-of-the-city-3703): opening-night credits, orchestra and understudies.

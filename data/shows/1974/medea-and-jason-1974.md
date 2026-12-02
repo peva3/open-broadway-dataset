@@ -149,7 +149,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Medea"
+      performer: "Maria Aho"
+      person_id: "ibdbp-mariaaho"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Medea"
+      performer: "Catherine Ellis"
+      person_id: "15364"
+      covers: null
+      start: null
+      end: null
+    - character: "Tutor, Soldier"
+      performer: "Mark MacCauley"
+      person_id: "ibdbp-markmaccauley"
+      covers: null
+      start: null
+      end: null
+    - character: "Jason, Messenger"
+      performer: "E Lynn Nickerson"
+      person_id: "26162"
+      covers: null
+      start: null
+      end: null
+    - character: "Creon"
+      performer: "Henry Tunney"
+      person_id: "46421"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse"
+      performer: "Roz Vallero"
+      person_id: "96689"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,12 +198,20 @@ people:
       role: "Incidental Music"
       name: "Thom Edlun"
       person_id: "104306"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Thom Edlun"
+      person_id: "104306"
     - department: "writing"
       role: "playwright"
       name: "Eugenie Leontovich"
       person_id: "32508"
     - department: "writing"
       role: "Free adaptation of \"Medea\""
+      name: "Eugenie Leontovich"
+      person_id: "32508"
+    - department: "writing"
+      role: "Free adaptation of \"Medea\" by"
       name: "Eugenie Leontovich"
       person_id: "32508"
     - department: "direction"
@@ -209,6 +254,22 @@ people:
       role: "Lighting Design"
       name: "Lee Goldman"
       person_id: "65614"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Beck"
+      person_id: "1760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thom Edlun"
+      person_id: "104306"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Goldman"
+      person_id: "65614"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Thom Edlun"
+      person_id: "104306"
   producers:
     - role: "producer"
       name: "Catherine Ellis"
@@ -268,11 +329,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -323,6 +382,7 @@ No pre-Broadway engagement recorded.
 | Herikles | Philip McKeon |
 | Jason | Richmond F Johnson |
 | Medea | Maria Oho |
+| Medea | Maria Aho |
 | Messenger | David MacEnulty |
 | Messenger; Soldier | David MacEnulty |
 | Nurse | Lilia Skala |
@@ -337,7 +397,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Creon | Henry Tunney | Understudy/Swing |
+| Jason, Messenger | E Lynn Nickerson | Understudy/Swing |
+| Medea | Catherine Ellis | Understudy/Swing |
+| Nurse | Roz Vallero | Understudy/Swing |
+| Tutor, Soldier | Mark MacCauley | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -352,6 +418,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Thom Edlun |
+| Incidental music by | Thom Edlun |
 | composer (incidental music) | Thom Edlun |
 
 ## Direction and Choreography
@@ -368,9 +435,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Thom Edlun |
+| Costume Designer | Thom Edlun |
 | Lighting Design | Lee Goldman |
+| Lighting Designer | Lee Goldman |
 | Scenic Design | Alan Beck |
+| Scenic Designer | Alan Beck |
 | Sound Design | Thom Edlun |
+| Sound Designer | Thom Edlun |
 | lighting designer | Lee Goldman |
 | scenic designer | Alan Beck |
 
@@ -421,7 +492,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -429,8 +499,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/medea-and-jason-3472): opening-night credits, orchestra and understudies.

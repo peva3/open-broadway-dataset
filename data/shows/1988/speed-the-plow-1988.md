@@ -194,6 +194,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Howard Werner"
       person_id: "47564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Merritt"
+      person_id: "78980"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nan Cibula"
+      person_id: "83350"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Madonna's hair by"
+      name: "Debi Mazar"
+      person_id: "pbp-debimazar"
+    - department: "design"
+      role: "Madonna's make-up by"
+      name: "Debi Mazar"
+      person_id: "pbp-debimazar"
+    - department: "design"
+      role: "Men's hair by"
+      name: "Hiram Ortiz"
+      person_id: "47086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -256,6 +280,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Company Manager"
+      name: "Helen Meier"
+      person_id: "45444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -612,10 +639,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -699,11 +726,17 @@ No music credits recorded.
 | Assistant Lighting Design | Howard Werner |
 | Assistant Scenic Design | Jefferson Sage |
 | Costume Design | Nan Cibula Jenkins |
+| Costume Designer | Nan Cibula |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Madonna's hair | Debi Mazar |
+| Madonna's hair by | Debi Mazar |
 | Madonna's make-up | Debi Mazar |
+| Madonna's make-up by | Debi Mazar |
 | Men's hair | Hiram Ortiz |
+| Men's hair by | Hiram Ortiz |
 | Scenic Design | Michael Merritt |
+| Scenic Designer | Michael Merritt |
 | assistant costume designer | Donna Zakowska |
 | assistant lighting designer | Howard Werner |
 | assistant scenic designer | Jefferson Sage |
@@ -726,7 +759,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Russek Advertising |
 | Casting | Billy Hopkins, Risa Bramon |
-| Company Manager | Helen V Meier |
+| Company Manager | Helen Meier, Helen V Meier |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
@@ -810,6 +843,7 @@ The next morning Fox is back in Gould's office, excited about their upcoming mee
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Speed-the-Plow](https://en.wikipedia.org/wiki/Speed-the-Plow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/speed-the-plow-4507): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

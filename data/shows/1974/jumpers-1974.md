@@ -245,6 +245,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Crouch, Bones"
+      performer: "Alex Reed"
+      person_id: "2535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -280,6 +286,10 @@ people:
       role: "Choreography and tumbling"
       name: "Dennis Nahat"
       person_id: "23059"
+    - department: "direction"
+      role: "Choreography and tumbling by"
+      name: "Dennis Nahat"
+      person_id: "23059"
     - department: "design"
       role: "costume designer (miss clayburgh's special bedroom costumes)"
       name: "Fernando Sanchez"
@@ -306,6 +316,18 @@ people:
       person_id: "110069"
     - department: "design"
       role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Josef Svoboda"
+      person_id: "59352"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
   producers:
@@ -349,6 +371,9 @@ people:
     - role: "General Press Representative"
       name: "Gifford / Wallace, Inc."
       person_id: "pbp-giffordwallaceinc"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -491,6 +516,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Archie; George | Colin Hamilton | Understudy/Swing |
 | Bones; Crouch | Alexander Reed | Understudy/Swing |
+| Crouch, Bones | Alex Reed | Understudy/Swing |
 | Dotty; Secretary | Lisa Richards | Understudy/Swing |
 
 ## Cast Replacements
@@ -513,6 +539,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography and tumbling | Dennis Nahat |
+| Choreography and tumbling by | Dennis Nahat |
 | Director | Peter Wood |
 | choreographer | Dennis Nahat |
 | director | Peter Wood |
@@ -522,8 +549,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | Josef Svoboda |
+| Scenic Designer | Josef Svoboda |
 | costume designer | Willa Kim |
 | costume designer (miss clayburgh's special bedroom costumes) | Fernando Sanchez |
 | lighting designer | Gilbert V. Hemsley Jr. |
@@ -542,7 +572,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Mitchell Erickson |
-| Stage Manager | Frank Marino, John Hardy |
+| Stage Manager | Frank Marino, John Handy, John Hardy |
 | general press representative | Inc. Gifford / Wallace |
 | production stage manager | Mitchell Erickson |
 | stage manager | Frank Marino |
@@ -597,4 +627,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jumpers (play)](https://en.wikipedia.org/wiki/Jumpers_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jumpers-3328): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -588,6 +588,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Clint Maroon"
+      performer: "Warde Donovan"
+      person_id: "109449"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -603,6 +609,22 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
@@ -631,6 +653,18 @@ people:
       role: "Hair Stylist"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "Producer"
       name: "Robert Fryer"
@@ -884,6 +918,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bart Van Steed | Lanier Davis | Understudy/Swing |
 | Belle Piquery; Mrs. Sophie Bellop | Natalie Core | Understudy/Swing |
 | Clarissa Van Steed | Louise Buckley | Understudy/Swing |
+| Clint Maroon | Warde Donovan | Understudy/Swing |
 | Clint Maroon | Ray Dooley | Understudy/Swing |
 | Clio Dulaine | Gerrianne Raphael | Understudy/Swing |
 | Cupide | Sammy Ross | Understudy/Swing |
@@ -904,9 +939,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen |
+| Lyricist | Johnny Mercer |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Jerry Arlen |
 | Orchestrator | Philip J Lang |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 
 ## Direction and Choreography
 
@@ -920,9 +959,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Hair Stylist | Ronald Demann |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 
 ## Producing and Management
 
@@ -1007,4 +1049,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saratoga (musical)](https://en.wikipedia.org/wiki/Saratoga_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/saratoga-2804): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -57,6 +57,10 @@ people:
       role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Lee Guber"
@@ -70,6 +74,9 @@ people:
     - role: "Producer"
       name: "Music Fair Productions, Inc."
       person_id: "pbp-musicfairproductionsinc"
+    - role: "Producer"
+      name: "Music Fair Concerts"
+      person_id: "ibdbp-musicfairconcerts"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -104,6 +111,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -220,13 +230,14 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | lighting designer | Richard Nelson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Lee Guber, Music Fair Productions, Inc., Shelly Gross |
+| Producer | Lee Guber, Music Fair Concerts, Music Fair Productions, Inc., Shelly Gross |
 | producer | Lee Guber |
 
 ## Stage Crew
@@ -235,7 +246,7 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | General Manager | Stephen H Arnold |
-| General Press Representative | Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| General Press Representative | Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Press Representative | Rima Corben |
 | Stage Manager | Ian Wilson |
 | advertising | Ash  LeDonne |
@@ -292,3 +303,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bruce-forsyth-on-broadway-3799): opening-night credits, orchestra and understudies.

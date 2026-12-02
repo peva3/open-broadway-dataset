@@ -208,6 +208,10 @@ people:
       role: "Incidental Music"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
     - department: "writing"
       role: "playwright"
       name: "Friedrich Duerrenmatt"
@@ -260,6 +264,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Mitch Christenson"
+      person_id: "81162"
     - department: "design"
       role: "make-up designer"
       name: "Amanda Junquera"
@@ -300,6 +308,26 @@ people:
       role: "Make-Up Design"
       name: "Amanda Junquera"
       person_id: "4180"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Amanda Junquera"
+      person_id: "4180"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -307,6 +335,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "roundabout general manager"
       name: "Ellen Richard"
@@ -515,10 +546,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -598,6 +629,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Douglas J Cuomo |
+| Incidental music by | Douglas J Cuomo |
 | composer (incidental music) | Douglas J Cuomo |
 
 ## Direction and Choreography
@@ -610,6 +642,7 @@ No guest appearances recorded.
 | Roundabout Director of Press and Marketing | Joshua Ellis |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Producing Director | Todd Haimes |
+| Technical Director | Mitch Christenson |
 | assistant director | Cathie D Quigley |
 | director | Edwin Sherin |
 | roundabout director of development | Julia C Levy |
@@ -621,10 +654,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Krenz |
+| Costume Designer | Frank Krenz |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Make-Up Design | Amanda Junquera |
+| Make-up Designer | Amanda Junquera |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
 | costume designer | Frank Krenz |
 | lighting designer | Roger Morgan |
 | make-up designer | Amanda Junquera |
@@ -635,7 +673,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -725,6 +763,7 @@ When Alfred arrives at the town meeting, it is flooded with the press, and the t
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Visit (play)](https://en.wikipedia.org/wiki/The_Visit_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-visit-4657): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

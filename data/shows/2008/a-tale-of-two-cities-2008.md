@@ -478,6 +478,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Stryver, Attorney General"
+      performer: "Raymond Jaramillo McLeod"
+      person_id: "91734"
+      covers: null
+      start: null
+      end: null
+    - character: "The Young Man, Gabelle"
+      performer: "Dan Petrotta"
+      person_id: "20723"
+      covers: null
+      start: null
+      end: null
+    - character: "Seamstress"
+      performer: "Alison Walla"
+      person_id: "3614"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -521,10 +539,26 @@ people:
       role: "Musical Supervisor"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "music"
+      role: "Composer"
+      name: "Jill Santoriello"
+      person_id: "55405"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jill Santoriello"
+      person_id: "55405"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Edward B. Kessel"
+      person_id: "pbp-edwardbkessel"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jill Santoriello"
+      person_id: "55405"
     - department: "direction"
       role: "assistant director"
       name: "Michael Arden"
@@ -697,6 +731,70 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Caitlin Hunt"
       person_id: "13975"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Heather Wolensky"
+      person_id: "44892"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Wallace Flores"
+      person_id: "108824"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Graham Kindred"
+      person_id: "pbp-grahamkindred"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jay Scott"
+      person_id: "53350"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Ashley Ryan"
+      person_id: "7489"
   producers:
     - role: "producer (in association with)"
       name: "Harry Casey"
@@ -773,6 +871,9 @@ people:
     - role: "World Premiere Producer"
       name: "Asolo Repertory Theatre"
       person_id: "pbp-asolorepertorytheatre"
+    - role: "Producer"
+      name: "Theater Associates-David Sonnenberg/Rami Evar"
+      person_id: "ibdbp-theaterassociatesdavidsonnenbergramievar"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -849,6 +950,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Town Square Productions, Inc"
+      person_id: "ibdbp-townsquareproductionsinc"
+    - role: "Assistant Stage Manager"
+      name: "Megan J. Schneid"
+      person_id: "ibdbp-meganjschneid"
+    - role: "Press Representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Marketing"
+      name: "Sharon A Fordham"
+      person_id: "99513"
   orchestra:
     - instrument: "tenor trombone/bass trombone/tuba"
       performer: "Chris Olness"
@@ -957,6 +1073,10 @@ people:
     - instrument: "Violin"
       performer: "Conrad Harris"
       person_id: "19497"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Matthew Dine"
+      person_id: "76682"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1277,10 +1397,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Madame Therese Defarge; Miss Pross | Anne Tolpegin | Understudy/Swing |
 | Miss Pross | Jennifer Smith | Understudy/Swing |
 | Mr. Jarvis Lorry | William Thomas Evans | Understudy/Swing |
+| Seamstress | Alison Walla | Understudy/Swing |
+| Stryver, Attorney General | Raymond Jaramillo McLeod | Understudy/Swing |
 | Swing | Jennifer Evans | Understudy/Swing |
 | Swing; Charles Darnay | Eric Van Tielen | Understudy/Swing |
 | Swing; Dr. Alexandre Manette; Marquis St. Evremonde | Randy Glass | Understudy/Swing |
 | Sydney Carton | Rob Richardson | Understudy/Swing |
+| The Young Man, Gabelle | Dan Petrotta | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1303,8 +1426,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Nicholas Archer |
 | Associate Conductor | Paul Raiman |
+| Composer | Jill Santoriello |
 | Conductor | Kevin Stites |
+| Lyricist | Jill Santoriello |
 | Music Orchestrations | Edward B. Kessel |
+| Music orchestrated by | Edward B. Kessel |
 | Musical Director | Kevin Stites |
 | Musical Supervisor | Kevin Stites |
 | associate conductor | Paul Raiman |
@@ -1332,21 +1458,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amelia Dombrowski |
 | Assistant Costume Designer | Amelia Dombrowski |
+| Assistant Hair Design | Ashley Ryan |
 | Assistant Hair Designer | Ashley Ryan |
+| Assistant Lighting Design | Graham Kindred, Jay Scott, Kathleen Dobbins |
 | Assistant Lighting Designer | Graham Kindred, Jay Scott, Kathleen Dobbins |
 | Assistant to the Costume Designer | Caitlin Hunt |
+| Associate Costume Design | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Design | Michael Gottlieb |
 | Associate Lighting Designer | Michael Gottlieb |
+| Associate Scenic Design | Heather Wolensky |
 | Associate Set Designer | Heather Wolensky |
+| Associate Sound Design | Wallace Flores |
 | Associate Sound Designer | Wallace Flores |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | General Assistant to the Set Designer | Rebecca Lustig |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Make-Up Design | Jon Carter |
+| Make-up Designer | Jon Carter |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Carl Casella, Domonic Sack |
+| Sound Designer | Carl Casella, Domonic Sack |
 | assistant costume designer | Amelia Dombrowski |
 | assistant hair designer | Ashley Ryan |
 | assistant lighting designer | Jay Scott |
@@ -1368,7 +1507,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | David Bryant, Harry Casey, Spencer S. Brody |
 | Executive Producer | Barbra Russell, Ron Sharpe |
-| Producer | Alex Santoriello, Barbra Russell, Bernard Brogan, Fanok Entertainment, Gasperino Entertainment, Jim Barry, Joseph J. Grano, Mary Laminack, Nancy Audet, Paul Audet, Ron Sharpe, Sharon A Fordham, The Monagle Group, Theater Associates, Vincent Russell, William Broderick |
+| Producer | Alex Santoriello, Barbra Russell, Bernard Brogan, Fanok Entertainment, Gasperino Entertainment, Jim Barry, Joseph J. Grano, Mary Laminack, Nancy Audet, Paul Audet, Ron Sharpe, Sharon A Fordham, The Monagle Group, Theater Associates, Theater Associates-David Sonnenberg/Rami Evar, Vincent Russell, William Broderick |
 | World Premiere Producer | Asolo Repertory Theatre |
 | assistant to lead producer | Jordan Scott Gilbert |
 | producer | Ron Sharpe |
@@ -1378,13 +1517,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Austin Nathaniel |
-| Assistant Stage Manager | Jason A. Quinn, Megan Schneid |
+| Assistant Stage Manager | Jason A. Quinn, Megan J. Schneid, Megan Schneid |
 | Casting | Barry Moss, Bob Kale |
 | Company Manager | Robert Nolan |
-| General Manager | Donald B. Frantz, Town Square Productions |
-| Press Representative | Jamie Morris, Judy Jacksina, Kaitlyn Marie Berg, The Jacksina Company, Inc. |
+| General Manager | Donald B. Frantz, Town Square Productions, Town Square Productions, Inc |
+| Marketing | Sharon A Fordham |
+| Press Representative | Jamie Morris, Judy Jacksina, Kaitlyn Marie Berg, The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Paul J Smith |
 | advertising | Inc. Serino Coyne |
@@ -1408,7 +1548,7 @@ No guest appearances recorded.
 | Drums/Percussion | James Musto III |
 | Flute/Piccolo | Judith Mendenhall |
 | French Horn | Anthony Cecere, William De Vos |
-| Oboe/English Horn | Matt Dine |
+| Oboe/English Horn | Matt Dine, Matthew Dine |
 | Tenor Trombone/Bass Trombone/Tuba | Chris Olness |
 | Timpani/Percussion | Kory Grossman |
 | Trumpet | Terry Szor, Timothy Schadt |
@@ -1524,5 +1664,6 @@ Act 2 opens with the storming of the Bastille. The Defarges have found the notes
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Tale of Two Cities (musical)](https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-tale-of-two-cities-478295): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

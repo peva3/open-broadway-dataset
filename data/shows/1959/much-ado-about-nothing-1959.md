@@ -343,12 +343,20 @@ people:
       role: "Incidental Music"
       name: "Leslie Bridgewater"
       person_id: "66658"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Leslie Bridgewater"
+      person_id: "66658"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -359,6 +367,10 @@ people:
       role: "Director"
       name: "John Gielgud"
       person_id: "100351"
+    - department: "direction"
+      role: "Lunt-Fontanne Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -369,6 +381,9 @@ people:
     - role: "Producer"
       name: "The Cambridge Drama Festival"
       person_id: "pbp-thecambridgedramafestival"
+    - role: "Producer"
+      name: "The Cambridge Drama Festival (William Morris Hunt, Executive Producer)"
+      person_id: "ibdbp-thecambridgedramafestivalwilliammorrishuntexecutiveproducer"
   crew:
     - role: "general press representative"
       name: "Barry Hyams"
@@ -418,6 +433,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Associate Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -591,6 +612,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Leslie Bridgewater |
+| Incidental music by | Leslie Bridgewater |
 | composer (incidental music) | Leslie Bridgewater |
 
 ## Direction and Choreography
@@ -598,6 +620,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | John Gielgud |
+| Lunt-Fontanne Theatre Managing Director | Louis A Lotito |
 | director | John Gielgud |
 
 ## Design
@@ -608,7 +631,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Cambridge Drama Festival |
+| Producer | The Cambridge Drama Festival, The Cambridge Drama Festival (William Morris Hunt, Executive Producer) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | The Producers Theatre |
 
@@ -618,10 +641,10 @@ No design credits recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Howard Fischer |
-| Associate Press Representative | Lila Glaser King |
+| Associate Press Representative | Lila Glaser, Lila Glaser King |
 | Business Manager for The Cambridge Drama Festival | Morton Gottlieb |
 | Casting | Terry Fay |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | General Press Representative | Barry Hyams |
 | Press Secretary | Edith L. Kean |
 | Production Stage Manager | Keene Curtis |
@@ -691,4 +714,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-lunt-fontanne-theatre-vault-0000005083): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/much-ado-about-nothing-2746): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

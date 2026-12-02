@@ -450,6 +450,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Valerie Boyd"
+      performer: "Rebecca Urich"
+      person_id: "91906"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -481,12 +487,32 @@ people:
       role: "Vocal Arrangements"
       name: "Shepard Coleman"
       person_id: "99747"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Shepard Coleman"
+      person_id: "99747"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Eddie Sauter"
+      person_id: "26814"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Nora Johnson"
       person_id: "85194"
     - department: "writing"
       role: "bookwriter"
+      name: "Nunnally Johnson"
+      person_id: "85575"
+    - department: "writing"
+      role: "Book Writer"
       name: "Nunnally Johnson"
       person_id: "85575"
     - department: "direction"
@@ -529,6 +555,18 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "associate producer"
       name: "Joseph H Shoctor"
@@ -698,10 +736,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -804,6 +842,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Boyd | Mary Ann Snow | Understudy/Swing |
 | Mrs. Gilbert | Barbara Beck | Understudy/Swing |
 | Stella | Leila Martin | Understudy/Swing |
+| Valerie Boyd | Rebecca Urich | Understudy/Swing |
 | Valerie Boyd | Rebecca York | Understudy/Swing |
 
 ## Cast Replacements
@@ -818,9 +857,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bob Merrill |
+| Lyricist | Bob Merrill |
 | Music Orchestrations | Eddie Sauter |
+| Music orchestrated by | Eddie Sauter |
 | Musical Director | Shepard Coleman |
 | Vocal Arrangements | Shepard Coleman |
+| Vocal arrangements by | Shepard Coleman |
 | composer | Bob Merrill |
 | dance music arranger | Marvin Hamlisch |
 | orchestrator | Eddie Sauter |
@@ -842,8 +885,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Alvin Colt |
 
 ## Producing and Management
@@ -932,5 +978,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Henry, Sweet Henry](https://en.wikipedia.org/wiki/Henry%2C_Sweet_Henry) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/henry-sweet-henry-2963): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

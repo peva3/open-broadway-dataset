@@ -248,8 +248,28 @@ people:
       role: "composer/lyricist"
       name: "Sonny Lester"
       person_id: "100563"
+    - department: "music"
+      role: "Composer"
+      name: "Sonny Lester"
+      person_id: "100563"
+    - department: "music"
+      role: "Composer"
+      name: "Bill Grundy"
+      person_id: "pbp-billgrundy"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sonny Lester"
+      person_id: "100563"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bill Grundy"
+      person_id: "pbp-billgrundy"
     - department: "writing"
       role: "source material (based on material)"
+      name: "Ann Corio"
+      person_id: "5227"
+    - department: "writing"
+      role: "Book Writer"
       name: "Ann Corio"
       person_id: "5227"
     - department: "direction"
@@ -425,6 +445,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bill Grundy, Sonny Lester |
+| Lyricist | Bill Grundy, Sonny Lester |
 | composer/lyricist | Sonny Lester |
 
 ## Direction and Choreography
@@ -503,3 +525,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/this-was-burlesque-3231): opening-night credits, orchestra and understudies.

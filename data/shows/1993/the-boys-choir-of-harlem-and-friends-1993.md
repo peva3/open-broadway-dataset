@@ -149,6 +149,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Choir"
+      performer: "The Boys Choir of Harlem"
+      person_id: "ibdbp-theboyschoirofharlem"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singers"
+      performer: "Images"
+      person_id: "ibdbp-images"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rappers"
+      performer: "Leaders of the New School"
+      person_id: "ibdbp-leadersofthenewschool"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poetry"
+      performer: "Glory Van Scott, Ph.D."
+      person_id: "ibdbp-gloryvanscottphd"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -181,6 +209,10 @@ people:
       role: "Music Orchestrations"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "direction"
       role: "director (staging)"
       name: "Geoffrey Holder"
@@ -193,6 +225,14 @@ people:
       role: "Staging"
       name: "Geoffrey Holder"
       person_id: "38199"
+    - department: "direction"
+      role: "Director"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Harold Pierson"
+      person_id: "43397"
     - department: "design"
       role: "scenic designer"
       name: "Fredda Slavin"
@@ -221,6 +261,22 @@ people:
       role: "Sound Design"
       name: "Jan Nebozenko"
       person_id: "52422"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fredda Slavin"
+      person_id: "36744"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "assistant to the producer"
       name: "Cassandra Reeves"
@@ -240,6 +296,15 @@ people:
     - role: "Co-Producer"
       name: "Richard Levin"
       person_id: "92917"
+    - role: "Producer"
+      name: "Gail Hamilton"
+      person_id: "pbp-gailhamilton"
+    - role: "Producer"
+      name: "Richard Levin"
+      person_id: "92917"
+    - role: "Assistant to the Producer"
+      name: "Cassandra Reeves"
+      person_id: "15266"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -271,6 +336,9 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,6 +438,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Choir | The Boys Choir of Harlem |
 | Choir | The Boys Choir Harlem |
 | Guitarist | Kenny Burrell |
 | Magic | Gay Blackstone |
@@ -380,13 +449,16 @@ No pre-Broadway engagement recorded.
 | Poetry | Glory Van Scott |
 | Poetry | Juanita Fleming |
 | Poetry | Richard Lawson |
+| Poetry | Glory Van Scott, Ph.D. |
 | Puppets | The Legendary Crowtations |
+| Rappers | Leaders of the New School |
 | Rappers | Leaders New School |
 | Singer | Joyce Mathis |
 | Singer | Ex Girlfriend |
 | Singer / Guitarist | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Singer / Guitarist | Mike E |
 | Singers | Images USA |
+| Singers | Images |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -408,6 +480,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Jack Jeffers |
 | Music Orchestrations | Don Sebesky |
+| Music orchestrated by | Don Sebesky |
 | Musical Director | Jack Jeffers |
 | associate musical director | Onaje Allan Gumbs |
 | conductor | Jack Jeffers |
@@ -418,6 +491,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Harold Pierson |
+| Director | Geoffrey Holder |
 | Staging | Geoffrey Holder |
 | assistant to the director | Harold Pierson |
 | director (staging) | Geoffrey Holder |
@@ -427,8 +502,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Fredda Slavin |
+| Scenic Designer | Fredda Slavin |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | lighting designer | Jules Fisher |
 | scenic designer | Fredda Slavin |
 | sound designer | Jan Nebozenko |
@@ -437,8 +515,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Cassandra Reeves |
 | Co-Producer | Gail Hamilton, Richard Levin |
 | Executive Producer | Walter J Turnbull |
+| Producer | Gail Hamilton, Richard Levin |
 | assistant to the producer | Cassandra Reeves |
 | executive producer | Walter J Turnbull |
 | producer (co-producer) | Richard Levin |
@@ -447,7 +527,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Leo K Cohen |
 | Press Representative | Danielides Communications |
 | Production Stage Manager | Kenneth Hanson |
@@ -514,4 +594,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boys-choir-of-harlem-and-friends-4703): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

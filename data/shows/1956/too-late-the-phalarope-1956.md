@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stephanie"
+      performer: "Ellen Holly"
+      person_id: "29946"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Understudy"
       performer: "Ben Piazza"
@@ -277,6 +284,10 @@ people:
       person_id: "59815"
     - department: "music"
       role: "Incidental Music"
+      name: "Joseph Marais"
+      person_id: "59815"
+    - department: "music"
+      role: "Incidental music by"
       name: "Joseph Marais"
       person_id: "59815"
     - department: "writing"
@@ -315,6 +326,18 @@ people:
       role: "Costume Design"
       name: "Dorothy Jeakins"
       person_id: "25169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Mary K Frank"
@@ -502,6 +525,7 @@ No pre-Broadway engagement recorded.
 | Performer | Ben Piazza |
 | Sergeant Steyn | George Tyne |
 | Stephanie | Ellen Holby |
+| Stephanie | Ellen Holly |
 | Tante Sophie | Ann Dere |
 | Veronica Massingham | Bronia Stefan |
 
@@ -526,6 +550,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Joseph Marais |
+| Incidental music by | Joseph Marais |
 | composer (incidental music) | Joseph Marais |
 
 ## Direction and Choreography
@@ -540,8 +565,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Dorothy Jeakins |
 | scenic designer | George Jenkins |
 
@@ -610,4 +638,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/too-late-the-phalarope-2568): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

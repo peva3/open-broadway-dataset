@@ -510,6 +510,18 @@ people:
       role: "Incidental Music"
       name: "Nigel Hess"
       person_id: "84816"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Nigel Hess"
+      person_id: "84816"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dennis Elliott"
+      person_id: "23034"
+    - department: "music"
+      role: "Fight Arranger"
+      name: "Ian McKay"
+      person_id: "pbp-ianmckay"
     - department: "writing"
       role: "playwright"
       name: "Edmond Rostand"
@@ -562,6 +574,26 @@ people:
       role: "Costume Design"
       name: "Alexander Reid"
       person_id: "2688"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alexander Reid"
+      person_id: "2688"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "design"
+      role: "American production lighting designed in association with"
+      name: "Jeffrey Beecroft"
+      person_id: "ibdbp-jeffreybeecroft"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John A Leonard"
+      person_id: "56723"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -666,6 +698,9 @@ people:
     - role: "Advertising"
       name: "Ash / LeDonne / Fisher"
       person_id: "pbp-ashledonnefisher"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
   orchestra:
     - instrument: "horn"
       performer: "Brooks Tillotson"
@@ -761,7 +796,7 @@ people:
       chair: null
     - instrument: "Bassoon/Bamboo Flute"
       performer: "Ethan Bauch"
-      person_id: "pbp-ethanbauch"
+      person_id: "ibdbp-ethanbauch"
       chair: null
   replacements: []
   guest_appearances: []
@@ -971,7 +1006,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Dennis Elliott |
+| Fight Arranger | Ian McKay |
 | Incidental Music | Nigel Hess |
+| Incidental music by | Nigel Hess |
 | Musical Director | Donald Johnston |
 | composer (incidental music) | Nigel Hess |
 | musical director | Donald Johnston |
@@ -991,9 +1029,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| American production lighting designed in association with | Jeffrey Beecroft |
+| Associate Sound Design | John A Leonard |
 | Costume Design | Alexander Reid |
+| Costume Designer | Alexander Reid |
 | Lighting Design | Terry Hands |
+| Lighting Designer | Terry Hands |
 | Scenic Design | Ralph Koltai |
+| Scenic Designer | Ralph Koltai |
 | costume designer | Alexander Reid |
 | scenic designer | Ralph Koltai |
 
@@ -1016,7 +1059,7 @@ No guest appearances recorded.
 | Company Manager | Susan Gustafson |
 | Company Stage Manager | Jane Tamlyn |
 | Deputy Stage Manager | Hilary Groves |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | New York Casting Consultant | Johnson Liff Associates |
 | Production Manager | Simon Opie |
@@ -1107,4 +1150,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-george-gershwin-theatre-vault-0000011046): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-4348): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

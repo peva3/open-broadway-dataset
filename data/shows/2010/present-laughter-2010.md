@@ -236,6 +236,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -318,6 +322,50 @@ people:
       person_id: "78116"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Matthew Taylor"
+      person_id: "76784"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Carl Faber"
+      person_id: "14269"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Matthew Taylor"
       person_id: "76784"
   producers:
@@ -403,6 +451,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Original Casting by"
+      name: "Alaine Alldaffer"
+      person_id: "1738"
+    - role: "Additional Casting by"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Additional Casting by"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,10 +621,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -640,6 +712,7 @@ No music credits recorded.
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director Of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -652,16 +725,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Matthew Taylor |
 | Assistant Lighting Designer | Matthew Taylor |
+| Assistant Scenic Design | Melissa Shakun |
 | Assistant Scenic Designer | Melissa Shakun |
+| Associate Costume Design | Moria Clinton |
 | Associate Costume Designer | Moria Clinton |
+| Associate Lighting Design | Carl Faber |
 | Associate Lighting Designer | Carl Faber |
+| Associate Scenic Design | Kevin Judge |
 | Associate Scenic Designer | Kevin Judge |
+| Associate Sound Design | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
+| Scenic Designer | Alexander Dodge |
 | Sound Design | Drew Levy |
+| Sound Designer | Drew Levy |
 | assistant lighting designer | Matthew Taylor |
 | assistant scenic designer | Melissa Shakun |
 | associate costume designer | Moria Clinton |
@@ -688,14 +772,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Carrie Gardner, Jim Carnahan |
-| Advertising | SpotCo |
-| Company Manager | Carly DiFulvio Allen |
+| Additional Casting by | Carrie Gardner C.S.A., Jim Carnahan C.S.A. |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Original Casting | Alaine Alldaffer |
+| Original Casting by | Alaine Alldaffer |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Stephen M Kaus |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jamie Greathouse |
 | advertising | Inc. Spotco |
 | casting (additional) | Jim Carnahan C.S.A. |
@@ -769,6 +857,7 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/present-laughter-484398): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

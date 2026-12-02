@@ -105,6 +105,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rosemary Muldoon"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -114,6 +120,10 @@ people:
       person_id: "58311"
     - department: "writing"
       role: "Playwright"
+      name: "John Patrick Shanley"
+      person_id: "58311"
+    - department: "writing"
+      role: "Writer"
       name: "John Patrick Shanley"
       person_id: "58311"
     - department: "direction"
@@ -212,6 +222,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sean McCullough"
+      person_id: "ibdbp-seanmccullough"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kenneth Wills"
+      person_id: "63482"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -277,6 +327,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -464,10 +523,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -519,6 +578,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Anthony Reilly | Kevin Kelly | Understudy/Swing |
 | Aoife Muldoon | Kit Flanagan | Understudy/Swing |
+| Rosemary Muldoon | Kathryn Meisle | Understudy/Swing |
 | Tony Reilly | Ron Crawford | Understudy/Swing |
 
 ## Cast Replacements
@@ -552,15 +612,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Justin Stasiw |
 | Assistant Sound Designer | Justin Stasiw |
+| Associate Costume Design | Patrick Bevilacqua, Sean McCullough |
 | Associate Costume Designer | Patrick Bevilacqua, Shawn McCulloch |
+| Associate Lighting Design | Kenneth Wills |
 | Associate Lighting Designer | Ken Wills |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Mark McCullough |
+| Lighting Designer | Mark McCullough |
 | Original Music & Sound Design | Fitz Patton |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
+| Sound Designer | Fitz Patton |
 | costume designer | Catherine Zuber |
 | lighting designer | Mark McCullough |
 | scenic designer | John Lee Beatty |
@@ -582,13 +651,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
 | mtc general manager | Florie Seery |
@@ -657,6 +727,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Outside Mullingar](https://en.wikipedia.org/wiki/Outside_Mullingar) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/outside-mullingar-495057): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

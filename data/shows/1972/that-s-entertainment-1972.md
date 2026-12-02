@@ -143,6 +143,18 @@ people:
       role: "Music Orchestrations"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "direction"
       role: "choreographer"
       name: "Larry Fuller"
@@ -195,6 +207,22 @@ people:
       role: "Sound Design"
       name: "Anthony Alloy"
       person_id: "6115"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Anthony Alloy"
+      person_id: "6115"
   producers:
     - role: "producer"
       name: "Gordon Crowe"
@@ -227,6 +255,9 @@ people:
     - role: "Press Representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
+    - role: "Press Representative"
+      name: "Louise Ment"
+      person_id: "69553"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,7 +381,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Schwartz |
+| Lyricist | Howard Dietz |
 | Music Orchestrations | Luther Henderson |
+| Music orchestrated by | Luther Henderson |
 | Musical Director | Luther Henderson |
 | composer | Arthur Schwartz |
 | lyricist | Howard Dietz |
@@ -372,9 +406,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | David F Segal |
+| Scenic Designer | David F Segal |
 | Sound Design | Anthony Alloy |
+| Sound Designer | Anthony Alloy |
 | costume designer | Jane Greenwood |
 | scenic designer | David F Segal |
 | sound designer | Anthony Alloy |
@@ -391,7 +429,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Louise Weiner Ment, Samuel J Friedman |
+| Press Representative | Louise Ment, Louise Weiner Ment, Samuel J Friedman |
 | Production Stage Manager | May Muth |
 | Stage Manager | Herman Magidson |
 | press representative | Louise Ment |
@@ -443,3 +481,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That's Entertainment (musical)](https://en.wikipedia.org/wiki/That%27s_Entertainment_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/thats-entertainment-3529): opening-night credits, orchestra and understudies.

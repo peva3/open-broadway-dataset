@@ -49,6 +49,10 @@ people:
       role: "Incidental Music"
       name: "Wendy Blackstone"
       person_id: "109684"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Wendy Blackstone"
+      person_id: "109684"
     - department: "writing"
       role: "playwright"
       name: "Anna Deavere Smith"
@@ -117,6 +121,34 @@ people:
       role: "Projection Design"
       name: "batwin + robin productions"
       person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Projections Programmer"
+      name: "Bob Westerfield"
+      person_id: "pbp-bobwesterfield"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -175,6 +207,12 @@ people:
     - role: "Associate Producer"
       name: "Freddy Bienstock"
       person_id: "pbp-freddybienstock"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer)"
+      person_id: "ibdbp-thejosephpapppublictheaternewyorkshakespearefestivalgeorgecw"
+    - role: "Producer"
+      name: "Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director)"
+      person_id: "ibdbp-centertheatregroupmarktaperforumgordondavidsonartisticdirect"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -221,6 +259,15 @@ people:
     - role: "General Manager"
       name: "Elisabeth Ford"
       person_id: "pbp-elisabethford"
+    - role: "General Manager"
+      name: "Benjamin Mordecai & Associates"
+      person_id: "ibdbp-benjaminmordecaiassociates"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,10 +501,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -516,6 +563,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Wendy Blackstone |
+| Incidental music by | Wendy Blackstone |
 | composer (incidental music) | Wendy Blackstone |
 
 ## Direction and Choreography
@@ -531,10 +579,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | batwin + robin productions |
+| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projections Programmer | Bob Westerfield |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Toni Leslie James |
 | lighting designer | Jules Fisher |
 | projection designer | Inc. Batwin & Robin Productions |
@@ -547,7 +601,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Daryl Roth, Freddy Bienstock, Harriet Newman Leve, James D Stern, Jeanne Rizzo, Jo Lynne Worley, Ronald A. Pizzuti, The Booking Office, Inc |
-| Producer | Benjamin Mordecai, Center Theatre Group, George C Wolfe, Laura Rafaty, Mark Taper Forum, New York Shakespeare Festival, Ric Wanetik, The Joseph Papp Public Theater |
+| Producer | Benjamin Mordecai, Center Theatre Group, Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director), George C Wolfe, Laura Rafaty, Mark Taper Forum, New York Shakespeare Festival, Ric Wanetik, The Joseph Papp Public Theater, The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer) |
 | producer | Ric Wanetik |
 | producer (in association with) | Jo Lynne Worley |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -556,10 +610,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Susan Sampliner |
-| General Manager | Benjamin Mordecai, Caroline F Turner, Elisabeth Ford, James Triner |
-| Press Representative | Aperture Public Relations |
+| General Manager | Benjamin Mordecai, Benjamin Mordecai & Associates, Caroline F Turner, Elisabeth Ford, James Triner |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Jane Gorey |
 | advertising | Inc. Serino Coyne |
@@ -643,6 +697,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twilight: Los Angeles, 1992](https://en.wikipedia.org/wiki/Twilight%3A_Los_Angeles%2C_1992) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/twilight-los-angeles-1992-4601): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

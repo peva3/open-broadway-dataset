@@ -65,6 +65,14 @@ people:
       role: "Sound Design"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "Producer"
       name: "Mike Nichols"
@@ -109,6 +117,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,7 +296,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | lighting designer | Jennifer Tipton |
 | sound designer | Otts Munderloh |
 
@@ -296,10 +312,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Max Allentuck |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Stage Manager | Lisa Hogarty, Martin Herzer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Max Allentuck |
@@ -362,4 +378,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whoopi-goldberg-4350): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

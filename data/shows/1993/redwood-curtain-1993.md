@@ -83,6 +83,10 @@ people:
       role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Kater"
+      person_id: "89264"
     - department: "writing"
       role: "playwright"
       name: "Lanford Wilson"
@@ -141,6 +145,26 @@ people:
       person_id: "18221"
     - department: "design"
       role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Sound Designer"
       name: "Stewart Werner"
       person_id: "101766"
   producers:
@@ -217,6 +241,9 @@ people:
     - role: "Press Representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,10 +425,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -463,6 +490,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Peter Kater |
+| Incidental music by | Peter Kater |
 | composer (incidental music) | Peter Kater |
 
 ## Direction and Choreography
@@ -479,9 +507,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Laura Crow |
+| Costume Designer | Laura Crow |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Chuck London, Stewart Werner |
+| Sound Designer | Chuck London, Stewart Werner |
 | costume designer | Laura Crow |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -504,7 +536,7 @@ No guest appearances recorded.
 | Casting | Meg Simon |
 | Company Manager | Susan Sampliner |
 | General Manager | Mordecai / Cole Productions |
-| Press Representative | Bill Evans |
+| Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Denise Yaney |
 | casting | Meg Simon |
@@ -576,6 +608,7 @@ In her search for her biological father, an Amerasian piano prodigy comes to Cal
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Redwood Curtain](https://en.wikipedia.org/wiki/Redwood_Curtain) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/redwood-curtain-4710): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

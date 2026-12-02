@@ -339,6 +339,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Joey Evans"
+      performer: "Christopher Chadman"
+      person_id: "18039"
+      covers: null
+      start: null
+      end: null
+    - character: "Vera Simpson"
+      performer: "Joan Copeland"
+      person_id: "55873"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -366,6 +378,22 @@ people:
       role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John O'Hara"
+      person_id: "58254"
     - department: "direction"
       role: "assistant to the managing director"
       name: "Alan Wasser"
@@ -386,6 +414,14 @@ people:
       role: "Choreographer"
       name: "Margo Sappington"
       person_id: "72861"
+    - department: "direction"
+      role: "Assistant to the Managing Director"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - department: "direction"
+      role: "Assistant to the Artistic Director"
+      name: "Pat McCorkle"
+      person_id: "86830"
     - department: "design"
       role: "costume designer"
       name: "Arthur Boccia"
@@ -418,6 +454,22 @@ people:
       role: "Hair Design"
       name: "Robert Fernandez"
       person_id: "pbp-robertfernandez"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Arthur Boccia"
+      person_id: "6865"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ron Wallace"
+      person_id: "95705"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Roberto Fernandez"
+      person_id: "95099"
   producers:
     - role: "producer"
       name: "Theodore Mann"
@@ -456,6 +508,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -609,11 +664,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Commissioner O'Brien; Louis | Austin Colyer | Understudy/Swing |
 | Gladys Bumps | Marilu Henner | Understudy/Swing |
+| Joey Evans | Christopher Chadman | Understudy/Swing |
 | Linda English | Gail Benedict | Understudy/Swing |
 | Ludlow Lowell; Mike Spears | Ralph Farnworth | Understudy/Swing |
 | Melba Snyder | Rosamond Lynn | Understudy/Swing |
 | Swing | Lisa Brown | Understudy/Swing |
 | Swing | Richard Dodd | Understudy/Swing |
+| Vera Simpson | Joan Copeland | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -628,8 +685,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Scott Oakley |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart |
 | Music Orchestrations | Michael Gibson |
 | Musical Director | Gene Palumbo, Scott Oakley |
+| Orchestrator | Michael Gibson |
 | musical director | Gene Palumbo |
 | orchestrator | Michael Gibson |
 
@@ -637,6 +697,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Artistic Director | Pat McCorkle |
+| Assistant to the Managing Director | Alan Wasser |
 | Choreographer | Margo Sappington |
 | Director | Theodore Mann |
 | assistant to the artistic director | Pat McCorkle |
@@ -648,9 +710,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Arthur Boccia |
+| Costume Designer | Arthur Boccia |
 | Hair Design | Robert Fernandez |
+| Hair Designer | Roberto Fernandez |
 | Lighting Design | Ron Wallace |
+| Lighting Designer | Ron Wallace |
 | Scenic Design | John J. Moore |
+| Scenic Designer | John J. Moore |
 | costume designer | Arthur Boccia |
 | hair designer | Roberto Fernandez |
 | lighting designer | Ron Wallace |
@@ -667,7 +733,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Circle in the Square General Press Representative | Merle Debuskey |
 | Circle in the Square Press Representative | Susan L Schulman |
 | Company Manager | William Conn |
@@ -740,4 +806,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pal Joey (musical)](https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pal-joey-circle-in-the-square-theatre-vault-0000003291): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pal-joey-3848): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

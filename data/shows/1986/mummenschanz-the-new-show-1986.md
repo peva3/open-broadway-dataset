@@ -30,7 +30,25 @@ venues:
   tours: []
 people:
   cast: []
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Eric Beatty"
+      person_id: "ibdbp-ericbeatty"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tina Kronis"
+      person_id: "ibdbp-tinakronis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Rock"
+      person_id: "ibdbp-michaelrock"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -40,6 +58,10 @@ people:
       person_id: "10931"
     - department: "design"
       role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Beverly Emmons"
       person_id: "10931"
   producers:
@@ -52,7 +74,25 @@ people:
     - role: "Producer"
       name: "ICM Artists"
       person_id: "pbp-icmartists"
-  crew: []
+    - role: "Producer"
+      name: "ICM Artists, Ltd., (Lee Lamont, President)"
+      person_id: "ibdbp-icmartistsltdleelamontpresident"
+  crew:
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Company Manager"
+      name: "Larry Kapust"
+      person_id: "ibdbp-larrykapust"
+    - role: "Production Stage Manager"
+      name: "Dino De Maio"
+      person_id: "ibdbp-dinodemaio"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -185,14 +225,11 @@ adaptations: []
 recordings: []
 flags:
   - "no-cast"
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -238,7 +275,11 @@ No cast credits recorded.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | Eric Beatty | Understudy/Swing |
+| Understudy/Swing | Michael Rock | Understudy/Swing |
+| Understudy/Swing | Tina Kronis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -261,19 +302,26 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | lighting designer | Beverly Emmons |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | ICM Artists |
+| Producer | ICM Artists, ICM Artists, Ltd., (Lee Lamont, President) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. Mummenschanz |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino, Coyne & Nappi |
+| Company Manager | Larry Kapust |
+| General Manager | Joseph Harris Associates, Inc. |
+| General Press Representative | Jeffrey Richards Associates |
+| Production Stage Manager | Dino De Maio |
 
 ## Orchestra
 
@@ -318,17 +366,16 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-cast`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mummenschanz-the-new-show-4413): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

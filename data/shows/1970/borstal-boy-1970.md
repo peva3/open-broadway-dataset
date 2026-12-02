@@ -463,6 +463,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Young Behan"
+      performer: "George Connolly"
+      person_id: "38537"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Behan"
+      performer: "Terry Lomax"
+      person_id: "103569"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Holmes, Tubby, Prison Governor, Callan, Cook, Joe, Library Warder, Minister"
+      performer: "Bob Horen"
+      person_id: "12032"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective Vereker, Jock, James, Prison Chaplain, Minister, Borstal Priest, Cragg"
+      performer: "David Matson"
+      person_id: "pbp-davidmatson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -484,6 +508,10 @@ people:
       person_id: "84161"
     - department: "design"
       role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
@@ -508,6 +536,9 @@ people:
     - role: "Associate Producer"
       name: "Joyce Sloane"
       person_id: "60559"
+    - role: "Assistant to the Producer"
+      name: "Roslyn Dickens"
+      person_id: "96364"
   crew:
     - role: "company manager"
       name: "Al Jones"
@@ -563,6 +594,15 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Production Stage Manager"
+      name: "William Ross"
+      person_id: "111418"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -784,10 +824,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -883,6 +923,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charlie Millwall | Norman Allen | Understudy/Swing |
 | Chewlips; Cragg; Tom Meadows | Richard Yesso | Understudy/Swing |
 | Dale; Voice of the Judge | Dean Santoro | Understudy/Swing |
+| Detective Vereker, Jock, James, Prison Chaplain, Minister, Borstal Priest, Cragg | David Matson | Understudy/Swing |
 | Detective Vereker; Mr. Holmes; Rivers; Welsh Warder | Richard Yanko | Understudy/Swing |
 | Emigration Official; Governor of Borstal; Warder O'Shea | John MacKay | Understudy/Swing |
 | Girl in court; Sheila | Amy Burk | Understudy/Swing |
@@ -890,9 +931,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Italian Priest; Jock; Joe; Ken Jones | Peter Hock | Understudy/Swing |
 | Library Warder; Prison Chaplain | Kenneth McMillan | Understudy/Swing |
 | Liverpool landlady; Mrs. Gildea | Marilyn Crawley | Understudy/Swing |
+| Mr. Holmes, Tubby, Prison Governor, Callan, Cook, Joe, Library Warder, Minister | Bob Horen | Understudy/Swing |
 | Prison Governor; Tubby | Don Perkins | Understudy/Swing |
 | The Inspector; The Sergeant | Stephen Scott | Understudy/Swing |
 | Warder's Wife | Roslyn Dickens | Understudy/Swing |
+| Young Behan | Terry Lomax | Understudy/Swing |
+| Young Behan | George Connolly | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -930,12 +974,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | lighting designer | Neil Peter Jampolis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Roslyn Dickens |
 | Associate Producer | Joyce Sloane |
 | Producer | Burton C. Kaiser, Michael McAloney |
 | assistant to the producer | Margery Tseng |
@@ -947,12 +993,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Ingram Ash, The Blaine Thompson Agency |
 | Company Manager | Al Jones |
 | General Manager | Richard Horner |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Jay Russell, Stanley F Kamkinsky |
-| Production Stage Manager | Bill Ross |
+| Press Representative | Jay Russell, Stanley F Kamkinsky, Stanley F. Kaminsky |
+| Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Bernard Pollock, William G Johnson |
 | advertising | Ingram Ash |
 | company manager | Al Jones |
@@ -1024,5 +1070,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Borstal Boy (play)](https://en.wikipedia.org/wiki/Borstal_Boy_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/borstal-boy-3520): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

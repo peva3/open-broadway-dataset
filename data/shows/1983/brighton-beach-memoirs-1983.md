@@ -348,6 +348,96 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Stanley Jerome"
+      performer: "J Patrick Breen"
+      person_id: "49682"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Jerome, Blanche Morton"
+      performer: "Donna Haley"
+      person_id: "24449"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora Morton"
+      performer: "Marissa Chibas"
+      person_id: "74275"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome"
+      performer: "Jon Cryer"
+      person_id: "pbp-joncryer"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurie Morton"
+      performer: "Theresa Diane"
+      person_id: "pbp-theresadiane"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome"
+      performer: "Josh Hamilton"
+      person_id: "60306"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome"
+      performer: "Evan Handler"
+      person_id: "32707"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanche Morton, Kate Jerome"
+      performer: "Dorothy Holland"
+      person_id: "25146"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack Jerome"
+      performer: "Robert Levine"
+      person_id: "94416"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome"
+      performer: "Roger Raines"
+      person_id: "pbp-rogerraines"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Jerome"
+      performer: "Stanley Tucci"
+      person_id: "100968"
+      covers: null
+      start: null
+      end: null
+    - character: "Stanley Jerome"
+      performer: "Peter Birkenhead"
+      person_id: "89029"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Jerome"
+      performer: "Marc Riffon"
+      person_id: "pbp-marcriffon"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora Morton"
+      performer: "Louise Roberts"
+      person_id: "69599"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurie Morton"
+      performer: "Sarah Rose"
+      person_id: "pbp-sarahrose"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -371,6 +461,10 @@ people:
       role: "Director"
       name: "Gene Saks"
       person_id: "38031"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jane E Cooper"
+      person_id: "52546"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -395,6 +489,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -414,6 +520,9 @@ people:
     - role: "Producer"
       name: "Radio City Music Hall Productions"
       person_id: "pbp-radiocitymusichallproductions"
+    - role: "Assistant to the Producer"
+      name: "Leslie Butler"
+      person_id: "66662"
   crew:
     - role: "general press representative"
       name: "Bill Evans"
@@ -493,6 +602,9 @@ people:
     - role: "Press Associate"
       name: "Jim Baldassare"
       person_id: "55435"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -791,10 +903,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -878,11 +990,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Blanche Morton, Kate Jerome | Dorothy Holland | Understudy/Swing |
+| Eugene Jerome | Evan Handler | Understudy/Swing |
+| Eugene Jerome | Josh Hamilton | Understudy/Swing |
+| Eugene Jerome | Jon Cryer | Understudy/Swing |
+| Eugene Jerome | Marc Riffon | Understudy/Swing |
+| Eugene Jerome | Roger Raines | Understudy/Swing |
 | Eugene Jerome; Stanley Jerome | Timothy Busfield | Understudy/Swing |
 | Jack Jerome | Stefan Gierasch | Understudy/Swing |
+| Jack Jerome | Robert Levine | Understudy/Swing |
+| Kate Jerome, Blanche Morton | Donna Haley | Understudy/Swing |
 | Laurie Morton | Pamela Segall | Understudy/Swing |
+| Laurie Morton | Sarah Rose | Understudy/Swing |
+| Laurie Morton | Theresa Diane | Understudy/Swing |
+| Nora Morton | Louise Roberts | Understudy/Swing |
+| Nora Morton | Marissa Chibas | Understudy/Swing |
 | Nora Morton | Robin Morse | Understudy/Swing |
+| Stanley Jerome | Stanley Tucci | Understudy/Swing |
+| Stanley Jerome | J Patrick Breen | Understudy/Swing |
 | Stanley Jerome | Patrick Breen | Understudy/Swing |
+| Stanley Jerome | Peter Birkenhead | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -914,6 +1041,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jane E Cooper |
 | Director | Gene Saks |
 | assistant to the director | Jane E Cooper |
 | director | Gene Saks |
@@ -923,8 +1051,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Tharon Musser |
 | scenic designer | David Mitchell |
@@ -933,6 +1064,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Leslie Butler |
 | Producer | Emanuel Azenberg, Radio City Music Hall Productions, Wayne M Rogers |
 | assistant to the producer | Leslie Butler |
 | producer | Wayne M Rogers |
@@ -942,7 +1074,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mark Schoenfeld, Serino, Coyne &amp; Nappi |
+| Advertising | Mark Schoenfeld, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Jane Robinson |
 | California Casting | Hank McCann |
 | Casting | Fran Kumin, Meg Simon |
@@ -1040,6 +1172,7 @@ Neil Simon's semi-autobiographical comedy follows Depression-era teenager Eugene
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brighton Beach Memoirs](https://en.wikipedia.org/wiki/Brighton_Beach_Memoirs) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/brighton-beach-memoirs-4212): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

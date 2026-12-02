@@ -219,6 +219,10 @@ people:
       role: "Playwright"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "writing"
+      role: "Writer"
+      name: "Claire van+Kampen"
+      person_id: "18437"
     - department: "direction"
       role: "director"
       name: "John Dove"
@@ -251,6 +255,10 @@ people:
       role: "Associate Lighting Designer"
       name: "Renée Brode"
       person_id: "pbp-reneebrode"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
   producers:
     - role: "producer"
       name: "Rachel Weinstein"
@@ -364,6 +372,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "US Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Harpsichord"
       performer: "Robert Howarth"
@@ -719,10 +739,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -822,6 +842,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Designer | Renée Brode |
 | Designer | Jonathan Fensom |
+| Hair and Wig Design by | Campbell Young Associates |
 | Hair and Wigs | Campbell Young Associates |
 | Lighting Designer | Paul Russell |
 | designer | Jonathan Fensom |
@@ -839,17 +860,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant General Manager | Mattea Cogliano-Benedict |
 | Company Manager | Deirdre Murphy |
 | General Press Representative | Sam+Rudy+Media+Relations |
-| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
+| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
+| Production Manager | Aurora Productions |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | Evangeline Rose Whitlock |
 | Stage Manager | James Latus |
 | UK Casting | Matilda James |
 | UK Production Manager | Paul Russell |
-| US Casting | Jim Carnahan |
+| US Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | production stage manager | Evangeline Rose Whitlock |
 | stage manager | James Latus |
 | uk casting | Matilda James |
@@ -944,6 +966,7 @@ Rich, who has appeared from time to time commenting on developments in the theat
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Farinelli and the King](https://en.wikipedia.org/wiki/Farinelli_and_the_King) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/farinelli-and-the-king-514892): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

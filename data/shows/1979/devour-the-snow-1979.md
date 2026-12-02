@@ -227,6 +227,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "American Theatre Arts"
@@ -442,9 +458,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Murin |
+| Costume Designer | David Murin |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | Steven Rubin |
+| Scenic Designer | Steven Rubin |
 | costume designer | David Murin |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Dennis Parichy |
@@ -525,3 +545,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/devour-the-snow-3816): opening-night credits, orchestra and understudies.

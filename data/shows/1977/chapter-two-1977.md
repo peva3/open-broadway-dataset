@@ -155,6 +155,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Faye Medwick"
+      performer: "Jean DeBaer"
+      person_id: "53513"
+      covers: null
+      start: null
+      end: null
+    - character: "Faye Medwick, Jennie Malone"
+      performer: "Debra Mooney"
+      person_id: "22742"
+      covers: null
+      start: null
+      end: null
+    - character: "Jennie Malone, Faye Medwick"
+      performer: "Beverly Ballard"
+      person_id: "10920"
+      covers: null
+      start: null
+      end: null
+    - character: "George Schneider, Leo Schneider"
+      performer: "Lou Bedford"
+      person_id: "68868"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Schneider, George Schneider"
+      performer: "Don Gantry"
+      person_id: "23967"
+      covers: null
+      start: null
+      end: null
+    - character: "George Schneider, Leo Schneider"
+      performer: "George Guidall"
+      person_id: "38825"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Schneider, George Schneider"
+      performer: "Robert Silver"
+      person_id: "94816"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -198,6 +240,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -208,6 +262,9 @@ people:
     - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
+    - role: "Assistant to the Producer"
+      name: "Leslie Butler"
+      person_id: "66662"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -266,6 +323,12 @@ people:
     - role: "Company Manager"
       name: "Leo K Cohen"
       person_id: "66092"
+    - role: "Press Representative"
+      name: "Mark Hunter"
+      person_id: "74670"
+    - role: "Advertising"
+      name: "J. Walter Thompson Co."
+      person_id: "ibdbp-jwalterthompsonco"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -413,10 +476,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -474,8 +537,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Faye Medwick | Jean DeBaer | Understudy/Swing |
+| Faye Medwick, Jennie Malone | Debra Mooney | Understudy/Swing |
+| George Schneider, Leo Schneider | George Guidall | Understudy/Swing |
+| George Schneider, Leo Schneider | Lou Bedford | Understudy/Swing |
 | George Schneider; Leo Schneider | Dick Latessa | Understudy/Swing |
 | Jennie Malone | Andrea Adler | Understudy/Swing |
+| Jennie Malone, Faye Medwick | Beverly Ballard | Understudy/Swing |
+| Leo Schneider, George Schneider | Don Gantry | Understudy/Swing |
+| Leo Schneider, George Schneider | Robert Silver | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -506,8 +576,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Noel Taylor |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -516,6 +589,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Leslie Butler |
 | Producer | Emanuel Azenberg |
 | assistant to the producer | Leslie Butler |
 | producer | Emanuel Azenberg |
@@ -524,11 +598,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | J. Walter Thompson Co., The Entertainment Group of J. W. Thompson |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Leo K Cohen, Susan Bell |
 | General Manager | Jose Véga |
-| Press Representative | Bill Evans, Howard Atlee |
+| Press Representative | Bill Evans, Howard Atlee, Mark Hunter |
 | Production Stage Manager | Charles Blackwell, David Taylor |
 | Stage Manager | Beverley Randolph, Lani Sundsten |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -599,5 +673,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chapter Two (play)](https://en.wikipedia.org/wiki/Chapter_Two_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chapter-two-4031): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

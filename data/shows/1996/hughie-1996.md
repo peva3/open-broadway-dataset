@@ -112,6 +112,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Cathy Braasch"
       person_id: "pbp-cathybraasch"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -165,6 +177,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,8 +381,11 @@ No music credits recorded.
 | Assistant Lighting Design | Cathy Braasch |
 | Associate Lighting Design | Jeanne Koenig |
 | Costume Design | Candice Donnelly |
+| Costume Designer | Candice Donnelly |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | costume designer | Candice Donnelly |
 | lighting designer | Donald Holder |
 | scenic designer | David Gallo |
@@ -390,7 +408,7 @@ No music credits recorded.
 | Casting Associate | Marcia Turner |
 | Company Manager | Don Roe |
 | General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Roger Bean |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates, Roger Bean |
 | Production Stage Manager | Jack Gianino |
 | advertising | Russek Advertising |
 | casting | Rosalie Joseph |
@@ -456,4 +474,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hughie](https://en.wikipedia.org/wiki/Hughie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hughie-circle-in-the-square-theatre-vault-0000003227): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hughie-4796): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

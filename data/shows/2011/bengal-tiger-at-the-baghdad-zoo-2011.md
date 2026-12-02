@@ -172,6 +172,10 @@ people:
       role: "Playwright"
       name: "Rajiv Joseph"
       person_id: "90985"
+    - department: "writing"
+      role: "Writer"
+      name: "Rajiv Joseph"
+      person_id: "90985"
     - department: "direction"
       role: "director"
       name: "Moisés Kaufman"
@@ -280,6 +284,50 @@ people:
       role: "Make-Up Special Effects"
       name: "Adam Bailey"
       person_id: "754"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Cricket S Myers"
+      person_id: "20033"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Heather Graff"
+      person_id: "44858"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Pilat"
+      person_id: "9271"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
@@ -314,6 +362,15 @@ people:
     - role: "Producer"
       name: "Walter Grossman"
       person_id: "pbp-waltergrossman"
+    - role: "Producer"
+      name: "Ruth Hendel/Burnt Umber"
+      person_id: "ibdbp-ruthhendelburntumber"
+    - role: "Producer"
+      name: "Scott and Brian Zeilinger"
+      person_id: "ibdbp-scottandbrianzeilinger"
+    - role: "Producer"
+      name: "Stephen Kocis/Walt Grossman"
+      person_id: "ibdbp-stephenkociswaltgrossman"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -366,6 +423,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Casting"
+      name: "Bonnie Grisan"
+      person_id: "12420"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -732,10 +798,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -828,16 +894,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Pilat |
 | Assistant Lighting Designer | Ben Pilat |
+| Associate Costume Design | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Design | Heather Graff |
 | Associate Lighting Designer | Heather Graff |
+| Associate Scenic Design | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Lighting Design | David Lander |
+| Lighting Designer | David Lander |
 | Make-Up Special Effects | Adam Bailey |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | ACME Sound Partners, Cricket S Myers |
+| Sound Designer | ACME Sound Partners, Cricket S Myers, Nevin Steinberg |
 | assistant lighting designer | Ben Pilat |
 | assistant scenic designer | Brett J Banakis |
 | associate costume designer | Jacob A Climer |
@@ -852,16 +927,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Burnt Umber Productions, Center Theatre Group, Jeffrey Seller, Kevin McCollum, Robyn Goodman, Ruth Hendel, Sander Jacobs, Stephen Kocis, Walter Grossman, Zeilinger Productions |
+| Producer | Burnt Umber Productions, Center Theatre Group, Jeffrey Seller, Kevin McCollum, Robyn Goodman, Ruth Hendel, Ruth Hendel/Burnt Umber, Sander Jacobs, Scott and Brian Zeilinger, Stephen Kocis, Stephen Kocis/Walt Grossman, Walter Grossman, Zeilinger Productions |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Melcap Casting |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Bonnie Grisan, Melcap Casting |
 | Company Manager | Lizbeth Cone |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Original Casting | Bonnie Grisan |
 | Press Representative | Dale R. Heller, Sam Rudy |
@@ -958,6 +1034,7 @@ The rest of the play goes on with the ghosts of the dead characters haunting and
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bengal Tiger at the Baghdad Zoo](https://en.wikipedia.org/wiki/Bengal_Tiger_at_the_Baghdad_Zoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bengal-tiger-at-the-baghdad-zoo-489285): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

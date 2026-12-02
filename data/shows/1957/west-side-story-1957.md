@@ -521,6 +521,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anybodys A Jet"
+      performer: "Lee Becker"
+      person_id: "ibdbp-leebecker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Maria"
       performer: "Stephanie Augustine"
@@ -648,6 +655,168 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Chino"
+      performer: "Erne Castaldo"
+      person_id: "31431"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tommy Abbott"
+      person_id: "105707"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bill Guske"
+      person_id: "ibdbp-billguske"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Carmen Austin"
+      person_id: "pbp-carmenaustin"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Deal"
+      performer: "Vince Baggetta"
+      person_id: "107375"
+      covers: null
+      start: null
+      end: null
+    - character: "A-Rab, Baby John"
+      performer: "Barry Burns"
+      person_id: "8514"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Jan Canada"
+      person_id: "52381"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc, Schrank"
+      performer: "Jerome Dempsey"
+      person_id: "54795"
+      covers: null
+      start: null
+      end: null
+    - character: "Krupke"
+      performer: "Lowell Harris"
+      person_id: "69694"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Thomas Hasson"
+      person_id: "104521"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc, Schrank"
+      performer: "Ross Hertz"
+      person_id: "96397"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Bob Kole"
+      person_id: "12054"
+      covers: null
+      start: null
+      end: null
+    - character: "Action"
+      performer: "Ed Kresley"
+      person_id: "26588"
+      covers: null
+      start: null
+      end: null
+    - character: "A-Rab"
+      performer: "Ed Kressley"
+      person_id: "pbp-edkressley"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Carmen Morales"
+      person_id: "14636"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Jay Norman"
+      person_id: "53328"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladhand"
+      performer: "Larry Pool"
+      person_id: "64773"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosalia"
+      performer: "Genii Prior"
+      person_id: "38151"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stan Papich"
+      person_id: "100801"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Sonya Wilde"
+      person_id: "pbp-sonyawilde"
+      covers: null
+      start: null
+      end: null
+    - character: "Chino"
+      performer: "Jose De Vega"
+      person_id: "pbp-josedevega"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys"
+      performer: "Sandy Leeds"
+      person_id: "98549"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys"
+      performer: "Sue Ostrowsky"
+      person_id: "pbp-sueostrowsky"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff, Snowboy"
+      performer: "Tucker Smith"
+      person_id: "pbp-tuckersmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Carmine Terra"
+      person_id: "14654"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Ben Vargas"
+      person_id: "9325"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -695,6 +864,30 @@ people:
       role: "Co-Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -703,6 +896,10 @@ people:
       role: "source material (based on concept)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -723,6 +920,14 @@ people:
       role: "Co-Choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Directorial Assistant to Mr. Robbins"
+      name: "Gerald Freedman"
+      person_id: "39870"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -755,6 +960,22 @@ people:
       role: "Sound Design"
       name: "Sound Associates, Inc."
       person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -768,6 +989,9 @@ people:
     - role: "Producer"
       name: "Robert E Griffith"
       person_id: "94023"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "casting"
       name: "Betty Wharton"
@@ -832,6 +1056,9 @@ people:
     - role: "Stage Manager"
       name: "Joe Hill"
       person_id: "56346"
+    - role: "Assistant Stage Manager"
+      name: "George Lake"
+      person_id: "38999"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1242,10 +1469,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1289,6 +1516,7 @@ No pre-Broadway engagement recorded.
 | Anxious | Gene Gavin |
 | Anybody's | Lee Theodore |
 | Anybodys | Lee Theodore |
+| Anybodys A Jet | Lee Becker |
 | Baby John | David Winters |
 | Bernardo | Ken Le Roy |
 | Bernardo | Ken Leroy |
@@ -1359,27 +1587,54 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| A-Rab | Ed Kressley | Understudy/Swing |
+| A-Rab, Baby John | Barry Burns | Understudy/Swing |
 | A-Rab; Baby John | Al De Sio | Understudy/Swing |
+| Action | Ed Kresley | Understudy/Swing |
 | Action | Noel Schwartz | Understudy/Swing |
+| Anita | Carmen Alvarez | Understudy/Swing |
+| Anita | Carmen Morales | Understudy/Swing |
 | Anita | Liane Plane | Understudy/Swing |
 | Anita | Muriel Bentley | Understudy/Swing |
 | Anybodys | Carole D'Andrea | Understudy/Swing |
+| Anybodys | Sandy Leeds | Understudy/Swing |
+| Anybodys | Sue Ostrowsky | Understudy/Swing |
+| Bernardo | Carmine Terra | Understudy/Swing |
 | Bernardo | George Marcy | Understudy/Swing |
+| Bernardo | Jay Norman | Understudy/Swing |
+| Bernardo | Ben Vargas | Understudy/Swing |
+| Big Deal | Vince Baggetta | Understudy/Swing |
 | Big Deal | Grover Dale | Understudy/Swing |
+| Chino | Erne Castaldo | Understudy/Swing |
+| Chino | Jose De Vega | Understudy/Swing |
 | Consuela | Lynn Ross | Understudy/Swing |
 | Consuela | Marilyn Cooper | Understudy/Swing |
+| Doc, Schrank | Jerome Dempsey | Understudy/Swing |
+| Doc, Schrank | Ross Hertz | Understudy/Swing |
 | Doc; Schrank | John Harkins | Understudy/Swing |
+| Gladhand | Larry Pool | Understudy/Swing |
 | Krupke | Jack Murray | Understudy/Swing |
+| Krupke | Lowell Harris | Understudy/Swing |
 | Maria | Stephanie Augustine | Understudy/Swing |
+| Maria | Jan Canada | Understudy/Swing |
 | Maria | Marlys Watters | Understudy/Swing |
+| Maria | Carmen Austin | Understudy/Swing |
+| Maria | Sonya Wilde | Understudy/Swing |
+| Riff | Thomas Hasson | Understudy/Swing |
 | Riff | Hank Brunjes | Understudy/Swing |
+| Riff, Snowboy | Tucker Smith | Understudy/Swing |
+| Rosalia | Genii Prior | Understudy/Swing |
 | Rosalia | Reri Grist | Understudy/Swing |
 | Shark | Alan Johnson | Understudy/Swing |
 | Snowboy | Martin Charnin | Understudy/Swing |
 | Swing | Larry Roquemore | Understudy/Swing |
 | Swing | Marc Scott | Understudy/Swing |
+| Tony | Bob Kole | Understudy/Swing |
 | Tony | Frank Green | Understudy/Swing |
 | Tony | Robert Kole | Understudy/Swing |
+| Understudy/Swing | Stan Papich | Understudy/Swing |
+| Understudy/Swing | Tommy Abbott | Understudy/Swing |
+| Understudy/Swing | Bill Guske | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1450,8 +1705,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Charles Jaffe |
+| Assistant Conductor | Charles Jaffe, Frederick Vogelgesang |
 | Co-Orchestrator | Irwin Kostal, Sid Ramin |
+| Composer | Leonard Bernstein |
+| Lyricist | Stephen Sondheim |
+| Music orchestrated by | Irwin Kostal, Leonard Bernstein, Sid Ramin |
 | Musical Director | Max Goberman |
 | Orchestrations | Leonard Bernstein |
 | assistant conductor | Frederick Vogelgesang |
@@ -1465,9 +1723,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Jerome Robbins |
+| Choreographer | Jerome Robbins, Peter Gennaro |
 | Co-Choreographer | Peter Gennaro |
 | Director | Jerome Robbins |
+| Directorial Assistant to Mr. Robbins | Gerald Freedman |
 | choreographer | Jerome Robbins |
 | choreographer (co-choreographer) | Peter Gennaro |
 
@@ -1476,9 +1735,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Sound Associates, Inc. |
+| Sound Designer | Sound Associates, Inc. |
 | costume designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -1488,7 +1751,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Harold Prince, Robert E Griffith |
+| Producer | Harold Prince, Harold S Prince, Robert E Griffith |
 | producer | Harold S Prince |
 | producer (by arrangement with) | Roger L Stevens |
 
@@ -1497,6 +1760,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant Stage Manager | George Lake |
 | Casting | Betty Wharton, Judith Abbott |
 | Company Manager | Clarence Jacobson |
 | General Manager | Carl Fisher |
@@ -1582,5 +1846,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-story-winter-garden-theatre-vault-0000012293): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/west-side-story-2639): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

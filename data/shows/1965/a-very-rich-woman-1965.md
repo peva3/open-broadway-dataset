@@ -265,6 +265,10 @@ people:
       role: "Associate Director"
       name: "David M Pardoll"
       person_id: "22017"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Pardoll"
+      person_id: "22121"
     - department: "design"
       role: "lighting designer"
       name: "John Harvey"
@@ -283,6 +287,14 @@ people:
       person_id: "pbp-audre"
     - department: "design"
       role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Harvey"
       person_id: "57667"
   producers:
@@ -308,6 +320,9 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -444,7 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | David M Pardoll |
+| Associate Director | David M Pardoll, David Pardoll |
 | Director | Garson Kanin |
 | director | Garson Kanin |
 
@@ -454,7 +469,9 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Audré |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | lighting designer | John Harvey |
 | scenic designer | Oliver Smith |
 
@@ -469,7 +486,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Dick Van Patten |
 | press representative | Nat Dorfman |
 | stage manager | Dick Van Patten |
@@ -514,3 +531,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-very-rich-woman-3247): opening-night credits, orchestra and understudies.

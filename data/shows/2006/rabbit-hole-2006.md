@@ -120,6 +120,10 @@ people:
       role: "Playwright"
       name: "David Lindsay Abaire"
       person_id: "21994"
+    - department: "writing"
+      role: "Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -180,6 +184,10 @@ people:
       role: "MTC Director of Artistic Operations"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -238,6 +246,42 @@ people:
       person_id: "pbp-michaelspadaro"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshi Tanokura"
+      person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Suzanne Chesney"
+      person_id: "102317"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael J Spadaro"
+      person_id: "78801"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -320,6 +364,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,10 +627,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -646,7 +711,7 @@ No guest appearances recorded.
 | MTC Director of Artistic Production | Michael Bush |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jill Turner Lloyd |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | MTC Technical Director | William Mohney |
 | mtc director of artistic development | Paige Evans |
 | mtc director of artistic operations | Mandy Greenfield |
@@ -658,15 +723,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Suzanne Chesney |
 | Assistant Costume Designer | Suzanne Chesney |
+| Assistant Lighting Design | Michael J Spadaro |
 | Assistant Lighting Designer | Michael Spadaro |
+| Assistant Scenic Design | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Design | Ryan Rumery |
 | Assistant Sound Designer | Ryan Rumery |
+| Associate Scenic Design | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Original Music and Sound Design | John Gromada |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
+| Sound Designer | John Gromada |
 | assistant costume designer | Suzanne Chesney |
 | assistant lighting designer | Michael J Spadaro |
 | assistant sound designer | Ryan Rumery |
@@ -686,14 +760,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Seth Shepsle |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
 | Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Heath Schwartz, Jim Byk |
+| Press Associate | Aaron Meier, Heath Schwartz, Jim Byk |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Jim Byk |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Bruce A Hoover |
 | advertising | Inc. Spotco |
@@ -774,6 +850,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rabbit Hole (play)](https://en.wikipedia.org/wiki/Rabbit_Hole_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rabbit-hole-398476): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

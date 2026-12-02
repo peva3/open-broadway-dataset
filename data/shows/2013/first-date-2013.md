@@ -205,8 +205,44 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Dominick Amendum"
       person_id: "23880"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Zachary"
+      person_id: "1971"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Weiner"
+      person_id: "pbp-michaelweiner"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Zachary"
+      person_id: "1971"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Weiner"
+      person_id: "pbp-michaelweiner"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Dominick Amendum"
+      person_id: "23880"
+    - department: "music"
+      role: "Incidental Music arrangements by"
+      name: "Dominick Amendum"
+      person_id: "23880"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Dominick Amendum"
+      person_id: "23880"
     - department: "writing"
       role: "bookwriter"
+      name: "Austin Winsberg"
+      person_id: "7809"
+    - department: "writing"
+      role: "Book Writer"
       name: "Austin Winsberg"
       person_id: "7809"
     - department: "direction"
@@ -325,6 +361,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Karen Spahn"
       person_id: "61836"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Steven C Kemp"
+      person_id: "101634"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hana Kim"
+      person_id: "ibdbp-hanakim"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jana Hoglund"
+      person_id: "52443"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Projections Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "co-producer (original)"
       name: "A Contemporary Theatre"
@@ -356,6 +436,9 @@ people:
     - role: "Producer"
       name: "Linda and Bill Potter"
       person_id: "pbp-lindaandbillpotter"
+    - role: "Producer"
+      name: "Susan and Jim Blair"
+      person_id: "ibdbp-susanandjimblair"
   crew:
     - role: "assistant company manager"
       name: "Amanda S Coleman"
@@ -427,6 +510,18 @@ people:
       name: "Emily McGill"
       person_id: "pbp-emilymcgill"
     - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra:
@@ -766,10 +861,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Matt Hinkley |
+| Composer | Alan Zachary, Michael Weiner |
 | Conductor | Dominick Amendum |
+| Incidental Music arrangements by | Dominick Amendum |
+| Lyricist | Alan Zachary, Michael Weiner |
 | Music Director | Dominick Amendum |
+| Music orchestrated by | August Eriksmoen |
+| Musical Supervisor | Dominick Amendum |
 | Orchestrations | August Eriksmoen |
 | Vocal and Incidental Music Arrangements | Dominick Amendum |
+| Vocal arrangements by | Dominick Amendum |
 | lyricist | Alan Zachary |
 | orchestrator | August Eriksmoen |
 
@@ -790,17 +891,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Justin Hall |
 | Assistant Costume Designer | Justin Hall |
+| Assistant Lighting Design | Karen Spahn |
 | Assistant Lighting Designer | Karen Spahn |
+| Assistant Scenic Design | Hana Kim |
 | Assistant Scenic and Video Designer | Hana S. Kim |
 | Assistant to the Costume Designer | Kara Harmon |
+| Associate Scenic Design | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
+| Associate Sound Design | Jana Hoglund |
 | Associate Sound Designer | Jana Hoglund |
 | Associate Video Designer | Brad Peterson |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Mike Baldassari |
+| Lighting Designer | Mike Baldassari |
+| Projections Programmer | Paul Vershbow |
+| Scenic Designer | David Gallo |
 | Sound Design | Kai Harada |
+| Sound Designer | Kai Harada |
 | assistant costume designer | Justin Hall |
 | assistant lighting designer | Karen Spahn |
 | associate scenic designer | Steven C Kemp |
@@ -816,7 +928,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alex and Katya Lukianov, Altar Identity Studios, Jim and Susan Blair, Junkyard+Dog+Productions, Linda and Bill Potter, Stem Productions |
+| Producer | Alex and Katya Lukianov, Altar Identity Studios, Jim and Susan Blair, Junkyard+Dog+Productions, Linda and Bill Potter, Stem Productions, Susan and Jim Blair |
 | co-producer (original) | A Contemporary Theatre |
 | producer | Bill Potter |
 | producer (in association with ) | Yasuhiro Kawana |
@@ -826,14 +938,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising and Marketing | AKA |
 | Assistant Company Manager | Amanda Coleman |
 | Assistant Stage Manager | Laura Wilson |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Jim Brandeberry |
 | General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
 | General Press Representative | The Hartman Group |
+| Marketing | AKA |
 | Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
 | assistant company manager | Amanda S Coleman |
@@ -934,5 +1049,6 @@ Having overheard Casey talking to herself about wanting a burger, Aaron asks her
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Date (musical)](https://en.wikipedia.org/wiki/First_Date_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/first-date-longacre-theatre-vault-0000014004): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/first-date-494334): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

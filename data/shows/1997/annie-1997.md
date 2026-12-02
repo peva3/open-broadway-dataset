@@ -383,6 +383,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sandy"
+      performer: "Zappa"
+      person_id: "pbp-zappa"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Gemini Quintos"
+      person_id: "ibdbp-geminiquintos"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -422,6 +434,10 @@ people:
       role: "Musical Supervisor"
       name: "Keith Levenson"
       person_id: "62997"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
     - department: "writing"
       role: "source material (based on the comic strip \"little orphan annie\")"
       name: "Harold Gray"
@@ -434,6 +450,10 @@ people:
       role: "source material (\"annie\" and \"little orphan annie\" rightsholder)"
       name: "Tribune Media Services"
       person_id: "106161"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jennifer L Neuland"
@@ -526,6 +546,30 @@ people:
       role: "Assistant Sound Design"
       name: "Richard Dunning"
       person_id: "92677"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Cowles"
+      person_id: "101231"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -563,6 +607,9 @@ people:
     - role: "Original Producer"
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
+    - role: "Associate Producer"
+      name: "Herb Goldsmith"
+      person_id: "46492"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -627,6 +674,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Assistant Stage Manager"
+      name: "Jeffrey M Markowitz"
+      person_id: "54326"
+    - role: "Casting"
+      name: "Howard Meltzer"
+      person_id: "pbp-howardmeltzer"
+    - role: "National Tour Press Representative"
+      name: "TMG Marketing & Publicity"
+      person_id: "ibdbp-tmgmarketingpublicity"
+    - role: "General Press Representative"
+      name: "Peter Cromarty & Company"
+      person_id: "ibdbp-petercromartycompany"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "Anne Shuttlesworth"
@@ -687,6 +752,30 @@ people:
     - instrument: "Violin"
       performer: "Blair Lawhead"
       person_id: "pbp-blairlawhead"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Donald Downs"
+      person_id: "ibdbp-donalddowns"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Joseph Petrizzo"
+      person_id: "ibdbp-josephpetrizzo"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Alan Ralph"
+      person_id: "1913"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Christine Cadarette"
+      person_id: "pbp-christinecadarette"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Anne Shuttlesworth"
+      person_id: "5914"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1018,9 +1107,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lily St. Regis | Jennifer L Neuland | Understudy/Swing |
 | Miss Hannigan | Barbara Tirrell | Understudy/Swing |
 | Molly | Mekenzie Rosen Stone | Understudy/Swing |
+| Molly | Gemini Quintos | Understudy/Swing |
 | Oliver Warbucks | Drew Taylor | Understudy/Swing |
 | Rooster Hannigan | Michael E Gold | Understudy/Swing |
 | Sandy | Sparky | Understudy/Swing |
+| Sandy | Zappa | Understudy/Swing |
 | Swing | JB Adams | Understudy/Swing |
 | Swing; Grace Farrell; Lily St. Regis | Christy Tarr | Understudy/Swing |
 
@@ -1043,6 +1134,7 @@ No guest appearances recorded.
 | Associate Conductor | Anne Shuttlesworth |
 | Composer | Charles Strouse |
 | Conductor | Keith Levenson |
+| Lyricist | Martin Charnin |
 | Musical Director | Keith Levenson |
 | Musical Supervisor | Keith Levenson |
 | associate conductor | Anne Shuttlesworth |
@@ -1065,13 +1157,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Stephen Cowles |
 | Assistant Sound Design | Richard Dunning |
 | Associate Costume Design | Wallace G. Lane, Jr. |
 | Associate Lighting Design | Marcia Madeira |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Bobby H Grayson |
+| Hair Designer | Bobby H Grayson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
+| Scenic Designer | Kenneth Foy |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | Wig Design | Bobby H Grayson |
 | assistant scenic designer | Stephen Cowles |
 | assistant sound designer | Richard Dunning |
@@ -1087,7 +1185,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Herbert Goldsmith, Tamar Climan |
+| Associate Producer | Herb Goldsmith, Herbert Goldsmith, Tamar Climan |
 | Original Producer | The Goodspeed Opera House |
 | Producer | Al Nocciolino, Jujamcyn Theaters, Rodger Hess, Terri B. Childs, Timothy Childs |
 | associate producer | Herb Goldsmith |
@@ -1099,14 +1197,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Mary K Witte |
-| Assistant Stage Manager | Becky Garrett |
-| Casting | Amy Schecter, Stuart Howard |
+| Assistant Stage Manager | Becky Garrett, Jeffrey M Markowitz |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
 | Company Manager | Kim Sellon |
-| General Manager | Marvin A Krauss |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
+| General Press Representative | Peter Cromarty & Company |
 | National Press Representative | Peter Cromarty |
-| National Tour Press Representative | TMG - The Marketing Group |
+| National Tour Press Representative | TMG - The Marketing Group, TMG Marketing & Publicity |
 | Production Company Manager | Kathleen Turner |
 | Production Stage Manager | Bryan Young |
 | Stage Manager | Jeffrey M Markowitz |
@@ -1124,16 +1223,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Cello | Marisol Espada |
 | Drums | Mark Mule |
 | Flute | Marco Granados |
 | Guitar | Ed Hamilton |
+| Keyboard | Anne Shuttlesworth, Christine Cadarette |
 | Keyboards | Anne Shuttlesworth, Christine Cadarette |
 | Saxophone | Donald Haviland, Tim Ries, Vincent DellaRocca |
-| Tenor Trombone | Joe Petrizzo |
-| Trumpet | Craig Johnson, Don Downs |
-| Tuba | Alan Raph |
+| Tenor Trombone | Joe Petrizzo, Joseph Petrizzo |
+| Trumpet | Craig Johnson, Don Downs, Donald Downs |
+| Tuba | Alan Ralph, Alan Raph |
 | Violin | Blair Lawhead |
 
 ## Other Credits
@@ -1209,5 +1309,6 @@ Warbucks …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-martin-beck-theatre-vault-0000008213): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/annie-4740): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

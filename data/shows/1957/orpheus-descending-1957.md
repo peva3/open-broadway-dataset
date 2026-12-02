@@ -190,6 +190,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "John Mehegan"
       person_id: "pbp-johnmehegan"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Chuck Wayne"
+      person_id: "18235"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "John Mehegan"
+      person_id: "pbp-johnmehegan"
     - department: "writing"
       role: "Writer"
       name: "Tennessee Williams"
@@ -226,6 +234,18 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "A H Feder"
+      person_id: "202"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -264,6 +284,9 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -371,10 +394,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -451,6 +474,8 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Chuck Wayne |
 | Incidental Music Arrangements | John Mehegan |
+| Incidental music arranged by | John Mehegan |
+| Incidental music by | Chuck Wayne |
 | composer (incidental music) | Chuck Wayne |
 | lyricist | Tennessee Williams |
 
@@ -466,8 +491,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Feder |
+| Lighting Designer | A H Feder |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Lucinda Ballard |
 | lighting designer | A H Feder |
 | scenic designer | Boris Aronson |
@@ -485,7 +513,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Leonard Field |
 | Press Representative | Ben Kornzweig, Robert Ganshaw |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Beau Tilden, Norman Kean |
 | press representative | Ben Kornzweig |
 | production stage manager | James Gelb |
@@ -549,5 +577,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Orpheus Descending](https://en.wikipedia.org/wiki/Orpheus_Descending) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/orpheus-descending-martin-beck-theatre-vault-0000008269): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/orpheus-descending-2624): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

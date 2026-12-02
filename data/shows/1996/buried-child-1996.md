@@ -215,6 +215,38 @@ people:
       role: "Assistant Sound Designer"
       name: "Valerie Spradling"
       person_id: "106627"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Allison Reeds"
+      person_id: "3879"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew E. Maraffi"
+      person_id: "ibdbp-matthewemaraffi"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Holden"
+      person_id: "ibdbp-sarahholden"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Shannon McKinney"
+      person_id: "pbp-shannonmckinney"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Valerie Spradling"
+      person_id: "106627"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -246,6 +278,9 @@ people:
     - role: "Original Producer"
       name: "Steppenwolf Theatre Company"
       person_id: "101445"
+    - role: "Producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -304,6 +339,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -520,10 +561,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -607,14 +648,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Holden |
 | Assistant Costume Designer | Sarah J Holden |
+| Assistant Lighting Design | Shannon McKinney |
 | Assistant Lighting Designer | Shannon McKinney |
+| Assistant Scenic Design | Matthew E. Maraffi |
 | Assistant Scenic Designer | Matt Maraffi |
+| Assistant Sound Design | Valerie Spradling |
 | Assistant Sound Designer | Valerie Spradling |
 | Costume Design | Allison Reeds |
+| Costume Designer | Allison Reeds |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Rob Milburn |
+| Sound Designer | Rob Milburn |
 | costume designer | Allison Reeds |
 | lighting designer | Kevin Rigdon |
 | scenic designer | Robert Brill |
@@ -625,7 +674,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Steppenwolf Theatre Company |
-| Producer | Edwin W Schloss, Frederick Zollo, Gary Sinise, Jane Harmon, Liz Oliver, Nicholas Paleologos, Nina Keneally |
+| Producer | Edwin W Schloss, Frederick M Zollo, Frederick Zollo, Gary Sinise, Jane Harmon, Liz Oliver, Nicholas Paleologos, Nina Keneally |
 | producer | Frederick M Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -633,11 +682,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting Consultant | Pat McCorkle |
 | Company Manager | Rob Wallner |
 | General Manager | Robert Cole |
-| Press Representative | Andy Shearer, Aperture Public Relations, Chris Boneau, Clint Bond Jr., Erin Dunn, Jackie Green |
+| Press Representative | Andy Shearer, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Clint Bond Jr., Erin Dunn, Jackie Green |
 | Production Stage Manager | Laura Koch |
 | Stage Manager | Franklin Keysar |
 | advertising | Inc. Serino Coyne |
@@ -722,6 +771,7 @@ Soon after, Vince returns drunk and hurls beer bottles at the house. He then cli
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Buried Child](https://en.wikipedia.org/wiki/Buried_Child) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/buried-child-brooks-atkinson-theatre-vault-0000008003): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/buried-child-4792): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

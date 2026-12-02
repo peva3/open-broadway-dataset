@@ -441,6 +441,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Craig Waletzko"
+      person_id: "20004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -488,12 +494,40 @@ people:
       role: "Incidental Music Arrangements"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "writing"
       role: "source material (based on material)"
       name: "Damon Runyon"
       person_id: "20593"
     - department: "writing"
       role: "bookwriter"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jo Swerling"
       person_id: "55783"
     - department: "direction"
@@ -684,6 +718,86 @@ people:
       role: "Assistant Lighting Designer"
       name: "Christian DeAngelis"
       person_id: "17814"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Leah Loukas"
+      person_id: "65503"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Angrette McCloskey"
+      person_id: "pbp-angrettemccloskey"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Locher"
+      person_id: "pbp-michaellocher"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Meeker"
+      person_id: "21006"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Steven C Kemp"
+      person_id: "101634"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Courtney Watson"
+      person_id: "pbp-courtneywatson"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Maria Zamansky"
+      person_id: "73169"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Caitlin Hunt"
+      person_id: "13975"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christian DeAngelis"
+      person_id: "17814"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "associate producer (infinity stages)"
       name: "Adam Sansiveri"
@@ -754,6 +868,18 @@ people:
     - role: "Executive Producer"
       name: "David Lazar"
       person_id: "21969"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "Dallas Summer Musicals, Inc."
+      person_id: "ibdbp-dallassummermusicalsinc"
+    - role: "Associate Producer/Infinity Stages"
+      name: "Adam Sansiveri"
+      person_id: "821"
   crew:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
@@ -848,6 +974,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Andrew C. Gottlieb"
       person_id: "pbp-andrewcgottlieb"
+    - role: "General Manager"
+      name: "Alchemy Production Group LLC"
+      person_id: "pbp-alchemyproductiongroupllc"
+    - role: "Stage Manager"
+      name: "Kelly Martindale"
+      person_id: "63094"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "trumpet"
       performer: "CJ Camerieri"
@@ -964,6 +1105,14 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"
       person_id: "91355"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Matthew Ingman"
+      person_id: "76713"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Greg Utzig"
+      person_id: "41919"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1167,10 +1316,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1275,6 +1424,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Marcos Santana | Understudy/Swing |
 | Swing | Melissa Fagan | Understudy/Swing |
 | Swing; Benny Southstreet | Benjamin Magnuson | Understudy/Swing |
+| Understudy/Swing | Craig Waletzko | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1292,11 +1442,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jeff Marder |
+| Composer | Frank Loesser |
 | Conductor | Jeffrey Klitz |
 | Incidental Music Arrangements | Ted Sperling |
+| Incidental music by | Ted Sperling |
+| Lyricist | Frank Loesser |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Ted Sperling |
 | Orchestrations | Bruce Coughlin |
 | Vocal Arrangements | Ted Sperling |
+| Vocal arrangements by | Ted Sperling |
 | composer | Frank Loesser |
 | conductor | Jeffrey Klitz |
 | dance music arranger | James Lynn Abbott |
@@ -1322,20 +1477,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Caitlin Hunt, Courtney Watson, Maria Zamansky, Michael Zecker |
 | Assistant Costume Designer | Caitlin Hunt, Courtney Watson, Maria Zamansky, Michael Zecker |
+| Assistant Lighting Design | Christian DeAngelis |
 | Assistant Lighting Designer | Christian DeAngelis |
+| Assistant Scenic Design | Angrette McCloskey, Daniel Meeker, Michael Locher, Steven C Kemp |
 | Assistant Set Designer | Angrette McCloskey, Caleb Levengood, Daniel Meeker, Erica Hemminger, Michael Locher, Steven Kemp |
+| Associate Costume Design | Nancy Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
+| Associate Hair Design | Leah Loukas |
 | Associate Hair Designer | Leah J Loukas |
+| Associate Lighting Design | Mark T Simpson |
 | Associate Lighting Designer | Mark T Simpson |
+| Associate Scenic Design | Dustin O'Neill |
 | Associate Scenic Designer | Dustin O'Neill |
+| Associate Sound Design | Andrew Keister |
 | Associate Sound Designer | Andrew Keister |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Christian DeAngelis |
 | assistant scenic designer | Daniel Meeker |
@@ -1357,8 +1526,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jill Lenhart, Peter Godfrey |
+| Associate Producer/Infinity Stages | Adam Sansiveri |
 | Executive Producer | David Lazar |
-| Producer | ATG Entertainment, Bill Kenwright, Dallas Summer Musicals, Darren Bagert, David Mirvish, Howard Panter, Independent Presenters Network, Michael Jenkins, Nederlander Presentations Inc, Norman Tulchin, Northwater Entertainment, Olympus Theatricals, Robert G Bartner, Sonia Friedman Productions, Steven Tulchin, Tom Gregory |
+| Producer | ATG Entertainment, Ambassador Theatre Group, Bill Kenwright, Dallas Summer Musicals, Dallas Summer Musicals, Inc., Darren Bagert, David Mirvish, Howard Panter, Independent Presenters Network, Michael Jenkins, Nederlander Presentations Inc, Norman Tulchin, Northwater Entertainment, Olympus Theatricals, Robert G Bartner, Sonia Friedman Productions, Steven Tulchin, Tom Gregory, TulchinBartner Productions |
 | associate producer | Jill Lenhart |
 | associate producer (infinity stages) | Adam Sansiveri |
 | executive producer | David Lazar |
@@ -1368,18 +1538,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Sherra Johnston |
 | Assistant Stage Manager | Alex Lyu Volckhausen, Andrew C. Gottlieb, Jennifer Slattery |
 | Assistant to the General Managers | Tegan Meyer |
 | Associate General Manager | Chris Morey |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Jim Brandeberry |
-| General Manager | Carl Pasbjerg, Frank Scardino |
+| General Manager | Alchemy Production Group LLC, Carl Pasbjerg, Frank Scardino |
 | Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Barlow Hartman, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Juliana Hannett, Michael Hartman, Michelle Bergmann |
 | Production Stage Manager | Frank Hartenstein |
-| Stage Manager | Kelly A Martindale |
+| Stage Manager | Kelly A Martindale, Kelly Martindale |
 | advertising | Inc. Spotco |
 | assistant company manager | Sherra Johnston |
 | assistant stage manager | Alex Lyu Volckhausen |
@@ -1399,11 +1569,13 @@ No guest appearances recorded.
 | Banjo | Greg Utzig |
 | Bass | Mark Vanderpoel |
 | Bass Trombone | Matthew Ingman |
+| Bass Trombone/Tuba | Matthew Ingman |
 | Cello 1 | Mairi Dorman Phaneuf |
 | Cello 2 | Sarah Hewitt Roth |
 | Concertmaster | Cenovia Cummins |
 | Drums | Steve Bartosik |
 | Guitar | Greg Utzig |
+| Guitar/Banjo | Greg Utzig |
 | Keyboard | Jeff Marder |
 | Keyboard Programmer | Randy Cohen |
 | Lead Trumpet | Don Downs |
@@ -1515,6 +1687,7 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/guys-and-dolls-nederlander-theatre-vault-0000002707): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/guys-and-dolls-481459): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

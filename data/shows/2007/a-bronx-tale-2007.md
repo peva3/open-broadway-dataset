@@ -49,6 +49,10 @@ people:
       role: "Playwright"
       name: "Chazz Palminteri"
       person_id: "17454"
+    - department: "writing"
+      role: "Writer"
+      name: "Chazz Palminteri"
+      person_id: "17454"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -111,6 +115,38 @@ people:
       person_id: "18047"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Patrick Tennant"
+      person_id: "87262"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Sten Severson"
       person_id: "101103"
   producers:
@@ -211,6 +247,33 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Wardrobe Provided By"
+      name: "ISAIA"
+      person_id: "pbp-isaia"
+    - role: "General Manager"
+      name: "Caroline Prugh"
+      person_id: "14952"
+    - role: "Production Manager"
+      name: "John Horsman"
+      person_id: "ibdbp-johnhorsman"
+    - role: "Production Manager"
+      name: "Melissa Mazdra"
+      person_id: "ibdbp-melissamazdra"
+    - role: "Production Manager"
+      name: "Asia Evans"
+      person_id: "ibdbp-asiaevans"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "General Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "General Press Representative"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -471,11 +534,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Michael Jones, Paul Hackenmueller |
 | Assistant Lighting Designer | Michael Jones, Paul Hackenmueller |
+| Assistant Scenic Design | Patrick Tennant |
 | Assistant Scenic Designer | Patrick Tennant |
+| Assistant Sound Design | Christopher Cronin, Sten Severson |
 | Assistant Sound Designer | Christopher Cronin, Sten Severson |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
+| Original Music and Sound Design by | John Gromada |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | John Gromada |
 | assistant lighting designer | Michael Jones |
 | assistant scenic designer | Patrick Tennant |
@@ -500,15 +569,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Cassidy J Briggs |
-| General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Caroline Prugh, James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Jackie Green, Matt Ross |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
-| Production Manager | Aurora Productions |
+| Production Manager | Asia Evans, Aurora Productions, John Horsman, Melissa Mazdra |
 | Production Stage Manager | James Harker |
 | Stage Manager | Thea Bradshaw Scott |
 | Wardrobe | ISAIA |
+| Wardrobe Provided By | ISAIA |
 | advertising | Inc. Spotco |
 | company manager | Cassidy J Briggs |
 | general manager | James Triner |
@@ -587,5 +657,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Bronx Tale (play)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-bronx-tale-466700): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

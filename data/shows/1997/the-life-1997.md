@@ -351,6 +351,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Carla Renata Williams"
+      person_id: "14436"
+      covers: null
+      start: null
+      end: null
+    - character: "Jojo"
+      performer: "Sal Viviano"
+      person_id: "97838"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen"
+      performer: "Heather Brown"
+      person_id: "pbp-heatherbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Fleetwood, Memphis, Lacy"
+      performer: "David Aron Damane"
+      person_id: "21504"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary"
+      performer: "Kate Levering"
+      person_id: "62070"
+      covers: null
+      start: null
+      end: null
+    - character: "Fleetwood, Memphis, Lacy"
+      performer: "Devin Richards"
+      person_id: "23204"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -386,10 +422,46 @@ people:
       role: "Dance & Vocal Arrangements"
       name: "Doug Katsaros"
       person_id: "25589"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gasman"
+      person_id: "pbp-iragasman"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Doug Katsaros"
+      person_id: "25589"
     - department: "writing"
       role: "bookwriter"
       name: "David Newman"
       person_id: "22102"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Newman"
+      person_id: "22102"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ira Gasman"
+      person_id: "pbp-iragasman"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Cy Coleman"
+      person_id: "20159"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -546,6 +618,74 @@ people:
       role: "Assistant Hair Designer"
       name: "Bob Dente"
       person_id: "pbp-bobdente"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Markas Henry"
+      person_id: "74854"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laura Drawbaugh"
+      person_id: "64892"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan Chute"
+      person_id: "102059"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Bob Dente"
+      person_id: "pbp-bobdente"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Kathy Pomerantz"
+      person_id: "62729"
   producers:
     - role: "associate producer"
       name: "Frank Tarsia"
@@ -638,6 +778,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Company Manager"
+      name: "David Richards"
+      person_id: "ibdbp-davidrichards"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Press Agent"
+      name: "The Jacksina Company"
+      person_id: "103802"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Yee"
@@ -710,6 +865,22 @@ people:
     - instrument: "Woodwinds"
       performer: "Dale Kleps"
       person_id: "20527"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Yee"
+      person_id: "21460"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gregory L. Gisbert"
+      person_id: "ibdbp-gregorylgisbert"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hollis Burridge"
+      person_id: "47132"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mike Migliore"
+      person_id: "79617"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1616,10 +1787,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1700,15 +1871,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Fleetwood, Memphis, Lacy | David Aron Damane | Understudy/Swing |
+| Fleetwood, Memphis, Lacy | Devin Richards | Understudy/Swing |
 | Fleetwood; Memphis; Silky | James Stovall | Understudy/Swing |
+| Jojo | Sal Viviano | Understudy/Swing |
 | Jojo; Lou; Snickers | Michael Brian | Understudy/Swing |
 | Lacy | Rudy Roberson | Understudy/Swing |
 | Mary | Felicia Finley | Understudy/Swing |
+| Mary | Kate Levering | Understudy/Swing |
 | Queen | Kimberly Hawthorne | Understudy/Swing |
+| Queen | Heather Brown | Understudy/Swing |
 | Sonja | Sharon Wilkins | Understudy/Swing |
 | Swing | Chris Ghelfi | Understudy/Swing |
 | Swing; Mary | Stephanie Michels | Understudy/Swing |
 | Swing; Queen | Tracy Nicole Chapman | Understudy/Swing |
+| Understudy/Swing | Carla Renata Williams | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1733,10 +1910,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Joseph Baker |
+| Composer | Cy Coleman |
 | Conductor | Gordon Lowry Harrell |
 | Dance & Vocal Arrangements | Cy Coleman, Doug Katsaros |
+| Lyricist | Ira Gasman |
+| Music orchestrated by | Don Sebesky, Harold Wheeler |
 | Musical Director | Gordon Lowry Harrell |
 | Orchestrations | Don Sebesky, Harold Wheeler |
+| Vocal arrangements by | Cy Coleman, Doug Katsaros |
 | vocal music arranger | Doug Katsaros |
 
 ## Direction and Choreography
@@ -1759,18 +1940,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laura Drawbaugh, Markas Henry |
 | Assistant Costume Designer | Laura Drawbaugh, Markas Henry |
+| Assistant Hair Design | Bob Dente |
 | Assistant Hair Designer | Bob Dente |
+| Assistant Lighting Design | Michael Gottlieb, Susan Chute |
 | Assistant Lighting Designer | Michael Gottlieb, Susan Chute |
+| Assistant Scenic Design | Atkin Pace, David Peterson, Thomas Peter Sarr |
 | Assistant Scenic Designer | Atkin Pace, David Peterson, Thomas Peter Sarr |
+| Assistant Sound Design | Janet Smith, Richard Dunning |
 | Assistant Sound Designer | Janet Smith, Richard Dunning |
+| Associate Lighting Design | Dawn Chiang |
 | Associate Lighting Designer | Dawn Chiang |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Bobby H Grayson |
+| Hair Designer | Bobby H Grayson |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Make-Up Design | Kathy Pomerantz |
+| Make-up Designer | Kathy Pomerantz |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant costume designer | Markas Henry |
 | assistant lighting designer | Michael Gottlieb |
 | assistant scenic designer | Thomas Peter Sarr |
@@ -1796,13 +1989,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Rolt Smith |
-| Casting | Barry Moss, Julie Hughes |
-| Company Manager | Barbara Crompton, David R Richards |
-| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
+| Casting | Barry Moss, Hughes / Moss Casting, Julie Hughes |
+| Company Manager | Barbara Crompton, David R Richards, David Richards |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | The Jacksina Company, Inc. |
 | Marketing | Leanne Schanzer Promotions |
+| Press Agent | The Jacksina Company |
 | Press Representative | Darrell Shipley, Elsa Wolthausen, Judy Jacksina, Kevin Blanchette, Laura Williams |
 | Stage Manager | Àra Marx |
 | advertising | Inc. Serino Coyne |
@@ -1821,9 +2015,9 @@ No guest appearances recorded.
 | Drums | Warren Odze |
 | Guitar | David Spinozza |
 | Keyboards | Joseph Baker, Mark Berman |
-| Percussion | David Yee |
-| Trumpet | Bud Burridge, Gregory Gisbert |
-| Woodwinds | Dale Kleps, Michael Migliore, Tom Christensen |
+| Percussion | Dave Yee, David Yee |
+| Trumpet | Bud Burridge, Gregory Gisbert, Gregory L. Gisbert, Hollis Burridge |
+| Woodwinds | Dale Kleps, Michael Migliore, Mike Migliore, Tom Christensen |
 | bass | Gary Haase |
 | drums | Warren Odze |
 | guitar | David Spinozza |
@@ -1947,6 +2141,7 @@ The next morning Jojo double crosses Queen and comes to Lacy's with Memphis, who
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life (musical)](https://en.wikipedia.org/wiki/The_Life_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-life-4748): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -534,6 +534,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Ensemble"
+      performer: "Cajai Fellows Johnson"
+      person_id: "ibdbp-cajaifellowsjohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Elsa"
       performer: "Alyssa Fox"
@@ -625,6 +632,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alicia Albright"
+      person_id: "3521"
+      covers: null
+      start: null
+      end: null
+    - character: "Bulda"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Lauren Nicole Chapman"
+      person_id: "65085"
+      covers: null
+      start: null
+      end: null
+    - character: "King Agnarr"
+      performer: "Nicholas Ward"
+      person_id: "84626"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robin Masella"
+      person_id: "95157"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Steven Shaw"
+      person_id: "pbp-brianstevenshaw"
+      covers: null
+      start: null
+      end: null
+    - character: "Bulda"
+      performer: "Keely Beirne"
+      person_id: "pbp-keelybeirne"
+      covers: null
+      start: null
+      end: null
+    - character: "Weselton, Olaf"
+      performer: "Ben Bogen"
+      person_id: "pbp-benbogen"
+      covers: null
+      start: null
+      end: null
+    - character: "Kristoff, Pabbie"
+      performer: "Nicholas Edwards"
+      person_id: "pbp-nicholasedwards"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa"
+      performer: "Charissa Hogeland"
+      person_id: "pbp-charissahogeland"
+      covers: null
+      start: null
+      end: null
+    - character: "King Agnarr"
+      performer: "Donald Jones Jr."
+      person_id: "24286"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Iduna"
+      performer: "Nina Lafarga"
+      person_id: "84945"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Anna"
+      performer: "MiMi Ryder"
+      person_id: "pbp-mimiryder"
+      covers: null
+      start: null
+      end: null
+    - character: "Hans"
+      performer: "Anthony Sagaria"
+      person_id: "6257"
+      covers: null
+      start: null
+      end: null
+    - character: "Hans"
+      performer: "Jake David Smith"
+      person_id: "pbp-jakedavidsmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joe Beauregard"
+      person_id: "pbp-joebeauregard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bronwyn Tarboton"
+      person_id: "pbp-bronwyntarboton"
+      covers: null
+      start: null
+      end: null
+    - character: "King Agnarr"
+      performer: "Julius Anthony Rubio"
+      person_id: "61325"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -676,8 +797,40 @@ people:
       role: "Associate Music Director"
       name: "Annbritt duChateau"
       person_id: "5767"
+    - department: "music"
+      role: "Composer"
+      name: "Kristen Anderson-Lopez"
+      person_id: "pbp-kristenandersonlopez"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Lopez"
+      person_id: "94444"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kristen Anderson-Lopez"
+      person_id: "pbp-kristenandersonlopez"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Lopez"
+      person_id: "94444"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dave Metzger"
+      person_id: "21429"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brian Usifer"
+      person_id: "12968"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stephen Oremus"
+      person_id: "101358"
     - department: "writing"
       role: "bookwriter"
+      name: "Jennifer Lee"
+      person_id: "54560"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jennifer Lee"
       person_id: "54560"
     - department: "direction"
@@ -720,6 +873,10 @@ people:
       role: "Associate Choreographer"
       name: "Sarah O’Gleby"
       person_id: "98781"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Tim Koch"
+      person_id: "ibdbp-timkoch"
     - department: "design"
       role: "makeup designer"
       name: "Anne Ford Coates"
@@ -812,6 +969,70 @@ people:
       role: "Assistant Hair Designer"
       name: "Michael Ferguson"
       person_id: "pbp-michaelferguson"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim Mackabee"
+      person_id: "ibdbp-timmackabee"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stephanie Levin"
+      person_id: "pbp-stephanielevin"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Michael Ferguson"
+      person_id: "pbp-michaelferguson"
   producers:
     - role: "co-producer"
       name: "Anne Quart"
@@ -829,6 +1050,12 @@ people:
       name: "Disney Theatrical Productions"
       person_id: "23644"
     - role: "Co-Producer"
+      name: "Anne Quart"
+      person_id: "5897"
+    - role: "Producer"
+      name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
+      person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
+    - role: "Producer"
       name: "Anne Quart"
       person_id: "5897"
   crew:
@@ -889,6 +1116,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Angela F. Kiessel"
       person_id: "pbp-angelafkiessel"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Press Representative"
+      name: "Disney on Broadway Publicity"
+      person_id: "ibdbp-disneyonbroadwaypublicity"
   orchestra:
     - instrument: "Reeds"
       performer: "Greg Riley"
@@ -997,6 +1230,46 @@ people:
     - instrument: "French Horns"
       performer: "Rachel Drehmann"
       person_id: "pbp-racheldrehmann"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Mancuso"
+      person_id: "ibdbp-davidmancuso"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Adam Krauthamer"
+      person_id: "800"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Philip Payton"
+      person_id: "pbp-philippayton"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael Migliore"
+      person_id: "22663"
+      chair: null
+    - instrument: "Cello"
+      performer: "Allison Seidner"
+      person_id: "3882"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1958,10 +2231,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2000,6 +2273,7 @@ No pre-Broadway engagement recorded.
 | Anna | Aisha Jackson |
 | Anna | Patti Murin |
 | Bishop; Ensemble | Jacob Smith |
+| Broadway debut Ensemble | Cajai Fellows Johnson |
 | Bulda; Ensemble | Olivia Phillip |
 | Duke of Weselton | Robert Creighton |
 | Elsa | Caissie Levy |
@@ -2077,20 +2351,39 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anna | Aisha Jackson | Understudy/Swing |
+| Anna | Lauren Nicole Chapman | Understudy/Swing |
+| Bulda | Tracee Beazer | Understudy/Swing |
+| Bulda | Keely Beirne | Understudy/Swing |
 | Elsa | Alyssa Fox | Understudy/Swing |
 | Elsa | Ashley Blanchet | Understudy/Swing |
+| Elsa | Charissa Hogeland | Understudy/Swing |
+| Hans | Anthony Sagaria | Understudy/Swing |
 | Hans | Ross Lekites | Understudy/Swing |
+| Hans | Jake David Smith | Understudy/Swing |
 | Hans; Pabbie | Zach Hess | Understudy/Swing |
+| King Agnarr | Donald Jones Jr. | Understudy/Swing |
+| King Agnarr | Julius Anthony Rubio | Understudy/Swing |
+| King Agnarr | Nicholas Ward | Understudy/Swing |
 | Kristoff | Jacob Smith | Understudy/Swing |
 | Kristoff | Noah J Ricketts | Understudy/Swing |
+| Kristoff, Pabbie | Nicholas Edwards | Understudy/Swing |
 | Olaf; Weselton | Jeremy Davis | Understudy/Swing |
 | Olaf; Weselton | Austin Lesch | Understudy/Swing |
 | Queen Iduna | Wendi Bergamini | Understudy/Swing |
+| Queen Iduna | Nina Lafarga | Understudy/Swing |
 | Swing | Spencer Clark | Understudy/Swing |
 | Swing; Bulda; Queen Iduna; Head Handmaiden | Alicia L. Albright | Understudy/Swing |
 | Swing; Head Handmaiden | Ashley Elizabeth Hale | Understudy/Swing |
 | Swing; Oaken; Bishop | Jeff Pew | Understudy/Swing |
 | Swing; Sven; King Agnarr; Bishop | Travis Patton | Understudy/Swing |
+| Understudy/Swing | Alicia Albright | Understudy/Swing |
+| Understudy/Swing | Robin Masella | Understudy/Swing |
+| Understudy/Swing | Brian Steven Shaw | Understudy/Swing |
+| Understudy/Swing | Bronwyn Tarboton | Understudy/Swing |
+| Understudy/Swing | Joe Beauregard | Understudy/Swing |
+| Understudy/Swing | Maria Briggs | Understudy/Swing |
+| Weselton, Olaf | Ben Bogen | Understudy/Swing |
+| Young Anna | MiMi Ryder | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2139,9 +2432,14 @@ No guest appearances recorded.
 | Assistant Conductor | Mat Eisenstein |
 | Associate Conductor | Annbritt duChateau |
 | Associate Music Director | Annbritt duChateau |
+| Composer | Kristen Anderson-Lopez, Robert Lopez |
 | Conductor | Brian Usifer, Stephen Oremus |
+| Lyricist | Kristen Anderson-Lopez, Robert Lopez |
 | Music Director | Brian Usifer |
 | Music Supervisor | Stephen Oremus |
+| Music orchestrated by | Dave Metzger |
+| Musical Director | Brian Usifer |
+| Musical Supervisor | Stephen Oremus |
 | Orchestrations | David Metzger |
 | composer/lyricist | Robert Lopez |
 | music director | Brian Usifer |
@@ -2155,7 +2453,7 @@ No guest appearances recorded.
 | Associate Director | Adrian Sarple |
 | Choreographer | Rob Ashford |
 | Director | Michael Grandage |
-| Resident Director | Timothy Koch |
+| Resident Director | Tim Koch, Timothy Koch |
 | associate choreographer | Charlie Williams |
 | associate director | Adrian Sarple |
 | choreography | Rob Ashford |
@@ -2165,18 +2463,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Heather Neil, Stephanie Levin |
 | Assistant Costume Designer | Heather Neil, Stephanie Levin |
+| Assistant Hair Design | Michael Ferguson |
 | Assistant Hair Designer | Michael Ferguson |
+| Assistant Lighting Design | Timothy Reed |
 | Assistant Lighting Designer | Timothy Reed |
+| Associate Costume Design | Amanda Seymour, David Kaley |
 | Associate Costume Designer | Amanda Seymour, David Kaley |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Design | Frank McCullough, Tim Mackabee |
 | Associate Scenic Designer | Frank McCullough, Timothy R Mackabee |
+| Associate Sound Design | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
+| Costume Designer | Christopher Oram |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Make-up Designer | Anne Ford Coates |
 | Makeup Design | Anne Ford Coates |
+| Scenic Designer | Christopher Oram |
 | Scenic and Costume Design | Christopher Oram |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | hair designer | David Brian Brown |
 | lighting design | Natasha Katz |
 | makeup designer | Anne Ford Coates |
@@ -2192,7 +2503,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Anne Quart |
 | Executive Music Producer | Chris Montan |
-| Producer | Disney Theatrical Productions |
+| Producer | Anne Quart, Disney Theatrical Productions, Disney Theatrical Productions (under the direction of Thomas Schumacher) |
 | co-producer | Anne Quart |
 | producer | Disney Theatrical Productions |
 | producer (disney theatrical productions) | Thomas Schumacher |
@@ -2205,10 +2516,10 @@ No guest appearances recorded.
 | Assistant Stage Manager | Angela F. Kiessel, Kelly Stillwell, Matthew Kurtis Lutz |
 | Associate Company Manager | Kristin Stewart |
 | Associate General Manager | Joy Sims, Kerry McGrath |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Michael Bolgar |
 | General Manager | Randy Meyer |
-| Press Representative | Dennis Crowley |
+| Press Representative | Dennis Crowley, Disney on Broadway Publicity |
 | Production Manager | Hunter Chancellor |
 | Production Stage Manager | Charles Underhill, Lisa Dawn Cave |
 | Stage Manager | Charles Underhill, Kelly Stillwell |
@@ -2222,19 +2533,23 @@ No guest appearances recorded.
 | Assistant Keyboard Programmer | Jeremy King |
 | Associate Keyboard Programmer | Taylor Williams |
 | Bass | Michael Olatuja |
-| Bass Trombone/Tuba | Jeffrey Nelson |
+| Bass Trombone/Tuba | Jeff Nelson, Jeffrey Nelson |
+| Cello | Allison Seidner, Deborah Assael Migliore |
 | Cellos | Allison Seidner, Deborah Assael Migliore |
 | Concertmaster | Emily Bruskin Yarbrough |
 | Drums | Sean McDaniel |
+| French Horn | Adam Krauthamer, Shelagh Abate |
 | French Horns | Adam Krauthamer, Rachel Drehmann, Shelagh Abate |
 | Guitars/Octave Mandolin | Michael Aarons |
 | Keyboard 1/Accordion | Annbritt duChateau, Brian Usifer |
 | Keyboard 2 | Annbritt duChateau, Mat Eisenstein |
 | Keyboard Programmer | Randy Cohen |
-| Percussion | Dave Mancuso |
+| Percussion | Dave Mancuso, David Mancuso |
 | Reeds | Charles Pillow, Dustyn Richardson, Greg Riley |
 | Trombone | Keith O'Quinn |
+| Trumpet | James de+la+Garza, Tony Kadleck |
 | Trumpets | James de+la+Garza, Tony Kadleck |
+| Violin | Lisa Matricardi, Philip Payton |
 | Violin/Viola | Hiroko Taguchi |
 | Violins | Lisa Matricardi, Philip Payton |
 
@@ -2341,6 +2656,7 @@ Reaching the ice palace, Anna meets Elsa ("I Can't Lose You"), …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frozen (musical)](https://en.wikipedia.org/wiki/Frozen_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/frozenst-james-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frozen-515657): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

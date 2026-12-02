@@ -339,6 +339,18 @@ people:
       role: "Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "writing"
       role: "bookwriter (revised book)"
       name: "Howard Lindsay"
@@ -403,6 +415,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Devanand N Janki"
+      person_id: "23197"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Robert Tatad"
+      person_id: "94880"
     - department: "design"
       role: "poster designer"
       name: "James McMullan"
@@ -433,6 +453,22 @@ people:
       person_id: "89603"
     - department: "design"
       role: "Sound Design"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Phil Monat"
+      person_id: "89603"
+    - department: "design"
+      role: "Sound Designer"
       name: "Scott Stauffer"
       person_id: "99066"
   producers:
@@ -505,7 +541,10 @@ people:
       person_id: "36044"
     - role: "Advertising"
       name: "rave!"
-      person_id: "pbp-rave"
+      person_id: "ibdbp-rave"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -657,6 +696,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | David Chase |
 | Orchestrations | Michael Gibson |
 | composer | Cole Porter |
@@ -668,6 +710,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Devanand N Janki, Robert Tatad |
 | Associate Director | Tom Kosis |
 | Asst. to the Choreographer | Devanand N Janki, Robert Tatad |
 | Choreographer | Robert Longbottom |
@@ -686,9 +729,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Lighting Design | Phil Monat |
+| Lighting Designer | Phil Monat |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Scott Stauffer |
+| Sound Designer | Scott Stauffer |
 | lighting designer | Phil Monat |
 | poster designer | James McMullan |
 | scenic designer | Tony Walton |
@@ -709,7 +756,7 @@ No guest appearances recorded.
 | Advertising | Frank Verlizzo, James Russek, rave! |
 | Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Ilyse Bosch |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Gillian Roth |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Representative | Philip Rinaldi |
@@ -776,3 +823,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anything-goesbroadway-vivian-beaumont-theater-2002): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anything-goes-13405): opening-night credits, orchestra and understudies.

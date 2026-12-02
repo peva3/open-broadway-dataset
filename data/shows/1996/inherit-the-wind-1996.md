@@ -504,6 +504,14 @@ people:
       role: "Playwright"
       name: "Robert E Lee"
       person_id: "94027"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -580,6 +588,30 @@ people:
       role: "Assistant Sound Designer"
       name: "David M Schulman"
       person_id: "22019"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Paul Melia"
+      person_id: "pbp-paulmelia"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David M Schulman"
+      person_id: "22019"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -639,6 +671,15 @@ people:
     - role: "General Press Representative"
       name: "Ann Guzzi"
       person_id: "pbp-annguzzi"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Company Manager"
+      name: "David Richards"
+      person_id: "ibdbp-davidrichards"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -825,10 +866,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -963,13 +1004,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Laurie A Churba, Murrell Horton |
+| Assistant Scenic Design | Paul Melia |
 | Assistant Set Designer | Paul Melia |
+| Assistant Sound Design | David M Schulman |
 | Assistant Sound Designer | David M Schulman |
 | Associate Lighting Design | John McKernon |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | assistant costume designer | Murrell Horton |
 | assistant sound designer | David M Schulman |
 | associate lighting designer | John McKernon |
@@ -992,8 +1039,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Deborah Brown |
-| Company Manager | David R Richards |
-| General Press Representative | Ann Guzzi, Candi Adams, Gary Springer, John Springer, Springer Associates PR |
+| Company Manager | David R Richards, David Richards |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President) |
+| General Press Representative | Ann Guzzi, Candi Adams, Gary Springer, John Springer, Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jill Rendall |
 | casting | Deborah Brown |
@@ -1071,6 +1119,7 @@ Feel the heat of the courtroom in the sizzling American classic Inherit the Wind
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/inherit-the-wind-royale-theatre-vault-0000010193): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/inherit-the-wind-4672): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

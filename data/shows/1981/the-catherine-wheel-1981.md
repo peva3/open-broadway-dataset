@@ -38,6 +38,14 @@ people:
       role: "composer/lyricist"
       name: "David Byrne"
       person_id: "21579"
+    - department: "music"
+      role: "Composer"
+      name: "David Byrne"
+      person_id: "21580"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Byrne"
+      person_id: "21580"
     - department: "direction"
       role: "director"
       name: "Twyla Tharp"
@@ -157,6 +165,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Byrne |
+| Lyricist | David Byrne |
 | composer/lyricist | David Byrne |
 
 ## Direction and Choreography
@@ -226,3 +236,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-catherine-wheel-4132): opening-night credits, orchestra and understudies.

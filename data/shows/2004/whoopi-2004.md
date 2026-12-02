@@ -45,6 +45,10 @@ people:
       role: "playwright"
       name: "Whoopi Goldberg"
       person_id: "109812"
+    - department: "writing"
+      role: "Writer"
+      name: "Whoopi Goldberg"
+      person_id: "109812"
     - department: "design"
       role: "lighting designer"
       name: "Benjamin Pearcy"
@@ -75,6 +79,22 @@ people:
       person_id: "101207"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Wallace Florel"
+      person_id: "108823"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Wallace Florel"
       person_id: "108823"
   producers:
@@ -135,13 +155,22 @@ people:
       person_id: "41009"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Marketing"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,10 +348,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Sound Design | Wallace Florel |
 | Assistant Sound Designer | Wallace Florel |
 | Lighting Design | Benjamin Pearcy |
+| Lighting Designer | Benjamin Pearcy |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant sound designer | Wallace Florel |
 | lighting designer | Benjamin Pearcy |
@@ -338,11 +371,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | General Manager | Leonard Soloway, Steven M Levy |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | HHC Marketing |
-| Press Representative | Bill Coyle, Glenna Freedman, Jeremy Shaffer, Pete Sanders |
+| Press Associate | Glenna Freedman |
+| Press Representative | Bill Coyle, Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Barclay Stiff |
 | advertising | Inc. Serino Coyne |
 | general manager | Leonard Soloway |
@@ -406,4 +440,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whoopi-389129): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

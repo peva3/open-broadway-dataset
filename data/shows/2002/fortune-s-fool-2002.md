@@ -188,6 +188,10 @@ people:
       role: "Incidental Music"
       name: "Kramer"
       person_id: "82349"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kramer"
+      person_id: "82349"
     - department: "writing"
       role: "Writer"
       name: "Ivan Sergeyevitch Turgenev"
@@ -196,6 +200,10 @@ people:
       role: "Book Adaptation"
       name: "Mike Poulton"
       person_id: "79633"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivan Turgenev"
+      person_id: "ibdbp-ivanturgenev"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -280,6 +288,46 @@ people:
       role: "Assistant Sound Designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Pamela Kupper"
+      person_id: "86657"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "T J McEvoy"
+      person_id: "102803"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
   producers:
     - role: "associate producer"
       name: "Rita Gam"
@@ -375,6 +423,15 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -667,10 +724,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -753,6 +810,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Kramer |
+| Incidental music by | Kramer |
 | composer (incidental music) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
@@ -766,15 +824,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Pamela Kupper |
 | Assistant Lighting Designer | Pamela Kupper |
+| Assistant Scenic Design | Jesse Poleshuck |
 | Assistant Scenic Designer | Jesse Poleshuck |
+| Assistant Sound Design | T J McEvoy |
 | Assistant Sound Designer | T J McEvoy |
+| Associate Costume Design | Junghyun Georgia Lee, MaryAnn D Smith |
 | Associate Costume Designer | Junghyun Georgia Lee, MaryAnn D Smith |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Brian Nason |
+| Lighting Designer | Brian Nason |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant lighting designer | Pamela Kupper |
 | assistant scenic designer | Jesse Poleshuck |
 | assistant sound designer | T J McEvoy |
@@ -798,13 +865,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
 | Company Manager | Chris Morey |
 | General Manager | Peter Bogyo |
 | General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Robert Kellogg |
 | casting | Amy Schecter |
 | company manager | Chris Morey |
@@ -884,6 +951,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fortune's Fool](https://en.wikipedia.org/wiki/Fortune%27s_Fool) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fortunes-fool-13288): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

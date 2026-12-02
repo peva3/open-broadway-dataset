@@ -112,6 +112,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mary Cavan Tyrone"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -173,6 +179,30 @@ people:
       person_id: "21570"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Alan Stieb"
+      person_id: "1939"
+    - department: "design"
+      role: "Original sound design by"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -431,6 +461,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cathleen | Louise Roberts | Understudy/Swing |
 | James Tyrone | William Cain | Understudy/Swing |
 | James Tyrone, Jr. | Jeff Hayenga | Understudy/Swing |
+| Mary Cavan Tyrone | Patricia O’Connell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -459,11 +490,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Original Sound Design | David Budries |
+| Original sound design by | David Budries |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | Alan Stieb |
+| Sound Designer | Alan Stieb |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Ben Edwards |
@@ -568,5 +605,6 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/long-days-journey-into-night-neil-simon-theatre-vault-0000000865): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/long-days-journey-into-night-4509): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

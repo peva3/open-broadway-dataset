@@ -478,6 +478,10 @@ people:
       role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Morris"
+      person_id: "58197"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -522,6 +526,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -535,6 +551,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -754,6 +773,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Morris |
+| Incidental music by | John Morris |
 | composer (incidental music) | John Morris |
 
 ## Direction and Choreography
@@ -769,8 +789,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hal George |
+| Costume Designer | Hal George |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Hal George |
 | lighting designer | Martin Aronstein |
 | scenic designer | Santo Loquasto |
@@ -780,7 +803,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -858,3 +881,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamlet](https://en.wikipedia.org/wiki/Hamlet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamlet-vivian-beaumont-theatre-vault-0000011268): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hamlet-3776): opening-night credits, orchestra and understudies.

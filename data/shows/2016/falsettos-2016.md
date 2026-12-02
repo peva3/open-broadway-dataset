@@ -137,8 +137,32 @@ people:
       role: "Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Composer"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Musical Director"
+      name: "Vadim Feichtner"
+      person_id: "106517"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -189,6 +213,10 @@ people:
       role: "Executive Director of Development & Planning, Lincoln Center Theater"
       name: "Hattie K Jutagir"
       person_id: "44641"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -249,6 +277,62 @@ people:
       role: "Mindich Chair Musical Theatre Associate Producer, Lincoln Center Theater"
       name: "Ira Weitzman"
       person_id: "48377"
+    - department: "design"
+      role: "Mindich Chair Musical Theater Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Caprio"
+      person_id: "54507"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Rachel Estabrook"
+      person_id: "ibdbp-rachelestabrook"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Johanna Pan"
+      person_id: "pbp-johannapan"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christopher Lundahl"
+      person_id: "pbp-christopherlundahl"
   producers:
     - role: "producer (senior vice president, jujamcyn theaters)"
       name: "Jack Viertel"
@@ -320,6 +404,21 @@ people:
     - role: "Advertising, Marketing, Digital"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Properties"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Properties"
+      name: "Propstar"
+      person_id: "ibdbp-propstar"
+    - role: "Casting"
+      name: "Tara Rubin, C.S.A."
+      person_id: "ibdbp-tararubincsa"
+    - role: "Casting"
+      name: "Eric Woodall, CSA"
+      person_id: "ibdbp-ericwoodallcsa"
+    - role: "Advertising, Marketing, Digital"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano"
       performer: "Vadim Feichtner"
@@ -662,10 +761,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -734,7 +833,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | David Gardos |
+| Composer | William Finn |
 | Conductor | Vadim Feichtner |
+| Lyricist | William Finn |
+| Music orchestrated by | Michael Starobin |
+| Musical Director | Vadim Feichtner |
 | Orchestrations | Michael Starobin |
 | lyricist | William Finn |
 | musical director | Vadim Feichtner |
@@ -750,6 +853,7 @@ No guest appearances recorded.
 | Director | James Lapine |
 | Director of Marketing, Lincoln Center Theater | Linda Mason Ross |
 | Executive Director of Development & Planning, Lincoln Center Theater | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | Managing Director, Lincoln Center Theater | Adam Siegel |
 | Producing Artistic Director, Lincoln Center Theater | Andre Bishop |
 | choreographer | Spencer Liff |
@@ -761,15 +865,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Johanna Pan |
 | Assistant Costume Designer | Johanna Pan |
+| Assistant Lighting Design | Christopher Lundahl |
 | Assistant Lighting Designer | Christopher Lundahl |
+| Assistant Scenic Design | TJ Greenway |
+| Associate Hair and Wig Design | Tommy Kurzman |
 | Associate Hair and Wig Designer | Tommy Kurzman |
+| Associate Lighting Design | Kirk Fitzgerald |
 | Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Scenic Design | Dick Jaris |
 | Associate Set Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
+| Costume Designer | Jennifer Caprio |
+| Hair and Wig Design by | Tom Watson |
 | Hair and Wig Designer | Tom Watson |
-| Make-up Designer | Rachel Roberts |
+| Lighting Designer | Jeff Croiter |
+| Make-up Designer | Rachel Estabrook, Rachel Roberts |
+| Mindich Chair Musical Theater Associate Producer | Ira Weitzman |
 | Mindich Chair Musical Theatre Associate Producer, Lincoln Center Theater | Ira Weitzman |
+| Scenic Designer | David Rockwell |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Jennifer Caprio |
 | lighting designer | Jeff Croiter |
 | mindich chair musical theater associate producer | Ira Weitzman |
@@ -792,11 +909,11 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Zac Chandler |
 | 2nd Assistant Stage Manager | Samantha Fremer |
-| Advertising, Marketing, Digital | SpotCo |
+| Advertising, Marketing, Digital | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Polina Minchuk |
 | Associate General Manager | Meghan Lantzy |
 | Associate Production Manager | Kevin Orzechowski |
-| Casting | Eric Woodall, Tara Rubin |
+| Casting | Eric Woodall, Eric Woodall, CSA, Tara Rubin, Tara Rubin, C.S.A. |
 | Company Manager | Matthew Markoff |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
@@ -804,6 +921,7 @@ No guest appearances recorded.
 | Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
 | Production Stage Manager | Scott Taylor Rollison |
+| Properties | Kathy Fabian, Propstar |
 | Props Supervisor | Kathy FabianPropstar |
 | casting | Eric Woodall |
 | production stage manager | Scott Rollison |
@@ -899,6 +1017,7 @@ It is 1981, two years later. Two new characters are introduced: Marvin's lesbian
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Falsettos](https://en.wikipedia.org/wiki/Falsettos) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/falsettos-walter-kerr-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/falsettos-505384): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

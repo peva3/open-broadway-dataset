@@ -114,6 +114,22 @@ people:
       role: "Costume Design"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Paul Trautvetter"
+      person_id: "88050"
   producers:
     - role: "producer"
       name: "Michael Prods"
@@ -304,9 +320,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Paul Trautvetter |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Jo Mielziner |
@@ -381,3 +401,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Daphne in Cottage D](https://en.wikipedia.org/wiki/Daphne_in_Cottage_D) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/daphne-in-cottage-d-2958): opening-night credits, orchestra and understudies.

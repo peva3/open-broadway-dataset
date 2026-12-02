@@ -146,6 +146,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Bernardo Ségall"
+      person_id: "9717"
     - department: "writing"
       role: "playwright"
       name: "William Saroyan"
@@ -180,6 +184,18 @@ people:
       person_id: "97332"
     - department: "design"
       role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -373,7 +389,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Bernardo Ségall |
 
 ## Direction and Choreography
 
@@ -386,8 +404,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | William Pitkin |
+| Scenic Designer | William Pitkin |
 | costume designer | Ruth Morley |
 | lighting designer | Lee Watson |
 | scenic designer | William Pitkin |
@@ -463,4 +484,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cave Dwellers](https://en.wikipedia.org/wiki/The_Cave_Dwellers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cave-dwellers-2649): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

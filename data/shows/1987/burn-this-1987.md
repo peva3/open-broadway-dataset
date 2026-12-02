@@ -130,6 +130,10 @@ people:
       role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Kater"
+      person_id: "89264"
     - department: "writing"
       role: "Writer"
       name: "Lanford Wilson"
@@ -190,6 +194,26 @@ people:
       role: "Assistant Lighting Designer"
       name: "Mike Baldassari"
       person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Stewart Werner"
+      person_id: "101766"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -224,6 +248,9 @@ people:
     - role: "Original Producer"
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
+    - role: "The producers and creators extend a very special thanks to"
+      name: "Jack Viertel"
+      person_id: "50719"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -258,6 +285,27 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "Company Manager"
+      name: "Dana Sherman"
+      person_id: "20810"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -669,10 +717,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -741,6 +789,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Peter Kater |
+| Incidental music by | Peter Kater |
 | composer (incidental music) | Peter Kater |
 
 ## Direction and Choreography
@@ -758,9 +807,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Designer | Mike Baldassari |
 | Costume Design | Laura Crow |
+| Costume Designer | Laura Crow |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Chuck London Media, Stewart Werner |
+| Sound Designer | Chuck London Media, Stewart Werner |
 | costume designer | Laura Crow |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -773,6 +826,7 @@ No guest appearances recorded.
 | Associate Producer | Harold Reed, Maggie Lear |
 | Original Producer | Center Theatre Group, The Circle Repertory Company |
 | Producer | James B Freydberg, Max Weitzenhoffer, Stephen Graham, Susan Quint Gallin |
+| The producers and creators extend a very special thanks to | Jack Viertel |
 | associate producer | Harold Reed |
 | producer | Max Weitzenhoffer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -781,10 +835,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Jody Boese |
-| General Manager | Fremont Associates |
+| Company Manager | Dana Sherman |
+| General Manager | Fremont Associates, Fremont Associates, Inc. |
 | General Press Representative | Shirley+Herz+Associates |
+| Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
 | Production Stage Manager | Mary Michele Miner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jody Boese |
@@ -855,6 +911,7 @@ The play begins shortly after the funeral of Robbie, a young, gay dancer who dro
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burn This](https://en.wikipedia.org/wiki/Burn_This) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/burn-this-4480): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

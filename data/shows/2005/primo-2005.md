@@ -45,6 +45,10 @@ people:
       role: "composer"
       name: "Jonathan Goldstein"
       person_id: "59140"
+    - department: "music"
+      role: "Composer"
+      name: "Jonathan Goldstein"
+      person_id: "59140"
     - department: "writing"
       role: "playwright"
       name: "Antony Sher"
@@ -117,6 +121,30 @@ people:
       role: "Assistant Sound Designer"
       name: "Bill Lewis"
       person_id: "11190"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rich Walsh"
+      person_id: "92447"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jared Sayeg"
+      person_id: "53072"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Bill Lewis"
+      person_id: "11190"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -182,6 +210,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra:
     - instrument: "piccolo"
       performer: "Andy Findon"
@@ -422,6 +459,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jonathan Goldstein |
 | composer | Jonathan Goldstein |
 
 ## Direction and Choreography
@@ -435,12 +473,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jared Sayeg |
 | Assistant Lighting Designer | Jared Sayeg |
+| Assistant Sound Design | Bill Lewis, Christopher Cronin |
 | Assistant Sound Designer | Bill Lewis, Christopher Cronin |
 | Costume Design | Hildegard Bechtler |
+| Costume Designer | Hildegard Bechtler |
 | Original Lighting Design | Paul Pyant |
 | Scenic Design | Hildegard Bechtler |
+| Scenic Designer | Hildegard Bechtler |
 | Sound Design | Rich Walsh |
+| Sound Designer | Rich Walsh |
 | assistant lighting designer | Jared Sayeg |
 | assistant sound designer | Bill Lewis |
 | costume designer | Hildegard Bechtler |
@@ -462,12 +505,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Company Manager | Brig Berney |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Stage Manager | David Hyslop, Thomas Vowles |
 | advertising | Jon Bierman |
 | company manager | Brig Berney |
@@ -562,5 +605,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Primo (film)](https://en.wikipedia.org/wiki/Primo_%28film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/primo-394730): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

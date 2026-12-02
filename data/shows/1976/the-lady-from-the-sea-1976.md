@@ -105,6 +105,10 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "playwright"
       name: "Henrik Ibsen"
@@ -153,6 +157,22 @@ people:
       role: "Sound Design"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Peaslee"
+      person_id: "93038"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -188,6 +208,12 @@ people:
     - role: "Circle in the Square Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,6 +350,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
@@ -340,9 +367,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | Sound Design | Richard Peaslee |
+| Sound Designer | Richard Peaslee |
 | lighting designer | Thomas Skelton |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -359,6 +390,8 @@ No guest appearances recorded.
 | --- | --- |
 | Circle in the Square General Press Representative | Merle Debuskey |
 | Circle in the Square Press Representative | Susan L Schulman |
+| Company Manager | William Conn |
+| Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi, Randall Brooks |
 | circle in the square general press representative | Merle Debuskey |
 | circle in the square press representative | Susan L Schulman |
@@ -415,4 +448,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady from the Sea](https://en.wikipedia.org/wiki/The_Lady_from_the_Sea) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-lady-from-the-sea-3979): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

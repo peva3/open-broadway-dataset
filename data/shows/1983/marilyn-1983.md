@@ -459,6 +459,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jim Dougherty"
+      performer: "James Haskins"
+      person_id: "51629"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Norma Jean"
+      performer: "Sarah Litzsinger"
+      person_id: "98759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -502,12 +514,76 @@ people:
       role: "Musical Supervisor"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Composer"
+      name: "Jeanne Napoli"
+      person_id: "54011"
+    - department: "music"
+      role: "Composer"
+      name: "Doug Frank"
+      person_id: "pbp-dougfrank"
+    - department: "music"
+      role: "Composer"
+      name: "Gary Portnoy"
+      person_id: "pbp-garyportnoy"
+    - department: "music"
+      role: "Composer"
+      name: "Beth Lawrence"
+      person_id: "pbp-bethlawrence"
+    - department: "music"
+      role: "Composer"
+      name: "Norman Thalheimer"
+      person_id: "85504"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jeanne Napoli"
+      person_id: "54011"
+    - department: "music"
+      role: "Lyricist"
+      name: "Doug Frank"
+      person_id: "pbp-dougfrank"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gary Portnoy"
+      person_id: "pbp-garyportnoy"
+    - department: "music"
+      role: "Lyricist"
+      name: "Beth Lawrence"
+      person_id: "pbp-bethlawrence"
+    - department: "music"
+      role: "Lyricist"
+      name: "Norman Thalheimer"
+      person_id: "85504"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steven Margoshes"
+      person_id: "101686"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Brohn"
+      person_id: "11056"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Alan Leichtling"
+      person_id: "1863"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Steven Margoshes"
+      person_id: "101686"
     - department: "writing"
       role: "libretto"
       name: "Patricia Michaels"
       person_id: "87055"
     - department: "writing"
       role: "Libretto"
+      name: "Patricia Michaels"
+      person_id: "87055"
+    - department: "writing"
+      role: "Libretto by"
       name: "Patricia Michaels"
       person_id: "87055"
     - department: "direction"
@@ -586,6 +662,34 @@ people:
       role: "Marilyn's Wigs Maintained"
       name: "Joseph Dal Corso"
       person_id: "59522"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Marilyn's Make-Up Design by"
+      name: "Vince Bonelli"
+      person_id: "pbp-vincebonelli"
+    - department: "design"
+      role: "Marilyn's wigs maintained by"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
   producers:
     - role: "associate producer"
       name: "France Weiner"
@@ -650,6 +754,15 @@ people:
     - role: "Consulting Producer"
       name: "Janet Robinson"
       person_id: "52937"
+    - role: "Producer"
+      name: "Harper Sibley"
+      person_id: "43500"
+    - role: "Producer"
+      name: "June Curtis"
+      person_id: "61403"
+    - role: "Producer"
+      name: "Renee Blau"
+      person_id: "pbp-reneeblau"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -720,6 +833,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -880,6 +996,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Destiny | Deborah Dotson | Understudy/Swing |
 | Destiny | Michael Rivera | Understudy/Swing |
 | Destiny; Tommy | Mark Ziebell | Understudy/Swing |
+| Jim Dougherty | James Haskins | Understudy/Swing |
 | Jim Dougherty | Jamie Haskins | Understudy/Swing |
 | Joe DiMaggio | Gary Michael Davies | Understudy/Swing |
 | Norma Jean / Marilyn Monroe | Marguerite Lowell | Understudy/Swing |
@@ -887,6 +1004,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sis | Christine Gradl | Understudy/Swing |
 | Swing | Ivson Polk | Understudy/Swing |
 | Swing | Maryellen Scilla | Understudy/Swing |
+| Young Norma Jean | Sarah Litzsinger | Understudy/Swing |
 | Young Norma Jean | Sarah E. Litzsinger | Understudy/Swing |
 
 ## Cast Replacements
@@ -902,10 +1020,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Alan Leichtling, Donald Johnston |
+| Additional orchestrations by | Alan Leichtling, Donald Johnston |
 | Assistant Conductor | Donald Rebic |
+| Composer | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
+| Lyricist | Beth Lawrence, Doug Frank, Gary Portnoy, Jeanne Napoli, Norman Thalheimer |
 | Music Orchestrations | William David Brohn |
-| Musical Director | Steve Margoshes |
-| Musical Supervisor | Steve Margoshes |
+| Music orchestrated by | Bill Brohn |
+| Musical Director | Steve Margoshes, Steven Margoshes |
+| Musical Supervisor | Steve Margoshes, Steven Margoshes |
 | assistant conductor | Donald Rebic |
 | composer/lyricist | Norman Thalheimer |
 | orchestrator | Bill Brohn |
@@ -928,12 +1050,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Marcia Madeira |
+| Lighting Designer | Marcia Madeira |
 | Marilyn's Make-Up Design | Vince Bonelli |
+| Marilyn's Make-Up Design by | Vince Bonelli |
 | Marilyn's Wigs Maintained | Joseph Dal Corso |
+| Marilyn's wigs maintained by | Joseph Dal Corso |
 | Scenic Design | Tom H John |
+| Scenic Designer | Tom H John |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Joseph G Aulisi |
 | hair designer | Phyllis Della |
 | lighting designer | Marcia Madeira |
@@ -947,7 +1076,7 @@ No guest appearances recorded.
 | Associate Producer | France Weiner, Paul Faske, Peter Duke |
 | Co-Producer | Harper Sibley, June Curtis, Renee Blau |
 | Consulting Producer | Janet Robinson |
-| Producer | Arnold Bruck, Dolores Quinton, James Kabler, John Ricciardelli, Joseph DioGuardi, Leo Rosenthal, Malcolm Cooke, Tom Kaye, William May |
+| Producer | Arnold Bruck, Dolores Quinton, Harper Sibley, James Kabler, John Ricciardelli, Joseph DioGuardi, June Curtis, Leo Rosenthal, Malcolm Cooke, Renee Blau, Tom Kaye, William May |
 | associate producer | France Weiner |
 | consulting producer | Janet Robinson |
 | producer | Leo Rosenthal |
@@ -967,7 +1096,7 @@ No guest appearances recorded.
 | General Press Representative | Shirley+Herz+Associates |
 | Juvenile Casting | Audrey Stier Adams |
 | Press Associate | Peter Cromarty, Sam Rudy |
-| Production Stage Manager | Steven Zweigbaum |
+| Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 | advertising | Ash  LeDonne |
 | assistant company manager | Thomas P Santopietro |
@@ -1044,4 +1173,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marilyn-4239): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

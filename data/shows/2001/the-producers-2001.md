@@ -609,6 +609,144 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ulla"
+      performer: "Angie L Schworer"
+      person_id: "5037"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Angie C. Creighton"
+      person_id: "pbp-angieccreighton"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Gray"
+      person_id: "51578"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Justin Greer"
+      person_id: "61569"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stacey Todd Holt"
+      person_id: "100750"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Liz McKendry"
+      person_id: "pbp-lizmckendry"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joel Newsome"
+      person_id: "pbp-joelnewsome"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Larry Raben"
+      person_id: "64777"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jason Patrick Sands"
+      person_id: "53172"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patrick Wetzel"
+      person_id: "87275"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Courtney Young"
+      person_id: "19917"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Jennifer Paige Chambers"
+      person_id: "54580"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Ida Leigh Curtis"
+      person_id: "ibdbp-idaleighcurtis"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Bialystock, Franz Liebkind, Roger De Bris"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Charley Izabella King"
+      person_id: "pbp-charleyizabellaking"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Bialystock, Franz Liebkind, Roger De Bris"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Bloom"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Katrina Loncaric"
+      person_id: "pbp-katrinaloncaric"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Bialystock, Franz Liebkind, Roger De Bris"
+      performer: "Mark Lotito"
+      person_id: "74713"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Bialystock"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Sarrah Strimel"
+      person_id: "98845"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Tracy Terstriep"
+      person_id: "106089"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -660,8 +798,44 @@ people:
       role: "Vocal Arrangements"
       name: "Patrick Brady"
       person_id: "87151"
+    - department: "music"
+      role: "Composer"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick S Brady"
+      person_id: "87255"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Patrick S Brady"
+      person_id: "87255"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Uncredited orchestrations by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick S Brady"
+      person_id: "87255"
     - department: "writing"
       role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - department: "writing"
+      role: "Book Writer"
       name: "Thomas Meehan"
       person_id: "104650"
     - department: "direction"
@@ -812,6 +986,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Philip S Rosenberg"
       person_id: "89837"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dave Peterson"
+      person_id: "21434"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
   producers:
     - role: "producer"
       name: "Harvey Weinstein"
@@ -855,6 +1085,12 @@ people:
     - role: "Associate Producer"
       name: "Lynn Landis"
       person_id: "70447"
+    - role: "Producer"
+      name: "SFX Theatrical Group"
+      person_id: "97725"
+    - role: "Producer"
+      name: "The Frankel-Baruch-Viertel-Routh Group"
+      person_id: "ibdbp-thefrankelbaruchviertelrouthgroup"
   crew:
     - role: "assistant stage manager"
       name: "Alexis Shorter"
@@ -915,7 +1151,7 @@ people:
       person_id: "78752"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Promotions/Marketing"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
@@ -931,6 +1167,24 @@ people:
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "Assistant Stage Manager"
+      name: "Alexis Shorter"
+      person_id: "2820"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Promotions/Marketing"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
+    - role: "Press Associate"
+      name: "Joe Perrotta"
+      person_id: "56464"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -1050,7 +1304,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Karen M. Karlsrud"
-      person_id: "pbp-karenmkarlsrud"
+      person_id: "ibdbp-karenmkarlsrud"
       chair: null
     - instrument: "Woodwinds"
       performer: "Steven J Greenfield"
@@ -1091,6 +1345,38 @@ people:
     - instrument: "Woodwinds"
       performer: "Christine MacDonnell"
       person_id: "17943"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Steven J Greenfield"
+      person_id: "101661"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Jay Hassler"
+      person_id: "pbp-jayhassler"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Alva F. Hunt"
+      person_id: "ibdbp-alvafhunt"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Nick Marchione"
+      person_id: "ibdbp-nickmarchione"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Tim Sessions"
+      person_id: "104998"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley D. Horne"
+      person_id: "ibdbp-ashleydhorne"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3570,10 +3856,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -3691,15 +3977,38 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Franz Liebkind; Leo Bloom | Jeffry Denman | Understudy/Swing |
+| Leo Bloom | Matt Loehr | Understudy/Swing |
+| Max Bialystock | Bill Nolte | Understudy/Swing |
 | Max Bialystock | Ray Wills | Understudy/Swing |
+| Max Bialystock, Franz Liebkind, Roger De Bris | John Treacy Egan | Understudy/Swing |
+| Max Bialystock, Franz Liebkind, Roger De Bris | Kevin Ligon | Understudy/Swing |
+| Max Bialystock, Franz Liebkind, Roger De Bris | Mark Lotito | Understudy/Swing |
 | Max Bialystock; Roger De Bris | Brad Oscar | Understudy/Swing |
 | Swing | Adrienne Gibbons | Understudy/Swing |
 | Swing | Christina Marie Norrup | Understudy/Swing |
 | Swing; Carmen Ghia; Leo Bloom | Jamie LaVerdiere | Understudy/Swing |
 | Swing; Carmen Ghia; Roger De Bris | Brad Musgrove | Understudy/Swing |
 | Swing; Franz Liebkind; Roger De Bris | Jim Borstelmann | Understudy/Swing |
+| Ulla | Tracy Terstriep | Understudy/Swing |
 | Ulla | Ida Gilliams | Understudy/Swing |
+| Ulla | Angie L Schworer | Understudy/Swing |
 | Ulla | Angie Schworer | Understudy/Swing |
+| Ulla | Jennifer Paige Chambers | Understudy/Swing |
+| Ulla | Jenny Lynn Suckling | Understudy/Swing |
+| Ulla | Sarrah Strimel | Understudy/Swing |
+| Ulla | Ida Leigh Curtis | Understudy/Swing |
+| Ulla | Charley Izabella King | Understudy/Swing |
+| Ulla | Katrina Loncaric | Understudy/Swing |
+| Understudy/Swing | Stacey Todd Holt | Understudy/Swing |
+| Understudy/Swing | Courtney Young | Understudy/Swing |
+| Understudy/Swing | James Gray | Understudy/Swing |
+| Understudy/Swing | Jason Patrick Sands | Understudy/Swing |
+| Understudy/Swing | Justin Greer | Understudy/Swing |
+| Understudy/Swing | Larry Raben | Understudy/Swing |
+| Understudy/Swing | Patrick Wetzel | Understudy/Swing |
+| Understudy/Swing | Angie C. Creighton | Understudy/Swing |
+| Understudy/Swing | Joel Newsome | Understudy/Swing |
+| Understudy/Swing | Liz McKendry | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3762,12 +4071,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | David Gursky, Phil Reno |
-| Conductor | Patrick Brady |
+| Composer | Mel Brooks |
+| Conductor | Patrick Brady, Patrick S Brady |
+| Lyricist | Mel Brooks |
 | Music Director | Patrick Brady |
+| Musical Director | Patrick S Brady |
 | Musical Supervisor | Glen Kelly |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | Uncredited Orchestrations | Larry Blank |
+| Uncredited orchestrations by | Larry Blank |
 | Vocal Arrangements | Patrick Brady |
+| Vocal arrangements by | Patrick S Brady |
 | composer | Mel Brooks |
 | music arranger | Glen Kelly |
 | musical director | Patrick S Brady |
@@ -3793,18 +4108,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tom Beall |
 | Assistant Costume Designer | Thomas M Beall |
+| Assistant Lighting Design | Mick Smith, Paul Miller, Philip Rosenberg |
 | Assistant Lighting Designer | Mick Smith, Philip S Rosenberg |
+| Assistant Scenic Design | Atkin Pace, Thomas Peter Sarr |
 | Assistant Set Designer | Atkin Pace |
+| Associate Costume Design | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
+| Associate Scenic Design | Dave Peterson |
 | Associate Set Designer | David Peterson |
 | Associate Sound Design | John Shivers |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | First Assistant Lighting Designer | Paul Miller |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | Wig & Hair Design | Paul Huntley |
 | assistant costume designer | Tom Beall |
 | assistant lighting designer | Mick Smith |
@@ -3824,7 +4150,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Frederic H Mayerson, Lynn Landis, Rhoda Mayerson |
-| Producer | Bob Weinstein, Clear Channel Entertainment, Harvey Weinstein, Mel Brooks, Rick Steiner, Robert F.X. Sillerman, Rocco Landesman, The RFBV Group |
+| Producer | Bob Weinstein, Clear Channel Entertainment, Harvey Weinstein, Mel Brooks, Rick Steiner, Robert F.X. Sillerman, Rocco Landesman, SFX Theatrical Group, The Frankel-Baruch-Viertel-Routh Group, The RFBV Group |
 | associate producer | Rhoda Mayerson |
 | producer | Harvey Weinstein |
 | producer (in association with) | James D Stern |
@@ -3833,16 +4159,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | Casey Aileen Rafter, Àra Marx |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | Alexis Shorter, Casey Aileen Rafter, Àra Marx |
 | Associate Company Manager | Jackie Newman |
 | Casting | Johnson Liff Associates, The TRC Company |
 | Company Manager | Kathy Lowe |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rick Miramontez |
+| Press Associate | Bill Coyle, Joe Perrotta |
+| Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman, Rick Miramontez |
 | Production Stage Manager | Steven Zweigbaum |
-| Promotions/Marketing | TMG - The Marketing Group |
+| Promotions/Marketing | TMG - The Marketing Group, The Marketing Group |
 | Stage Manager | Ira Mont |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Alexis Shorter |
@@ -3865,9 +4192,10 @@ No guest appearances recorded.
 | Keyboard | Phil Reno |
 | Percussion | Benjamin Herman |
 | String Bass | John Arbo, Robert Renino |
-| Tenor Trombone | Dan Levine, Timothy Sessions |
-| Trumpet | David Rogers, Frank Greene, Nicholas Marchione |
-| Violin | Ashley Horne, Helen Kim, Karen M. Karlsrud, Louise Owen |
+| Tenor Trombone | Dan Levine, Tim Sessions, Timothy Sessions |
+| Trumpet | David Rogers, Frank Greene, Nicholas Marchione, Nick Marchione |
+| Violin | Ashley D. Horne, Ashley Horne, Helen Kim, Karen M. Karlsrud, Louise Owen |
+| Woodwind | Alva F. Hunt, Frank Santagata, Jay Hassler, Steven J Greenfield, Vincent DellaRocca |
 | Woodwinds | Alva Hunt, Christine MacDonnell, Frank Santagata, Jay Hassler, Steven J Greenfield, Vincent DellaRocca |
 | bass trombone | Chris Olness |
 | cello | Leo Grinhauz |
@@ -4008,6 +4336,7 @@ At the auditions for the role of Hitler, Roger rejects one actor after another i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Producers (musical)](https://en.wikipedia.org/wiki/The_Producers_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-producers-12826): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

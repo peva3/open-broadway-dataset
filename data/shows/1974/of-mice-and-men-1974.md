@@ -100,7 +100,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Curley's Wife"
+      performer: "Linda Martin"
+      person_id: "67790"
+      covers: null
+      start: null
+      end: null
+    - character: "Candy"
+      performer: "David Clarke"
+      person_id: "21619"
+      covers: null
+      start: null
+      end: null
+    - character: "George"
+      performer: "Pat Corley"
+      person_id: "86780"
+      covers: null
+      start: null
+      end: null
+    - character: "Lennie, Crooks"
+      performer: "Frankie Faison"
+      person_id: "ibdbp-frankiefaison"
+      covers: null
+      start: null
+      end: null
+    - character: "Carlson, Whit, Slim, The Boss"
+      performer: "Lanny Flaherty"
+      person_id: "64602"
+      covers: null
+      start: null
+      end: null
+    - character: "Curley"
+      performer: "James Staley"
+      person_id: "52172"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +146,10 @@ people:
       person_id: "74651"
     - department: "music"
       role: "Incidental Music"
+      name: "Mark Hardwick"
+      person_id: "74651"
+    - department: "music"
+      role: "Incidental music by"
       name: "Mark Hardwick"
       person_id: "74651"
     - department: "writing"
@@ -144,6 +184,18 @@ people:
       role: "Lighting Design"
       name: "William and Jean Eckart"
       person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -167,6 +219,9 @@ people:
     - role: "General Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "General Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -203,10 +258,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -272,7 +325,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Candy | David Clarke | Understudy/Swing |
+| Carlson, Whit, Slim, The Boss | Lanny Flaherty | Understudy/Swing |
+| Curley | James Staley | Understudy/Swing |
+| Curley's Wife | Linda Martin | Understudy/Swing |
+| George | Pat Corley | Understudy/Swing |
+| Lennie, Crooks | Frankie Faison | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -287,6 +347,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Mark Hardwick |
+| Incidental music by | Mark Hardwick |
 | composer (incidental music) | Mark Hardwick |
 
 ## Direction and Choreography
@@ -301,8 +362,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William and Jean Eckart |
+| Costume Designer | William and Jean Eckart |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -319,7 +383,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | James Mennen |
 | General Manager | Leonard A Mulhern |
-| General Press Representative | Seymour Krawitz |
+| General Press Representative | Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Harry Young |
 
 ## Orchestra
@@ -350,17 +414,17 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/of-mice-and-men-brooks-atkinson-theatre-vault-0000008034): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/of-mice-and-men-3709): opening-night credits, orchestra and understudies.

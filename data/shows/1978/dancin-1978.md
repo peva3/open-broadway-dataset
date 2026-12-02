@@ -237,6 +237,14 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Conductor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -255,6 +263,10 @@ people:
       person_id: "11992"
     - department: "direction"
       role: "Additional Choreography"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Additional Choreography by"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "design"
@@ -291,6 +303,26 @@ people:
       person_id: "562"
     - department: "design"
       role: "Hair Design"
+      name: "Romaine Green"
+      person_id: "95573"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
       name: "Romaine Green"
       person_id: "95573"
   producers:
@@ -432,6 +464,10 @@ people:
     - instrument: "Keyboard 2"
       performer: "Myles Chase"
       person_id: "83101"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Art Baron"
+      person_id: "6775"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -587,12 +623,12 @@ people:
       person_id: "96409"
       character: "Performer"
     - role: "Replacement Performer"
-      name: "Cliff de Raita"
-      person_id: "pbp-cliffderaita"
+      name: "Gail Mae Ferguson"
+      person_id: "ibdbp-gailmaeferguson"
       character: "Performer"
     - role: "Replacement Performer"
-      name: "Gail Mae Ferguson"
-      person_id: "pbp-gailmaeferguson"
+      name: "Cliff de Raita"
+      person_id: "pbp-cliffderaita"
       character: "Performer"
     - role: "Replacement Performer"
       name: "Chet Walker"
@@ -833,10 +869,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -946,8 +982,8 @@ No understudies, standbys or swings recorded.
 | Performer | Robert La Fosse | Replacement Performer |
 | Performer | Robert Warners | Replacement Performer |
 | Performer | Ross Miles | Replacement Performer |
-| Performer | Cliff de Raita | Replacement Performer |
 | Performer | Gail Mae Ferguson | Replacement Performer |
+| Performer | Cliff de Raita | Replacement Performer |
 | Performer; Dance Alternate | Chet Walker | Replacement Performer |
 
 ## Guest Appearances
@@ -959,7 +995,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Nicholas Archer |
+| Conductor | Gordon Lowry Harrell |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | associate conductor | Nicholas Archer |
 | composer | Harry Warren |
 | composer/lyricist | Cynthia Weil |
@@ -971,6 +1009,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Christopher Chadman |
+| Additional Choreography by | Christopher Chadman |
 | Choreographer | Bob Fosse |
 | Director | Bob Fosse |
 | choreographer (additional choreography) | Christopher Chadman |
@@ -981,10 +1020,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Hair Design | Romaine Green |
+| Hair Designer | Romaine Green |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Willa Kim |
 | hair designer | Romaine Green |
 | scenic designer | Peter Larkin |
@@ -1031,7 +1075,7 @@ No guest appearances recorded.
 | Drums | Allen Herman |
 | Keyboard 2 | Myles Chase |
 | Piano | Peter Phillips |
-| Trombone | Arthur Baron |
+| Trombone | Art Baron, Arthur Baron |
 | Trumpet | Lew Soloff |
 | bass | David Moore |
 | clarinet | William Shadel |
@@ -1113,5 +1157,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dancin'](https://en.wikipedia.org/wiki/Dancin%27) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dancin-4051): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

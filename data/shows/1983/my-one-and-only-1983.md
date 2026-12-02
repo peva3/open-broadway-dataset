@@ -403,6 +403,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ciscoe Bruton II"
+      person_id: "18282"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eileen Casey"
+      person_id: "28730"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patti D'Beck"
+      person_id: "87343"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Walter Hook"
+      person_id: "109117"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Billy Buck Chandler"
+      performer: "Jeff Calhoun"
+      person_id: "54150"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey"
+      performer: "Kerry Casserly"
+      person_id: "63563"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Magix"
+      performer: "Luther Fontaine"
+      person_id: "70248"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Herbert"
+      performer: "Niki Harris"
+      person_id: "84835"
+      covers: null
+      start: null
+      end: null
+    - character: "Edith Herbert"
+      performer: "Susan Hartley"
+      person_id: "102106"
+      covers: null
+      start: null
+      end: null
+    - character: "Rt. Rev. J.D. Montgomery"
+      performer: "Judd Jones"
+      person_id: "60645"
+      covers: null
+      start: null
+      end: null
+    - character: "Rt. Rev. J.D. Montgomery"
+      performer: "Ken Leigh Rogers"
+      person_id: "63184"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey"
+      performer: "Karen Tamburrelli"
+      person_id: "61842"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -438,10 +510,30 @@ people:
       role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Stone"
       person_id: "89439"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Timothy S. Mayer"
+      person_id: "pbp-timothysmayer"
     - department: "direction"
       role: "associate choreographer"
       name: "Baayork Lee"
@@ -474,6 +566,14 @@ people:
       role: "Associate Choreographer"
       name: "Baayork Lee"
       person_id: "8018"
+    - department: "direction"
+      role: "Director"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Tune"
+      person_id: "105772"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -538,6 +638,34 @@ people:
       role: "Make-Up Design"
       name: "Anthony Clavet"
       person_id: "6147"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anthony Clavet"
+      person_id: "6147"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
   producers:
     - role: "associate producer"
       name: "Jonathan Farkas"
@@ -566,6 +694,12 @@ people:
     - role: "Associate Producer"
       name: "Jonathan Farkas"
       person_id: "59125"
+    - role: "For his generous support, the producers gratefully acknowledge"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - role: "For her generous support, the producers gratefully acknowledge"
+      name: "Leonore Gershwin"
+      person_id: "ibdbp-leonoregershwin"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -609,6 +743,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1031,10 +1168,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1123,13 +1260,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Captain Billy Buck Chandler | Jeff Calhoun | Understudy/Swing |
 | Captain Billy Buck Chandler; Prince Nicolai Erraclyovitch Tchatchavadze | Ronald Young | Understudy/Swing |
+| Edith Herbert | Susan Hartley | Understudy/Swing |
 | Edith Herbert | Nana Visitor | Understudy/Swing |
+| Edith Herbert | Niki Harris | Understudy/Swing |
 | Mickey | Jill Cook | Understudy/Swing |
+| Mickey | Karen Tamburrelli | Understudy/Swing |
+| Mickey | Kerry Casserly | Understudy/Swing |
 | Mr. Magix | David Jackson | Understudy/Swing |
+| Mr. Magix | Luther Fontaine | Understudy/Swing |
+| Rt. Rev. J.D. Montgomery | Judd Jones | Understudy/Swing |
+| Rt. Rev. J.D. Montgomery | Ken Leigh Rogers | Understudy/Swing |
 | Rt. Rev. J.D. Montgomery | Leon Morenzie | Understudy/Swing |
 | Swing | Melvin Washington | Understudy/Swing |
 | Swing | Merilee Magnuson | Understudy/Swing |
+| Understudy/Swing | Walter Hook | Understudy/Swing |
+| Understudy/Swing | Ciscoe Bruton II | Understudy/Swing |
+| Understudy/Swing | Eileen Casey | Understudy/Swing |
+| Understudy/Swing | Patti D'Beck | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1168,7 +1317,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Music Orchestrations | Michael Gibson |
+| Orchestrator | Michael Gibson |
 | composer | George Gershwin |
 | conductor | Adrian Bailey |
 | dance music arranger | Peter Larson |
@@ -1184,6 +1336,7 @@ No guest appearances recorded.
 | Associate Choreographer | Baayork Lee |
 | Associate Director | Phillip Oesterman |
 | Choreographer | Thommie Walsh, Tommy Tune |
+| Director | Thommie Walsh, Tommy Tune |
 | Staging | Thommie Walsh, Tommy Tune |
 | associate choreographer | Baayork Lee |
 | director (staging) | Thommie Walsh |
@@ -1193,13 +1346,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rita Ryack |
+| Costume Designer | Rita Ryack |
 | Lighting Design | Marcia Madeira |
+| Lighting Designer | Marcia Madeira |
 | Make-Up Design | Anthony Clavet |
+| Make-up Designer | Anthony Clavet |
 | Projection Consultant | Westerfield / Quitt Productions, Ltd. |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Adrianne Lobel |
+| Scenic Designer | Adrianne Lobel |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Rita Ryack |
 | lighting designer | Marcia Madeira |
 | make-up designer | Anthony Clavet |
@@ -1214,6 +1374,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jonathan Farkas |
+| For her generous support, the producers gratefully acknowledge | Leonore Gershwin |
+| For his generous support, the producers gratefully acknowledge | Ira Gershwin |
 | Producer | Francine LeFrak, Kenneth-Mark Productions, King Street Productions, Lewis Allen, Paramount Theatre Productions |
 | associate producer | Jonathan Farkas |
 | producer | Paramount Theatre Productions |
@@ -1223,7 +1385,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Betty Lynd |
 | Casting | Hughes / Moss Casting |
 | General Manager | Joseph P. Harris Associates |
@@ -1334,5 +1496,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My One and Only (musical)](https://en.wikipedia.org/wiki/My_One_and_Only_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-one-and-only-4221): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

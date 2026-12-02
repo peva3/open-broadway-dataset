@@ -122,6 +122,10 @@ people:
       role: "Playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -186,6 +190,26 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "sound designer"
       name: "Clive Goodwin"
@@ -250,6 +274,50 @@ people:
       role: "Assistant Set Designer"
       name: "Frank McCullough"
       person_id: "35747"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Emma Wilk"
+      person_id: "30924"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
   producers:
     - role: "producer"
       name: "Ryan Murphy"
@@ -306,6 +374,24 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"Long Day's Journey Into Night\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -682,10 +768,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -769,6 +855,11 @@ No music credits recorded.
 | Fight Director | J David Brimmer |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
 | Managing Director, Roundabout Theatre Company | Harold Wolpert |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Associate Managing Director | Steve Dow |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
+| Roundabout Founding Director | Gene Feist |
 | director | Jonathan Kent |
 | fight director | J David Brimmer |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -779,16 +870,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Evan Adamson, Frank McCullough |
 | Assistant Set Designer | Evan Adamson, Frank McCullough |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Sound Design | Emma Wilk |
 | Associate Sound Designer | Emma Wilk |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Make-up Designer | Tommy Kurzman |
 | Makeup Design | Tommy Kurzman |
 | Scenic Design | Tom Pye |
+| Scenic Designer | Tom Pye |
 | Sound Design | Clive Goodwin |
+| Sound Designer | Clive Goodwin |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Tom Watson |
 | lighting designer | Natasha Katz |
@@ -807,14 +908,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan |
+| "Long Day's Journey Into Night" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Faye Armon-Troncoso |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Stephen Milosevich |
@@ -903,6 +1006,7 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/long-days-journey-into-night-501115): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

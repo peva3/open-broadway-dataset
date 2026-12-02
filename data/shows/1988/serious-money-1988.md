@@ -266,6 +266,14 @@ people:
       role: "Director"
       name: "Max Stafford Clark"
       person_id: "77418"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Bonnie Mark"
+      person_id: "12432"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Hettie Macdonald"
+      person_id: "46922"
     - department: "design"
       role: "scenic designer"
       name: "Peter Hartwell"
@@ -288,6 +296,22 @@ people:
       person_id: "93320"
     - department: "design"
       role: "Miss Nelligan's Wig"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Hartwell"
+      person_id: "89212"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Hartwell"
+      person_id: "89212"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Miss Nelligan's wig by"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -367,6 +391,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,6 +582,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Bonnie Mark, Hettie Macdonald |
 | Director | Max Stafford Clark |
 | assistant to the director (london) | Hettie Macdonald |
 | assistant to the director (new york) | Bonnie Mark |
@@ -565,9 +593,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peter Hartwell |
+| Costume Designer | Peter Hartwell |
 | Lighting Design | Rick Fisher |
+| Lighting Designer | Rick Fisher |
 | Miss Nelligan's Wig | Paul Huntley |
+| Miss Nelligan's wig by | Paul Huntley |
 | Scenic Design | Peter Hartwell |
+| Scenic Designer | Peter Hartwell |
 | lighting designer | Rick Fisher |
 | scenic designer | Peter Hartwell |
 
@@ -587,7 +619,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Associate Company Manager | Mary Miller |
 | Casting | James Mulkin, Rosemarie Tichler |
 | Company Manager | Steven H David |
@@ -671,5 +703,6 @@ The plot ends with Greville Todd in jail, Corman appointed as a Lord, and Scilla
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Serious Money](https://en.wikipedia.org/wiki/Serious_Money) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/serious-money-4493): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

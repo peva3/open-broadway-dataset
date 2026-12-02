@@ -228,6 +228,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tess Goode"
+      performer: "Nile Lanning"
+      person_id: "pbp-nilelanning"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -237,6 +243,10 @@ people:
       person_id: "109717"
     - department: "writing"
       role: "Playwright"
+      name: "Wendy Wasserstein"
+      person_id: "109717"
+    - department: "writing"
+      role: "Writer"
       name: "Wendy Wasserstein"
       person_id: "109717"
     - department: "direction"
@@ -331,6 +341,34 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Guy Sherman"
+      person_id: "42374"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Antonio Soddu"
+      person_id: "6380"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1041,10 +1079,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1114,6 +1152,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mervyn Kant; Nicholas Pym | Stan Lachow | Understudy/Swing |
 | Pfeni Rosensweig; Sara Goode | Robin Moseley | Understudy/Swing |
 | Tess Goode | Chiara Peacock | Understudy/Swing |
+| Tess Goode | Nile Lanning | Understudy/Swing |
 | Tom Valiunus | Jonathan Friedman | Understudy/Swing |
 
 ## Cast Replacements
@@ -1150,11 +1189,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Antonio Soddu |
+| Hair Designer | Antonio Soddu |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation, Guy Sherman |
+| Sound Designer | Aural Fixation, Guy Sherman |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | hair designer | Antonio Soddu |
 | lighting designer | Pat Collins |
@@ -1266,6 +1311,7 @@ Sara, who lives in London, is a representative for a major Hong Kong bank and is
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sisters Rosensweig](https://en.wikipedia.org/wiki/The_Sisters_Rosensweig) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-sisters-rosensweig-4707): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -189,6 +189,30 @@ people:
       role: "Make-Up Design"
       name: "Ron Abrams"
       person_id: "95597"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Women's Hair Design by"
+      name: "Ron Abrams"
+      person_id: "95597"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ron Abrams"
+      person_id: "95597"
   producers:
     - role: "associate producer"
       name: "Michael Sanders"
@@ -260,6 +284,15 @@ people:
     - role: "Advertising"
       name: "Fisher &amp; Co."
       person_id: "pbp-fisherampco"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
+    - role: "Advertising"
+      name: "Fisher  Co"
+      person_id: "33787"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,10 +520,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -568,11 +601,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Make-Up Design | Ron Abrams |
+| Make-up Designer | Ron Abrams |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | Women's Hair Design | Ron Abrams |
+| Women's Hair Design by | Ron Abrams |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Richard Nelson |
 | make-up designer | Ron Abrams |
@@ -592,10 +631,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher &amp; Co. |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Advertising | Fisher  Co, Fisher &amp; Co. |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Susan Gustafson |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Jim Sapp, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Steven Beckler |
 | Stage Manager | Phil DiMaggio |
@@ -679,6 +718,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/precious-sons-4401): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

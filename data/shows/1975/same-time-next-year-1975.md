@@ -71,6 +71,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "George"
+      performer: "Peter DeMaio"
+      person_id: "89105"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,6 +128,22 @@ people:
       role: "Hair Design"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "associate producer"
       name: "Ben Rosenberg"
@@ -141,6 +163,12 @@ people:
     - role: "Producer"
       name: "Palladium Productions"
       person_id: "pbp-palladiumproductions"
+    - role: "Associate Producer"
+      name: "Ben Rosenberg"
+      person_id: "9282"
+    - role: "Associate Producer"
+      name: "Warren Crane"
+      person_id: "109491"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -184,6 +212,12 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -410,10 +444,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -461,6 +495,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Doris | Rochelle Oliver | Understudy/Swing |
 | George | Joe Ponazecki | Understudy/Swing |
+| George | Peter DeMaio | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -496,9 +531,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Steve Atha |
+| Hair Designer | Steve Atha |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Jane Greenwood |
 | hair designer | Steve Atha |
 | lighting designer | Tharon Musser |
@@ -508,6 +547,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Ben Rosenberg, Warren Crane |
 | Producer | Dasha Epstein, Edward L Schuman, Morton Gottlieb, Palladium Productions |
 | associate producer | Ben Rosenberg |
 | producer | Edward L Schuman |
@@ -516,10 +556,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Press Representative | Milly Schoenbaum |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Kate Pollock |
@@ -591,5 +631,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Same Time, Next Year (play)](https://en.wikipedia.org/wiki/Same_Time%2C_Next_Year_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/same-time-next-year-3735): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

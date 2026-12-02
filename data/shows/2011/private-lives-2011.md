@@ -150,6 +150,10 @@ people:
       role: "Movement Director"
       name: "Scarlett Mackmin"
       person_id: "98904"
+    - department: "direction"
+      role: "Director"
+      name: "Sir Richard Eyre"
+      person_id: "ibdbp-sirrichardeyre"
     - department: "design"
       role: "lighting designer"
       name: "David Howe"
@@ -194,6 +198,34 @@ people:
       role: "Associate Lighting Designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
   producers:
     - role: "producer"
       name: "Duncan C Weldon"
@@ -222,6 +254,15 @@ people:
     - role: "Producer"
       name: "David Mirvish"
       person_id: "22070"
+    - role: "Producer"
+      name: "Duncan C. Weldon & Paul Elliott"
+      person_id: "ibdbp-duncancweldonpaulelliott"
+    - role: "Producer"
+      name: "Terri & Timothy Childs"
+      person_id: "ibdbp-territimothychilds"
+    - role: "Producer"
+      name: "Bill Ballard"
+      person_id: "pbp-billballard"
   crew:
     - role: "Production Manager"
       name: "Patrick Molony"
@@ -248,6 +289,24 @@ people:
       name: "Kelly Guiod"
       person_id: "pbp-kellyguiod"
     - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital & Interactive Marketing by"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra: []
@@ -440,7 +499,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Director | Anna Ledwich |
-| Director | Richard Eyre |
+| Director | Richard Eyre, Sir Richard Eyre |
 | Fight Director | Alison De Burgh |
 | Movement Director | Scarlett Mackmin |
 | associate director | Anna Ledwich |
@@ -452,13 +511,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Costume Design | Rob Howell |
+| Costume Designer | Rob Howell |
 | Hair Design | Campbell Young Associates, Luc Verschueren |
+| Hair Designer | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | David Howe |
+| Lighting Designer | David Howe |
 | Scenic Design | Rob Howell |
+| Scenic Designer | Rob Howell |
 | Sound Design UK | Jason Barnes |
 | Sound Design US | Christopher Cronin |
+| Sound Designer | Chris Cronin |
 | lighting designer | David Howe |
 | scenic designer | Rob Howell |
 | sound designer | Jason Barnes |
@@ -467,17 +532,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | David Mirvish, Duncan C Weldon, Paul Elliott, Sonia Friedman Productions, Terri B. Childs, Theatre Royal Bath, Timothy Childs, William O.S. Ballard |
+| Producer | Bill Ballard, David Mirvish, Duncan C Weldon, Duncan C. Weldon & Paul Elliott, Paul Elliott, Sonia Friedman Productions, Terri & Timothy Childs, Terri B. Childs, Theatre Royal Bath, Timothy Childs, William O.S. Ballard |
 | producer | Duncan C Weldon |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Company Manager | Cathy Kwon |
+| Digital & Interactive Marketing by | AKA |
+| General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Manager | Patrick Molony |
 | Production Stage Manager | Howard Jepson |
 | Stage Manager | Olivia Roberts |
@@ -549,5 +617,6 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-music-box-theatre-vault-0000013744): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/private-lives-490548): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

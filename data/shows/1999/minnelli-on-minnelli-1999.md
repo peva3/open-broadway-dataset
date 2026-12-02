@@ -170,8 +170,52 @@ people:
       role: "Dance Music Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Abene"
+      person_id: "pbp-michaelabene"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jorge Calendrelli"
+      person_id: "pbp-jorgecalendrelli"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Russell Kassoff"
+      person_id: "96969"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Billy Stritch"
+      person_id: "11622"
     - department: "writing"
       role: "bookwriter"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "writing"
+      role: "Book Writer"
       name: "Fred Ebb"
       person_id: "36386"
     - department: "direction"
@@ -270,6 +314,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Chad McCarver"
       person_id: "15774"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "assistant to producer"
       name: "Bonnie Comley"
@@ -298,6 +370,12 @@ people:
     - role: "Producer"
       name: "Stewart F Lane"
       person_id: "101750"
+    - role: "Producer"
+      name: "Radio City Entertainment"
+      person_id: "ibdbp-radiocityentertainment"
+    - role: "Executive Producer"
+      name: "Gary Labriola"
+      person_id: "37728"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,6 +440,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -511,6 +595,18 @@ people:
       performer: "Ethel Abelson"
       person_id: "31923"
       chair: null
+    - instrument: "Reeds"
+      performer: "Mike Migliore"
+      person_id: "79617"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dave Stahl"
+      person_id: "21450"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -648,10 +744,12 @@ No guest appearances recorded.
 | Conductor | Bill LaVorgna |
 | Dance Music Arrangements | David Krane, Peter Howard |
 | Music Orchestrator | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
+| Music orchestrated by | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Michael Abene, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
 | Musical Director | Bill LaVorgna |
 | Musical Supervisor | Billy Stritch, Marvin Hamlisch |
 | Orchestrator | Michael Abene |
 | Vocal Arrangements | Billy Stritch |
+| Vocal arrangements by | Billy Stritch |
 | conductor | Bill LaVorgna |
 | dance music arranger | David Krane |
 | music arranger | Billy Stritch |
@@ -674,13 +772,19 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Patrick Wiley |
 | Assistant Lighting Design | Chad McCarver |
-| Assistant Scenic Design | David Kutos, Frank Hartenstein |
+| Assistant Scenic Design | Brian Webb, David Kutos, Frank Hartenstein |
 | Associate Scenic Design | Brian Webb |
 | Costume Design | Bob Mackie |
+| Costume Designer | Bob Mackie |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Projection Design | batwin + robin productions |
+| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Chad McCarver |
 | assistant scenic designer | Brian Webb |
@@ -694,9 +798,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Edward J. Micone, Jr. |
+| Executive Producer | Edward J. Micone, Jr., Gary Labriola |
 | Executive Producer of LM Concerts | Gary Labriola |
-| Producer | LM Concerts, Radio City Music Hall Productions, Scott Nederlander, Stewart F Lane |
+| Producer | LM Concerts, Radio City Entertainment, Radio City Music Hall Productions, Scott Nederlander, Stewart F Lane |
 | assistant to producer | Bonnie Comley |
 | executive producer | Gary Labriola |
 | producer | Scott Nederlander |
@@ -705,14 +809,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Todd Shotz |
 | Assistant to the General Managers | Karl Baudendistel |
 | Associate General Manager | David Auster |
 | Casting | Jay Binder |
 | Company Manager | Judith Drasner |
 | General Manager | 101 Productions, Ltd. |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Karl Lengel |
 | Stage Manager | Sherry Cohen |
 | advertising | Inc. Serino Coyne |
@@ -740,9 +844,10 @@ No guest appearances recorded.
 | Lead Trumpet | David Stahl |
 | Percussion | Bill Hayes |
 | Piano/Keyboards | Russell Kassoff |
-| Reeds | Andrew Drelles, Ed Xiques, Frank Perowsky, Mark Vinci, Michael Migliore |
+| Reeds | Andrew Drelles, Ed Xiques, Frank Perowsky, Mark Vinci, Michael Migliore, Mike Migliore |
 | Trombone | Clint Sharman, Dale Kirkland |
-| Trumpet | Danny Cahn, Ross Konikoff |
+| Trombones | Clint Sharman |
+| Trumpet | Danny Cahn, Dave Stahl, Ross Konikoff |
 | Viola | John Dexter |
 | Violin | Ethel Abelson |
 | bass | Sean Smith |
@@ -824,4 +929,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/minnelli-on-minnelli-12498): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

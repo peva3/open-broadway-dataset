@@ -273,6 +273,14 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ketti Frings"
@@ -285,6 +293,14 @@ people:
       role: "source material (based on novel)"
       name: "Thomas Wolfe"
       person_id: "104823"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ketti Frings"
+      person_id: "63574"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Udell"
+      person_id: "89451"
     - department: "direction"
       role: "director"
       name: "Philip Rose"
@@ -333,6 +349,22 @@ people:
       role: "Hair Design"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "associate producer"
       name: "Karen Wald"
@@ -349,6 +381,9 @@ people:
     - role: "Associate Producer"
       name: "Norman Main"
       person_id: "pbp-normanmain"
+    - role: "Originally Presented by Norman Main, Executive Producer, at"
+      name: "Northstage"
+      person_id: "pbp-northstage"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -404,6 +439,15 @@ people:
     - role: "Advertising"
       name: "Matthew Serino &amp; Associates"
       person_id: "pbp-matthewserinoampassociates"
+    - role: "Production Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Matthew Serino & Associates"
+      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,10 +534,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -584,7 +628,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Gary Geld |
+| Lyricist | Peter Udell |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | William Cox |
 | composer | Gary Geld |
 | orchestrator | Don Walker |
@@ -603,9 +649,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Pearl Somner |
 | hair designer | Patrik D Moreton |
 | lighting designer | John Gleason |
@@ -616,6 +666,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Karen Wald, Norman Main |
+| Originally Presented by Norman Main, Executive Producer, at | Northstage |
 | Producer | Ellen Madison, Philip Rose |
 | associate producer | Karen Wald |
 
@@ -623,14 +674,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
+| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
 | Assistant Stage Manager | Paul Myrvold |
 | Casting | Lynda Watson |
 | Company Manager | Charles Willard |
 | General Manager | Helen Richards |
 | General Press Representative | Merle Debuskey |
 | Press | Leo Stern |
-| Production Stage Manager | Steven Zweigbaum |
+| Press Representative | Leo Stern |
+| Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Paul Myrvold |
@@ -702,5 +754,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel (musical)](https://en.wikipedia.org/wiki/Angel_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angel-4059): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

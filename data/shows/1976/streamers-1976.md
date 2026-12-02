@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richie"
+      performer: "Peter Evans"
+      person_id: "ibdbp-peterevans"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Clark, M.P."
       performer: "Miklos Horvath"
@@ -138,11 +145,39 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sgt. Rooney, Sgt. Cokes"
+      performer: "Arlen Dean Snyder"
+      person_id: "6559"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy, Martin, M.P. Officer"
+      performer: "Ted LePlat"
+      person_id: "103236"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Cokes, Sgt. Rooney"
+      performer: "Bernie McInerney"
+      person_id: "9789"
+      covers: null
+      start: null
+      end: null
+    - character: "Clark, M.P., Hinson, M.P., Martin, M.P. Officer"
+      performer: "Thomas A Stewart"
+      person_id: "104329"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "playwright"
+      name: "David Rabe"
+      person_id: "22174"
+    - department: "writing"
+      role: "Writer"
       name: "David Rabe"
       person_id: "22174"
     - department: "direction"
@@ -161,6 +196,22 @@ people:
       role: "nysf casting director"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "NYSF Director of Play Development"
+      name: "Gail Merrifield"
+      person_id: "37529"
+    - department: "direction"
+      role: "NYSF Casting Director"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -177,6 +228,30 @@ people:
       role: "assistant to set designer"
       name: "William Sohmer"
       person_id: "111519"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Assistant to Set Designer"
+      name: "William Sohmer"
+      person_id: "111519"
+    - department: "design"
+      role: "Wigmaster"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Graphics Designer"
+      name: "Susan Frank"
+      person_id: "102088"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -187,6 +262,12 @@ people:
     - role: "producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -209,6 +290,27 @@ people:
     - role: "nysf general manager"
       name: "Robert Kamlot"
       person_id: "94327"
+    - role: "NYSF General Manager"
+      name: "Robert Kamlot"
+      person_id: "94327"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "Assistant Stage Manager"
+      name: "Miklos Horvath"
+      person_id: "79674"
+    - role: "NYSF General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Faith Greer"
+      person_id: "33382"
+    - role: "Advertising"
+      name: "Case  McGrath"
+      person_id: "15228"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,6 +441,7 @@ No pre-Broadway engagement recorded.
 | M.P. Officer | Arlen Dean Snyder |
 | Martin | Michael Kell |
 | Richie | "ii" Peter Evans |
+| Richie | Peter Evans |
 | Roger | Terry Alexander |
 | Sgt. Cokes | Dolph Sweet |
 | Sgt. Rooney | Kenneth McMillan |
@@ -349,11 +452,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Billy, Martin, M.P. Officer | Ted LePlat | Understudy/Swing |
 | Clark, M.P. | Miklos Horvath | Understudy/Swing |
+| Clark, M.P., Hinson, M.P., Martin, M.P. Officer | Thomas A Stewart | Understudy/Swing |
 | Martin | Mark Metcalf | Understudy/Swing |
 | Richie | Michael Kell | Understudy/Swing |
 | Roger | Les Roberts | Understudy/Swing |
+| Sgt. Cokes, Sgt. Rooney | Bernie McInerney | Understudy/Swing |
 | Sgt. Rooney | Arlen Snyder | Understudy/Swing |
+| Sgt. Rooney, Sgt. Cokes | Arlen Dean Snyder | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -371,6 +478,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mike Nichols |
+| NYSF Casting Director | Rosemarie Tichler |
+| NYSF Director of Play Development | Gail Merrifield |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | director | Mike Nichols |
 | nysf casting director | Rosemarie Tichler |
 | nysf director of play development | Gail Merrifield |
@@ -380,6 +491,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Set Designer | William Sohmer |
+| Costume Designer | Bill Walker |
+| Graphics Designer | Susan Frank |
+| Lighting Designer | Ronald Wallace |
+| Scenic Designer | Tony Walton |
+| Wigmaster | J Roy Helland |
 | assistant to set designer | William Sohmer |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
@@ -389,6 +506,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
 | producer | Joseph Papp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -397,6 +516,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Case  McGrath |
+| Assistant Stage Manager | Miklos Horvath |
+| NYSF General Manager | Robert Kamlot |
+| NYSF General Press Representative | Merle Debuskey |
+| NYSF Production Manager | Andrew Mihok |
+| Press Representative | Faith Greer |
+| Production Stage Manager | Nina Seely |
 | advertising | Case  McGrath |
 | assistant stage manager | Miklos Horvath |
 | nysf general manager | Robert Kamlot |
@@ -455,4 +581,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Streamers (play)](https://en.wikipedia.org/wiki/Streamers_%28play%29) (CC BY-SA).
 - `playbill-vault` — [Playbill Vault cast page, archived](https://web.archive.org/web/20150518231828id_/http://www.playbillvault.com/Show/Detail/Cast/12981/Streamers-at-Mitzi-E-Newhouse-Theatre): cast, understudies and production credits.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/streamers-13520): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

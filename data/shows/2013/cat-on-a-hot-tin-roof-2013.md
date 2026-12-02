@@ -263,12 +263,20 @@ people:
       role: "Composer and Sound Design"
       name: "Adam Cork"
       person_id: "766"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Adam Cork"
+      person_id: "766"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "writing"
       role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "direction"
@@ -343,6 +351,46 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Heather Lockard"
       person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dan Walker"
+      person_id: "20766"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "associate producer"
       name: "Kevin Emrick"
@@ -389,6 +437,9 @@ people:
     - role: "Associate Producer"
       name: "Kevin Emrick"
       person_id: "63635"
+    - role: "Producer"
+      name: "Scott and Brian Zeilinger"
+      person_id: "ibdbp-scottandbrianzeilinger"
   crew:
     - role: "general manager"
       name: "Stuart Thompson Productions"
@@ -420,6 +471,30 @@ people:
     - role: "Website Design & Online Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "Patrick Gracey"
+      person_id: "pbp-patrickgracey"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design & Online Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "Alto Sax, Clarinet, Bass Clarinet"
       performer: "Hideaki Aomori"
@@ -436,6 +511,14 @@ people:
     - instrument: "Tenor Sax, Clarinet, Bass Clarinet"
       performer: "Allen S. Sadigursky"
       person_id: "pbp-allenssadigursky"
+      chair: null
+    - instrument: "Alto Sax, Clarinet, Bass Clarinet"
+      performer: "Alden C. Banta"
+      person_id: "ibdbp-aldencbanta"
+      chair: null
+    - instrument: "Guitar, Ukulele"
+      performer: "Thad DeBrock"
+      person_id: "103631"
       chair: null
   replacements: []
   guest_appearances: []
@@ -655,6 +738,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer and Sound Design | Adam Cork |
+| Incidental music by | Adam Cork |
 | composer | Adam Cork |
 
 ## Direction and Choreography
@@ -672,14 +756,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Costume Designer | Heather Lockard |
+| Associate Costume Design | Justin Hall |
 | Associate Costume Designer | Justin Hall |
+| Associate Lighting Design | Dan Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design | Timothy R Mackabee |
 | Associate Scenic Designer | Timothy R Mackabee |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Julie Weiss |
+| Costume Designer | Julie Weiss |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Neil Austin |
+| Lighting Designer | Neil Austin |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Christopher Oram |
+| Scenic Designer | Christopher Oram |
+| Sound Designer | Adam Cork |
 | Wig and Hair Design | Paul Huntley |
 | costume designer | Julie Weiss |
 | lighting designer | Neil Austin |
@@ -690,7 +784,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kevin Emrick |
-| Producer | Carl Moellenberg, Jon B Platt, Nederlander Presentations Inc, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Araca Group, TulchinBartner Productions, Zeilinger Productions |
+| Producer | Carl Moellenberg, Jon B Platt, Nederlander Presentations Inc, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Scott and Brian Zeilinger, Stuart Thompson, The Araca Group, TulchinBartner Productions, Zeilinger Productions |
 | associate producer | Kevin Emrick |
 | producer | Scott Zeilinger |
 
@@ -698,22 +792,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Daniel Swee |
 | Company Manager | Carol M. Oune |
+| General Manager | Patrick Gracey, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
+| Press Associate | Christine Olver |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Christine Olver, Susanne Tighe |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Paul J Smith |
-| Website Design & Online Marketing | SpotCo |
+| Website Design & Online Marketing | SPOTCo, Inc., SpotCo |
 | general manager | Stuart Thompson Productions |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Alto Sax, Clarinet, Bass Clarinet | Hideaki Aomori |
+| Alto Sax, Clarinet, Bass Clarinet | Alden C. Banta, Hideaki Aomori |
 | Baritone Sax, Clarinet, Bass Clarinet | Alden Banta |
-| Guitar, Ukulele | Thad C. DeBrock |
+| Guitar, Ukulele | Thad C. DeBrock, Thad DeBrock |
 | Tenor Sax, Clarinet, Bass Clarinet | Allen S. Sadigursky |
 
 ## Other Credits
@@ -773,4 +871,5 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/cat-on-a-hot-tin-roof-richard-rodgers-theatre-vault-0000013984): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cat-on-a-hot-tin-roof-493492): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

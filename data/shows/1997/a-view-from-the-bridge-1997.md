@@ -402,6 +402,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marco"
+      performer: "Christian Lincoln"
+      person_id: "17830"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Kristin DiSpaltro"
+      person_id: "pbp-kristindispaltro"
+      covers: null
+      start: null
+      end: null
+    - character: "Beatrice"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Armand Schultz"
+      person_id: "6648"
+      covers: null
+      start: null
+      end: null
+    - character: "Rodolpho"
+      performer: "Zach Shaffer"
+      person_id: "112463"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis, Mike"
+      performer: "Glenn Zarr"
+      person_id: "41008"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -415,6 +451,10 @@ people:
       person_id: "7189"
     - department: "writing"
       role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
       name: "Arthur Miller"
       person_id: "7189"
     - department: "direction"
@@ -481,6 +521,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David Steffen"
+      person_id: "22312"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -525,6 +573,22 @@ people:
       role: "Miss Janney's Wig"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -550,6 +614,9 @@ people:
     - role: "Associate Producer"
       name: "Adam Epstein"
       person_id: "pbp-adamepstein"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -614,6 +681,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1106,10 +1176,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1200,11 +1270,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alfieri | Mark Zeisler | Understudy/Swing |
+| Beatrice | Susan Pellegrino | Understudy/Swing |
 | Beatrice | Caren Browning | Understudy/Swing |
 | Catherine | Tricia Paoluccio | Understudy/Swing |
+| Catherine | Kristin DiSpaltro | Understudy/Swing |
 | Eddie | John Speredakos | Understudy/Swing |
+| Eddie | Armand Schultz | Understudy/Swing |
 | First Immigration Officer; Marco; Second Immigration Officer | Paul Krisikos | Understudy/Swing |
+| Louis, Mike | Glenn Zarr | Understudy/Swing |
 | Louis; Mike | Gregory Esposito | Understudy/Swing |
+| Marco | Christian Lincoln | Understudy/Swing |
+| Rodolpho | Zach Shaffer | Understudy/Swing |
 | Rodolpho | Crispin Freeman | Understudy/Swing |
 
 ## Cast Replacements
@@ -1240,8 +1316,9 @@ No guest appearances recorded.
 | Fight Director | J Steven White |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Associate | Jim Carnahan |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
-| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Marketing | David B Steffen, David Steffen |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Resident Director | Scott Ellis |
 | Technical Director | Peter Barbieri |
@@ -1257,11 +1334,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair | Andrew Gouldh, Jim Gaylord |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Miss Janney's Wig | Paul Huntley |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | costume designer | Michael Krass |
 | lighting designer | Kenneth Posner |
 | scenic designer | David Gallo |
@@ -1272,7 +1353,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Adam Epstein |
-| Producer | Elizabeth I McCann, James M Nederlander, Nathaniel Kramer, Roger Berlind, Roundabout Theatre Company, Roy Gabay |
+| Producer | Elizabeth I McCann, James M Nederlander, Nathaniel Kramer, Roger Berlind, Roundabout Theatre Company, Roy Gabay, The Roundabout Theatre Company |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1285,7 +1366,7 @@ No guest appearances recorded.
 | Company Manager | Denys Baker |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn |
 | Production Manager | Glenn Merwede |
 | Production Stage Manager | James Harker, Nancy Harrington |
 | Roundabout General Manager | Ellen Richard |
@@ -1376,6 +1457,7 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-view-from-the-bridge-5146): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

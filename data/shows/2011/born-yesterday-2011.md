@@ -210,6 +210,10 @@ people:
       role: "Playwright"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "writing"
+      role: "Writer"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "direction"
       role: "assistant director"
       name: "Alexander Greenfield"
@@ -322,6 +326,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jake DeGroot"
       person_id: "51086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Dave Sanderson"
+      person_id: "21446"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
   producers:
     - role: "producer (in association with)"
       name: "Peter J Puleo"
@@ -356,6 +404,9 @@ people:
     - role: "Associate Producer"
       name: "Peter J Puleo"
       person_id: "89243"
+    - role: "Producer"
+      name: "Frankie J. Grande"
+      person_id: "ibdbp-frankiejgrande"
   crew:
     - role: "company manager"
       name: "Brig Berney"
@@ -420,6 +471,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -650,10 +710,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -752,16 +812,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Nicole Moody, Patrick Bevilacqua, Ryan Park |
 | Assistant Costume Designer | Nicole Moody, Patrick Bevilacqua, Ryan Park |
+| Assistant Lighting Design | Jake DeGroot |
 | Assistant Lighting Designer | Jake DeGroot |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
+| Hair and Wig Design by | Tom Watson |
 | Hair/Wig Design | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Ashley Ryan |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | assistant costume designer | Ryan Park |
 | assistant lighting designer | Jake DeGroot |
 | associate scenic designer | Kacie Hultgren |
@@ -777,7 +846,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Peter J Puleo |
-| Producer | Anne Caruso, Brian Kapetanis, Frankie Grande, James P. MacGilvray, Philip Morgaman, Robert S Basso, Vincent Caruso |
+| Producer | Anne Caruso, Brian Kapetanis, Frankie Grande, Frankie J. Grande, James P. MacGilvray, Philip Morgaman, Robert S Basso, Vincent Caruso |
 | associate producer | Robert S Basso |
 | producer | Philip Morgaman |
 | producer (in association with) | Peter J Puleo |
@@ -789,9 +858,11 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Brig Berney |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | Type A Marketing |
 | Marketing Services | Type A Marketing |
-| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
+| Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg, Richard Kornberg +Associates |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 | advertising | Inc. Serino Coyne |
@@ -875,6 +946,7 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Born Yesterday (play)](https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/born-yesterday-489630): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

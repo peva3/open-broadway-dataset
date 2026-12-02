@@ -135,6 +135,18 @@ people:
       role: "Lighting Design"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Holmes Easley"
+      person_id: "47167"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mimi Maxmen"
+      person_id: "80185"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
   producers:
     - role: "producer"
       name: "Robert J Gibson"
@@ -145,7 +157,22 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
-  crew: []
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
+  crew:
+    - role: "Production Stage Manager"
+      name: "John Hagan"
+      person_id: "ibdbp-johnhagan"
+    - role: "Press Representative"
+      name: "The Merlin Group, Ltd."
+      person_id: "pbp-themerlingroupltd"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -187,7 +214,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -290,8 +316,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mimi Maxmen |
+| Costume Designer | Mimi Maxmen |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | Holmes Easley |
+| Scenic Designer | Holmes Easley |
 | costume designer | Mimi Maxmen |
 | lighting designer | R S Winkler |
 | scenic designer | Holmes Easley |
@@ -300,12 +329,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Robert J Gibson, Roundabout Theatre Company |
+| Producer | Robert J Gibson, Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Robert J Gibson |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Cheryl Sue Dolby, Sandra Manley, The Merlin Group, Ltd. |
+| Production Stage Manager | John Hagan |
 
 ## Orchestra
 
@@ -337,7 +369,6 @@ Turai and his collaborator bring a young composer, Albert Adam, on a surprise vi
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -350,3 +381,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play's the Thing](https://en.wikipedia.org/wiki/The_Play%27s_the_Thing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-plays-the-thing-bijou-theatre-vault-0000001390): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-plays-the-thing-3191): opening-night credits, orchestra and understudies.

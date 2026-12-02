@@ -139,6 +139,10 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Danny O'Donovan"
@@ -189,6 +193,15 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -329,6 +342,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | lighting designer | John Gleason |
 
 ## Producing and Management
@@ -342,10 +356,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | David Wyler |
-| General Manager | Marvin A Krauss |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
+| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Personal Press Representative for Miss Ross | Lee Solters, Sheldon Roskin |
 | Stage Manager | Michael Coyte |
 | advertising | Matthew Serino |
@@ -405,3 +419,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Evening with Diana Ross](https://en.wikipedia.org/wiki/An_Evening_with_Diana_Ross) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-diana-ross-3846): opening-night credits, orchestra and understudies.

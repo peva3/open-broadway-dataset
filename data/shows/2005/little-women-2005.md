@@ -222,6 +222,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Brooke, Rodrigo, Laurie, Braxton"
+      performer: "Jim Stanek"
+      person_id: "55562"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -265,6 +271,30 @@ people:
       role: "Vocal Arrangements"
       name: "Lance Horne"
       person_id: "64558"
+    - department: "music"
+      role: "Composer"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mindi Dickstein"
+      person_id: "80224"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrew Wilder"
+      person_id: "4822"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lance Horne"
+      person_id: "64558"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Robert Meffe"
+      person_id: "94533"
     - department: "writing"
       role: "bookwriter"
       name: "Allan Knee"
@@ -273,6 +303,10 @@ people:
       role: "source material (based on novel)"
       name: "Louisa May Alcott"
       person_id: "69326"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Allan Knee"
+      person_id: "3685"
     - department: "direction"
       role: "associate director"
       name: "Darcy Evans"
@@ -397,6 +431,54 @@ people:
       role: "Assistant Sound Design"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Todd Potter"
+      person_id: "79230"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Auszura"
+      person_id: "pbp-michaelauszura"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amy Gilbert"
+      person_id: "pbp-amygilbert"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amy Smith"
+      person_id: "4437"
+    - department: "design"
+      role: "Associate Lighting Design/Programmer"
+      name: "Timothy F Rogers"
+      person_id: "105052"
   producers:
     - role: "producer (in association with)"
       name: "Danita Thomas"
@@ -519,6 +601,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Marketing"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra:
     - instrument: "percussion"
       performer: "James Saporito"
@@ -607,6 +698,10 @@ people:
     - instrument: "Violin"
       performer: "Karl Kawahara"
       person_id: "61900"
+      chair: null
+    - instrument: "Piano"
+      performer: "Robert Meffe"
+      person_id: "94533"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -862,10 +957,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -934,6 +1029,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Amy; Beth; Clarissa; Meg; Rodrigo Too; The Troll | Larissa Shukis | Understudy/Swing |
 | Jo; Meg; Clarissa; Beth; Rodrigo Too | Julie Foldesi | Understudy/Swing |
 | Marmee; The Hag; Aunt March; Mrs. Kirk | Anne Kanengeiser | Understudy/Swing |
+| Mr. Brooke, Rodrigo, Laurie, Braxton | Jim Stanek | Understudy/Swing |
 | Mr. Brooke; Braxton; Laurie; Rodrigo | Chris Gunn | Understudy/Swing |
 | Mr. Brooke; Braxton; Professor Bhaer; Mr. Laurence; The Knight | Andrew Varela | Understudy/Swing |
 
@@ -951,11 +1047,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Rob Meffe |
+| Associate Conductor | Rob Meffe, Robert Meffe |
+| Composer | Jason Howland |
 | Conductor | Andrew Wilder |
+| Lyricist | Mindi Dickstein |
 | Music Director | Andrew Wilder |
+| Musical Director | Andrew Wilder |
 | Orchestrations | Kim Scharnberg |
+| Orchestrator | Kim Scharnberg |
 | Vocal Arrangements | Lance Horne |
+| Vocal arrangements by | Lance Horne |
 | composer | Jason Howland |
 | lyricist | Mindi Dickstein |
 | music arranger (additional arrangements) | Andrew Wilder |
@@ -980,12 +1081,20 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | David Newell, Michael Zecker, T. Michael Hall |
 | Assistant Lighting Design | Aaron Spivey, Chris Akins |
+| Assistant Scenic Design | Amy Gilbert, Amy Smith, Court Watson, Michael Auszura, Shoko Kambara |
 | Assistant Sound Design | Tony Smolenski IV |
 | Associate Lighting Design | Paul Miller, Timothy F Rogers |
+| Associate Lighting Design/Programmer | Timothy F Rogers |
+| Associate Scenic Design | Michael Todd Potter |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | Lazaro Arencibia |
+| Hair and Wig Designer | Lazaro Arencibia |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | Derek McLane |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Wig Design | Lazaro Arencibia |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Aaron Spivey |
@@ -1012,13 +1121,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Janice Anderson |
 | Assistant Stage Manager | Joe Bowerman |
 | Casting | Barry Moss, Bob Kale |
 | Company Manager | Amy Merlino |
 | General Manager | RichardsCliman Inc |
-| Marketing | TMG - The Marketing Group |
+| Marketing | TMG - The Marketing Group, The Marketing Group |
+| Press Associate | Glenna Freedman |
 | Press Representative | Glenna Freedman, Jeremy Shaffer, Pete Sanders, The Pete Sanders Group |
 | Stage Manager | Scott Taylor Rollison |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1040,7 +1150,7 @@ No guest appearances recorded.
 | Cello | Ted Mook |
 | Horn | Russell Rizner |
 | Percussion | James Saporito |
-| Piano | Rob Meffe |
+| Piano | Rob Meffe, Robert Meffe |
 | Reeds | Lawrence Feldman, Lynne Cohen |
 | Trombone | Mark Lusk |
 | Trumpet | Tony Kadleck |
@@ -1141,6 +1251,7 @@ Marmee receives a letter informing her that her husband has contracted pneumonia
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Women (musical)](https://en.wikipedia.org/wiki/Little_Women_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/little-women-virginia-theatre-vault-0000005227): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-women-386281): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

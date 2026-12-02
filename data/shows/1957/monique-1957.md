@@ -155,6 +155,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Shepard Traube"
@@ -190,6 +202,12 @@ people:
     - role: "Press Representative"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "General Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Press Representative"
+      name: "Madi Blitzstein"
+      person_id: "71472"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,8 +341,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | John Robert Lloyd |
+| Scenic Designer | John Robert Lloyd |
 | costume designer | Helene Pons |
 | lighting designer | Tharon Musser |
 | scenic designer | John Robert Lloyd |
@@ -341,8 +362,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | John H. Del Bondio |
-| Press Representative | George Ross, Madelin Blitzstein |
+| General Manager | JH Del Bondio, John H. Del Bondio |
+| Press Representative | George Ross, Madelin Blitzstein, Madi Blitzstein |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Perry Bruskin |
 | press representative | George Ross |
@@ -392,3 +413,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Monique (play)](https://en.wikipedia.org/wiki/Monique_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/monique-2650): opening-night credits, orchestra and understudies.

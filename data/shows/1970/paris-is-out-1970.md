@@ -195,6 +195,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "David Black"
@@ -224,6 +236,24 @@ people:
     - role: "Press Representative"
       name: "Ruth D Smuckler"
       person_id: "97115"
+    - role: "Company Manager"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Production Manager"
+      name: "Charles Gray"
+      person_id: "16370"
+    - role: "Assistant Stage Manager"
+      name: "Garth Dolderer"
+      person_id: "37661"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Assistant Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,8 +393,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Florence Klotz |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas W Schmidt |
@@ -381,7 +414,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson |
+| Assistant Press Representative | Harriett Trachtenberg |
+| Assistant Stage Manager | Garth Dolderer |
+| Company Manager | R. Tyler Gatchell, Jr. |
+| General Press Representative | Betty Lee Hunt |
 | Press Representative | Betty Lee Hunt, Henry Luhrman, Ruth D Smuckler |
+| Production Manager | Charles Gray |
 | Stage Manager | Bert Wood |
 | press representative | Ruth D Smuckler |
 | stage manager | Bert Wood |
@@ -428,3 +467,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paris Is Out!](https://en.wikipedia.org/wiki/Paris_Is_Out%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paris-is-out-3319): opening-night credits, orchestra and understudies.

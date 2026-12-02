@@ -123,6 +123,14 @@ people:
       role: "Playwright"
       name: "Henrik Ibsen"
       person_id: "45979"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
+    - department: "writing"
+      role: "New adaptation by"
+      name: "Christopher Shinn"
+      person_id: "18149"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -263,6 +271,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Alex Neumann"
       person_id: "2527"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Peter Owens"
+      person_id: "89369"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -331,6 +375,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -538,17 +597,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Aaron Spivey |
 | Assistant Sound Designer | Alex Neumann |
+| Associate Costume Design | Michelle Matland |
 | Associate Costume Designer | Michelle Matland |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Design | Josh Zangen |
 | Associate Scenic Designer | Josh Zangen |
+| Associate Sound Design | Ryan Rumery |
 | Associate Sound Designer | Ryan Rumery |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Makeup & Hair Design | Ivana Primorac |
 | Scenic Design | Hildegard Bechtler |
+| Scenic Designer | Hildegard Bechtler |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | Wig Design | Peter Owen |
+| Wig Designer | Peter Owens |
 | assistant lighting designer | Aaron Spivey |
 | associate costume designer | Michelle Matland |
 | associate scenic designer | Josh Zangen |
@@ -571,14 +639,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Stephen Kopel |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan C.S.A., Stephen Kopel |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Properties | Denise J. Grillo |
 | Production Stage Manager | James FitzSimmons |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Bryce McDonald |
 | advertising | Inc. Spotco |
 | casting | Stephen Kopel |
@@ -650,4 +719,5 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedda-gabler-480608): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

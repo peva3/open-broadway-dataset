@@ -228,6 +228,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lotta Bainbridge"
+      performer: "Carol Lawrence"
+      person_id: "14759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -307,6 +313,30 @@ people:
       role: "Assistant Scenic Design"
       name: "Leigh Rand"
       person_id: "65811"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Joe McFate"
+      person_id: "56419"
   producers:
     - role: "producer"
       name: "Leonard Soloway"
@@ -390,6 +420,21 @@ people:
     - role: "Stage Manager"
       name: "Fredric H Orner"
       person_id: "37120"
+    - role: "General Manager"
+      name: "Soloway  Levy"
+      person_id: "100505"
+    - role: "Assistant Stage Manager"
+      name: "Scott Rollison"
+      person_id: "99049"
+    - role: "Press Representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -651,10 +696,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -719,6 +764,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Almina Clare; Bonita Belgrave; Dora; Maudie Melrose; Topsy Baskerville | Nancy C Evers | Understudy/Swing |
 | Deirdre O'Malley; Sarita Myrtle; Sylvia Archibald | Sybil Lines | Understudy/Swing |
 | Doreen; Zelda Fenwick | Stina Nielsen | Understudy/Swing |
+| Lotta Bainbridge | Carol Lawrence | Understudy/Swing |
 | May Davenport | Isa Thomas | Understudy/Swing |
 | Osgood Meeker | Geddeth Smith | Understudy/Swing |
 
@@ -748,13 +794,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Design | Leigh Rand |
+| Associate Costume Design | Joe McFate |
 | Associate Costume Designer | Joe McFate |
 | Associate Lighting Design | Benjamin Pearcy |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Mitch Ely |
+| Hair and Wig Designer | Mitch Ely |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | Wig Design | Mitch Ely |
 | associate costume designer | Joe McFate |
 | costume designer | Alvin Colt |
@@ -776,13 +828,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc., Jon Bierman |
 | Assistant Company Manager | Kiersten Mikelas |
-| Assistant Stage Manager | Scott Taylor Rollison |
+| Assistant Stage Manager | Scott Rollison, Scott Taylor Rollison |
 | Casting | Johnson Liff Associates |
 | Company Manager | Victoria Stevenson |
-| General Manager | Leonard Soloway, Steven M Levy |
+| General Manager | Leonard Soloway, Soloway  Levy, Steven M Levy |
 | General Press Representative | David P Rothenberg |
+| Press Representative | David Rothenberg Associates |
 | Production Manager | Beverley Randolph |
 | Stage Manager | Fredric H Orner, Robert Levinstein |
 | advertising | Grey Entertainment & Media |
@@ -866,6 +919,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-in-the-wings-walter-kerr-theatre-vault-0000010043): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/waiting-in-the-wings-10707): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

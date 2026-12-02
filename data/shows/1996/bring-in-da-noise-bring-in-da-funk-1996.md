@@ -297,6 +297,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Drummer"
+      performer: "David Peter Chapman"
+      person_id: "22135"
+      covers: null
+      start: null
+      end: null
+    - character: "'da Singer"
+      performer: "Mary Bond Davis"
+      person_id: "75610"
+      covers: null
+      start: null
+      end: null
+    - character: "'da Singer"
+      performer: "Aisha de+Haas"
+      person_id: "1514"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Jason E. Bernard"
+      person_id: "pbp-jasonebernard"
+      covers: null
+      start: null
+      end: null
+    - character: "Drummer"
+      performer: "Darrell Dove Jr."
+      person_id: "pbp-darrelldovejr"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Dormeshia Sumbry"
+      person_id: "ibdbp-dormeshiasumbry"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Sekou Torbert"
+      person_id: "pbp-sekoutorbert"
+      covers: null
+      start: null
+      end: null
+    - character: "Drummer"
+      performer: "Larry Wright"
+      person_id: "pbp-larrywright"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -340,6 +388,42 @@ people:
       role: "Vocal Arrangements"
       name: "Ann Duquesnay"
       person_id: "5255"
+    - department: "music"
+      role: "Composer"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Composer"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Composer"
+      name: "Ann Duquesnay"
+      person_id: "5255"
+    - department: "music"
+      role: "Lyricist"
+      name: "Reg E. Gaines"
+      person_id: "pbp-regegaines"
+    - department: "music"
+      role: "Lyricist"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ann Duquesnay"
+      person_id: "5255"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ann Duquesnay"
+      person_id: "5255"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Reg E. Gaines"
+      person_id: "pbp-regegaines"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -436,6 +520,34 @@ people:
       role: "Assistant Sound Design"
       name: "Andrew Keister"
       person_id: "4733"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Additional Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -461,6 +573,9 @@ people:
     - role: "NYSF Artistic Producer"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "NYSF Associate Producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
   crew:
     - role: "nysf production manager"
       name: "Bonnie Metzgar"
@@ -534,6 +649,15 @@ people:
     - role: "Company Manager"
       name: "Judith Drasner"
       person_id: "60687"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "NYSF Press Assistant"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra:
     - instrument: "Keyboards"
       performer: "Zane Mark"
@@ -545,7 +669,7 @@ people:
       chair: null
     - instrument: "Drums"
       performer: "Leroy Clouden"
-      person_id: "pbp-leroyclouden"
+      person_id: "ibdbp-leroyclouden"
       chair: null
     - instrument: "Guitar/Harmonica"
       performer: "Vince Henry"
@@ -1626,10 +1750,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1703,6 +1827,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| 'da Singer | Aisha de+Haas | Understudy/Swing |
+| 'da Singer | Mary Bond Davis | Understudy/Swing |
+| Drummer | David Peter Chapman | Understudy/Swing |
+| Drummer | Darrell Dove Jr. | Understudy/Swing |
+| Drummer | Larry Wright | Understudy/Swing |
 | For Ann Duquesnay | Lynette G DuPré | Understudy/Swing |
 | For Baakari Wilder | Dulé Hill | Understudy/Swing |
 | For Jeffrey Wright | Mark Gerald Douglas | Understudy/Swing |
@@ -1710,6 +1839,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder | Derick K Grant | Understudy/Swing |
 | For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder | Joseph Monroe Webb | Understudy/Swing |
 | For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder | Omar A Edwards | Understudy/Swing |
+| Performer | Dormeshia Sumbry | Understudy/Swing |
+| Performer | Jason E. Bernard | Understudy/Swing |
+| Performer | Sekou Torbert | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1736,11 +1868,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ann Duquesnay, Daryl Waters, Zane Mark |
 | Conductor | Zane Mark |
+| Lyricist | Ann Duquesnay, George C Wolfe, Reg E. Gaines |
 | Music Orchestrator | Daryl Waters |
+| Music orchestrated by | Daryl Waters |
 | Musical Director | Zane Mark |
 | Musical Supervisor | Daryl Waters |
 | Vocal Arrangements | Ann Duquesnay |
+| Vocal arrangements by | Ann Duquesnay |
 | composer | Daryl Waters |
 | lyricist | George C Wolfe |
 | musical director | Zane Mark |
@@ -1762,16 +1898,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Sound Design | Jon Weston |
 | Assistant Costume Design | Austin K Sanderson, Moe Schell |
 | Assistant Lighting Designer | David Lander |
 | Assistant Sound Design | Andrew Keister |
 | Assistant to Scenic Designer | Paula Sjoblom |
 | Associate Scenic Design | Edward Pierce |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | batwin + robin productions |
+| Projection Designer | Batwin & Robin Productions, Inc. |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | Riccardo Hernandez |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Bettie Rogers |
 | costume designer | Paul Tazewell |
 | lighting designer | Jules Fisher |
@@ -1785,6 +1927,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Wiley Hausam |
 | NYSF Artistic Producer | Rosemarie Tichler |
+| NYSF Associate Producer | Wiley Hausam |
 | NYSF Executive Producer | Joey Parnes |
 | Producer | George C Wolfe, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | nysf associate producer | Wiley Hausam |
@@ -1795,12 +1938,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | James King |
 | Company Manager | Judith Drasner, Kim Sellon |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Press Representative | Carol R Fineman |
 | NYSF Marketing | Evan Shapiro |
+| NYSF Press Assistant | Bill Coyle |
 | NYSF Production Manager | Bonnie Metzgar |
 | Production Stage Manager | Beverly Jenkins, Bonnie Panson |
 | Stage Manager | Gwendolyn M Gilliam, Kenneth J McGee, Morris Beasley, Rick Steiger |
@@ -1913,6 +2057,7 @@ Songs and dance, particularly innovative tap stylings led by choreographer Savio
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring in 'da Noise, Bring in 'da Funk](https://en.wikipedia.org/wiki/Bring_in_%27da_Noise%2C_Bring_in_%27da_Funk) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bring-in-da-noise-bring-in-da-funk-4789): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

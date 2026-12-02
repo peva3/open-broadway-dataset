@@ -101,6 +101,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert T Williams"
+      person_id: "94871"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Gerald Oestreicher"
@@ -133,6 +145,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -250,8 +265,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Will Steven Armstrong |
+| Costume Designer | Will Steven Armstrong |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robert T Williams |
+| Scenic Designer | Robert T Williams |
 | costume designer | Will Steven Armstrong |
 | lighting designer | Jules Fisher |
 | scenic designer | Robert T Williams |
@@ -269,7 +287,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Bill Doll, Midori Tsuji, Shirley Herz |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | press representative | Midori Tsuji |
 | production stage manager | James Gelb |
 
@@ -313,3 +331,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-girl-could-get-lucky-3211): opening-night credits, orchestra and understudies.

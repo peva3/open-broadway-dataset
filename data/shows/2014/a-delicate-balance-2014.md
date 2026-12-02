@@ -108,6 +108,10 @@ people:
       role: "Playwright"
       name: "Edward Albee"
       person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -120,6 +124,10 @@ people:
       role: "Assistant Director"
       name: "Hondo Weiss-Richmond"
       person_id: "pbp-hondoweissrichmond"
+    - department: "direction"
+      role: "Associate Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -186,6 +194,58 @@ people:
       person_id: "pbp-robertdenton"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Sheri Kornhaber"
+      person_id: "pbp-sherikornhaber"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Robert Denton"
+      person_id: "pbp-robertdenton"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Alex Neumann"
       person_id: "2527"
   producers:
@@ -261,6 +321,15 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Sonia Friedman Productions/Tulchin Bartner Productions"
+      person_id: "ibdbp-soniafriedmanproductionstulchinbartnerproductions"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
+    - role: "Producer"
+      name: "Catherine & Fred Adler"
+      person_id: "ibdbp-catherinefredadler"
   crew:
     - role: "Production Stage Manager"
       name: "Roy Harris"
@@ -292,6 +361,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -520,6 +598,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Hondo Weiss-Richmond |
+| Associate Fight Director | Thomas Schall |
 | Director | Pam MacKinnon |
 | director | Pam MacKinnon |
 
@@ -527,18 +606,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Matthew Pachtman, Sarah Cubbage |
 | Associate Costume Designer | Matthew Pachtman, Sarah Cubbage |
+| Associate Lighting Design | Robert Denton |
 | Associate Lighting Designer | Robert Denton |
+| Associate Scenic Design | Jisun Kim |
 | Associate Scenic Designer | Jisun Kim |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair and Wig Design by | Campbell Young Associates |
 | Hair, Wigs & Make-Up Designer | Campbell Young, Luc Verschueren |
 | Hair, Wigs & Makeup Design | Campbell Young Associates |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-up Designer | Campbell Young, Luc Verschueren, Sheri Kornhaber |
 | Makeup Designer | Sheri Kornhaber |
 | Ms. Close's Hair & Wig Design | Martial Corneville |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume design | Ann Roth |
 | lighting design | Brian MacDevitt |
 | scenic design | Santo Loquasto |
@@ -548,7 +637,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Catherine &amp; Fred Adler, Daryl Roth, David Merrick Arts Foundation, Eli Bush, Elizabeth I McCann, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
+| Producer | Catherine & Fred Adler, Catherine &amp; Fred Adler, Daryl Roth, David Merrick Arts Foundation, Eli Bush, Elizabeth I McCann, Heni Koenigsberg, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman Productions/Tulchin Bartner Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Jhett Tolentino |
 
@@ -556,13 +645,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Mike McLinden |
-| Casting | Heidi Griffiths |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A. |
 | Casting Associate | Kate Murray |
 | Company Manager | Penelope Daulton |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Amanda Kaus, Philip Rinaldi |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 
@@ -624,4 +714,5 @@ Suburban couple Agnes and Tobias, who live with Agnes's alcoholic sister Claire,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-delicate-balance-john-golden-theatre-vault-0000014064): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-delicate-balance-497118): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

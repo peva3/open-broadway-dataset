@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Wilkie Ferguson"
+      person_id: "109912"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Grady McLeod Bowman"
@@ -335,6 +342,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Caterpillar, Morris the March Hare"
+      performer: "Wilkie Ferguson"
+      person_id: "109912"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice"
+      performer: "Kate Loprest"
+      person_id: "62074"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -362,8 +381,44 @@ people:
       role: "Incidental & Dance Music Arrangements"
       name: "Jason Howland"
       person_id: "53134"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Murphy"
+      person_id: "50521"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kim Scharnberg"
+      person_id: "63818"
     - department: "writing"
       role: "bookwriter"
+      name: "Jack Murphy"
+      person_id: "50521"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gregory Boyd"
+      person_id: "41951"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jack Murphy"
       person_id: "50521"
     - department: "direction"
@@ -486,6 +541,70 @@ people:
       role: "Assistant Video Projection Designer"
       name: "Lucy Mackinnon"
       person_id: "70034"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Video and Projection Design by"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Becky Lasky"
+      person_id: "pbp-beckylasky"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mike Carnahan"
+      person_id: "ibdbp-mikecarnahan"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -544,6 +663,24 @@ people:
     - role: "Associate Producer"
       name: "Stage Ventures"
       person_id: "pbp-stageventures"
+    - role: "Producer"
+      name: "David A. Straz, Jr. Center for the Performing Arts (Judy Lisi, President and CEO)"
+      person_id: "ibdbp-davidastrazjrcenterfortheperformingartsjudylisipresidentandc"
+    - role: "Producer"
+      name: "The Knights of Tampa Bay (David Scher and Hinks Shimberg)"
+      person_id: "ibdbp-theknightsoftampabaydavidscherandhinksshimberg"
+    - role: "Producer"
+      name: "Michael Speyer & Bernie Abrams"
+      person_id: "ibdbp-michaelspeyerbernieabrams"
+    - role: "Producer"
+      name: "Larry & Kay Payton"
+      person_id: "ibdbp-larrykaypayton"
+    - role: "Producer"
+      name: "June & Tom Simpson"
+      person_id: "ibdbp-junetomsimpson"
+    - role: "Associate Producer"
+      name: "Stageventures 2010 Limited Partnership"
+      person_id: "100778"
   crew:
     - role: "Production Stage Manager"
       name: "David O'Brien"
@@ -590,6 +727,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "Clemmons/Dewing Casting"
+      person_id: "ibdbp-clemmonsdewingcasting"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jeff Lams"
@@ -662,6 +811,34 @@ people:
     - instrument: "Woodwinds"
       performer: "Dan Willis"
       person_id: "20772"
+      chair: null
+    - instrument: "Violins"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violins"
+      performer: "Jennifer Choi"
+      person_id: "pbp-jenniferchoi"
+      chair: null
+    - instrument: "Violins"
+      performer: "Roger Mahadeen"
+      person_id: "pbp-rogermahadeen"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "CJ Camerieri"
+      person_id: "13950"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Daniel Willis"
+      person_id: "ibdbp-danielwillis"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Nicholas Cheng"
+      person_id: "ibdbp-nicholascheng"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Kirsten Agresta Copely"
+      person_id: "ibdbp-kirstenagrestacopely"
       chair: null
   replacements: []
   guest_appearances: []
@@ -817,6 +994,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Stefan Raulston |
 | Ensemble | Tanairi Sade Vazquez |
 | Ensemble | Tanairi Vasquez |
+| Ensemble | Wilkie Ferguson |
 | Ensemble | Wilkie Ferguson III |
 | Ensemble | Derek Ferguson |
 | Ensemble | Grady McLeod Bowman |
@@ -850,8 +1028,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alice | Kate Loprest | Understudy/Swing |
 | Alice | Morgan James | Understudy/Swing |
 | Caterpillar | Wilkie Ferguson III | Understudy/Swing |
+| Caterpillar, Morris the March Hare | Wilkie Ferguson | Understudy/Swing |
 | Chloe | April Berry | Understudy/Swing |
 | Chloe | Mallauri Esquibel | Understudy/Swing |
 | Edwina; The Mad Hatter; The Queen of Hearts | Heather Parcells | Understudy/Swing |
@@ -875,10 +1055,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jeff Lams |
+| Composer | Frank Wildhorn |
 | Conductor | Jason Howland |
 | Incidental & Dance Music Arrangements | Jason Howland |
+| Lyricist | Jack Murphy |
+| Music orchestrated by | Kim Scharnberg |
+| Musical Director | Jason Howland |
+| Musical Supervisor | Kim Scharnberg |
 | Orchestrations | Kim Scharnberg |
 | Supervising Music Director | Jason Howland |
+| Vocal arrangements by | Jason Howland, Ron Melrose |
 | composer | Frank Wildhorn |
 
 ## Direction and Choreography
@@ -898,20 +1084,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Becky Lasky, Marina Reti |
 | Assistant Costume Designer | Becky Lasky, Marina Reti |
+| Assistant Lighting Design | Joel Shier |
 | Assistant Lighting Designer | Joel Shier |
+| Assistant Scenic Design | Mike Carnahan, Stephen Dobay |
 | Assistant Set Designer | Michael Carnahan, Stephen Dobay |
 | Assistant Video Projection Designer | Lucy Mackinnon |
+| Associate Costume Design | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Design | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
+| Associate Sound Design | Keith Caggiano, Tony Smolenski IV |
 | Associate Sound Designer | Keith Caggiano, Tony Smolenski IV |
 | Associate Video Projection Designer | S. Katy Tucker |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
+| Scenic Designer | Neil Patel |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Video & Projection Design | Sven Ortel |
+| Video and Projection Design by | Sven Ortel |
 | costume designer | Susan Hilferty |
 | lighting designer | Paul Gallo |
 | projection designer | Sven Ortel |
@@ -922,9 +1121,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Judy Joseph, Stage Ventures |
+| Associate Producer | Judy Joseph, Stage Ventures, Stageventures 2010 Limited Partnership |
 | Executive Producer | William Franzblau |
-| Producer | Bernard Abrams, Broadway Genesis Project, David A. Straz Center for the Performing Arts, Franzblau Media Inc., Independent Presenters Network, Jay H. Harris, June &amp; Tom Simpson, Larry &amp; Kay Payton, Michael Speyer, Nederlander Presentations Inc, Sonny Everett Productions LLC, The Knights of Tampa Bay |
+| Producer | Bernard Abrams, Broadway Genesis Project, David A. Straz Center for the Performing Arts, David A. Straz, Jr. Center for the Performing Arts (Judy Lisi, President and CEO), Franzblau Media Inc., Independent Presenters Network, Jay H. Harris, June & Tom Simpson, June &amp; Tom Simpson, Larry & Kay Payton, Larry &amp; Kay Payton, Michael Speyer, Michael Speyer & Bernie Abrams, Nederlander Presentations Inc, Sonny Everett Productions LLC, The Knights of Tampa Bay, The Knights of Tampa Bay (David Scher and Hinks Shimberg) |
 | associate producer | Stageventures 2010 Limited Partnership |
 | executive producer | William Franzblau |
 | producer | Michael Speyer |
@@ -934,15 +1133,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Sherra Johnston |
 | Assistant Stage Manager | Colleen Danaher |
-| Casting | Dave Clemmons, Joy Dewing |
+| Casting | Clemmons/Dewing Casting, Dave Clemmons, Joy Dewing |
 | Company Manager | Alexandra Agosta |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Aperture Public Relations |
+| Marketing | AKA |
 | Marketing & Sales Direction | AKA |
-| Press Representative | Adrian Bryan Brown, Kelly Guiod, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod, Susanne Tighe |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Stephen R Gruse |
 | Website/Interactive Marketing | SpotCo |
@@ -957,13 +1157,15 @@ No guest appearances recorded.
 | Drums | Adam Wolfe |
 | French Horn/Alto Horn | RJ Kelley |
 | Guitars | Marc Copely |
-| Keyboards | Jeff Lams, Kirsten Agresta, Nick Cheng |
+| Keyboards | Jeff Lams, Kirsten Agresta, Kirsten Agresta Copely, Nicholas Cheng, Nick Cheng |
 | Percussion | Bill Lanham |
 | Trombones/Tuba | Jennifer Wharton |
 | Trumpet | CJ Camerieri |
+| Trumpets | CJ Camerieri |
 | Viola | David Blinn |
 | Violin | Jennifer Choi, Lisa Matricardi, Roger Mahadeen |
-| Woodwinds | Dan Willis, Kurt Bacher |
+| Violins | Jennifer Choi, Lisa Matricardi, Roger Mahadeen |
+| Woodwinds | Dan Willis, Daniel Willis, Kurt Bacher |
 
 ## Other Credits
 
@@ -1043,5 +1245,6 @@ Inside the Hatter's war room, she locks Chloe in the tallest dungeon. She also c
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wonderland (musical)](https://en.wikipedia.org/wiki/Wonderland_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wonderland-marquis-theatre-vault-0000013731): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wonderland-488710): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

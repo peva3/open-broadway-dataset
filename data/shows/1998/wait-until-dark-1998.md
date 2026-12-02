@@ -184,6 +184,10 @@ people:
       role: "Playwright"
       name: "Frederick Knott"
       person_id: "36962"
+    - department: "writing"
+      role: "Writer"
+      name: "Frederick Knott"
+      person_id: "36962"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
@@ -240,6 +244,22 @@ people:
       role: "Assistant Sound Design"
       name: "Douglas Graves"
       person_id: "25679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael McGarty"
+      person_id: "78965"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
   producers:
     - role: "assistant to the producer"
       name: "Bonnie Comley"
@@ -338,6 +358,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Additional casting by"
+      name: "Samantha Eden Casting"
+      person_id: "98247"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -555,8 +584,12 @@ No music credits recorded.
 | Assistant Lighting Design | Jean Paul Szczepanski |
 | Assistant Sound Design | Douglas Graves |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | Michael McGarty |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | costume designer | David C Woolard |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Michael McGarty |
@@ -577,8 +610,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Samantha Eden Casting |
-| Advertising | Serino Coyne |
-| Casting | Telsey + Company |
+| Additional casting by | Samantha Eden Casting |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Bruce Klinger |
 | General Manager | Albert Poland |
 | General Press Representative | James LL Morrison |
@@ -659,4 +693,5 @@ Sam bursts in with the police and finds that Susy has already dealt with Roat.  
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wait Until Dark](https://en.wikipedia.org/wiki/Wait_Until_Dark) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wait-until-dark-brooks-atkinson-theatre-vault-0000007999): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wait-until-dark-4865): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

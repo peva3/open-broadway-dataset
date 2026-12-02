@@ -242,8 +242,20 @@ people:
       role: "composer (additional music)"
       name: "Micki Grant"
       person_id: "79504"
+    - department: "music"
+      role: "Composer"
+      name: "Alex Bradford"
+      person_id: "2459"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alex Bradford"
+      person_id: "2459"
     - department: "writing"
       role: "bookwriter"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "writing"
+      role: "Book Writer"
       name: "Vinnette Carroll"
       person_id: "107510"
     - department: "direction"
@@ -280,6 +292,18 @@ people:
       person_id: "111466"
     - department: "design"
       role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
   producers:
@@ -572,6 +596,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alex Bradford |
+| Lyricist | Alex Bradford |
 | composer (additional music) | Micki Grant |
 | composer/lyricist | Alex Bradford |
 | composer/lyricist (additional) | Micki Grant |
@@ -590,8 +616,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Schroder |
+| Costume Designer | William Schroder |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | William Schroder |
+| Scenic Designer | William Schroder |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | William Schroder |
 
@@ -684,4 +713,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Your Arms Too Short to Box with God](https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/your-arms-too-short-to-box-with-god-lyceum-theatre-vault-0000007124): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/your-arms-too-short-to-box-with-god-3884): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

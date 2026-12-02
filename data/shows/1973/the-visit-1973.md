@@ -250,6 +250,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Carpenter, Karl Schill, Koby"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -313,6 +319,22 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carolyn Parker"
+      person_id: "15054"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "ibdbp-paulhuntleyproductionsinc"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -372,6 +394,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,10 +483,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -532,6 +557,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Anton Schill | George Ede | Understudy/Swing |
 | Boby | Bill Moor | Understudy/Swing |
+| Carpenter, Karl Schill, Koby | Valentine Mayer | Understudy/Swing |
 | Carpenter; Karl Schill; Koby | Val Mayer | Understudy/Swing |
 | Claire Zachanassian | Bonnie Gallup | Understudy/Swing |
 | Pastor; Station Master | Nicholas Hormann | Understudy/Swing |
@@ -564,9 +590,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carolyn Parker |
+| Costume Designer | Carolyn Parker |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley Productions, Inc. |
 | costume designer | Carolyn Parker |
 | lighting designer | Ken Billington |
 | scenic designer | Edward Burbridge |
@@ -583,7 +613,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant General Manager | John Wessel |
 | Assistant Press Representative | Bill Evans |
 | Assistant Stage Manager | Val Mayer |
@@ -663,5 +693,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Visit (play)](https://en.wikipedia.org/wiki/The_Visit_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-visit-3659): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -184,10 +184,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Daniel Ades"
+      person_id: "20855"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Dukas"
+      person_id: "51430"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Lo Bianco"
+      person_id: "105918"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Peters"
+      person_id: "101367"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alek Primrose"
+      person_id: "2418"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Vari"
+      person_id: "58729"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "Arthur Miller"
@@ -204,6 +250,10 @@ people:
       role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Hugh Southern"
+      person_id: "ibdbp-hughsouthern"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -228,6 +278,14 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -235,6 +293,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofrobertwhit"
   crew:
     - role: "press representative"
       name: "Barry Hyams"
@@ -242,6 +303,15 @@ people:
     - role: "Press Representative"
       name: "Barry Hyams"
       person_id: "8543"
+    - role: "General Manager"
+      name: "Stanley Gilkey"
+      person_id: "100877"
+    - role: "Assistant Stage Manager"
+      name: "Patricia Fay"
+      person_id: "86976"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,11 +365,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -382,7 +450,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | Stephen Peters | Understudy/Swing |
+| Understudy/Swing | Tony Lo Bianco | Understudy/Swing |
+| Understudy/Swing | Daniel Ades | Understudy/Swing |
+| Understudy/Swing | Alek Primrose | Understudy/Swing |
+| Understudy/Swing | James Dukas | Understudy/Swing |
+| Understudy/Swing | John Vari | Understudy/Swing |
+| Understudy/Swing | Pierre Epstein | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -394,12 +470,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Hugh Southern |
 | Director | Harold Clurman |
 | director | Harold Clurman |
 
@@ -408,7 +487,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Boris Aronson |
 | costume designer | Jane Greenwood |
 | lighting designer | Jean Rosenthal |
@@ -418,13 +499,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Assistant Stage Manager | Patricia Fay |
+| General Manager | Stanley Gilkey |
 | Press Representative | Barry Hyams |
 | press representative | Barry Hyams |
 
@@ -465,17 +549,17 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Incident at Vichy](https://en.wikipedia.org/wiki/Incident_at_Vichy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/incident-at-vichy-13321): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

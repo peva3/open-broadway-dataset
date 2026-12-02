@@ -266,6 +266,30 @@ people:
       role: "Make-Up Design"
       name: "Cynthia Demand"
       person_id: "20196"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher H. Barreca"
+      person_id: "ibdbp-christopherhbarreca"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cynthia Demand"
+      person_id: "20196"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -297,6 +321,9 @@ people:
     - role: "Original Producer"
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
+    - role: "Producer"
+      name: "Raymond L. Gaspard"
+      person_id: "ibdbp-raymondlgaspard"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -340,6 +367,9 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -556,10 +586,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -652,11 +682,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Candice Donnelly |
+| Costume Designer | Candice Donnelly |
 | Hair Design | Cynthia Demand |
+| Hair Designer | Cynthia Demand |
 | Lighting Design | Mimi Jordan Sherin |
+| Lighting Designer | Mimi Jordan Sherin |
 | Make-Up Design | Cynthia Demand |
+| Make-up Designer | Cynthia Demand |
 | Scenic Design | Chris Barreca |
+| Scenic Designer | Christopher H. Barreca |
 | Sound Design | David Budries |
+| Sound Designer | David Budries |
 | costume designer | Candice Donnelly |
 | lighting designer | Mimi Jordan Sherin |
 | make-up designer | Cynthia Demand |
@@ -668,7 +704,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Hartford Stage, The Royal Court Theatre |
-| Producer | Diana Bliss, Frank Gero, Frederick Zollo, Karl Sydow, Ray Gaspard, Woji Gero |
+| Producer | Diana Bliss, Frank Gero, Frederick Zollo, Karl Sydow, Ray Gaspard, Raymond L. Gaspard, Woji Gero |
 | producer | Frederick Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -676,7 +712,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Brian Chavanne, Julie Mossberg |
 | General Manager | Gindi Theatrical Management |
 | Press Consultant | Adrian Bryan Brown |
@@ -764,6 +800,7 @@ In prison, Liz tells Wisehammer her life story. Wisehammer protests that he is i
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Our Country's Good](https://en.wikipedia.org/wiki/Our_Country%27s_Good) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/our-countrys-good-4642): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

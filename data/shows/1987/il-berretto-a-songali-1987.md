@@ -29,7 +29,63 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Nina Ciampa"
+      performer: "Mariolina Bernardini"
+      person_id: "ibdbp-mariolinabernardini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice Fiorica"
+      performer: "Ida Carrara"
+      person_id: "ibdbp-idacarrara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi La Bella"
+      performer: "Maurizio De Razza"
+      person_id: "ibdbp-maurizioderazza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ciampa"
+      performer: "Turi Ferro"
+      person_id: "ibdbp-turiferro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assunta La Bella"
+      performer: "Franca Manetti"
+      person_id: "ibdbp-francamanetti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Saracena"
+      performer: "Fioretta Mari"
+      person_id: "ibdbp-fiorettamari"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spano"
+      performer: "Tucio Musumeci"
+      person_id: "ibdbp-tuciomusumeci"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fana"
+      performer: "Maria Tolu"
+      person_id: "ibdbp-mariatolu"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -50,6 +106,26 @@ people:
       role: "Director"
       name: "Lamberto Puggelli"
       person_id: "64538"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roberto Lagana"
+      person_id: "ibdbp-robertolagana"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maurizio Monteverde"
+      person_id: "ibdbp-mauriziomonteverde"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Franco Buzzanca"
+      person_id: "ibdbp-francobuzzanca"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fonico Sandro Ali"
+      person_id: "ibdbp-fonicosandroali"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Sarta Tania Laudani"
+      person_id: "ibdbp-sartatanialaudani"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -66,7 +142,10 @@ people:
     - role: "Original Producer"
       name: "Teatro Stabile di Catania"
       person_id: "pbp-teatrostabiledicatania"
-  crew: []
+  crew:
+    - role: "Stage Manager"
+      name: "Enzo Di Stefano"
+      person_id: "ibdbp-enzodistefano"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -103,16 +182,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -152,7 +228,18 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Assunta La Bella | Franca Manetti |
+| Beatrice Fiorica | Ida Carrara |
+| Ciampa | Turi Ferro |
+| Fana | Maria Tolu |
+| Fifi La Bella | Maurizio De Razza |
+| La Saracena | Fioretta Mari |
+| Nina Ciampa | Mariolina Bernardini |
+| Spano | Tucio Musumeci |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -179,7 +266,11 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Maurizio Monteverde |
+| Lighting Designer | Fonico Sandro Ali, Franco Buzzanca, Sarta Tania Laudani |
+| Scenic Designer | Roberto Lagana |
 
 ## Producing and Management
 
@@ -192,7 +283,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Enzo Di Stefano |
 
 ## Orchestra
 
@@ -221,18 +314,17 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/il-berretto-a-songali-13273): opening-night credits, orchestra and understudies.

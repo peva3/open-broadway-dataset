@@ -101,6 +101,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Steve Laporte"
+      person_id: "101538"
   producers:
     - role: "producer"
       name: "Ltd. Corniche Productions"
@@ -157,6 +173,9 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -280,9 +299,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Make-Up Design | Steve Laporte |
+| Make-up Designer | Steve Laporte |
 | Scenic Design | Ray Recht |
+| Scenic Designer | Ray Recht |
 | assistant lighting designer | Susan A White |
 | costume designer | Judy Dearing |
 | lighting designer | F Mitchell Dana |
@@ -300,7 +323,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Casting | Joe D'Agosta |
 | Company Manager | Jerry Livengood |
 | General Manager | Paul B Berkowsky |
@@ -363,3 +386,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Babe](https://en.wikipedia.org/wiki/The_Babe) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-babe-4338): opening-night credits, orchestra and understudies.

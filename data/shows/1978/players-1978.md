@@ -158,6 +158,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Eddie Kulukundis"
@@ -340,8 +352,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hayden Griffin |
+| Costume Designer | Hayden Griffin |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Hayden Griffin |
+| Scenic Designer | Hayden Griffin |
 | lighting designer | Martin Aronstein |
 | scenic designer | Hayden Griffin |
 
@@ -413,3 +428,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/players-4067): opening-night credits, orchestra and understudies.

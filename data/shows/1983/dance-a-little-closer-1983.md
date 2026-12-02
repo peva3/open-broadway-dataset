@@ -342,6 +342,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dr. Josef Winkler"
+      performer: "David Sabin"
+      person_id: "22242"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -385,10 +391,26 @@ people:
       role: "Dance Music"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on play)"
       name: "Robert E Sherwood"
       person_id: "94033"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "director"
       name: "Alan Jay Lerner"
@@ -441,6 +463,26 @@ people:
       role: "Hair Design"
       name: "Joe Tubens"
       person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "assistant to the producer"
       name: "Dwight Frye"
@@ -466,6 +508,9 @@ people:
     - role: "Associate Producer"
       name: "Paul N Temple"
       person_id: "87866"
+    - role: "Assistant to the Producer"
+      name: "Dwight Frye"
+      person_id: "25977"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -518,6 +563,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "Associate to the General Manager"
+      name: "Nancy Simmons"
+      person_id: "83590"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -654,6 +708,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charles Castleton; Edward Dunlop; Heinrich Halloway | Brian Sutherland | Understudy/Swing |
 | Contessa Carla Pirianno; Hester Boyle | Linda Poser | Understudy/Swing |
 | Cynthia Brookfield-Bailey | Elizabeth Hubbard | Understudy/Swing |
+| Dr. Josef Winkler | David Sabin | Understudy/Swing |
 | Dr. Josef Winkler | Reuben Singer | Understudy/Swing |
 | Elaine | Colleen Ashton | Understudy/Swing |
 | Harry Aikens | Don Chastain | Understudy/Swing |
@@ -675,8 +730,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Les Scott |
+| Composer | Charles Strouse |
 | Dance Music | Glen Kelly |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Jonathan Tunick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Peter Howard |
 | assistant conductor | Les Scott |
 | bookwriter/lyricist | Alan Jay Lerner |
@@ -699,10 +757,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | John McClure |
+| Sound Designer | John McClure |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Thomas Skelton |
@@ -712,6 +775,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Dwight Frye |
 | Associate Producer | Paul N Temple |
 | Producer | Frederick Brisson, James M Nederlander, Jerome Minskoff, The John F. Kennedy Center for the Performing Arts |
 | assistant to the producer | Dwight Frye |
@@ -722,9 +786,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dianne Trulock |
-| Company Manager | Mitzi C Harder |
+| Associate to the General Manager | Nancy Simmons |
+| Company Manager | Mitzi C Harder, Mitzi Harder |
 | General Manager | Joseph P. Harris Associates, Peter T Kulok, Steven E Goldstein |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Alan Hall |
@@ -794,3 +859,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dance a Little Closer](https://en.wikipedia.org/wiki/Dance_a_Little_Closer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-a-little-closer-4227): opening-night credits, orchestra and understudies.

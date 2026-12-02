@@ -221,6 +221,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -231,6 +243,12 @@ people:
     - role: "Producer"
       name: "Dore Schary"
       person_id: "24571"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
+      name: "Philip Langner"
+      person_id: "89766"
   crew:
     - role: "assistant stage manager"
       name: "Arsenio Trinidad"
@@ -280,6 +298,12 @@ people:
     - role: "Press Representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "Associate Business Manager"
+      name: "Sara Greenspan"
+      person_id: "pbp-saragreenspan"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -422,10 +446,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -518,8 +542,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Donald Oenslager |
 
@@ -527,7 +554,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Dore Schary |
+| Associate Producer | Philip Langner |
+| Producer | Dore Schary, The Theatre Guild |
 | associate producer | Philip Langner |
 | producer | Dore Schary |
 
@@ -536,9 +564,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Arsenio Trinidad |
+| Associate Business Manager | Sara Greenspan |
 | Company Manager | Marshall Young |
 | General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall |
 | Production Stage Manager | Elliot Martin |
 | Stage Manager | David Ford |
@@ -601,5 +630,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Majority of One](https://en.wikipedia.org/wiki/A_Majority_of_One) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-majority-of-one-2075): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

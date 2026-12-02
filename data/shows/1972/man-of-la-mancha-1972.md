@@ -351,6 +351,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Darion"
+      person_id: "56286"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Klein"
+      person_id: "59735"
     - department: "writing"
       role: "source material (suggested by life and works)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -399,6 +411,22 @@ people:
       role: "Costume Design"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -412,6 +440,9 @@ people:
     - role: "Producer"
       name: "Hal James"
       person_id: "42905"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
@@ -434,6 +465,9 @@ people:
     - role: "Press Representative"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra:
     - instrument: "guitarist"
       performer: "Stephen Sahlein"
@@ -598,7 +632,11 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Mitch Leigh |
+| Lyricist | Joe Darion |
+| Musical Director | Joseph Klein |
 
 ## Direction and Choreography
 
@@ -614,8 +652,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Howard Bay, Patton Campbell |
+| Costume Designer | Howard Bay, Patton Campbell |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Patton Campbell |
 | scenic designer | Howard Bay |
 
@@ -623,7 +664,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden, Hal James |
+| Producer | Albert Selden, Albert W Selden, Hal James |
 | producer | Albert W Selden |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -632,7 +673,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Gifford / Wallace, Inc., Violet Welles |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Patrick Horrigan |
 | press representative | Violet Welles |
 | production stage manager | James Gelb |
@@ -696,3 +737,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man of La Mancha](https://en.wikipedia.org/wiki/Man_of_La_Mancha) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/man-of-la-mancha-vivian-beaumont-theatre-vault-0000011283): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/man-of-la-mancha-3548): opening-night credits, orchestra and understudies.

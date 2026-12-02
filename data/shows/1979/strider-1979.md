@@ -221,6 +221,18 @@ people:
       role: "Composer of New Additional Music"
       name: "Norman L Berman"
       person_id: "85429"
+    - department: "music"
+      role: "Composer"
+      name: "Mark Rozovsky"
+      person_id: "pbp-markrozovsky"
+    - department: "music"
+      role: "Composer"
+      name: "S Vetkin"
+      person_id: "97684"
+    - department: "music"
+      role: "Adaptor, composer of new additional music"
+      name: "Norman L Berman"
+      person_id: "85429"
     - department: "writing"
       role: "Writer"
       name: "Mark Rozovsky"
@@ -249,6 +261,10 @@ people:
       role: "The Chelsea Theater Center Executive Director"
       name: "Michael David"
       person_id: "78587"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Sander Gossard"
+      person_id: "98444"
     - department: "design"
       role: "costume designer"
       name: "Andrew B Marlay"
@@ -279,6 +295,22 @@ people:
       person_id: "93655"
     - department: "design"
       role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andrew B Marlay"
+      person_id: "4641"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Sound Designer"
       name: "Gary Harris"
       person_id: "37712"
   producers:
@@ -358,6 +390,15 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Zoya Wyeth"
+      person_id: "112642"
+    - role: "Casting"
+      name: "Michael Fender"
+      person_id: "78658"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -553,10 +594,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -634,6 +675,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor, composer of new additional music | Norman L Berman |
+| Composer | Mark Rozovsky, S Vetkin |
 | Composer of New Additional Music | Norman L Berman |
 | Conductor | Norman L Berman |
 | Musical Director | Norman L Berman |
@@ -646,6 +689,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Lynne Gannaway, Robert Kalfin |
+| Technical Director | Sander Gossard |
 | The Chelsea Theater Center Artistic Director | Robert Kalfin |
 | The Chelsea Theater Center Executive Director | Michael David |
 | director | Robert Kalfin |
@@ -656,9 +700,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Andrew B Marlay |
+| Costume Designer | Andrew B Marlay |
 | Lighting Design | Robby Monk |
+| Lighting Designer | Robby Monk |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Andrew B Marlay |
 | lighting designer | Robby Monk |
 | scenic designer | Wolfgang Roth |
@@ -678,14 +726,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
-| Casting | Michael Doyle Fender |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Casting | Michael Doyle Fender, Michael Fender |
 | Company Manager | Sam Pagliaro |
 | General Manager | Arthur Whitelaw |
 | General Press Representative | Jan Greenberg, Shirley Herz |
 | Press Assistant | Sam Rudy |
 | Press Representative | Gail Bell |
-| Production Stage Manager | Zoya Kachadurian |
+| Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | Stage Manager | Laurie F Stone, Vincent A Feraudo |
 | advertising | Jon Wilner |
 | casting | Michael Fender |
@@ -764,5 +812,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/strider-3819): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

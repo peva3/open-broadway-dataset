@@ -212,6 +212,18 @@ people:
       role: "Sound Design"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
       name: "Clinton Wilder"
@@ -448,8 +460,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | scenic designer | Oliver Smith |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -529,4 +544,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-visit-to-a-small-planet-2611): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

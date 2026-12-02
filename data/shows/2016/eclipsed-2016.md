@@ -133,6 +133,10 @@ people:
       role: "Playwright"
       name: "Danai Gurira"
       person_id: "20825"
+    - department: "writing"
+      role: "Writer"
+      name: "Danai Gurira"
+      person_id: "20825"
     - department: "direction"
       role: "associate director"
       name: "Kyle Brown"
@@ -217,6 +221,46 @@ people:
       role: "Associate Sound Designer"
       name: "Michael Prieto"
       person_id: "pbp-michaelprieto"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Broken Chord"
+      person_id: "13052"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ryan Howell"
+      person_id: "pbp-ryanhowell"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ben Green"
+      person_id: "pbp-bengreen"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Michael Prieto"
+      person_id: "pbp-michaelprieto"
   producers:
     - role: "producer"
       name: "MA Theatricals"
@@ -272,6 +316,9 @@ people:
     - role: "Associate Producer"
       name: "Marvet Britto"
       person_id: "75453"
+    - role: "Producer"
+      name: "Willette Klausner"
+      person_id: "ibdbp-willetteklausner"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -321,6 +368,30 @@ people:
     - role: "Associate General Manager"
       name: "Jeff Klein"
       person_id: "54190"
+    - role: "Company Manager"
+      name: "Jennifer Graves"
+      person_id: "ibdbp-jennifergraves"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Casting"
+      name: "Jordan Thaler, C.S.A."
+      person_id: "ibdbp-jordanthalercsa"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Casting"
+      name: "Laura Schutzel, C.S.A."
+      person_id: "ibdbp-lauraschutzelcsa"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -672,10 +743,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -762,14 +833,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Christopher Vergara |
 | Associate Costume Designer | Christopher Vergara |
+| Associate Lighting Design | Ben Green |
 | Associate Lighting Designer | Ben Green |
+| Associate Scenic Design | Ryan Howell |
 | Associate Scenic Designer | Ryan Howell |
+| Associate Sound Design | Michael Prieto |
 | Associate Sound Designer | Michael Prieto |
+| Costume Designer | Clint Ramos |
+| Hair and Wig Design by | Cookie Jordan |
 | Hair, Wig & Make-up Design | Cookie Jordan |
 | Lighting Design | Jen Schriever |
+| Lighting Designer | Jen Schriever |
+| Make-up Designer | Cookie Jordan |
 | Original Music & Sound Design | Broken Chord |
 | Scenic & Costume Design | Clint Ramos |
+| Scenic Designer | Clint Ramos |
+| Sound Designer | Broken Chord |
 | costume and scenic designer | Clint Ramos |
 | hair and wig, make-up designer | Cookie Jordan |
 | lighting designer | Jen Schriever |
@@ -780,7 +861,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marvet Britto |
-| Producer | Alani La La Anthony, Alia Jones-Harvey, Carole Shorenstein Hays, Davelle, Dominion Pictures, Emanon Productions, FG Productions, Kenny Ozoude, MA Theatricals, Michael Magers, Paula Marie Black, Stephen C. Byrd, The Forstalls, Willette Murphy Klausner |
+| Producer | Alani La La Anthony, Alia Jones-Harvey, Carole Shorenstein Hays, Davelle, Dominion Pictures, Emanon Productions, FG Productions, Kenny Ozoude, MA Theatricals, Michael Magers, Paula Marie Black, Stephen C. Byrd, The Forstalls, Willette Klausner, Willette Murphy Klausner |
 | associate producer | Marvet Britto |
 | producer | MA Theatricals |
 | producer (produced in association with) | Randolph Sturrup |
@@ -789,14 +870,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Jeff Klein |
-| Casting | Heidi Griffiths, Jordan Thaler, Laura Schutzel |
-| Company Manager | Jennifer R. Graves |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A., Laura Schutzel, Laura Schutzel, C.S.A. |
+| Company Manager | Jennifer Graves, Jennifer R. Graves |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing & Social Media | The Pekoe Group |
-| Press Representative | Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Press Representative | DKC/O&M, Jaron Caldwell, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Production Manager | Aurora Productions, Tech Production Services, Inc. |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Gwendolyn M Gilliam |
 | general manager | Ltd. 101 Productions |
@@ -875,6 +957,7 @@ Eclipsed takes place in the country of Liberia in 2003 at a bullet-ridden one ro
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eclipsed (play)](https://en.wikipedia.org/wiki/Eclipsed_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/eclipsed-john-golden-theatre-vault-0000014146): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eclipsed-503176): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -78,6 +78,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Edward Sergeant"
+      performer: "Michael Hall"
+      person_id: "78744"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -141,6 +147,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Maura Sheridan"
       person_id: "77053"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Freya Edwards"
+      person_id: "37150"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -212,6 +238,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -483,10 +515,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -534,6 +566,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Edward Sergeant | Michael C Hall | Understudy/Swing |
+| Edward Sergeant | Michael Hall | Understudy/Swing |
 | Kyra Hollis | Sarah Knowlton | Understudy/Swing |
 
 ## Cast Replacements
@@ -563,9 +596,13 @@ No music credits recorded.
 | Assistant Lighting Design | Maura Sheridan |
 | Associate Lighting Design | David Weiner |
 | Costume Design | John Gunter |
+| Costume Designer | John Gunter |
 | Lighting Design | Michael Lincoln, Paul Gallo |
+| Lighting Designer | Michael Lincoln, Paul Gallo |
 | Scenic Design | John Gunter |
+| Scenic Designer | John Gunter |
 | Sound Design | Freya Edwards |
+| Sound Designer | Freya Edwards |
 | lighting designer | Michael Lincoln |
 | scenic designer | John Gunter |
 | sound designer | Freya Edwards |
@@ -583,12 +620,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Thom Widmann |
 | Associate Company Manager | Eric Muratalla |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Bob Fennell |
+| Press Representative | Adrian Bryan Brown, Bob Fennell, Boneau  Bryan Brown |
 | Production Stage Manager | Susie Cordon |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Thom Widmann |
@@ -666,6 +703,7 @@ On a bitterly cold London evening, schoolteacher Kyra Hollis receives an unexpec
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Skylight (play)](https://en.wikipedia.org/wiki/Skylight_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/skylight-royale-theatre-vault-0000010192): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/skylight-4798): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

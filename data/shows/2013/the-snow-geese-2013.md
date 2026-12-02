@@ -143,6 +143,10 @@ people:
       role: "Playwright"
       name: "Sharr White"
       person_id: "99565"
+    - department: "writing"
+      role: "Writer"
+      name: "Sharr White"
+      person_id: "99565"
     - department: "direction"
       role: "producer (artistic director, mcc theater)"
       name: "Bernard Telsey"
@@ -339,6 +343,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Joshua Reid"
       person_id: "60369"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Rocco DiSanti"
+      person_id: "95225"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Joshua Reid"
+      person_id: "60369"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -437,6 +485,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -642,17 +699,28 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Projection Designer | Hana S. Kim |
+| Assistant Sound Design | Joshua Reid |
 | Assistant Sound Designer | Joshua Reid |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music & Sound Design | Dan Moses Schreier |
 | Projection Design | Rocco DiSanti |
+| Projection Designer | Rocco DiSanti |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
+| Sound Designer | Dan Moses Schreier |
 | assistant sound designer | Joshua Reid |
 | associate costume designer | Daniel Urlie |
 | associate lighting designer | Yael Lubetzky |
@@ -684,14 +752,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Caparelliotis Casting, Telsey + Company |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Bryce McDonald |
 | advertising | Inc. Spotco |
@@ -763,4 +832,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-snow-geese-494616): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

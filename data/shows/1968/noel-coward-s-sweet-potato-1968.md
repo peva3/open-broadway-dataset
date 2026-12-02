@@ -172,6 +172,10 @@ people:
       role: "Co-Choreographer"
       name: "Robert Tucker"
       person_id: "94909"
+    - department: "direction"
+      role: "Co-Choreographed by"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "costume designer"
       name: "David Toser"
@@ -198,6 +202,22 @@ people:
       person_id: "22355"
     - department: "design"
       role: "Lighting Design"
+      name: "Peter Hunt"
+      person_id: "89233"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peter Hunt"
       person_id: "89233"
   producers:
@@ -347,6 +367,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Lee Theodore |
+| Co-Choreographed by | Robert Tucker |
 | Co-Choreographer | Robert Tucker |
 | Director | Lee Theodore |
 | choreographer (co-choreographer) | Robert Tucker |
@@ -357,8 +378,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Lighting Design | Peter Hunt |
+| Lighting Designer | Peter Hunt |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | costume designer | David Toser |
 | lighting designer | Peter Hunt |
 | scenic designer | Herbert Senn |
@@ -425,3 +449,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/noel-cowards-sweet-potato-3413): opening-night credits, orchestra and understudies.

@@ -117,6 +117,10 @@ people:
       role: "Playwright"
       name: "Alfred Uhry"
       person_id: "3070"
+    - department: "writing"
+      role: "Writer"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "director"
       name: "David Esbjornson"
@@ -209,6 +213,50 @@ people:
       role: "Assistant Projection Designer"
       name: "Tim Brown"
       person_id: "104924"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
@@ -264,6 +312,21 @@ people:
     - role: "Producer"
       name: "Jane Bergère"
       person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
+    - role: "Producer"
+      name: "Albert Nocciolino"
+      person_id: "ibdbp-albertnocciolino"
+    - role: "Producer"
+      name: "Ruth Hendel/Shawn Emamjomeh"
+      person_id: "ibdbp-ruthhendelshawnemamjomeh"
+    - role: "Producer"
+      name: "Larry Hirschhorn/Spring Sirkin"
+      person_id: "ibdbp-larryhirschhornspringsirkin"
+    - role: "Producer"
+      name: "Carl Moellenberg/Wendy Federman"
+      person_id: "ibdbp-carlmoellenbergwendyfederman"
   crew:
     - role: "marketing"
       name: "Above+The+Title+Entertainment"
@@ -328,6 +391,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Marketing"
+      name: "Above+The+Title+Entertainment"
+      person_id: "607"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Casting"
+      name: "Dave Clemmons, C.S.A."
+      person_id: "ibdbp-daveclemmonscsa"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -614,17 +689,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Keri Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
 | Assistant Projection Designer | Tim Brown |
+| Assistant Scenic Design | Yoshinori Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Design | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
+| Associate Costume Design | Moria Clinton |
 | Associate Costume Designer | Moria Clinton |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | assistant lighting designer | Keri Thibodeau |
 | assistant scenic designer | Yoshinori Tanokura |
 | associate costume designer | Moria Clinton |
@@ -639,7 +725,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Zotovich, Al Nocciolino, Beth Kloiber, Carl Moellenberg, Daryl Roth, Elizabeth I McCann, Jane Bergère, Jed Bernstein, Jon B Platt, Larry Hirschhorn, Roger Berlind, Ruth Hendel, Shawn Emamjomeh, Spring Sirkin, StylesFour Productions, Wendy Federman |
+| Producer | Adam Zotovich, Al Nocciolino, Albert Nocciolino, Beth Kloiber, Carl Moellenberg, Carl Moellenberg/Wendy Federman, Daryl Roth, Elizabeth I McCann, Elizabeth Ireland McCann, Jane Bergère, Jed Bernstein, Jon B Platt, Larry Hirschhorn, Larry Hirschhorn/Spring Sirkin, Roger Berlind, Ruth Hendel, Ruth Hendel/Shawn Emamjomeh, Shawn Emamjomeh, Spring Sirkin, StylesFour Productions, Wendy Federman |
 | producer | Adam Zotovich |
 | producer (in association with) | Michael Filerman |
 
@@ -647,13 +733,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Dave Clemmons |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Dave Clemmons, Dave Clemmons, C.S.A. |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | DKC/O&amp;M |
+| Marketing | Above+The+Title+Entertainment |
 | Marketing Services | Above+The+Title+Entertainment |
-| Press Representative | Elizabeth Wagner, Molly Barnett, Rick Miramontez |
+| Press Representative | Elizabeth Wagner, Molly Barnett, O+M Co, Rick Miramontez |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Matthew Farrell |
 | Website/Interactive Marketing | SpotCo |
@@ -732,5 +819,6 @@ No cast recordings, film or television adaptations recorded yet.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Driving Miss Daisy (play)](https://en.wikipedia.org/wiki/Driving_Miss_Daisy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/driving-miss-daisy-john-golden-theatre-vault-0000013657): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/driving-miss-daisy-488275): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

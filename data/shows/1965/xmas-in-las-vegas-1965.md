@@ -157,6 +157,14 @@ people:
       role: "Playwright"
       name: "Jack Richardson"
       person_id: "50602"
+    - department: "writing"
+      role: "Writer"
+      name: "Jack Richardson"
+      person_id: "50602"
+    - department: "writing"
+      role: "Writer"
+      name: "Heywood Hale Broun"
+      person_id: "46936"
     - department: "direction"
       role: "director"
       name: "Fred Coe"
@@ -185,6 +193,18 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "David Karr"
@@ -211,6 +231,9 @@ people:
     - role: "Press Representative"
       name: "Karl N Bernstein"
       person_id: "61920"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,8 +364,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Ruth Morley |
 | scenic designer | Robert Randolph |
 
@@ -357,7 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Karl N Bernstein |
+| Press Representative | Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Porter Van Zandt |
 | Stage Manager | Ellen Wittman |
 | production stage manager | Porter Van Zandt |
@@ -401,3 +427,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/xmas-in-las-vegas-3262): opening-night credits, orchestra and understudies.

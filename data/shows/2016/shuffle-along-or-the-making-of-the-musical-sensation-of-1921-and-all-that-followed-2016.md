@@ -383,6 +383,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Aubrey Lyles"
+      performer: "Arbender Robinson"
+      person_id: "6435"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -422,8 +428,36 @@ people:
       role: "Additional Orchestration"
       name: "Chris Crenshaw"
       person_id: "pbp-chriscrenshaw"
+    - department: "music"
+      role: "Composer"
+      name: "Eubie Blake"
+      person_id: "32298"
+    - department: "music"
+      role: "Lyricist"
+      name: "Noble Sissle"
+      person_id: "85070"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Musical Director"
+      name: "Shelton Becton"
+      person_id: "99739"
+    - department: "music"
+      role: "Additional Orchestration"
+      name: "Andy Farber"
+      person_id: "ibdbp-andyfarber"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Daryl Waters"
+      person_id: "21371"
     - department: "writing"
       role: "book writer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "writing"
+      role: "Book Writer"
       name: "George C Wolfe"
       person_id: "38480"
     - department: "direction"
@@ -462,6 +496,10 @@ people:
       role: "Assistant Director"
       name: "Awpye Timpo"
       person_id: "pbp-awpyetimpo"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Awoye Timpo"
+      person_id: "ibdbp-awoyetimpo"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -534,6 +572,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ken Elliott"
       person_id: "63155"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Mia M Neal"
+      person_id: "78377"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Natalie Young"
+      person_id: "83865"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
@@ -588,7 +682,7 @@ people:
       person_id: "pbp-scottmdelman"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "pbp-soniafriedman"
+      person_id: "ibdbp-soniafriedman"
     - role: "Producer"
       name: "Ruth Hendel"
       person_id: "97217"
@@ -616,6 +710,9 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -674,6 +771,21 @@ people:
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Jordan Thaler, C.S.A."
+      person_id: "ibdbp-jordanthalercsa"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano"
       performer: "Darryl Ivey"
@@ -726,6 +838,14 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Andrew Barrett"
       person_id: "4643"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Alfonso Horne"
+      person_id: "ibdbp-alfonsohorne"
+      chair: null
+    - instrument: "Trombone"
+      performer: "James Burton"
+      person_id: "ibdbp-jamesburton"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1541,10 +1661,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1617,6 +1737,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Aubrey Lyles | Arbender J Robinson | Understudy/Swing |
+| Aubrey Lyles | Arbender Robinson | Understudy/Swing |
 | Eubie Blake | Darius de Haas | Understudy/Swing |
 | Eva; Mattie Wilkes; Madame-Madame | Janelle Neal | Understudy/Swing |
 | F.E. Miller | JC Montgomery | Understudy/Swing |
@@ -1651,10 +1772,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Orchestration | Andrew Farber, Chris Crenshaw |
+| Additional Orchestration | Andrew Farber, Andy Farber, Chris Crenshaw |
 | Associate Conductor | Darryl Ivey |
+| Composer | Eubie Blake |
 | Conductor | Shelton Becton |
+| Lyricist | Noble Sissle |
 | Music Director | Shelton Becton |
+| Music orchestrated by | Daryl Waters |
+| Musical Director | Shelton Becton |
+| Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
 | music supervision, arrangements, and orchestrations | Daryl Waters |
 | musical director | Shelton Becton |
@@ -1664,7 +1790,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Awpye Timpo |
+| Assistant Director | Awoye Timpo, Awpye Timpo |
 | Associate Choreographer | Marshall L. Davis Jr. |
 | Choreographer | Savion Glover |
 | Director | George C Wolfe |
@@ -1678,18 +1804,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
+| Assistant Scenic Design | Antje Ellermann |
 | Assistant Scenic Designer | Antje Ellermann |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Mia Neal |
+| Hair Designer | Mia M Neal |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
+| Make-up Designer | Natalie Young |
 | Makeup Designer | Natalie Young |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
 | scenic designer | Santo Loquasto |
@@ -1700,7 +1838,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Broadway+Across+America, Center Theatre Group, Color Mad Productions, Columbia Live Stage, Daryl Roth, Eli Bush, Heni Koenigsberg, Independent Presenters Network, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, The Araca Group, TulchinBartner Productions, William Berlind |
+| Producer | Broadway+Across+America, Center Theatre Group, Color Mad Productions, Columbia Live Stage, Daryl Roth, Eli Bush, Heni Koenigsberg, Independent Presenters Network, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Spring Sirkin, The Araca Group, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Columbia Live Stage |
 
@@ -1708,13 +1846,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Johnny Milani |
 | Associate Company Manager | Aaron Quintana |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
 | Company Manager | Penelope Daulton |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
-| Press Representative | Andy Snyder, Jim Byk, Juliana Hannett, Maddy Ransom, Molly Barnett, Rick Miramontez, Scott Braun |
+| Press Representative | Andy Snyder, Jim Byk, Juliana Hannett, Maddy Ransom, Molly Barnett, Philip Rinaldi, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | J. Jason Daunter |
@@ -1730,8 +1869,8 @@ No guest appearances recorded.
 | Keyboard Programmer | Andrew Barrett |
 | Piano | Darryl Ivey |
 | Reeds | Bill Easley, Jay Brandford, Lance Bryant, Mark Gross |
-| Trombone | James Burton III, Jason Jackson |
-| Trumpet | Alphonso Horne, Bruce Harris |
+| Trombone | James Burton, James Burton III, Jason Jackson |
+| Trumpet | Alfonso Horne, Alphonso Horne, Bruce Harris |
 
 ## Other Credits
 
@@ -1872,6 +2011,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-499865): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

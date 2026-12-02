@@ -68,6 +68,10 @@ people:
       role: "Playwright"
       name: "Eric Coble"
       person_id: "31132"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Coble"
+      person_id: "31132"
     - department: "direction"
       role: "director"
       name: "Molly Smith"
@@ -80,6 +84,10 @@ people:
       role: "Associate Director"
       name: "Matt Lenz"
       person_id: "76598"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Geoff Josselson"
+      person_id: "38170"
     - department: "design"
       role: "sound designer"
       name: "Darron L West"
@@ -146,6 +154,50 @@ people:
       person_id: "4210"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jen Price"
+      person_id: "54396"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Beth Lake"
       person_id: "pbp-bethlake"
   producers:
@@ -215,6 +267,27 @@ people:
     - role: "Associate Producer"
       name: "Michael Rubenstein"
       person_id: "pbp-michaelrubenstein"
+    - role: "Producer"
+      name: "Larry Kaye & HOP Theatricals"
+      person_id: "ibdbp-larrykayehoptheatricals"
+    - role: "Producer"
+      name: "Van Dean & The Broadway Consortium"
+      person_id: "ibdbp-vandeanthebroadwayconsortium"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
+    - role: "Producer"
+      name: "Catherine & Fred Adler"
+      person_id: "ibdbp-catherinefredadler"
+    - role: "Associate Producer"
+      name: "Joan & Marvin Rosenberg"
+      person_id: "ibdbp-joanmarvinrosenberg"
+    - role: "Associate Producer"
+      name: "Sharleen Cooper Cohen/John Perkoff & Michelle Schaap"
+      person_id: "ibdbp-sharleencoopercohenjohnperkoffmichelleschaap"
+    - role: "Associate Producer"
+      name: "Craig J. Horsley/Michael Rubenstein"
+      person_id: "ibdbp-craigjhorsleymichaelrubenstein"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -259,6 +332,21 @@ people:
       name: "Sasha Pensanti"
       person_id: "pbp-sashapensanti"
     - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Website Design & Internet Marketing"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra: []
@@ -369,10 +457,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -432,6 +520,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Director | Matt Lenz |
+| Casting Director | Geoff Josselson |
 | Director | Molly Smith |
 | director | Molly Smith |
 
@@ -439,16 +528,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
+| Assistant Sound Design | Beth Lake |
 | Assistant Sound Designer | Beth Lake |
+| Associate Costume Design | Nancy Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
+| Associate Scenic Design | Edward Pierce, Jen Price, Nick Francone |
 | Associate Scenic Designer | Edward Pierce, Jennifer Price Fick, Nick Francone |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Linda Cho |
+| Costume Designer | Linda Cho |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | costume designer | Linda Cho |
 | lighting designer | Rui Rita |
 | scenic designer | Eugene Lee |
@@ -459,8 +557,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Craig J. Horsley, Joan and Marvin Rosenberg, John Perkoff &amp; Michelle Schaap, Kimberly Loren Eaton, Lauren Class Schneider, Michael Rubenstein, Sharleen Cooper Cohen |
-| Producer | Catherine Adler, Dominick LaRuffa, Jr., Frederick R. Adler, Hop Theatricals, Joan Raffe &amp; Jhett Tolentino, KIRN Productions, Larry Kaye, Michael J. Moritz, Jr., Rob Hinderliter, The Broadway Consortium, Van Dean |
+| Associate Producer | Craig J. Horsley, Craig J. Horsley/Michael Rubenstein, Joan & Marvin Rosenberg, Joan and Marvin Rosenberg, John Perkoff &amp; Michelle Schaap, Kimberly Loren Eaton, Lauren Class Schneider, Michael Rubenstein, Sharleen Cooper Cohen, Sharleen Cooper Cohen/John Perkoff & Michelle Schaap |
+| Producer | Catherine & Fred Adler, Catherine Adler, Dominick LaRuffa, Jr., Frederick R. Adler, Hop Theatricals, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, KIRN Productions, Larry Kaye, Larry Kaye & HOP Theatricals, Michael J. Moritz, Jr., Rob Hinderliter, The Broadway Consortium, Van Dean, Van Dean & The Broadway Consortium |
 | associate producer | Lauren Class Schneider |
 | producer | Jhett Tolentino |
 | producer (in association with) | James Valletti, Jonathan Demar |
@@ -469,15 +567,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Casting | Geoff Josselson |
 | Company Manager | Carol M. Oune |
-| General Manager | Foresight Theatrical, Mark Shacket |
+| General Manager | Foresight Theatrical, Mark D Shacket, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
+| Marketing | AKA |
+| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Sasha Pensanti, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Scott Rowen |
+| Website Design & Internet Marketing | AKA |
 | casting | Geoff Josselson |
 | general manager | Foresight Theatrical |
 
@@ -542,6 +643,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-velocity-of-autumn-495917): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -304,6 +304,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Bielke Tevye's daughter"
+      performer: "Hayley Feinstein"
+      person_id: "ibdbp-hayleyfeinstein"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rabbi"
+      performer: "Adam Grupper"
+      person_id: "783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mendel the Rabbi's son"
+      performer: "Jeffrey Schecter"
+      person_id: "54345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandma Tzeitel"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Hodel; Chava; Shprintze; Bielke"
       performer: "Julie Benko"
@@ -419,6 +447,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Austin Goodwin"
+      person_id: "pbp-austingoodwin"
+      covers: null
+      start: null
+      end: null
+    - character: "Lazar Wolf"
+      performer: "Mitch Greenberg"
+      person_id: "81166"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kacie Boblitt"
+      person_id: "pbp-kacieboblitt"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ben Cherry"
+      person_id: "9157"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephanie Lynne Mason"
+      person_id: "pbp-stephanielynnemason"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Zach McNally"
+      person_id: "pbp-zachmcnally"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde, Yente"
+      performer: "Jill Abramovitz"
+      person_id: "55361"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Reed Luplau"
+      person_id: "91951"
+      covers: null
+      start: null
+      end: null
+    - character: "Nachum, Yussel, Sasha"
+      performer: "Brandt Martinez"
+      person_id: "12681"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Robbie Nicholson"
+      person_id: "93646"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde, Yente"
+      performer: "Dee Roscioli"
+      person_id: "22775"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -458,6 +552,14 @@ people:
       role: "New Orchestrations"
       name: "Ted Sperling"
       person_id: "103286"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -466,6 +568,10 @@ people:
       role: "source material (based on stories)"
       name: "Sholom Aleichem"
       person_id: "99985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -502,6 +608,10 @@ people:
       role: "Fight Director"
       name: "BH Barry"
       person_id: "7994"
+    - department: "direction"
+      role: "Original Broadway production directed and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "costume design"
       name: "Catherine Zuber"
@@ -586,6 +696,78 @@ people:
       role: "Assistant Lighting Designer"
       name: "Brandon Baker"
       person_id: "12644"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Libby Stadstad"
+      person_id: "pbp-libbystadstad"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Reid Thompson"
+      person_id: "pbp-reidthompson"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "G. Warren Stiles"
+      person_id: "pbp-gwarrenstiles"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brandon Stirling Baker"
+      person_id: "ibdbp-brandonstirlingbaker"
   producers:
     - role: "associate producer"
       name: "James Forbes Sheehan"
@@ -611,6 +793,60 @@ people:
     - role: "Associate Producer"
       name: "James Forbes Sheehan"
       person_id: "51522"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Louise Gund"
+      person_id: "ibdbp-louisegund"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Barbara Freitag & Company/Catherine Schreiber & Company"
+      person_id: "ibdbp-barbarafreitagcompanycatherineschreibercompany"
+    - role: "Producer"
+      name: "Greenleaf Productions"
+      person_id: "pbp-greenleafproductions"
+    - role: "Producer"
+      name: "Orin Wolf"
+      person_id: "86137"
+    - role: "Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "The Nederlander Organization"
+      person_id: "103852"
+    - role: "Producer"
+      name: "Gabrielle Palitz"
+      person_id: "pbp-gabriellepalitz"
+    - role: "Producer"
+      name: "Kit Seidel"
+      person_id: "pbp-kitseidel"
+    - role: "Producer"
+      name: "Edward M. Kaufmann"
+      person_id: "pbp-edwardmkaufmann"
+    - role: "Producer"
+      name: "Soffer/Namoff Entertainment"
+      person_id: "ibdbp-soffernamoffentertainment"
+    - role: "Producer"
+      name: "Clear Channel Spectacolor"
+      person_id: "pbp-clearchannelspectacolor"
+    - role: "Producer"
+      name: "Jessica Genick"
+      person_id: "pbp-jessicagenick"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -668,7 +904,7 @@ people:
       person_id: "pbp-hayleyhall"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Advertising/Marketing"
       name: "AKA"
       person_id: "pbp-aka"
@@ -687,6 +923,33 @@ people:
     - role: "Assistant Company Manager"
       name: "Kimberly Shaw"
       person_id: "63863"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Abbie Brady-Dalton, CSA"
+      person_id: "ibdbp-abbiebradydaltoncsa"
+    - role: "Press Agent"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Skye Interactive and Video Marketing"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
+    - role: "Skye Interactive and Video Marketing"
+      name: "Lindsay Hoffman"
+      person_id: "ibdbp-lindsayhoffman"
+    - role: "Skye Interactive and Video Marketing"
+      name: "Eliza Ranieri"
+      person_id: "ibdbp-elizaranieri"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra:
     - instrument: "producer (president, the nederlander organization)"
       performer: "James L Nederlander"
@@ -787,6 +1050,14 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Reed Robins"
       person_id: "pbp-reedrobins"
+      chair: null
+    - instrument: "Clarinet , Eb Clarinet/Flute"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Guitar/Mandolin"
+      performer: "Jim Hershman"
+      person_id: "55488"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1511,10 +1782,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1550,6 +1821,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Bielke Tevye's daughter | Hayley Feinstein |
 | Chava | Melanie Moore |
 | Constable | Karl Kenzler |
 | Ensemble | Silvia Vrskova |
@@ -1566,14 +1838,17 @@ No pre-Broadway engagement recorded.
 | Fruma-Sarah | Jessica Vosk |
 | Fyedka | Nick Rehberger |
 | Golde | Jessica Hecht |
+| Grandma Tzeitel | Lori Wilner |
 | Hodel | Samantha Massell |
 | Lazar Wolf | Adam Dannheisser |
+| Mendel the Rabbi's son | Jeffrey Schecter |
 | Mordcha | Michael Bernardi |
 | Motel | Adam Kantor |
 | Nachum | Mitchell Greenberg |
 | Perchik | Ben Rappaport |
 | Performer | Julie Benko |
 | Performer | Matt Moisey |
+| Rabbi | Adam Grupper |
 | Sasha | Aaron Young |
 | Shaindel | Jennifer Zetlan |
 | Shprintze | Jenny Rose Baker |
@@ -1599,11 +1874,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alternate Conductor | Kimberly Grigsby | Alternate Conductor |
 | Fyedka | Stephen Carrasco | Understudy/Swing |
 | Fyedka; Constable | Aaron Young | Understudy/Swing |
+| Golde, Yente | Dee Roscioli | Understudy/Swing |
+| Golde, Yente | Jill Abramovitz | Understudy/Swing |
 | Golde; Yente | Jessica Vosk | Understudy/Swing |
 | Golde; Yente | Lori Wilner | Understudy/Swing |
+| Lazar Wolf | Mitch Greenberg | Understudy/Swing |
 | Lazar Wolf | Mitchell Greenberg | Understudy/Swing |
 | Motel | Jeffrey Schecter | Understudy/Swing |
 | Motel; Mendel | Matt Moisey | Understudy/Swing |
+| Nachum, Yussel, Sasha | Brandt Martinez | Understudy/Swing |
 | Perchik | George Psomas | Understudy/Swing |
 | Perchik | Eric Chambliss | Understudy/Swing |
 | Shprintze; Bielke | Marla Phelan | Understudy/Swing |
@@ -1612,9 +1891,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Hodel; Chava; Shprintze; Bielke | Julie Benko | Understudy/Swing |
 | Tevye | Michael C. Bernardi | Understudy/Swing |
 | Tevye; Lazar Wolf | Adam Grupper | Understudy/Swing |
+| The Fiddler | Reed Luplau | Understudy/Swing |
+| The Fiddler | Robbie Nicholson | Understudy/Swing |
 | Tzeitel; Grandma Tzeitel; Fruma-Sarah | Jennifer Zetlan | Understudy/Swing |
 | Tzeitel; Hodel | Tess Primack | Understudy/Swing |
+| Understudy/Swing | Ben Cherry | Understudy/Swing |
+| Understudy/Swing | Austin Goodwin | Understudy/Swing |
+| Understudy/Swing | Kacie Boblitt | Understudy/Swing |
 | Understudy/Swing | Nerghiz Sarki | Understudy/Swing |
+| Understudy/Swing | Stephanie Lynne Mason | Understudy/Swing |
+| Understudy/Swing | Zach McNally | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1653,7 +1939,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Will Curry |
 | Associate Conductor | John Bell |
+| Composer | Jerry Bock |
 | Conductor | Kimberly Grigsby, Ted Sperling |
+| Lyricist | Sheldon Harnick |
 | Music Director | Ted Sperling |
 | New Orchestrations | Ted Sperling |
 | composer | Jerry Bock |
@@ -1670,6 +1958,7 @@ No guest appearances recorded.
 | Choreographer | Hofesh Shechter |
 | Director | Bartlett Sher |
 | Fight Director | BH Barry |
+| Original Broadway production directed and choreographed by | Jerome Robbins |
 | Original Choreography & Direction | Jerome Robbins |
 | choreographer | Hofesh Shechter |
 | director | Bartlett Sher |
@@ -1678,19 +1967,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Wilberth Gonzalez |
 | Assistant Costume Designer | Wilberth Gonzalez |
+| Assistant Lighting Design | Brandon Stirling Baker |
 | Assistant Lighting Designer | Brandon Baker |
+| Assistant Scenic Design | G. Warren Stiles, Libby Stadstad, Reid Thompson, Todd Potter, Wilson Chin |
 | Assistant Scenic Designer | G. Warren Stiles, Libby Stadstad, Reid Thompson, Todd Potter, Wilson Chin |
+| Associate Costume Design | Ryan Park |
 | Associate Costume Designer | Ryan Park |
+| Associate Hair and Wig Design | Tommy Kurzman |
 | Associate Hair and Wig Designer | Tommy Kurzman |
+| Associate Lighting Design | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
+| Associate Scenic Design | Mikiko Suzuki MacAdams |
 | Associate Scenic Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make Up Designer | Tommy Kurzman |
+| Make-up Designer | Tommy Kurzman |
 | Scenic Design | Michael Yeargan |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume design | Catherine Zuber |
 | lighting design | Donald Holder |
 | scenic design | Michael Yeargan |
@@ -1701,7 +2004,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | James Forbes Sheehan, John Frost |
-| Producer | Healy Theatricals, Jeffrey Richards, Jerry Frankel, TenTex Partners |
+| Producer | Barbara Freitag & Company/Catherine Schreiber & Company, Broadway+Across+America, Caiola Productions, Clear Channel Spectacolor, Edward M. Kaufmann, Gabrielle Palitz, Greenleaf Productions, Healy Theatricals, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kit Seidel, Louise Gund, Orin Wolf, Patty Baker, Rebecca Gold, Soffer/Namoff Entertainment, Stephanie P McClelland, TenTex Partners, The Nederlander Organization, Will Trice |
 | associate producer | James Forbes Sheehan |
 | producer | Orin Wolf |
 
@@ -1709,16 +2012,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising/Marketing | AKA |
 | Assistant Company Manager | Kendall Booher, Kimberly Shaw |
 | Assistant Stage Manager | Katherine Shea, Olivia Gunderson, Suzanne Apicella |
-| Casting | Abbie Brady-Dalton |
+| Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Alexandra Agosta, Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
+| Marketing | AKA |
+| Press Agent | Jeffrey Richards Associates |
+| Press Associate | Bill Coyle |
 | Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer, Thomas Raynor |
 | Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | Ana M Garcia, Bess Marie Glorioso |
+| Skye Interactive and Video Marketing | Andy Drachenberg, Eliza Ranieri, Lindsay Hoffman |
 | Stage Manager | Ana M Garcia, Katherine Shea |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -1732,12 +2040,13 @@ No guest appearances recorded.
 | Bassoon | Cynde Iverson |
 | Cello | Mairi Dorman Phaneuf |
 | Clarinet (Klezmer soloist), Eb Clarinet/Flute | Andrew Sterman |
+| Clarinet , Eb Clarinet/Flute | Andrew Sterman |
 | Clarinet/Bass Clarinet | Nuno Antunes |
 | Concertmaster/Soloist | Kelly Hall-Tompkins |
 | Drums/Percussion | Kory Grossman |
 | Flute/Piccolo/Alto Flute | Brian Miller |
 | French Horn | Shelagh Abate, Zohar Schondorf |
-| Guitar/Mandolin | James Hershman |
+| Guitar/Mandolin | James Hershman, Jim Hershman |
 | Keyboard Programmer | Reed Robins, Rick Bassett |
 | Oboe/English Horn | Alexandra Knoll |
 | Trombone/Euphonium | Andrea Rodriguez |
@@ -1837,6 +2146,7 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fiddler-on-the-roof-501123): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

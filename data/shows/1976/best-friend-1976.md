@@ -150,6 +150,26 @@ people:
       role: "Make-Up Design"
       name: "Rosalba deAnchoriz Joy"
       person_id: "95935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Greenhut"
+      person_id: "4708"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Rosalba"
+      person_id: "ibdbp-rosalba"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Rosalba"
+      person_id: "ibdbp-rosalba"
   producers:
     - role: "producer"
       name: "Marand Productions"
@@ -203,6 +223,12 @@ people:
     - role: "Advertising"
       name: "Gerald Edelstein"
       person_id: "pbp-geraldedelstein"
+    - role: "General Press Representative"
+      name: "Sol Jacobson"
+      person_id: "100469"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,11 +358,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Graphic Designer | Gilbert Lesser |
 | Hair Design | Rosalba deAnchoriz Joy |
+| Hair Designer | Rosalba |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Make-Up Design | Rosalba deAnchoriz Joy |
+| Make-up Designer | Rosalba |
 | Scenic Design | Andrew Greenhut |
+| Scenic Designer | Andrew Greenhut |
 | costume designer | Miles White |
 | lighting designer | Richard Winkler |
 | make-up designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -354,9 +385,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Gerald Edelstein, Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Gerald Edelstein, Matthew Serino, The Blaine Thompson Agency |
 | General Manager | Susan Bell |
-| General Press Representative | Lewis Harmon |
+| General Press Representative | Lewis Harmon, Sol Jacobson |
 | Press | Sol Jacobson |
 | Production Stage Manager | Michael Wieben |
 | Stage Manager | Ingrid Sonnichsen, Victor Raider Wexler |
@@ -409,3 +440,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Best Friend (play)](https://en.wikipedia.org/wiki/Best_Friend_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/best-friend-3867): opening-night credits, orchestra and understudies.

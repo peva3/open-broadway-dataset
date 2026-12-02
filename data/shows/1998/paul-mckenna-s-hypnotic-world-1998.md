@@ -74,6 +74,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Maria Productions, Inc."
+      person_id: "pbp-mariaproductionsinc"
+    - role: "Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -200,9 +209,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| General Manager | Maria Di Dia |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| General Manager | Maria Di Dia, Maria Productions, Inc. |
 | General Press Representative | Peter Cromarty |
+| Press Representative | Cromarty and Company |
 | general manager | Maria Di Dia |
 | press representative | Peter Cromarty |
 
@@ -250,3 +260,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/paul-mckennas-hypnotic-world-13362): opening-night credits, orchestra and understudies.

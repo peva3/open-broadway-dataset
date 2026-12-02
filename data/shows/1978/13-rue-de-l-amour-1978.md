@@ -177,6 +177,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -221,6 +237,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Casting Consultant"
+      name: "Lynn Kressel"
+      person_id: "70446"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,9 +369,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Zack Brown |
+| Costume Designer | Zack Brown |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | costume designer | Zack Brown |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -370,6 +393,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Casting | Lynn Kressel |
+| Casting Consultant | Lynn Kressel |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
 | Production Stage Manager | James Bernardi |
@@ -423,3 +447,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/13-rue-de-lamour-4048): opening-night credits, orchestra and understudies.

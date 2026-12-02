@@ -263,6 +263,10 @@ people:
       role: "Director"
       name: "Michael Rudman"
       person_id: "79134"
+    - department: "direction"
+      role: "Morosco Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -285,6 +289,18 @@ people:
       person_id: "109802"
     - department: "design"
       role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ronald Wallace"
       person_id: "95820"
   producers:
@@ -346,6 +362,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Assistant Stage Manager"
+      name: "Edwin J McDonough"
+      person_id: "28512"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -540,10 +562,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -636,6 +658,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Michael Rudman |
+| Morosco Theatre Managing Director | Lester Osterman |
 | director | Michael Rudman |
 
 ## Design
@@ -643,8 +666,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Whitney Blausen |
+| Costume Designer | Whitney Blausen |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | costume designer | Whitney Blausen |
 | lighting designer | Ronald Wallace |
 | scenic designer | David Jenkins |
@@ -661,7 +687,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
+| Advertising | Lawrence Weiner, Lawrence Weiner And Associates |
+| Assistant Stage Manager | Edwin J McDonough |
 | Company Manager | Robert I Goldberg |
 | General Manager | Diana Shumlin |
 | General Press Representative | Seymour Krawitz |
@@ -729,5 +756,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Changing Room](https://en.wikipedia.org/wiki/The_Changing_Room) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-changing-room-3179): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

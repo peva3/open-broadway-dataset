@@ -81,6 +81,10 @@ people:
       role: "music arranger"
       name: "Steven Blier"
       person_id: "101627"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
   producers:
     - role: "Producer"
       name: "Arthur Shafman International, Ltd."
@@ -230,6 +234,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
 | composer | Kurt Weill |
 | lyricist | Arnold Weinstein |
 | music arranger | Steven Blier |
@@ -313,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Kurt Weill Cabaret](https://en.wikipedia.org/wiki/A_Kurt_Weill_Cabaret) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-kurt-weill-cabaret-3815): opening-night credits, orchestra and understudies.

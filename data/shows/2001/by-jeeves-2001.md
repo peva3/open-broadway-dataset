@@ -228,8 +228,24 @@ people:
       role: "Musical Supervisor"
       name: "Michael O'Flaherty"
       person_id: "79021"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
     - department: "writing"
       role: "bookwriter"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alan Ayckbourn"
       person_id: "1753"
     - department: "direction"
@@ -252,6 +268,10 @@ people:
       role: "Choreographer"
       name: "Sheila Carter"
       person_id: "99619"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Heather Stoney"
+      person_id: "44887"
     - department: "design"
       role: "hair designer"
       name: "Bobby H Grayson"
@@ -296,6 +316,26 @@ people:
       role: "Assistant Sound Designer"
       name: "Kurt Fischer"
       person_id: "64212"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Glossop"
+      person_id: "95386"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Louise Belson"
+      person_id: "69358"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mick Hughes"
+      person_id: "79470"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Ryan"
+      person_id: "93106"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -303,6 +343,9 @@ people:
     - role: "Producer"
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
+    - role: "Producer"
+      name: "The Goodspeed Opera House (Michael P. Price, Executive Producer)"
+      person_id: "ibdbp-thegoodspeedoperahousemichaelppriceexecutiveproducer"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -370,6 +413,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Brad Flickinger"
@@ -410,6 +459,10 @@ people:
     - instrument: "Reeds"
       performer: "Edward Salkin"
       person_id: "28268"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Eddie Salkin"
+      person_id: "26813"
       chair: null
   replacements: []
   guest_appearances: []
@@ -617,6 +670,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | F Wade Russo |
+| Composer | Andrew Lloyd+Webber |
+| Conductor | Michael O'Flaherty |
+| Lyricist | Alan Ayckbourn |
 | Musical Director | Michael O'Flaherty |
 | Musical Supervisor | Michael O'Flaherty |
 | Orchestrations | David Cullen |
@@ -629,6 +685,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Heather Stoney |
 | Choreographer | Sheila Carter |
 | Director | Alan Ayckbourn |
 | assistant to the director | Heather Stoney |
@@ -641,10 +698,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Sound Designer | Kurt Fischer |
 | Costume Design | Louise Belson |
+| Costume Designer | Louise Belson |
 | Hair Design | Bobby H Grayson |
+| Hair Designer | Bobby H Grayson |
 | Lighting Design | Mick Hughes |
+| Lighting Designer | Mick Hughes |
 | Scenic Design | Roger Glossop |
+| Scenic Designer | Roger Glossop |
 | Sound Design | Richard Ryan |
+| Sound Designer | Richard Ryan |
 | costume designer | Louise Belson |
 | hair designer | Bobby H Grayson |
 | lighting designer | Mick Hughes |
@@ -655,21 +717,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Goodspeed Opera House |
+| Producer | The Goodspeed Opera House, The Goodspeed Opera House (Michael P. Price, Executive Producer) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jamison Stern |
 | Casting | Sarah Hughes, Warren Pincus |
 | Company Manager | Bruce Kagel |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | The Walton Group |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Daniel S Rosokoff |
 | Stage Manager | Nancy Elizabeth Vest |
 | advertising | Inc. Serino Coyne |
@@ -691,7 +753,7 @@ No guest appearances recorded.
 | Guitar | Jack Cavari |
 | Keyboard | F Wade Russo |
 | Piano | Michael O'Flaherty |
-| Reeds | Edward Salkin |
+| Reeds | Eddie Salkin, Edward Salkin |
 | bass | Brian Cassier |
 | drums/percussion | Brad Flickinger |
 | guitar | Jack Cavari |
@@ -771,5 +833,6 @@ P.G. Wodehouse's resourceful butler Jeeves and his employer, Bertie Wooster, are
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [By Jeeves](https://en.wikipedia.org/wiki/By_Jeeves) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/by-jeeves-helen-hayes-theatre-vault-0000006705): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/by-jeeves-13272): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

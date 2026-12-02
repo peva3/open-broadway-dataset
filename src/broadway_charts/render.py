@@ -68,6 +68,7 @@ def render_show(
     bestplays: str | None = None,
     vault: str | None = None,
     scan: str | None = None,
+    ibdb: str | None = None,
 ) -> str:
     awards = awards or []
     theatre = theatres.get(show.theatre_id)
@@ -120,7 +121,9 @@ def render_show(
     lines.extend(_plot_section(wiki, synopsis))
     lines.extend(_gaps_section(gaps, flags))
     lines.extend(
-        _sources_section(show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan)
+        _sources_section(
+            show, wiki, box_office, awards, synopsis, variety, bestplays, vault, scan, ibdb
+        )
     )
     return "\n".join(lines).rstrip() + "\n"
 
@@ -730,6 +733,7 @@ def _sources_section(
     bestplays: str | None = None,
     vault: str | None = None,
     scan: str | None = None,
+    ibdb: str | None = None,
 ) -> list[str]:
     lines = ["## Sources", ""]
     if show.discovered:
@@ -764,6 +768,11 @@ def _sources_section(
         lines.append(
             f"- `playbill-vault` — [Playbill Vault cast page, archived]({vault}): "
             "cast, understudies and production credits."
+        )
+    if ibdb:
+        lines.append(
+            f"- `ibdb-wayback` — [IBDB production page, archived]({ibdb}): "
+            "opening-night credits, orchestra and understudies."
         )
     if variety:
         stamp = variety[0].removeprefix("sim_variety_").split("_")[0]

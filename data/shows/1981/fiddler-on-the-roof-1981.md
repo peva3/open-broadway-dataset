@@ -541,6 +541,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fyedka"
+      performer: "Timothy Tobin"
+      person_id: "105108"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel"
+      performer: "Lawrence Leritz"
+      person_id: "65339"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Steven Minning"
+      person_id: "101691"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -584,6 +602,22 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -592,6 +626,10 @@ people:
       role: "source material (based on stories)"
       name: "Sholom Aleichem"
       person_id: "99985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -624,6 +662,10 @@ people:
       role: "National Public Relations Director"
       name: "Alpert  LeVine"
       person_id: "4025"
+    - department: "direction"
+      role: "Choreography reproduced by"
+      name: "Tom Abbott"
+      person_id: "105270"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -664,6 +706,30 @@ people:
       role: "Hair Design"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Lindsay W Davis"
+      person_id: "67865"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -738,6 +804,15 @@ people:
     - role: "Advertising"
       name: "SHOBIZADS"
       person_id: "pbp-shobizads"
+    - role: "General Manager"
+      name: "Charles A Eisler"
+      person_id: "15857"
+    - role: "Production Stage Manager"
+      name: "Ed Preston"
+      person_id: "26617"
+    - role: "Additional casting by"
+      name: "Cheryl Raab"
+      person_id: "17511"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -922,6 +997,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Avram | Ralph Vucci | Understudy/Swing |
 | Constable | Charles Spoerri | Understudy/Swing |
 | Fruma-Sarah | Margo F Gruber | Understudy/Swing |
+| Fyedka | Steven Minning | Understudy/Swing |
+| Fyedka | Timothy Tobin | Understudy/Swing |
 | Fyedka; Perchik | Robert Yacko | Understudy/Swing |
 | Golde; Yente | Bess Meisler | Understudy/Swing |
 | Grandma Tzeitel; Shprintze | Eydie Alyson | Understudy/Swing |
@@ -930,6 +1007,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mendel | Mark Manley | Understudy/Swing |
 | Mordcha | Tog Richards | Understudy/Swing |
 | Motel | Stephen Wright | Understudy/Swing |
+| Motel | Lawrence Leritz | Understudy/Swing |
 | Nachum; Rabbi | Jimmy Ferraro | Understudy/Swing |
 | Swing | Frank Colardo | Understudy/Swing |
 | Swing; Bielke; Chava; Tzeitel | Debra Timmons | Understudy/Swing |
@@ -951,10 +1029,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Richard Vitzhum |
 | Musical Supervisor | Kevin Farrell |
 | Vocal Arrangements | Milton Greene |
+| Vocal arrangements by | Milton Greene |
 | composer | Jerry Bock |
 | dance music arranger | Betty Walberg |
 | lyricist | Sheldon Harnick |
@@ -969,6 +1051,7 @@ No guest appearances recorded.
 | Associate Director | Ruth Mitchell |
 | Choreographer | Jerome Robbins |
 | Choreography Reproduced | Tom Abbott |
+| Choreography reproduced by | Tom Abbott |
 | Director | Jerome Robbins |
 | National Public Relations Director | Alpert  LeVine |
 | associate director | Ruth Mitchell |
@@ -979,10 +1062,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Lindsay W Davis |
+| Assistant to the Lighting Designer | Jeff Davis |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | assistant to the costume designer | Lindsay W Davis |
 | assistant to the lighting designer | "ii" Jeff Davis |
 | costume designer | Patricia Zipprodt |
@@ -1006,12 +1095,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Cheryl Raab |
+| Additional casting by | Cheryl Raab |
 | Advertising | SHOBIZADS |
 | Assistant Stage Manager | Vito Durante |
 | Casting | Mary Jo Slater |
-| General Manager | Charles Eisler |
+| General Manager | Charles A Eisler, Charles Eisler |
 | Press Associate | Mark Goldstaub |
-| Production Stage Manager | Edward Preston |
+| Production Stage Manager | Ed Preston, Edward Preston |
 | Stage Manager | Sally Hassenfelt |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Vito Durante |
@@ -1085,4 +1175,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiddler-on-the-roof-new-york-state-theatre-vault-0000012977): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fiddler-on-the-roof-13312): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

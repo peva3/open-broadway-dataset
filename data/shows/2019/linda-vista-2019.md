@@ -122,6 +122,10 @@ people:
       role: "Playwright"
       name: "Tracy Letts"
       person_id: "106077"
+    - department: "writing"
+      role: "Writer"
+      name: "Tracy Letts"
+      person_id: "106077"
     - department: "direction"
       role: "director"
       name: "Dexter Bullard"
@@ -234,6 +238,22 @@ people:
       role: "Assistant Sound Designer"
       name: "Josh Samuels"
       person_id: "60325"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marcus Doshi"
+      person_id: "72224"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
   producers:
     - role: "Producer"
       name: "Second Stage Theater"
@@ -290,6 +310,9 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,10 +536,14 @@ No music credits recorded.
 | Assistant Scenic Designer | Alan E Schwanke |
 | Assistant Sound Designer | Josh Samuels, Kelsi Halverson |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Hair and Makeup Design | Jessie Mojica |
 | Lighting Design | Marcus Doshi |
+| Lighting Designer | Marcus Doshi |
 | Scenic Design | Todd Rosenthal |
+| Scenic Designer | Todd Rosenthal |
 | Sound Design | Richard Woodbury |
+| Sound Designer | Richard Woodbury |
 | assistant costume design | Beth Ann Hoppe |
 | assistant lighting design | Nathan W Scheuer |
 | assistant scenic design | Alan E Schwanke |
@@ -543,6 +570,7 @@ No music credits recorded.
 | Company Manager | Lee Poulin |
 | General Manager, Second Stage Theater | Sara Danielsen |
 | General Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk &amp; Co., Tom D'Ambrosio |
+| Press Representative | Polk  Co |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | James Harker |
 | Props and Set Dressing | Faye Armon-Troncoso |
@@ -612,5 +640,6 @@ Pulitzer Prize and Tony Award winner Tracy Letts takes a brutally comedic look a
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Linda Vista](https://en.wikipedia.org/wiki/Linda_Vista) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/linda-vistahelen-hayes-theater-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/linda-vista-522072): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

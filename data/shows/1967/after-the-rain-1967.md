@@ -202,6 +202,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Brian Currah"
+      person_id: "12829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Helen Jacobson"
@@ -246,6 +258,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,8 +404,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Domingo A Rodriguez |
+| Costume Designer | Domingo A Rodriguez |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Brian Currah |
+| Scenic Designer | Brian Currah |
 | costume designer | Domingo A Rodriguez |
 | lighting designer | Tharon Musser |
 | scenic designer | Brian Currah |
@@ -407,7 +425,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | General Manager | Edward H Davis |
 | Press Representative | Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ben Janney |
@@ -463,3 +481,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After the Rain (play)](https://en.wikipedia.org/wiki/After_the_Rain_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/after-the-rain-2956): opening-night credits, orchestra and understudies.

@@ -327,6 +327,10 @@ people:
       role: "Incidental Music"
       name: "Guy Woolfenden"
       person_id: "42390"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Guy Woolfenden"
+      person_id: "42390"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -363,6 +367,14 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Kathryn Placzek"
+      person_id: "62678"
     - department: "design"
       role: "costume designer"
       name: "Julie Weiss"
@@ -385,6 +397,18 @@ people:
       person_id: "61252"
     - department: "design"
       role: "Lighting Design"
+      name: "William Armstrong"
+      person_id: "110189"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Designer"
       name: "William Armstrong"
       person_id: "110189"
   producers:
@@ -431,6 +455,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Circle in the Square Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -575,6 +605,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Guy Woolfenden |
+| Incidental music by | Guy Woolfenden |
 | composer (incidental music) | Guy Woolfenden |
 
 ## Direction and Choreography
@@ -582,6 +613,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Assistant to the Director | Kathryn Placzek |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Nicol Williamson |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -594,8 +627,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julie Weiss |
+| Costume Designer | Julie Weiss |
 | Lighting Design | William Armstrong |
+| Lighting Designer | William Armstrong |
 | Scenic Design | Kenneth Foy |
+| Scenic Designer | Kenneth Foy |
 | costume designer | Julie Weiss |
 | lighting designer | William Armstrong |
 | scenic designer | Kenneth Foy |
@@ -613,9 +649,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Ted William Sowa |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
@@ -666,3 +703,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-circle-in-the-square-theatre-vault-0000003271): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/macbeth-4159): opening-night credits, orchestra and understudies.

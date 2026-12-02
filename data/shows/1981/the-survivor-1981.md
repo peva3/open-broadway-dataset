@@ -265,6 +265,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lutek, Sevek, Yankele"
+      performer: "Jeff Marcus"
+      person_id: "54200"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -274,6 +280,10 @@ people:
       person_id: "37785"
     - department: "music"
       role: "Incidental Music"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
+      role: "Incidental music by"
       name: "Gary William Friedman"
       person_id: "37785"
     - department: "writing"
@@ -326,6 +336,22 @@ people:
       person_id: "57561"
     - department: "design"
       role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jan Nebozenko"
       person_id: "52422"
   producers:
@@ -390,6 +416,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,6 +538,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jacek | Joseph Adams | Understudy/Swing |
 | Jewish Collaborator; Lutek's Father; Polish Blackmailer; Rudy's Father; Stash | Hal Sherman | Understudy/Swing |
 | Lutek's Mother; Rudy's Mother; Sevek's Moèer | Joan de Marrais | Understudy/Swing |
+| Lutek, Sevek, Yankele | Jeff Marcus | Understudy/Swing |
 | Lutek; Sevek; Yankele | Jeffrey Marcus | Understudy/Swing |
 | Markowsky | Ralph Drischell | Understudy/Swing |
 | Rudy | Željko Ivanek | Understudy/Swing |
@@ -527,6 +557,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Gary William Friedman |
+| Incidental music by | Gary William Friedman |
 | composer (incidental music) | Gary William Friedman |
 
 ## Direction and Choreography
@@ -542,9 +573,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Steven Rubin |
+| Scenic Designer | Steven Rubin |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | costume designer | Bill Walker |
 | lighting designer | John Gleason |
 | scenic designer | Steven Rubin |
@@ -563,7 +598,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Harold Sogard |
 | General Manager | Harris Goldman |
@@ -621,3 +656,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-survivor-4099): opening-night credits, orchestra and understudies.

@@ -461,6 +461,10 @@ people:
       role: "Costume Design"
       name: "Simon Virsaladze"
       person_id: "100308"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Simon Virsaladze"
+      person_id: "100308"
   producers:
     - role: "producer (in association with)"
       name: "Artists International"
@@ -665,6 +669,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Simon Virsaladze |
+| Costume Designer | Simon Virsaladze |
 | costume designer | Simon Virsaladze |
 
 ## Producing and Management
@@ -737,3 +742,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-georgian-state-dance-company-4517): opening-night credits, orchestra and understudies.

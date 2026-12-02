@@ -296,10 +296,34 @@ people:
       role: "Dance & incidental music"
       name: "John Berkman"
       person_id: "56897"
+    - department: "music"
+      role: "Composer"
+      name: "Claibe Richardson"
+      person_id: "18307"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kenward Elmslie"
+      person_id: "63531"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Dance & incidental music by"
+      name: "John Berkman"
+      person_id: "56897"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Truman Capote"
       person_id: "106272"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kenward Elmslie"
+      person_id: "63531"
     - department: "direction"
       role: "director"
       name: "Ellis Rabb"
@@ -330,6 +354,18 @@ people:
       person_id: "52223"
     - department: "design"
       role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
       name: "Nancy Potts"
       person_id: "83569"
   producers:
@@ -376,6 +412,9 @@ people:
     - role: "General Press Representative"
       name: "Harriett Trachtenberg"
       person_id: "43623"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -519,7 +558,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Jonathan Tunick, Robert Russell Bennett |
+| Additional orchestrations by | Jonathan Tunick, Robert Russell Bennett |
+| Composer | Claibe Richardson |
 | Dance & incidental music | John Berkman |
+| Dance & incidental music by | John Berkman |
+| Lyricist | Kenward Elmslie |
 | bookwriter/lyricist | Kenward Elmslie |
 | composer | Claibe Richardson |
 | dance/incidental music | John Berkman |
@@ -538,8 +581,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | James Tilton |
 
@@ -556,7 +602,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Charles Kindl |
 | general press representative | Harriett Trachtenberg |
@@ -609,3 +655,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Grass Harp (musical)](https://en.wikipedia.org/wiki/The_Grass_Harp_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-grass-harp-martin-beck-theatre-vault-0000008239): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-grass-harp-3620): opening-night credits, orchestra and understudies.

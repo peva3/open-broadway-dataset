@@ -134,6 +134,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Kenya U Massey"
+      person_id: "63534"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -209,12 +215,64 @@ people:
       role: "Musical Supervisor"
       name: "Cynthia Kortman Westphal"
       person_id: "pbp-cynthiakortmanwestphal"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Musical Director"
+      name: "Cynthia Kortman"
+      person_id: "20212"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Jack Cortner"
+      person_id: "pbp-jackcortner"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Jay Dryer"
+      person_id: "pbp-jaydryer"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Gary S Fagin"
+      person_id: "37759"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Joe Gianono"
+      person_id: "pbp-joegianono"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Cynthia Kortman"
+      person_id: "20212"
+    - department: "music"
+      role: "Conductor"
+      name: "Cynthia Kortman"
+      person_id: "20212"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Paul Hostetter"
+      person_id: "87703"
     - department: "writing"
       role: "source material"
       name: "Deena Rosenberg"
       person_id: "22789"
     - department: "writing"
       role: "Source Material"
+      name: "Deena Rosenberg"
+      person_id: "22789"
+    - department: "writing"
+      role: "Source material by"
       name: "Deena Rosenberg"
       person_id: "22789"
     - department: "direction"
@@ -309,6 +367,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Kenneth L Schutz"
       person_id: "63381"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -331,6 +413,12 @@ people:
     - role: "Associate Producer"
       name: "Jerry Frankel"
       person_id: "54925"
+    - role: "Producer"
+      name: "Music Makers, Inc."
+      person_id: "pbp-musicmakersinc"
+    - role: "Producer"
+      name: "Columbia Artist Theatricals, Inc."
+      person_id: "ibdbp-columbiaartisttheatricalsinc"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -398,6 +486,21 @@ people:
     - role: "Advertising"
       name: "Berenter Greenhouse &amp; Webster"
       person_id: "pbp-berentergreenhouseampwebster"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Manager"
+      name: "Carl Pasbjerg"
+      person_id: "14356"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Berenter Greenhouse & Webster"
+      person_id: "ibdbp-berentergreenhousewebster"
   orchestra:
     - instrument: "trumpet 2"
       performer: "Bud Burridge"
@@ -466,6 +569,10 @@ people:
     - instrument: "Trumpet 2"
       performer: "Bud Burridge"
       person_id: "13367"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Randy Andos"
+      person_id: "91347"
       chair: null
   replacements: []
   guest_appearances: []
@@ -617,6 +724,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Swing | Brian J Marcum | Understudy/Swing |
 | Swing | Kenya Unique Massey | Understudy/Swing |
+| Understudy/Swing | Kenya U Massey | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -631,10 +739,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Gary S Fagin, Jack Cortner, Jay Dryer, Joe Gianono, Ned Ginsburg |
+| Additional orchestrations by | Gary S Fagin, Jack Cortner, Jay Dryer, Joe Gianono, Ned Ginsburg |
+| Assistant Conductor | Paul Hostetter |
 | Associate Conductor | Paul Hostetter, Paul J. Ascenzo |
-| Conductor | Cynthia Kortman Westphal |
-| Musical Director | Cynthia Kortman Westphal |
-| Musical Supervisor | Cynthia Kortman Westphal |
+| Composer | George Gershwin |
+| Conductor | Cynthia Kortman, Cynthia Kortman Westphal |
+| Lyricist | Ira Gershwin |
+| Music orchestrated by | Larry Hochman |
+| Musical Director | Cynthia Kortman, Cynthia Kortman Westphal |
+| Musical Supervisor | Cynthia Kortman, Cynthia Kortman Westphal |
 | Orchestrations | Larry Hochman |
 | Vocal Arrangements | Mel Marvin |
 | composer | George Gershwin |
@@ -662,11 +775,16 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Amanda Ford, Patrick Chevillot |
 | Assistant Lighting Design | Kenneth L Schutz |
+| Assistant Sound Design | Christopher Cronin, Mark Menard |
 | Associate Sound Design | Christopher Cronin, Mark Menard |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Lighting Design | Peggy Eisenhauer |
+| Lighting Designer | Peggy Eisenhauer |
 | Scenic Design | Michael Yeargan |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | assistant costume designer | Amanda Ford |
 | assistant lighting designer | Michael Schultz |
 | assistant sound designer | Mark Menard |
@@ -680,7 +798,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jerry Frankel, Magicworks Entertainment |
-| Producer | Manny Kladitis, The Columbia Concerts Corporation |
+| Producer | Columbia Artist Theatricals, Inc., Manny Kladitis, Music Makers, Inc., The Columbia Concerts Corporation |
 | associate producer | Jerry Frankel |
 | producer | Inc. Columbia Artist Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -689,14 +807,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Berenter Greenhouse &amp; Webster |
+| Advertising | Berenter Greenhouse & Webster, Berenter Greenhouse &amp; Webster |
 | Assistant Stage Manager | Tracy Burns |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | James Lawson |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Carl Pasbjerg, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Karpel Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Chris Boneau, Erin Dunn, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Chris Boneau, Erin Dunn, Matt Polk |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -719,6 +837,7 @@ No guest appearances recorded.
 | Keyboard 2 | Paul J. Ascenzo |
 | Percussion | Paul Hostetter |
 | Trombone | Randall Andos |
+| Trombone/Tuba | Randy Andos |
 | Trumpet 1 | Danny Cahn |
 | Trumpet 2 | Bud Burridge |
 | bass | Jeff Ganz |
@@ -805,5 +924,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-gershwins-fascinating-rhythm-7299): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

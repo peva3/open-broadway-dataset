@@ -84,6 +84,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Holmes Bradford, James Ramsey"
+      performer: "Thomas A Carlin"
+      person_id: "104321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -141,6 +147,18 @@ people:
       person_id: "54620"
     - department: "design"
       role: "Lighting Design"
+      name: "Lowell Achziger"
+      person_id: "69689"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lowell Achziger"
       person_id: "69689"
   producers:
@@ -274,6 +292,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Holmes Bradford, James Ramsey | Thomas A Carlin | Understudy/Swing |
 | Holmes Bradford; James Ramsey | Thomas Carlin | Understudy/Swing |
 | Katie Bradford | Nancy Franklin | Understudy/Swing |
 | Stoddard Oates; Victor Salt | Tom Everett | Understudy/Swing |
@@ -306,8 +325,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Lowell Achziger |
+| Lighting Designer | Lowell Achziger |
 | Scenic Design | R Michael Miller |
+| Scenic Designer | Michael Miller |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Lowell Achziger |
 | scenic designer | "ii" Michael Miller |
@@ -377,3 +399,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eminent-domain-4165): opening-night credits, orchestra and understudies.

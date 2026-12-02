@@ -285,6 +285,10 @@ people:
       role: "Playwright"
       name: "Lucy Prebble"
       person_id: "70047"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucy Prebble"
+      person_id: "70047"
     - department: "direction"
       role: "assistant choreographer"
       name: "Ben Hartley"
@@ -317,6 +321,10 @@ people:
       role: "Assistant Choreographer"
       name: "Ben Hartley"
       person_id: "9206"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Scott Ambler"
+      person_id: "98927"
     - department: "design"
       role: "sound designer"
       name: "Adam Cork"
@@ -381,6 +389,42 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Video and Projection Design by"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -517,6 +561,24 @@ people:
     - role: "Original Producer"
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
+    - role: "Producer"
+      name: "Beverly Bartner & Norman Tulchin"
+      person_id: "ibdbp-beverlybartnernormantulchin"
+    - role: "Producer"
+      name: "Parnassus Enterprise"
+      person_id: "ibdbp-parnassusenterprise"
+    - role: "Producer"
+      name: "Stein and Gunderson Company"
+      person_id: "ibdbp-steinandgundersoncompany"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "Barry & Carole Kaye"
+      person_id: "ibdbp-barrycarolekaye"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Alana Karpoff"
@@ -584,6 +646,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Mary C Miller"
+      person_id: "75641"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -755,10 +841,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -854,6 +940,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Choreographer | Ben Hartley |
 | Associate Director | Sophie Hunter |
+| Choreographer | Scott Ambler |
 | Choreography | Scott Ambler |
 | Director | Rupert Goold |
 | assistant choreographer | Ben Hartley |
@@ -865,14 +952,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Patrick Bevilacqua |
 | Associate Costume Designer | Patrick Bevilacqua |
+| Associate Lighting Design | Michael Jones |
 | Associate Lighting Designer | Michael Jones |
+| Associate Scenic Design | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Anthony Ward |
+| Costume Designer | Anthony Ward |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
+| Scenic Designer | Anthony Ward |
 | Sound Design | Adam Cork |
+| Sound Designer | Adam Cork |
 | Video and Projection Design | Jon Driscoll |
+| Video and Projection Design by | Jon Driscoll |
 | associate costume designer | Patrick Bevilacqua |
 | associate lighting designer | Michael Jones |
 | associate scenic designer | Christine Peters |
@@ -888,7 +984,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jeremy Scott Blaustein |
 | Original Producer | Chichester Festival Theatre, Headlong Theatre, The Royal Court Theatre |
-| Producer | ACT Productions, Anita Waxman, Barry &amp; Carole Kaye, Barry &amp; Fran Weissler, Bob Boyett, Cheryl Lachowicz, Daryl Roth, Dena Hammerstein, INFINITY Stages, Ian Flooks, JAM Theatricals, JK Productions, James Fuld Jr., James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon B Platt, Judith Resnick, Lee Menzies, M. Beverly Bartner, Mallory Factor, Matthew Byam Shaw, Michael Filerman, Neal Street Productions, Norman Tulchin, Ostar Productions, Parnassus Enterprise Inc, Rodger Hess, Ronald Frankel, Scott M. Delman, Sharon Karmazin, Stewart F. Lane/Bonnie Comley, The Araca Group, The Shubert Organization, Weinstein Live Entertainment |
+| Producer | ACT Productions, Anita Waxman, Barry & Carole Kaye, Barry & Fran Weissler, Barry &amp; Carole Kaye, Barry &amp; Fran Weissler, Beverly Bartner & Norman Tulchin, Bob Boyett, Cheryl Lachowicz, Daryl Roth, Dena Hammerstein, INFINITY Stages, Ian Flooks, JAM Theatricals, JK Productions, James Fuld Jr., James Gunderson, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Joan Stein, Jon B Platt, Judith Resnick, Lee Menzies, M. Beverly Bartner, Mallory Factor, Matthew Byam Shaw, Michael Filerman, Neal Street Productions, Norman Tulchin, Ostar Productions, Parnassus Enterprise, Parnassus Enterprise Inc, Rodger Hess, Ronald Frankel, Scott M. Delman, Sharon Karmazin, Stein and Gunderson Company, Stewart F. Lane/Bonnie Comley, The Araca Group, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
 | Producer for Neal Street | Caro Newling |
 | associate producer | Jeremy Scott Blaustein |
 | producer | Anita Waxman |
@@ -898,13 +994,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | Jeromy Smith, Michael Sag |
 | Casting | Telsey + Company |
-| Company Manager | Mary Miller |
+| Company Manager | Mary C Miller, Mary Miller |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
 | Interactive Marketing Services | Situation Interactive |
-| Press Representative | Diana Rissetto, Elon Rutberg |
+| Press Associate | Elon Rutberg |
+| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Matthew Farrell |
 | advertising | Inc. Serino Coyne |
@@ -985,6 +1084,7 @@ The play concerns the financial scandal and collapse of Enron, the American ener
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Enron (play)](https://en.wikipedia.org/wiki/Enron_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/enron-broadhurst-theatre-vault-0000001986): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/enron-485537): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

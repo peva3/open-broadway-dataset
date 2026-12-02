@@ -364,6 +364,22 @@ people:
       role: "Hair Design"
       name: "Joseph Coscia"
       person_id: "59504"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joseph Coscia"
+      person_id: "59504"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -432,6 +448,9 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,9 +613,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Hair Design | Joseph Coscia |
+| Hair Designer | Joseph Coscia |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Pearl Somner |
 | hair designer | Joseph Coscia |
 | lighting designer | John Gleason |
@@ -613,7 +636,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Douglas F Goodman |
 | Casting | Shirley Rich |
 | Company Manager | Gino Giglio |
@@ -675,3 +698,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Herzl (play)](https://en.wikipedia.org/wiki/Herzl_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/herzl-3876): opening-night credits, orchestra and understudies.

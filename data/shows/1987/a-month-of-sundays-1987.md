@@ -191,6 +191,22 @@ people:
       role: "Sound Design"
       name: "Brian Lynch"
       person_id: "12898"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Lynch"
+      person_id: "12898"
   producers:
     - role: "producer"
       name: "Jerome Minskoff"
@@ -247,6 +263,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Stage Manager"
+      name: "William Buxton"
+      person_id: "110322"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,9 +421,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Sound Design | Brian Lynch |
+| Sound Designer | Brian Lynch |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Tharon Musser |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -412,12 +444,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Brian Dunbar |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
-| Production Stage Manager | William D. Buxton, Jr. |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Production Stage Manager | William Buxton, William D. Buxton, Jr. |
 | Stage Manager | Steven Shaw |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -484,4 +516,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-month-of-sundays-4455): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

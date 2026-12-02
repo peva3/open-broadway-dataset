@@ -236,6 +236,10 @@ people:
       role: "Lighting Design"
       name: "Peter Radmore"
       person_id: "89391"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Radmore"
+      person_id: "89391"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -301,6 +305,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -510,10 +517,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -607,6 +614,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Peter Radmore |
+| Lighting Designer | Peter Radmore |
 | lighting designer | Peter Radmore |
 | production designer | Timothy O'Brien |
 
@@ -623,7 +631,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
+| Advertising | Lawrence Weiner, Lawrence Weiner And Associates |
 | Casting | Terry Fay |
 | Company Manager | Marshall Young |
 | General Manager | Oscar E Olesen |
@@ -698,5 +706,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bedroom Farce (play)](https://en.wikipedia.org/wiki/Bedroom_Farce_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bedroom-farce-3931): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

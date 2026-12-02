@@ -143,6 +143,10 @@ people:
       role: "Playwright"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -231,6 +235,34 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Susan Kowarsh Hall"
       person_id: "pbp-susankowarshhall"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
@@ -274,6 +306,12 @@ people:
     - role: "Producer"
       name: "Debra Black"
       person_id: "22723"
+    - role: "Producer"
+      name: "Bill Rollnick/Nancy Ellison Rollnick"
+      person_id: "ibdbp-billrollnicknancyellisonrollnick"
+    - role: "Producer"
+      name: "Daryl Roth/Debra Black"
+      person_id: "ibdbp-darylrothdebrablack"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -332,6 +370,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -592,12 +639,19 @@ No music credits recorded.
 | Assistant to the Costume Designer | Susan Kowarsh Hall |
 | Associate Costume Design | MaryAnn D Smith |
 | Associate Lighting Design | Yael Lubetzky |
+| Associate Scenic Design | Ted LeFevre |
 | Associate Sound Design | Jeffrey Yoshi Lee |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Tim Hatley |
+| Scenic Designer | Tim Hatley |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | Wig & Hair Design | David Brian Brown |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Yael Lubetzky |
@@ -612,7 +666,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bill Rollnick, Bob Boyett, Daryl Roth, Debra Black, Eric Falkenstein, JAM Theatricals, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Roy Furman, Stephanie P McClelland, The Shubert Organization |
+| Producer | Bill Rollnick, Bill Rollnick/Nancy Ellison Rollnick, Bob Boyett, Daryl Roth, Daryl Roth/Debra Black, Debra Black, Eric Falkenstein, JAM Theatricals, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Roy Furman, Stephanie P McClelland, The Shubert Organization |
 | producer | JAM Theatricals |
 | producer (in association with) | Max OnStage |
 
@@ -620,12 +674,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | The TRC Company |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Barbara Crompton, Steven Lukens |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Matt Ross |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Matt Ross |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Alexis Shorter |
@@ -698,5 +752,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Country Girl](https://en.wikipedia.org/wiki/The_Country_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-country-girl-470352): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -291,6 +291,10 @@ people:
       role: "Incidental Music"
       name: "Louis Applebaum"
       person_id: "68985"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Louis Applebaum"
+      person_id: "68985"
     - department: "writing"
       role: "Writer"
       name: "Max Frisch"
@@ -325,6 +329,18 @@ people:
       person_id: "91501"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -496,6 +512,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Louis Applebaum |
+| Incidental music by | Louis Applebaum |
 | composer (incidental music) | Louis Applebaum |
 
 ## Direction and Choreography
@@ -510,8 +527,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ray Diffen |
+| Costume Designer | Ray Diffen |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Ray Diffen |
 | lighting designer | Tharon Musser |
 | scenic designer | Boris Aronson |
@@ -577,3 +597,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Andorra (play)](https://en.wikipedia.org/wiki/Andorra_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/andorra-2984): opening-night credits, orchestra and understudies.

@@ -92,6 +92,10 @@ people:
       role: "Associate Director"
       name: "Jemima James"
       person_id: "54386"
+    - department: "direction"
+      role: "Director"
+      name: "Kirsty Housley"
+      person_id: "63951"
     - department: "design"
       role: "designer"
       name: "Michael Levine"
@@ -128,6 +132,26 @@ people:
       role: "Sound Design"
       name: "Pete Malkin"
       person_id: "88978"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Levine"
+      person_id: "78896"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Anderson"
+      person_id: "87424"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Fry"
+      person_id: "37592"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Pete Malkin"
+      person_id: "88978"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Will Duke"
+      person_id: "109946"
   producers:
     - role: "producer (originally produced by)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -192,6 +216,12 @@ people:
     - role: "Producer for Complicite"
       name: "Judith Dimant"
       person_id: "60682"
+    - role: "Producer"
+      name: "Barbara & Alan D. Marks"
+      person_id: "ibdbp-barbaraalandmarks"
+    - role: "Producer"
+      name: "Willette & Manny Klausner"
+      person_id: "ibdbp-willettemannyklausner"
   crew:
     - role: "general manager"
       name: "Joe Watson"
@@ -233,6 +263,15 @@ people:
       name: "Chris Boneau"
       person_id: "pbp-chrisboneau"
     - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "FGTM/Joe Watson"
+      person_id: "ibdbp-fgtmjoewatson"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising, Insights, Content and Community"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra: []
@@ -518,7 +557,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Director | Jemima James |
-| Director | Simon McBurney |
+| Director | Kirsty Housley, Simon McBurney |
 | associate director | Jemima James |
 | co-director | Kirsty Housley |
 | director | Simon McBurney |
@@ -528,9 +567,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Paul Anderson |
+| Lighting Designer | Paul Anderson |
 | Projection Design | Will Duke |
+| Projection Designer | Will Duke |
 | Scenic Design | Michael Levine |
+| Scenic Designer | Michael Levine |
 | Sound Design | Gareth Fry, Pete Malkin |
+| Sound Designer | Gareth Fry, Pete Malkin |
 | designer | Michael Levine |
 | lighting designer | Paul Anderson |
 | projection designer | Will Duke |
@@ -541,7 +584,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Complicite |
-| Producer | Barbara &amp; Alan D. Marks, D. Rebecca Davies/Marks-Moore-Turnbull Group, Dan D'Angelo, Don Clark, Douglas L. Meyer, Gary Goddard Entertainment/Jerry Katell, Ian Bentley, James D Stern, Jim Kierstead, Larry Kroll/David L. Shapiro, Marc Routh, Richard Frankel, Steven Baruch, Timothy Headington, Tom Viertel, Willette &amp; Manny Klausner |
+| Producer | Barbara & Alan D. Marks, Barbara &amp; Alan D. Marks, D. Rebecca Davies/Marks-Moore-Turnbull Group, Dan D'Angelo, Don Clark, Douglas L. Meyer, Gary Goddard Entertainment/Jerry Katell, Ian Bentley, James D Stern, Jim Kierstead, Larry Kroll/David L. Shapiro, Marc Routh, Richard Frankel, Steven Baruch, Timothy Headington, Tom Viertel, Willette & Manny Klausner, Willette &amp; Manny Klausner |
 | Producer for Complicite | Judith Dimant |
 | producer | Tom Viertel |
 | producer (originally produced by) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -552,10 +595,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Advertising, Insights, Content and Community | Serino Coyne |
 | Assistant Company Manager | Jason Haft |
 | Company Manager | Sammy Ledbetter |
 | Complicite Company Stage Manager | Joanne Woolley |
-| General Press Representative | Aperture Public Relations |
+| General Manager | FGTM/Joe Watson |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Representative | Chris Boneau, Jackie Green, Melissa Cohen |
 | Production Manager | Niall Black |
 | Production Stage Manager | Adam John Hunter |
@@ -637,5 +682,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-encounter-508470): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

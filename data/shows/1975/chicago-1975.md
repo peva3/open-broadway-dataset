@@ -314,6 +314,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Velma Kelly"
+      performer: "Elaine Cancilla"
+      person_id: "28854"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "Peter Marinos"
+      person_id: "89315"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Candace Tovar"
+      person_id: "14124"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -349,6 +373,22 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Art Wagner"
+      person_id: "6798"
     - department: "writing"
       role: "bookwriter"
       name: "Bob Fosse"
@@ -357,6 +397,14 @@ people:
       role: "source material (based on play)"
       name: "Maurine Dallas Watkins"
       person_id: "77264"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "direction"
       role: "director/choreographer"
       name: "Bob Fosse"
@@ -381,6 +429,10 @@ people:
       role: "Assistant Choreographer"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Kathryn Doby"
+      person_id: "62608"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -427,6 +479,30 @@ people:
       person_id: "95573"
     - department: "design"
       role: "Assistant Scenic Designer"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Romaine Green"
+      person_id: "95573"
+    - department: "design"
+      role: "Assistant Scenic Design"
       name: "John Kasarda"
       person_id: "57861"
   producers:
@@ -500,6 +576,9 @@ people:
     - role: "Stage Manager"
       name: "Craig Jacobs"
       person_id: "19971"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -795,10 +874,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -880,8 +959,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Amos Hart | Richard Korthaze | Understudy/Swing |
+| Billy Flynn | Steve Elmore | Understudy/Swing |
+| Mary Sunshine | Peter Marinos | Understudy/Swing |
 | Mary Sunshine; Matron | Marsha Bagwell | Understudy/Swing |
+| Roxie Hart | Candace Tovar | Understudy/Swing |
 | Roxie Hart | Lenora Nemetz | Understudy/Swing |
+| Velma Kelly | Elaine Cancilla | Understudy/Swing |
 | Velma Kelly | Michon Peacock | Understudy/Swing |
 
 ## Cast Replacements
@@ -908,7 +991,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Art Wagner |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Stanley Lebowsky |
 | assistant conductor | Art Wagner |
 | composer | John Kander |
@@ -922,6 +1009,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Tony Stevens |
+| Assistant to the Director | Kathryn Doby |
 | Choreographer | Bob Fosse |
 | Director | Bob Fosse |
 | assistant choreographer | Tony Stevens |
@@ -932,12 +1020,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | John Kasarda |
 | Assistant Scenic Designer | John Kasarda |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Romaine Green |
+| Hair Designer | Romaine Green |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | assistant scenic designer | John Kasarda |
 | costume designer | Patricia Zipprodt |
 | hair designer | Romaine Green |
@@ -957,7 +1051,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Nick Malekos |
 | Associate to General Managers | Nancy Simmons |
 | Casting Consultant | Michael Shurtleff |
@@ -1052,5 +1146,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/chicago-46th-street-theatre-vault-0000003096): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/chicago-3748): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

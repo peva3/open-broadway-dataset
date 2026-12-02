@@ -262,6 +262,30 @@ people:
       role: "Vocal Arrangements"
       name: "Dianne Adams McDowell"
       person_id: "23424"
+    - department: "music"
+      role: "Composer"
+      name: "Barry Keating"
+      person_id: "8550"
+    - department: "music"
+      role: "Lyricist"
+      name: "Barry Keating"
+      person_id: "8550"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "James McElwaine"
+      person_id: "51892"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Dianne Adams"
+      person_id: "23423"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Stuart Ross"
+      person_id: "pbp-stuartross"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Barry Keating"
+      person_id: "8550"
     - department: "direction"
       role: "choreographer"
       name: "Michele Assaf"
@@ -330,6 +354,26 @@ people:
       role: "Hair Design"
       name: "John D Quaglia"
       person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lowell Detweiler"
+      person_id: "69691"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hirschfeld"
+      person_id: "102109"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Quaglia"
+      person_id: "58371"
   producers:
     - role: "associate producer"
       name: "Severn Sandt"
@@ -404,6 +448,15 @@ people:
     - role: "Advertising"
       name: "Great Scott Advertising"
       person_id: "41864"
+    - role: "Company Manager"
+      name: "Mitchell A Weiss"
+      person_id: "81183"
+    - role: "Production Stage Manager"
+      name: "Zoya Wyeth"
+      person_id: "112642"
+    - role: "Stage Manager"
+      name: "Zoya Wyeth"
+      person_id: "112642"
   orchestra:
     - instrument: "Keyboards"
       performer: "Henry Aronson"
@@ -428,6 +481,14 @@ people:
     - instrument: "Percussion Arrangements"
       performer: "Jeffrey Potter"
       person_id: "54335"
+      chair: null
+    - instrument: "Percussion arrangement by"
+      performer: "Jeffrey Potter"
+      person_id: "54335"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dianne Adams"
+      person_id: "23423"
       chair: null
   replacements: []
   guest_appearances: []
@@ -653,10 +714,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -740,9 +801,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Dianne Adams McDowell |
+| Composer | Barry Keating |
+| Lyricist | Barry Keating |
 | Music Orchestrations | James McElwaine |
+| Music orchestrated by | James McElwaine |
 | Musical Director | Henry Aronson |
 | Vocal Arrangements | Dianne Adams McDowell |
+| Vocal arrangements by | Dianne Adams |
 | composer (additional music) | Freida Williams |
 | composer/lyricist | Barry Keating |
 | musical director | Henry Aronson |
@@ -765,10 +830,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Hirschfeld |
+| Costume Designer | Susan Hirschfeld |
 | Hair Design | John D Quaglia |
+| Hair Designer | John Quaglia |
 | Lighting Design | Jason Kantrowitz |
+| Lighting Designer | Jason Kantrowitz |
 | Scenic Design | Lowell Detweiler |
+| Scenic Designer | Lowell Detweiler |
 | Sound Design | John Kilgore |
+| Sound Designer | John Kilgore |
 | costume designer | Susan Hirschfeld |
 | hair designer | John Quaglia |
 | lighting designer | Jason Kantrowitz |
@@ -792,12 +862,12 @@ No guest appearances recorded.
 | Advertising | Great Scott Advertising |
 | Assistant Stage Manager | Mary Ellen Allison |
 | Casting | Hughes / Moss Casting |
-| Company Manager | Mitchell Weiss |
+| Company Manager | Mitchell A Weiss, Mitchell Weiss |
 | General Manager | Albert Poland |
 | General Press Representative | Shirley+Herz+Associates |
 | Press Representative | Glenna Freedman |
-| Production Stage Manager | Zoya Kachadurian |
-| Stage Manager | Zoya Kachadurian |
+| Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
+| Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Mary Ellen Allison |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -812,9 +882,10 @@ No guest appearances recorded.
 | --- | --- |
 | Bass Guitar | Brian Hamm |
 | Guitars | Robert Kirshoff |
-| Keyboards | Dianne Adams McDowell, Henry Aronson |
+| Keyboards | Dianne Adams, Dianne Adams McDowell, Henry Aronson |
 | Percussion | Jeffrey Potter |
 | Percussion Arrangements | Jeffrey Potter |
+| Percussion arrangement by | Jeffrey Potter |
 
 ## Other Credits
 
@@ -887,6 +958,7 @@ Eleanor, a shy teenager from the 80s, creates and explores a dream world (Inners
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Starmites](https://en.wikipedia.org/wiki/Starmites) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/starmites-4543): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

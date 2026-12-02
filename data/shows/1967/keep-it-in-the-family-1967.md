@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael Brady"
+      performer: "Burt Brinckerhoff"
+      person_id: "13541"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Betsy Jane; Daisy Brady"
       performer: "Elizabeth Parrish"
@@ -185,6 +192,14 @@ people:
       person_id: "68218"
     - department: "design"
       role: "Costume Design"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary McKinley"
       person_id: "76093"
   producers:
@@ -321,6 +336,7 @@ No pre-Broadway engagement recorded.
 | Frank Brady | William Chambers |
 | Frank Brady | Patrick Magee |
 | Hilda Brady | Karen Black |
+| Michael Brady | Burt Brinckerhoff |
 | Michael Brady | Burt Brinkerhoff |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -359,7 +375,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary McKinley |
+| Costume Designer | Mary McKinley |
 | Scenic Design | Lloyd Burlingame |
+| Scenic Designer | Lloyd Burlingame |
 | costume designer | Mary McKinley |
 | scenic designer | Lloyd Burlingame |
 
@@ -424,3 +442,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/keep-it-in-the-family-2950): opening-night credits, orchestra and understudies.

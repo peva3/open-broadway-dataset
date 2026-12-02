@@ -128,6 +128,18 @@ people:
       role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -290,10 +302,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -368,8 +380,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -451,5 +466,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/american-buffalo-booth-theatre-vault-0000001687): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/american-buffalo-4235): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

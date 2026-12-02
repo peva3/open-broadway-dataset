@@ -69,6 +69,10 @@ people:
       role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "Shimon Wincelberg"
@@ -83,6 +87,10 @@ people:
       person_id: "1926"
     - department: "direction"
       role: "Staging"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -109,6 +117,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Dohanos"
+      person_id: "89112"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anne Graham"
+      person_id: "5828"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Bob Sokoler"
@@ -122,6 +142,9 @@ people:
     - role: "Producer"
       name: "Bob Sokoler"
       person_id: "12153"
+    - role: "Associate Producer"
+      name: "Richard Randall"
+      person_id: "93070"
   crew:
     - role: "company manager"
       name: "George Ross"
@@ -153,6 +176,9 @@ people:
     - role: "Press Representative"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "Press Representative"
+      name: "Madi Blitzstein"
+      person_id: "71472"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,12 +303,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
+| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | Staging | Alan Schneider |
 | director (staging) | Alan Schneider |
 
@@ -291,8 +319,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anne Graham |
+| Costume Designer | Anne Graham |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Peter Dohanos |
+| Scenic Designer | Peter Dohanos |
 | costume designer | Anne Graham |
 | lighting designer | Paul Morrison |
 | scenic designer | Peter Dohanos |
@@ -301,6 +332,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Richard Randall |
 | Producer | Bob Sokoler, Jay Garon |
 | associate producer | Richard Randall |
 | producer | Bob Sokoler |
@@ -311,7 +343,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | George Ross |
 | General Manager | Norman Maibaum |
-| Press Representative | Madelin Blitzstein |
+| Press Representative | Madelin Blitzstein, Madi Blitzstein |
 | Stage Manager | Christine Edwards, Nelson Case Jr., William Callan |
 | company manager | George Ross |
 | general manager | Norman Maibaum |
@@ -362,4 +394,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kataki-2089): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

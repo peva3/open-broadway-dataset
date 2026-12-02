@@ -167,6 +167,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dr. Madden / Dr. Fine"
+      performer: "Joe Cassidy"
+      person_id: "56270"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry, Gabe"
+      performer: "Brian Crum"
+      person_id: "pbp-briancrum"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabe, Gabe"
+      performer: "Curt Hansen"
+      person_id: "pbp-curthansen"
+      covers: null
+      start: null
+      end: null
+    - character: "Natalie"
+      performer: "Emma Hunton"
+      person_id: "pbp-emmahunton"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry, Henry, Henry, Henry"
+      performer: "Adam Kantor"
+      person_id: "796"
+      covers: null
+      start: null
+      end: null
+    - character: "Natalie, Natalie, Natalie, Natalie"
+      performer: "Mackenzie Mauzy"
+      person_id: "71172"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Madden / Dr. Fine"
+      performer: "Michael McElroy"
+      person_id: "78963"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana"
+      performer: "Catherine Porter"
+      person_id: "pbp-catherineporter"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan, Dan, Dr. Madden / Dr. Fine, Dr. Madden / Dr. Fine, Dr. Madden / Dr. Fine, Dr. Madden / Dr. Fine"
+      performer: "Asa Somers"
+      person_id: "7449"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana"
+      performer: "Sarah Uriarte Berry"
+      person_id: "98820"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana"
+      performer: "Kathy Voytko"
+      person_id: "62738"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -218,6 +284,30 @@ people:
       role: "Vocal Arrangements"
       name: "AnnMarie Milazzo"
       person_id: "5475"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Yorkey"
+      person_id: "12971"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Brian Yorkey"
+      person_id: "12971"
     - department: "direction"
       role: "associate choreographer"
       name: "Dontee Kiehn"
@@ -322,6 +412,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Aaron Sporer"
       person_id: "505"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Sporer"
+      person_id: "505"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -356,6 +482,9 @@ people:
     - role: "Producer"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "Producer"
+      name: "Second Stage Theatre (Carole Rothman, Ellen Richard)"
+      person_id: "ibdbp-secondstagetheatrecarolerothmanellenrichard"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -426,6 +555,18 @@ people:
     - role: "Company Manager"
       name: "Lisa Koch Rao"
       person_id: "68008"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
   orchestra:
     - instrument: "cello"
       performer: "Ben Kalb"
@@ -494,6 +635,14 @@ people:
     - instrument: "Additional Guitar Arrangements"
       performer: "Michael Aarons"
       person_id: "78404"
+      chair: null
+    - instrument: "Additional Guitar Arrangements by"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Violin/Keyboard"
+      performer: "Yuiko Kamakari"
+      person_id: "112335"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1264,10 +1413,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1327,10 +1476,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Dan, Dan, Dr. Madden / Dr. Fine, Dr. Madden / Dr. Fine, Dr. Madden / Dr. Fine, Dr. Madden / Dr. Fine | Asa Somers | Understudy/Swing |
 | Dan; Dr. Madden/Dr. Fine | Michael Berry | Understudy/Swing |
 | Diana | Jessica Phillips | Understudy/Swing |
+| Diana | Kathy Voytko | Understudy/Swing |
+| Diana | Sarah Uriarte Berry | Understudy/Swing |
+| Diana | Catherine Porter | Understudy/Swing |
+| Dr. Madden / Dr. Fine | Joe Cassidy | Understudy/Swing |
+| Dr. Madden / Dr. Fine | Michael McElroy | Understudy/Swing |
+| Gabe, Gabe | Curt Hansen | Understudy/Swing |
 | Gabe; Henry | Tim Young | Understudy/Swing |
+| Henry, Gabe | Brian Crum | Understudy/Swing |
+| Henry, Henry, Henry, Henry | Adam Kantor | Understudy/Swing |
 | Natalie | Meghann Fahy | Understudy/Swing |
+| Natalie | Emma Hunton | Understudy/Swing |
+| Natalie, Natalie, Natalie, Natalie | Mackenzie Mauzy | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1358,9 +1518,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Music Director | Mat Eisenstein |
 | Co-Orchestrator | Michael Starobin, Tom Kitt |
+| Composer | Tom Kitt |
 | Conductor | Charlie Alterman |
+| Lyricist | Brian Yorkey |
+| Music orchestrated by | Michael Starobin, Tom Kitt |
 | Musical Director | Charlie Alterman |
 | Vocal Arrangements | AnnMarie Milazzo |
+| Vocal arrangements by | AnnMarie Milazzo |
 | assistant musical director | Mat Eisenstein |
 | composer | Tom Kitt |
 | conductor | Charlie Alterman |
@@ -1385,14 +1549,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Aaron Sporer, Paul Toben |
 | Assistant Lighting Designer | Aaron Sporer, Paul Toben |
+| Assistant Scenic Design | Rachel Nemec |
 | Assistant Scenic Designer | Rachel Nemec |
+| Associate Lighting Design | Joel Silver |
 | Associate Lighting Designer | Joel Silver |
+| Associate Sound Design | David Stollings |
 | Associate Sound Designer | David Stollings |
 | Costume Design | Jeff Mahshie |
+| Costume Designer | Jeff Mahshie |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design Assistant | Jonathan Collins, Shoko Kambara |
+| Scenic Designer | Mark Wendland |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant lighting designer | Paul Tobin |
 | assistant scenic designer | Rachel Nemec |
 | associate lighting designer | Joel Silver |
@@ -1406,7 +1578,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Whitman, Carole Rothman, David Stone, Ellen Richard, James L Nederlander, Patrick Catullo, Second Stage Theater |
+| Producer | Barbara Whitman, Carole Rothman, David Stone, Ellen Richard, James L Nederlander, Patrick Catullo, Second Stage Theater, Second Stage Theatre (Carole Rothman, Ellen Richard) |
 | World Premiere Producer | Second Stage Theater |
 | producer | Barbara Whitman |
 | producer (subsequent presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1416,12 +1588,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Sally Sibson |
 | Casting | Telsey + Company |
 | Company Manager | Eric Cornell, Lisa Koch Rao, Marc Borsak |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
-| Interactive Marketing | Situation Interactive |
+| Interactive Marketing | Situation Interactive, Situation Marketing |
+| Press Representative | Barlow Hartman Public Relations |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Martha Donaldson, Shawn Pennington |
 | advertising | Inc. Serino Coyne |
@@ -1438,6 +1612,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Guitar Arrangements | Michael Aarons |
+| Additional Guitar Arrangements by | Michael Aarons |
 | Bass | Michael Blanco |
 | Cello | Alisa Horn, Ben Kalb |
 | Drum and Additional Percussion Arrangements | Damien Bassman |
@@ -1446,6 +1621,7 @@ No guest appearances recorded.
 | Keyboard | Yuiko Kamakari |
 | Piano | Charlie Alterman |
 | Violin | Yuiko Kamakari |
+| Violin/Keyboard | Yuiko Kamakari |
 | bass | Michael Blanco |
 | cello | Ben Kalb |
 | drums/percussion | Shannon Ford |
@@ -1543,6 +1719,7 @@ Dr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesit
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Next to Normal](https://en.wikipedia.org/wiki/Next_to_Normal) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/next-to-normal-booth-theatre-vault-0000001652): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/next-to-normal-483136): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

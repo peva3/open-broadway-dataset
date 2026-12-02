@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Billy Boy Bill / Business Man #2"
+      performer: "Lawrence E. Street"
+      person_id: "ibdbp-lawrenceestreet"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Hope Cladwell; Little Becky Two Shoes / Mrs. Millennium; Little Sally; Old Woman / Josephine Strong; Soupy Sue / Cladwell's Secretary"
       performer: "Erin Hill"
@@ -224,6 +231,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. McQueen, Tiny Tom / Dr. Billeaux, Robbie The Stockfish / Business Man #1"
+      performer: "Lawrence E. Street"
+      person_id: "ibdbp-lawrenceestreet"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dwayne Clark"
+      person_id: "25961"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Janeece Freeman"
+      person_id: "ibdbp-janeecefreeman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hoon Lee"
+      person_id: "47216"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kristie Dale Sanders"
+      person_id: "64149"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Amanda Watkins"
+      person_id: "4206"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      covers: null
+      start: null
+      end: null
+    - character: "Penelope Pennywise, Old Woman / Josephine Strong, Little Becky Two Shoes / Mrs. Millennium, Soupy Sue / Cladwell's Secretary"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Cladwell, Little Becky Two Shoes / Mrs. Millennium, Soupy Sue / Cladwell's Secretary, Little Sally"
+      performer: "Stacie Morgain Lewis"
+      person_id: "100759"
+      covers: null
+      start: null
+      end: null
+    - character: "Penelope Pennywise"
+      performer: "Michele Ragusa"
+      person_id: "79392"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -259,6 +332,26 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Mark Hollmann"
+      person_id: "74665"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mark Hollmann"
+      person_id: "74665"
+    - department: "music"
+      role: "Lyricist"
+      name: "Greg Kotis"
+      person_id: "41890"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Greg Kotis"
+      person_id: "41890"
     - department: "direction"
       role: "assistant to the director"
       name: "David Kennedy"
@@ -295,6 +388,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "David Kennedy"
+      person_id: "21910"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -383,6 +480,38 @@ people:
       role: "Assistant Sound Design"
       name: "Charles Vorce"
       person_id: "17086"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Bixby"
+      person_id: "59098"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jeff Curtis"
+      person_id: "pbp-jeffcurtis"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lew Mead"
+      person_id: "66960"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Darlene Dannenfelser"
+      person_id: "21295"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Vorce"
+      person_id: "17086"
   producers:
     - role: "producer (in association with)"
       name: "Lauren Mitchell"
@@ -402,6 +531,9 @@ people:
     - role: "Producer"
       name: "Lauren Mitchell"
       person_id: "65083"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -502,6 +634,36 @@ people:
     - role: "Associate Company Manager"
       name: "Adam J Miller"
       person_id: "788"
+    - role: "General Manager"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "Production Manager"
+      name: "Kai Brothers"
+      person_id: "61690"
+    - role: "Production Manager"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Production Manager"
+      name: "Audra Levey"
+      person_id: "ibdbp-audralevey"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Bowerman"
+      person_id: "ibdbp-josephbowerman"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Press Associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
   orchestra:
     - instrument: "tenor trombone, euphonium"
       performer: "Ben Herrington"
@@ -538,6 +700,10 @@ people:
     - instrument: "Tenor Trombone, Euphonium"
       performer: "Ben Herrington"
       person_id: "9213"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dick Sarpola"
+      person_id: "23519"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1702,10 +1868,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1742,6 +1908,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Billy Boy Bill / Business Man #2 | Lawrence Street |
 | Bobby Strong | Hunter Foster |
+| Broadway debut Billy Boy Bill / Business Man #2 | Lawrence E. Street |
 | Caldwell B. Cladwell | John Cullum |
 | Hope Cladwell | Jennifer Laura Thompson |
 | Little Becky Two Shoes / Mrs. Millennium | Jennifer Cody |
@@ -1768,14 +1935,25 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bobby Strong; Officer Barrel | Victor W Hawks | Understudy/Swing |
 | Caldwell B. Cladwell | Daniel Marcus | Understudy/Swing |
+| Hope Cladwell, Little Becky Two Shoes / Mrs. Millennium, Soupy Sue / Cladwell's Secretary, Little Sally | Stacie Morgain Lewis | Understudy/Swing |
 | Hope Cladwell; Old Woman / Josephine Strong; Penelope Pennywise | Rachel Coloff | Understudy/Swing |
 | Little Sally | Jennifer Cody | Understudy/Swing |
+| Mr. McQueen, Tiny Tom / Dr. Billeaux, Robbie The Stockfish / Business Man #1 | Lawrence E. Street | Understudy/Swing |
 | Mr. McQueen; Robbie The Stockfish / Business Man #1; Tiny Tom / Dr. Billeaux | Lawrence Street | Understudy/Swing |
 | Mr. McQueen; Senator Fipp | Rick Crom | Understudy/Swing |
 | Penelope Pennywise | Kay Walbye | Understudy/Swing |
+| Penelope Pennywise | Michele Ragusa | Understudy/Swing |
+| Penelope Pennywise, Old Woman / Josephine Strong, Little Becky Two Shoes / Mrs. Millennium, Soupy Sue / Cladwell's Secretary | Joanna Glushak | Understudy/Swing |
 | Swing; Billy Boy Bill / Business Man #2; Bobby Strong; Officer Lockstock; Robbie The Stockfish / Business Man #1; Tiny Tom / Dr. Billeaux | Peter Reardon | Understudy/Swing |
 | Swing; Caldwell B. Cladwell; Officer Barrel; Officer Lockstock; Senator Fipp | Don Richard | Understudy/Swing |
 | Swing; Hope Cladwell; Little Becky Two Shoes / Mrs. Millennium; Little Sally; Old Woman / Josephine Strong; Soupy Sue / Cladwell's Secretary | Erin Hill | Understudy/Swing |
+| Understudy/Swing | Dwayne Clark | Understudy/Swing |
+| Understudy/Swing | Amanda Watkins | Understudy/Swing |
+| Understudy/Swing | Hoon Lee | Understudy/Swing |
+| Understudy/Swing | James Moye | Understudy/Swing |
+| Understudy/Swing | Kirsten Wyatt | Understudy/Swing |
+| Understudy/Swing | Kristie Dale Sanders | Understudy/Swing |
+| Understudy/Swing | Janeece Freeman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1802,7 +1980,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mark Hollmann |
 | Conductor | Ed Goldschneider |
+| Lyricist | Greg Kotis, Mark Hollmann |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Edward Strauss |
 | Orchestrations | Bruce Coughlin |
 | composer | Mark Hollmann |
@@ -1816,6 +1997,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Michele Lynch |
+| Assistant to the Director | David Kennedy |
 | Director | John Rando |
 | Fight Director | Rick Sordelet |
 | Musical Staging | John Carrafa |
@@ -1833,11 +2015,16 @@ No guest appearances recorded.
 | Assistant Sound Design | Charles Vorce |
 | Associate Costume Design | Lora LaVon, Michele Wynne |
 | Associate Lighting Design | Yael Lubetzky |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
+| Associate Sound Design | Charles Vorce |
 | Costume Design | Gregory Gale, Jonathan Bixby |
+| Costume Designer | Gregory Gale, Jonathan Bixby |
 | Hair and Wig Design | Darlene Dannenfelser |
+| Hair and Wig Design by | Darlene Dannenfelser |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Sound Design | Jeff Curtis, Lewis Mead |
+| Sound Designer | Jeff Curtis, Lew Mead |
 | assistant lighting designer | Matthew Piercy |
 | associate costume designer | Michele Wynne |
 | associate lighting designer | Yael Lubetzky |
@@ -1853,7 +2040,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lauren Mitchell, The Araca Group, The+Dodgers, TheatreDreams, Inc. |
+| Producer | Dodger Theatricals, Lauren Mitchell, The Araca Group, The+Dodgers, TheatreDreams, Inc. |
 | producer | The Araca Group |
 | producer (in association with) | Lauren Mitchell |
 
@@ -1861,17 +2048,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | Joe Bowerman, Peggy Taphorn, Tanya Gillette |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | Joe Bowerman, Joseph Bowerman, Peggy Taphorn, Tanya Gillette |
 | Associate Company Manager | Adam J Miller |
 | Associate Production Manager | Carrie Silverstein |
 | Billy Boy Bill / Business Man #2 | Lawrence Street |
 | Casting | Cindi Rush, Jay Binder, Laura Stanczyk |
 | Company Manager | J Anthony Magner, Marc Borsak |
+| General Manager | Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
-| Production Manager | Tech Production Services, Inc. |
+| Press Associate | Jackie Green, Jim Byk, Martine Sainvil |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
+| Production Manager | Audra Levey, Elliot Bertoni, Kai Brothers, Tech Production Services, Inc. |
 | Production Stage Manager | Julia P Jones |
 | Robbie The Stockfish / Business Man #1 | Victor W Hawks |
 | Stage Manager | Matthew Lacey |
@@ -1891,7 +2080,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Richard Sarpola |
+| Bass | Dick Sarpola, Richard Sarpola |
 | Clarinet, Bass Clarinet, Alto Sax, Soprano Sax | Paul Garment |
 | Drums, Percussion | Tim McLafferty |
 | Piano | Ed Goldschneider |
@@ -2019,6 +2208,7 @@ Lockstock welcomes everyone back and tells the audience that the rebels, with th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Urinetown](https://en.wikipedia.org/wiki/Urinetown) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/urinetown-12936): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

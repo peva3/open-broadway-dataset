@@ -227,6 +227,22 @@ people:
       role: "Sound Design"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Charles"
+      person_id: "21614"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -234,6 +250,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -271,6 +290,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,9 +484,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Charles |
+| Costume Designer | David Charles |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
 | costume designer | David Charles |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Ben Edwards |
@@ -474,7 +500,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -483,7 +509,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | McCorkleCole Casting |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Kathy J Faul |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Matthew T Mundinger |
@@ -549,4 +575,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Show-Off](https://en.wikipedia.org/wiki/The_Show-Off) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-show-off-4851): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

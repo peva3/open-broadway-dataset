@@ -149,6 +149,22 @@ people:
       role: "Costume Design"
       name: "Jack Lindsay"
       person_id: "50425"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack Martin Lindsay"
+      person_id: "50465"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Paul Trautvetter"
+      person_id: "88050"
   producers:
     - role: "producer"
       name: "Bob Banner Associates"
@@ -187,6 +203,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Stage Manager"
+      name: "Maxine Taylor"
+      person_id: "77515"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -334,9 +353,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Paul Trautvetter |
 | Costume Design | Jack Lindsay |
+| Costume Designer | Jack Martin Lindsay |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Jack Martin Lindsay |
 | lighting designer | Jo Mielziner |
@@ -356,7 +379,7 @@ No music credits recorded.
 | General Manager | Marshall Young |
 | Press Representative | Seymour Krawitz |
 | Production Stage Manager | Norman Grogan |
-| Stage Manager | Maxine S Taylor |
+| Stage Manager | Maxine S Taylor, Maxine Taylor |
 | advertising | Fred Golden |
 | general manager | Marshall Young |
 | press representative | Seymour Krawitz |
@@ -412,4 +435,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Sweet Charlie](https://en.wikipedia.org/wiki/My_Sweet_Charlie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-sweet-charlie-3358): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

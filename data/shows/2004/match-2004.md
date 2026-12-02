@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Stephen Belber"
       person_id: "101199"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Belber"
+      person_id: "101199"
     - department: "direction"
       role: "assistant director"
       name: "Jessica Stone"
@@ -193,6 +197,46 @@ people:
       role: "Assistant Lighting Designer"
       name: "Charles Pennebaker"
       person_id: "16828"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kurt Kellenberger"
+      person_id: "64223"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Stephen Brackett"
+      person_id: "101209"
   producers:
     - role: "producer"
       name: "Chase Mishkin"
@@ -227,6 +271,9 @@ people:
     - role: "Associate Producer"
       name: "Clint Bond Jr."
       person_id: "19141"
+    - role: "Associate Producer"
+      name: "Edward Nelson"
+      person_id: "28171"
   crew:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
@@ -279,6 +326,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,10 +506,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -532,12 +588,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
 | Assistant Lighting Designer | Charles Pennebaker |
+| Assistant Scenic Design | Vicki Davis |
 | Assistant Scenic Designer | Vicki Davis |
+| Assistant to the Costume Designer | Stephen Brackett |
+| Assistant to the Lighting Designer | Rachel Eichorn |
+| Associate Lighting Design | Charles Pennebaker |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | James Noone |
 | Sound Design | Jerry M Yager, Kurt Kellenberger |
+| Sound Designer | Jerry M Yager, Kurt Kellenberger |
 | assistant costume designer | Tracy Christensen |
 | assistant scenic designer | Vicki Davis |
 | assistant to the costume designer | Stephen Brackett |
@@ -552,7 +617,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Clint Bond Jr., Edward J Nelson |
+| Associate Producer | Clint Bond Jr., Edward J Nelson, Edward Nelson |
 | Producer | Carol Grose, Chase Mishkin, East of Doheny, Kit Sawyer, Ray Sawyer, The Araca Group |
 | associate producer | Edward Nelson |
 | producer | Chase Mishkin |
@@ -562,13 +627,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Bernard Telsey |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Julie Crosby |
 | General Manager | The Araca Group |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Araca Group |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Joe Perrotta |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Joe Perrotta |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Stephen M Kaus |
 | advertising | Inc. Spotco |
@@ -649,6 +714,7 @@ Tobi is an aging dancer, choreographer and teacher who enjoys knitting. His quie
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Match (play)](https://en.wikipedia.org/wiki/Match_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/match-9648): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -289,6 +289,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jacob ben Widmar"
+      person_id: "50910"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jesse JP Johnson"
+      person_id: "55107"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Veronica J. Kuehn"
+      person_id: "pbp-veronicajkuehn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kate Loprest"
+      person_id: "62074"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ken Nelson"
+      person_id: "pbp-kennelson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ryan Watkinson"
+      person_id: "97572"
+      covers: null
+      start: null
+      end: null
+    - character: "Clio / Kira"
+      performer: "Shannon Antalan"
+      person_id: "99483"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny"
+      performer: "Kyle Dean Massey"
+      person_id: "64261"
+      covers: null
+      start: null
+      end: null
+    - character: "Danny Maguire, Zeus"
+      performer: "Stuart Morland"
+      person_id: "ibdbp-stuartmorland"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -316,6 +370,22 @@ people:
       role: "Associate Conductor"
       name: "Karl Mansfield"
       person_id: "61917"
+    - department: "music"
+      role: "Composer"
+      name: "Jeff Lynne"
+      person_id: "54198"
+    - department: "music"
+      role: "Composer"
+      name: "John Farrar"
+      person_id: "57433"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jeff Lynne"
+      person_id: "54198"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Farrar"
+      person_id: "57433"
     - department: "writing"
       role: "bookwriter"
       name: "Douglas Carter Beane"
@@ -332,6 +402,10 @@ people:
       role: "<i>Xanadu</i> Screenwriter"
       name: "Marc Rubel"
       person_id: "72050"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
     - department: "direction"
       role: "associate casting director"
       name: "Adam Caldwell"
@@ -480,6 +554,66 @@ people:
       role: "Assistant Lighting Designer"
       name: "Bradley King"
       person_id: "12615"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Makeup and Wig Design by"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Bradley King"
+      person_id: "12615"
   producers:
     - role: "associate producer"
       name: "Cari Smulyan"
@@ -520,6 +654,12 @@ people:
     - role: "Associate to Producer"
       name: "Eric Sanders"
       person_id: "31241"
+    - role: "Producer"
+      name: "Tara Smith/B.Swibel"
+      person_id: "ibdbp-tarasmithbswibel"
+    - role: "Producer"
+      name: "Sarah Murchison/Dale Smith"
+      person_id: "ibdbp-sarahmurchisondalesmith"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -581,6 +721,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Blue Current Public Relations"
+      person_id: "pbp-bluecurrentpublicrelations"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Advertising"
+      name: "Sasha DeFazio"
+      person_id: "98849"
+    - role: "Casting Associate"
+      name: "Adam Caldwell"
+      person_id: "760"
   orchestra:
     - instrument: "guitar"
       performer: "Chris Biesterfeldt"
@@ -1216,10 +1371,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1295,11 +1450,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Calliope, Aphrodite; Clio/Kira; Melpomene, Medusa | Anika Larsen | Understudy/Swing |
 | Calliope, Aphrodite; Melpomene, Medusa | Annie Golden | Understudy/Swing |
 | Calliope, Aphrodite; Melpomene, Medusa; Sonny | Andre Ward | Understudy/Swing |
+| Clio / Kira | Shannon Antalan | Understudy/Swing |
 | Clio/Kira | Kenita R Miller | Understudy/Swing |
 | Danny Maguire, Zeus | Peter Samuel | Understudy/Swing |
+| Danny Maguire, Zeus | Stuart Morland | Understudy/Swing |
 | Sonny | Curtis Holbrook | Understudy/Swing |
+| Sonny | Kyle Dean Massey | Understudy/Swing |
 | Swing | Marty Thomas | Understudy/Swing |
 | Swing; Clio/Kira | Patti Murin | Understudy/Swing |
+| Understudy/Swing | Jacob ben Widmar | Understudy/Swing |
+| Understudy/Swing | Jesse JP Johnson | Understudy/Swing |
+| Understudy/Swing | Kate Loprest | Understudy/Swing |
+| Understudy/Swing | Ryan Watkinson | Understudy/Swing |
+| Understudy/Swing | Ken Nelson | Understudy/Swing |
+| Understudy/Swing | Veronica J. Kuehn | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1322,7 +1486,9 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Karl Mansfield |
 | Associate Musical Director | Karl Mansfield |
+| Composer | Jeff Lynne, John Farrar |
 | Conductor | Eric Stern |
+| Lyricist | Jeff Lynne, John Farrar |
 | Musical Director | Eric Stern |
 | composer | Jeff Lynne |
 | musical director | Eric Stern |
@@ -1347,18 +1513,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Bradley King |
 | Assistant Lighting Designer | Bradley King |
+| Associate Costume Design | Amelia Dombrowski, Sarah Laux |
 | Associate Costume Designer | Amelia Dombrowski, Sarah Laux |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Projection Design | Austin Switser |
 | Associate Projection Designer | Austin Switser |
+| Associate Scenic Design | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-up and Wig Design | Jon Carter |
+| Makeup and Wig Design by | Jon Carter |
 | Projection Design | Zachary Borovay |
+| Projection Designer | Zachary Borovay |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Carl Casella, T Richard Fitzgerald |
+| Sound Designer | Carl Casella, T Richard Fitzgerald |
 | Wig and Hair Design | Charles G LaPointe |
 | associate costume designer | Sarah Laux |
 | associate lighting designer | Ryan O'Gara |
@@ -1378,7 +1557,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Allison Bibicoff, Cari Smulyan, Christopher R. Webster III/Maggie Fine, Marc Rubel |
 | Associate to Producer | Eric Sanders |
-| Producer | B. Swibel, Dale Smith, Dan Vickery, Robert Ahrens, Sarah Murchison, Tara Smith |
+| Producer | B. Swibel, Dale Smith, Dan Vickery, Robert Ahrens, Sarah Murchison, Sarah Murchison/Dale Smith, Tara Smith, Tara Smith/B.Swibel |
 | associate producer | Cari Smulyan |
 | producer | Dan Vickery |
 
@@ -1386,14 +1565,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Jon Bierman, Sasha DeFazio, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Peter Samuel |
 | Casting | Cindy Tolan |
+| Casting Associate | Adam Caldwell |
 | Company Manager | Jolie Gabler |
 | General Manager | Laura Heller |
 | General Press Representative | Blue Current Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Andy Snyder, Pete Sanders |
+| Press Representative | Andy Snyder, Blue Current Public Relations, Pete Sanders |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | John M Atherlay |
@@ -1503,6 +1683,7 @@ Meanwhile, Sonny and Danny discuss "Kira" and after seeing her in the sky, it al
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Xanadu (musical)](https://en.wikipedia.org/wiki/Xanadu_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/xanadu-457586): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

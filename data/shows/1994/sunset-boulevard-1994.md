@@ -486,6 +486,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Betty Schaefer"
+      performer: "Lauren Kennedy"
+      person_id: "65076"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Hoshko"
+      person_id: "57751"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Schaefer"
+      performer: "Kristen Behrendt"
+      person_id: "64127"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Schaefer"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      covers: null
+      start: null
+      end: null
+    - character: "Cecil B. DeMille, Sheldrake, Manfred"
+      performer: "James Dybas"
+      person_id: "51437"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Desmond"
+      performer: "Alicia Irving"
+      person_id: "3530"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Gillis"
+      performer: "Bruce Alan Johnson"
+      person_id: "pbp-brucealanjohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldrake, Manfred, Young Writer, Salesman, DeMille's Assistant, Cliff, Morino, Hog Eye, 1st Financeman, 2nd Financeman, Film Actor, Police Chief, John, Sammy, Jonesy, Choreographer"
+      performer: "Peter Kapetan"
+      person_id: "89261"
+      covers: null
+      start: null
+      end: null
+    - character: "Max von Mayerling"
+      performer: "George Kmeck"
+      person_id: "38973"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Gillis"
+      performer: "Jordan Leeds"
+      person_id: "59259"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Gillis, Cliff, Salesman, Young Guard, Artie Green"
+      performer: "Jim Newman"
+      person_id: "55527"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Gillis"
+      performer: "John Scherer"
+      person_id: "58512"
+      covers: null
+      start: null
+      end: null
+    - character: "Max von Mayerling"
+      performer: "Larry Small"
+      person_id: "64799"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Harem Girl, 2nd Harem Girl, 3rd Harem Girl (Jean"
+      performer: "Jennifer Stetor"
+      person_id: "54609"
+      covers: null
+      start: null
+      end: null
+    - character: "Psychiatrist, Mary, Lisa, Katherine, Joanna, Hedy Lamarr, Heather, Doctor, Beautician, Astrologer, 3rd Harem Girl (Jean"
+      performer: "Colleen Sudduth"
+      person_id: "pbp-colleensudduth"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Schaefer"
+      performer: "Jennifer West"
+      person_id: "pbp-jenniferwest"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -553,10 +649,38 @@ people:
       role: "Associate Musical Supervisor"
       name: "Kristen Allen Blodgette"
       person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
     - department: "writing"
       role: "source material (based on film)"
       name: "Billy Wilder"
       person_id: "11635"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Avian"
@@ -697,6 +821,26 @@ people:
       role: "Ms. Buckley's Makeup Design"
       name: "Justin Henry Forrester"
       person_id: "pbp-justinhenryforrester"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Jeffrey Higgenbottom"
+      person_id: "ibdbp-jeffreyhiggenbottom"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -704,6 +848,12 @@ people:
     - role: "Producer"
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
+    - role: "Producer"
+      name: "The Really Useful Theatre Company Ltd."
+      person_id: "ibdbp-thereallyusefultheatrecompanyltd"
+    - role: "The Producer gratefully acknowledges the contributions in lyric development of"
+      name: "Amy Powers"
+      person_id: "4417"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -783,6 +933,12 @@ people:
     - role: "Assistant Company Manager"
       name: "Kristen Coury"
       person_id: "pbp-kristencoury"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "alto sax, clarinet, bass clarinet"
       performer: "Andrew Sterman"
@@ -939,6 +1095,10 @@ people:
     - instrument: "Violin (7)"
       performer: "Sanford Allen"
       person_id: "98568"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1983,10 +2143,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2084,18 +2244,34 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | 1st Financeman; 2nd Financeman; Artie Green; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Young Writer | Darrin Baker | Understudy/Swing |
 | 1st Financeman; 2nd Financeman; Choreographer; Cliff; DeMille's Assistant; Film Actor; Hog Eye; John; Jonesy; Morino; Police Chief; Salesman; Sammy; Sheldrake; Young Writer | Harvey Evans | Understudy/Swing |
+| 1st Harem Girl, 2nd Harem Girl, 3rd Harem Girl (Jean | Jennifer Stetor | Understudy/Swing |
 | 1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist | Darlene Wilson | Understudy/Swing |
 | 1st Harem Girl; 1st Masseuse; 2nd Harem Girl; 2nd Masseuse; 3rd Harem Girl (Jean); Astrologer; Beautician; Doctor; Heather; Hedy Lamarr; Joanna; Katherine; Lisa; Mary; Psychiatrist | Rosemary Loar | Understudy/Swing |
 | Artie Green; Joe Gillis | Matthew Dickens | Understudy/Swing |
+| Betty Schaefer | Jane Bodle | Understudy/Swing |
 | Betty Schaefer | Kim Huber | Understudy/Swing |
+| Betty Schaefer | Kristen Behrendt | Understudy/Swing |
+| Betty Schaefer | Lauren Kennedy | Understudy/Swing |
+| Betty Schaefer | Jennifer West | Understudy/Swing |
 | Betty Schaefer | Lauren Kennedy Brady | Understudy/Swing |
+| Cecil B. DeMille, Sheldrake, Manfred | James Dybas | Understudy/Swing |
 | Cecil B. DeMille; Manfred; Max von Mayerling | Steven Stein Grainger | Understudy/Swing |
 | Cecil B. DeMille; Manfred; Sheldrake | David Eric | Understudy/Swing |
 | Joe Gillis | Bryan Batt | Understudy/Swing |
+| Joe Gillis | John Scherer | Understudy/Swing |
+| Joe Gillis | Jordan Leeds | Understudy/Swing |
+| Joe Gillis | Bruce Alan Johnson | Understudy/Swing |
+| Joe Gillis, Cliff, Salesman, Young Guard, Artie Green | Jim Newman | Understudy/Swing |
+| Max von Mayerling | George Kmeck | Understudy/Swing |
+| Max von Mayerling | Larry Small | Understudy/Swing |
 | Max von Mayerling | Rich Hebert | Understudy/Swing |
 | Norma Desmond | Susan Dawn Carson | Understudy/Swing |
+| Norma Desmond | Alicia Irving | Understudy/Swing |
 | Norma Desmond | Karen Mason | Understudy/Swing |
 | Norma Desmond | Maureen Moore | Understudy/Swing |
+| Psychiatrist, Mary, Lisa, Katherine, Joanna, Hedy Lamarr, Heather, Doctor, Beautician, Astrologer, 3rd Harem Girl (Jean | Colleen Sudduth | Understudy/Swing |
+| Sheldrake, Manfred, Young Writer, Salesman, DeMille's Assistant, Cliff, Morino, Hog Eye, 1st Financeman, 2nd Financeman, Film Actor, Police Chief, John, Sammy, Jonesy, Choreographer | Peter Kapetan | Understudy/Swing |
+| Understudy/Swing | John Hoshko | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2139,8 +2315,11 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Bob Gustafson, James May |
 | Associate Musical Supervisor | Kristen Allen Blodgette |
+| Composer | Andrew Lloyd+Webber |
 | Conductor | Gregory J Dlugos, Kevin Stites, Paul Bogaev |
+| Lyricist | Christopher Hampton, Don Black |
 | Music Orchestrator | Andrew Lloyd+Webber, David Cullen |
+| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | David Caddick, Paul Bogaev |
 | Musical Supervisor | David Caddick |
 | composer | Andrew Lloyd+Webber |
@@ -2168,15 +2347,19 @@ No guest appearances recorded.
 | Assistant Sound Design | Richard Ryan |
 | Assistant to the Costume Designer | Mitchell Bloom |
 | Assistant to the Lighting Designer | Doreen Tighe, Paul Palazzo |
-| Assistant to the Scenic Designer | Dana Kenn, Dennis Moyes, Keith Gonzales, Randall K Richards, Sarah Lambert |
+| Assistant to the Scenic Designer | Dana Kenn, Dennis Moyes, Jeffrey Higgenbottom, Keith Gonzales, Randall K Richards, Sarah Lambert |
 | Associate Lighting Design | Vivien Leone |
 | Associate Vari*Lite Designer | Richard Knight |
 | Costume Design | Anthony Powell |
+| Costume Designer | Anthony Powell |
 | Lighting Design | Andrew Bridge |
+| Lighting Designer | Andrew Bridge |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Ms. Buckley's Makeup Design | Justin Henry Forrester |
 | Ms. Close's Make-up Design | Jean-Luc Russier |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | assistant costume designer | Scott Traugott |
 | assistant sound designer | Richard Ryan |
 | assistant to the costume designer | Mitchell Bloom |
@@ -2193,19 +2376,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | LW Entertainment |
+| Producer | LW Entertainment, The Really Useful Theatre Company Ltd. |
+| The Producer gratefully acknowledges the contributions in lyric development of | Amy Powers |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kristen Coury, Robert Marlin, Sean Free |
 | Casting | Johnson Liff Associates |
 | Company Manager | Abbie M Strassler, Devin Keudell |
 | General Manager | Nina Lannan Associates |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Associate | John Barlow |
 | Production Stage Manager | John Brigleb, Peter Lawrence |
 | Stage Manager | Jim Woolley, John Brigleb, Lynda J. Fox, Pamela Singer, Scott Klier, Tracy Crum |
@@ -2233,6 +2417,7 @@ No guest appearances recorded.
 | Keyboards (3) | Gregory J Dlugos, James May, Maggie Torre, Robert Gustafson |
 | Tenor Sax, Flute, Clarinet | Edward Salkin |
 | Trumpet, Piccolo Trumpet | Christian Jaudes |
+| Viola | Richard Brice |
 | Viola (2) | Henry Kao, John Dexter, Richard Brice |
 | Violin (7) | Aaron Stolow, Avril Brown, Kurt Briggs, Kurt Coble, Myra Segal, Paul Woodiel, Sanford Allen, Sylvia D'Avanzo |
 | alto sax, clarinet, bass clarinet | Andrew Sterman |
@@ -2345,6 +2530,7 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunset Boulevard (musical)](https://en.wikipedia.org/wiki/Sunset_Boulevard_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunset-boulevard-4275): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -161,6 +161,10 @@ people:
       role: "Writer"
       name: "Leonora Thuna"
       person_id: "66537"
+    - department: "writing"
+      role: "Writer"
+      name: "Lee Thuna"
+      person_id: "ibdbp-leethuna"
     - department: "direction"
       role: "director"
       name: "Martin Fried"
@@ -191,6 +195,18 @@ people:
       person_id: "87378"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -359,8 +375,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | costume designer | Patton Campbell |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
@@ -424,3 +443,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-natural-look-3069): opening-night credits, orchestra and understudies.

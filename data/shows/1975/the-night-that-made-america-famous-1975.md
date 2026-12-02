@@ -166,6 +166,18 @@ people:
       role: "Assistant Conductor"
       name: "John Wallace"
       person_id: "58774"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Chapin"
+      person_id: "pbp-harrychapin"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Chapin"
+      person_id: "pbp-harrychapin"
+    - department: "music"
+      role: "Conductor"
+      name: "Stephen Chapin"
+      person_id: "101221"
     - department: "direction"
       role: "choreographer"
       name: "Doug Rogers"
@@ -210,6 +222,18 @@ people:
       role: "Lighting Design"
       name: "Imero Fiorentino"
       person_id: "48178"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Imero Fiorentino"
+      person_id: "48178"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -233,6 +257,9 @@ people:
     - role: "Production Stage Manager"
       name: "Herb Vogler"
       person_id: "46505"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
   orchestra:
     - instrument: "woodwinds"
       performer: "Buzz Brauner"
@@ -412,10 +439,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -490,6 +517,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | John Wallace |
+| Composer | Harry Chapin |
+| Conductor | Stephen Chapin |
+| Lyricist | Harry Chapin |
 | assistant conductor | John Wallace |
 | conductor | Stephen Chapin |
 
@@ -508,8 +538,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | Imero Fiorentino |
+| Lighting Designer | Imero Fiorentino |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert F Lundell |
 | costume designer | Randy Barcelo |
 | lighting designer | Imero Fiorentino |
 | scenic designer | Kert F Lundell |
@@ -526,6 +559,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Herb Vogler |
 | general press representative | Inc. Gifford / Wallace |
 | production stage manager | Herb Vogler |
@@ -598,5 +632,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night That Made America Famous](https://en.wikipedia.org/wiki/The_Night_That_Made_America_Famous) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-night-that-made-america-famous-3726): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

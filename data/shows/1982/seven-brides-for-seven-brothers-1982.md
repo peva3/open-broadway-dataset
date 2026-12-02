@@ -374,6 +374,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Townsboy"
+      performer: "David Pavlosky"
+      person_id: "ibdbp-davidpavlosky"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Jeb; Joel"
       performer: "Sam Singhaus"
@@ -471,6 +478,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gideon"
+      performer: "Russell Giesenschlag"
+      person_id: "96946"
+      covers: null
+      start: null
+      end: null
+    - character: "Luke, Zeke"
+      performer: "David Pavlosky"
+      person_id: "ibdbp-davidpavlosky"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -510,10 +529,30 @@ people:
       role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Lyricist"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "Composer"
+      name: "Gene de Paul"
+      person_id: "38062"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "writing"
       role: "source material (based on story)"
       name: "Stephen Vincent Benet"
       person_id: "101426"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lawrence Kasha"
+      person_id: "65327"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Landay"
+      person_id: "pbp-davidlanday"
     - department: "direction"
       role: "choreographer"
       name: "Jerry Jackson"
@@ -524,6 +563,10 @@ people:
       person_id: "65327"
     - department: "direction"
       role: "Choreography and Musical Staging"
+      name: "Jerry Jackson"
+      person_id: "54948"
+    - department: "direction"
+      role: "Choreography and musical staging by"
       name: "Jerry Jackson"
       person_id: "54948"
     - department: "design"
@@ -560,6 +603,26 @@ people:
       person_id: "562"
     - department: "design"
       role: "Hair Design"
+      name: "Juan Rodriguez"
+      person_id: "60597"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
       name: "Juan Rodriguez"
       person_id: "60597"
   producers:
@@ -615,6 +678,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "General Press Representative"
+      name: "David A Powers"
+      person_id: "21469"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -759,6 +828,7 @@ No pre-Broadway engagement recorded.
 | Preacher; Townsperson | Jack Ritschel |
 | Ruth | Sha Newman |
 | Sarah | Linda Hoxit |
+| Townsboy | David Pavlosky |
 | Townsboy; Townsperson | David Pavlovsky |
 | Townsperson | Stephanie Stromer |
 | Townsperson | Cheryl Crandall |
@@ -787,6 +857,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ephraim | Clark Sterling | Understudy/Swing |
 | Frank | Kevin McCready | Understudy/Swing |
 | Gideon | Russell Garrett | Understudy/Swing |
+| Gideon | Russell Giesenschlag | Understudy/Swing |
+| Luke, Zeke | David Pavlosky | Understudy/Swing |
 | Luke; Zeke | David Pavlovsky | Understudy/Swing |
 | Milly | Cheryl Crandall | Understudy/Swing |
 | Mr. Bixby; Mr. Perkins | Jack Ritschel | Understudy/Swing |
@@ -806,6 +878,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gene de Paul |
+| Lyricist | Johnny Mercer |
+| Music orchestrated by | Irwin Kostal |
 | Musical Director | Richard Parrinello |
 | Orchestrator | Irwin Kostal |
 | composer | Gene de Paul |
@@ -820,6 +895,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography and Musical Staging | Jerry Jackson |
+| Choreography and musical staging by | Jerry Jackson |
 | Director | Lawrence Kasha |
 | choreographer | Jerry Jackson |
 
@@ -828,10 +904,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Hair Design | Juan Rodriguez |
+| Hair Designer | Juan Rodriguez |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Robert Fletcher |
 | hair designer | Juan Rodriguez |
 | lighting designer | Thomas Skelton |
@@ -852,8 +933,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Jack Ritschel |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | David Powers |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
+| General Press Representative | David A Powers, David Powers |
 | Production Stage Manager | Larry Dean |
 | Stage Manager | Polly Wood |
 | advertising | Ash  LeDonne |
@@ -924,4 +1005,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Brides for Seven Brothers (musical)](https://en.wikipedia.org/wiki/Seven_Brides_for_Seven_Brothers_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seven-brides-for-seven-brothers-4179): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

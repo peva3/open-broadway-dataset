@@ -362,6 +362,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Princeton, Brian, Rod, Trekkie Monster, Bear, Nicky"
+      performer: "Matt Schreiber"
+      person_id: "76626"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sala Iwamatsu"
+      person_id: "97839"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hazel Anne Raymundo"
+      person_id: "44705"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sharon Wheatley"
+      person_id: "99558"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Eve"
+      performer: "Angela Ai"
+      person_id: "pbp-angelaai"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Monster, Lucy the Slut, Mrs. T, Bear"
+      performer: "Becca Ayers"
+      person_id: "8961"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Eve, Mrs. T, Bear"
+      performer: "Minglie Chen"
+      person_id: "pbp-mingliechen"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicky, Brian, Trekkie Monster, Bear"
+      performer: "Leo Daignault"
+      person_id: "pbp-leodaignault"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicky, Princeton, Rod, Trekkie Monster, Bear"
+      performer: "Barrett Foa"
+      person_id: "8490"
+      covers: null
+      start: null
+      end: null
+    - character: "Princeton, Rod, Brian, Nicky, Bear, Trekkie Monster"
+      performer: "Jonathan Root"
+      person_id: "pbp-jonathanroot"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Eve"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      covers: null
+      start: null
+      end: null
+    - character: "Princeton, Rod, Trekkie Monster, Bear, Nicky"
+      performer: "Benjamin Schrader"
+      person_id: "9442"
+      covers: null
+      start: null
+      end: null
+    - character: "Princeton, Rod, Nicky, Trekkie Monster, Bear"
+      performer: "Howie Michael Smith"
+      person_id: "pbp-howiemichaelsmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Gary Coleman"
+      performer: "Jasmin Walker"
+      person_id: "pbp-jasminwalker"
+      covers: null
+      start: null
+      end: null
+    - character: "Gary Coleman"
+      performer: "Chandra Wilson"
+      person_id: "15807"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian"
+      performer: "Darryl D. Winslow"
+      person_id: "ibdbp-darryldwinslow"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -421,8 +517,36 @@ people:
       role: "Incidental Music"
       name: "Gary Adler"
       person_id: "37668"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Lopez"
+      person_id: "94444"
+    - department: "music"
+      role: "Composer"
+      name: "Jeff Marx"
+      person_id: "54202"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Lopez"
+      person_id: "94444"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jeff Marx"
+      person_id: "54202"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Gary Adler"
+      person_id: "37668"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Stephen Oremus"
+      person_id: "101358"
     - department: "writing"
       role: "bookwriter"
+      name: "Jeff Whitty"
+      person_id: "54242"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jeff Whitty"
       person_id: "54242"
     - department: "direction"
@@ -533,6 +657,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ryan O'Gara"
       person_id: "97551"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mirena Rada"
+      person_id: "80366"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elizabeth Bourgeois"
+      person_id: "29503"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Charles Foster"
+      person_id: "16295"
   producers:
     - role: "associate producer"
       name: "Morton Swinsky"
@@ -649,6 +809,12 @@ people:
     - role: "Assistant Company Manager"
       name: "Andy Jones"
       person_id: "pbp-andyjones"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "guitars"
       performer: "Brian Koonin"
@@ -717,6 +883,26 @@ people:
     - instrument: "Reeds"
       performer: "Jimmy Cozier"
       person_id: "55649"
+      chair: null
+    - instrument: "Keyboard/Synthesizer"
+      performer: "Mark Hartman"
+      person_id: "74657"
+      chair: null
+    - instrument: "Tenor saxophone/Flute/Clarinet"
+      performer: "Patience Higgins"
+      person_id: "86895"
+      chair: null
+    - instrument: "Drums /Bongos"
+      performer: "Michael Croiter"
+      person_id: "78559"
+      chair: null
+    - instrument: "Acoustic & electric bass"
+      performer: "Maryann McSweeney"
+      person_id: "76376"
+      chair: null
+    - instrument: "Acoustic & electric guitar/Banjo"
+      performer: "Brian Koonin"
+      person_id: "12891"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2727,10 +2913,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2819,9 +3005,25 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bear; Brian; Nicky; Princeton; Rod; Trekkie Monster | Peter Linz | Understudy/Swing |
 | Bear; Kate Monster; Lucy the Slut; Mrs. T | Aymee Garcia | Understudy/Swing |
 | Bear; Nicky; Princeton; Rod; Trekkie Monster | Jodi Eichelberger | Understudy/Swing |
+| Brian | Darryl D. Winslow | Understudy/Swing |
 | Christmas Eve | Erin Quill | Understudy/Swing |
+| Christmas Eve | Ann Sanders | Understudy/Swing |
+| Christmas Eve | Angela Ai | Understudy/Swing |
+| Christmas Eve, Mrs. T, Bear | Minglie Chen | Understudy/Swing |
 | Gary Coleman | Carmen Ruby Floyd | Understudy/Swing |
+| Gary Coleman | Chandra Wilson | Understudy/Swing |
+| Gary Coleman | Jasmin Walker | Understudy/Swing |
+| Kate Monster, Lucy the Slut, Mrs. T, Bear | Becca Ayers | Understudy/Swing |
 | Kate Monster; Lucy the Slut | Jennifer Barnhart | Understudy/Swing |
+| Nicky, Brian, Trekkie Monster, Bear | Leo Daignault | Understudy/Swing |
+| Nicky, Princeton, Rod, Trekkie Monster, Bear | Barrett Foa | Understudy/Swing |
+| Princeton, Brian, Rod, Trekkie Monster, Bear, Nicky | Matt Schreiber | Understudy/Swing |
+| Princeton, Rod, Brian, Nicky, Bear, Trekkie Monster | Jonathan Root | Understudy/Swing |
+| Princeton, Rod, Nicky, Trekkie Monster, Bear | Howie Michael Smith | Understudy/Swing |
+| Princeton, Rod, Trekkie Monster, Bear, Nicky | Benjamin Schrader | Understudy/Swing |
+| Understudy/Swing | Hazel Anne Raymundo | Understudy/Swing |
+| Understudy/Swing | Sala Iwamatsu | Understudy/Swing |
+| Understudy/Swing | Sharon Wheatley | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2858,9 +3060,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Dorothy Martin, Mark Hartman, Paul Masse, Randy Cohen |
+| Composer | Jeff Marx, Robert Lopez |
 | Conductor | Gary Adler, Michael Patrick Walker |
 | Incidental Music | Gary Adler |
+| Incidental music by | Gary Adler |
+| Lyricist | Jeff Marx, Robert Lopez |
 | Music Orchestrations | Stephen Oremus |
+| Music orchestrated by | Stephen Oremus |
 | Musical Director | Gary Adler |
 | Musical Supervisor | Stephen Oremus |
 | composer (incidental music) | Gary Adler |
@@ -2883,13 +3089,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Elizabeth Bourgeois |
 | Assistant Costume Designer | Elizabeth Bourgeois |
+| Assistant Lighting Design | Charles Foster, Douglas Cox |
 | Assistant Lighting Designer | Charles Foster, Douglas Cox, Ryan O'Gara |
+| Associate Scenic Design | Todd Potter |
 | Associate Set Designer | Todd Potter |
 | Costume Design | Mirena Rada |
+| Costume Designer | Mirena Rada |
 | Lighting Design | Frances Aronson, Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Puppet Conceiver/Designer | Rick Lyon |
+| Scenic Designer | Anna Louizos |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | animation designer | Robert Lopez |
 | assistant costume designer | Elizabeth Bourgeois |
 | assistant lighting designer | Charles Foster |
@@ -2915,7 +3128,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Andy Jones, Nick Lugo |
 | Assistant Stage Manager | Amber White, Aymee Garcia, Matt Schreiber, Sharon Wheatley |
 | Casting | Cindy Tolan |
@@ -2923,7 +3136,7 @@ No guest appearances recorded.
 | General Manager | John S Corker |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Robert Lasko, Sam Rudy |
+| Press Representative | Robert Lasko, Sam Rudy, Sam+Rudy+Media+Relations |
 | Production Stage Manager | Beverly Jenkins, Evan Ensign, Robert Witherow |
 | Stage Manager | Christine M Daly |
 | advertising | Inc. Spotco |
@@ -2941,11 +3154,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic & electric bass | Maryann McSweeney |
+| Acoustic & electric guitar/Banjo | Brian Koonin |
 | Bass | Maryann McSweeney |
 | Drums | Michael Croiter |
+| Drums /Bongos | Michael Croiter |
 | Guitars | Brian Koonin, Brien Brannigan |
 | Keyboard | Dorothy Martin, Gary Adler, Mark Hartman, Michael Patrick Walker, Paul Masse, Randy Cohen |
+| Keyboard/Synthesizer | Mark Hartman |
 | Reeds | Jimmy Cozier, Patience Higgins |
+| Tenor saxophone/Flute/Clarinet | Patience Higgins |
 | bass | Maryann McSweeney |
 | drums | Michael Croiter |
 | guitars | Brian Koonin |
@@ -3042,6 +3260,7 @@ The show is set on a Sesame Street-like "outer-outer borough" of New York City.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Avenue Q](https://en.wikipedia.org/wiki/Avenue_Q) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/avenue-q-13502): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -154,6 +154,10 @@ people:
       role: "playwright"
       name: "Ken Ludwig"
       person_id: "63187"
+    - department: "writing"
+      role: "Writer"
+      name: "Ken Ludwig"
+      person_id: "63187"
     - department: "direction"
       role: "assistant director"
       name: "Kristin McLaughlin"
@@ -248,6 +252,46 @@ people:
       person_id: "504"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Keith Caggiano"
       person_id: "62966"
   producers:
@@ -357,6 +401,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Manager"
+      name: "Kevin Broomell"
+      person_id: "pbp-kevinbroomell"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Interactive Marketing"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -648,10 +716,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -738,15 +806,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Sarah Sophia Lidz |
 | Associate Costume Designer | Sarah Sophia Lidz |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Wig & Hair Design | Paul Huntley |
 | associate costume designer | Sarah Sophia Lidz |
 | associate lighting designer | Aaron Spivey |
@@ -773,13 +851,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | David Turner |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Adam J Miller |
+| General Manager | David Turner, Stuart Thompson Productions |
+| General Press Representative | Boneau  Bryan Brown |
+| Interactive Marketing | The Araca Group |
 | Internet Marketing | The Araca Group |
 | Marketing | Type A Marketing |
+| Marketing Direction | Type A Marketing |
 | Press Representative | Adrian Bryan Brown, Aperture Public Relations, Emily Meagher, Jackie Green |
+| Production Manager | Juniper Street Productions, Kevin Broomell |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Rachel Wolff |
 | advertising | Inc. Serino Coyne |
@@ -864,6 +947,7 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lend Me a Tenor](https://en.wikipedia.org/wiki/Lend_Me_a_Tenor) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lend-me-a-tenor-485548): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

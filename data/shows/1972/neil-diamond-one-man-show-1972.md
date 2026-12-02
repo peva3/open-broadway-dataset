@@ -40,9 +40,56 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Lee Holdridge"
+      person_id: "65630"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Gannon"
+      person_id: "ibdbp-joegannon"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jim Newton"
+      person_id: "ibdbp-jimnewton"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Joe Gannon"
+      person_id: "ibdbp-joegannon"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Stan Miller"
+      person_id: "100799"
+  producers:
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Ken Fritz"
+      person_id: "63158"
+  crew:
+    - role: "Mr. Diamond's Wardrobe by"
+      name: "Bill Whitten"
+      person_id: "ibdbp-billwhitten"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Press Representative"
+      name: "Paul Wasserman"
+      person_id: "ibdbp-paulwasserman"
+    - role: "Press Representative"
+      name: "Lawrence Eisenberg"
+      person_id: "ibdbp-lawrenceeisenberg"
+    - role: "Press Representative"
+      name: "Jim Mahoney & Associates"
+      person_id: "ibdbp-jimmahoneyassociates"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -86,7 +133,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -146,23 +192,38 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Lee Holdridge |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Joe Gannon |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Joe Gannon |
+| Scenic Designer | Jim Newton |
+| Sound Designer | Stan Miller |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ken Fritz, The Shubert Organization |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Company |
+| General Manager | Marvin A Krauss |
+| Mr. Diamond's Wardrobe by | Bill Whitten |
+| Press Representative | Jim Mahoney & Associates, Lawrence Eisenberg, Paul Wasserman |
 
 ## Orchestra
 
@@ -193,7 +254,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -205,3 +265,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/neil-diamond-one-man-show-13182): opening-night credits, orchestra and understudies.

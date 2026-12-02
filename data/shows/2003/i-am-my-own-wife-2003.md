@@ -56,6 +56,10 @@ people:
       role: "Playwright"
       name: "Doug Wright"
       person_id: "25624"
+    - department: "writing"
+      role: "Writer"
+      name: "Doug Wright"
+      person_id: "25624"
     - department: "direction"
       role: "director"
       name: "Moisés Kaufman"
@@ -120,6 +124,34 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ted Sullivan"
       person_id: "103288"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Janice Pytel"
+      person_id: "53001"
+    - department: "design"
+      role: "Sound Designer"
+      name: "André Pluess"
+      person_id: "4826"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ted Sullivan"
+      person_id: "103288"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Bender Dubiel"
+      person_id: "60286"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -142,6 +174,9 @@ people:
     - role: "Producer"
       name: "Delphi Productions"
       person_id: "22899"
+    - role: "For their aid in the development of this play, the producers wish to thank"
+      name: "Tectonic Theater Project"
+      person_id: "pbp-tectonictheaterproject"
   crew:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
@@ -194,6 +229,18 @@ people:
     - role: "Production Stage Manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Assistant Stage Manager"
+      name: "Thea Bradshaw Gillies"
+      person_id: "103964"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -758,10 +805,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -829,13 +876,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ted Sullivan |
 | Assistant Lighting Designer | Ted Sullivan |
+| Assistant Scenic Design | Shoko Kambara |
 | Assistant Scenic Designer | Shoko Kambara |
+| Associate Sound Design | Josh Bender Dubiel |
 | Associate Sound Designer | Josh Bender Dubiel |
 | Costume Design | Janice Pytel |
+| Costume Designer | Janice Pytel |
 | Lighting Design | David Lander |
+| Lighting Designer | David J. Lander |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | André Pluess, Ben Sussman |
+| Sound Designer | André Pluess |
 | assistant scenic designer | Shoko Kambara |
 | associate sound designer | Josh Bender Dubiel |
 | costume designer | Janice Pytel |
@@ -847,6 +901,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| For their aid in the development of this play, the producers wish to thank | Tectonic Theater Project |
 | Producer | Anthony D Marshall, Charlene Marshall, David Richenthal, Delphi Productions |
 | producer | Delphi Productions |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Playwrights Horizons |
@@ -855,12 +910,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | Thea Bradshaw Scott |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Thea Bradshaw Gillies, Thea Bradshaw Scott |
 | Company Manager | James Lawson |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Rick Miramontez, Tom D'Ambrosio |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Andrea J Testani, Nancy Harrington |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thea Bradshaw Gillies |
@@ -948,6 +1003,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Am My Own Wife](https://en.wikipedia.org/wiki/I_Am_My_Own_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-am-my-own-wife-13559): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

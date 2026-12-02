@@ -304,6 +304,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Drew Wildman Foster"
+      person_id: "pbp-drewwildmanfoster"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ta'Nika Gibson"
+      person_id: "pbp-tanikagibson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jamari Johnson Williams"
+      person_id: "pbp-jamarijohnsonwilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Correy West"
+      person_id: "pbp-correywest"
+      covers: null
+      start: null
+      end: null
+    - character: "David Ruffin, Otis Williams, Eddie Kendricks"
+      performer: "Elijah Ahmad Lewis"
+      person_id: "29325"
+      covers: null
+      start: null
+      end: null
+    - character: "David Ruffin, Eddie Kendricks, Otis Williams"
+      performer: "Jarran Muse"
+      person_id: "53087"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeremy Cohen"
+      person_id: "54719"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -331,8 +373,28 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Composer"
+      name: "The Legendary Motown Catalog"
+      person_id: "ibdbp-thelegendarymotowncatalog"
+    - department: "music"
+      role: "Lyricist"
+      name: "The Legendary Motown Catalog"
+      person_id: "ibdbp-thelegendarymotowncatalog"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kenny Seymour"
+      person_id: "63510"
     - department: "writing"
       role: "bookwriter"
+      name: "Dominique Morisseau"
+      person_id: "23891"
+    - department: "writing"
+      role: "Book Writer"
       name: "Dominique Morisseau"
       person_id: "23891"
     - department: "direction"
@@ -459,6 +521,58 @@ people:
       role: "Associate Wig Designer"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Justin Humphres"
+      person_id: "pbp-justinhumphres"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Robert Figueira"
+      person_id: "pbp-robertfigueira"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Naftali Wayne"
+      person_id: "pbp-naftaliwayne"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "John Daniel McKenna"
+      person_id: "pbp-johndanielmckenna"
   producers:
     - role: "producer"
       name: "Inc. Emi Entertainment World"
@@ -610,6 +724,36 @@ people:
     - role: "Producer"
       name: "Get Lifted"
       person_id: "pbp-getlifted"
+    - role: "Producer"
+      name: "Ira Pittelman & Tom Hulce"
+      person_id: "ibdbp-irapittelmantomhulce"
+    - role: "Producer"
+      name: "EMI Entertainment World, Inc."
+      person_id: "ibdbp-emientertainmentworldinc"
+    - role: "Producer"
+      name: "Stephen Byrd"
+      person_id: "ibdbp-stephenbyrd"
+    - role: "Producer"
+      name: "Alia Jones"
+      person_id: "ibdbp-aliajones"
+    - role: "Producer"
+      name: "Ruth & Steve Hendel"
+      person_id: "ibdbp-ruthstevehendel"
+    - role: "Producer"
+      name: "Stephen & Nancy Gabriel"
+      person_id: "ibdbp-stephennancygabriel"
+    - role: "Producer"
+      name: "Robyn & Larry Gottesdiener"
+      person_id: "ibdbp-robynlarrygottesdiener"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Willette & Manny Klausner"
+      person_id: "ibdbp-willettemannyklausner"
+    - role: "Producer"
+      name: "No Guarantees"
+      person_id: "ibdbp-noguarantees"
   crew:
     - role: "production stage manager"
       name: "Molly Meg Legal"
@@ -674,6 +818,21 @@ people:
     - role: "Press Representative"
       name: "Briana Sanchez"
       person_id: "pbp-brianasanchez"
+    - role: "General Manager"
+      name: "John Corker"
+      person_id: "ibdbp-johncorker"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "Merri Sugarman, CSA"
+      person_id: "ibdbp-merrisugarmancsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Marketing and Press Outreach"
+      name: "Linda J. Stewart"
+      person_id: "pbp-lindajstewart"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Kenny Seymour"
@@ -754,6 +913,14 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Tim Crook"
       person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Violin/Concert Master"
+      performer: "Orlando Wells"
+      person_id: "86155"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1218,10 +1385,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1297,12 +1464,19 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | David Ruffin | Saint Aubyn | Understudy/Swing |
+| David Ruffin, Eddie Kendricks, Otis Williams | Jarran Muse | Understudy/Swing |
+| David Ruffin, Otis Williams, Eddie Kendricks | Elijah Ahmad Lewis | Understudy/Swing |
 | Eddie Kendricks | E Clayton Cornelious | Understudy/Swing |
 | Paul Williams; Melvin Franklin | Shawn Bowers | Understudy/Swing |
 | Swing | Esther Antoine | Understudy/Swing |
 | Swing; Otis Williams; Eddie Kendricks; David Ruffin | Jelani Remy | Understudy/Swing |
 | Swing; Otis Williams; Melvin Franklin; David Ruffin | Marcus Paul James | Understudy/Swing |
 | Swing; Otis Williams; Paul Williams; Eddie Kendricks | Curtis Wiley | Understudy/Swing |
+| Understudy/Swing | Jeremy Cohen | Understudy/Swing |
+| Understudy/Swing | Correy West | Understudy/Swing |
+| Understudy/Swing | Drew Wildman Foster | Understudy/Swing |
+| Understudy/Swing | Jamari Johnson Williams | Understudy/Swing |
+| Understudy/Swing | Ta'Nika Gibson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1335,8 +1509,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Seth Farber |
 | Associate Conductor | Rick Hip Flores |
+| Composer | The Legendary Motown Catalog |
 | Conductor | Kenny Seymour |
+| Lyricist | The Legendary Motown Catalog |
+| Musical Director | Kenny Seymour |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | music director and arranger | Kenny Seymour |
 | orchestrator | Harold Wheeler |
 
@@ -1358,20 +1536,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Naftali Wayne |
 | Assistant Lighting Designer | Naftali Wayne |
+| Assistant Sound Design | John Daniel McKenna |
 | Assistant Sound Designer | John Daniel McKenna |
+| Associate Costume Design | Rachel Attridge |
 | Associate Costume Designer | Rachel Attridge |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Projection Design | Robert Figueira |
 | Associate Projection Designer | Robert Figueira |
+| Associate Scenic Design | Justin Humphres |
 | Associate Scenic Designer | Justin Humphres |
+| Associate Wig Design | Ashley Rae Callahan |
 | Associate Wig Designer | Ashley Rae Callahan |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Steve Canyon Kennedy |
-| Sound Designer | Walter Trarbach |
+| Sound Designer | Steve Canyon Kennedy, Walter Trarbach |
 | costume designer | Paul Tazewell |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Howell Binkley |
@@ -1385,7 +1575,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Melanie Bafitis |
 | Executive Producer | Danielle Brooks, Otis Williams |
-| Producer | Alia Jones-Harvey, Berkeley Repertory Theatre, Cheryl Wiesenfeld, Christopher Maring, Darren Bagert, David Binder, David Mirvish, Deborah Barrera, EMI Music Publishing, Gabrielle Palitz, Get Lifted, Hani Farsi, Harriet Newman Leve, Ira Pittelman, Jeffrey Finn, John Gore Organization, Josh Berger, Karmazin-McCabe, Ken Schur, Koenigsberg-Krauss, Loraine Alterman Boyle, Marianne Mills, Mickey Liddell, Mike Evans, Mike Karns, No Guarantees Productions, Rashad V. Chambers, Robert Ahrens, Robyn &amp; Larry Gottesdiener, Ron Simons, Ruth &amp; Stephen Hendel, Sheldon Stone, SonyATV+Music+Publishing, Stacy Jacobs, Stephen &amp; Nancy Gabriel, Stephen C. Byrd, Stuart Weitzman, Susan Quint Gallin, The Araca Group, Tom Hulce, Universal Music Theatrical, Wendy Federman, Willette &amp; Manny Klausner, Zell/Kierstead, deRoy/Winkler |
+| Producer | Alia Jones, Alia Jones-Harvey, Berkeley Repertory Theatre, Cheryl Wiesenfeld, Christopher Maring, Darren Bagert, David Binder, David Mirvish, Deborah Barrera, EMI Entertainment World, Inc., EMI Music Publishing, Gabrielle Palitz, Get Lifted, Hani Farsi, Harriet Newman Leve, Ira Pittelman, Ira Pittelman & Tom Hulce, Jeffrey Finn, John Gore Organization, Josh Berger, Karmazin-McCabe, Ken Schur, Koenigsberg-Krauss, Loraine Alterman Boyle, Marianne Mills, Mickey Liddell, Mike Evans, Mike Karns, No Guarantees, No Guarantees Productions, Rashad V. Chambers, Robert Ahrens, Robyn & Larry Gottesdiener, Robyn &amp; Larry Gottesdiener, Ron Simons, Ruth & Steve Hendel, Ruth &amp; Stephen Hendel, Sheldon Stone, SonyATV+Music+Publishing, Stacy Jacobs, Stephen & Nancy Gabriel, Stephen &amp; Nancy Gabriel, Stephen Byrd, Stephen C. Byrd, Stuart Weitzman, Susan Quint Gallin, The Araca Group, The John Gore Organization, Tom Hulce, Universal Music Theatrical, Wendy Federman, Willette & Manny Klausner, Willette &amp; Manny Klausner, Zell/Kierstead, deRoy/Winkler |
 | associate producer | Melanie Bafitis |
 | producer | Inc. Emi Entertainment World |
 
@@ -1396,11 +1586,12 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Karen Szpaller |
 | Associate Company Manager | Katie Andrew, Rosa Taylor |
-| Casting | Merri Sugarman, The TRC Company |
+| Casting | Merri Sugarman, Merri Sugarman, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | J Anthony Magner |
-| General Manager | Corker Group LLC, John S Corker, RCI Theatricals |
+| General Manager | Corker Group LLC, John Corker, John S Corker, RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Briana Sanchez, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
+| Marketing and Press Outreach | Linda J. Stewart |
+| Press Representative | Aaron Meier, Briana Sanchez, DKC/O&M, Gerilyn Shur, Michael Jorgensen, Rick Miramontez, Sammy Wolfin |
 | Press and Marketing Outreach | Linda J. Stewart |
 | Production Stage Manager | Molly Meg Legal |
 | Stage Manager | Jay Carey |
@@ -1421,10 +1612,12 @@ No guest appearances recorded.
 | Keyboard 3 | Seth Farber |
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Javier Diaz, Roger Squitero |
+| Trombone | Dan Levine |
 | Trumpet | Dan Levine |
 | Trumpet/Flugelhorn | Shawn Edmonds |
 | Viola | Andrew Griffin |
 | Violin | Eddie Venegas, Melissa Tong |
+| Violin/Concert Master | Orlando Wells |
 | Violin/Concertmaster | Orlando Wells |
 | Violin/Viola | Rieko Kawabata |
 
@@ -1510,5 +1703,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Too Proud](https://en.wikipedia.org/wiki/Ain%27t_Too_Proud) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aint-too-proud-520004): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

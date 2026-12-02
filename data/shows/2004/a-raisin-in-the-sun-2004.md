@@ -185,6 +185,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lena Younger"
+      performer: "Greta Oglseby"
+      person_id: "42051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,12 +202,20 @@ people:
       role: "Composer"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dwight Andrews"
+      person_id: "25966"
     - department: "writing"
       role: "playwright"
       name: "Lorraine Hansberry"
       person_id: "68732"
     - department: "writing"
       role: "Playwright"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
+    - department: "writing"
+      role: "Writer"
       name: "Lorraine Hansberry"
       person_id: "68732"
     - department: "direction"
@@ -228,6 +242,10 @@ people:
       role: "Director of Marketing"
       name: "Eric Schnall"
       person_id: "31247"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Rajendra Maharaj"
+      person_id: "ibdbp-rajendramaharaj"
     - department: "design"
       role: "associate costume designer"
       name: "Austin K Sanderson"
@@ -310,6 +328,46 @@ people:
       person_id: "53155"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Austin K Sanderson"
+      person_id: "7786"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anne E. McMills"
+      person_id: "ibdbp-anneemcmills"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Carl Casella"
       person_id: "14242"
   producers:
@@ -425,6 +483,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "Business Development"
+      name: "Gary Kaplan"
+      person_id: "37722"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -766,10 +839,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -832,6 +905,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bobo; Walter Lee Younger | Billy Eugene Jones | Understudy/Swing |
 | George Murchison; Joseph Asagai | Lawrence Ballard | Understudy/Swing |
 | Karl Lindner | Martin Kildare | Understudy/Swing |
+| Lena Younger | Greta Oglseby | Understudy/Swing |
 | Lena Younger | Greta Oglesby | Understudy/Swing |
 | Travis Younger | Aaron Pannell | Understudy/Swing |
 
@@ -848,12 +922,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Dwight D Andrews |
+| Incidental music by | Dwight Andrews |
 | composer (incidental music) | Dwight Andrews |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Rajendra Maharaj |
 | Choreographer | Patdro Harris |
 | Director | Kenny Leon |
 | Director of Marketing | Eric Schnall |
@@ -865,16 +941,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jason Lyons |
 | Assistant Lighting Designer | Jason Lyons |
+| Assistant Scenic Design | Charles Corcoran |
 | Assistant Set Designer | Charles Corcoran |
+| Assistant Sound Design | Carl Casella |
 | Assistant Sound Designer | Carl Casella |
+| Associate Costume Design | Austin K Sanderson |
 | Associate Costume Designer | Austin K Sanderson |
+| Associate Lighting Design | Anne E. McMills |
 | Associate Lighting Designer | Anne McMills |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | Wig Design | Charles G LaPointe |
 | assistant costume designer | Valerie Marcus Ramshur |
 | assistant lighting designer | Jason Lyons |
@@ -900,12 +986,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Business Development | Gary Kaplan |
 | Casting | James Calleri |
-| Company Manager | Eric Muratalla |
-| General Manager | Lisa M Poyer, Robert Cole |
+| Company Manager | Eric Muratalla, G Eric Muratalla |
+| General Manager | Lisa M Poyer, Robert Cole, Robert Cole Productions, Inc. |
 | General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Aurora Productions, Gene O'Donovan |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Narda Alcorn |
@@ -1002,6 +1089,7 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-raisin-in-the-sun-13596): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -184,6 +184,10 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Edward Friedman"
@@ -213,6 +217,9 @@ people:
     - role: "Press Representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -353,6 +360,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | production designer | Frederick Fox |
 
 ## Producing and Management
@@ -367,7 +375,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Bill Doll |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Pierre Epstein |
 | press representative | Bill Doll |
 | production stage manager | James Gelb |
@@ -416,3 +424,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mandingo (play)](https://en.wikipedia.org/wiki/Mandingo_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mandingo-2309): opening-night credits, orchestra and understudies.

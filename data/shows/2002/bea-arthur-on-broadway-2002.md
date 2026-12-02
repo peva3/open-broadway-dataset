@@ -65,6 +65,22 @@ people:
       role: "Make-Up Design"
       name: "Russell Cappellino"
       person_id: "96929"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Russell Cappellino"
+      person_id: "96929"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Russell Cappellino"
+      person_id: "96929"
   producers:
     - role: "producer"
       name: "USA OSTAR Theatricals"
@@ -124,6 +140,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano"
       performer: "Billy Goldenberg"
@@ -294,9 +316,13 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Russell Cappellino |
+| Hair Designer | Russell Cappellino |
 | Lighting Design | Matt Berman |
+| Lighting Designer | Matt Berman |
 | Make-Up Design | Russell Cappellino |
+| Make-up Designer | Russell Cappellino |
 | Sound Design | Matt Berman |
+| Sound Designer | Matt Berman |
 | lighting designer | Matt Berman |
 | make-up designer | Russell Cappellino |
 
@@ -311,12 +337,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Sean Free |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Barlow Hartman |
 | Marketing | Leanne Schanzer |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Matt Berman |
 | advertising | Inc. Spotco |
 | company manager | Sean Free |
@@ -394,4 +420,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/bea-arthur-on-broadway-booth-theatre-vault-0000001666): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bea-arthur-on-broadway-13298): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

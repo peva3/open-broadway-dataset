@@ -1265,6 +1265,234 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fyedka"
+      performer: "Robert Berdeen"
+      person_id: "93764"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable"
+      performer: "Ross Gifford"
+      person_id: "96394"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Dan Jasin"
+      person_id: "20673"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Lober"
+      person_id: "22000"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel"
+      performer: "Lee Arthur"
+      person_id: "65552"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "John Bartholomew"
+      person_id: "pbp-johnbartholomew"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Tzeitel"
+      performer: "Jane Bergère"
+      person_id: "pbp-janebergere"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava"
+      performer: "Jennie Lou Blackton"
+      person_id: "ibdbp-jennieloublackton"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Roger Briant"
+      person_id: "95358"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava"
+      performer: "Felice Camargo"
+      person_id: "pbp-felicecamargo"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Peter DeNicola"
+      person_id: "89106"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel, Fruma-Sarah"
+      performer: "Gretchen Evans"
+      person_id: "pbp-gretchenevans"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordcha"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      covers: null
+      start: null
+      end: null
+    - character: "Tevye, Lazar Wolf"
+      performer: "Harry Goz"
+      person_id: "44000"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Christine Jacobs"
+      person_id: "pbp-christinejacobs"
+      covers: null
+      start: null
+      end: null
+    - character: "Tevye, Lazar Wolf"
+      performer: "Jerry Jarrett"
+      person_id: "54951"
+      covers: null
+      start: null
+      end: null
+    - character: "Shprintze, Bielke"
+      performer: "Faye McDonald"
+      person_id: "pbp-fayemcdonald"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel"
+      performer: "James McDonald"
+      person_id: "51890"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Tanny McDonald"
+      person_id: "103053"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel, Fruma-Sarah"
+      performer: "Bette Midler"
+      person_id: "10420"
+      covers: null
+      start: null
+      end: null
+    - character: "Shandel"
+      performer: "Charlet Oberley"
+      person_id: "pbp-charletoberley"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Larry Ross"
+      person_id: "64789"
+      covers: null
+      start: null
+      end: null
+    - character: "Rabbi, Avram"
+      performer: "Reuben Schafer"
+      person_id: "92293"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde, Yente"
+      performer: "Laura Stuart"
+      person_id: "65023"
+      covers: null
+      start: null
+      end: null
+    - character: "Nachum"
+      performer: "Dan Tylor"
+      person_id: "20760"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde, Yente"
+      performer: "Helen Verbit"
+      person_id: "45668"
+      covers: null
+      start: null
+      end: null
+    - character: "Shprintze, Bielke"
+      performer: "Phyllis Wallach"
+      person_id: "90117"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Fred Weiss"
+      person_id: "pbp-fredweiss"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Victoria Wyndham"
+      person_id: "pbp-victoriawyndham"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel, Fruma-Sarah"
+      performer: "Ann C Davies"
+      person_id: "5210"
+      covers: null
+      start: null
+      end: null
+    - character: "Rabbi, Avram"
+      performer: "David Masters"
+      person_id: "22045"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Pat Matera"
+      person_id: "86827"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Bill Bugh"
+      person_id: "pbp-billbugh"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Carlos Gorbea"
+      person_id: "14511"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava"
+      performer: "Jill Harmon"
+      person_id: "pbp-jillharmon"
+      covers: null
+      start: null
+      end: null
+    - character: "Perchik"
+      performer: "Ed Linderman"
+      person_id: "26592"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Glen McClaskey"
+      person_id: "40929"
+      covers: null
+      start: null
+      end: null
+    - character: "Shprintze, Bielke"
+      performer: "Faye Menken"
+      person_id: "pbp-fayemenken"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1300,6 +1528,22 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -1308,6 +1552,10 @@ people:
       role: "source material (based on stories)"
       name: "Sholom Aleichem"
       person_id: "99985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -1328,6 +1576,14 @@ people:
       role: "Choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Tom Abbott"
+      person_id: "105270"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Richard Altman"
+      person_id: "92467"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -1358,6 +1614,22 @@ people:
       person_id: "53730"
     - department: "design"
       role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Designer"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
   producers:
@@ -1866,10 +2138,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2080,16 +2352,54 @@ Roles are alphabetical; the source does not preserve billing order.
 | Avram; Rabbi | Maurice Edwards | Understudy/Swing |
 | Bielke; Shprintze | Sue Babel | Understudy/Swing |
 | Chava | Sharon Lerit | Understudy/Swing |
+| Chava | Jennie Lou Blackton | Understudy/Swing |
+| Chava | Felice Camargo | Understudy/Swing |
+| Chava | Jill Harmon | Understudy/Swing |
+| Constable | Ross Gifford | Understudy/Swing |
 | Fruma-Sarah; Tzeitel | Irene Paris | Understudy/Swing |
+| Fyedka | Robert Berdeen | Understudy/Swing |
+| Fyedka | Bill Bugh | Understudy/Swing |
+| Fyedka | Fred Weiss | Understudy/Swing |
 | Fyedka | Robert Aberdeen | Understudy/Swing |
+| Golde, Yente | Helen Verbit | Understudy/Swing |
+| Golde, Yente | Laura Stuart | Understudy/Swing |
 | Grandma Tzeitel | Sylvia Mann | Understudy/Swing |
+| Grandma Tzeitel | Lee Arthur | Understudy/Swing |
+| Grandma Tzeitel | Jane Bergère | Understudy/Swing |
+| Hodel | Tanny McDonald | Understudy/Swing |
 | Hodel | Sandra Kazan | Understudy/Swing |
+| Hodel | Christine Jacobs | Understudy/Swing |
+| Hodel | Victoria Wyndham | Understudy/Swing |
 | Lazar Wolf; Tevye | Paul Lipson | Understudy/Swing |
+| Mendel | Dan Jasin | Understudy/Swing |
 | Mendel | Danny Kasin | Understudy/Swing |
+| Mendel | Glen McClaskey | Understudy/Swing |
+| Mendel | Peter DeNicola | Understudy/Swing |
 | Mordcha | Thom Koutsoukos | Understudy/Swing |
+| Mordcha | Tony Gardell | Understudy/Swing |
+| Motel | James McDonald | Understudy/Swing |
 | Motel; Perchik | Leonard Frey | Understudy/Swing |
+| Nachum | Dan Tylor | Understudy/Swing |
 | Nachum | John C Attle | Understudy/Swing |
+| Perchik | Ed Linderman | Understudy/Swing |
+| Perchik | John Bartholomew | Understudy/Swing |
+| Rabbi, Avram | David Masters | Understudy/Swing |
+| Rabbi, Avram | Reuben Schafer | Understudy/Swing |
+| Shandel | Charlet Oberley | Understudy/Swing |
+| Shprintze, Bielke | Phyllis Wallach | Understudy/Swing |
+| Shprintze, Bielke | Faye McDonald | Understudy/Swing |
+| Shprintze, Bielke | Faye Menken | Understudy/Swing |
+| Tevye, Lazar Wolf | Harry Goz | Understudy/Swing |
+| Tevye, Lazar Wolf | Jerry Jarrett | Understudy/Swing |
+| The Fiddler | Carlos Gorbea | Understudy/Swing |
+| The Fiddler | Larry Ross | Understudy/Swing |
+| The Fiddler | Pat Matera | Understudy/Swing |
+| The Fiddler | Roger Briant | Understudy/Swing |
 | The Fiddler | Sammy Bayes | Understudy/Swing |
+| Tzeitel, Fruma-Sarah | Bette Midler | Understudy/Swing |
+| Tzeitel, Fruma-Sarah | Ann C Davies | Understudy/Swing |
+| Tzeitel, Fruma-Sarah | Gretchen Evans | Understudy/Swing |
+| Understudy/Swing | David Lober | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2142,9 +2452,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrator | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Charles Jaffe, Milton Greene |
 | Vocal Arrangements | Milton Greene |
+| Vocal arrangements by | Milton Greene |
 | composer | Jerry Bock |
 | dance music arranger | Betty Walberg |
 | lyricist | Sheldon Harnick |
@@ -2154,6 +2468,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Richard Altman |
+| Assistant. to the Choreographer | Tom Abbott |
 | Choreographer | Jerome Robbins |
 | Director | Jerome Robbins |
 | assistant to the choreographer | Tom Abbott |
@@ -2165,9 +2481,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | D Rusty Bonaccorso |
+| Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
@@ -2276,5 +2596,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fiddler-on-the-roof-3213): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

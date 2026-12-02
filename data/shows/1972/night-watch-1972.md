@@ -176,6 +176,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Barnard S Straus"
@@ -345,8 +357,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Donald Brooks |
 | lighting designer | Tharon Musser |
 | scenic designer | George Jenkins |
@@ -407,3 +422,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/night-watch-3643): opening-night credits, orchestra and understudies.

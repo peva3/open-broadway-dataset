@@ -52,6 +52,10 @@ people:
       role: "composer"
       name: "Craig Steven Shuler"
       person_id: "19998"
+    - department: "music"
+      role: "Composer"
+      name: "Craig Steven Shuler"
+      person_id: "19998"
     - department: "direction"
       role: "choreographer"
       name: "Robert Weiss"
@@ -74,6 +78,14 @@ people:
       person_id: "102205"
     - department: "design"
       role: "Lighting Design"
+      name: "Nananne Porcher"
+      person_id: "83394"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Tammany"
+      person_id: "102205"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Nananne Porcher"
       person_id: "83394"
   producers:
@@ -187,6 +199,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Craig Steven Shuler |
 | composer | Craig Steven Shuler |
 
 ## Direction and Choreography
@@ -201,7 +214,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Tammany |
+| Costume Designer | Susan Tammany |
 | Lighting Design | Nananne Porcher |
+| Lighting Designer | Nananne Porcher |
 | costume designer | Susan Tammany |
 | lighting designer | Nananne Porcher |
 
@@ -258,3 +273,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/awakening-13174): opening-night credits, orchestra and understudies.

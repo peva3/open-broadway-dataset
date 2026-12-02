@@ -402,6 +402,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carol Luiken"
+      person_id: "14772"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -626,9 +642,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carol Luiken |
+| Costume Designer | Carol Luiken |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Carol Luiken |
 | hair and wig designer | Paul Huntley |
 | lighting designer | F Mitchell Dana |
@@ -706,4 +726,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once in a Lifetime (play)](https://en.wikipedia.org/wiki/Once_in_a_Lifetime_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/once-in-a-lifetime-4065): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

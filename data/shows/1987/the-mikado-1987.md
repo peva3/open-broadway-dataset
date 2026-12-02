@@ -410,6 +410,10 @@ people:
       role: "Conductor"
       name: "Fen Watkin"
       person_id: "33645"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -420,6 +424,10 @@ people:
       person_id: "111432"
     - department: "writing"
       role: "Libretto"
+      name: "W S Gilbert"
+      person_id: "108590"
+    - department: "writing"
+      role: "Libretto by"
       name: "W S Gilbert"
       person_id: "108590"
     - department: "direction"
@@ -458,6 +466,10 @@ people:
       role: "Technical Director"
       name: "Jeremy Lach"
       person_id: "54740"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Anne Wooten"
+      person_id: "5948"
     - department: "design"
       role: "assistant costume designer"
       name: "Lisa Hughes"
@@ -510,6 +522,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Robert Bosworth"
       person_id: "93789"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Susan Benson"
+      person_id: "102031"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Benson"
+      person_id: "102031"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael J Whitfield"
+      person_id: "78803"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -782,6 +806,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Conductor | Fen Watkin |
 | Musical Director | Berthold Carrière |
 | assistant musical director | Chuck Homewood |
@@ -794,6 +819,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Kelly Robinson |
 | Assistant Director | Kelly Robinson |
+| Assistant to the Director | Anne Wooten |
 | Choreographer | Brian Macdonald |
 | Director | Brian Macdonald |
 | Technical Director | Jeremy Lach |
@@ -811,8 +837,11 @@ No guest appearances recorded.
 | Assistant Scenic Design | Lisa Hughes |
 | Associate Scenic Design | Douglas McLean |
 | Costume Design | Susan Benson |
+| Costume Designer | Susan Benson |
 | Lighting Design | Michael J Whitfield |
+| Lighting Designer | Michael J Whitfield |
 | Scenic Design | Susan Benson |
+| Scenic Designer | Susan Benson |
 | Wig Styling | Doreen Freeman |
 | Wigmaster | Paul Elliot |
 | assistant costume designer | Lisa Hughes |
@@ -914,5 +943,6 @@ Yum-Yum's friends are preparing her for her wedding ("Braid the raven hair"). Sh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mikado-virginia-theatre-vault-0000005243): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-mikado-4449): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -340,6 +340,90 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Alan Strang"
+      performer: "Thomas Hulce"
+      person_id: "104542"
+      covers: null
+      start: null
+      end: null
+    - character: "Horse"
+      performer: "Michael Wieben"
+      person_id: "79290"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Strang"
+      performer: "Page Johnson"
+      person_id: "86558"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Strang"
+      performer: "Tuck Milligan"
+      person_id: "106291"
+      covers: null
+      start: null
+      end: null
+    - character: "Dora Strang, Hesther Saloman"
+      performer: "Janet Sarno"
+      person_id: "52940"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin Dysart"
+      performer: "David Leary"
+      person_id: "21972"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Strang"
+      performer: "Daniel Arden"
+      person_id: "pbp-danielarden"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin Dysart, Frank Strang"
+      performer: "Patrick Bedford"
+      person_id: "87146"
+      covers: null
+      start: null
+      end: null
+    - character: "Horse"
+      performer: "David M. Everard"
+      person_id: "pbp-davidmeverard"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill Mason, Nurse"
+      performer: "Deborah Hedwall"
+      person_id: "22687"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill Mason, Nurse"
+      performer: "Ellen Parker"
+      person_id: "29989"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Strang"
+      performer: "Danny Sewell"
+      person_id: "21204"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Strang"
+      performer: "Michael Snyder"
+      person_id: "pbp-michaelsnyder"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Horseman, Nugget, Harry Dalton"
+      performer: "William Wright"
+      person_id: "111732"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -363,6 +447,10 @@ people:
       role: "Director"
       name: "John Dexter"
       person_id: "57270"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gabriel Oshen"
+      person_id: "37444"
     - department: "design"
       role: "lighting designer"
       name: "Andy Phillips"
@@ -395,6 +483,22 @@ people:
       role: "Graphic Designer"
       name: "Gilbert Lesser"
       person_id: "40487"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Marc Wilkinson"
+      person_id: "72069"
   producers:
     - role: "producer (in association with)"
       name: "Frank Milton"
@@ -469,6 +573,12 @@ people:
     - role: "General Press Representative"
       name: "Marilynn LeVine"
       person_id: "73889"
+    - role: "Press Representative"
+      name: "Louis Sica"
+      person_id: "69266"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -914,10 +1024,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1000,12 +1110,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alan Strang | Thomas Hulce | Understudy/Swing |
 | Alan Strang | Tom Hulce | Understudy/Swing |
+| Alan Strang | Tuck Milligan | Understudy/Swing |
+| Alan Strang | Daniel Arden | Understudy/Swing |
+| Alan Strang | Michael Snyder | Understudy/Swing |
+| Dora Strang, Hesther Saloman | Janet Sarno | Understudy/Swing |
 | Dora Strang; Hesther Saloman | Mary Doyle | Understudy/Swing |
 | Frank Strang | Walter Mathews | Understudy/Swing |
+| Frank Strang | Danny Sewell | Understudy/Swing |
+| Frank Strang | Page Johnson | Understudy/Swing |
 | Harry Dalton; Nugget; Young Horseman | Philip Kraus | Understudy/Swing |
+| Horse | Michael Wieben | Understudy/Swing |
+| Horse | David M. Everard | Understudy/Swing |
+| Jill Mason, Nurse | Deborah Hedwall | Understudy/Swing |
+| Jill Mason, Nurse | Ellen Parker | Understudy/Swing |
 | Jill Mason; Nurse | Dale Hodges | Understudy/Swing |
 | Martin Dysart | Alan Mixon | Understudy/Swing |
+| Martin Dysart | David Leary | Understudy/Swing |
+| Martin Dysart, Frank Strang | Patrick Bedford | Understudy/Swing |
+| Young Horseman, Nugget, Harry Dalton | William Wright | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1050,6 +1174,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Gabriel Oshen |
 | Director | John Dexter |
 | assistant to the director | Gabriel Oshen |
 | director | John Dexter |
@@ -1059,10 +1184,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Napier |
+| Costume Designer | John Napier |
 | Graphic Designer | Gilbert Lesser |
 | Lighting Design | Andy Phillips |
+| Lighting Designer | Andy Phillips |
 | Scenic Design | John Napier |
+| Scenic Designer | John Napier |
 | Sound Design | Marc Wilkinson |
+| Sound Designer | Marc Wilkinson |
 | lighting designer | Andy Phillips |
 | scenic designer | John Napier |
 | sound designer | Marc Wilkinson |
@@ -1079,11 +1208,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | David M. Everard, Michael Wieben |
 | General Manager | Max Allentuck |
 | General Press Representative | John Springer Associates, Marilynn LeVine, Michael Alpert Public Relations |
 | Press | Louis Sica |
+| Press Representative | Louis Sica |
 | Production Stage Manager | Brent Peek, Robert L Borod |
 | Stage Manager | Moose Peting, Nicholas Russiyan |
 | advertising | Matthew Serino |
@@ -1176,5 +1306,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Equus (play)](https://en.wikipedia.org/wiki/Equus_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/equus-plymouth-theatre-vault-0000009581): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/equus-3484): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

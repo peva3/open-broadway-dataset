@@ -45,6 +45,10 @@ people:
       role: "playwright"
       name: "Carrie Fisher"
       person_id: "15105"
+    - department: "writing"
+      role: "Writer"
+      name: "Carrie Fisher"
+      person_id: "15105"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -117,6 +121,18 @@ people:
       role: "Projection Design"
       name: "Alexander V Nichols"
       person_id: "2717"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -185,6 +201,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -438,8 +463,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Alexander V Nichols |
+| Lighting Designer | Alexander V Nichols |
 | Projection Design | Alexander V Nichols |
+| Projection Designer | Alexander V Nichols |
 | Scenic Design | Alexander V Nichols |
+| Scenic Designer | Alexander V Nichols |
 | projection designer | Alexander V Nichols |
 
 ## Producing and Management
@@ -456,9 +484,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Chris Minnick |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Sydney Beers |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Daniel Kells |
@@ -538,5 +567,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wishful Drinking](https://en.wikipedia.org/wiki/Wishful_Drinking) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/wishful-drinking-studio-54-vault-0000004915): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wishful-drinking-483888): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

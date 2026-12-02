@@ -479,6 +479,42 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Leroy Anderson"
+      person_id: "66586"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joan Ford"
+      person_id: "pbp-joanford"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jean Kerr"
+      person_id: "53612"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Leroy Anderson"
+      person_id: "66586"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Choral Assistant to Mr. Engel"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jean Kerr"
+      person_id: "53612"
     - department: "direction"
       role: "choreographer"
       name: "Agnes de+Mille"
@@ -513,6 +549,18 @@ people:
       person_id: "pbp-castillo"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Castillo"
+      person_id: "pbp-castillo"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -601,6 +649,15 @@ people:
     - role: "Production Stage Manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Associate Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -863,6 +920,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | John Passaretti |
+| Choral Assistant to Mr. Engel | Jonathan Anderson |
+| Composer | Leroy Anderson |
+| Lyricist | Jean Kerr, Joan Ford, Walter Kerr |
+| Music orchestrated by | Leroy Anderson, Philip J Lang |
 | Musical Director | Lehman Engel |
 | Orchestrations | Leroy Anderson, Philip J Lang |
 | assistant conductor | John Passaretti |
@@ -886,8 +947,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Castillo |
+| Costume Designer | Castillo |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Peter Larkin |
 
@@ -904,14 +968,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Beau Tilden, Howard Fischer |
-| Associate Press Representative | Lila Glaser King |
+| Associate Press Representative | Lila Glaser, Lila Glaser King |
 | Casting | Terry Fay |
 | Company Manager | Richard Horner |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olesen |
 | Press Associate | Theatrical Interests Plan, Inc. |
 | Press Representative | Barry Hyams, Bob Ullman |
 | Press Secretary | Edith L. Kean |
-| Production Stage Manager | Frederic de Wilde, James S Gelb |
+| Production Stage Manager | Frederic de Wilde, James Gelb, James S Gelb |
 | Stage Manager | Frederic de Wilde, Jonathan Anderson |
 | advertising | Lawrence Weiner |
 | assistant stage manager | Beau Tilden |
@@ -988,4 +1052,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Goldilocks (musical)](https://en.wikipedia.org/wiki/Goldilocks_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/goldilocks-lunt-fontanne-theatre-vault-0000005085): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/goldilocks-2697): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

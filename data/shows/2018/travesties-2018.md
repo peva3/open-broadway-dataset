@@ -150,6 +150,10 @@ people:
       role: "Playwright"
       name: "Tom Stoppard"
       person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "producer (artistic director, menier chocolate factory)"
       name: "David Babani"
@@ -198,6 +202,22 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "sound design and original music"
       name: "Adam Cork"
@@ -250,6 +270,50 @@ people:
       role: "Associate Sound Designer"
       name: "Ed Chapman"
       person_id: "pbp-edchapman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Brian Strumwasser"
+      person_id: "12957"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ross Edwards"
+      person_id: "pbp-rossedwards"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ed Chapman"
+      person_id: "pbp-edchapman"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "producer (originally produced by)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -327,6 +391,24 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"Travesties\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "U.K. Production Manager"
+      name: "Simon Sturgess"
+      person_id: "pbp-simonsturgess"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Jillian Cimini, C.S.A."
+      person_id: "ibdbp-jillianciminicsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -623,10 +705,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -709,6 +791,10 @@ No music credits recorded.
 | Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | Patrick Marber |
 | producer (artistic director, menier chocolate factory) | David Babani |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -718,15 +804,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Leon Dobkowski |
 | Associate Costume Designer | Leon Dobkowski |
+| Associate Lighting Design | Ken Elliott |
 | Associate Lighting Designer | Ken Elliott |
+| Associate Scenic Design | Ross Edwards |
 | Associate Scenic Designer | Ross Edwards |
+| Associate Sound Design | Chris Cronin, Ed Chapman |
 | Associate Sound Designer | Christopher Cronin, Ed Chapman |
+| Costume Designer | Tim Hatley |
 | Hair & Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Neil Austin |
+| Lighting Designer | Neil Austin |
+| Make-up Designer | Brian Strumwasser |
 | Makeup Design | Brian Strumwasser |
+| Scenic Designer | Tim Hatley |
 | Set and Costume Design | Tim Hatley |
 | Sound Design and Original Music | Adam Cork |
+| Sound Designer | Adam Cork |
 | lighting design | Neil Austin |
 | set and costume design | Tim Hatley |
 | sound design and original music | Adam Cork |
@@ -747,17 +843,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| "Travesties" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Katherine Shea |
-| Casting | Jillian Cimini, Jim Carnahan |
+| Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Bess Marie Glorioso |
+| U.K. Production Manager | Simon Sturgess |
 | UK Production Manager | Simon Sturgess |
 | US Production Properties Supervisor | Kate Lundell |
 | general manager | Denise Cooper |
@@ -840,6 +938,7 @@ Great days ... Zurich during the war. Refugees, spies, exiles, painters, poets, 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Travesties](https://en.wikipedia.org/wiki/Travesties) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/travesties-american-airlines-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/travesties-515749): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

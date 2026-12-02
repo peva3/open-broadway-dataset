@@ -189,6 +189,18 @@ people:
       role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "FDM Productions"
@@ -233,6 +245,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "pbp-dorothyolimassociatesinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -363,8 +381,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Richard Nelson |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -380,10 +401,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Robin Kevrick |
 | Casting | Johnson Liff Associates |
-| General Manager | Dorothy Olim |
+| General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Franklin Keysar |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -437,3 +458,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/solomons-child-4167): opening-night credits, orchestra and understudies.

@@ -236,6 +236,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Drinkwater, Hassan"
+      performer: "Louis Guss"
+      person_id: "69103"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -279,6 +285,18 @@ people:
       role: "Lighting Design"
       name: "William H Batchelder"
       person_id: "110724"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William H Batchelder"
+      person_id: "110724"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
@@ -317,6 +335,9 @@ people:
     - role: "Press Representative"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,6 +461,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Capt. Kearney, U.S.N.; Rankin | John Scanlan | Understudy/Swing |
 | Captain Brassbound | Michael Diamond | Understudy/Swing |
+| Drinkwater, Hassan | Louis Guss | Understudy/Swing |
 | Drinkwater; Hassan | Albert Sanders | Understudy/Swing |
 | Osman; The Cadi | Joe Zaloom | Understudy/Swing |
 | Sidi El Assif | Steven Rosenthal | Understudy/Swing |
@@ -468,8 +490,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | William H Batchelder |
+| Lighting Designer | William H Batchelder |
 | Scenic Design | Michael Annals |
+| Scenic Designer | Michael Annals |
 | costume designer | Sara Brook |
 | lighting designer | William H Batchelder |
 | scenic designer | Michael Annals |
@@ -487,7 +512,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Marshall Young |
-| Press Representative | Arthur Cantor, Ellen Levene |
+| Press Representative | Arthur Cantor, Arthur Cantor Associates, Ellen Levene |
 | Production Stage Manager | Bert Wood |
 | Stage Manager | David Taylor |
 | press representative | Ellen Levene |
@@ -537,3 +562,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Captain Brassbound's Conversion](https://en.wikipedia.org/wiki/Captain_Brassbound%27s_Conversion) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/captain-brassbounds-conversion-3531): opening-night credits, orchestra and understudies.

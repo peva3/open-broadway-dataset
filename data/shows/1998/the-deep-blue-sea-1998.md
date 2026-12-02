@@ -163,6 +163,10 @@ people:
       role: "Playwright"
       name: "Terence Rattigan"
       person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -207,6 +211,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Development / Public Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -235,6 +243,18 @@ people:
       role: "Associate Scenic Design"
       name: "Brian Webb"
       person_id: "12969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Wierzel"
+      person_id: "94997"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -242,6 +262,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -297,6 +320,15 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Roundabout Direcotr of Casting and Artistic Associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -493,6 +525,7 @@ No music credits recorded.
 | Director | Mark Lamos |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development / Public Affairs | Julia C Levy |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Founding Director | Gene Feist |
@@ -507,8 +540,11 @@ No music credits recorded.
 | --- | --- |
 | Associate Scenic Design | Brian Webb |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Robert Wierzel |
+| Lighting Designer | Robert Wierzel |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | costume designer | Jane Greenwood |
 | lighting designer | Robert Wierzel |
 | scenic designer | John Arnone |
@@ -517,7 +553,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -529,10 +565,12 @@ No music credits recorded.
 | Assistant Stage Manager | Lori Lundquist |
 | Business Manager | Laurie F Stone |
 | Company Manager | Peilin Choy |
+| General Manager | Ellen Richard |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn |
 | Production Manager | Glenn Merwede |
 | Production Stage Manager | Jay Adler |
+| Roundabout Direcotr of Casting and Artistic Associate | Jim Carnahan |
 | Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Choy |
@@ -599,4 +637,5 @@ By the end of the day, Hester is brought to a hard decision to live, partly thro
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Deep Blue Sea (play)](https://en.wikipedia.org/wiki/The_Deep_Blue_Sea_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-deep-blue-sea-criterion-center-stage-right-vault-0000003803): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-deep-blue-sea-4862): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

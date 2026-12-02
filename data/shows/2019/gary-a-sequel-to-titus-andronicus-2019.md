@@ -79,6 +79,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dead Roman"
+      performer: "Collin Baja"
+      person_id: "19372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dead Roman"
+      performer: "Tom Berklund"
+      person_id: "105296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Dead Roman"
+      performer: "Tislarm Bouie"
+      person_id: "ibdbp-tislarmbouie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dead Roman"
+      performer: "Mark Junek"
+      person_id: "pbp-markjunek"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dead Roman"
+      performer: "Matty Oaks"
+      person_id: "76835"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Gary"
       performer: "Stephen DeRosa"
@@ -107,6 +142,10 @@ people:
       person_id: "103141"
     - department: "writing"
       role: "Playwright"
+      name: "Taylor Mac"
+      person_id: "103141"
+    - department: "writing"
+      role: "Writer"
       name: "Taylor Mac"
       person_id: "103141"
     - department: "direction"
@@ -201,6 +240,54 @@ people:
       role: "Associate Sound Designer"
       name: "Phillip Peglow"
       person_id: "89928"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Natalie Young"
+      person_id: "83865"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Greg Solomon"
+      person_id: "pbp-gregsolomon"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
@@ -274,6 +361,18 @@ people:
     - role: "Associate Producer"
       name: "Jillian Robbins"
       person_id: "55428"
+    - role: "Producer"
+      name: "No Guarantees"
+      person_id: "ibdbp-noguarantees"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
+    - role: "Producer"
+      name: "Bruce Robert Harris/Jack W. Batman"
+      person_id: "ibdbp-brucerobertharrisjackwbatman"
   crew:
     - role: "Casting"
       name: "Telsey + Company"
@@ -314,6 +413,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -590,10 +698,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -628,9 +736,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Dead Roman | Tislarm Bouie |
 | Carol | Julie White |
 | Carol, Jance | Alison Cimmet |
 | Carol, Janice | Linda Marie Larson |
+| Dead Roman | Tom Berklund |
+| Dead Roman | Collin Baja |
+| Dead Roman | Matty Oaks |
+| Dead Roman | Mark Junek |
 | Gary | Stephen DeRosa |
 | Gary | Nathan Lane |
 | Janice | Kristine Nielsen |
@@ -672,16 +785,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Greg Solomon |
 | Associate Lighting Designer | Greg Solomon |
+| Associate Scenic Design | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
+| Associate Sound Design | Phillip Peglow |
 | Associate Sound Designer | Phillip Peglow |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair and Wig Design | Campbell Young Associates |
+| Hair and Wig Design by | Campbell Young Associates |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
+| Make-up Designer | Natalie Young |
 | Makeup Designer | Natalie Young |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costumer designer | Ann Roth |
 | hair and wig designer | Campbell Young Associates |
 | lighting designer | Jules Fisher |
@@ -695,7 +818,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Barry Diller, Bruce Robert Harris and Jack W. Batman, Columbia Live Stage, Eli Bush, Eric Falkenstein, James L Nederlander, Jamie deRoy, Jay Alix &amp; Una Jackman, John Gore Organization, No Guarantees Productions, Scott Rudin, Spring Sirkin, Suzanne Grant, Universal Theatrical Group, Wendy Federman |
+| Producer | Adam Rodner, Al Nocciolino, Barbara Manocherian, Barry Diller, Bruce Robert Harris and Jack W. Batman, Bruce Robert Harris/Jack W. Batman, Columbia Live Stage, Eli Bush, Eric Falkenstein, James L Nederlander, Jamie deRoy, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, No Guarantees, No Guarantees Productions, Scott Rudin, Spring Sirkin, Suzanne Grant, The John Gore Organization, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | producer | Columbia Live Stage |
 
@@ -703,13 +826,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Celina Lam |
 | Casting | Telsey + Company |
 | Company Manager | Jessica Fried |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Rick Miramontez |
+| Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | William Joseph Barnes |
@@ -786,6 +909,7 @@ It's the fall of the Roman Empire, and the years of bloody battles are over. The
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gary: A Sequel to Titus Andronicus](https://en.wikipedia.org/wiki/Gary%3A_A_Sequel_to_Titus_Andronicus) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gary-a-sequel-to-titus-andronicus-519765): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

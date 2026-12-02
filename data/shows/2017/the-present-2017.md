@@ -198,8 +198,16 @@ people:
       role: "Composer and Sound Design"
       name: "Stefan Gregory"
       person_id: "101016"
+    - department: "music"
+      role: "Composer"
+      name: "Stefan Gregory"
+      person_id: "101016"
     - department: "writing"
       role: "Playwright"
+      name: "Andrew Upton"
+      person_id: "4813"
+    - department: "writing"
+      role: "Writer"
       name: "Andrew Upton"
       person_id: "4813"
     - department: "direction"
@@ -222,6 +230,14 @@ people:
       role: "Artistic Director, Sydney Theatre Company"
       name: "Kip Williams"
       person_id: "pbp-kipwilliams"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Nigel Poulton"
+      person_id: "ibdbp-nigelpoulton"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "set and costume designer"
       name: "Alice Babidge"
@@ -258,6 +274,42 @@ people:
       role: "Associate Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alice Babidge"
+      person_id: "3140"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alice Babidge"
+      person_id: "3140"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nick Schlieper"
+      person_id: "84712"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Stefan Gregory"
+      person_id: "101016"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski"
+      person_id: "ibdbp-tonysmolenski"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
   producers:
     - role: "associate producer"
       name: "Kevin Emrick"
@@ -304,6 +356,9 @@ people:
     - role: "Executive Producer"
       name: "Patrick McIntyre"
       person_id: "87230"
+    - role: "Producer"
+      name: "Sydney Theater Company"
+      person_id: "ibdbp-sydneytheatercompany"
   crew:
     - role: "company manager"
       name: "Susan Brumley"
@@ -344,6 +399,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "General Manager"
+      name: "Toni Marie Davis"
+      person_id: "pbp-tonimariedavis"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Serena Hill"
+      person_id: "pbp-serenahill"
+    - role: "Casting"
+      name: "Daniel Swee, C.S.A."
+      person_id: "ibdbp-danielsweecsa"
+    - role: "Casting"
+      name: "Camille Hickman"
+      person_id: "14083"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -577,6 +656,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stefan Gregory |
 | Composer and Sound Design | Stefan Gregory |
 | sound designer and composer | Stefan Gregory |
 
@@ -587,6 +667,7 @@ No guest appearances recorded.
 | Artistic Director, Sydney Theatre Company | Kip Williams |
 | Assistant Director | Andrew Britt |
 | Director | John Crowley |
+| Fight Director | Nigel Poulton, Thomas Schall |
 | U.S. Fight Director | Thomas Schall |
 | director | John Crowley |
 
@@ -594,12 +675,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | China Lee |
 | Associate Costume Designer | China Lee |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
+| Associate Sound Design | Drew Levy, Tony Smolenski |
 | Associate Sound Designer | Drew Levy, Tony Smolenski IV |
+| Costume Designer | Alice Babidge |
 | Lighting Design | Nick Schlieper |
+| Lighting Designer | Nick Schlieper |
+| Scenic Designer | Alice Babidge |
 | Scenic and Costume Design | Alice Babidge |
+| Sound Designer | Stefan Gregory |
 | lighting designer | Nick Schlieper |
 | set and costume designer | Alice Babidge |
 
@@ -609,7 +698,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Kevin Emrick |
 | Executive Producer | Patrick McIntyre, Rachael Azzopardi |
-| Producer | Jimter Productions LLC, John Gore, Jon B Platt, Robert G Bartner, Ruth Hendel, Scott M. Delman, Stuart Thompson, Sydney Theatre Company, The Shubert Organization |
+| Producer | Jimter Productions LLC, John Gore, Jon B Platt, Robert G Bartner, Ruth Hendel, Scott M. Delman, Stuart Thompson, Sydney Theater Company, Sydney Theatre Company, The Shubert Organization |
 | associate producer | Kevin Emrick |
 | executive producer | Patrick McIntyre |
 | producer | Stuart Thompson |
@@ -618,12 +707,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Australian Casting | Serena Hill |
+| Casting | Camille Hickman, Daniel Swee, C.S.A., Serena Hill |
 | Company Manager | Susan Brumley |
-| General Manager | David Turner |
+| General Manager | David Turner, Thompson Turner Productions, Toni Marie Davis |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Kelly Guiod, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod, Susanne Tighe |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
 | U.S. Casting | Daniel Swee |
@@ -699,5 +790,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-present-ethel-barrymore-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-present-508170): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

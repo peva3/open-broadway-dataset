@@ -161,6 +161,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ira Drew, Peter Austin, James Wicker"
+      performer: "David Beach"
+      person_id: "21527"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -170,6 +176,10 @@ people:
       person_id: "103493"
     - department: "writing"
       role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -252,6 +262,58 @@ people:
       role: "Assistant Scenic Designer"
       name: "Jeffrey Hinchee"
       person_id: "54304"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeff Hinchee"
+      person_id: "ibdbp-jeffhinchee"
   producers:
     - role: "producer"
       name: "Peter Stern"
@@ -331,6 +393,30 @@ people:
     - role: "Producer"
       name: "Brian Cromwell Smith"
       person_id: "12826"
+    - role: "Producer"
+      name: "Morris Berchard and Susan Dietz"
+      person_id: "ibdbp-morrisberchardandsusandietz"
+    - role: "Producer"
+      name: "Jim Fantaci"
+      person_id: "ibdbp-jimfantaci"
+    - role: "Producer"
+      name: "Barbara Freitag and Loraine Alterman Boyle"
+      person_id: "ibdbp-barbarafreitagandlorainealtermanboyle"
+    - role: "Producer"
+      name: "Ricardo F. Hornos"
+      person_id: "ibdbp-ricardofhornos"
+    - role: "Producer"
+      name: "LAMS Productions"
+      person_id: "ibdbp-lamsproductions"
+    - role: "Producer"
+      name: "Mark Lee & Ed Filipowski"
+      person_id: "ibdbp-markleeedfilipowski"
+    - role: "Producer"
+      name: "Harold Newman"
+      person_id: "43385"
+    - role: "Producer"
+      name: "Tom Smedes and Peter Stern"
+      person_id: "ibdbp-tomsmedesandpeterstern"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -383,6 +469,15 @@ people:
     - role: "Press Representative"
       name: "Lily Robinson"
       person_id: "pbp-lilyrobinson"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -708,10 +803,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -770,6 +865,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Frank Finger; Gus P. Head | Ben Hollandsworth | Understudy/Swing |
+| Ira Drew, Peter Austin, James Wicker | David Beach | Understudy/Swing |
 | Ira Drew; Peter Austin; James Wicker; Gus P. Head | Bob Stillman | Understudy/Swing |
 | Virginia Noyes; Julia Budder | Isabel Keating | Understudy/Swing |
 
@@ -799,16 +895,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Jeff Hinchee |
 | Assistant Scenic Designer | Jeffrey Hinchee |
+| Associate Costume Design | Matthew Pachtman, Sarah Cubbage |
 | Associate Costume Designer | Matthew Pachtman, Sarah Cubbage |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Design | Jerome Martin, Orit Jacoby Carroll |
 | Associate Scenic Designer | Jerome Martin, Orit Jacoby Carroll |
+| Associate Sound Design | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair and Wig Design by | Campbell Young Associates |
 | Hair, Wig and Make-up Design | Campbell Young Associates |
 | Lighting Design | Philip S Rosenberg |
+| Lighting Designer | Philip Rosenberg |
+| Make-up Designer | Campbell Young Associates |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume design | Ann Roth |
 | hair, wig and make-up design | Campbell Young Associates |
 | lighting designer | Philip S Rosenberg |
@@ -819,7 +926,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Freitag, Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Hal Newman, Hugh Hayes, Hunter Arnold, James Fantaci, Jim Herbert, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Morris Berchard, Peter Stern, Ricardo Hornos, Roy Furman, Roy Putrino, Sanford Robertson, Scott Landis, Stephanie Kramer, Susan Dietz, Tom Kirdahy, Tom Smedes, Wendy Federman |
+| Producer | Barbara Freitag, Barbara Freitag and Loraine Alterman Boyle, Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Hal Newman, Harold Newman, Hugh Hayes, Hunter Arnold, James Fantaci, Jim Fantaci, Jim Herbert, Ken Davenport, LAMS Productions, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee & Ed Filipowski, Mark Lee &amp; Ed Filipowski, Morris Berchard, Morris Berchard and Susan Dietz, Peter Stern, Ricardo F. Hornos, Ricardo Hornos, Roy Furman, Roy Putrino, Sanford Robertson, Scott Landis, Stephanie Kramer, Susan Dietz, Tom Kirdahy, Tom Smedes, Tom Smedes and Peter Stern, Wendy Federman |
 | producer | Peter Stern |
 
 ## Stage Crew
@@ -833,9 +940,9 @@ No music credits recorded.
 | Company Manager | Alexandra Agosta, Doug Gaeta |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | DKC/O&amp;M |
-| Marketing | DTE Agency |
-| Press Representative | Lily Robinson, Michael Jorgensen, Rick Miramontez, Scott Braun |
-| Production Stage Manager | Jane Grey-Jones |
+| Marketing | AKA, DTE Agency |
+| Press Representative | Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Props Supervisor | Buist Bickley |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -915,6 +1022,7 @@ Emma, a no-nonsense taxi driver (dropped from the 2014 revival)
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It's Only a Play](https://en.wikipedia.org/wiki/It%27s_Only_a_Play) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/its-only-a-play-497345): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

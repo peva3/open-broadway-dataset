@@ -104,6 +104,18 @@ people:
       role: "Costume Design"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Ritman"
+      person_id: "111395"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -111,6 +123,9 @@ people:
     - role: "Producer"
       name: "Theater 1968"
       person_id: "pbp-theater1968"
+    - role: "Producer"
+      name: "Theater 1968 (Richard Barr, Charles Woodward, Clinton Wilder)"
+      person_id: "ibdbp-theater1968richardbarrcharleswoodwardclintonwilder"
   crew:
     - role: "stage manager"
       name: "D W Koehler"
@@ -252,14 +267,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ritman |
+| Costume Designer | William Ritman |
+| Lighting Designer | William Ritman |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | William Ritman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Theater 1968 |
+| Producer | Theater 1968, Theater 1968 (Richard Barr, Charles Woodward, Clinton Wilder) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -310,3 +328,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Johnny No-Trump](https://en.wikipedia.org/wiki/Johnny_No-Trump) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/johnny-no-trump-2954): opening-night credits, orchestra and understudies.

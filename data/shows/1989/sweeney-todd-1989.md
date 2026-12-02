@@ -251,6 +251,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tobias Ragg, Anthony Hope, Pirelli, Policeman"
+      performer: "Michael Brian"
+      person_id: "pbp-michaelbrian"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -274,12 +280,24 @@ people:
       role: "Assistant Conductor"
       name: "Andrew Cooke"
       person_id: "pbp-andrewcooke"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
     - department: "writing"
       role: "source material (based on play)"
       name: "Christopher Bond"
       person_id: "18020"
     - department: "writing"
       role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Book Writer"
       name: "Hugh Wheeler"
       person_id: "47748"
     - department: "direction"
@@ -390,6 +408,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Steven Rust"
       person_id: "101703"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beba Shamash"
+      person_id: "8951"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Additional wigs designed by"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Barber chair and razors by"
+      name: "Drew Miller"
+      person_id: "ibdbp-drewmiller"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -455,6 +497,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Elisabeth Farwell"
       person_id: "pbp-elisabethfarwell"
+    - role: "Casting, York Theatre Production"
+      name: "Robert Strickstein"
+      person_id: "pbp-robertstrickstein"
   orchestra:
     - instrument: "keyboards"
       performer: "Steve Marzullo"
@@ -853,10 +898,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -932,6 +977,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sweeney Todd | David Chaney | Understudy/Swing |
 | The Beadle | Bill Nabel | Understudy/Swing |
 | Tobias Ragg | David E Mallard | Understudy/Swing |
+| Tobias Ragg, Anthony Hope, Pirelli, Policeman | Michael Brian | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -951,6 +997,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Andrew Cooke |
 | Assistant Musical Director | Jan Rosenberg |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | assistant musical director | Jan Rosenberg |
 | lyricist | Stephen Sondheim |
 | musical director | David Krane |
@@ -974,13 +1022,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Wig Design | Linda Rice |
+| Additional wigs designed by | Linda Rice |
 | Assistant Costume Design | Barbara Beccio, Stephen L Bornstein |
 | Assistant Lighting Design | Steven Rust |
 | Assistant Scenic Design | James Kronzer, Lawrence Edward Nussbaum, Steven Perty |
+| Barber chair and razors by | Drew Miller |
 | Costume Design | Beba Shamash |
+| Costume Designer | Beba Shamash |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Scenic Design | James Morgan |
+| Scenic Designer | James Morgan |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Stephen L Bornstein |
 | assistant lighting designer | Steven Rust |
 | assistant scenic designer | Steven Perty |
@@ -1003,6 +1057,7 @@ No guest appearances recorded.
 | Advertising | The Golden Group |
 | Assistant Stage Manager | Elisabeth Farwell |
 | Casting | Hughes / Moss Casting |
+| Casting, York Theatre Production | Robert Strickstein |
 | Circle in the Square Press Representative | Leo Stern |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |
@@ -1096,6 +1151,7 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweeney-todd-4549): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

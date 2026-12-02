@@ -129,6 +129,10 @@ people:
       role: "Playwright"
       name: "Terrence McNally"
       person_id: "103493"
+    - department: "writing"
+      role: "Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "assistant director"
       name: "Kim Weild"
@@ -215,6 +219,42 @@ people:
       person_id: "109339"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Video and Projection Designer"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Charlier"
+      person_id: "87511"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Tony Smolenski IV"
       person_id: "105969"
   producers:
@@ -318,6 +358,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Danielle Crinnion"
+      person_id: "21113"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -565,15 +623,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Michelle Matland |
 | Associate Costume Designer | Michelle Matland |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Sound Design | Tony Smolenski IV, Walter Trarbach |
 | Associate Sound Designer | Tony Smolenski IV, Walter Trarbach |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Makeup Consultant | Angelina Avallone |
 | Scenic Design | Peter J Davison |
+| Scenic Designer | Peter J Davison |
 | Sound Design | Paul Charlier |
+| Sound Designer | Paul Charlier |
 | Video and Projection Design | Sven Ortel |
+| Video and Projection Designer | Sven Ortel |
 | Wig Design | Paul Huntley |
 | associate costume designer | Michelle Matland |
 | associate sound designer | Walter Trarbach |
@@ -594,14 +660,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Telsey + Company |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Brig Berney |
 | General Manager | James Triner, Stuart Thompson Productions |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Aperture Public Relations, Chris Boneau, Danielle Crinnion, Jim Byk |
+| Press Associate | Danielle Crinnion, Jim Byk |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Danielle Crinnion, Jim Byk |
 | Production Manager | Aurora Productions |
-| Production Stage Manager | Steven Beckler |
+| Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Mary Macleod |
 | advertising | Inc. Spotco |
 | casting | Bernard Telsey |
@@ -672,5 +739,6 @@ Two former successful tennis partners, now retired, reunite to be honored at a w
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Deuce (play)](https://en.wikipedia.org/wiki/Deuce_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/deuce-452999): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

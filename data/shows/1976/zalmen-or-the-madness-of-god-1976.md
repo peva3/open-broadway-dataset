@@ -245,6 +245,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Zalmen, Srul"
+      performer: "John B Jellison"
+      person_id: "56808"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -256,6 +262,10 @@ people:
       role: "Writer"
       name: "Elie Wiesel"
       person_id: "29321"
+    - department: "writing"
+      role: "Stage adaptation by"
+      name: "Marion Wiesel"
+      person_id: "pbp-marionwiesel"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -294,6 +304,18 @@ people:
       person_id: "74494"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Nelson"
       person_id: "93005"
   producers:
@@ -367,6 +389,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -486,6 +511,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Commissar | Sanford Seeger | Understudy/Swing |
 | The Inspector from The Ministry of Religious Affairs | Jack Hollander | Understudy/Swing |
 | The Rabbi | Irwin Atkins | Understudy/Swing |
+| Zalmen, Srul | John B Jellison | Understudy/Swing |
 | Zalmen; Srul | John Jellison | Understudy/Swing |
 
 ## Cast Replacements
@@ -514,8 +540,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marjorie Slaiman |
+| Costume Designer | Marjorie Slaiman |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Marjorie Slaiman |
 | lighting designer | Richard Nelson |
 | scenic designer | William Ritman |
@@ -533,7 +562,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Michael Haney |
 | Company Manager | Donald Tirabassi |
 | General Manager | Laurel Ann Wilson |
@@ -593,3 +622,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/zalmen-or-the-madness-of-god-3980): opening-night credits, orchestra and understudies.

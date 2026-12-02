@@ -187,6 +187,10 @@ people:
       role: "Director"
       name: "Samuel Taylor"
       person_id: "98426"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Fred Hebert"
+      person_id: "36442"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -209,6 +213,18 @@ people:
       person_id: "24181"
     - department: "design"
       role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jack Brown"
       person_id: "50103"
   producers:
@@ -368,6 +384,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Fred Hebert |
 | Director | Samuel Taylor |
 | assistant to the director | Fred Hebert |
 
@@ -376,8 +393,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Lighting Design | Jack Brown |
+| Lighting Designer | Jack Brown |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Donald Brooks |
 | lighting designer | Jack Brown |
 | scenic designer | Oliver Smith |
@@ -436,3 +456,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beekman-place-3217): opening-night credits, orchestra and understudies.

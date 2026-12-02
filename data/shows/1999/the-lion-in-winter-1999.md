@@ -177,6 +177,10 @@ people:
       role: "Playwright"
       name: "James Goldman"
       person_id: "51569"
+    - department: "writing"
+      role: "Writer"
+      name: "James Goldman"
+      person_id: "51569"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -241,6 +245,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Davolos"
+      person_id: "102532"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -281,6 +289,26 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -288,6 +316,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -340,6 +371,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -568,7 +602,7 @@ No music credits recorded.
 | Assistant Director | Hayley Finn |
 | Director | Michael Mayer |
 | Fight Director | J Steven White |
-| Roundabout Administrative Director | Sydney Beers |
+| Roundabout Administrative Director | Sydney Beers, Sydney Davolos |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Casting | Jim Carnahan |
@@ -587,9 +621,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | David Gallo |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | Wig Design | Paul Huntley |
 | costume designer | Michael Krass |
 | hair and wig designer | Paul Huntley |
@@ -601,7 +640,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -611,7 +650,7 @@ No music credits recorded.
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Company Manager | Peilin Chou |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Erin Dunn, Jackie Green, Johnny Woodnal |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, Erin Dunn, Jackie Green, Johnny Woodnal |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Becky Garrett |
@@ -680,5 +719,6 @@ Set during Christmas 1183 at Henry II of England's castle in Chinon, Anjou, Ange
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lion in Winter](https://en.wikipedia.org/wiki/The_Lion_in_Winter) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-lion-in-winter-criterion-center-stage-right-vault-0000003800): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lion-in-winter-6733): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

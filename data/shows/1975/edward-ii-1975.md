@@ -352,6 +352,10 @@ people:
       role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bob James"
+      person_id: "12039"
     - department: "writing"
       role: "playwright"
       name: "Christopher Marlowe"
@@ -416,6 +420,22 @@ people:
       role: "Sound Design"
       name: "Bob James"
       person_id: "12039"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bob James"
+      person_id: "12039"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -463,6 +483,9 @@ people:
     - role: "Advertising"
       name: "Michael DeLuise"
       person_id: "78596"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -619,6 +642,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bob James |
+| Incidental music by | Bob James |
 | composer (incidental music) | Bob James |
 
 ## Direction and Choreography
@@ -638,9 +662,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Bob James |
+| Sound Designer | Bob James |
 | costume designer | Nancy Potts |
 | lighting designer | David F Segal |
 | scenic designer | Douglas W Schmidt |
@@ -656,7 +684,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Jo Mayer |
 | Company Manager | Manny Kladitis |
 | General Press Representative | Gifford / Wallace, Inc. |
@@ -714,3 +742,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Edward II (play)](https://en.wikipedia.org/wiki/Edward_II_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/edward-ii-3759): opening-night credits, orchestra and understudies.

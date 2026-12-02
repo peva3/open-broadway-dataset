@@ -477,6 +477,108 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Aaron Alcarez"
+      person_id: "ibdbp-aaronalcarez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patrick Garr"
+      person_id: "pbp-patrickgarr"
+      covers: null
+      start: null
+      end: null
+    - character: "Regina George, Gretchen Wieners"
+      performer: "Cailen Fu"
+      person_id: "pbp-cailenfu"
+      covers: null
+      start: null
+      end: null
+    - character: "Ms. Norbury, Cady Heron, Mrs. George, Janis Sarkisian, Mrs. Heron"
+      performer: "Olivia Kaufmann"
+      person_id: "pbp-oliviakaufmann"
+      covers: null
+      start: null
+      end: null
+    - character: "Damian Hubbard"
+      performer: "Darius Barnes"
+      person_id: "21275"
+      covers: null
+      start: null
+      end: null
+    - character: "Damian Hubbard"
+      performer: "Drew Redington"
+      person_id: "25832"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Samuels"
+      performer: "Jake Swain"
+      person_id: "pbp-jakeswain"
+      covers: null
+      start: null
+      end: null
+    - character: "Kevin Gnapoor"
+      performer: "Daryl Tofa"
+      person_id: "pbp-daryltofa"
+      covers: null
+      start: null
+      end: null
+    - character: "Ms. Duvall"
+      performer: "Bria Jené Williams"
+      person_id: "pbp-briajenewilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Susie Carroll"
+      person_id: "pbp-susiecarroll"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ixchel Cuellar"
+      person_id: "pbp-ixchelcuellar"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Talya Groves"
+      person_id: "102969"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daniel Switzer"
+      person_id: "pbp-danielswitzer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tovi Wayne"
+      person_id: "pbp-toviwayne"
+      covers: null
+      start: null
+      end: null
+    - character: "Regina George, Gretchen Wieners"
+      performer: "Ashley De La Rosa"
+      person_id: "pbp-ashleydelarosa"
+      covers: null
+      start: null
+      end: null
+    - character: "Cady Heron, Mrs. Heron / Ms. Norbury / Mrs. George, Janis Sarkisian"
+      performer: "Danielle Wade"
+      person_id: "pbp-daniellewade"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -528,8 +630,44 @@ people:
       role: "Vocal Arrangements"
       name: "Natalie Tenenbaum"
       person_id: "pbp-natalietenenbaum"
+    - department: "music"
+      role: "Composer"
+      name: "Jeff Richmond"
+      person_id: "54217"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nell Benjamin"
+      person_id: "84197"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "music"
+      role: "Incidental music arrangements by"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jeff Richmond"
+      person_id: "54217"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Natalie Tenenbaum"
+      person_id: "pbp-natalietenenbaum"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
     - department: "writing"
       role: "bookwriter"
+      name: "Tina Fey"
+      person_id: "105127"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tina Fey"
       person_id: "105127"
     - department: "direction"
@@ -556,6 +694,10 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Micah Frank"
+      person_id: "78393"
     - department: "design"
       role: "video designer"
       name: "Adam Young"
@@ -648,6 +790,66 @@ people:
       role: "Assistant Sound Designer"
       name: "Mike Tracey"
       person_id: "pbp-miketracey"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gabriel Firestone"
+      person_id: "pbp-gabrielfirestone"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mike Tracey"
+      person_id: "pbp-miketracey"
   producers:
     - role: "associate producer"
       name: "Caroline Maroney"
@@ -669,7 +871,7 @@ people:
       person_id: "101874"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "pbp-soniafriedman"
+      person_id: "ibdbp-soniafriedman"
     - role: "Producer"
       name: "Marisa Sechrest"
       person_id: "74265"
@@ -721,6 +923,18 @@ people:
     - role: "Associate Producer"
       name: "Caroline Maroney"
       person_id: "14932"
+    - role: "Producer"
+      name: "Paramount Pictures"
+      person_id: "ibdbp-paramountpictures"
+    - role: "Producer"
+      name: "Ars Nova Entertainment"
+      person_id: "ibdbp-arsnovaentertainment"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "The Lowy Salpeter Company"
+      person_id: "ibdbp-thelowysalpetercompany"
   crew:
     - role: "casting"
       name: "Bethany Knox C.S.A."
@@ -785,6 +999,33 @@ people:
     - role: "Associate Company Manager"
       name: "Alexa Bishop"
       person_id: "pbp-alexabishop"
+    - role: "General Manager"
+      name: "Thompson Turner Productions"
+      person_id: "104838"
+    - role: "General Manager"
+      name: "Rebecca Habel"
+      person_id: "91870"
+    - role: "General Manager"
+      name: "Adam J Miller"
+      person_id: "788"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Holly Coombs"
+      person_id: "47140"
+    - role: "Casting"
+      name: "Bethany Knox C.S.A."
+      person_id: "10360"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Trumpet"
       performer: "Matt Owens"
@@ -825,6 +1066,14 @@ people:
     - instrument: "Violin/Viola"
       performer: "Caleb Burhans"
       person_id: "pbp-calebburhans"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ben Campbell"
+      person_id: "ibdbp-bencampbell"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Monica Davis"
+      person_id: "ibdbp-monicadavis"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2134,10 +2383,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2232,20 +2481,37 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Aaron Samuels | Curtis Holland | Understudy/Swing |
 | Aaron Samuels | Kevin Csolak | Understudy/Swing |
+| Aaron Samuels | Jake Swain | Understudy/Swing |
+| Cady Heron, Mrs. Heron / Ms. Norbury / Mrs. George, Janis Sarkisian | Danielle Wade | Understudy/Swing |
 | Cady Heron; Regina George; Karen Smith | Jonalyn Saxer | Understudy/Swing |
+| Damian Hubbard | Darius Barnes | Understudy/Swing |
+| Damian Hubbard | Drew Redington | Understudy/Swing |
 | Damian Hubbard | DeMarius R. Copes | Understudy/Swing |
 | Damian Hubbard; Mr. Duvall | Brendon Stimson | Understudy/Swing |
 | Gretchen Wieners; Karen Smith | Zurin Villanueva | Understudy/Swing |
 | Janis Sarkisian | Gianna Yanelli | Understudy/Swing |
 | Janis Sarkisian | Riza Takahashi | Understudy/Swing |
 | Janis Sarkisian; Cady Heron; Mrs. Heron; Ms. Norbury; Mrs. George; Gretchen Wieners | Tee Boyich | Understudy/Swing |
+| Kevin Gnapoor | Daryl Tofa | Understudy/Swing |
 | Kevin Gnapoor | Nikhil Saboo | Understudy/Swing |
 | Mr. Duvall | Myles McHale | Understudy/Swing |
 | Mrs. Heron; Ms. Norbury; Mrs. George | Devon Hadsell | Understudy/Swing |
+| Ms. Duvall | Bria Jené Williams | Understudy/Swing |
+| Ms. Norbury, Cady Heron, Mrs. George, Janis Sarkisian, Mrs. Heron | Olivia Kaufmann | Understudy/Swing |
+| Regina George, Gretchen Wieners | Ashley De La Rosa | Understudy/Swing |
+| Regina George, Gretchen Wieners | Cailen Fu | Understudy/Swing |
 | Swing | Brittany Nicholas | Understudy/Swing |
 | Swing | Iain Young | Understudy/Swing |
 | Swing; Cady Heron | Becca Petersen | Understudy/Swing |
 | Swing; Kevin Gnapoor | Chris Medlin | Understudy/Swing |
+| Understudy/Swing | Talya Groves | Understudy/Swing |
+| Understudy/Swing | Aaron Alcarez | Understudy/Swing |
+| Understudy/Swing | Daniel Switzer | Understudy/Swing |
+| Understudy/Swing | Ixchel Cuellar | Understudy/Swing |
+| Understudy/Swing | Maria Briggs | Understudy/Swing |
+| Understudy/Swing | Patrick Garr | Understudy/Swing |
+| Understudy/Swing | Susie Carroll | Understudy/Swing |
+| Understudy/Swing | Tovi Wayne | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2288,10 +2554,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Elizabeth Doran, Meg Zervoulis |
+| Composer | Jeff Richmond |
 | Conductor | Mary Mitchell Campbell |
 | Dance and Incidental Music Arrangements | Glen Kelly |
+| Incidental music arrangements by | Glen Kelly |
+| Lyricist | Nell Benjamin |
+| Music orchestrated by | John Clancy |
+| Musical Director | Mary Mitchell Campbell |
 | Orchestrations | John Clancy |
 | Vocal Arrangements | Jeff Richmond, Mary Mitchell Campbell, Natalie Tenenbaum |
+| Vocal arrangements by | Jeff Richmond, Mary Mitchell Campbell, Natalie Tenenbaum |
 | composer | Jeff Richmond |
 | lyricist | Nell Benjamin |
 | music director | Mary Mitchell Campbell |
@@ -2306,27 +2578,42 @@ No guest appearances recorded.
 | Choreographer | Casey Nicholaw |
 | Director | Casey Nicholaw |
 | Fight Director | Thomas Schall |
+| Marketing Director | Micah Frank |
 | director/choreographer | Casey Nicholaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | AC Gottlieb |
 | Assistant Costume Designer | AC Gottlieb |
+| Assistant Lighting Design | Jon Goldman |
 | Assistant Lighting Designer | Jon Goldman |
+| Assistant Scenic Design | Gabriel Firestone, Stephen Davan |
 | Assistant Scenic Designer | Gabriel Firestone, Stephen Davan |
+| Assistant Sound Design | Mike Tracey |
 | Assistant Sound Designer | Mike Tracey |
+| Associate Costume Design | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Design | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Associate Video Designer | Ash J Woodward |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Milagros Medina Cerdeira |
+| Make-up Designer | Milagros Medina Cerdeira |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | Gregg Barnes |
 | hair designer | Josh Marquette |
 | lighting designer | Kenneth Posner |
@@ -2341,7 +2628,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Caroline Maroney, Micah Frank |
 | Executive Producer | David Turner |
-| Producer | Ars Nova, Benjamin Lowy &amp; Adrian Salpeter, Berlind Productions, Christine Schwarzman, JAM Theatricals, James L Nederlander, John Gore Organization, Lorne Michaels, Marisa Sechrest, Paramount Pictures Corporation, Robert Greenblatt, Roy Furman, Ruth Hendel, Scott M. Delman, Sonia Friedman, Steve Burke, Stuart Thompson, Universal Theatrical Group |
+| Producer | Ars Nova, Ars Nova Entertainment, Benjamin Lowy &amp; Adrian Salpeter, Berlind Productions, Christine Schwarzman, JAM Theatricals, James L Nederlander, John Gore Organization, Lorne Michaels, Marisa Sechrest, Paramount Pictures, Paramount Pictures Corporation, Robert Greenblatt, Roy Furman, Ruth Hendel, Scott M. Delman, Sonia Friedman, Steve Burke, Stuart Thompson, The John Gore Organization, The Lowy Salpeter Company, Universal Theatrical Group |
 | associate producer | Caroline Maroney |
 | executive producer | David Turner |
 | producer | Stuart Thompson |
@@ -2350,15 +2637,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Lauren Juengel, Samantha Preiss |
 | Associate Company Manager | Alexa Bishop, Brittany Weber |
-| Casting | Bethany Knox, Telsey + Company |
+| Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Adam Jackson, Brittany Weber, Daniel Hoyos |
 | Digital Marketing | Situation Interactive |
+| General Manager | Adam J Miller, Rebecca Habel, Thompson Turner Productions |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Heath Schwartz, Michelle Farabaugh |
-| Production Stage Manager | Holly R. Coombs |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Michelle Farabaugh |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Holly Coombs, Holly R. Coombs |
 | Stage Manager | Lauren Juengel, McKenzie Murphy |
 | casting | Bethany Knox C.S.A. |
 | general manager | Thompson Turner Productions |
@@ -2368,7 +2659,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Benjamin Campbell |
+| Bass | Ben Campbell, Benjamin Campbell |
 | Cello/Librarian | Summer Boggess |
 | Drums | Jon Epcar |
 | Guitar 1 | Ben Butler |
@@ -2376,7 +2667,7 @@ No guest appearances recorded.
 | Percussion | Shane Shanahan |
 | Trombone | James Rogers |
 | Trumpet | Matt Owens |
-| Violin/Viola | Caleb Burhans, Monica K. Davis |
+| Violin/Viola | Caleb Burhans, Monica Davis, Monica K. Davis |
 
 ## Other Credits
 
@@ -2497,6 +2788,7 @@ After the winter break, Cady is the new "Queen Bee", leading Karen and Gretchen 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mean Girls (musical)](https://en.wikipedia.org/wiki/Mean_Girls_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mean-girls-515822): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

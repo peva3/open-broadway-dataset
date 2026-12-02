@@ -402,6 +402,18 @@ people:
       name: "Maurice DePackh"
       person_id: "77127"
     - department: "music"
+      role: "Composer"
+      name: "Albert Von Tilzer"
+      person_id: "2272"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Maurice DePackh"
+      person_id: "77127"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hilding Anderson"
+      person_id: "47050"
+    - department: "music"
       role: "Orchestrator"
       name: "Hilding Anderson"
       person_id: "47050"
@@ -409,6 +421,14 @@ people:
       role: "bookwriter"
       name: "Louis Simon"
       person_id: "69268"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Louis Simon"
+      person_id: "69268"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bide Dudley"
+      person_id: "11010"
     - department: "direction"
       role: "choreographer"
       name: "Earl Lindsay"
@@ -425,6 +445,14 @@ people:
       role: "Choreography"
       name: "Earl Lindsey"
       person_id: "26406"
+    - department: "direction"
+      role: "Director"
+      name: "Edgar McGregor"
+      person_id: "26932"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Earl Lindsay"
+      person_id: "26405"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
@@ -439,6 +467,14 @@ people:
       person_id: "61923"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Stevenson"
+      person_id: "94848"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl O Amend"
+      person_id: "61923"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Stevenson"
       person_id: "94848"
   producers:
@@ -602,7 +638,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Albert Von Tilzer |
 | Lyricist | Neville Fleeson |
+| Music orchestrated by | Hilding Anderson, Maurice DePackh |
 | Musical Director | Milton Schwarzwald |
 | Orchestration | Hilding Anderson, Maurice DePackh |
 | Orchestrator | Hilding Anderson |
@@ -613,8 +651,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Earl Lindsay |
 | Choreography | Earl Lindsey |
-| Director | Edgar MacGregor |
+| Director | Edgar MacGregor, Edgar McGregor |
 | choreographer | Earl Lindsay |
 | director | Edgar McGregor |
 
@@ -623,7 +662,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Stevenson |
+| Costume Designer | Robert Stevenson |
 | Scenic Design | Karl O Amend |
+| Scenic Designer | Karl O Amend |
 | costume designer | Robert Stevenson |
 | scenic designer | Karl O Amend |
 
@@ -684,3 +725,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bye-bye-bonnie-10207): opening-night credits, orchestra and understudies.

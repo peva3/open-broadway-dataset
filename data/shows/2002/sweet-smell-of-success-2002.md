@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cathedral Soloist"
+      performer: "Kate Coffman-Lloyd"
+      person_id: "ibdbp-katecoffmanlloyd"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Mark Arvin"
@@ -274,6 +281,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Susan"
+      performer: "Elena L Shaddow"
+      person_id: "29247"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -317,6 +330,18 @@ people:
       role: "Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Lyricist"
+      name: "Craig Carnelia"
+      person_id: "19958"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Clifford Odets"
@@ -333,6 +358,10 @@ people:
       role: "source material (based on film)"
       name: "Inc. Mgm/ua Home Entertainment Group"
       person_id: "70892"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Guare"
+      person_id: "57601"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Wheeldon"
@@ -513,6 +542,94 @@ people:
       role: "East Egg Entertainment Chairman"
       name: "Michael Fuchs"
       person_id: "78679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sarah Lambert"
+      person_id: "pbp-sarahlambert"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Edmund A. Lefevre Jr."
+      person_id: "27272"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachael Nemec"
+      person_id: "ibdbp-rachaelnemec"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachael Short"
+      person_id: "ibdbp-rachaelshort"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
   producers:
     - role: "producer (in association with)"
       name: "Allen Spivak"
@@ -644,6 +761,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "Mark Simon Casting C.S.A."
+      person_id: "74805"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -756,6 +882,30 @@ people:
     - instrument: "Piano Vocal Score Preparation"
       performer: "Jennifer Giering"
       person_id: "pbp-jennifergiering"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ken Dybisz"
+      person_id: "63153"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ron Janelli"
+      person_id: "ibdbp-ronjanelli"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Michael Davis"
+      person_id: "78590"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Randy Andos"
+      person_id: "91347"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1247,10 +1397,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1290,6 +1440,7 @@ No pre-Broadway engagement recorded.
 | Abigail Barclay | Elena Shaddow |
 | Billy Van Cleve | Michael Paternostro |
 | Cathedral Soloist | Kate Chapman |
+| Cathedral Soloist | Kate Coffman-Lloyd |
 | Charlotte Von Habsburg | Michelle Kittrell |
 | Club Zanzibar Singer | Bernard Dotson |
 | Dallas | Jack Noseworthy |
@@ -1324,6 +1475,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | J.J. Hunsecker | Allen Fitzpatrick | Understudy/Swing |
 | Rita | Jill Nicklaus | Understudy/Swing |
 | Sidney | Frank Vlastnik | Understudy/Swing |
+| Susan | Elena L Shaddow | Understudy/Swing |
 | Susan | Elena Shaddow | Understudy/Swing |
 | Swing | Drew Taylor | Understudy/Swing |
 | Swing | Laura Griffith | Understudy/Swing |
@@ -1346,7 +1498,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Joel Fram |
 | Associate Conductor | Ron Melrose |
+| Composer | Marvin Hamlisch |
 | Conductor | Jeffrey Huard |
+| Lyricist | Craig Carnelia |
+| Music orchestrated by | William David Brohn |
 | Musical Director | Jeffrey Huard |
 | Orchestrations | William David Brohn |
 | associate conductor | Ron Melrose |
@@ -1374,20 +1529,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian Russman, Robert J Martin |
 | Assistant Costume Designer | Brian Russman, Robert J Martin |
+| Assistant Lighting Design | Daniel Walker |
 | Assistant Lighting Designer | Daniel L. Walker |
+| Assistant Scenic Design | Antje Ellermann, Edmund A. Lefevre Jr., Nancy Winters, Paul Weimer, Rachael Nemec, Rachael Short, Rosalind Coombes, Sarah Lambert, Zhanna Gurvich |
 | Assistant Scenic Designer | Antje Ellermann, Nancy Winters, Paul Weimer, Rachel Nemec, Rachel Short Janocko, Rosalind Coombes, Sarah Lambert, Ted LeFevre, Zhanna Gurvich |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Jeffrey Whitsett |
 | Associate Lighting Designer | Jeffrey Whitsett |
+| Associate Scenic Design | Larry Gruber |
 | Associate Scenic Designer | Larry Gruber |
+| Associate Sound Design | Kai Harada |
 | Associate Sound Designer | Kai Harada |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | East Egg Entertainment Chairman | Michael Fuchs |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Naomi Donne |
+| Make-up Designer | Naomi Donne |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant costume designer | Brian Russman |
 | assistant scenic designer | Nancy Winters |
 | associate costume designer | Scott Traugott |
@@ -1415,14 +1583,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Michael J Passaro, Michelle Bosch |
 | Associate Company Manager | Connie Yung |
-| Casting | Mark Simon |
+| Casting | Mark Simon, Mark Simon Casting C.S.A. |
 | Company Manager | Lane Marsh |
 | General Manager | Alan Wasser Associates, Allan Williams |
 | Marketing | Keith Hurd, TMG - The Marketing Group |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Stage Manager | Richard Hester |
 | advertising | Inc. Spotco |
@@ -1450,9 +1618,11 @@ No guest appearances recorded.
 | Percussion | Bill Hayes |
 | Piano | Ron Melrose |
 | Piano Vocal Score Preparation | Jennifer Giering |
-| Reeds | Charles Pillow, Dennis Anderson, Kenneth Dybisz, Ronald Jannelli, Ted Nash |
+| Reeds | Charles Pillow, Dennis Anderson, Ken Dybisz, Kenneth Dybisz, Ron Janelli, Ronald Jannelli, Ted Nash |
 | Trombone | Mike Davis, Randall Andos |
+| Trombones | Michael Davis, Randy Andos |
 | Trumpet | Larry Lunetta, Robert Millikan |
+| Trumpets | Bob Millikan, Larry Lunetta |
 | bass | John Beal |
 | bass trombone | Douglas Purviance |
 | cello | Clay C Ruede |
@@ -1563,6 +1733,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Smell of Success (musical)](https://en.wikipedia.org/wiki/Sweet_Smell_of_Success_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweet-smell-of-success-13278): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

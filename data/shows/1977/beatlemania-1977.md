@@ -190,6 +190,26 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Robert Davis"
+      person_id: "93964"
   producers:
     - role: "producer"
       name: "Steven Leber"
@@ -200,6 +220,9 @@ people:
     - role: "Producer"
       name: "David Krebs"
       person_id: "pbp-davidkrebs"
+    - role: "Producer"
+      name: "Steven Leber"
+      person_id: "101674"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -249,6 +272,9 @@ people:
     - role: "Advertising"
       name: "Bill Hofstetter"
       person_id: "11158"
+    - role: "Advertising"
+      name: "William Hofstetter, Inc."
+      person_id: "ibdbp-williamhofstetterinc"
   orchestra:
     - instrument: "guitars by"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -293,6 +319,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Mort Silver"
       person_id: "81907"
+      chair: null
+    - instrument: "Guitars by"
+      performer: "Rickenbacker"
+      person_id: "ibdbp-rickenbacker"
       chair: null
   replacements: []
   guest_appearances: []
@@ -446,10 +476,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Robert Davis |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robert D Mitchell |
+| Scenic Designer | Robert D Mitchell |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | hair designer | Phyllis Della |
 | lighting designer | Jules Fisher |
 | scenic designer | Robert D Mitchell |
@@ -459,14 +494,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | David Krebs, Steven E Leber |
+| Producer | David Krebs, Steven E Leber, Steven Leber |
 | producer | Steven Leber |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Bill Hofstetter |
+| Advertising | Bill Hofstetter, William Hofstetter, Inc. |
 | Assistant Stage Manager | Gary Schnell |
 | Company Manager | David Wyler |
 | General Manager | Marvin A Krauss |
@@ -488,6 +523,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Cello | Sally Rosoff |
+| Guitars by | Rickenbacker |
 | Keyboards | Andrew Dorfman |
 | Trumpet | Larry Davidson |
 | Violin | Peter Van Dewater |
@@ -553,4 +589,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beatlemania (musical)](https://en.wikipedia.org/wiki/Beatlemania_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/beatlemania-4008): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

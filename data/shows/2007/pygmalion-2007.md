@@ -219,6 +219,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -295,6 +299,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Wolter"
+      person_id: "68660"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "associate scenic designer"
       name: "Chad Owens"
@@ -363,6 +375,30 @@ people:
       role: "Associate Sound Design"
       name: "David S Baker"
       person_id: "22233"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Taylor"
+      person_id: "53201"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Richard Orton"
+      person_id: "93027"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Stephen Baker"
+      person_id: "22315"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -413,6 +449,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -618,11 +663,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Lori Wolter Hudson |
+| Assistant Director | Lori Wolter, Lori Wolter Hudson |
 | Director | David Grindley |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
@@ -645,11 +691,16 @@ No music credits recorded.
 | Associate Costume Design | Patrick Bevilacqua |
 | Associate Lighting Design | Hilary Manners |
 | Associate Scenic Design | Chad Owens |
-| Associate Sound Design | David S Baker |
+| Associate Sound Design | David S Baker, David Stephen Baker |
 | Costume Design | Jonathan Fensom |
+| Costume Designer | Jonathan Fensom |
 | Hair Design | Richard Orton |
+| Hair and Wig Design by | Richard Orton |
 | Lighting Design | Jason Taylor |
+| Lighting Designer | Jason Taylor |
+| Scenic Designer | Jonathan Fensom |
 | Sound Design | Gregory Clarke |
+| Sound Designer | Gregory Clarke |
 | Wig Design | Richard Orton |
 | associate costume designer | Patrick Bevilacqua |
 | associate lighting designer | Hilary Manners |
@@ -670,10 +721,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Nichole Jennino |
 | General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
 | Marketing | TMG - The Marketing Group |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -756,4 +809,5 @@ Alfred Doolittle, Eliza's father and a dustman, then arrives. He first appears t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pygmalion (play)](https://en.wikipedia.org/wiki/Pygmalion_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pygmalion-american-airlines-theatre-vault-0000010373): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pygmalion-460438): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -326,6 +326,22 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "David Seltzer"
@@ -367,6 +383,9 @@ people:
     - role: "Press Representative"
       name: "Harriett Trachtenberg"
       person_id: "43623"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra:
     - instrument: "lead guitarist"
       performer: "\"Bootsie\" Henry Normand"
@@ -568,9 +587,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Willa Kim |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -590,7 +613,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Nicholas Russiyan |
 | press representative | Harriett Trachtenberg |
 | production stage manager | Mortimer Halpern |
@@ -664,3 +687,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lysistrata](https://en.wikipedia.org/wiki/Lysistrata) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lysistrata-3101): opening-night credits, orchestra and understudies.

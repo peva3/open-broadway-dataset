@@ -262,6 +262,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bartholomew Smuts"
+      performer: "David Cumins"
+      person_id: "pbp-davidcumins"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda Kingsley"
+      performer: "Gale Dixon"
+      person_id: "37543"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Merrick"
+      performer: "Charles Gray"
+      person_id: "16370"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis, Andy, Ricky Fleisher"
+      performer: "Paul Nesbitt"
+      person_id: "pbp-paulnesbitt"
+      covers: null
+      start: null
+      end: null
+    - character: "Abbey Kingsley"
+      performer: "Viveca Tedesco"
+      person_id: "pbp-vivecatedesco"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -315,6 +345,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Hair Design"
+      name: "The Kenneth Salon"
+      person_id: "103811"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Designer"
       name: "The Kenneth Salon"
       person_id: "103811"
   producers:
@@ -391,6 +437,12 @@ people:
     - role: "Stage Manager"
       name: "Robert Schear"
       person_id: "94783"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -540,11 +592,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Abbey Kingsley | Jan Rhodes | Understudy/Swing |
+| Abbey Kingsley | Viveca Tedesco | Understudy/Swing |
 | Alice Kingsley; Miss Hammer | Eulalie Noble | Understudy/Swing |
 | Andy; Dennis; Ricky Fleisher | Kenneth Carr | Understudy/Swing |
 | Arnold Brecher; Dr. Harold Fleisher; Dr. Jack Kingsley | Jack Sorian | Understudy/Swing |
 | Bartholomew Smuts | Jeff Siggins | Understudy/Swing |
+| Bartholomew Smuts | David Cumins | Understudy/Swing |
+| Dennis, Andy, Ricky Fleisher | Paul Nesbitt | Understudy/Swing |
 | Francine | Pamela Murphy | Understudy/Swing |
+| Linda Kingsley | Gale Dixon | Understudy/Swing |
+| Richard Merrick | Charles Gray | Understudy/Swing |
 | Richard Merrick | Robert Jundelin | Understudy/Swing |
 
 ## Cast Replacements
@@ -578,9 +635,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | The Kenneth Salon |
+| Hair Designer | The Kenneth Salon |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | William Pitkin |
+| Scenic Designer | William Pitkin |
 | costume designer | Ann Roth |
 | hair designer | The Kenneth Salon |
 | lighting designer | Martin Aronstein |
@@ -597,14 +658,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | R. Tyler Gatchell, Jr. |
 | Assistant Stage Manager | Robert Jundelin |
 | Casting | Alan Shayne Associates |
 | Company Manager | Emanuel Azenberg |
 | General Manager | Eugene V Wolsk |
 | Press Representative | Frank Goodman, Martin Shwartz |
-| Production Stage Manager | Charles Gray, James S Gelb |
+| Production Stage Manager | Charles Gray, James Gelb, James S Gelb |
 | Stage Manager | Doreen Richards, Robert Schear |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -656,3 +717,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Impossible Years](https://en.wikipedia.org/wiki/The_Impossible_Years) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-impossible-years-3253): opening-night credits, orchestra and understudies.

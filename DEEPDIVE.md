@@ -83,6 +83,45 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
 
 ## Key decisions
 
+### 2026-12-02 — Archived IBDB pages are the modern-era credit spine
+
+The seed export thins out badly after the 1980s: Playbill's person-list endpoint
+covers the productions it once hosted, but for recent shows it often exposes only
+top-line credits. The Internet Archive holds 14,113 IBDB production URLs
+(13,885 distinct productions), and a 2019 snapshot of each page carries the
+opening-night cast, the production staff block, understudies and — for musicals
+— the orchestra roster.
+
+Two properties make this source usable. First, the corpus has no IBDB id: OBD
+renumbered every production and rewrote even the `prod_id` query parameter to
+its own id, so a page is joined by title slug plus printed opening date (within
+120 days) and theatre. Revivals share slugs, so the harvest orders candidates by
+an id-to-year calibration learned from already-fetched pages. Second, the 2019
+snapshot matters: the 2023+ redesign replaced many old credit blocks with
+"Opening night credits for this production have not yet been finalized", while
+the classic page still prints them.
+
+The archive is also awkward to reach from here: `https://web.archive.org` is
+refused outright while `http://web.archive.org` answers in seconds, and the
+response is gzip-compressed at the HTTP layer even for `id_` requests. Both
+facts are encoded in `scripts/fetch_ibdb_wayback.py` rather than left to the
+next person to rediscover.
+
+The gain is era-shaped, which is the opposite of the other supplements: it is
+near zero for pre-1940 productions (their programmes printed no staff and no
+covers) and very large for 1990s–2020s musicals, where the page supplies the pit
+roster, the full producer list and a dozen or more understudies.
+
+The harvest exploited that shape by sorting newest-first, so the era that pays
+was captured before the era that does not. It stopped after the 1950s at 2,957
+of 6,796 candidate shows, retried the 690 unmatched ones (447 more matched), and
+applied 2,389 pages: **+33,508 credit lines** (389,985 → 423,493), orchestra
+813 → 863 shows, understudies 2,422 → 2,484, crew 4,004 → 4,038, producers
+7,096 → 7,105, creative 7,213 → 7,220, cast 7,068 → 7,075. The stratified
+control predicted this exactly — 1920s/1930s/1940s pages returned 4/5/0 new rows
+per five shows because the seed already carries those lines, while 2010s pages
+returned 192.
+
 ### 2026-12-01 — Markdown is canonical, not a database
 
 The brief calls for a flat-file database first and relational understanding

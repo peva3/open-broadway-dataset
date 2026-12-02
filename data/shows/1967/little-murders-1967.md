@@ -123,6 +123,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -149,6 +161,15 @@ people:
     - role: "General Manager"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
+    - role: "Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Press Representative"
+      name: "Lawrence Belling"
+      person_id: "pbp-lawrencebelling"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -277,8 +298,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | Ming Cho Lee |
@@ -297,6 +321,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Roy A Somlyo |
+| Press Representative | James D Proctor, Lawrence Belling, Tom Trenkle |
 | Production Stage Manager | Jake Hamilton |
 | general manager | Roy A Somlyo |
 | production stage manager | Jake Hamilton |
@@ -347,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Murders](https://en.wikipedia.org/wiki/Little_Murders) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/little-murders-broadhurst-theatre-vault-0000002055): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/little-murders-2939): opening-night credits, orchestra and understudies.

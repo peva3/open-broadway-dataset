@@ -255,10 +255,22 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Scott Frankel"
+      person_id: "98975"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "writing"
       role: "source material (based on film)"
       name: "Muffie Meyer"
       person_id: "82869"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Doug Wright"
+      person_id: "25624"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Jeff Calhoun"
@@ -399,6 +411,34 @@ people:
       role: "Assistant Sound Design"
       name: "David Stollings"
       person_id: "22320"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Patrick Chevillot"
+      person_id: "87157"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -430,6 +470,9 @@ people:
     - role: "Executive Producer"
       name: "Beth Williams"
       person_id: "10352"
+    - role: "Producer"
+      name: "Randall L. Wreghitt/Mort Swinsky"
+      person_id: "ibdbp-randalllwreghittmortswinsky"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -521,6 +564,15 @@ people:
     - role: "Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Company Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -597,6 +649,14 @@ people:
     - instrument: "Violin"
       performer: "Eric DeGioia"
       person_id: "31140"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Daniel Urness"
+      person_id: "21083"
+      chair: null
+    - instrument: "Percussion/Drums"
+      performer: "Tim McLafferty"
+      person_id: "104971"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1033,10 +1093,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1120,8 +1180,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Paul Staroba |
+| Composer | Scott Frankel |
 | Conductor | Lawrence Yurman |
 | Lyricist | Michael Korie |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Lawrence Yurman |
 | Orchestrations | Bruce Coughlin |
 | composer | Scott Frankel |
@@ -1148,15 +1210,21 @@ No guest appearances recorded.
 | Assistant Costume Design | Robert J Martin |
 | Assistant Lighting Design | Joel Silver, John Viesta |
 | Assistant Sound Design | David Stollings |
-| Associate Costume Design | Donald Sanders, Scott Traugott |
+| Associate Costume Design | Donald Sanders, Patrick Chevillot, Scott Traugott |
 | Associate Projection Design | Zachary Borovay |
 | Associate Scenic Design | Warren Karp |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | John Viesta |
@@ -1176,7 +1244,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Beth Williams |
-| Producer | East of Doheny, Edwin W Schloss, Michael Alden, Morton Swinsky, Randall L Wreghitt, Staunch Entertainment |
+| Producer | East of Doheny, Edwin W Schloss, Michael Alden, Morton Swinsky, Randall L Wreghitt, Randall L. Wreghitt/Mort Swinsky, Staunch Entertainment |
 | executive producer | Beth Williams |
 | producer | Randall L Wreghitt |
 | producer (in association with) | Playwrights Horizons |
@@ -1185,14 +1253,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Carrie Sherriff |
 | Assistant Stage Manager | Colleen Danaher, Stephen R Gruse |
 | Casting | Telsey + Company |
-| Company Manager | Mark Shacket |
+| Company Manager | Mark D Shacket, Mark Shacket |
 | General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Marketing | TMG - The Marketing Group |
+| Press Representative | The Publicity Office |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Bryan Landrine, J Philip Bassett, Stephen R Gruse |
@@ -1218,8 +1287,10 @@ No guest appearances recorded.
 | French Horn | Patrick Pridemore |
 | Keyboards | Paul Staroba |
 | Percussion | Tim McLafferty |
+| Percussion/Drums | Tim McLafferty |
 | Reeds | Ken Hitchcock, Todd Groves |
 | Trumpet | Daniel Urness |
+| Trumpet/Flugelhorn | Daniel Urness |
 | Violin | Eric DeGioia |
 | acoustic bass | Brian Cassier |
 | cello | Anik Oulianine |
@@ -1309,6 +1380,7 @@ Edith Bouvier Beale and "Little" Edie, the eccentric aunt and cousin of Jacqueli
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grey Gardens (musical)](https://en.wikipedia.org/wiki/Grey_Gardens_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/grey-gardens-walter-kerr-theatre-vault-0000010036): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grey-gardens-426592): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

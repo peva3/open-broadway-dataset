@@ -333,6 +333,10 @@ people:
       role: "NYSF Director of Play Development"
       name: "Gail Merrifield"
       person_id: "37529"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Maude Dinand"
+      person_id: "76954"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -359,6 +363,18 @@ people:
       person_id: "98591"
     - department: "design"
       role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jennifer Tipton"
       person_id: "54612"
   producers:
@@ -426,7 +442,26 @@ people:
     - role: "Advertising"
       name: "Case &amp; McGrath"
       person_id: "pbp-caseampmcgrath"
-  orchestra: []
+    - role: "Advertising"
+      name: "Case  McGrath"
+      person_id: "15228"
+  orchestra:
+    - instrument: "Woodwinds"
+      performer: "Richard Centalonza"
+      person_id: "ibdbp-richardcentalonza"
+      chair: null
+    - instrument: "Flute"
+      performer: "Dan Erkkila"
+      person_id: "ibdbp-danerkkila"
+      chair: null
+    - instrument: "Percussion"
+      performer: "William Ruyle"
+      person_id: "ibdbp-williamruyle"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Andrew Schloss"
+      person_id: "ibdbp-andrewschloss"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Patrick Ennis-Burke"
@@ -484,7 +519,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -592,6 +626,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Maude Dinand |
 | Director | Andrei Serban |
 | NYSF Director of Play Development | Gail Merrifield |
 | NYSF Technical Director | Mervyn Haines Jr. |
@@ -605,8 +640,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Santo Loquasto |
 | lighting designer | Jennifer Tipton |
 | poster designer | Paul Davis |
@@ -626,7 +664,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case &amp; McGrath |
+| Advertising | Case  McGrath, Case &amp; McGrath |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
@@ -645,7 +683,11 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Flute | Dan Erkkila |
+| Percussion | Andrew Schloss, William Ruyle |
+| Woodwinds | Richard Centalonza |
 
 ## Other Credits
 
@@ -690,7 +732,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -701,4 +742,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/agamemnon-4003): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

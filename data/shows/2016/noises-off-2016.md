@@ -157,6 +157,10 @@ people:
       role: "Playwright"
       name: "Michael Frayn"
       person_id: "78673"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -213,6 +217,26 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -269,6 +293,42 @@ people:
       role: "Assistant Costume Designer"
       name: "Joseph S. Blaha"
       person_id: "pbp-josephsblaha"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Joseph Blaha"
+      person_id: "ibdbp-josephblaha"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -325,6 +385,27 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"Noises Off\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -570,10 +651,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -663,6 +744,11 @@ No music credits recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director | Gene Feist |
 | Managing Director, Roundabout Theatre Company | Harold Wolpert |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Associate Managing Director | Steve Dow |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
+| Roundabout Founding Director | Gene Feist |
 | director | Jeremy Herrin |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -672,15 +758,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Joseph Blaha |
 | Assistant Costume Designer | Joseph S. Blaha |
 | Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | Tess James |
 | Associate Lighting Designer | Tess James |
+| Associate Scenic Design | Grace Laubacher |
 | Associate Set Designer | Grace Laubacher |
+| Associate Sound Design | Josh Liebert |
 | Associate Sound Designer | Josh Liebert |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
+| Scenic Designer | Derek McLane |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | costume designer | Michael Krass |
 | hair & wig designer | Paul Huntley |
 | lighting designer | Jane Cox |
@@ -699,12 +794,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jim Carnahan, Stephen Kopel |
+| "Noises Off" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Kate Lundell |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Chris Zaccardi |
@@ -786,6 +885,7 @@ Much of the comedy emerges from the subtle variations in each version as charact
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/noises-off-american-airlines-theatre-vault-0000014090): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/noises-off-501117): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

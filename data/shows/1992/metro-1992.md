@@ -407,6 +407,10 @@ people:
       role: "Assistant Conductor"
       name: "Nicholas Archer"
       person_id: "84531"
+    - department: "music"
+      role: "Composer"
+      name: "Janusz Stoklosa"
+      person_id: "53046"
     - department: "writing"
       role: "bookwriter (english)"
       name: "Mary Bracken Phillips"
@@ -471,6 +475,26 @@ people:
       role: "Associate Lighting Design"
       name: "Brian Monahan"
       person_id: "12916"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Janusz Sosnowski"
+      person_id: "53045"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Juliet Polcsa"
+      person_id: "61284"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marie Anne Chiment"
+      person_id: "pbp-marieannechiment"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jaroslaw Regulski"
+      person_id: "53086"
   producers:
     - role: "executive producer"
       name: "Donald C Farber"
@@ -530,7 +554,93 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-  orchestra: []
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+  orchestra:
+    - instrument: "Trumpet 1"
+      performer: "Jeffrey Kievit"
+      person_id: "54311"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Scott Kreitzer"
+      person_id: "99008"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vince Fay"
+      person_id: "107379"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Mark Sherman"
+      person_id: "74800"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Miroslaw \"Carlos\" Kaczmarczyk"
+      person_id: "ibdbp-miroslawcarloskaczmarczyk"
+      chair: null
+    - instrument: "Drums"
+      performer: "Radoslaw Macinski"
+      person_id: "ibdbp-radoslawmacinski"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Wojciech Dmochowski"
+      person_id: "112068"
+      chair: null
+    - instrument: "Violin I"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violins"
+      performer: "Francisca Mendoza"
+      person_id: "35111"
+      chair: null
+    - instrument: "Violins"
+      performer: "Byong Kwak"
+      person_id: "pbp-byongkwak"
+      chair: null
+    - instrument: "Violins"
+      performer: "Nina Simon"
+      person_id: "84979"
+      chair: null
+    - instrument: "Violins"
+      performer: "Susan Lorentsen"
+      person_id: "ibdbp-susanlorentsen"
+      chair: null
+    - instrument: "Violins"
+      performer: "David Tobey"
+      person_id: "ibdbp-davidtobey"
+      chair: null
+    - instrument: "Viola I"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "Viola II"
+      performer: "Judy Witmer"
+      person_id: "60823"
+      chair: null
+    - instrument: "Viola III"
+      performer: "Katherine Sinsabaugh"
+      person_id: "62385"
+      chair: null
+    - instrument: "Cello I"
+      performer: "Jennifer Langham"
+      person_id: "54558"
+      chair: null
+    - instrument: "Cello II"
+      performer: "Eliana Mendoza"
+      person_id: "ibdbp-elianamendoza"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -607,7 +717,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -732,6 +841,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Nicholas Archer |
+| Composer | Janusz Stoklosa |
 | Conductor | Janusz Stoklosa |
 | Musical Director | Janusz Stoklosa |
 | assistant conductor | Nicholas Archer |
@@ -755,9 +865,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Brian Monahan |
 | Costume Design | Juliet Polcsa, Marie Anne Chiment |
+| Costume Designer | Juliet Polcsa, Marie Anne Chiment |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Janusz Sosnowski |
+| Scenic Designer | Janusz Sosnowski |
 | Sound Design | Jaroslaw Regulski |
+| Sound Designer | Jaroslaw Regulski |
 | costume designer | Juliet Polcsa |
 | lighting designer | Ken Billington |
 | logo designer | Andrzej Pagowski |
@@ -777,11 +891,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Michael Pule |
 | Company Manager | Stanley D Silver |
 | General Manager | Leonard Soloway |
-| Press Representative | Bill Evans &amp; Associates, Susan L Schulman |
+| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Susan L Schulman |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Dale Kaufman |
 | advertising | Inc. Serino Coyne |
@@ -794,7 +908,24 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Wojciech Dmochowski |
+| Bass | Vince Fay |
+| Cello I | Jennifer Langham |
+| Cello II | Eliana Mendoza |
+| Drums | Radoslaw Macinski |
+| Guitar | Miroslaw "Carlos" Kaczmarczyk |
+| Percussion | Mark Sherman |
+| Saxophone | Scott Kreitzer |
+| Trombone | Dale Kirkland |
+| Trumpet 1 | Jeffrey Kievit |
+| Trumpet 2 | Larry Lunetta |
+| Viola I | Susan Follari |
+| Viola II | Judy Witmer |
+| Viola III | Katherine Sinsabaugh |
+| Violin I | Paul Woodiel |
+| Violins | Byong Kwak, David Tobey, Francisca Mendoza, Nina Simon, Susan Lorentsen |
 
 ## Other Credits
 
@@ -857,7 +988,6 @@ The storyline focuses on a group of youngsters who decided to live in the subway
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -865,5 +995,6 @@ The storyline focuses on a group of youngsters who decided to live in the subway
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Metro (musical)](https://en.wikipedia.org/wiki/Metro_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/metro-4680): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

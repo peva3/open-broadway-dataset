@@ -135,7 +135,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Performer"
+      performer: "Alberta Bradford"
+      person_id: "2297"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Ben Harney"
+      person_id: "9203"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Leona Johnson"
+      person_id: "66305"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Marie Thomas"
+      person_id: "73720"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +171,18 @@ people:
       role: "Musical Director"
       name: "Danny Holgate"
       person_id: "21177"
+    - department: "music"
+      role: "Composer"
+      name: "Micki Grant"
+      person_id: "79504"
+    - department: "music"
+      role: "Lyricist"
+      name: "Micki Grant"
+      person_id: "79504"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Micki Grant"
+      person_id: "79504"
     - department: "direction"
       role: "choreographer"
       name: "George Faison"
@@ -187,6 +223,18 @@ people:
       role: "Lighting Design"
       name: "B J Sammler"
       person_id: "7935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard A Miller"
+      person_id: "92452"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edna Watson"
+      person_id: "27578"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "B J Sammler"
+      person_id: "7935"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -225,6 +273,33 @@ people:
     - role: "Press Representative"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Donald Tirabassi"
+      person_id: "24390"
+    - role: "Assistant Stage Manager"
+      name: "Marie Thomas"
+      person_id: "73720"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Associate"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Press Associate"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "Assistant Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "drums"
       performer: "Herb Lovell"
@@ -253,6 +328,18 @@ people:
     - instrument: "Guitar and flute"
       performer: "Rudy Stevenson"
       person_id: "96827"
+      chair: null
+    - instrument: "Guitar, flute"
+      performer: "Rudy Stevenson"
+      person_id: "96827"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jon Lucien"
+      person_id: "ibdbp-jonlucien"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Billy Butler"
+      person_id: "11475"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -383,11 +470,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -405,10 +490,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -463,7 +548,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Alberta Bradford | Understudy/Swing |
+| Performer | Leona Johnson | Understudy/Swing |
+| Performer | Marie Thomas | Understudy/Swing |
+| Performer | Ben Harney | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -479,6 +569,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Micki Grant |
+| Lyricist | Micki Grant |
 | Musical Director | Danny Holgate |
 | lyricist | Micki Grant |
 
@@ -496,8 +588,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edna Watson |
+| Costume Designer | Edna Watson |
 | Lighting Design | B J Sammler |
+| Lighting Designer | B J Sammler |
 | Scenic Design | Richard A Miller |
+| Scenic Designer | Richard A Miller |
 | costume designer | Edna Watson |
 | lighting designer | B J Sammler |
 | scenic designer | Richard A Miller |
@@ -515,6 +610,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, The Blaine Thompson Company |
+| Assistant Press Representative | Maria Cristina Pucci |
+| Assistant Stage Manager | Marie Thomas |
+| Company Manager | Donald Tirabassi |
+| General Manager | Gatchell & Neufeld, Ltd. |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Press Associate | Harriett Trachtenberg, Henry Luhrman |
 | Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Stage Manager | Robert Moeser |
 | press representative | Harriett Trachtenberg |
@@ -524,9 +626,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | John Lucien |
+| Bass | John Lucien, Jon Lucien |
 | Drums | Danny Holgate, Herb Lovell |
+| Guitar | Billy Butler |
 | Guitar and flute | Rudy Stevenson |
+| Guitar, flute | Rudy Stevenson |
 | bass | John Lucien |
 | drums | Herb Lovell |
 | guitar and flute | Rudy Stevenson |
@@ -579,17 +683,17 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Bother Me, I Can't Cope](https://en.wikipedia.org/wiki/Don%27t_Bother_Me%2C_I_Can%27t_Cope) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dont-bother-me-i-cant-cope-3533): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

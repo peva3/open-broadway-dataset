@@ -155,6 +155,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Trish, Woman Patient, Doctors One Through Six"
+      performer: "Margo Skinner"
+      person_id: "ibdbp-margoskinner"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -170,6 +176,14 @@ people:
       role: "Playwright"
       name: "Craig Lucas"
       person_id: "19977"
+    - department: "writing"
+      role: "Writer"
+      name: "Craig Lucas"
+      person_id: "19977"
+    - department: "writing"
+      role: "Playwright Assistant"
+      name: "Marc Parees"
+      person_id: "72037"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -254,6 +268,14 @@ people:
       role: "Second Stage Executive Director"
       name: "Timothy J. McClimon"
       person_id: "pbp-timothyjmcclimon"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -318,6 +340,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Justin Townsend"
       person_id: "61605"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Second Stage Theatre"
@@ -398,6 +456,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,10 +625,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -612,6 +688,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Lloyd; Man in Ski Mask; Roy; Talk Show Host; Tim Timko; Tom; Tom Jr. | Curtis Mark Williams | Understudy/Swing |
 | Pooty; Rachel; Sue | Jennifer Mudge | Understudy/Swing |
+| Trish, Woman Patient, Doctors One Through Six | Margo Skinner | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -635,10 +712,11 @@ No music credits recorded.
 | MTC Casting Director | David Caparelliotis |
 | MTC Director of Artistic Development | Paige Evans |
 | MTC Director of Artistic Operactions | Mandy Greenfield |
+| MTC Director of Artistic Operations | Mandy Greenfield |
 | MTC Director of Artistic Production | Michael Bush |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jennifer Zaslow |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | MTC Technical Director | William Mohney |
 | Second Stage Artistic Director | Carole Rothman |
 | Second Stage Executive Director | Timothy J. McClimon |
@@ -655,14 +733,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Design | Justin Townsend |
 | Assistant Lighting Designer | Justin Townsend |
+| Assistant Scenic Design | Warren Karp |
 | Assistant Set Designer | Warren Carp |
+| Associate Sound Design | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
+| Original Music and Sound Design | David Van+Tieghem |
+| Scenic Designer | Allen Moyer |
 | Sound Design | David Van+Tieghem |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | Justin Townsend |
 | assistant scenic designer | Warren Karp |
@@ -685,7 +772,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | SpotCo |
-| Casting | The TRC Company |
+| Casting | David Caparelliotis, Nancy Piccione, Tara Rubin, The TRC Company |
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Seth Shepsle |
@@ -693,7 +780,8 @@ No music credits recorded.
 | MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Ryan McMahon |
 | Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
+| Press Associate | Aaron Meier, Jim Byk |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jill Cordle |
 | casting | Tara Rubin |
@@ -772,6 +860,7 @@ Several years later, Rachel has started a new life and become a therapist. The w
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Reckless (1995 film)](https://en.wikipedia.org/wiki/Reckless_%281995_film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/reckless-376882): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -315,6 +315,26 @@ people:
       role: "Vocal Arrangements"
       name: "Marvin Laird"
       person_id: "75475"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Marvin Laird"
+      person_id: "75475"
     - department: "direction"
       role: "choreographer"
       name: "Arthur Faria"
@@ -331,6 +351,14 @@ people:
       role: "Choreographer"
       name: "Arthur Faria"
       person_id: "6989"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Joel Czarlinsky"
+      person_id: "pbp-joelczarlinsky"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Debbie Bier Prouty"
+      person_id: "22627"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -369,6 +397,26 @@ people:
       person_id: "562"
     - department: "design"
       role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
       name: "Joe Tubens"
       person_id: "56528"
   producers:
@@ -427,6 +475,15 @@ people:
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
+    - role: "Company Manager"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "Production Stage Manager"
+      name: "Robert Straus"
+      person_id: "ibdbp-robertstraus"
+    - role: "Advertising"
+      name: "Interart Marketing & Advertising"
+      person_id: "ibdbp-interartmarketingadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -597,9 +654,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Yolanda Segovia |
+| Composer | Walter Marks |
+| Lyricist | Walter Marks |
 | Music Orchestrations | Bill Byers |
-| Musical Director | Joseph Stecko |
+| Music orchestrated by | Bill Byers |
+| Musical Director | Joseph Stecko, Marvin Laird |
 | Vocal Arrangements | Marvin Laird |
+| Vocal arrangements by | Marvin Laird |
 | assistant conductor | Yolanda Segovia |
 | composer | Walter Marks |
 | dance music arranger | Marvin Laird |
@@ -610,6 +671,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Debbie Bier Prouty, Joel Czarlinsky |
 | Choreographer | Arthur Faria |
 | Director | Donald Driver |
 | choreographer | Arthur Faria |
@@ -620,10 +682,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Alvin Colt |
 | hair designer | Joe Tubens |
 | lighting designer | Roger Morgan |
@@ -641,12 +708,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
+| Advertising | Interart, Interart Marketing & Advertising |
 | Assistant Stage Manager | Joel Tropper |
-| Company Manager | Sally Campbell Morse |
+| Company Manager | Sally Campbell, Sally Campbell Morse |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Gifford / Wallace, Inc. |
-| Production Stage Manager | Robert V Straus |
+| Production Stage Manager | Robert Straus, Robert V Straus |
 | Stage Manager | John Actman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Joel Tropper |
@@ -713,4 +780,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/broadway-follies-4101): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

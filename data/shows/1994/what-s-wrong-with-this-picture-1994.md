@@ -149,6 +149,10 @@ people:
       role: "Incidental Music"
       name: "Mel Marvin"
       person_id: "78018"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mel Marvin"
+      person_id: "78018"
     - department: "writing"
       role: "Writer"
       name: "Donald Margulies"
@@ -245,6 +249,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Jean Paul Szczepanski"
       person_id: "53841"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "David Stone"
@@ -270,6 +294,9 @@ people:
     - role: "Associate Producer"
       name: "Ruth Kalkstein"
       person_id: "97248"
+    - role: "Producer"
+      name: "Albert Nocciolino"
+      person_id: "ibdbp-albertnocciolino"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -325,6 +352,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,6 +504,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Mel Marvin |
+| Incidental music by | Mel Marvin |
 | composer (incidental music) | Mel Marvin |
 
 ## Direction and Choreography
@@ -488,10 +525,15 @@ No guest appearances recorded.
 | Assistant Scenic Design | David Stein, Deborah Jensen |
 | Associate Sound Design | Tom Clark |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Sue Gandy |
 | assistant lighting designer | Jean Paul Szczepanski |
 | assistant scenic designer | David Stein |
@@ -507,7 +549,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ruth Kalkstein |
-| Producer | Al Nocciolino, Betsy Dollinger, David Stone, The Booking Office, Inc |
+| Producer | Al Nocciolino, Albert Nocciolino, Betsy Dollinger, David Stone, The Booking Office, Inc |
 | associate producer | Ruth Kalkstein |
 | producer | David Stone |
 | producer (in association with) | Ted Snowdon |
@@ -516,12 +558,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Laura Green, Sammy Ledbetter |
-| General Manager | Marc Routh, Richard Frankel |
+| General Manager | Marc Routh, Richard Frankel, Richard Frankel Productions |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Michael Ritchie |
 | Stage Manager | Barnaby Harris |
 | advertising | Inc. Serino Coyne |
@@ -592,4 +634,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/whats-wrong-with-this-picture-brooks-atkinson-theatre-vault-0000008005): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whats-wrong-with-this-picture-4279): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

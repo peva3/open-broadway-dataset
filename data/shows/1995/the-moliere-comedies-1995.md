@@ -30,42 +30,113 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
+    - character: "Sganarelle brother to Ariste and guardian to Isabelle"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ergaste valet to Valère"
       performer: "David Aaron Baker"
       person_id: "21471"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Lisette maid to Léonor"
       performer: "Suzanne Bertish"
       person_id: "102304"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Isabelle Léonor's sister and Sganarelle's ward"
+      performer: "Patricia Dunnock"
+      person_id: "86972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Léonor Isabelle's sister and Ariste's ward"
+      performer: "Cheryl Gaysunas"
+      person_id: "17501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valère Isabelle's lover"
       performer: "Malcolm Gets"
       person_id: "71761"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Notary"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ariste guardian to Léonor"
       performer: "Remak Ramsay"
       person_id: "92101"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Magistrate"
       performer: "Reg Rogers"
       person_id: "91966"
       billing: null
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Attendant"
+      performer: "Jeff Stafford"
+      person_id: "ibdbp-jeffstafford"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lisette"
+      performer: "April Black"
+      person_id: "6416"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariste"
+      performer: "Denis Holmes"
+      person_id: "22939"
+      covers: null
+      start: null
+      end: null
+    - character: "Léonor, Isabelle"
+      performer: "Elizabeth Rainer"
+      person_id: "ibdbp-elizabethrainer"
+      covers: null
+      start: null
+      end: null
+    - character: "Sganarelle"
+      performer: "Reg Rogers"
+      person_id: "91966"
+      covers: null
+      start: null
+      end: null
+    - character: "Ergaste, Magistrate"
+      performer: "Nick Sullivan"
+      person_id: "84720"
+      covers: null
+      start: null
+      end: null
+    - character: "Valère, Notary, Attendant"
+      performer: "Daniel Travis"
+      person_id: "ibdbp-danieltravis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,8 +144,68 @@ people:
       role: "playwright"
       name: "Molière"
       person_id: "81485"
-  producers: []
-  crew: []
+    - department: "direction"
+      role: "Director"
+      name: "Michael Langham"
+      person_id: "78877"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Sound Designer"
+      name: "One Dream Sound"
+      person_id: "ibdbp-onedreamsound"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+  producers:
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
+  crew:
+    - role: "Roundabout General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "Production Stage Manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Stage Manager"
+      name: "Jana Llynn"
+      person_id: "ibdbp-janallynn"
+    - role: "Casting"
+      name: "Pat McCorkle"
+      person_id: "86830"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Nappi / Eliran Advertising, Ltd."
+      person_id: "pbp-nappieliranadvertisingltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -112,7 +243,7 @@ awards:
     result: "nominated"
     recipient: "Brian Bedford"
     recipient_type: "person"
-    person_id: null
+    person_id: "12802"
     productions:
       - "The Moliere Comedies"
     production_ids:
@@ -156,13 +287,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -206,17 +334,29 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Unnamed role | Suzanne Bertish |
-| Unnamed role | David Aaron Baker |
-| Unnamed role | Malcolm Gets |
-| Unnamed role | Reg Rogers |
-| Unnamed role | Remak Ramsay |
+| Ariste guardian to Léonor | Remak Ramsay |
+| Attendant | Jeff Stafford |
+| Ergaste valet to Valère | David Aaron Baker |
+| Isabelle Léonor's sister and Sganarelle's ward | Patricia Dunnock |
+| Lisette maid to Léonor | Suzanne Bertish |
+| Léonor Isabelle's sister and Ariste's ward | Cheryl Gaysunas |
+| Magistrate | Reg Rogers |
+| Notary | Denis Holmes |
+| Sganarelle brother to Ariste and guardian to Isabelle | Brian Bedford |
+| Valère Isabelle's lover | Malcolm Gets |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariste | Denis Holmes | Understudy/Swing |
+| Ergaste, Magistrate | Nick Sullivan | Understudy/Swing |
+| Lisette | April Black | Understudy/Swing |
+| Léonor, Isabelle | Elizabeth Rainer | Understudy/Swing |
+| Sganarelle | Reg Rogers | Understudy/Swing |
+| Valère, Notary, Attendant | Daniel Travis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -232,19 +372,39 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Michael Langham |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Ann Hould Ward |
+| Hair Designer | David H Lawrence |
+| Lighting Designer | Richard Nelson |
+| Scenic Designer | Douglas Stein |
+| Sound Designer | Douglas J Cuomo, One Dream Sound |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | The Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | Pat McCorkle |
+| Company Manager | Denys Baker |
+| General Press Representative | Boneau  Bryan Brown |
+| Production Stage Manager | Lori M Doyle |
+| Roundabout General Manager | Ellen Richard |
+| Stage Manager | Jana Llynn |
 
 ## Orchestra
 
@@ -280,17 +440,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-moliere-comedies-12594): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

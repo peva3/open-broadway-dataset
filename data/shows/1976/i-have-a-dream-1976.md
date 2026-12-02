@@ -110,6 +110,10 @@ people:
       role: "Director"
       name: "Robert Greenwald"
       person_id: "94174"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Amy Bloch"
+      person_id: "4339"
     - department: "design"
       role: "scenic designer"
       name: "Donald Harris"
@@ -132,6 +136,18 @@ people:
       person_id: "103429"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Harris"
+      person_id: "24263"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Terence Tam Soon"
+      person_id: "103429"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -205,6 +221,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,6 +341,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Amy Bloch |
 | Director | Robert Greenwald |
 | assistant to the director | Amy Bloch |
 | director | Robert Greenwald |
@@ -331,8 +351,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Terence Tam Soon |
+| Costume Designer | Terence Tam Soon |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Donald Harris |
+| Scenic Designer | Donald Harris |
 | costume designer | Terence Tam Soon |
 | lighting designer | Martin Aronstein |
 | scenic designer | Donald Harris |
@@ -352,7 +375,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Company Manager | Ronald Bruguiere |
 | East Coast Casting | Johnson Liff Associates |
 | General Manager | James Walsh |
@@ -415,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-have-a-dream-3857): opening-night credits, orchestra and understudies.

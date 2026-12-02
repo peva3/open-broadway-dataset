@@ -188,6 +188,18 @@ people:
       role: "Lighting Design"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -259,6 +271,9 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -389,8 +404,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franne Lee |
+| Costume Designer | Franne Lee |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | costume designer | Franne Lee |
 | lighting designer | Ken Billington |
 | scenic designer | Eugene Lee |
@@ -408,7 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Casting | Elizabeth R Woodman |
 | General Manager | Jay Kingwill |
 | General Press Representative | Max Eisen |
@@ -467,3 +485,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/some-of-my-best-friends-4020): opening-night credits, orchestra and understudies.

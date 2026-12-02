@@ -513,7 +513,7 @@ people:
       person_id: "pbp-martagryb"
     - role: "Hispanic Market Publicity"
       name: "Creative Link"
-      person_id: "pbp-creativelink"
+      person_id: "ibdbp-creativelink"
     - role: "Press Representative"
       name: "Blanca Lassalle"
       person_id: "pbp-blancalassalle"
@@ -933,10 +933,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

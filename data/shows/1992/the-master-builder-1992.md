@@ -220,6 +220,26 @@ people:
       role: "Hair Design"
       name: "Robert Fama"
       person_id: "94086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -233,6 +253,9 @@ people:
     - role: "Producer"
       name: "National Actors Theatre"
       person_id: "pbp-nationalactorstheatre"
+    - role: "Producer"
+      name: "National Actors Theatre (Tony Randall, Founder and Artistic Director)"
+      person_id: "ibdbp-nationalactorstheatretonyrandallfounderandartisticdirector"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -276,6 +299,12 @@ people:
     - role: "National Actors Theatre Advertising"
       name: "Ziff Marketing"
       person_id: "112590"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -453,10 +482,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Robert Fama |
+| Hair Designer | Robert Fama |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -468,7 +502,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Manny Kladitis |
-| Producer | National Actors Theatre |
+| Producer | National Actors Theatre, National Actors Theatre (Tony Randall, Founder and Artistic Director) |
 | executive producer | Manny Kladitis |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -478,8 +512,8 @@ No music credits recorded.
 | --- | --- |
 | Casting | Georgianne Walken, Sheila Jaffe |
 | Company Manager | Erich Hamner |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | National Actors Theatre Advertising | Ziff Marketing |
 | Production Stage Manager | Glen Gardali |
 | Stage Manager | Joe McGuire |
@@ -543,4 +577,5 @@ During the construction of his most recent project — a new home for himself an
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Master Builder](https://en.wikipedia.org/wiki/The_Master_Builder) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-master-builder-4667): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

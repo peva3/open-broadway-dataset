@@ -157,6 +157,22 @@ people:
       role: "Sound Design"
       name: "Chuck London"
       person_id: "18221"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London"
+      person_id: "18221"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -234,6 +250,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Assistant Stage Manager"
+      name: "John Weeks"
+      person_id: "58802"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Bryant Montiro"
+      person_id: "ibdbp-bryantmontiro"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -529,10 +557,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -611,9 +639,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Chuck London |
+| Sound Designer | Chuck London |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -632,12 +664,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Assistant Stage Manager | John F Weeks |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant Stage Manager | John F Weeks, John Weeks |
 | Company Manager | Mark Andrews |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Bill Miller, Bryan Montiro, Helen Stern, Joseph M. Santi, Robert Ganshaw, Ted Killmer, Warren Knowlton |
+| Press Representative | Bill Miller, Bryan Montiro, Bryant Montiro, Helen Stern, Joseph M. Santi, Robert Ganshaw, Ted Killmer, Warren Knowlton |
 | Production Stage Manager | Fred Reinglas |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John Weeks |
@@ -717,5 +749,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Talley's Folly](https://en.wikipedia.org/wiki/Talley%27s_Folly) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/talleys-folly-3685): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

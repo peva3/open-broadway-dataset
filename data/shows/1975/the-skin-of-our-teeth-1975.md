@@ -412,6 +412,22 @@ people:
       role: "Wigs styled"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Wigs styled by"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -480,6 +496,12 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Company Manager"
+      name: "James Mennen"
+      person_id: "51914"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,10 +671,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franne Lee |
+| Costume Designer | Franne Lee |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Projection Consultant | Jane Reisman |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | Wigs styled | Lyn Quiyou |
+| Wigs styled by | Lyn Quiyou |
 | costume designer | Franne Lee |
 | lighting designer | Ken Billington |
 | projection consultant | Jane Reisman |
@@ -672,9 +698,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Betty Lynd, Steven Kelly |
 | Casting | Terry Fay |
+| Company Manager | James Mennen |
 | General Manager | Leonard Soloway |
 | General Press Representative | Betty Lee Hunt |
 | Production Stage Manager | Martin Herzer |
@@ -737,3 +764,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Skin of Our Teeth](https://en.wikipedia.org/wiki/The_Skin_of_Our_Teeth) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-skin-of-our-teeth-mark-hellinger-theatre-vault-0000005791): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-skin-of-our-teeth-3753): opening-night credits, orchestra and understudies.

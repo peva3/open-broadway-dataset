@@ -64,6 +64,10 @@ people:
       role: "Music Orchestrations / Special Arrangements"
       name: "Eva C Brooks"
       person_id: "32580"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Eva C Brooks"
+      person_id: "32580"
     - department: "writing"
       role: "playwright"
       name: "Philip Hayes Dean"
@@ -76,6 +80,10 @@ people:
       role: "Playwright"
       name: "Philip Hayes Dean"
       person_id: "89740"
+    - department: "writing"
+      role: "Writer"
+      name: "Phillip Hayes Dean"
+      person_id: "89913"
     - department: "direction"
       role: "choreographer"
       name: "Dianne McIntyre"
@@ -92,6 +100,10 @@ people:
       role: "Original Choreography"
       name: "Dianne McIntyre"
       person_id: "23428"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dianne McIntyre"
+      person_id: "23428"
     - department: "design"
       role: "lighting designer"
       name: "Shirley Prendergast"
@@ -106,6 +118,14 @@ people:
       person_id: "99946"
     - department: "design"
       role: "Sound Design"
+      name: "Tom Gould"
+      person_id: "105413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Sound Designer"
       name: "Tom Gould"
       person_id: "105413"
   producers:
@@ -167,7 +187,17 @@ people:
     - role: "Advertising"
       name: "Kelrom Agency Inc."
       person_id: "pbp-kelromagencyinc"
-  orchestra: []
+    - role: "General Press Representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
+    - role: "Advertising"
+      name: "Kelrom Agency"
+      person_id: "63118"
+  orchestra:
+    - instrument: "Piano courtesy of"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -216,7 +246,6 @@ flags:
   - "no-understudies"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -293,6 +322,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations / Special Arrangements | Eva C Brooks |
+| Music orchestrated by | Eva C Brooks |
 | Musical Director | Ernie Scott |
 | music arranger | Ernie Scott |
 | orchestrator | Eva C Brooks |
@@ -301,6 +331,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dianne McIntyre |
 | Director | Harold Scott |
 | Original Choreography | Dianne McIntyre |
 | choreographer | Dianne McIntyre |
@@ -311,7 +342,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Shirley Prendergast |
+| Lighting Designer | Shirley Prendergast |
 | Sound Design | Tom Gould |
+| Sound Designer | Tom Gould |
 | lighting designer | Shirley Prendergast |
 | sound designer | Tom Gould |
 
@@ -328,10 +361,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Kelrom Agency Inc. |
+| Advertising | Kelrom Agency, Kelrom Agency Inc. |
 | Company Manager | Jonathan Shulman |
 | General Manager | Paul Morer |
-| General Press Representative | David P Rothenberg |
+| General Press Representative | David P Rothenberg, David Rothenberg Associates |
 | Press Representative | David Gersten, David Lotz, Meg Gordean, Peter Webb |
 | Production Stage Manager | Doug Hosney |
 | advertising | Kelrom Agency |
@@ -342,7 +375,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano courtesy of | Steinway & Sons |
 
 ## Other Credits
 
@@ -392,7 +427,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -404,4 +438,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paul Robeson](https://en.wikipedia.org/wiki/Paul_Robeson) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paul-robeson-4319): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

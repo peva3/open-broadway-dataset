@@ -49,12 +49,20 @@ people:
       role: "Conductor"
       name: "Stan Freeman"
       person_id: "100787"
+    - department: "music"
+      role: "Conductor"
+      name: "Burt Bacharach"
+      person_id: "13537"
     - department: "design"
       role: "lighting designer"
       name: "Joe Davis"
       person_id: "56287"
     - department: "design"
       role: "Lighting Design"
+      name: "Joe Davis"
+      person_id: "56287"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Joe Davis"
       person_id: "56287"
   producers:
@@ -131,6 +139,15 @@ people:
     - role: "Mark Hellinger Theatre General Manager"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "House Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Company Manager"
+      name: "Clayton Coots"
+      person_id: "18927"
+    - role: "Production Stage Manager"
+      name: "Tony Chardet"
+      person_id: "105860"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -235,7 +252,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Conductor | Stan Freeman |
+| Conductor | Burt Bacharach, Stan Freeman |
 | conductor | Burt Bacharach |
 
 ## Direction and Choreography
@@ -247,6 +264,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Joe Davis |
+| Lighting Designer | Joe Davis |
 | lighting designer | Joe Davis |
 
 ## Producing and Management
@@ -264,13 +282,14 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Casting | Linda Otto |
-| Company Manager | Clayton Cootes |
+| Company Manager | Clayton Cootes, Clayton Coots |
 | General Manager | Roy A Somlyo |
 | General Press Representative | John Springer Associates |
+| House Manager | Leonard Soloway |
 | Lunt-Fontanne Theatre General Manager | Arthur Rubin |
 | Mark Hellinger Theatre General Manager | Arthur Rubin |
 | Press Representative | Louise Weiner |
-| Production Stage Manager | Anthony Chardet, Bennett Thomson |
+| Production Stage Manager | Anthony Chardet, Bennett Thomson, Tony Chardet |
 | Stage Manager | Daniel Broun |
 | advertising | Ingram Ash |
 | casting | Linda Otto |
@@ -330,3 +349,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marlene-dietrich-2955): opening-night credits, orchestra and understudies.

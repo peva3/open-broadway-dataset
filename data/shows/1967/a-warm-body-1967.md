@@ -141,6 +141,10 @@ people:
       role: "Director"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Gerald Thomas"
+      person_id: "ibdbp-geraldthomas"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -161,6 +165,18 @@ people:
       role: "Costume Design"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert T Williams"
+      person_id: "94871"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert T Williams"
+      person_id: "94871"
   producers:
     - role: "producer"
       name: "Jeff Britton"
@@ -184,6 +200,15 @@ people:
     - role: "General Press Representative"
       name: "Marian Graham"
       person_id: "73202"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant Press Representative"
+      name: "MJ Boyer"
+      person_id: "70875"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -303,6 +328,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Gerald Thomas |
 | Director | Porter Van Zandt |
 | director | Porter Van Zandt |
 
@@ -311,8 +337,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Robert T Williams |
+| Lighting Designer | Robert T Williams |
 | Scenic Design | Robert T Williams |
+| Scenic Designer | Robert T Williams |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Robert T Williams |
 
@@ -327,6 +356,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Press Representative | MJ Boyer |
+| General Manager | Al Goldin |
 | General Press Representative | David Lipsky, Marian Graham |
 | Production Stage Manager | Tom Sawyer |
 | Stage Manager | Mark Healy |
@@ -371,3 +403,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-warm-body-2938): opening-night credits, orchestra and understudies.

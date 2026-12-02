@@ -344,12 +344,20 @@ people:
       role: "Orchestrations"
       name: "Rick Bassett"
       person_id: "93309"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Rick Bassett"
+      person_id: "93309"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -408,6 +416,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -480,6 +492,26 @@ people:
       role: "Associate Special Effects Designer"
       name: "Dominic McGill"
       person_id: "pbp-dominicmcgill"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -545,6 +577,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Company Manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -849,10 +887,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -954,6 +992,7 @@ No guest appearances recorded.
 | Conductor | Kimberly Grigsby |
 | Musical Director | Kimberly Grigsby |
 | Orchestrations | Rick Bassett |
+| Orchestrator | Rick Bassett |
 | conductor | Kimberly Grigsby |
 | orchestrator | Rick Bassett |
 
@@ -968,6 +1007,7 @@ No guest appearances recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
 | LCT Dramaturg and Director, LCT Directors Lab | Anne Cattaneo |
 | director | Nicholas Hytner |
@@ -985,11 +1025,16 @@ No guest appearances recorded.
 | Assistant Sound Design | Chris Todd |
 | Associate Special Effects Designer | Dominic McGill |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Consultant | Naomi Donne |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Scott Stauffer |
+| Sound Designer | Scott Stauffer |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Catherine Zuber |
 | lighting designer | Natasha Katz |
 | make-up consultant | Naomi Donne |
@@ -1016,7 +1061,8 @@ No guest appearances recorded.
 | Assistant General Manager | Andrew Flatt |
 | Assistant Production Manager | Paul Smithyman |
 | Assistant Stage Manager | Lisa Iacucci |
-| Company Manager | Mala Yee Mosher |
+| Company Manager | Mala Mosher, Mala Yee Mosher |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
@@ -1127,6 +1173,7 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twelfth-night-4732): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

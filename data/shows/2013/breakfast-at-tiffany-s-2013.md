@@ -293,6 +293,10 @@ people:
       role: "Stage Adaptation"
       name: "Richard Greenberg"
       person_id: "92776"
+    - department: "writing"
+      role: "Stage Adaptation by"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "associate director"
       name: "Scott Faris"
@@ -421,6 +425,66 @@ people:
       role: "Assistant to the Projection Designer"
       name: "Timothy Reed"
       person_id: "105094"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Colleen Atwood"
+      person_id: "19346"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Angela M Kahler"
+      person_id: "4966"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Geoffrey Thomas"
@@ -461,6 +525,9 @@ people:
     - role: "Associate Producer"
       name: "Adam Parr"
       person_id: "pbp-adamparr"
+    - role: "Producer"
+      name: "Colin Ingram & Donovan Mannato"
+      person_id: "ibdbp-coliningramdonovanmannato"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -505,6 +572,30 @@ people:
       name: "SpotCo"
       person_id: "pbp-spotco"
     - role: "Integrated Marketing & Sponsorships"
+      name: "Indomitable Entertainment"
+      person_id: "pbp-indomitableentertainment"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Casting"
+      name: "Zoe E. Rotter, C.S.A."
+      person_id: "ibdbp-zoeerottercsa"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website and Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Integrated Marketing and Sponsorships"
       name: "Indomitable Entertainment"
       person_id: "pbp-indomitableentertainment"
   orchestra: []
@@ -721,18 +812,31 @@ No music credits recorded.
 | Assistant Costume Designer | Angela Kahler |
 | Assistant Projection Designer | Olivia Sebesky |
 | Assistant to the Projection Designer | Timothy Reed |
+| Associate Costume Design | Angela M Kahler, Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Projection Design | Michael Clark |
 | Associate Projection Designer | Michael Clark |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Set Designer | Erica Hemminger |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Colleen Atwood |
+| Costume Designer | Colleen Atwood |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Original Music and Sound Design | Michael Bodeen, Rob Milburn |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | costume designer | Colleen Atwood |
 | lighting designer | Peter Ackerman |
 | make-up designer | J Roy Helland |
@@ -747,7 +851,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Adam Parr, Ilene Starger, May Chu, Michael Fong/John Schmidt, Robert L. Hutt |
 | Lead Producer | Colin Ingram |
-| Producer | Dominic Ianno, Donovan Mannato, Geoffrey Thomas, Paul Edwards, Stephane Bibeau |
+| Producer | Colin Ingram & Donovan Mannato, Dominic Ianno, Donovan Mannato, Geoffrey Thomas, Paul Edwards, Stephane Bibeau |
 | producer | Geoffrey Thomas |
 | producer (in association with) | Ilene Starger |
 
@@ -755,15 +859,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Michelle Heller |
 | Associate General Manager | Steve Dow |
+| Casting | Ilene Starger C.S.A., Zoe E. Rotter, C.S.A. |
 | Company Manager | Kate Egan |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | DKC/O&amp;M |
 | Integrated Marketing & Sponsorships | Indomitable Entertainment |
-| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Integrated Marketing and Sponsorships | Indomitable Entertainment |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | J Philip Bassett |
+| Website and Interactive Marketing | SPOTCo, Inc. |
 | Website/Interactive Marketing | SpotCo |
 | general manager | Bespoke Theatricals |
 | props supervisor | Kathy Fabian |
@@ -829,4 +939,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Breakfast at Tiffany's](https://en.wikipedia.org/wiki/Breakfast_at_Tiffany%27s) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/breakfast-at-tiffanys-493872): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -359,6 +359,118 @@ people:
       start: null
       end: null
       note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Becca Ayers"
+      person_id: "8961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Mary Bacon"
+      person_id: "75575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Gerard Canonico"
+      person_id: "40029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Jenn Colella"
+      person_id: "54409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Adam Halpin"
+      person_id: "785"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Mykal Kilgore"
+      person_id: "pbp-mykalkilgore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Stephen Kunken"
+      person_id: "101317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Tamika Lawrence"
+      person_id: "103010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Carrie Manolakos"
+      person_id: "15125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Ken Marks"
+      person_id: "63192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Jason Tam"
+      person_id: "53200"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Brenda Wehle"
+      person_id: "12730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Natalie Weiss"
+      person_id: "83860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Tim Young"
+      person_id: "105014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Virtual Community Voice Recorded voice only"
+      performer: "Remy Zaken"
+      person_id: "92114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zoe Murphy - ?"
+      performer: "Gabrielle Carrubba"
+      person_id: "ibdbp-gabriellecarrubba"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Larry Murphy"
       performer: "Asa Somers"
@@ -387,6 +499,168 @@ people:
     - character: "Alana Beck; Zoe Murphy"
       performer: "Olivia Puckett"
       person_id: "86022"
+      covers: null
+      start: null
+      end: null
+    - character: "Connor Murphy, Evan Hansen, Jared Kleinman"
+      performer: "Roman Banks"
+      person_id: "pbp-romanbanks"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Murphy, Heidi Hansen"
+      performer: "Jessica Bogart"
+      person_id: "pbp-jessicabogart"
+      covers: null
+      start: null
+      end: null
+    - character: "Jared Kleinman, Connor Murphy"
+      performer: "Dan Macke"
+      person_id: "pbp-danmacke"
+      covers: null
+      start: null
+      end: null
+    - character: "Zoe Murphy, Alana Beck"
+      performer: "Talia Simone Robinson"
+      person_id: "pbp-taliasimonerobinson"
+      covers: null
+      start: null
+      end: null
+    - character: "Evan Hansen, Connor Murphy, Jared Kleinman"
+      performer: "Ben Levi Ross"
+      person_id: "pbp-benleviross"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck, Zoe Murphy"
+      performer: "Kaitlyn Santa Juana"
+      person_id: "pbp-kaitlynsantajuana"
+      covers: null
+      start: null
+      end: null
+    - character: "Evan Hansen, Connor Murphy, Jared Kleinman"
+      performer: "Josh Strobl"
+      person_id: "pbp-joshstrobl"
+      covers: null
+      start: null
+      end: null
+    - character: "Heidi Hansen, Cynthia Murphy"
+      performer: "Nicole Van Giesen"
+      person_id: "84798"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Murphy"
+      performer: "Ben Davis"
+      person_id: "9164"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Murphy"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry Murphy"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Jared Kleinman, Evan Hansen, Connor Murphy"
+      performer: "Stephen Christopher Anthony"
+      person_id: "pbp-stephenchristopheranthony"
+      covers: null
+      start: null
+      end: null
+    - character: "Zoe Murphy"
+      performer: "Mallory Bechtel"
+      person_id: "pbp-mallorybechtel"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck"
+      performer: "Phoenix Best"
+      person_id: "89985"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Murphy, Heidi Hansen"
+      performer: "Lisa Brescia"
+      person_id: "67962"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck, Zoe Murphy"
+      performer: "Gabrielle Carrubba"
+      person_id: "ibdbp-gabriellecarrubba"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck, Zoe Murphy"
+      performer: "Lorna Courtney"
+      person_id: "68681"
+      covers: null
+      start: null
+      end: null
+    - character: "Zoe Murphy"
+      performer: "Samantha Blaire Cutler"
+      person_id: "ibdbp-samanthablairecutler"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck"
+      performer: "Cameron Anika Hill"
+      person_id: "pbp-cameronanikahill"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Suzy Jane Hunt"
+      person_id: "pbp-suzyjanehunt"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck, Zoe Murphy"
+      performer: "Zoe Jensen"
+      person_id: "pbp-zoejensen"
+      covers: null
+      start: null
+      end: null
+    - character: "Heidi Hansen, Cynthia Murphy"
+      performer: "Jane Pfitsch"
+      person_id: "52718"
+      covers: null
+      start: null
+      end: null
+    - character: "Evan Hansen, Connor Murphy, Jared Kleinman"
+      performer: "Sam Primack"
+      person_id: "pbp-samprimack"
+      covers: null
+      start: null
+      end: null
+    - character: "Cynthia Murphy, Heidi Hansen"
+      performer: "Jessica Rush"
+      person_id: "55201"
+      covers: null
+      start: null
+      end: null
+    - character: "Jared Kleinman"
+      performer: "Nick Sacks"
+      person_id: "ibdbp-nicksacks"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck, Zoe Murphy"
+      performer: "Diamond Essence White"
+      person_id: "pbp-diamondessencewhite"
+      covers: null
+      start: null
+      end: null
+    - character: "Alana Beck, Zoe Murphy"
+      performer: "Maria Wirries"
+      person_id: "pbp-mariawirries"
       covers: null
       start: null
       end: null
@@ -429,6 +703,42 @@ people:
       role: "Additional Orchestrations"
       name: "Christopher Jahnke"
       person_id: "18099"
+    - department: "music"
+      role: "Composer"
+      name: "Benj Pasek"
+      person_id: "pbp-benjpasek"
+    - department: "music"
+      role: "Composer"
+      name: "Justin Paul"
+      person_id: "61590"
+    - department: "music"
+      role: "Lyricist"
+      name: "Benj Pasek"
+      person_id: "pbp-benjpasek"
+    - department: "music"
+      role: "Lyricist"
+      name: "Justin Paul"
+      person_id: "61590"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Justin Paul"
+      person_id: "61590"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ben Cohn"
+      person_id: "9158"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Steven Levenson"
+      person_id: "101675"
     - department: "direction"
       role: "choreographer"
       name: "Danny Mefford"
@@ -613,6 +923,58 @@ people:
       role: "Associate Costume Designer"
       name: "Steven Rotramel"
       person_id: "pbp-stevenrotramel"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "David Bengali"
+      person_id: "pbp-davidbengali"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jessica Creager"
+      person_id: "pbp-jessicacreager"
+    - department: "design"
+      role: "Video/Projection Programmer"
+      name: "Ben Keightley"
+      person_id: "ibdbp-benkeightley"
+    - department: "design"
+      role: "Lead Video/Projection Editor"
+      name: "Andrew Bauer"
+      person_id: "4644"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -731,6 +1093,24 @@ people:
     - role: "Associate Producer"
       name: "Rachel Weinstein"
       person_id: "90884"
+    - role: "Producer"
+      name: "Roger & William Berlind"
+      person_id: "ibdbp-rogerwilliamberlind"
+    - role: "Producer"
+      name: "Bonnie & Kenneth Feld"
+      person_id: "ibdbp-bonniekennethfeld"
+    - role: "Producer"
+      name: "Jere Harris and Darren DeVerna"
+      person_id: "ibdbp-jereharrisanddarrendeverna"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
   crew:
     - role: "production stage manager"
       name: "Judith Schoenfeld"
@@ -840,6 +1220,24 @@ people:
     - role: "Company Manager"
       name: "Holly Sutton"
       person_id: "47160"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "Lindsay Levine, CSA"
+      person_id: "ibdbp-lindsaylevinecsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Insights and Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Interactive & Content Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Keyboard"
       performer: "Ben Cohn"
@@ -2301,10 +2699,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2386,9 +2784,25 @@ No pre-Broadway engagement recorded.
 | Unnamed role | Stephen Christopher Anthony |
 | Unnamed role | Talia Simone Robinson |
 | Unnamed role | Zachary Noah Piser |
+| Virtual Community Voice Recorded voice only | Stephen Kunken |
+| Virtual Community Voice Recorded voice only | Tamika Lawrence |
+| Virtual Community Voice Recorded voice only | Tim Young |
+| Virtual Community Voice Recorded voice only | Brenda Wehle |
+| Virtual Community Voice Recorded voice only | Carrie Manolakos |
+| Virtual Community Voice Recorded voice only | Gerard Canonico |
+| Virtual Community Voice Recorded voice only | Jason Tam |
+| Virtual Community Voice Recorded voice only | Jenn Colella |
+| Virtual Community Voice Recorded voice only | Ken Marks |
+| Virtual Community Voice Recorded voice only | Mary Bacon |
+| Virtual Community Voice Recorded voice only | Adam Halpin |
+| Virtual Community Voice Recorded voice only | Natalie Weiss |
+| Virtual Community Voice Recorded voice only | Becca Ayers |
+| Virtual Community Voice Recorded voice only | Remy Zaken |
+| Virtual Community Voice Recorded voice only | Mykal Kilgore |
 | Zoe | Laura Dreyfuss |
 | Zoe | Olivia Puckett |
 | Zoe Murphy | Laura Dreyfuss |
+| Zoe Murphy - ? | Gabrielle Carrubba |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -2396,11 +2810,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alana Beck | Phoenix Best | Understudy/Swing |
+| Alana Beck | Cameron Anika Hill | Understudy/Swing |
+| Alana Beck, Zoe Murphy | Lorna Courtney | Understudy/Swing |
+| Alana Beck, Zoe Murphy | Gabrielle Carrubba | Understudy/Swing |
+| Alana Beck, Zoe Murphy | Diamond Essence White | Understudy/Swing |
+| Alana Beck, Zoe Murphy | Kaitlyn Santa Juana | Understudy/Swing |
+| Alana Beck, Zoe Murphy | Maria Wirries | Understudy/Swing |
+| Alana Beck, Zoe Murphy | Zoe Jensen | Understudy/Swing |
 | Alana Beck; Zoe Murphy | Olivia Puckett | Understudy/Swing |
+| Connor Murphy, Evan Hansen, Jared Kleinman | Roman Banks | Understudy/Swing |
+| Cynthia Murphy, Heidi Hansen | Jessica Rush | Understudy/Swing |
+| Cynthia Murphy, Heidi Hansen | Lisa Brescia | Understudy/Swing |
+| Cynthia Murphy, Heidi Hansen | Jessica Bogart | Understudy/Swing |
 | Cynthia Murphy; Heidi Hansen | Garrett Long | Understudy/Swing |
+| Evan Hansen, Connor Murphy, Jared Kleinman | Ben Levi Ross | Understudy/Swing |
+| Evan Hansen, Connor Murphy, Jared Kleinman | Josh Strobl | Understudy/Swing |
+| Evan Hansen, Connor Murphy, Jared Kleinman | Sam Primack | Understudy/Swing |
 | Evan Hansen; Jared Kleinman; Connor Murphy | Colton Ryan | Understudy/Swing |
 | Evan Hansen; Jared Kleinman; Connor Murphy | Michael Lee Brown | Understudy/Swing |
+| Heidi Hansen, Cynthia Murphy | Jane Pfitsch | Understudy/Swing |
+| Heidi Hansen, Cynthia Murphy | Nicole Van Giesen | Understudy/Swing |
+| Jared Kleinman | Nick Sacks | Understudy/Swing |
+| Jared Kleinman, Connor Murphy | Dan Macke | Understudy/Swing |
+| Jared Kleinman, Evan Hansen, Connor Murphy | Stephen Christopher Anthony | Understudy/Swing |
+| Larry Murphy | Bradley Dean | Understudy/Swing |
+| Larry Murphy | James Moye | Understudy/Swing |
 | Larry Murphy | Asa Somers | Understudy/Swing |
+| Larry Murphy | Ben Davis | Understudy/Swing |
+| Understudy/Swing | Suzy Jane Hunt | Understudy/Swing |
+| Zoe Murphy | Samantha Blaire Cutler | Understudy/Swing |
+| Zoe Murphy | Mallory Bechtel | Understudy/Swing |
+| Zoe Murphy, Alana Beck | Talia Simone Robinson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2444,10 +2885,16 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Christopher Jahnke |
 | Associate Conductor | Jon Balcourt |
+| Composer | Benj Pasek, Justin Paul |
 | Conductor | Ben Cohn |
+| Lyricist | Benj Pasek, Justin Paul |
 | Music Director | Ben Cohn |
+| Music orchestrated by | Alex Lacamoire |
+| Musical Director | Ben Cohn |
+| Musical Supervisor | Alex Lacamoire |
 | Orchestrations & Additional Arrangements | Alex Lacamoire |
 | Vocal Arrangements & Additional Arrangements | Justin Paul |
+| Vocal arrangements by | Justin Paul |
 | music director | Ben Cohn |
 | music supervisor, orchestrator, additional arrangements | Alex Lacamoire |
 | vocal arranger and additional arrangements | Justin Paul |
@@ -2474,19 +2921,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jessica Creager |
 | Assistant Lighting Designer | Jessica Creager |
+| Associate Costume Design | Heather Neil |
 | Associate Costume Designer | Adrienne Clare Wasserman, Heather Neil, Steven Rotramel |
 | Associate Hair Designer | Daniel Scott Mortensen |
+| Associate Lighting Design | Ken Wills |
 | Associate Lighting Designer | Ken Wills |
+| Associate Projection Design | David Bengali |
 | Associate Projections Designer | Dan Scully, David Bengali |
+| Associate Scenic Design | Amanda Stephens |
 | Associate Scenic Designer | Amanda Stephens, James Burns |
+| Associate Sound Design | Jessica Paz |
 | Associate Sound Designer | Jessica Paz |
 | Costume Design | Emily Rebholz |
+| Costume Designer | Emily Rebholz |
 | Hair Designer | David Brian Brown |
+| Lead Video/Projection Editor | Andrew Bauer |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
+| Video/Projection Programmer | Ben Keightley |
 | costume designer | Emily Rebholz |
 | hair design | David Brian Brown |
 | lighting designer | Japhy Weideman |
@@ -2500,7 +2960,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jayne Hong, Rachel Weinstein |
 | Executive Producer | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
-| Producer | ATG Entertainment, Adam Zotovich, Arielle Tepper, Bob Boyett, Bonnie &amp; Kenneth Feld, Caiola Productions, Caitlin Clements, Colin Callender, Dante Di Loreto, Darren Bagert, David Mirvish, Double Gemini Productions, Eric and Marsi Gardiner, Eva Price, Fakston Productions, FickStern Productions, Freddy De Mann, Harris Karma Productions, Hunter Arnold, Independent Presenters Network, Jeremiah J. Harris &amp; Darren P. Deverna, John Gore Organization, Mickey Liddell, Mike Kriak, On Your Marks Group, Robert Greenblatt, Roger &amp; William Berlind, Roy Furman, Stacey Mindich, The Shubert Organization, Zeilinger Productions |
+| Producer | ATG Entertainment, Adam Zotovich, Ambassador Theatre Group, Arielle Tepper, Arielle Tepper Madover, Bob Boyett, Bonnie & Kenneth Feld, Bonnie &amp; Kenneth Feld, Caiola Productions, Caitlin Clements, Colin Callender, Dante Di Loreto, Darren Bagert, David Mirvish, Double Gemini Productions, Eric and Marsi Gardiner, Eva Price, Fakston Productions, FickStern Productions, Freddy De Mann, Harris Karma Productions, Hunter Arnold, Independent Presenters Network, Jere Harris and Darren DeVerna, Jeremiah J. Harris &amp; Darren P. Deverna, John Gore Organization, Mickey Liddell, Mike Kriak, On Your Marks Group, Robert Greenblatt, Roger & William Berlind, Roger &amp; William Berlind, Roy Furman, Stacey Mindich, The John Gore Organization, The Shubert Organization, Zeilinger Productions |
 | associate producer | Rachel Weinstein |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
@@ -2515,13 +2975,16 @@ No guest appearances recorded.
 | Assistant Stage Manager | Danielle Buccino, J E Nash, Melissa M Spengler |
 | Associate Company Manager | Katie Andrew, Michael Leibring |
 | Associate General Manager | Chris Morey |
-| Casting | Kevin Metzger-Timson, Lindsay Levine, The TRC Company, Xavier Rubiano |
+| Casting | Kevin Metzger-Timson, Lindsay Levine, Lindsay Levine, CSA, Tara Rubin Casting, The TRC Company, Xavier Rubiano |
 | Company Manager | Holly Sutton, Katrina Elliott, Michael Leibring |
 | Digital Marketing | Situation Interactive |
 | General Manager | 101 Productions, Ltd., Chris Morey |
 | General Press Representative | DKC/O&amp;M |
+| Insights and Marketing | Serino Coyne |
+| Interactive & Content Marketing | Situation Interactive |
 | Marketing Partnerships | Rose Polidoro |
-| Press Representative | Chelsea Nachman, Kendall Edwards, Molly Barnett, Rick Miramontez, Sammy Wolfin, grapevine pr |
+| Press Representative | Chelsea Nachman, DKC/O&M, Kendall Edwards, Molly Barnett, Rick Miramontez, Sammy Wolfin, grapevine pr |
+| Production Manager | Juniper Street Productions |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Brendan M. Fay, Kelly Stillwell, Michael McGoff |
@@ -2631,6 +3094,7 @@ Evan and Alana pitch a fundraising campaign on The Connor Project's website, to 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dear Evan Hansen](https://en.wikipedia.org/wiki/Dear_Evan_Hansen) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dear-evan-hansenmusic-box-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dear-evan-hansen-508238): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

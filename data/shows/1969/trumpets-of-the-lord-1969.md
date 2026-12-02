@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Female Voice"
+      performer: "Camille Yarbrough"
+      person_id: "pbp-camilleyarbrough"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Rev. Bradford Parham; Rev. Ridgley Washington"
       performer: "Milton B. Grayson, Jr."
@@ -131,6 +138,18 @@ people:
     - character: "Rev. Marion Alexander"
       performer: "Camile Yarborough"
       person_id: "14059"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev. Bradford Parham, Rev. Ridgley Washington"
+      performer: "Milton Grayson"
+      person_id: "80079"
+      covers: null
+      start: null
+      end: null
+    - character: "Rev. Marion Alexander"
+      performer: "Camille Yarbrough"
+      person_id: "pbp-camilleyarbrough"
       covers: null
       start: null
       end: null
@@ -145,6 +164,10 @@ people:
       role: "Musical Director"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Roberts"
+      person_id: "47522"
     - department: "writing"
       role: "bookwriter"
       name: "Vinnette Carroll"
@@ -153,6 +176,10 @@ people:
       role: "Music Adaptation"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Vinnette Carroll"
+      person_id: "107510"
     - department: "direction"
       role: "director"
       name: "Theodore Mann"
@@ -193,6 +220,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marsha L Eck"
+      person_id: "74950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -218,6 +257,10 @@ people:
       person_id: "33381"
   orchestra:
     - instrument: "Adapted from \"God's Trombone\""
+      performer: "James Weldon Johnson"
+      person_id: "pbp-jamesweldonjohnson"
+      chair: null
+    - instrument: "Adapted from \"God's Trombone\" by"
       performer: "James Weldon Johnson"
       person_id: "pbp-jamesweldonjohnson"
       chair: null
@@ -304,6 +347,7 @@ No pre-Broadway engagement recorded.
 | Female Voice | Camile Yarborough |
 | Female Voice | Ella Eure |
 | Female Voice | Berniece Hall |
+| Female Voice | Camille Yarbrough |
 | Male Voice | Bill Glover |
 | Male Voice | William Stewart |
 | Male Voice | Earl Baker |
@@ -321,8 +365,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Rev. Bradford Parham, Rev. Ridgley Washington | Milton Grayson | Understudy/Swing |
 | Rev. Bradford Parham; Rev. Ridgley Washington | Milton B. Grayson, Jr. | Understudy/Swing |
 | Rev. Marion Alexander | Camile Yarborough | Understudy/Swing |
+| Rev. Marion Alexander | Camille Yarbrough | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -336,7 +382,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Howard A Roberts |
+| Musical Director | Howard A Roberts, Howard Roberts |
 | music arranger | Howard Roberts |
 
 ## Direction and Choreography
@@ -353,8 +399,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Domingo A Rodriguez |
+| Costume Designer | Domingo Rodriguez |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Marsha L Eck |
+| Scenic Designer | Marsha L Eck |
 | costume designer | Domingo Rodriguez |
 | lighting designer | Jules Fisher |
 | scenic designer | Marsha L Eck |
@@ -380,6 +429,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Adapted from "God's Trombone" | James Weldon Johnson |
+| Adapted from "God's Trombone" by | James Weldon Johnson |
 
 ## Other Credits
 
@@ -418,3 +468,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/trumpets-of-the-lord-2865): opening-night credits, orchestra and understudies.

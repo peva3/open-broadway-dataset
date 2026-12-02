@@ -200,6 +200,10 @@ people:
       role: "Incidental Music Arrangements"
       name: "Glen Roven"
       person_id: "40935"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Glen Roven"
+      person_id: "40935"
     - department: "writing"
       role: "playwright"
       name: "Christopher Isherwood"
@@ -224,6 +228,14 @@ people:
       role: "Staging"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ed Kerrigan"
+      person_id: "26586"
     - department: "design"
       role: "lighting designer"
       name: "Clarke W Thornton"
@@ -256,6 +268,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Shirley Prendergast"
       person_id: "99946"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "robert mitchell"
+      person_id: "112671"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clarke W Thornton"
+      person_id: "18743"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marianne Custer"
+      person_id: "73276"
   producers:
     - role: "producer"
       name: "Harry Rigby"
@@ -318,6 +342,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "J. Walter Thompson Co."
+      person_id: "ibdbp-jwalterthompsonco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -444,11 +471,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music Arrangements | Glen Roven |
+| Incidental music arranged by | Glen Roven |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ed Kerrigan |
+| Director | Albert Marre |
 | Staging | Albert Marre |
 | assistant to the director | Ed Kerrigan |
 | director (staging) | Albert Marre |
@@ -459,8 +489,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Shirley Prendergast |
 | Costume Design | Marianne Custer |
+| Costume Designer | Marianne Custer |
 | Lighting Design | Clarke W Thornton |
+| Lighting Designer | Clarke W Thornton |
 | Scenic Design | Robert D Mitchell |
+| Scenic Designer | robert mitchell |
 | assistant lighting designer | Shirley Prendergast |
 | costume designer | Marianne Custer |
 | lighting designer | Clarke W Thornton |
@@ -479,7 +512,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | J. Walter Thompson Co., The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Ron Durbian |
 | Casting Consultant | Elizabeth R Woodman |
 | General Manager | Jack Schlissel, Jay Kingwill |
@@ -535,3 +568,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-meeting-by-the-river-3930): opening-night credits, orchestra and understudies.

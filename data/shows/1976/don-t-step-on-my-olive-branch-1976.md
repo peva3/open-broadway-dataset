@@ -151,8 +151,20 @@ people:
       role: "Musical Director"
       name: "David Krivoshei"
       person_id: "21936"
+    - department: "music"
+      role: "Composer"
+      name: "Ron Eliran"
+      person_id: "95619"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ron Eliran"
+      person_id: "95619"
     - department: "writing"
       role: "bookwriter"
+      name: "Harvey Jacobs"
+      person_id: "44575"
+    - department: "writing"
+      role: "Book Writer"
       name: "Harvey Jacobs"
       person_id: "44575"
     - department: "direction"
@@ -183,6 +195,10 @@ people:
       role: "Technical Director"
       name: "Jim Piotti"
       person_id: "pbp-jimpiotti"
+    - department: "direction"
+      role: "Advisor to the Director"
+      name: "Judy Kuhn"
+      person_id: "60797"
     - department: "design"
       role: "costume designer"
       name: "Pierre D'Alby"
@@ -213,6 +229,26 @@ people:
       person_id: "52223"
     - department: "design"
       role: "Hairstyles"
+      name: "Robert Sachs-Takada"
+      person_id: "pbp-robertsachstakada"
+    - department: "design"
+      role: "Settings and Projections by"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pierre D'Alby"
+      person_id: "90158"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "Hairstyles by"
       name: "Robert Sachs-Takada"
       person_id: "pbp-robertsachstakada"
   producers:
@@ -265,6 +301,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,6 +429,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ron Eliran |
+| Lyricist | Ron Eliran |
 | Musical Director | David Krivoshei |
 | composer | Ron Eliran |
 | musical director | David Krivoshei |
@@ -398,6 +439,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advisor to the Director | Judy Kuhn |
 | Choreographer | Jonathan Karmon |
 | Director | Jonathan Karmon |
 | Technical Director | Frank Treibig, Jim Piotti, Tom Healy |
@@ -409,10 +451,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pierre D'Alby |
+| Costume Designer | Pierre D'Alby |
 | Hairstyles | Robert Sachs-Takada |
+| Hairstyles by | Robert Sachs-Takada |
 | Lighting Design | William H Batchelder |
+| Lighting Designer | William H Batchelder |
 | Settings and Projections | James Tilton |
+| Settings and Projections by | James Tilton |
 | Sound Design | Sander Hacker |
+| Sound Designer | Sander Hacker |
 | costume designer | Pierre D'Alby |
 | lighting designer | William H Batchelder |
 | sound designer | Sander Hacker |
@@ -428,7 +475,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Charles Artesona |
 | General Press Representative | Max Eisen |
 | Press Representative | Barbara Eisen, Irene Gandy |
@@ -492,3 +539,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Step on My Olive Branch](https://en.wikipedia.org/wiki/Don%27t_Step_on_My_Olive_Branch) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dont-step-on-my-olive-branch-3870): opening-night credits, orchestra and understudies.

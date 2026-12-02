@@ -252,6 +252,14 @@ people:
       role: "Lighting Design"
       name: "Gil Wechsler"
       person_id: "40452"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Barlow"
+      person_id: "1757"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gil Wechsler"
+      person_id: "40452"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -424,7 +432,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Gil Wechsler |
+| Lighting Designer | Gil Wechsler |
 | Scenic Design | Alan Barlow |
+| Scenic Designer | Alan Barlow |
 | lighting designer | Gil Wechsler |
 | scenic designer | Alan Barlow |
 
@@ -487,3 +497,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/theres-one-in-every-marriage-3633): opening-night credits, orchestra and understudies.

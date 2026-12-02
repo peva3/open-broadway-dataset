@@ -200,12 +200,20 @@ people:
       role: "composer (incidental music)"
       name: "Louis Rosen"
       person_id: "69241"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Louis Rosen"
+      person_id: "69241"
     - department: "writing"
       role: "playwright"
       name: "N Richard Nash"
       person_id: "83265"
     - department: "writing"
       role: "Playwright"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Writer"
       name: "N Richard Nash"
       person_id: "83265"
     - department: "direction"
@@ -276,6 +284,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -336,6 +348,26 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Steve Brady"
       person_id: "101488"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -346,6 +378,9 @@ people:
     - role: "Williamstown Theatre Festival Producer"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -404,6 +439,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -616,6 +654,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Louis Rosen |
 | composer (incidental music) | Louis Rosen |
 
 ## Direction and Choreography
@@ -630,6 +669,7 @@ No guest appearances recorded.
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Development | Jim Carnahan |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
@@ -648,9 +688,14 @@ No guest appearances recorded.
 | Assistant to the Lighting Designer | Steve Brady |
 | Associate Lighting Design | David Weiner |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair and Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Scenic Designer | James Noone |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | Jess Goldstein |
 | hair and wig designer | David Brian Brown |
 | lighting designer | Peter Kaczorowski |
@@ -662,7 +707,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -677,7 +722,7 @@ No guest appearances recorded.
 | Company Manager | Denys Baker |
 | General Manager | Ellen Richard |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Johnny Woodnal |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Johnny Woodnal |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Michael Sisolak |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -756,5 +801,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rainmaker-brooks-atkinson-theatre-vault-0000007996): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rainmaker-9687): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

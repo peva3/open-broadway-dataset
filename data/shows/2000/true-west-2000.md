@@ -120,6 +120,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Saul Kimmer"
+      performer: "Stephen Berger"
+      person_id: "101200"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,12 +137,20 @@ people:
       role: "Composer"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Claire van+Kampen"
+      person_id: "18437"
     - department: "writing"
       role: "playwright"
       name: "Sam Shepard"
       person_id: "98196"
     - department: "writing"
       role: "Playwright"
+      name: "Sam Shepard"
+      person_id: "98196"
+    - department: "writing"
+      role: "Writer"
       name: "Sam Shepard"
       person_id: "98196"
     - department: "direction"
@@ -191,6 +205,22 @@ people:
       role: "Hair and Makeup Consultant"
       name: "Mitch Ely"
       person_id: "81164"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jim van Bergen"
+      person_id: "55598"
   producers:
     - role: "producer"
       name: "Ron Kastner"
@@ -253,6 +283,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -598,10 +631,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -656,6 +689,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Mom | Lois Markle | Understudy/Swing |
+| Saul Kimmer | Stephen Berger | Understudy/Swing |
 | Saul Kimmer | Philip LeStrange | Understudy/Swing |
 
 ## Cast Replacements
@@ -673,6 +707,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Claire van+Kampen |
+| Incidental music by | Claire van+Kampen |
 | composer (incidental music) | Claire van+Kampen |
 
 ## Direction and Choreography
@@ -690,10 +725,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rob Howell |
+| Costume Designer | Rob Howell |
 | Hair and Makeup Consultant | Mitch Ely |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Rob Howell |
+| Scenic Designer | Rob Howell |
 | Sound Design | Jim van Bergen |
+| Sound Designer | Jim van Bergen |
 | costume designer | Rob Howell |
 | lighting designer | Brian MacDevitt |
 | sound designer | Jim van Bergen |
@@ -717,7 +756,7 @@ No guest appearances recorded.
 | Company Manager | Alan R Markinson |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Brian Rubin, Johnny Woodnal |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Brian Rubin, Johnny Woodnal |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jill Cordle |
 | casting | Jim Carnahan |
@@ -803,6 +842,7 @@ Austin is drunk and annoying Lee, who is now at the typewriter, laboriously tryi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [True West (play)](https://en.wikipedia.org/wiki/True_West_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/true-west-circle-in-the-square-theatre-vault-0000003224): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/true-west-12483): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

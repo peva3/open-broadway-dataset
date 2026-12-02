@@ -154,6 +154,10 @@ people:
       role: "Playwright"
       name: "David West Read"
       person_id: "22414"
+    - department: "writing"
+      role: "Writer"
+      name: "David West Read"
+      person_id: "22414"
     - department: "direction"
       role: "director"
       name: "Evan Cabnet"
@@ -246,6 +250,58 @@ people:
       role: "Assistant Sound Designer"
       name: "David Thomas"
       person_id: "pbp-davidthomas"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jessica Wegener Shay"
+      person_id: "55212"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Richard DiBella"
+      person_id: "pbp-richarddibella"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Prosthetics and Make-Up Design by"
+      name: "Adam Bailey"
+      person_id: "754"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
   producers:
     - role: "associate producer"
       name: "Josh Fielder"
@@ -307,6 +363,15 @@ people:
     - role: "Associate Producer"
       name: "Josh Fiedler"
       person_id: "pbp-joshfiedler"
+    - role: "Producer"
+      name: "Bruce Bendell/Scott Prisand"
+      person_id: "ibdbp-brucebendellscottprisand"
+    - role: "Producer"
+      name: "Burnt Umber/Rebecca Gold"
+      person_id: "ibdbp-burntumberrebeccagold"
+    - role: "Producer"
+      name: "Debbie Buslik/Jamie Bendell"
+      person_id: "ibdbp-debbiebuslikjamiebendell"
   crew:
     - role: "Production Stage Manager"
       name: "Charles M. Turner III"
@@ -328,7 +393,7 @@ people:
       person_id: "99475"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
@@ -338,6 +403,30 @@ people:
     - role: "Marketing"
       name: "DTE Agency"
       person_id: "pbp-dteagency"
+    - role: "General Manager"
+      name: "Lizbeth Cone"
+      person_id: "68165"
+    - role: "General Manager"
+      name: "Stephen Kocis"
+      person_id: "101314"
+    - role: "Production Manager"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Marketing"
+      name: "DTE Marketing"
+      person_id: "ibdbp-dtemarketing"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -499,19 +588,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Wilburn Bonnell |
 | Assistant Lighting Designer | Wilburn Bonnell |
 | Assistant Sound Designer | David Thomas |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Lighting Design | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
+| Associate Scenic Design | Aimee B Dombo |
 | Associate Scenic Designer | Aimee B Dombo |
+| Associate Sound Design | David Thomas, Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Jessica Wegener Shay |
+| Costume Designer | Jessica Wegener Shay |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Make-Up Designer | Ashley Ryan |
 | Projection Design | Richard DiBella |
+| Projection Designer | Richard DiBella |
+| Prosthetics and Make-Up Design by | Adam Bailey |
 | Prosthetics/Make-Up Designer | Adam Bailey |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | associate scenic designer | Aimee B Dombo |
 | costume designer | Jessica Wegener Shay |
 | lighting designer | Jeff Croiter |
@@ -523,7 +624,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Josh Fiedler |
-| Producer | Amanda Lipitz, Bruce Bendell, Burnt Umber Productions, Cynthia Stroum, Debra Buslik, Jamie Bendell, Karen Segal, Kevin Kinsella, Kevin McCollum, Morris Berchard, Playing Pretend Productions, Rebecca Gold, Richard Vague, Robyn Goodman, Russell J. Notides, Scott M. Delman, Scott Prisand |
+| Producer | Amanda Lipitz, Bruce Bendell, Bruce Bendell/Scott Prisand, Burnt Umber Productions, Burnt Umber/Rebecca Gold, Cynthia Stroum, Debbie Buslik/Jamie Bendell, Debra Buslik, Jamie Bendell, Karen Segal, Kevin Kinsella, Kevin McCollum, Morris Berchard, Playing Pretend Productions, Rebecca Gold, Richard Vague, Robyn Goodman, Russell J. Notides, Scott M. Delman, Scott Prisand |
 | associate producer | Josh Fielder |
 | producer | Richard Vague |
 
@@ -531,12 +632,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Cindy Tolan |
 | Company Manager | Elizabeth M Talmadge |
+| General Manager | Lizbeth Cone, Stephen Kocis |
 | General Press Representative | Sam+Rudy+Media+Relations |
-| Marketing | DTE Agency |
+| Marketing | DTE Agency, DTE Marketing |
 | Online Marketing | Situation Interactive |
-| Press Representative | Bill Coyle, Sam Rudy, Shane Marshall Brown |
+| Press Associate | Bill Coyle |
+| Press Representative | Bill Coyle, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
+| Production Manager | Theatretech, Inc. |
 | Production Stage Manager | Charles M. Turner III |
 | Stage Manager | Matt Schreiber |
 
@@ -596,4 +701,5 @@ The Performers is a romantic comedy set during the Adult Film Awards in Las Vega
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Performers (play)](https://en.wikipedia.org/wiki/The_Performers_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-performers-longacre-theatre-vault-0000013972): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-performers-493214): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

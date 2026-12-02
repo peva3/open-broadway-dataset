@@ -130,6 +130,10 @@ people:
       role: "Playwright"
       name: "Christopher Hampton"
       person_id: "18087"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "roundabout director of marketing and sales promotion"
       name: "David B Steffen"
@@ -186,6 +190,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lori Wolter"
+      person_id: "68660"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "hair and wig designer"
       name: "Ashley Ryan"
@@ -248,6 +260,42 @@ people:
       person_id: "pbp-daniellwalker"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "Sean Tribble"
+      person_id: "99177"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Shortall"
+      person_id: "105000"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "James Vincent"
+      person_id: "52248"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Assistant Costume Design"
       name: "Sean Tribble"
       person_id: "99177"
   producers:
@@ -327,6 +375,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -514,13 +574,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Lori Wolter Hudson |
+| Assistant Director | Lori Wolter, Lori Wolter Hudson |
 | Director | David Grindley |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -533,14 +594,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sean Tribble |
 | Assistant Costume Designer | Sean Tribble |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design | Tobin Ost |
 | Associate Scenic Designer | Tobin Ost |
 | Costume Design | Tobin Ost |
+| Costume Designer | Tobin Ost |
 | Hair Design | Ashley Ryan |
+| Hair and Wig Design by | Ashley Ryan |
 | Lighting Design | Rick Fisher |
+| Lighting Designer | Rick Fisher |
 | Make-Up Design | James Vincent |
+| Make-up Designer | James Vincent |
+| Scenic Designer | Tim Shortall |
 | Sound Design | Gregory Clarke |
+| Sound Designer | Gregory Clarke |
 | Wig Design | Ashley Ryan |
 | assistant costume designer | Sean Tribble |
 | costume designer | Tobin Ost |
@@ -561,15 +631,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Carrie Gardner |
-| Company Manager | Carly DiFulvio Allen |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel, Sydney Beers |
+| General Press Representative | Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Denise J. Grillo |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jamie Greathouse |
 | advertising | Inc. Spotco |
 | casting | Carrie Gardner |
@@ -638,4 +710,5 @@ The prelude to the play is so very clever and it must have marked out the young 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Philanthropist (play)](https://en.wikipedia.org/wiki/The_Philanthropist_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-philanthropist-american-airlines-theatre-vault-0000010368): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-philanthropist-481454): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

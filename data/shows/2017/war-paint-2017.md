@@ -349,6 +349,26 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Scott Frankel"
+      person_id: "98975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Korie"
+      person_id: "78858"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Doug Wright"
+      person_id: "25624"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -457,6 +477,62 @@ people:
       role: "Associate Sound Designer"
       name: "Cody Spencer"
       person_id: "19254"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Wig Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -494,6 +570,12 @@ people:
     - role: "Associate Producer"
       name: "Aaron Glick"
       person_id: "pbp-aaronglick"
+    - role: "Producer"
+      name: "Universal Stage Productions"
+      person_id: "106440"
+    - role: "Producer"
+      name: "Goodman Theatre"
+      person_id: "ibdbp-goodmantheatre"
   crew:
     - role: "Casting"
       name: "Telsey + Company"
@@ -540,6 +622,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Paul Staroba"
@@ -592,6 +686,18 @@ people:
     - instrument: "Assistant Keyboard Programmer"
       performer: "Jeremy King"
       person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James de+la+Garza"
+      person_id: "52324"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1066,10 +1172,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1172,8 +1278,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Andrew Resnick |
 | Associate Conductor | Paul Staroba |
+| Composer | Scott Frankel |
 | Conductor | Lawrence Yurman |
+| Lyricist | Michael Korie |
 | Music Director | Lawrence Yurman |
+| Music orchestrated by | Bruce Coughlin |
+| Musical Director | Lawrence Yurman |
 | Orchestrations | Bruce Coughlin |
 | composer | Scott Frankel |
 | music director | Lawrence Yurman |
@@ -1195,19 +1305,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Wilberth Gonzalez |
 | Assistant Costume Designer | Wilberth Gonzalez |
+| Assistant Lighting Design | Travis McHale |
 | Assistant Lighting Designer | Travis McHale |
+| Assistant Scenic Design | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Design | Ryan Park |
 | Associate Costume Designer | Ryan Park |
+| Associate Lighting Design | Paul Toben, Timothy Reed |
 | Associate Lighting Designer | Paul Tobin, Timothy Reed |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Make-up Designer | Angelina Avallone |
 | Makeup Design | Angelina Avallone |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Wig Design | David Brian Brown |
+| Wig Designer | David Brian Brown |
 | costume designer | Catherine Zuber |
 | lighting designer | Kenneth Posner |
 | makeup designer | Angelina Avallone |
@@ -1220,7 +1343,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Aaron Glick |
-| Producer | Barbara Whitman, David Stone, Independent Presenters Network, James L Nederlander, Marc Platt, Marcia Goldberg, Patrick Catullo, The Goodman Theatre, Universal Theatrical Group |
+| Producer | Barbara Whitman, David Stone, Goodman Theatre, Independent Presenters Network, James L Nederlander, Marc Platt, Marcia Goldberg, Patrick Catullo, The Goodman Theatre, Universal Stage Productions, Universal Theatrical Group |
 | producer | Barbara Whitman |
 | producers | Theatre |
 
@@ -1231,11 +1354,13 @@ No guest appearances recorded.
 | Advertising/Marketing | Serino Coyne |
 | Assistant Company Manager | Tyler Siems |
 | Assistant Stage Manager | Rachel Zack |
-| Casting | Telsey + Company |
+| Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Adam Jackson, Rina L Saltzman, Tracy Geltman |
 | Digital Marketing | Situation Interactive |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
 
@@ -1245,7 +1370,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Keyboard Programmer | Jeremy King |
 | Associate Keyboard Programmer | Taylor Williams |
-| Bass | William Sloat |
+| Bass | Bill Sloat, William Sloat |
 | Cello | Deborah Assael Migliore |
 | Drums/Percussion | Jared Schonig |
 | French Horn | David Byrd Marrow |
@@ -1253,6 +1378,7 @@ No guest appearances recorded.
 | Keyboard 2 | Paul Staroba |
 | Keyboard Programmer | Randy Cohen |
 | Trombone | Mike Davis |
+| Trumpet | James de+la+Garza, Tony Kadleck |
 | Trumpets | James de+la+Garza, Tony Kadleck |
 | Violin | Yuko Naito-Gotay |
 
@@ -1348,6 +1474,7 @@ In the 1950s, Tommy and Harry urge their respective employers to update their ad
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [War Paint (musical)](https://en.wikipedia.org/wiki/War_Paint_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/war-paint-nederlander-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/war-paint-510889): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

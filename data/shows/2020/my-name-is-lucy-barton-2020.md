@@ -89,6 +89,34 @@ people:
       role: "LTC Director of Productions"
       name: "Katrina Gilroy"
       person_id: "pbp-katrinagilroy"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations & Communication"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Artistic Producing"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Scott Kaplan"
+      person_id: "pbp-scottkaplan"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -133,6 +161,30 @@ people:
       role: "Associate Sound Designer"
       name: "Andy Leviss"
       person_id: "pbp-andyleviss"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Andy Leviss"
+      person_id: "pbp-andyleviss"
   producers:
     - role: "Artistic Producer, Manhattan Theatre Club"
       name: "Nicki Hunter"
@@ -158,6 +210,12 @@ people:
     - role: "Co-Producer"
       name: "Penguin Random House Audio"
       person_id: "pbp-penguinrandomhouseaudio"
+    - role: "Producer"
+      name: "The London Theatre Company (Nicholas Hytner, Nick Starr, and Tim Levy)"
+      person_id: "ibdbp-thelondontheatrecompanynicholashytnernickstarrandtimlevy"
+    - role: "MTC Artistic Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "Production Manager"
       name: "Celeste Lagrotteria"
@@ -198,6 +256,12 @@ people:
     - role: "Stage Manager"
       name: "Kelly Levy"
       person_id: "pbp-kellylevy"
+    - role: "Assistant House Manager"
+      name: "Emily Jeppesen"
+      person_id: "ibdbp-emilyjeppesen"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,10 +392,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -396,19 +460,32 @@ No music credits recorded.
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
 | LTC Director of Productions | Katrina Gilroy |
+| MTC Director of Artistic Operations & Communication | Amy Gilkes Loe |
+| MTC Director of Artistic Producing | Stephen M Kaus |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Scott Kaplan |
+| MTC Director of Production | Joshua Helman |
 | director | Richard Eyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Dale Knoth |
 | Associate Lighting Designer | Dale Knoth |
+| Associate Sound Design | Andy Leviss |
 | Associate Sound Designer | Andy Leviss |
 | Associate Video Designer | Lianne Arnold |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Lighting Design | Peter Mumford |
+| Lighting Designer | Peter Mumford |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | John Leonard |
+| Sound Designer | John Leonard |
 | lighting designer | Peter Mumford |
 | scenic designer | Bob Crowley |
 | sound designer | John Leonard |
@@ -421,17 +498,19 @@ No music credits recorded.
 | Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
 | Co-Producer | Nicholas Hytner, Nick Starr, Penguin Random House Audio, The London Theatre Company, Tim Levy |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
-| Producer | Manhattan+Theatre+Club |
+| MTC Artistic Producer | Nicki Hunter |
+| Producer | Manhattan+Theatre+Club, The London Theatre Company (Nicholas Hytner, Nick Starr, and Tim Levy) |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Assistant House Manager | Emily Jeppesen |
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | Denise Yaney, Roy Harris |
 | Stage Manager | Denise Yaney, Kelly Levy |
@@ -498,6 +577,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-name-is-lucy-barton-522382): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

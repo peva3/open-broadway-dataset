@@ -286,8 +286,28 @@ people:
       role: "Music Orchestrations"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Ruby"
+      person_id: "44357"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bert Kalmar"
+      person_id: "9878"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Russell Warner"
+      person_id: "97010"
     - department: "writing"
       role: "bookwriter"
+      name: "Fred Thompson"
+      person_id: "36666"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
       name: "Fred Thompson"
       person_id: "36666"
     - department: "direction"
@@ -310,6 +330,14 @@ people:
       role: "Assistant Choreographer"
       name: "Larry McMillan"
       person_id: "64750"
+    - department: "direction"
+      role: "Musical Staging and Choreography by"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Larry McMillian"
+      person_id: "64751"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -342,6 +370,22 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -361,6 +405,9 @@ people:
     - role: "Original Producer"
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
+    - role: "Producer"
+      name: "Roger H Hess"
+      person_id: "95391"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -407,6 +454,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Intern"
+      name: "Peter Cromarty"
+      person_id: "89086"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -553,8 +606,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Ruby |
+| Lyricist | Bert Kalmar |
 | Music Orchestrations | Russell Warner |
 | Musical Director | Lynn Crigler |
+| Orchestrator | Russell Warner |
 | composer | Harry Ruby |
 | lyricist | Bert Kalmar |
 | musical director | Lynn Crigler |
@@ -564,8 +620,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Larry McMillan |
+| Assistant Choreographer | Larry McMillan, Larry McMillian |
 | Musical Staging and Choreography | Dan Siretta |
+| Musical Staging and Choreography by | Dan Siretta |
 | assistant choreographer | Larry McMillian |
 | choreographer | Dan Siretta |
 | director | Sue Lawless |
@@ -575,9 +632,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nanzi Adzima |
+| Costume Designer | Nanzi Adzima |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Nanzi Adzima |
 | lighting designer | Craig Miller |
 | scenic designer | John Lee Beatty |
@@ -589,7 +650,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Producer | Jamey Cohan |
 | Original Producer | The Goodspeed Opera House |
-| Producer | Rodger Hess |
+| Producer | Rodger Hess, Roger H Hess |
 | producer | Roger H Hess |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -598,12 +659,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Danute Debney |
 | Casting | Warren Pincus |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Shirley+Herz+Associates |
 | Press Associate | Sam Rudy |
+| Press Intern | Peter Cromarty |
 | Production Stage Manager | John J Bonanni |
 | Stage Manager | Peter Weicker |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -669,3 +731,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Five O'Clock Girl](https://en.wikipedia.org/wiki/The_Five_O%27Clock_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-five-oclock-girl-4094): opening-night credits, orchestra and understudies.

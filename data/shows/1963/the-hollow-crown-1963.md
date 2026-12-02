@@ -126,6 +126,10 @@ people:
       role: "Staging"
       name: "John Barton"
       person_id: "56858"
+    - department: "direction"
+      role: "Director"
+      name: "John Barton"
+      person_id: "56858"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,6 +326,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Barton |
 | Staging | John Barton |
 | director (staging) | John Barton |
 
@@ -408,3 +413,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Hollow Crown](https://en.wikipedia.org/wiki/The_Hollow_Crown) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-hollow-crown-2982): opening-night credits, orchestra and understudies.

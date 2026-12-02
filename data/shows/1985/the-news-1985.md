@@ -155,6 +155,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Talk Show Host"
+      performer: "Jay Adler"
+      person_id: "53230"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl, Reporter #3"
+      performer: "Julie Newdow"
+      person_id: "ibdbp-julienewdow"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -194,6 +206,54 @@ people:
       role: "Additional Orchestrations"
       name: "Peter Valentine"
       person_id: "89453"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Schierhorn"
+      person_id: "87971"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Schierhorn"
+      person_id: "87971"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John Rinehimer"
+      person_id: "58437"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Leon Pendarvis"
+      person_id: "pbp-leonpendarvis"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Jeffrey Silverman"
+      person_id: "pbp-jeffreysilverman"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Paul Schierhorn"
+      person_id: "87971"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Peter Valentine"
+      person_id: "89453"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "David Rinehimer"
+      person_id: "pbp-davidrinehimer"
+    - department: "music"
+      role: "Conductor"
+      name: "John Rinehimer"
+      person_id: "58437"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Schierhorn"
+      person_id: "87971"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Rotenberg"
+      person_id: "22218"
+    - department: "writing"
+      role: "Book Writer"
+      name: "R Vincent Park"
+      person_id: "90758"
     - department: "direction"
       role: "director"
       name: "David Rotenberg"
@@ -250,6 +310,30 @@ people:
       role: "Wig Design"
       name: "Franko"
       person_id: "pbp-franko"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jane Musky"
+      person_id: "52703"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Richard Hornung"
+      person_id: "92829"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Norman Coates"
+      person_id: "85378"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Scott Peck"
+      person_id: "37763"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ATI"
+      person_id: "pbp-ati"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Franko"
+      person_id: "pbp-franko"
   producers:
     - role: "associate producer"
       name: "Annette R McDonald"
@@ -281,6 +365,9 @@ people:
     - role: "Associate Producer"
       name: "Quentin H. McDonald"
       person_id: "pbp-quentinhmcdonald"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "general press representative"
       name: "C George Willard"
@@ -339,6 +426,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "General Press Representative"
+      name: "Susan Lee"
+      person_id: "ibdbp-susanlee"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,8 +558,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Girl, Reporter #3 | Julie Newdow | Understudy/Swing |
 | Killer | Patrick Jude | Understudy/Swing |
 | Reporter #1; Reporter #2 | Anthony Hoylen | Understudy/Swing |
+| Talk Show Host | Jay Adler | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -484,7 +576,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | David Rinehimer, Jeffrey Silverman, Leon Pendarvis, Paul Schierhorn, Peter Valentine |
+| Additional orchestrations by | David Rinehimer, Jeffrey Silverman, Leon Pendarvis, Paul Schierhorn, Peter Valentine |
+| Composer | Paul Schierhorn |
+| Conductor | John Rinehimer |
+| Lyricist | Paul Schierhorn |
 | Music Orchestrations | John Rinehimer |
+| Orchestrator | John Rinehimer |
 | composer/lyricist | Paul Schierhorn |
 | musical director | John Rinehimer |
 | orchestrator (additional orchestrations) | Peter Valentine |
@@ -503,10 +600,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Richard Hornung |
+| Costume Designer | Richard Hornung |
 | Hair Design | Franko |
+| Hair and Wig Designer | Franko |
 | Lighting Design | Norman Coates |
+| Lighting Designer | Norman Coates |
 | Scenic Design | Jane Musky |
+| Scenic Designer | Jane Musky |
 | Sound Design | ATI, Gary Scott Peck |
+| Sound Designer | ATI, Gary Scott Peck |
 | Wig Design | Franko |
 | costume designer | Richard Hornung |
 | hair and wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -517,7 +619,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Annette R McDonald, Patricia Bayer, Quentin H. McDonald |
-| Producer | Kathleen Lindsey, Nicholas Neubauer, R Vincent Park, Zev Buffman |
+| Producer | Kathleen Lindsey, Nicholas Neubauer, R Vincent Park, Zev Buffman, Zev Bufman |
 | associate producer | Annette R McDonald |
 | producer | R Vincent Park |
 | producer (in association with) | Martin Barandes |
@@ -530,7 +632,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jay Adler |
 | Casting | David Tochterman |
 | General Manager | Dorothy Olim Associates, Inc., George Elmer |
-| General Press Representative | Ben Morse, Bill Shuttleworth, C George Willard, Jeffrey Richards Associates, Susan E. Lee |
+| General Press Representative | Ben Morse, Bill Shuttleworth, C George Willard, Jeffrey Richards Associates, Susan E. Lee, Susan Lee |
 | Production Stage Manager | Robert I Cohen |
 | Stage Manager | K R Williams |
 | advertising | The Golden Group |
@@ -605,4 +707,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The News (musical)](https://en.wikipedia.org/wiki/The_News_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-news-4383): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

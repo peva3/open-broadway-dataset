@@ -259,6 +259,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Anagnos"
+      performer: "Clifford Cothren"
+      person_id: "19065"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Keller"
+      performer: "Candace Culkin"
+      person_id: "pbp-candaceculkin"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Keller, Anagnos"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Ev"
+      performer: "Ruth Hope"
+      person_id: "97228"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Sullivan"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Keller"
+      performer: "Karen Lee"
+      person_id: "pbp-karenlee"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Sullivan"
+      performer: "Bronia Stefan"
+      person_id: "13055"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -298,6 +340,18 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -312,6 +366,12 @@ people:
       name: "Tamarack Productions Ltd."
       person_id: "pbp-tamarackproductionsltd"
     - role: "Co-Producer"
+      name: "Hiller Productions Ltd."
+      person_id: "pbp-hillerproductionsltd"
+    - role: "Producer"
+      name: "Tamarack Productions Ltd."
+      person_id: "pbp-tamarackproductionsltd"
+    - role: "Producer"
       name: "Hiller Productions Ltd."
       person_id: "pbp-hillerproductionsltd"
   crew:
@@ -360,6 +420,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maury McGee"
       person_id: "pbp-maurymcgee"
+    - role: "Stage Manager"
+      name: "Dick Via"
+      person_id: "23537"
+    - role: "Assistant Stage Manager"
+      name: "John Marriott"
+      person_id: "58068"
+    - role: "Master Carpenter"
+      name: "John Walters"
+      person_id: "58781"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -564,10 +633,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -640,6 +709,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anagnos | Clifford Cothren | Understudy/Swing |
+| Annie Sullivan | Tresa Hughes | Understudy/Swing |
+| Annie Sullivan | Bronia Stefan | Understudy/Swing |
+| Aunt Ev | Ruth Hope | Understudy/Swing |
+| Captain Keller, Anagnos | Jack Hollander | Understudy/Swing |
+| Helen Keller | Candace Culkin | Understudy/Swing |
+| Helen Keller | Karen Lee | Understudy/Swing |
 | Kate Keller | Clarice Blackburn | Understudy/Swing |
 | Martha; Percy | Dale Ellen Bethea | Understudy/Swing |
 | Mary; Viney | Juanita Bethea | Understudy/Swing |
@@ -676,8 +752,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Ruth Morley |
 | lighting designer | George Jenkins |
 
@@ -686,7 +765,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Hiller Productions Ltd., Tamarack Productions Ltd. |
-| Producer | Fred Coe |
+| Producer | Fred Coe, Hiller Productions Ltd., Tamarack Productions Ltd. |
 | producer | Fred Coe |
 | producer (co-producer) | Ltd. Tamarack Productions |
 
@@ -694,12 +773,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | George Thorr, Maury McGee |
+| Assistant Stage Manager | George Thorr, John Marriott, Maury McGee |
 | Associate Press Representative | Gertrude Kirschner |
 | Company Manager | Leon Spachner |
 | General Manager | Joseph Harris |
+| Master Carpenter | John Walters |
 | Press Representative | Arthur Cantor |
 | Production Stage Manager | Porter Van Zandt |
+| Stage Manager | Dick Via |
 | assistant stage manager | John Marriott |
 | associate press representative | Gertrude Kirschner |
 | company manager | Leon Spachner |
@@ -765,5 +846,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miracle Worker (play)](https://en.wikipedia.org/wiki/The_Miracle_Worker_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-miracle-worker-playhouse-theatre-vault-0000009347): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-miracle-worker-2759): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

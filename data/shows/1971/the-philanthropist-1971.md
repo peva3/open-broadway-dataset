@@ -149,6 +149,18 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer (in association with)"
       name: "Byron Goldman"
@@ -198,7 +210,10 @@ people:
       person_id: "66144"
     - role: "Press Associate"
       name: "Edie Kean"
-      person_id: "pbp-ediekean"
+      person_id: "ibdbp-ediekean"
+    - role: "Assistant Stage Manager"
+      name: "Carolyn Lagerfelt"
+      person_id: "15032"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -333,10 +348,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -417,8 +432,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | John Gunter |
+| Scenic Designer | John Gunter |
 | costume designer | Sara Brook |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | John Gunter |
@@ -437,7 +455,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Caroline Lagerfelt |
+| Assistant Stage Manager | Caroline Lagerfelt, Carolyn Lagerfelt |
 | General Manager | Jack Schlissel |
 | Press Associate | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
 | Stage Manager | Mitchell Erickson |
@@ -499,5 +517,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Philanthropist (play)](https://en.wikipedia.org/wiki/The_Philanthropist_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-philanthropist-ethel-barrymore-theatre-vault-0000004341): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-philanthropist-3591): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

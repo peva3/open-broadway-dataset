@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Anne Royce McClain"
+      performer: "Betty Low"
+      person_id: "10710"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila McClaine, Pamela Harrison"
+      performer: "Ann Convery"
+      person_id: "5225"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Paul Marchand"
+      performer: "Maury Cooper"
+      person_id: "77272"
+      covers: null
+      start: null
+      end: null
+    - character: "Lawrence McClain, Mark Harrison"
+      performer: "Leon Russom"
+      person_id: "66267"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,8 +139,20 @@ people:
       role: "playwright"
       name: "Norman Panama"
       person_id: "85468"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
+    - department: "writing"
+      role: "Writer"
+      name: "Norman Panama"
+      person_id: "85468"
     - department: "direction"
       role: "director"
+      name: "Paul Aaron"
+      person_id: "87410"
+    - department: "direction"
+      role: "Director"
       name: "Paul Aaron"
       person_id: "87410"
     - department: "design"
@@ -139,8 +175,31 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wheelchair courtesy of"
+      name: "Everest & Jennings, Inc."
+      person_id: "ibdbp-everestjenningsinc"
   producers:
     - role: "producer"
+      name: "Edwin S Lowe"
+      person_id: "28574"
+    - role: "Producer"
       name: "Edwin S Lowe"
       person_id: "28574"
   crew:
@@ -165,6 +224,30 @@ people:
     - role: "general manager"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "General Manager"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Company Manager"
+      name: "David Hedges"
+      person_id: "21831"
+    - role: "Production Stage Manager"
+      name: "Robert Townsend"
+      person_id: "94905"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
+    - role: "Casting"
+      name: "Meg Simon"
+      person_id: "77948"
+    - role: "Casting"
+      name: "Fran Kumin"
+      person_id: "pbp-frankumin"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -201,11 +284,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -264,7 +345,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anne Royce McClain | Betty Low | Understudy/Swing |
+| Dr. Paul Marchand | Maury Cooper | Understudy/Swing |
+| Lawrence McClain, Mark Harrison | Leon Russom | Understudy/Swing |
+| Sheila McClaine, Pamela Harrison | Ann Convery | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -282,12 +368,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Aaron |
 | director | Paul Aaron |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | David Murin |
+| Lighting Designer | Ken Billington |
+| Scenic Designer | Oliver Smith |
+| Wheelchair courtesy of | Everest & Jennings, Inc. |
+| Wig Designer | Paul Huntley |
 | costume designer | David Murin |
 | lighting designer | Ken Billington |
 | scenic designer | Oliver Smith |
@@ -298,12 +390,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edwin S Lowe |
 | producer | Edwin S Lowe |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Fran Kumin, Meg Simon |
+| Company Manager | David Hedges |
+| General Manager | Victor Samrock |
+| General Press Representative | Jeffrey Richards Associates |
+| Production Stage Manager | Robert Townsend |
+| Stage Manager | Charles Kindl |
 | advertising | Lawrence Weiner And Associates |
 | casting | Meg Simon |
 | company manager | David Hedges |
@@ -342,7 +442,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -350,8 +449,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-talent-for-murder-4133): opening-night credits, orchestra and understudies.

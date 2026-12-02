@@ -148,6 +148,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -207,6 +219,9 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -311,10 +326,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -394,8 +409,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
@@ -412,7 +430,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Allen Williams |
 | General Manager | Nelle Nugent |
 | General Press Representative | Michael Alpert Public Relations |
@@ -485,5 +503,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fat Friend](https://en.wikipedia.org/wiki/My_Fat_Friend) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/my-fat-friend-brooks-atkinson-theatre-vault-0000008035): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fat-friend-3323): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

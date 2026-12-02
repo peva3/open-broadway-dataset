@@ -299,6 +299,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Chin"
+      performer: "Eric Chan"
+      person_id: "31127"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bobby Pestka"
+      person_id: "12320"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sally Wong"
+      person_id: "ibdbp-sallywong"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvard"
+      performer: "Daniel May"
+      person_id: "21001"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -346,6 +370,18 @@ people:
       role: "Vocal Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Chase"
+      person_id: "21615"
     - department: "writing"
       role: "source material (based on novel)"
       name: "C Y Lee"
@@ -358,6 +394,10 @@ people:
       role: "Music Adaptation and Supervision"
       name: "David Chase"
       person_id: "21615"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "associate choreographer"
       name: "Darlene Wilson"
@@ -506,6 +546,70 @@ people:
       role: "Assistant Wig Designer"
       name: "Richard Orton"
       person_id: "93027"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Philip Heckman"
+      person_id: "89741"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mario Martines"
+      person_id: "73931"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Brad Gyorgak"
+      person_id: "12569"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -573,6 +677,39 @@ people:
     - role: "Associate Producer"
       name: "Ernest De Leon Escaler"
       person_id: "pbp-ernestdeleonescaler"
+    - role: "Producer"
+      name: "Michael A. Jenkins"
+      person_id: "ibdbp-michaelajenkins"
+    - role: "Producer"
+      name: "Center Theatre Group / Mark Taper Forum"
+      person_id: "ibdbp-centertheatregroupmarktaperforum"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Robert Dragotta"
+      person_id: "94000"
+    - role: "Producer"
+      name: "Temple Gill"
+      person_id: "pbp-templegill"
+    - role: "Producer"
+      name: "Marcia Roberts"
+      person_id: "72183"
+    - role: "Producer"
+      name: "Kelpie Arts"
+      person_id: "pbp-kelpiearts"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
+    - role: "Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Barrie Loeks, Jim Loeks)"
+      person_id: "ibdbp-dramaticforcesdoriberinsteinjennifermanocherianbarrieloeksji"
+    - role: "Associate Producer"
+      name: "Dallas Summer Musicals, Inc."
+      person_id: "ibdbp-dallassummermusicalsinc"
   crew:
     - role: "marketing consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -658,6 +795,33 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Rebecca C Monroe"
+      person_id: "91855"
+    - role: "Assistant Stage Manager"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - role: "Substitute Stage Manager"
+      name: "Ilyse Bosch"
+      person_id: "48170"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
   orchestra:
     - instrument: "guitar/pipa"
       performer: "Andrew Schwartz"
@@ -778,6 +942,22 @@ people:
     - instrument: "Woodwinds"
       performer: "Chuck Wilson"
       person_id: "18236"
+      chair: null
+    - instrument: "Flutes/Bamboo Flutes/Dizi"
+      performer: "Janet A Axelrod"
+      person_id: "52820"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lou Bruno"
+      person_id: "68871"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Richard A Heckman"
+      person_id: "92451"
+      chair: null
+    - instrument: "Horn"
+      performer: "Russ Rizner"
+      person_id: "96907"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1050,10 +1230,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1125,8 +1305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Chao | Marcus Choi | Understudy/Swing |
+| Chin | Eric Chan | Understudy/Swing |
 | Chin | Eric YL Chan | Understudy/Swing |
 | Chin; Wang | Raul Aranas | Understudy/Swing |
+| Harvard | Daniel May | Understudy/Swing |
 | Harvard | Marc Oka | Understudy/Swing |
 | Linda Low | Emily Hsu | Understudy/Swing |
 | Madam Liang | Kim Varhola | Understudy/Swing |
@@ -1137,6 +1319,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ta | Telly Leung | Understudy/Swing |
 | Ta | Hoon Lee | Understudy/Swing |
 | Ta | Rich Ceraulo | Understudy/Swing |
+| Understudy/Swing | Bobby Pestka | Understudy/Swing |
+| Understudy/Swing | Sally Wong | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1158,7 +1342,10 @@ No guest appearances recorded.
 | Associate Conductor | David Evans |
 | Composer | Richard Rodgers |
 | Conductor | David Chase |
+| Lyricist | Oscar Hammerstein II |
 | Music Director | David Evans |
+| Music orchestrated by | Don Sebesky |
+| Musical Director | David Chase |
 | Orchestrations | Don Sebesky |
 | Vocal Arrangements | David Chase |
 | associate conductor | David Evans |
@@ -1185,19 +1372,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mario Martines, Philip Heckman, Robert J Martin |
 | Assistant Costume Designer | Mario Martines, Philip Heckman, Robert J Martin |
+| Assistant Lighting Design | Daniel L. Walker, Jeffrey Whitsett |
 | Assistant Lighting Designer | Daniel L. Walker, Jeffrey Whitsett |
+| Assistant Scenic Design | Robert F Wolin |
 | Assistant Scenic Designer | Robert F Wolin |
+| Assistant Sound Design | Brad Gyorgak |
 | Assistant Sound Designer | Brad Gyorgak |
 | Assistant Wig Designer | Richard Orton |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Scenic Design | Atkin Pace |
 | Associate Scenic Designer | Atkin Pace |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant costume designer | Mario Martines |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Robert F Wolin |
@@ -1215,9 +1414,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alice Chebba Walsh, Brian Brolly, Dallas Summer Musicals, Ernest De Leon Escaler |
+| Associate Producer | Alice Chebba Walsh, Brian Brolly, Dallas Summer Musicals, Dallas Summer Musicals, Inc., Ernest De Leon Escaler |
 | Co-Producer | Dramatic Forces, Judith Resnick, Kelpie Arts, Marcia Roberts, Robert Dragotta, Robert G Bartner, Stephanie P McClelland, Temple Gill |
-| Producer | Benjamin Mordecai, Center Theatre Group, Charles Dillingham, Gordon Davidson, Michael Jenkins, Waxman Williams Entertainment |
+| Producer | Benjamin Mordecai, Center Theatre Group, Center Theatre Group / Mark Taper Forum, Charles Dillingham, Dramatic Forces (Dori Berinstein, Jennifer Manocherian, Barrie Loeks, Jim Loeks), Gordon Davidson, Judith Resnick, Kelpie Arts, Marcia Roberts, Michael A. Jenkins, Michael Jenkins, Robert Dragotta, Robert G Bartner, Stephanie McClelland, Temple Gill, Waxman Williams Entertainment |
 | associate producer | Alice Chebba Walsh |
 | producer | Marcia Roberts |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1227,19 +1426,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | Tom Kosis |
 | Associate Company Manager | Rachel M Tischler |
-| Casting | Amy Lieberman, The TRC Company |
+| Casting | Amy Lieberman, Tara Rubin Casting, The TRC Company |
 | Company Manager | David Calhoun |
 | Development Casting | Johnson Liff Associates |
 | First Assistant Stage Manager | Rebecca C Monroe |
 | General Manager | Maggie Edelman, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Martine Sainvil, Susanne Tighe |
+| Press Associate | Jim Byk, Martine Sainvil, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Martine Sainvil, Susanne Tighe |
 | Production Stage Manager | Perry Cline |
-| Stage Manager | Tom Kosis |
+| Stage Manager | Rebecca C Monroe, Tom Kosis |
 | Sub. Stage Manager | Ilyse Bosch |
+| Substitute Stage Manager | Ilyse Bosch |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Rachel M Tischler |
 | casting | Amy Lieberman |
@@ -1255,12 +1457,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Louis Bruno |
+| Bass | Lou Bruno, Louis Bruno |
 | Cello/Erhu | Clay C Ruede |
 | Drums | Raymond Grappone |
-| Flutes/Bamboo Flutes/Dizi | Janet Axelrod |
+| Flutes/Bamboo Flutes/Dizi | Janet A Axelrod, Janet Axelrod |
 | Guitar/Pipa | Andrew Schwartz |
-| Horn | Russell Rizner |
+| Horn | Russ Rizner, Russell Rizner |
 | Keyboards | David Evans |
 | Percussion | Howard Joines |
 | Trombone | Jack Schatz |
@@ -1268,7 +1470,7 @@ No guest appearances recorded.
 | Viola/Violin | Julius Rene Wirth |
 | Violin | Claire Chan |
 | Violin/Mandolin | Mineko Yajima |
-| Woodwinds | Chuck Wilson, Rick Heckman, Ronald Jannelli |
+| Woodwinds | Chuck Wilson, Richard A Heckman, Rick Heckman, Ronald Jannelli |
 | bass | Lou Bruno |
 | cello/erhu | Clay C Ruede |
 | drums | Raymond Grappone |
@@ -1364,6 +1566,7 @@ A traditional Chinese bride is brought to San Francisco to marry an assimilating
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flower Drum Song](https://en.wikipedia.org/wiki/Flower_Drum_Song) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/flower-drum-song-virginia-theatre-vault-0000005230): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flower-drum-song-13310): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

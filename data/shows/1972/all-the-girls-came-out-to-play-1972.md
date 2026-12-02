@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Claude Duryea"
+      performer: "Michael (M.P.) Murphy"
+      person_id: "ibdbp-michaelmpmurphy"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Fred Richards"
       performer: "Jack Aaron"
@@ -223,6 +230,18 @@ people:
       role: "Costume Design"
       name: "Joseph G Aulisi"
       person_id: "59605"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Richard T Johnson"
@@ -249,6 +268,9 @@ people:
     - role: "Press Representative"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,6 +357,7 @@ No pre-Broadway engagement recorded.
 | Betty Ryals | Peg Shirley |
 | Bruce | Don Simms |
 | Claude Duryea | "M.P." Michael Murphy |
+| Claude Duryea | Michael (M.P.) Murphy |
 | Claude Duryea | Michael |
 | Fred Richards | Bill Britten |
 | Fred Richards | Jack Aaron |
@@ -384,8 +407,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Leo B Meyer |
+| Lighting Designer | Leo B Meyer |
 | Scenic Design | Leo B Meyer |
+| Scenic Designer | Leo B Meyer |
 | costume designer | Joseph G Aulisi |
 | scenic designer | Leo B Meyer |
 
@@ -400,7 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Mary Bryant, Stanley F Kamkinsky |
+| Press Representative | Mary Bryant, Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Stage Manager | Don Simms |
 | press representative | Stanley F Kamkinsky |
 | stage manager | Don Simms |
@@ -446,3 +472,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-the-girls-came-out-to-play-3534): opening-night credits, orchestra and understudies.

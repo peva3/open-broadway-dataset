@@ -194,6 +194,18 @@ people:
       role: "Music Supervisor"
       name: "Arthur Lewis"
       person_id: "7145"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Arthur Lewis"
+      person_id: "7145"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Bill Sherman"
+      person_id: "11274"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Chris Sullivan"
+      person_id: "17776"
     - department: "direction"
       role: "director"
       name: "Thomas Kail"
@@ -270,6 +282,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Daniel Lundberg"
       person_id: "pbp-daniellundberg"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rebecca Freund"
+      person_id: "pbp-rebeccafreund"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Abby Hahn"
+      person_id: "pbp-abbyhahn"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nate Bertone"
+      person_id: "pbp-natebertone"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Margaret Peebles"
+      person_id: "pbp-margaretpeebles"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
   producers:
     - role: "Producer"
       name: "Thomas Kail"
@@ -289,6 +349,9 @@ people:
     - role: "Executive Producer"
       name: "James Hickey"
       person_id: "pbp-jameshickey"
+    - role: "Producer"
+      name: "Jenny & Jon Steingart"
+      person_id: "ibdbp-jennyjonsteingart"
   crew:
     - role: "Production Stage Manager"
       name: "Cody Renard Richard"
@@ -317,6 +380,12 @@ people:
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
       person_id: "49691"
+    - role: "General Manager"
+      name: "Baseline Theatrical"
+      person_id: "8650"
+    - role: "Press Representative"
+      name: "Candi Adams PR"
+      person_id: "ibdbp-candiadamspr"
   orchestra:
     - instrument: "Percussion"
       performer: "Chris Sullivan"
@@ -610,6 +679,7 @@ No guest appearances recorded.
 | Associate Conductor | Bill Sherman |
 | Conductor | Arthur Lewis |
 | Music Supervisor | Arthur Lewis, Bill Sherman, Chris Sullivan |
+| Musical Supervisor | Arthur Lewis, Bill Sherman, Chris Sullivan |
 
 ## Direction and Choreography
 
@@ -623,17 +693,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Margaret Peebles |
 | Assistant Lighting Designer | Margaret Peebles |
+| Assistant Scenic Design | Nate Bertone |
 | Assistant Scenic Designer | Nate Bertone |
+| Assistant Sound Design | Daniel Lundberg |
 | Assistant Sound Designer | Daniel Lundberg |
+| Associate Costume Design | Abby Hahn, Rebecca Freund |
 | Associate Costume Designer | Abby Hahn, Rebecca Freund |
+| Associate Lighting Design | Jon Goldman |
 | Associate Lighting Designer | Jon Goldman |
+| Associate Scenic Design | Alexis Distler |
 | Associate Scenic Designer | Alexis Distler |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Lisa Zinni |
+| Costume Designer | Lisa Zinni |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | costume design | Lisa Zinni |
 | lighting design | Jeff Croiter |
 | scenic design | Beowulf Boritt |
@@ -644,7 +725,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Andy Jones, James Hickey |
-| Producer | Jenny &amp; Jon Steingart, Jill Furman, Lin Manuel Miranda, Thomas Kail |
+| Producer | Jenny & Jon Steingart, Jenny &amp; Jon Steingart, Jill Furman, Lin Manuel Miranda, Thomas Kail |
 
 ## Stage Crew
 
@@ -654,8 +735,9 @@ No guest appearances recorded.
 | Assistant Company Manager | Andrew Fick |
 | Assistant Stage Manager | Aneesa Folds |
 | Company Manager | Holli Campbell |
+| General Manager | Baseline Theatrical |
 | General Press Representative | Candi Adams |
-| Press Representative | Maggie Montalto |
+| Press Representative | Candi Adams PR, Maggie Montalto |
 | Production Stage Manager | Cody Renard Richard, J Philip Bassett |
 | Stage Manager | McKenzie Murphy |
 
@@ -723,4 +805,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Freestyle Love Supreme](https://en.wikipedia.org/wiki/Freestyle_Love_Supreme) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/freestyle-love-supreme-522984): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

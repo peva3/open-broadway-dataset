@@ -92,6 +92,26 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kirk Bookman"
+      person_id: "63921"
   producers:
     - role: "associate producer"
       name: "Cheryl Swannack"
@@ -148,6 +168,21 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Miss Tomlin's Press Representative"
+      name: "PMK Public Relations"
+      person_id: "86526"
+    - role: "General Press Representative"
+      name: "Cheryl Dolby"
+      person_id: "ibdbp-cheryldolby"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Assistant"
+      name: "Elizabeth Rogers"
+      person_id: "ibdbp-elizabethrogers"
+    - role: "Press Assistant"
+      name: "Valerie Weinstein"
+      person_id: "106634"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -601,10 +636,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -673,10 +708,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Kirk Bookman |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | hair designer | Phyllis Della |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Otts Munderloh |
@@ -694,10 +734,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | General Manager | Veronica Claypool |
-| General Press Representative | Cheryl Sue Dolby, Domino Media, Inc. |
-| Miss Tomlin's Press Representative | PMK-BNC |
+| General Press Representative | Cheryl Dolby, Cheryl Sue Dolby, Domino Media, Inc. |
+| Miss Tomlin's Press Representative | PMK Public Relations, PMK-BNC |
+| Press Assistant | Elizabeth Rogers, Valerie Weinstein |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Pamela J Young |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -779,6 +820,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Search for Signs of Intelligent Life in the Universe](https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-search-for-signs-of-intelligent-life-in-the-universe-4378): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

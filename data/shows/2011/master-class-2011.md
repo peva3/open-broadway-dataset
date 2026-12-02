@@ -139,12 +139,20 @@ people:
       role: "Music Director"
       name: "Bradley Moore"
       person_id: "pbp-bradleymoore"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bradley Moore"
+      person_id: "pbp-bradleymoore"
     - department: "writing"
       role: "playwright"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "writing"
       role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -243,6 +251,46 @@ people:
       role: "Assistant Costume Designer"
       name: "Sarah Cubbage"
       person_id: "98709"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Charlie Corcoran"
+      person_id: "ibdbp-charliecorcoran"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ben Pilat"
+      person_id: "9271"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Veronika Vorel"
+      person_id: "pbp-veronikavorel"
   producers:
     - role: "producer"
       name: "Maberry Theatricals"
@@ -274,6 +322,9 @@ people:
     - role: "Co-Producer"
       name: "Ted Snowdon"
       person_id: "103282"
+    - role: "Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
   crew:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
@@ -329,6 +380,21 @@ people:
     - role: "Company Manager"
       name: "Erin Moeller"
       person_id: "31384"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Brooks Sag"
+      person_id: "ibdbp-lindseybrookssag"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,10 +541,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -549,6 +615,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Director | Bradley Moore |
+| Musical Director | Bradley Moore |
 
 ## Direction and Choreography
 
@@ -568,16 +635,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
+| Assistant Sound Design | Veronika Vorel |
+| Associate Lighting Design | Ben Pilat |
 | Associate Lighting Designer | Ben Pilat |
+| Associate Scenic Design | Charlie Corcoran |
 | Associate Scenic Designer | Charles Corcoran |
 | Associate Sound Designer | Veronika Vorel |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | David Lander |
+| Lighting Designer | David Lander |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Jon Gottlieb |
+| Sound Designer | Jon Gottlieb |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | lighting designer | "iii" David Lander |
 | scenic designer | Thomas Lynch |
@@ -587,6 +664,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Producer | Mandy Greenfield |
 | Co-Producer | Marks-Moore-Turnbull Group, Max Cooper, Ted Snowdon |
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Artistic Producer | Mandy Greenfield |
@@ -599,15 +677,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Erin Moeller, Seth Shepsle |
 | General Press Representative | Aperture Public Relations |
 | Kennedy Center Casting | Laura Stanczyk |
-| MTC Associate General Manager | Lindsey Sag |
+| MTC Associate General Manager | Lindsey Brooks Sag, Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
 | company manager | Seth Shepsle |
@@ -679,6 +759,7 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Master Class](https://en.wikipedia.org/wiki/Master_Class) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/master-class-samuel-j-friedman-theatre-vault-0000013725): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/master-class-489512): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

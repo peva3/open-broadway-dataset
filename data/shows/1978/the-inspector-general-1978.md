@@ -377,6 +377,10 @@ people:
       role: "Writer"
       name: "Nikolai Vassilievitch Gogol"
       person_id: "84872"
+    - department: "writing"
+      role: "Writer"
+      name: "Nikolai Gogol"
+      person_id: "ibdbp-nikolaigogol"
     - department: "direction"
       role: "director"
       name: "Liviu Ciulei"
@@ -423,6 +427,22 @@ people:
       person_id: "33240"
     - department: "design"
       role: "Hair Design"
+      name: "Michael Wasula"
+      person_id: "79280"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karen Schulz"
+      person_id: "61832"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michael Wasula"
       person_id: "79280"
   producers:
@@ -662,9 +682,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Michael Wasula |
+| Hair Designer | Michael Wasula |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Scenic Design | Karen Schulz |
+| Scenic Designer | Karen Schulz |
 | costume designer | William Ivey Long |
 | hair designer | Michael Wasula |
 | lighting designer | F Mitchell Dana |
@@ -741,4 +765,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Inspector General](https://en.wikipedia.org/wiki/The_Inspector_General) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-inspector-general-4069): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

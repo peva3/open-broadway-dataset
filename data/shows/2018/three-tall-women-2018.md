@@ -98,11 +98,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Boy"
+      performer: "Ben Lorenz"
+      person_id: "ibdbp-benlorenz"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
       name: "Edward Albee"
       person_id: "27657"
     - department: "direction"
@@ -187,6 +197,58 @@ people:
       person_id: "18047"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "John Sully"
+      person_id: "pbp-johnsully"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Hudson"
+      person_id: "pbp-paulhudson"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dan Walker"
+      person_id: "20766"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "John Sully"
       person_id: "pbp-johnsully"
   producers:
@@ -280,6 +342,18 @@ people:
     - role: "Associate Producer"
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
+    - role: "Producer"
+      name: "Wendy Federman & Heni Koenigsberg"
+      person_id: "ibdbp-wendyfedermanhenikoenigsberg"
+    - role: "Producer"
+      name: "Benjamin Lowy & Adrian Salpeter"
+      person_id: "ibdbp-benjaminlowyadriansalpeter"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -314,6 +388,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -748,6 +834,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | A | Maureen Anderman | Understudy/Swing |
 | B | Mary Gordon Murray | Understudy/Swing |
 | C | Bronte England Nelson | Understudy/Swing |
+| The Boy | Ben Lorenz | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -773,16 +860,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | John Sully |
 | Assistant Sound Designer | John Sully |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Dan Walker, Paul Hudson |
 | Associate Lighting Designer | Daniel L. Walker, Paul Hudson |
+| Associate Scenic Design | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
+| Associate Sound Design | Chris Cronin, Josh Samuels |
 | Associate Sound Designer | Christopher Cronin, Josh Samuels |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair & Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Hair Designer | Campbell Young Associates |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
+| Make-up Designer | Campbell Young Associates |
 | Scenic Design | Miriam Buether |
+| Scenic Designer | Miriam Buether |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Ann Roth |
 | hair & makeup designer | Campbell Young Associates |
 | lighting designer | Brian MacDevitt |
@@ -795,7 +893,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Candy Spelling, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gabrielle Palitz, James L Nederlander, Jamie deRoy, Jason Blum, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Richard Winkler, Rosalind Productions, Inc., Scott Rudin, Ted Snowdon, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
+| Producer | Barry Diller, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Candy Spelling, David Mirvish, Diana DiMenna, Eli Bush, Eric Falkenstein, Gabrielle Palitz, James L Nederlander, Jamie deRoy, Jason Blum, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Richard Winkler, Rosalind Productions, Inc., Scott Rudin, Ted Snowdon, The John Gore Organization, Universal Theatrical Group, Wendy Federman & Heni Koenigsberg, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Richard Winkler |
@@ -804,12 +902,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Dylan Glen |
 | Casting | Caparelliotis Casting |
 | Company Manager | Mike McLinden |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | Sam+Rudy+Media+Relations |
-| Press Representative | Jim Byk |
+| Press Representative | Jim Byk, Sam+Rudy+Media+Relations |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Lisa Buxbaum |
@@ -891,5 +990,6 @@ The play ends with A, B, and C debating about the happiest moment in their life.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Tall Women](https://en.wikipedia.org/wiki/Three_Tall_Women) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-tall-women-515801): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

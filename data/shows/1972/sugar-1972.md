@@ -450,6 +450,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "David Bean"
+      person_id: "21529"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Igors Gavon"
+      person_id: "48113"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry"
+      performer: "Scott Jarvis"
+      person_id: "99001"
+      covers: null
+      start: null
+      end: null
+    - character: "Bienstock"
+      performer: "George Blackwell"
+      person_id: "38387"
+      covers: null
+      start: null
+      end: null
+    - character: "Sugar Kane"
+      performer: "Pamela Blair"
+      person_id: "86612"
+      covers: null
+      start: null
+      end: null
+    - character: "Sweet Sue"
+      performer: "Harriett Conrad"
+      person_id: "43611"
+      covers: null
+      start: null
+      end: null
+    - character: "Osgood Fielding, Jr."
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -481,6 +523,26 @@ people:
       role: "Vocal Arrangements"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "William Elton"
+      person_id: "110569"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Billy Wilder"
@@ -495,6 +557,10 @@ people:
       person_id: "94891"
     - department: "writing"
       role: "Writer"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "Book Writer"
       name: "Peter Stone"
       person_id: "89439"
     - department: "direction"
@@ -551,6 +617,26 @@ people:
       person_id: "56528"
     - department: "design"
       role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Joe Cranzano"
       person_id: "56281"
   producers:
@@ -615,6 +701,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant Stage Manager"
+      name: "Bob St Clair"
+      person_id: "12156"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra:
     - instrument: "Drums"
       performer: "Pamela Blair"
@@ -827,10 +919,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -931,8 +1023,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bienstock | George Blackwell | Understudy/Swing |
+| Jerry | Scott Jarvis | Understudy/Swing |
+| Joe | Igors Gavon | Understudy/Swing |
+| Osgood Fielding, Jr. | Hal Norman | Understudy/Swing |
+| Sugar Kane | Pamela Blair | Understudy/Swing |
+| Sweet Sue | Harriett Conrad | Understudy/Swing |
 | Swing | Denny Martin Flinn | Understudy/Swing |
 | Swing | Sandra Brewer | Understudy/Swing |
+| Understudy/Swing | David Bean | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -959,9 +1058,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | William Elton |
+| Composer | Jule Styne |
+| Lyricist | Bob Merrill |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Elliot Lawrence |
 | Vocal Arrangements | Elliot Lawrence |
+| Vocal arrangements by | Elliot Lawrence |
 | composer | Jule Styne |
 | dance music arranger | John Berkman |
 | musical director | Elliot Lawrence |
@@ -982,10 +1086,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Styles | Joe Tubens |
+| Hair Styles by | Joe Tubens |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Make-Up Design | Joe Cranzano |
+| Make-up Designer | Joe Cranzano |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | Alvin Colt |
 | lighting designer | Martin Aronstein |
 | make-up designer | Joe Cranzano |
@@ -1002,8 +1111,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Assistant Stage Manager | Robert St Clair |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Assistant Stage Manager | Bob St Clair, Robert St Clair |
 | Casting | Geri Windsor |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
@@ -1091,5 +1200,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sugar (musical)](https://en.wikipedia.org/wiki/Sugar_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sugar-3528): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

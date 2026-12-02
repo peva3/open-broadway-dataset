@@ -87,6 +87,14 @@ people:
       role: "Musical Supervisor"
       name: "Teressa Jennings"
       person_id: "pbp-teressajennings"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Teressa Esposito"
+      person_id: "103465"
     - department: "writing"
       role: "source material (portions adapted from reminiscences)"
       name: "George Burns"
@@ -139,6 +147,18 @@ people:
       role: "Assistant Scenic Designer"
       name: "Eric Renschler"
       person_id: "31232"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kevin Lacy"
+      person_id: "63660"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,6 +214,9 @@ people:
     - role: "Associate Producer"
       name: "Jamie deRoy"
       person_id: "52368"
+    - role: "Producer"
+      name: "Elsa Daspin Haft"
+      person_id: "ibdbp-elsadaspinhaft"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -237,6 +260,12 @@ people:
     - role: "Assistant Company Manager"
       name: "Jennifer Hindman Kemp"
       person_id: "54541"
+    - role: "Additional casting by"
+      name: "Rush and Super Casting, Ltd"
+      person_id: "pbp-rushandsupercastingltd"
+    - role: "Press Representative"
+      name: "Peter Cromarty & Company"
+      person_id: "ibdbp-petercromartycompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -584,10 +613,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -652,7 +681,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Supervisor | Teressa Jennings |
+| Incidental music by | Rupert Holmes |
+| Musical Supervisor | Teressa Esposito, Teressa Jennings |
 | composer (incidental music) | Rupert Holmes |
 | musical supervisor | Teressa Esposito |
 
@@ -669,9 +699,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Designer | Eric Renschler |
 | Lighting Design | Howard Werner |
+| Lighting Designer | Howard Werner |
 | Projection Design | Howard Werner |
 | Sound Design | Kevin Lacy |
+| Sound Designer | Kevin Lacy |
 | Wig Design | Bob Kelly |
+| Wig Designer | Bob Kelly |
 | lighting designer | Howard Werner |
 | sound designer | Kevin Lacy |
 | wig designer | Bob Kelly |
@@ -682,7 +715,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jamie deRoy |
 | Executive Producer | William Franzblau |
-| Producer | Anne Gallagher, Bruce Lazarus, Elsa Daspin Suisman, Jae French, Jay H. Harris, Judith Resnick, Larry Spellman, Lawrence S Toppall, Libby Adler Mages, Louise Westergaard, Mari Glick, Martha R. Gasparian, William Franzblau |
+| Producer | Anne Gallagher, Bruce Lazarus, Elsa Daspin Haft, Elsa Daspin Suisman, Jae French, Jay H. Harris, Judith Resnick, Larry Spellman, Lawrence S Toppall, Libby Adler Mages, Louise Westergaard, Mari Glick, Martha R. Gasparian, William Franzblau |
 | associate producer | Jamie deRoy |
 | producer | Louise Westergaard |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -691,12 +724,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional casting by | Rush and Super Casting, Ltd |
 | Advertising | Triton Advertising |
 | Assistant Company Manager | Jennifer Hindman Kemp |
 | Casting | Rush and Super Casting, Ltd |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Peter Cromarty |
 | Marketing | Leanne Schanzer Promotions |
+| Press Representative | Peter Cromarty & Company |
 | Production Stage Manager | Tina M Newhauser |
 | advertising | Triton Advertising |
 | casting (additional casting) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -776,6 +811,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Say Goodnight, Gracie](https://en.wikipedia.org/wiki/Say_Goodnight%2C_Gracie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/say-goodnight-gracie-13425): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

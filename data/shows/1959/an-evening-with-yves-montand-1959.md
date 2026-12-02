@@ -60,6 +60,10 @@ people:
       role: "Lighting Design"
       name: "Yves Montand"
       person_id: "112367"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Yves Montand"
+      person_id: "112367"
   producers:
     - role: "producer"
       name: "Norman Granz"
@@ -117,6 +121,14 @@ people:
     - instrument: "Trombone"
       performer: "Bill Byers"
       person_id: "11063"
+      chair: null
+    - instrument: "Accordionist"
+      performer: "Nick Perito"
+      person_id: "pbp-nickperito"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Billy Byers"
+      person_id: "11476"
       chair: null
   replacements: []
   guest_appearances: []
@@ -233,6 +245,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Yves Montand |
+| Lighting Designer | Yves Montand |
 
 ## Producing and Management
 
@@ -255,12 +268,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Accordion | Nick Perito |
+| Accordionist | Nick Perito |
 | Bass | Al Hall |
 | Clarinet | Jimmy Guiffre |
 | Drums | Charles Persip |
 | Guitar | Jim Hall |
 | Piano | Bob Castella |
-| Trombone | Bill Byers |
+| Trombone | Bill Byers, Billy Byers |
 
 ## Other Credits
 
@@ -297,3 +311,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-yves-montand-2747): opening-night credits, orchestra and understudies.

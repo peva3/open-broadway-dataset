@@ -589,6 +589,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bartender"
+      performer: "Frank Borgman"
+      person_id: "35235"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Renee Byrns"
+      person_id: "92178"
+      covers: null
+      start: null
+      end: null
+    - character: "Sid Davis"
+      performer: "Jack Collins"
+      person_id: "50153"
+      covers: null
+      start: null
+      end: null
+    - character: "Mildred Miller"
+      performer: "Barbara Doherty"
+      person_id: "8200"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender"
+      performer: "Frank Dudley"
+      person_id: "35402"
+      covers: null
+      start: null
+      end: null
+    - character: "Nat Miller"
+      performer: "Henry Michel"
+      person_id: "46280"
+      covers: null
+      start: null
+      end: null
+    - character: "Muriel Macomber"
+      performer: "Patricia Mount"
+      person_id: "87065"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Miller"
+      performer: "Michael O'Shaughnessy"
+      person_id: "pbp-michaeloshaughnessy"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Miller"
+      performer: "Rusty Parker"
+      person_id: "pbp-rustyparker"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -620,6 +674,26 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Ballet and incidental music by"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on play)"
       name: "Eugene O'Neill"
@@ -628,6 +702,14 @@ people:
       role: "bookwriter"
       name: "Joseph Stein"
       person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Russell"
+      person_id: "94762"
     - department: "direction"
       role: "choreographer"
       name: "Onna White"
@@ -648,6 +730,10 @@ people:
       role: "Choreographer"
       name: "Onna White"
       person_id: "86080"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -672,6 +758,14 @@ people:
       role: "Assistant Scenic Design"
       name: "William Pitkin"
       person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -743,6 +837,12 @@ people:
     - role: "Press Representative"
       name: "Maurice Turet"
       person_id: "77242"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Chief Electrician"
+      name: "Al Alloy"
+      person_id: "1532"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1124,13 +1224,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Arthur Miller | John Carter | Understudy/Swing |
+| Bartender | Frank Borgman | Understudy/Swing |
+| Bartender | Frank Dudley | Understudy/Swing |
 | Belle | Nicole Barth | Understudy/Swing |
+| Belle | Renee Byrns | Understudy/Swing |
 | David Macomber | Gene Varrone | Understudy/Swing |
 | Essie Miller; Lily Miller | Ruth Warrick | Understudy/Swing |
 | Mildred Miller | Lyn Connorty | Understudy/Swing |
+| Mildred Miller | Barbara Doherty | Understudy/Swing |
 | Muriel Macomber | Zeme North | Understudy/Swing |
+| Muriel Macomber | Patricia Mount | Understudy/Swing |
+| Nat Miller | Henry Michel | Understudy/Swing |
 | Richard Miller | Bill Starr | Understudy/Swing |
 | Sid Davis | Dort Clark | Understudy/Swing |
+| Sid Davis | Jack Collins | Understudy/Swing |
+| Tommy Miller | Michael O'Shaughnessy | Understudy/Swing |
+| Tommy Miller | Rusty Parker | Understudy/Swing |
 | Wint | Bill McDonald | Understudy/Swing |
 
 ## Cast Replacements
@@ -1162,9 +1271,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Ballet and incidental music | Laurence Rosenthal |
+| Ballet and incidental music by | Laurence Rosenthal |
+| Composer | Bob Merrill |
+| Lyricist | Bob Merrill |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Lehman Engel |
 | Orchestrations | Philip J Lang |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | lyricist | Bob Merrill |
 | orchestrator | Philip J Lang |
 | vocal music arranger | Lehman Engel |
@@ -1173,6 +1287,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Tom Panko |
 | Choreographer | Onna White |
 | Director | Peter Glenville |
 | assistant to the choreographer | Tom Panko |
@@ -1185,7 +1300,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | William Pitkin |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | costume designer | Miles White |
 | lighting designer | Jean Rosenthal |
 | production designer | Oliver Smith |
@@ -1201,8 +1318,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting | Michael Shurtleff |
+| Chief Electrician | Al Alloy |
 | Company Manager | Richard Horner, Vince McKnight |
 | General Manager | Jack Schlissel |
 | Press Representative | David Powers, Harvey B Sabinson, Maurice Turet, Samuel J Friedman, Ted Goldsmith |
@@ -1285,4 +1403,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Along](https://en.wikipedia.org/wiki/Take_Me_Along) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/take-me-along-shubert-theatre-vault-0000010493): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/take-me-along-2791): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

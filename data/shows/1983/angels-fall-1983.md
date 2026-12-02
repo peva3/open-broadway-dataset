@@ -72,7 +72,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Vita Harris, Marion Clay"
+      performer: "Trish Hawkins"
+      person_id: "106186"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Tabaha, Salvatore (Zappy"
+      performer: "Daniel Hutchison"
+      person_id: "ibdbp-danielhutchison"
+      covers: null
+      start: null
+      end: null
+    - character: "Father William Doherty, Niles Harris"
+      performer: "Matthew Lewis"
+      person_id: "ibdbp-matthewlewis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -82,6 +100,10 @@ people:
       person_id: "85429"
     - department: "music"
       role: "Incidental Music"
+      name: "Norman L Berman"
+      person_id: "85429"
+    - department: "music"
+      role: "Incidental music by"
       name: "Norman L Berman"
       person_id: "85429"
     - department: "writing"
@@ -130,6 +152,26 @@ people:
       person_id: "pbp-chucklondonmedia"
     - department: "design"
       role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Designer"
       name: "Stewart Werner"
       person_id: "101766"
   producers:
@@ -266,10 +308,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -287,10 +327,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -336,7 +376,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Don Tabaha, Salvatore (Zappy | Daniel Hutchison | Understudy/Swing |
+| Father William Doherty, Niles Harris | Matthew Lewis | Understudy/Swing |
+| Vita Harris, Marion Clay | Trish Hawkins | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -351,6 +395,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Norman L Berman |
+| Incidental music by | Norman L Berman |
 | composer (incidental music) | Norman L Berman |
 
 ## Direction and Choreography
@@ -365,9 +410,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Chuck London Media, Stewart Werner |
+| Sound Designer | Chuck London Media, Stewart Werner |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -432,17 +481,17 @@ All characters' future plans are put on hold, while they wait to learn whether t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angels Fall](https://en.wikipedia.org/wiki/Angels_Fall) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angels-fall-4203): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -88,6 +88,10 @@ people:
       role: "Writer"
       name: "Beth Hendel"
       person_id: "pbp-bethhendel"
+    - department: "writing"
+      role: "Writer"
+      name: "Beth Wendel"
+      person_id: "ibdbp-bethwendel"
     - department: "direction"
       role: "director"
       name: "Richard Whorf"
@@ -112,6 +116,14 @@ people:
       role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Whorf"
+      person_id: "93261"
   producers:
     - role: "producer"
       name: "Courtney Burr"
@@ -147,6 +159,9 @@ people:
     - role: "Press Representative"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "Press Representative"
+      name: "Madi Blitzstein"
+      person_id: "71472"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,7 +283,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | Richard Whorf |
+| Lighting Designer | Richard Whorf |
 | Scenic Design | Richard Whorf |
 | costume designer | Virginia Volland |
 
@@ -286,7 +303,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Richard E French |
-| Press Representative | George Ross, Madelin Blitzstein |
+| Press Representative | George Ross, Madelin Blitzstein, Madi Blitzstein |
 | Stage Manager | Jose Véga, Robert Paschall |
 | press representative | George Ross |
 | stage manager | Jose Véga |
@@ -336,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-genius-and-the-goddess-2662): opening-night credits, orchestra and understudies.

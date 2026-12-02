@@ -200,6 +200,10 @@ people:
       role: "Playwright"
       name: "Anton Chekhov"
       person_id: "pbp-antonchekhov"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -276,6 +280,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "associate scenic designer"
       name: "Anna Louizos"
@@ -352,6 +360,46 @@ people:
       role: "Assistant Sound Designer"
       name: "David A Arnold"
       person_id: "21467"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rachel Gruer"
+      person_id: "90841"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David A Arnold"
+      person_id: "21467"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -359,6 +407,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -411,6 +462,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Company Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Production Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -682,10 +748,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -779,6 +845,7 @@ No music credits recorded.
 | Roundabout Director Of Marketing | David B Steffen |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Development | Jim Carnahan |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Ellen Richard |
@@ -793,15 +860,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Daniel Walker, Michele Disco |
 | Assistant Lighting Designer | Daniel L. Walker, Michele Disco |
+| Assistant Sound Design | David A Arnold |
 | Assistant Sound Designer | David A Arnold |
+| Associate Costume Design | Rachel Gruer |
 | Associate Costume Designer | Rachel Gruer |
+| Associate Scenic Design | Anna Louizos |
 | Associate Scenic Designer | Anna Louizos |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | Wig Design | Paul Huntley |
 | assistant lighting designer | Michele Disco |
 | assistant sound designer | David A Arnold |
@@ -816,19 +892,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Jean Haring |
 | Associate Production Manager | Christine Dotterweich Bial |
-| Company Manager | Sydney Beers |
+| Company Manager | Sydney Beers, Sydney Davolos |
+| General Manager | Ellen Richard |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Johnny Woodnal |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Johnny Woodnal |
+| Production Manager | Nancy Harrington |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Andrea J Testani |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -922,6 +1000,7 @@ Serebryakov proposes to solve the family's financial problems by selling the est
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/uncle-vanya-12488): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

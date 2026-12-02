@@ -305,6 +305,10 @@ people:
       role: "Conductor"
       name: "Robert Irving"
       person_id: "94283"
+    - department: "music"
+      role: "Composer"
+      name: "Halim El Dabh"
+      person_id: "42970"
     - department: "direction"
       role: "choreographer"
       name: "Martha Graham"
@@ -321,6 +325,10 @@ people:
       role: "Choreography Commissioned by"
       name: "B. de Rothschild Foundation"
       person_id: "pbp-bderothschildfoundation"
+    - department: "direction"
+      role: "Choreography commissioned by the"
+      name: "B. de Rothschild Foundation (Craig Barton, Representative)"
+      person_id: "ibdbp-bderothschildfoundationcraigbartonrepresentative"
     - department: "design"
       role: "scenic designer"
       name: "Isamu Noguchi"
@@ -341,6 +349,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Isamu Noguchi"
+      person_id: "49019"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martha Graham"
+      person_id: "75091"
   producers:
     - role: "producer"
       name: "Gertrude Macy"
@@ -354,6 +374,9 @@ people:
     - role: "Producer"
       name: "Stanley Gilkey"
       person_id: "100877"
+    - role: "Producer"
+      name: "B. de Rothschild Foundation (Craig Barton, Representative)"
+      person_id: "ibdbp-bderothschildfoundationcraigbartonrepresentative"
   crew:
     - role: "stage manager"
       name: "Charlie Blackwell"
@@ -382,6 +405,9 @@ people:
     - role: "Press Representative"
       name: "Isadora Bennett"
       person_id: "49005"
+    - role: "Stage Manager"
+      name: "Charlie Blackwell"
+      person_id: "17199"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,6 +548,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Halim El Dabh |
 | Conductor | Robert Irving |
 | composer | Halim El Dabh |
 | conductor | Robert Irving |
@@ -532,6 +559,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Martha Graham |
 | Choreography Commissioned by | B. de Rothschild Foundation |
+| Choreography commissioned by the | B. de Rothschild Foundation (Craig Barton, Representative) |
 | Rehearsal Director | David Wood |
 | choreographer | Martha Graham |
 
@@ -540,8 +568,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martha Graham |
+| Costume Designer | Martha Graham |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Isamu Noguchi |
+| Scenic Designer | Isamu Noguchi |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Isamu Noguchi |
 
@@ -549,7 +580,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | B. de Rothschild Foundation, Gertrude Macy, Stanley Gilkey |
+| Producer | B. de Rothschild Foundation, B. de Rothschild Foundation (Craig Barton, Representative), Gertrude Macy, Stanley Gilkey |
 | producer | Gertrude Macy |
 
 ## Stage Crew
@@ -560,6 +591,7 @@ No guest appearances recorded.
 | Company Manager | Clarence Jacobson |
 | Press Representative | Isadora Bennett |
 | Production Manager | Lucia Victor |
+| Stage Manager | Charlie Blackwell |
 | assistant stage manager | Henry Velez |
 | company manager | Clarence Jacobson |
 | press representative | Isadora Bennett |
@@ -615,3 +647,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/martha-graham-and-her-dance-company-13442): opening-night credits, orchestra and understudies.

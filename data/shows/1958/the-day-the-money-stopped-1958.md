@@ -116,6 +116,18 @@ people:
       role: "Costume Design"
       name: "Betty Coe Armstrong"
       person_id: "10540"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
@@ -151,6 +163,9 @@ people:
     - role: "Press Representative"
       name: "Edith L. Kean"
       person_id: "pbp-edithlkean"
+    - role: "Company Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -297,8 +312,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Betty Coe Armstrong |
+| Costume Designer | Betty Coe Armstrong |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Betty Coe Armstrong |
 | scenic designer | Jo Mielziner |
 
@@ -313,7 +331,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Oscar E Olesen |
+| Company Manager | Oscar E Olesen, Oscar Olesen |
 | Press Representative | Barry Hyams, Edith L. Kean |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Beau Tilden, Howard Fischer |
@@ -367,4 +385,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-day-the-money-stopped-2676): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

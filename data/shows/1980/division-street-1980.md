@@ -208,6 +208,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Blackman"
+      person_id: "93777"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -239,6 +251,12 @@ people:
     - role: "Associate Producer"
       name: "Kenneth S Brecher"
       person_id: "63438"
+    - role: "Producer"
+      name: "Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director)"
+      person_id: "ibdbp-centertheatregroupmarktaperforumgordondavidsonartisticdirect"
+    - role: "Associate Producer"
+      name: "Kenneth Brecher"
+      person_id: "ibdbp-kennethbrecher"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -285,6 +303,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Press Representative"
+      name: "Bruce Cohen"
+      person_id: "pbp-brucecohen"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,8 +442,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Blackman |
+| Costume Designer | Robert Blackman |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Ralph Funicello |
+| Scenic Designer | Ralph Funicello |
 | costume designer | Robert Blackman |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ralph Funicello |
@@ -428,9 +455,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Kenneth S Brecher, William P Wingate |
+| Associate Producer | Kenneth Brecher, Kenneth S Brecher, William P Wingate |
 | Original Producer | Center Theatre Group |
-| Producer | Center Theatre Group, Emanuel Azenberg, Gordon Davidson, The Shubert Organization |
+| Producer | Center Theatre Group, Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director), Emanuel Azenberg, Gordon Davidson, The Shubert Organization |
 | associate producer | William P Wingate |
 | producer | Gordon Davidson |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -439,11 +466,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Associate General Manager | Linda Cohen |
 | Casting | Johnson Liff Associates |
 | General Manager | Jose Véga |
-| Press Representative | Bill Evans, Howard Atlee |
+| Press Representative | Bill Evans, Bruce Cohen, Howard Atlee |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Mary Michele Miner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -498,3 +525,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/division-street-3969): opening-night credits, orchestra and understudies.

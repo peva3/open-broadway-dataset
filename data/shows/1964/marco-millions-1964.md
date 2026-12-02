@@ -133,6 +133,10 @@ people:
       role: "Incidental Music"
       name: "Doris Schwerin"
       person_id: "24749"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Doris Schwerin"
+      person_id: "24749"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
@@ -177,6 +181,18 @@ people:
       role: "Costume Design"
       name: "Beni Montresor"
       person_id: "9367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -184,6 +200,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofrobertwhit"
   crew:
     - role: "general press representative"
       name: "Barry Hyams"
@@ -372,6 +391,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Doris Schwerin |
+| Incidental music by | Doris Schwerin |
 | composer (incidental music) | Doris Schwerin |
 
 ## Direction and Choreography
@@ -387,8 +407,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beni Montresor |
+| Costume Designer | Beni Montresor |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Beni Montresor |
 | lighting designer | David Hays |
 
@@ -396,7 +419,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Robert Whitehead and Elia Kazan) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -461,4 +484,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marco Millions](https://en.wikipedia.org/wiki/Marco_Millions) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/marco-millions-13318): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

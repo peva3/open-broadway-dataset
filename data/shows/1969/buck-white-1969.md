@@ -108,6 +108,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Black Man"
+      performer: "Don Sutherland"
+      person_id: "ibdbp-donsutherland"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Whitey"
       performer: "Paul F Canavan"
@@ -133,6 +140,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Honey Man, Jive"
+      performer: "Don Sutherland"
+      person_id: "ibdbp-donsutherland"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +167,18 @@ people:
       person_id: "78256"
     - department: "music"
       role: "Music Orchestrations"
+      name: "Mike Terry"
+      person_id: "79648"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Brown Jr."
+      person_id: "86212"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Brown Jr."
+      person_id: "86212"
+    - department: "music"
+      role: "Music orchestrated by"
       name: "Mike Terry"
       person_id: "79648"
     - department: "writing"
@@ -192,6 +217,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jean Pace"
+      person_id: "53696"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (in association with)"
       name: "John Prods."
@@ -202,6 +239,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "press representative"
       name: "John A Prescott"
@@ -313,6 +353,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Black Man | Donald Sutherland |
+| Black Man | Don Sutherland |
 | Buck | Muhammad Ali |
 | Honey Man | David Moody |
 | Hunter | Herschell Burton |
@@ -330,6 +371,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Honey Man, Jive | Don Sutherland | Understudy/Swing |
 | Honey Man; Jive | Donald Sutherland | Understudy/Swing |
 | Rubber Band | Arnold Williams | Understudy/Swing |
 | Weasel | Van Kirksey | Understudy/Swing |
@@ -347,7 +389,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Oscar Brown Jr. |
+| Lyricist | Oscar Brown Jr. |
 | Music Orchestrations | Mike Terry |
+| Music orchestrated by | Mike Terry |
 | Musical Director | Merl Saunders |
 | bookwriter/composer/lyricist | Oscar Brown Jr. |
 | music arranger | Merl Saunders |
@@ -365,8 +410,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jean Pace |
+| Costume Designer | Jean Pace |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Edward Burbridge |
 
@@ -374,7 +422,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Zev Buffman |
+| Producer | Zev Buffman, Zev Bufman |
 | producer | Zev Bufman |
 | producer (in association with) | John Prods. |
 
@@ -432,3 +480,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Buck White](https://en.wikipedia.org/wiki/Buck_White) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/buck-white-3305): opening-night credits, orchestra and understudies.

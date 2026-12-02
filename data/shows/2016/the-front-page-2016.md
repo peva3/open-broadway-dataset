@@ -289,6 +289,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Walter Burns"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -302,6 +308,14 @@ people:
       person_id: "9209"
     - department: "writing"
       role: "Playwright"
+      name: "Charles MacArthur"
+      person_id: "16673"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben Hecht"
+      person_id: "9209"
+    - department: "writing"
+      role: "Writer"
       name: "Charles MacArthur"
       person_id: "16673"
     - department: "direction"
@@ -400,6 +414,62 @@ people:
       role: "Associate Sound Designer"
       name: "Hidenori Nakajo"
       person_id: "46940"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Hidenori J. Nakajo"
+      person_id: "ibdbp-hidenorijnakajo"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Braun"
+      person_id: "ibdbp-robertbraun"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Max Doolittle"
+      person_id: "pbp-maxdoolittle"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -488,6 +558,12 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "company manager"
       name: "Christopher Taggart"
@@ -543,6 +619,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -848,10 +933,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -930,6 +1015,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kruger; Murphy; Frank; Policeman | Drew McVety | Understudy/Swing |
 | Mollie Malloy; Peggy Grant | Caroline Hewitt | Understudy/Swing |
 | Sheriff Hartman; McCue; The Mayor | Michael X Martin | Understudy/Swing |
+| Walter Burns | Michael McGrath | Understudy/Swing |
 | Woodenshoes Eichhorn; Earl Williams; Tony; Second Policeman | Richard Gallagher | Understudy/Swing |
 
 ## Cast Replacements
@@ -959,16 +1045,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Max Doolittle |
 | Assistant Lighting Designer | Max Doolittle |
+| Assistant Scenic Design | Robert Braun |
 | Assistant Scenic Designer | Robert Jay Braun |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Benjamin Travis |
 | Associate Lighting Designer | Benjamin Travis |
+| Associate Scenic Design | Chad Owens |
 | Associate Scenic Designer | Chad Owens |
+| Associate Sound Design | Hidenori J. Nakajo |
 | Associate Sound Designer | Hidenori Nakajo |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair & Make Up Design | Campbell Young, Luc Verschueren |
+| Hair Designer | Campbell Young, Luc Verschueren |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-up Designer | Campbell Young, Luc Verschueren |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Benjamin Travis |
 | associate scenic designer | Chad Owens |
@@ -984,7 +1082,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Anita Waxman, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Jamie deRoy, Jane Bergère, Jay Alix &amp; Una Jackman, John Gore Organization, Jon B Platt, Len Blavatnik, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, The Araca Group, True Love Productions, TulchinBartner Productions, Wendy Federman |
+| Producer | Al Nocciolino, Anita Waxman, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Jamie deRoy, Jane Bergère, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, Jon B Platt, Len Blavatnik, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, The Araca Group, The John Gore Organization, True Love Productions, TulchinBartner Productions, Wendy Federman |
 | executive producer | Sue Wagner |
 | producer | Anita Waxman |
 
@@ -992,14 +1090,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Tyler Siems |
 | Associate Company Manager | Kendall Booher |
 | Casting | Caparelliotis Casting |
 | Company Manager | Christopher Taggart, Kendall Booher |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Press Representative | Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Jason Hindelang |
@@ -1075,6 +1173,7 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/15001): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-front-page-508298): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

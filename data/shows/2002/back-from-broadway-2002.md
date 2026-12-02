@@ -52,6 +52,14 @@ people:
       role: "bookwriter"
       name: "Hershey Felder"
       person_id: "46899"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Barbour"
+      person_id: "51196"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hershey Felder"
+      person_id: "46899"
     - department: "direction"
       role: "director"
       name: "Joel Zwick"
@@ -69,7 +77,10 @@ people:
       person_id: "pbp-theentertainmentcommunityfund"
     - role: "Producer"
       name: "Kenneth Cole"
-      person_id: "pbp-kennethcole"
+      person_id: "ibdbp-kennethcole"
+    - role: "Producer"
+      name: "The Actors'+Fund of+America"
+      person_id: "103664"
   crew: []
   orchestra: []
   replacements: []
@@ -192,7 +203,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Kenneth Cole, The Entertainment Community Fund |
+| Producer | Kenneth Cole, The Actors'+Fund of+America, The Entertainment Community Fund |
 | producer | The Actors'+Fund of+America |
 
 ## Stage Crew
@@ -245,3 +256,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/back-from-broadway-13419): opening-night credits, orchestra and understudies.

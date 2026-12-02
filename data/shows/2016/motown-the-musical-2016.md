@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Julius Thomas III"
+      person_id: "61364"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Diana Ross"
       performer: "Anissa Felix"
@@ -373,8 +380,40 @@ people:
       role: "Associate Music Supervisor"
       name: "Darren Ledbetter"
       person_id: "21327"
+    - department: "music"
+      role: "Composer"
+      name: "The Legendary Motown Catalog"
+      person_id: "ibdbp-thelegendarymotowncatalog"
+    - department: "music"
+      role: "Lyricist"
+      name: "The Legendary Motown Catalog"
+      person_id: "ibdbp-thelegendarymotowncatalog"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bryan Crook"
+      person_id: "13292"
+    - department: "music"
+      role: "Musical Director"
+      name: "Darryl Archibald"
+      person_id: "pbp-darrylarchibald"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "Darren Ledbetter"
+      person_id: "21327"
     - department: "writing"
       role: "bookwriter"
+      name: "Berry Gordy"
+      person_id: "9809"
+    - department: "writing"
+      role: "Book Writer"
       name: "Berry Gordy"
       person_id: "9809"
     - department: "direction"
@@ -393,6 +432,18 @@ people:
       role: "Assistant Choreographer"
       name: "Brian H Brooks"
       person_id: "12862"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Wilcox"
+      person_id: "87128"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Adams"
+      person_id: "pbp-warrenadams"
     - department: "design"
       role: "projection designer"
       name: "Daniel Brodie"
@@ -461,6 +512,86 @@ people:
       role: "Associate Sound Designer"
       name: "Justin Stasiw"
       person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "ESosa"
+      person_id: "26331"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jesse Stevens"
+      person_id: "pbp-jessestevens"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Olivia Sebesky"
+      person_id: "86025"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Olivia D. Angelo"
+      person_id: "ibdbp-oliviadangelo"
+    - department: "design"
+      role: "Interactive Projection Progammer"
+      name: "Michael Kohler"
+      person_id: "ibdbp-michaelkohler"
+    - department: "design"
+      role: "Interactive Projection Progammer"
+      name: "Raul Herrera"
+      person_id: "ibdbp-raulherrera"
   producers:
     - role: "producer"
       name: "Doug Morris"
@@ -474,6 +605,15 @@ people:
     - role: "Executive Producer"
       name: "Nansci Neiman Legette"
       person_id: "83653"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Doug Morris"
+      person_id: "25600"
+    - role: "Producer"
+      name: "Berry Gordy"
+      person_id: "9809"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -517,6 +657,21 @@ people:
     - role: "Marketing Outreach"
       name: "Walk Tall Girl Productions"
       person_id: "108793"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Bethany Knox C.S.A."
+      person_id: "10360"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Darryl Archibald"
@@ -569,6 +724,14 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Tim Crook"
       person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+    - instrument: "Percussion 2"
+      performer: "David Mancuso"
+      person_id: "ibdbp-davidmancuso"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -684,6 +847,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jamison Scott |
 | Ensemble | Jarvis B. Manning Jr. |
 | Ensemble | Joey Stone |
+| Ensemble | Julius Thomas III |
 | Ensemble | Krisha Marcano |
 | Ensemble | Loren Lott |
 | Ensemble | Lynorris Evans |
@@ -738,8 +902,14 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | John Samorian |
 | Associate Music Supervisor | Darren Ledbetter |
+| Associate Musical Supervisor | Darren Ledbetter |
+| Composer | The Legendary Motown Catalog |
 | Conductor | Darryl Archibald |
+| Lyricist | The Legendary Motown Catalog |
 | Music Supervisor | Ethan Popp |
+| Music orchestrated by | Bryan Crook, Ethan Popp |
+| Musical Director | Darryl Archibald |
+| Musical Supervisor | Ethan Popp |
 | arrangements and orchestrations | Ethan Popp |
 | co-orchestrator and arrangements | Bryan Crook |
 | dance arranger | Zane Mark |
@@ -752,6 +922,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Brian H Brooks |
 | Associate Director | Schele Williams |
+| Choreographer | Patricia Wilcox, Warren Adams |
+| Director | Charles Randolph Wright |
 | choreographer | Patricia Wilcox |
 | director | Charles Randolph Wright |
 
@@ -759,16 +931,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Design | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
+| Assistant Scenic Design | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Design | Cathy Parrott, Sarah Sophia Lidz |
 | Associate Costume Designer | Cathy Parrott, Sarah Sophia Lidz |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Projection Design | Olivia Sebesky |
 | Associate Projection Designer | Olivia Sebesky |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Jesse Stevens, Justin Stasiw |
 | Associate Sound Designer | Jesse Stevens, Justin Stasiw |
+| Costume Designer | ESosa |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
+| Interactive Projection Progammer | Michael Kohler, Raul Herrera |
+| Lighting Designer | Natasha Katz |
+| Make-up Designer | J Jared Janas |
 | Makeup Design | J Jared Janas |
+| Projection Designer | Daniel Brodie |
+| Projection Programmer | Olivia D. Angelo |
+| Scenic Designer | David Korins |
+| Sound Designer | Peter Hylenski |
 | costume designer | ESosa |
 | lighting designer | Natasha Katz |
 | projection designer | Daniel Brodie |
@@ -780,6 +969,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Nansci Neiman Legette, Nina Lannan |
+| Producer | Berry Gordy, Doug Morris, Kevin McCollum |
 | executive producer | Nansci Neiman Legette |
 | producer | Doug Morris |
 
@@ -787,14 +977,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising and Marketing | SpotCo |
 | Assistant Stage Manager | Matt Schreiber |
 | Associate Company Manager | Jim Harrison |
-| Casting | Bethany Knox, Telsey + Company |
+| Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Miguel Ortiz |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
+| Marketing | SPOTCo, Inc. |
 | Marketing Outreach | Walk Tall Girl Productions |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Anna R. Kaltenbach |
 | Stage Manager | Tiffany N. Robinson |
 | general manager | Bespoke Theatricals |
@@ -809,9 +1002,10 @@ No guest appearances recorded.
 | Guitar 1 | David Matos |
 | Guitar 2 | Carl Burnett |
 | Keyboard 1 | Darryl Archibald |
+| Keyboard 2 | John Samorian |
 | Keyboard II | John Samorian |
 | Percussion 1 | Roger Squitero |
-| Percussion 2 | Dave Mancuso |
+| Percussion 2 | Dave Mancuso, David Mancuso |
 | Trombone | Jason Jackson |
 | Trumpet 1 | John Chudoba |
 | Trumpet 2 | Scott Wendholt |
@@ -945,4 +1139,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/motown-the-musical-nederlander-theatre-vault-0000014153): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/motown-the-musical-503905): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

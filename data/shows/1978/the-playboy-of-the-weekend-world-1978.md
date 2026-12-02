@@ -61,6 +61,10 @@ people:
       role: "Lighting Design"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Greer Garson"
@@ -211,6 +215,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Leo B Meyer |
+| Lighting Designer | Leo B Meyer |
 | lighting designer | Leo B Meyer |
 
 ## Producing and Management
@@ -274,3 +279,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-playboy-of-the-weekend-world-3833): opening-night credits, orchestra and understudies.

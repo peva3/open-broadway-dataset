@@ -109,6 +109,10 @@ people:
       role: "Writer"
       name: "David Haliwell"
       person_id: "21814"
+    - department: "writing"
+      role: "Writer"
+      name: "David Halliwell"
+      person_id: "ibdbp-davidhalliwell"
     - department: "direction"
       role: "director"
       name: "Alan Arkin"
@@ -139,6 +143,18 @@ people:
       person_id: "110069"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -297,8 +313,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Willa Kim |
 | lighting designer | Jules Fisher |
 | scenic designer | Peter Larkin |
@@ -363,3 +382,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hail-scrawdyke-3356): opening-night credits, orchestra and understudies.

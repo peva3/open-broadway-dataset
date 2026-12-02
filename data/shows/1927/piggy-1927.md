@@ -540,6 +540,14 @@ people:
       role: "Musical Director"
       name: "Louis Gress"
       person_id: "69101"
+    - department: "music"
+      role: "Composer"
+      name: "Cliff Friend"
+      person_id: "19032"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
     - department: "writing"
       role: "bookwriter"
       name: "Daniel Kusell"
@@ -552,6 +560,14 @@ people:
       role: "Source Material (from \"The Rich Mr. Hoggenheimer\")"
       name: "Harry B Smith"
       person_id: "43738"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Daniel Kusell"
+      person_id: "20975"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alfred Jackson"
+      person_id: "ibdbp-alfredjackson"
     - department: "direction"
       role: "choreographer"
       name: "John Boyle"
@@ -578,6 +594,14 @@ people:
       person_id: "58811"
     - department: "design"
       role: "Costume Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wenger"
+      person_id: "58811"
+    - department: "design"
+      role: "Costume Designer"
       name: "Hugh Willoughby"
       person_id: "47753"
   producers:
@@ -761,6 +785,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cliff Friend |
+| Lyricist | Lew Brown |
 | Musical Director | Louis Gress |
 | composer | Cliff Friend |
 | lyricist | Lew Brown |
@@ -779,7 +805,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hugh Willoughby |
+| Costume Designer | Hugh Willoughby |
 | Scenic Design | John Wenger |
+| Scenic Designer | John Wenger |
 | costume designer | Hugh Willoughby |
 | scenic designer | John Wenger |
 
@@ -841,3 +869,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/piggy-royale-theatre-vault-0000010364): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/piggy-10203): opening-night credits, orchestra and understudies.

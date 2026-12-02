@@ -113,6 +113,10 @@ people:
       role: "Staging"
       name: "Glen Byam Shaw"
       person_id: "40912"
+    - department: "direction"
+      role: "Director"
+      name: "Glen Byam Shaw"
+      person_id: "40912"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +135,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -285,6 +301,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Glen Byam Shaw |
 | Staging | Glen Byam Shaw |
 | director (staging) | Glen Byam Shaw |
 
@@ -293,8 +310,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | lighting designer | Paul Morrison |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -359,3 +379,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Complaisant Lover](https://en.wikipedia.org/wiki/The_Complaisant_Lover) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-complaisant-lover-2895): opening-night credits, orchestra and understudies.

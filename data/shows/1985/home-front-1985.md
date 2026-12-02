@@ -158,6 +158,22 @@ people:
       role: "Sound Design"
       name: "Richie Siegel"
       person_id: "93299"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "James Brosseau"
+      person_id: "pbp-jamesbrosseau"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richie Siegel"
+      person_id: "93299"
   producers:
     - role: "producer"
       name: "Charles Woodward"
@@ -217,6 +233,15 @@ people:
     - role: "Advertising"
       name: "Ash / LeDonne / Fisher"
       person_id: "pbp-ashledonnefisher"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -350,8 +375,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Falabella |
+| Costume Designer | John Falabella |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Sound Design | James Brosseau, Richie Siegel |
+| Sound Designer | James Brosseau, Richie Siegel |
 | costume designer | John Falabella |
 | lighting designer | Ken Billington |
 | sound designer | Richie Siegel |
@@ -373,7 +401,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher |
 | General Manager | Michael Kasdan |
-| General Press Representative | Shirley Herz |
+| General Press Representative | Shirley Herz, Shirley+Herz+Associates |
+| Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Donald Walters |
 | Stage Manager | Charles Kindl |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -429,3 +458,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Home Front (play)](https://en.wikipedia.org/wiki/Home_Front_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/home-front-4355): opening-night credits, orchestra and understudies.

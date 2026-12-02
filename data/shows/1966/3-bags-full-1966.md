@@ -220,6 +220,18 @@ people:
       role: "Costume Design"
       name: "Freddy Wittop"
       person_id: "36774"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "Leonard S Field"
@@ -395,8 +407,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
 | scenic designer | Will Steven Armstrong |
 
@@ -462,4 +477,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/3-bags-full-2323): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

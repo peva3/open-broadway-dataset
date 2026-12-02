@@ -123,6 +123,10 @@ people:
       role: "Playwright"
       name: "Harold Pinter"
       person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "assistant director"
       name: "Joshua Brody"
@@ -211,6 +215,34 @@ people:
       role: "Assistant Sound Design"
       name: "Bridget O'Connor"
       person_id: "12989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tristan Jeffers"
+      person_id: "106197"
   producers:
     - role: "assistant producer"
       name: "Ben West"
@@ -265,7 +297,25 @@ people:
       person_id: "pbp-davidjaroslawicz"
     - role: "Assistant Producer"
       name: "Mark Barber"
-      person_id: "pbp-markbarber"
+      person_id: "ibdbp-markbarber"
+    - role: "Producer"
+      name: "Barbara and Buddy Freitag"
+      person_id: "ibdbp-barbaraandbuddyfreitag"
+    - role: "Producer"
+      name: "Herbert Goldsmith Productions, Inc."
+      person_id: "ibdbp-herbertgoldsmithproductionsinc"
+    - role: "Producer"
+      name: "Terry E Schnuck"
+      person_id: "103533"
+    - role: "Producer"
+      name: "Michael Filerman/Lynne Peyser"
+      person_id: "ibdbp-michaelfilermanlynnepeyser"
+    - role: "Producer"
+      name: "Ronald Frankel/David Jaroslawicz"
+      person_id: "ibdbp-ronaldfrankeldavidjaroslawicz"
+    - role: "Assistant Producer"
+      name: "Ben West"
+      person_id: "9337"
   crew:
     - role: "general manager"
       name: "Albert Poland"
@@ -333,6 +383,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager Assistant"
+      name: "Cesar Hawas"
+      person_id: "15749"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Judith Hansen"
+      person_id: "pbp-judithhansen"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -664,10 +726,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -749,13 +811,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Tristan Jeffers |
 | Assistant Sound Design | Bridget O'Connor |
 | Associate Costume Design | Anne Kenney |
 | Associate Lighting Design | Aaron Spivey |
+| Associate Scenic Design | Edward Pierce, Nick Francone |
 | Associate Sound Design | Christopher Cronin |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | Eugene Lee |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | assistant scenic designer | Tristan Jeffers |
 | assistant sound designer | Bridget O'Connor |
 | associate costume designer | Anne Kenney |
@@ -771,8 +839,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | Mark Barber |
-| Producer | Barbara Freitag, Buddy Freitag, David Jaroslawicz, Ergo Entertainment, Harold Thau, Herbert Goldsmith, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Lynne Peyser, Michael Filerman, Michael Gardner, Ronald Frankel, Terry Schnuck |
+| Assistant Producer | Ben West, Mark Barber |
+| Producer | Barbara Freitag, Barbara and Buddy Freitag, Buddy Freitag, David Jaroslawicz, Ergo Entertainment, Harold Thau, Herbert Goldsmith, Herbert Goldsmith Productions, Inc., JAM Theatricals, Jeffrey Richards, Jerry Frankel, Lynne Peyser, Michael Filerman, Michael Filerman/Lynne Peyser, Michael Gardner, Ronald Frankel, Ronald Frankel/David Jaroslawicz, Terry E Schnuck, Terry Schnuck |
 | assistant producer | Ben West |
 | producer | JAM Theatricals |
 | producer (in association with) | Joseph Piacentile |
@@ -781,11 +849,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Telsey + Company |
 | Company Manager | Daniel Kuney |
 | General Manager | Albert Poland |
+| General Manager Assistant | Cesar Hawas |
 | Marketing | HHC Marketing |
+| Press Associate | Elon Rutberg, Judith Hansen |
 | Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein, Rachel Murch |
 | Production Stage Manager | Roy Harris |
 | Properties Coordinator | Kathy FabianPropstar |
@@ -881,6 +951,7 @@ Much sexual tension occurs as Ruth teases Teddy's brothers and father, and the m
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-homecoming-465255): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -680,6 +680,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tony"
+      performer: "Tyler Eisenreich"
+      person_id: "106342"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Carlos Gonzalez"
+      person_id: "14510"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -731,6 +743,26 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alexander Gemignani"
+      person_id: "2622"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Alexander Gemignani"
+      person_id: "2622"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -739,6 +771,10 @@ people:
       role: "source material (based on concept)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "choreography"
       name: "Anne Teresa De Keersmaeker"
@@ -787,6 +823,10 @@ people:
       role: "Intimacy Director"
       name: "Claire Warden"
       person_id: "18422"
+    - department: "direction"
+      role: "Entire Original Production Directed and Choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "costume design"
       name: "An D'Huys"
@@ -875,6 +915,22 @@ people:
       role: "Associate Makeup & Tattoo Designer"
       name: "Michael Clifton"
       person_id: "pbp-michaelclifton"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Designer"
+      name: "An D'Huys"
+      person_id: "4462"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Gibbons"
+      person_id: "105402"
   producers:
     - role: "Video Producer"
       name: "Taylor Shung"
@@ -967,6 +1023,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra:
     - instrument: "Piano/Celesta/Keyboard"
       performer: "Meghann Zervoulis"
@@ -1423,6 +1485,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anybodys | Jennifer Gruener | Understudy/Swing |
 | Anybodys | Ui-Seng François | Understudy/Swing |
 | Bernardo | Carlos E Gonzalez | Understudy/Swing |
+| Bernardo | Carlos Gonzalez | Understudy/Swing |
 | Bernardo | Ricky Ubeda | Understudy/Swing |
 | Chino | Israel Del Rosario | Understudy/Swing |
 | Doc; Lt. Schrank; Krupke; Glad Hand | Tony Ward | Understudy/Swing |
@@ -1441,6 +1504,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Bernardo | Armando Eleazar | Understudy/Swing |
 | Swing; Chino | Nando Morland | Understudy/Swing |
 | Swing; Maria | Mia Pinero | Understudy/Swing |
+| Tony | Tyler Eisenreich | Understudy/Swing |
 | Tony | Tyler James Eisenreich | Understudy/Swing |
 | Tony; Krupke; Glad Hand | Jordan Dobson | Understudy/Swing |
 
@@ -1458,9 +1522,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Andrew Blanco |
 | Associate Conductor | Meghann Zervoulis |
+| Composer | Leonard Bernstein |
 | Conductor | Alexander Gemignani |
+| Lyricist | Stephen Sondheim |
 | Music Director | Alexander Gemignani |
 | Music Supervisor | Alexander Gemignani |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | Alexander Gemignani |
+| Musical Supervisor | Alexander Gemignani |
 | Orchestrations | Irwin Kostal, Jonathan Tunick, Leonard Bernstein, Sid Ramin |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
@@ -1477,6 +1546,7 @@ No guest appearances recorded.
 | Choreographer | Anne Teresa De Keersmaeker |
 | Director | Ivo van Hove |
 | Director of Photography | Eric K. Yue |
+| Entire Original Production Directed and Choreographed by | Jerome Robbins |
 | Intimacy Director | Claire Warden |
 | Video Director | Quinn Matthews |
 | choreography | Anne Teresa De Keersmaeker |
@@ -1497,11 +1567,15 @@ No guest appearances recorded.
 | Associate Sound Designer | Colle Bustin |
 | Associate Video Designer | Brad Peterson |
 | Costume Design | An D'Huys |
+| Costume Designer | An D'Huys |
 | Hair & Wig Design | Mia Neal |
 | Lighting Design | Jan Versweyveld |
+| Lighting Designer | Jan Versweyveld |
 | Makeup & Tattoo Design | Andrew Sotomayor |
 | Scenic Design | Jan Versweyveld |
+| Scenic Designer | Jan Versweyveld |
 | Sound Design | Tom Gibbons |
+| Sound Designer | Tom Gibbons |
 | costume design | An D'Huys |
 | scenic design | Jan Versweyveld |
 | sound design | Tom Gibbons |
@@ -1526,8 +1600,9 @@ No guest appearances recorded.
 | Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Jessica Fried |
 | Dance Press Consultant | Billy Zavelson |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Caroline Weber, Gerilyn Shur, Marie Bshara, Rick Miramontez |
+| Press Representative | Caroline Weber, DKC/O&M, Gerilyn Shur, Marie Bshara, Rick Miramontez |
 | Production Manager | Full Stage Productions, LLC |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Kevin Bertolacci |
@@ -1634,5 +1709,6 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-storybroadway-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/west-side-story-523117): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -150,6 +150,18 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer (by arrangement with)"
       name: "Clinton Wilder"
@@ -206,6 +218,15 @@ people:
     - role: "Company Manager"
       name: "Albert Poland"
       person_id: "2197"
+    - role: "Company Manager"
+      name: "Terry Grossman"
+      person_id: "103542"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,10 +372,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -435,8 +456,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | William Ritman |
+| Lighting Designer | William Ritman |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Jane Greenwood |
 | lighting designer | William Ritman |
 
@@ -453,10 +477,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
-| Company Manager | Albert Poland |
+| Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Company Manager | Albert Poland, Terry Grossman |
 | General Manager | Leonard Soloway |
-| General Press Representative | Betty Lee Hunt |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Wayne Carson |
 | advertising | Don Josephson |
@@ -529,5 +553,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/whos-afraid-of-virginia-woolf-3982): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

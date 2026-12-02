@@ -296,6 +296,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Bill Reilly"
+      person_id: "11249"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott Pearson"
+      person_id: "99037"
+      covers: null
+      start: null
+      end: null
+    - character: "Eve, Princess Barbára, Ella and Passionella"
+      performer: "Melissa Hart"
+      person_id: "78102"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -335,10 +353,34 @@ people:
       role: "Vocal Arrangements"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Eddie Sauter"
+      person_id: "26814"
     - department: "writing"
       role: "source material (based on story)"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sheldon Harnick"
+      person_id: "99680"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jay Norman"
@@ -367,6 +409,10 @@ people:
       role: "Assistant Choreographer"
       name: "Jay Norman"
       person_id: "53328"
+    - department: "direction"
+      role: "Additional musical staging by"
+      name: "Herbert Ross"
+      person_id: "46704"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -407,6 +453,26 @@ people:
       role: "Make-Up Design"
       name: "Joe Cranzano"
       person_id: "56281"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Liftin"
+      person_id: "94422"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -475,6 +541,9 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Secretary to General Managers"
+      name: "Nancy Simmons"
+      person_id: "83590"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -722,12 +791,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Adam; Balladeer; Captain Sanjar; Flip, the Prince, Charming; Narrator; Snake | Ken Kercheval | Understudy/Swing |
 | Ella and Passionella; Eve; Princess Barbára | Carmen Alvarez | Understudy/Swing |
+| Eve, Princess Barbára, Ella and Passionella | Melissa Hart | Understudy/Swing |
 | Swing | William Reilly | Understudy/Swing |
 | Swing | Ceil Delli | Understudy/Swing |
+| Understudy/Swing | Bill Reilly | Understudy/Swing |
 | Understudy/Swing | Carmen Alvarez | Understudy/Swing |
 | Understudy/Swing | Hal Holbrook | Understudy/Swing |
 | Understudy/Swing | Ken Kercheval | Understudy/Swing |
 | Understudy/Swing | Phyllis Newman | Understudy/Swing |
+| Understudy/Swing | Scott Pearson | Understudy/Swing |
 | Understudy/Swing | Sue Ane Langdon | Understudy/Swing |
 
 ## Cast Replacements
@@ -747,9 +819,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Leon Hyman |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrations | Eddie Sauter |
+| Music orchestrated by | Eddie Sauter |
 | Musical Director | Elliot Lawrence |
 | Vocal Arrangements | Elliot Lawrence |
+| Vocal arrangements by | Elliot Lawrence |
 | associate conductor | Leon Hyman |
 | composer | Jerry Bock |
 | lyricist | Sheldon Harnick |
@@ -761,6 +837,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional musical staging | Herbert Ross |
+| Additional musical staging by | Herbert Ross |
 | Assistant Choreographer | Jay Norman |
 | Choreographer | Lee Theodore |
 | Director | Mike Nichols |
@@ -773,10 +850,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Make-Up Design | Joe Cranzano |
+| Make-up Designer | Joe Cranzano |
 | Sound Design | Robert Liftin |
+| Sound Designer | Robert Liftin |
 | hair designer | Ernest Adler |
 | lighting designer | Jean Rosenthal |
 | make-up designer | Joe Cranzano |
@@ -800,6 +882,7 @@ No guest appearances recorded.
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Harry Nigro, Jay Russell |
 | Production Stage Manager | George Thorn, Jerry Adler |
+| Secretary to General Managers | Nancy Simmons |
 | Stage Manager | George Thorn, Joseph Dooley, Tom Porter |
 | advertising | Ingram Ash |
 | casting | Michael Shurtleff |
@@ -876,4 +959,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Apple Tree](https://en.wikipedia.org/wiki/The_Apple_Tree) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-apple-tree-shubert-theatre-vault-0000010480): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-apple-tree-3335): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

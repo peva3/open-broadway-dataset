@@ -144,6 +144,18 @@ people:
       role: "Costume Design"
       name: "Gene Coffin"
       person_id: "37914"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gene Coffin"
+      person_id: "37914"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "George Kondolf"
@@ -306,8 +318,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gene Coffin |
+| Costume Designer | Gene Coffin |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Gene Coffin |
 | scenic designer | Stewart Chaney |
 
@@ -369,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 49th Cousin](https://en.wikipedia.org/wiki/The_49th_Cousin) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-49th-cousin-2265): opening-night credits, orchestra and understudies.

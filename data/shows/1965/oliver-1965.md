@@ -521,10 +521,26 @@ people:
       role: "Music Orchestrations"
       name: "Eric Rogers"
       person_id: "31238"
+    - department: "music"
+      role: "Composer"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Eric Rogers"
+      person_id: "31238"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lionel Bart"
+      person_id: "67897"
     - department: "direction"
       role: "assistant to the director"
       name: "Larry Oaks"
@@ -537,6 +553,10 @@ people:
       role: "Director"
       name: "Peter Coe"
       person_id: "89070"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Larry Oaks"
+      person_id: "64765"
     - department: "design"
       role: "lighting designer"
       name: "John Wyckham"
@@ -551,6 +571,18 @@ people:
       person_id: "99145"
     - department: "design"
       role: "Lighting Design"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Wyckham"
       person_id: "58866"
   producers:
@@ -609,6 +641,9 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Production Stage Manager"
+      name: "Ben D Kranz"
+      person_id: "9162"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -795,7 +830,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lionel Bart |
+| Lyricist | Lionel Bart |
 | Music Orchestrations | Eric Rogers |
+| Music orchestrated by | Eric Rogers |
 | Musical Director | Robert McNamee |
 | lyricist | Lionel Bart |
 | musical director | Robert McNamee |
@@ -805,6 +843,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Larry Oaks |
 | Director | Peter Coe |
 | assistant to the director | Larry Oaks |
 | director | Peter Coe |
@@ -814,8 +853,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sean Kenny |
+| Costume Designer | Sean Kenny |
 | Lighting Design | John Wyckham |
+| Lighting Designer | John Wyckham |
 | Scenic Design | Sean Kenny |
+| Scenic Designer | Sean Kenny |
 | lighting designer | John Wyckham |
 
 ## Producing and Management
@@ -835,7 +877,7 @@ No guest appearances recorded.
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Martin Beck General Manager | Louis A Lotito |
 | Press Representative | Jay Russell |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | Ben D Kranz, Ben Kranz |
 | Stage Manager | Geoffrey Johnson |
 | casting | Michael Shurtleff |
 | general manager | Jack Schlissel |
@@ -906,3 +948,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oliver!](https://en.wikipedia.org/wiki/Oliver%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oliver-martin-beck-theatre-vault-0000008246): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oliver-3244): opening-night credits, orchestra and understudies.

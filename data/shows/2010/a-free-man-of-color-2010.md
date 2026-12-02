@@ -401,6 +401,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cupidon Murmur Cornet's slave"
+      performer: "Mos"
+      person_id: "ibdbp-mos"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Jacques Cornet"
       performer: "Howard W Overshown"
@@ -480,6 +487,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Margery Jolicoeur"
+      performer: "Teyonnah Parris"
+      person_id: "103628"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Toubib"
+      performer: "David Emerson Toney"
+      person_id: "21705"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -493,6 +512,10 @@ people:
       person_id: "57601"
     - department: "writing"
       role: "Playwright"
+      name: "John Guare"
+      person_id: "57601"
+    - department: "writing"
+      role: "Writer"
       name: "John Guare"
       person_id: "57601"
     - department: "direction"
@@ -559,6 +582,10 @@ people:
       role: "The Public Theater Executive Director"
       name: "Mara Manus"
       person_id: "pbp-maramanus"
+    - department: "direction"
+      role: "LCT Director of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -650,7 +677,7 @@ people:
     - department: "design"
       role: "Assistant Set Designer"
       name: "Ann Bartok"
-      person_id: "pbp-annbartok"
+      person_id: "ibdbp-annbartok"
     - department: "design"
       role: "Assistant Set Designer"
       name: "Christine Peters"
@@ -677,6 +704,70 @@ people:
       person_id: "9397"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Bridget O'Connor"
+      person_id: "12989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cynthia Demand"
+      person_id: "20196"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Dan Ozminkowski"
+      person_id: "20721"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Benjamin Furiga"
+      person_id: "9397"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Bridget O'Connor"
       person_id: "12989"
   producers:
@@ -747,6 +838,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -919,6 +1019,7 @@ No pre-Broadway engagement recorded.
 | Calliope; Doña Athenee | Sara Gettelfinger |
 | Count Achille Creux | Peter Bartlett |
 | Count Achille Creux; Mercure | Peter Bartlett |
+| Cupidon Murmur Cornet's slave | Mos |
 | Cupidon Murmur; Toussaint Louverture | Mos Def |
 | Doña Polissena; Mme. Mandragola; Robert Livingston | Veanne Cox |
 | Doña Smeralda | Justina Machado |
@@ -979,11 +1080,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cupidon Murmur | Postell Pringle | Understudy/Swing |
 | Doña Polissena; Mme. Mandragola; Robert Livingston | Wendy Rich Stetson | Understudy/Swing |
 | Doña Smeralda; Josephine | Rosal Colon | Understudy/Swing |
+| Dr. Toubib | David Emerson Toney | Understudy/Swing |
 | Dr. Toubib | David Toney | Understudy/Swing |
 | General LeClerc; Georges Feydeau; James Monroe; King Carlos Cuarto; LeClerc's Captain; Lord Harcourt; Meriwether Lewis; Pythagore | David Graham Jones | Understudy/Swing |
 | Intendante Juan Ventura Morales; Jonathan Sparks; Major Walter Reed; Napoleon Bonaparte; Remy Dorilante | Kyle Fabel | Understudy/Swing |
 | Jacques Cornet | Howard W Overshown | Understudy/Swing |
 | Leda; Melpomene; Mme. Dorilante | Ashley Bryant | Understudy/Swing |
+| Margery Jolicoeur | Teyonnah Parris | Understudy/Swing |
 | Margery Jolicoeur | Teyonah Parris | Understudy/Swing |
 | Toussaint Louverture | Esau Pritchett | Understudy/Swing |
 
@@ -1011,6 +1114,7 @@ No guest appearances recorded.
 | Fight Director | Thomas Schall |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
+| LCT Director of Casting | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Linda Mason Ross |
 | The Public Theater Executive Director | Mara Manus |
@@ -1026,17 +1130,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christopher Vergara |
 | Assistant Costume Designer | Christopher Vergara |
+| Assistant Lighting Design | Dan Ozminkowski, Patricia Nichols |
 | Assistant Lighting Designer | Dan Ozminkowski, Patricia Nichols |
+| Assistant Scenic Design | TJ Greenway, Todd Potter |
 | Assistant Set Designer | Ann Bartok, Christine Peters, Gaetane Bertol, TJ Greenway, Todd Potter |
+| Assistant Sound Design | Benjamin Furiga, Bridget O'Connor |
 | Assistant Sound Designer | Benjamin Furiga, Bridget O'Connor |
+| Associate Scenic Design | Dick Jaris |
 | Associate Set Designer | Richard Jaris |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design | Cynthia Demand |
+| Make-up Designer | Cynthia Demand |
 | Projection Design | batwin + robin productions |
+| Projection Designer | Batwin & Robin Productions, Inc. |
+| Scenic Designer | David Rockwell |
 | Sound Design | Scott Stauffer |
+| Sound Designer | Scott Stauffer |
 | assistant costume designer | Christopher Vergara |
 | assistant lighting designer | Dan Ozminkowski |
 | assistant scenic designer | Todd Potter |
@@ -1062,14 +1178,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Kevin Bertolacci |
 | Associate Company Manager | Daniel Hoyos |
 | Company Manager | Jessica Perlmeter Cochrane |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Production Manager | Jeff Hamlin |
 | Stage Manager | Gwendolyn M Gilliam |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Kevin Bertolacci |
@@ -1148,5 +1266,6 @@ Set in New Orleans in 1802, the play concerns Jacques Cornet, a new-world Don Ju
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Free Man of Color](https://en.wikipedia.org/wiki/A_Free_Man_of_Color) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-free-man-of-color-vivian-beaumont-theatre-vault-0000011211): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-free-man-of-color-487904): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

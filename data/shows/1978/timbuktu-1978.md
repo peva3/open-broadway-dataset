@@ -475,6 +475,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Rodney Green"
+      person_id: "95309"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jan Hazell"
+      person_id: "52394"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Policeman"
+      performer: "Ronald Richardson"
+      person_id: "95804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -514,6 +532,30 @@ people:
       role: "Musical Supervisor"
       name: "Charles H Coleman"
       person_id: "16392"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "Composer"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Bill Brohn"
+      person_id: "11056"
     - department: "writing"
       role: "source material (based on musical)"
       name: "Charles Lederer"
@@ -524,6 +566,10 @@ people:
       person_id: "28045"
     - department: "writing"
       role: "bookwriter"
+      name: "Luther Davis"
+      person_id: "70247"
+    - department: "writing"
+      role: "Book Writer"
       name: "Luther Davis"
       person_id: "70247"
     - department: "direction"
@@ -542,6 +588,14 @@ people:
       role: "Choreographer"
       name: "Geoffrey Holder"
       person_id: "38199"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Miguel Godreau"
+      person_id: "79552"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Donald Christy"
+      person_id: "24202"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -580,6 +634,30 @@ people:
       person_id: "100899"
     - department: "design"
       role: "Make-Up Design"
+      name: "Stanley James"
+      person_id: "100899"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Stanley James"
+      person_id: "100899"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Stanley James"
       person_id: "100899"
   producers:
@@ -638,6 +716,18 @@ people:
     - role: "Advertising"
       name: "Matthew Serino &amp; Associates"
       person_id: "pbp-matthewserinoampassociates"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Drew Murphy"
+      person_id: "25829"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Advertising"
+      name: "Matthew Serino & Associates"
+      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -784,10 +874,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -888,6 +978,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bird in Paradise; Munshi | Eugene Little | Understudy/Swing |
 | Bird in Paradise; Najua | Dyane Harvey | Understudy/Swing |
 | Chief Policeman | Ron Richardson | Understudy/Swing |
+| Chief Policeman | Ronald Richardson | Understudy/Swing |
 | Hadji | Gregg Baker | Understudy/Swing |
 | M'Ballah of the River | Jimmy Justice | Understudy/Swing |
 | Marsinah | Vanessa Shaw | Understudy/Swing |
@@ -895,6 +986,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Shaleem-La-Lume | Shezwae Powell | Understudy/Swing |
 | The Mansa of Mali | Bruce A Hubbard | Understudy/Swing |
 | The Wazir | Louis Tucker | Understudy/Swing |
+| Understudy/Swing | Jan Hazell | Understudy/Swing |
+| Understudy/Swing | Rodney Green | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -909,7 +1002,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | William David Brohn |
+| Additional orchestrations by | Bill Brohn |
+| Composer | George Forrest, Robert Wright |
 | Incidental Music | Charles H Coleman |
+| Incidental music by | Charles H Coleman |
+| Lyricist | George Forrest, Robert Wright |
 | Musical Director | Charles H Coleman |
 | Musical Supervisor | Charles H Coleman |
 | composer (original) | Alexander Borodin |
@@ -922,6 +1019,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Donald Christy |
+| Assistant. to the Choreographer | Miguel Godreau |
 | Choreographer | Geoffrey Holder |
 | Director | Geoffrey Holder |
 | assistant to the director | Donald Christy |
@@ -932,11 +1031,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Geoffrey Holder |
+| Costume Designer | Geoffrey Holder |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
 | Make-Up Design | Stanley James |
+| Make-up Designer | Stanley James |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | Wig Design | Stanley James |
+| Wig Designer | Stanley James |
 | lighting designer | Ian Calderon |
 | scenic designer | Tony Straiges |
 | sound designer | Abe Jacob |
@@ -956,9 +1061,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters &amp; Roskin, Inc. |
+| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
+| Company Manager | Drew Murphy |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Donald Christy |
 | Stage Manager | Jeanna Belkin, Pat Trott |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1036,5 +1142,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Timbuktu!](https://en.wikipedia.org/wiki/Timbuktu%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/timbuktu-mark-hellinger-theatre-vault-0000005786): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/timbuktu-4043): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

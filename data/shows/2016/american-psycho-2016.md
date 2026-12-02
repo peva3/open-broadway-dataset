@@ -274,6 +274,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Evelyn Williams, Courtney Lawrence, Mrs. Bateman, Mrs. Wolfe, Svetlana"
+      performer: "Ericka Hunter"
+      person_id: "31330"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -309,8 +315,32 @@ people:
       role: "Vocal Arranger"
       name: "David Shrubsole"
       person_id: "22285"
+    - department: "music"
+      role: "Composer"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Lyricist"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Shrubsole"
+      person_id: "22285"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Hart"
+      person_id: "53127"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Shrubsole"
+      person_id: "22285"
     - department: "writing"
       role: "bookwriter"
+      name: "Roberto Aguirre Sacasa"
+      person_id: "95091"
+    - department: "writing"
+      role: "Book Writer"
       name: "Roberto Aguirre Sacasa"
       person_id: "95091"
     - department: "direction"
@@ -437,6 +467,66 @@ people:
       role: "Assistant Lighting Designer"
       name: "Sarah Johnston"
       person_id: "98747"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Katrina Lindsay"
+      person_id: "62786"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hairs, Wigs & Make-up"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Becky Lasky"
+      person_id: "pbp-beckylasky"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brooke Cohen"
+      person_id: "pbp-brookecohen"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sarah Johnston"
+      person_id: "98747"
   producers:
     - role: "executive producer"
       name: "Allan Williams"
@@ -525,6 +615,27 @@ people:
     - role: "Associate Producer"
       name: "James Forbes Sheehan"
       person_id: "51522"
+    - role: "Producer"
+      name: "David Johnson"
+      person_id: "21892"
+    - role: "Producer"
+      name: "Jesse Singer"
+      person_id: "ibdbp-jessesinger"
+    - role: "Producer"
+      name: "The Almeida Theatre Company"
+      person_id: "ibdbp-thealmeidatheatrecompany"
+    - role: "Producer"
+      name: "Paula & Stephen Reynolds"
+      person_id: "ibdbp-paulastephenreynolds"
+    - role: "Associate Producer"
+      name: "Jimmy & Sara Hendricks Batcheller"
+      person_id: "ibdbp-jimmysarahendricksbatcheller"
+    - role: "Associate Producer"
+      name: "Lucy Lee"
+      person_id: "ibdbp-lucylee"
+    - role: "Associate Producer"
+      name: "Jamie deRoy/Terry Schnuck"
+      person_id: "ibdbp-jamiederoyterryschnuck"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -558,7 +669,7 @@ people:
       person_id: "54339"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Irene Gandy"
       person_id: "48451"
@@ -580,6 +691,24 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Assistant Stage Manager"
+      name: "Jeff Siebert"
+      person_id: "54224"
+    - role: "Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -604,6 +733,10 @@ people:
     - instrument: "Keyboards"
       performer: "Jason Hart"
       person_id: "53127"
+      chair: null
+    - instrument: "Acoustic & Electric Guitars"
+      performer: "Thad DeBrock"
+      person_id: "103631"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1011,10 +1144,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1086,6 +1219,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | ATM; Craig McDermott; Tom Cruise; David Van Patten; Luis Carruthers; Sean Bateman; Al; Detective Kimball | Anthony Sagaria | Understudy/Swing |
 | ATM; Craig McDermott; Tom Cruise; Timothy Price; David Van Patten; Luis Carruthers; Sean Bateman | Brandon Kalm | Understudy/Swing |
+| Evelyn Williams, Courtney Lawrence, Mrs. Bateman, Mrs. Wolfe, Svetlana | Ericka Hunter | Understudy/Swing |
 | Evelyn Williams; Courtney Lawrence | Anna Eilinsfeld | Understudy/Swing |
 | Jean | Krystina Alabado | Understudy/Swing |
 | Patrick Bateman; Paul Owen | Dave Thomas Brown | Understudy/Swing |
@@ -1111,11 +1245,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Charlie Rosen |
+| Composer | Duncan Sheik |
 | Conductor | Jason Hart |
+| Lyricist | Duncan Sheik |
 | Music Director | Jason Hart |
 | Music Supervisor | David Shrubsole |
+| Musical Director | Jason Hart |
+| Musical Supervisor | David Shrubsole |
 | Orchestrator | Duncan Sheik |
 | Vocal Arranger | David Shrubsole |
+| Vocal arrangements by | David Shrubsole |
 | music director | Jason Hart |
 | music supervisor and vocal arranger | David Shrubsole |
 
@@ -1138,19 +1277,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Becky Lasky, Brooke Cohen |
 | Assistant Costume Designer | Becky Lasky, Brooke Cohen |
+| Assistant Lighting Design | Sarah Johnston |
 | Assistant Lighting Designer | Sarah Johnston |
+| Assistant Scenic Design | A Ram Kim, Grace Laubacher, Rachel Nemec |
 | Assistant Scenic Designer | A Ram Kim, Grace Laubacher, Rachel Nemec |
+| Associate Costume Design | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design | Jason Ardizzone-West |
 | Associate Scenic Designer | Jason Ardizzone-West |
+| Associate Sound Design | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
 | Associate Video Designer & Animator | Austin Switser |
 | Costume Design | Katrina Lindsay |
+| Costume Designer | Katrina Lindsay |
 | Hair, Wigs & Make-up | Campbell Young Associates |
+| Hairs, Wigs & Make-up | Campbell Young Associates |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Scenic Design | Es Devlin |
+| Scenic Designer | Es Devlin |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Katrina Lindsay |
 | lighting designer | Justin Townsend |
 | scenic designer | Es Devlin |
@@ -1161,9 +1312,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | CTM Productions, Carlos Arana, James Forbes Sheehan, Jimmy &amp; Sara Hendricks Batcheller, Nate Bolotin, Stella La Rue |
+| Associate Producer | CTM Productions, Carlos Arana, James Forbes Sheehan, Jamie deRoy/Terry Schnuck, Jimmy & Sara Hendricks Batcheller, Jimmy &amp; Sara Hendricks Batcheller, Lucy Lee, Nate Bolotin, Stella La Rue |
 | Executive Producer | Allan Williams, Foresight Theatrical |
-| Producer | Act 4 Entertainment, Center Theatre Group, Clip Service/A.C. Orange International, Gordon Meli Partners, Greenleaf Productions, J. Todd Harris, JAM Theatricals, Jeffrey Richards, Joanna Carson, John Frost, Nora Ariffin, Rebecca Gold, Steve &amp; Paula Reynolds, The Almeida Theatre, The Shubert Organization, Trevor Fetter, Will Trice |
+| Producer | Act 4 Entertainment, Center Theatre Group, Clip Service/A.C. Orange International, David Johnson, Gordon Meli Partners, Greenleaf Productions, J. Todd Harris, JAM Theatricals, Jeffrey Richards, Jesse Singer, Joanna Carson, John Frost, Nora Ariffin, Paula & Stephen Reynolds, Rebecca Gold, Steve &amp; Paula Reynolds, The Almeida Theatre, The Almeida Theatre Company, The Shubert Organization, Trevor Fetter, Will Trice |
 | associate producer | James Forbes Sheehan |
 | executive producer | Allan Williams |
 | producer | Will Trice |
@@ -1175,12 +1326,16 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Amy Gahm |
-| Casting | Craig Burns, Telsey + Company |
+| Assistant Stage Manager | Jeff Siebert |
+| Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
 | Company Manager | Daniel Hoyos |
 | Digital Marketing | Situation Interactive |
+| General Manager | Foresight Theatrical |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | Type A Marketing |
-| Press Representative | Alana Karpoff, Bill Coyle, Hayley Hall, Irene Gandy, Rachael Singer |
+| Press Associate | Bill Coyle |
+| Press Representative | Alana Karpoff, Bill Coyle, Hayley Hall, Irene Gandy, Jeffrey Richards Associates, Rachael Singer |
+| Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jeff Siebert, Lee Micklin |
 | casting | Telsey + Company |
@@ -1190,7 +1345,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic & Electric Guitars | Thad C. DeBrock |
+| Acoustic & Electric Guitars | Thad C. DeBrock, Thad DeBrock |
 | Drums | Marques Walls |
 | Keyboard & Guitar II | Charlie Rosen |
 | Keyboards | Jason Hart |
@@ -1287,6 +1442,7 @@ Patrick takes Owen's body to an apartment he owns anonymously and dissolves it i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Psycho (musical)](https://en.wikipedia.org/wiki/American_Psycho_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/american-psycho-503809): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

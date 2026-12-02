@@ -202,6 +202,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Paul Bratter"
+      performer: "Jed Allan"
+      person_id: "54120"
+      covers: null
+      start: null
+      end: null
+    - character: "Corie Bratter"
+      performer: "Beverlee McKinsey"
+      person_id: "10912"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Velasco"
+      performer: "Joseph Keating"
+      person_id: "59720"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Banks"
+      performer: "Ruth Matteson"
+      person_id: "97306"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -241,6 +265,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Ellen Enterprises"
@@ -248,6 +284,9 @@ people:
     - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -279,6 +318,9 @@ people:
     - role: "Production Stage Manager"
       name: "Robert Merriman"
       person_id: "94536"
+    - role: "Company Manager"
+      name: "William Craver"
+      person_id: "110440"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -385,7 +427,7 @@ awards:
     result: "nominated"
     recipient: "Saint-Subber"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-saintsubber"
     productions:
       - "Barefoot in the Park"
     production_ids:
@@ -481,10 +523,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Corie Bratter | Beverlee McKinsey | Understudy/Swing |
 | Corie Bratter | EJ Peaker | Understudy/Swing |
 | Mrs. Banks | Ruth Gregory | Understudy/Swing |
+| Mrs. Banks | Ruth Matteson | Understudy/Swing |
 | Paul Bratter | Gene Rupert | Understudy/Swing |
+| Paul Bratter | Jed Allan | Understudy/Swing |
 | Victor Velasco | Herbert Edelman | Understudy/Swing |
+| Victor Velasco | Joseph Keating | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -517,8 +563,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Donald Brooks |
 | lighting designer | Jean Rosenthal |
 
@@ -526,7 +575,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber |
+| Producer | Arnold Saint Subber, Saint Subber |
 | producer (in association with) | Inc. Ellen Enterprises |
 
 ## Stage Crew
@@ -534,6 +583,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Company Manager | William Craver |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | Harry Nigro |
@@ -601,4 +651,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barefoot in the Park](https://en.wikipedia.org/wiki/Barefoot_in_the_Park) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/barefoot-in-the-park-biltmore-theatre-vault-0000001555): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/barefoot-in-the-park-3036): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

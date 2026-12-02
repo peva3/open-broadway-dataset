@@ -346,6 +346,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jack's Mother"
+      performer: "Joy Franz"
+      person_id: "60441"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Red Riding Hood, Cinderella, Rapunzel, Lucinda, Florinda"
+      performer: "Alison Walla"
+      person_id: "3614"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -393,8 +405,24 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -581,6 +609,74 @@ people:
       role: "Assistant Hair Designer"
       name: "Charles G LaPointe"
       person_id: "16325"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Artist"
+      name: "Kate Best"
+      person_id: "61989"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Douglas R Rogers"
+      person_id: "25734"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Devon Painter"
+      person_id: "23208"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Chris Peterson"
+      person_id: "17758"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Elizabeth Niemczyk"
+      person_id: "29696"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Randolph S Briggs"
+      person_id: "91337"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -609,6 +705,15 @@ people:
     - role: "Associate Producer"
       name: "Lauren Mitchell"
       person_id: "65083"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
+    - role: "Producer"
+      name: "TheatreDreams/AEG Live"
+      person_id: "ibdbp-theatredreamsaeglive"
+    - role: "Executive Producer"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -688,6 +793,12 @@ people:
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "clarinet"
       performer: "Amy Zoloto"
@@ -800,6 +911,10 @@ people:
     - instrument: "Keyboard 2"
       performer: "Dan Riddle"
       person_id: "20735"
+      chair: null
+    - instrument: "French Horn 1"
+      performer: "Ron Sell"
+      person_id: "95686"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1234,7 +1349,7 @@ awards:
     result: "nominated"
     recipient: "Vanessa Williams"
     recipient_type: "person"
-    person_id: "106718"
+    person_id: "106717"
     productions:
       - "Into the Woods"
     production_ids:
@@ -1418,10 +1533,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1507,8 +1622,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cinderella; Little Red Riding Hood | Melissa Dye | Understudy/Swing |
 | Cinderella; Little Red Riding Hood; Milky White; Rapunzel | Kate Reinders | Understudy/Swing |
 | Florinda; Milky White; Rapunzel | Jennifer Malenke | Understudy/Swing |
+| Jack's Mother | Joy Franz | Understudy/Swing |
 | Jack's Mother | Pamela Myers | Understudy/Swing |
 | Jack; Rapunzel's Prince; Wolf | Chad Kimball | Understudy/Swing |
+| Little Red Riding Hood, Cinderella, Rapunzel, Lucinda, Florinda | Alison Walla | Understudy/Swing |
 | Mysterious Man; Narrator | Dennis Kelly | Understudy/Swing |
 | Witch | Tracy Nicole Chapman | Understudy/Swing |
 
@@ -1530,7 +1647,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Dan Riddle, Mark Mitchell |
 | Associate Conductor | Annbritt duChateau, Nicholas Archer |
+| Composer | Stephen Sondheim |
 | Conductor | Paul Gemignani |
+| Lyricist | Stephen Sondheim |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
 | assistant conductor | Dan Riddle |
@@ -1558,21 +1678,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Whidden, Chris Peterson |
 | Assistant Costume Designer | Amanda Whidden, Chris Peterson |
 | Assistant Hair Designer | Charles G LaPointe |
+| Assistant Lighting Design | Yael Lubetzky |
 | Assistant Lighting Designer | Yael Lubetzky |
+| Assistant Projection Design | Randolph S Briggs |
 | Assistant Projection Designer | Randolph S Briggs |
+| Assistant Sound Design | Fitz Patton |
 | Assistant Sound Designer | Fitz Patton |
+| Assistant to the Costume Designer | Elizabeth Niemczyk |
+| Assistant to the Scenic Designer | Douglas R Rogers |
+| Associate Costume Design | Devon Painter, Michael Sharpe |
 | Associate Costume Designer | Devon Painter, Michael Sharpe |
+| Associate Lighting Design | Jason Lyons |
 | Associate Lighting Designer | Jason Lyons |
 | Associate Sound Designer | Simon Matthews |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-Up Artist | Kate Best |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine J McCarthy |
 | Scenic Design | Douglas W Schmidt |
 | Scenic Design Assistant | Chad Owens, Craig Edelblut, Robert Jay Braun |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | Amanda Whidden |
 | assistant lighting designer | Yael Lubetzky |
 | assistant projection designer | Randolph S Briggs |
@@ -1594,8 +1729,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lauren Mitchell |
-| Executive Producer | Dodger Management Group |
-| Producer | Joop Van+Den+Ende, Stage Holding, The+Dodgers, TheatreDreams, Inc. |
+| Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
+| Producer | Dodger Theatricals, Joop Van+Den+Ende, Stage Holding, The+Dodgers, TheatreDreams, Inc., TheatreDreams/AEG Live |
 | associate producer | Lauren Mitchell |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Joop Van+Den+Ende |
@@ -1604,7 +1739,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Matthew Aibel |
 | Assistant Stage Manager | Scott Taylor Rollison |
 | Casting | Jim Carnahan |
@@ -1613,7 +1748,7 @@ No guest appearances recorded.
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
 | Press Associate | Amy Jacobs, Juliana Hannett, Susanne Tighe |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Stage Manager | David Hyslop, Lisa Dawn Cave |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Matthew Aibel |
@@ -1636,7 +1771,7 @@ No guest appearances recorded.
 | Cello | Deborah Assael Migliore |
 | Clarinet | Amy Zoloto |
 | Flute | Les Scott |
-| French Horn 1 | Ronald Sell |
+| French Horn 1 | Ron Sell, Ronald Sell |
 | French Horn 2 | Nancy Billmann |
 | Keyboard 1 | Annbritt duChateau |
 | Keyboard 2 | Dan Riddle, Mark Mitchell |
@@ -1760,6 +1895,7 @@ The Witch discovers the Prince's visits to Rapunzel and demands she stay shelter
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/into-the-woods-13281): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ralph Grenville"
+      performer: "Mark Richman"
+      person_id: "ibdbp-markrichman"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Understudy"
       performer: "William Callan"
@@ -132,6 +139,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Constance Simmons"
+      person_id: "19605"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -141,6 +154,10 @@ people:
       person_id: "100470"
     - department: "music"
       role: "Incidental Music"
+      name: "Sol Kaplan"
+      person_id: "100470"
+    - department: "music"
+      role: "Incidental music by"
       name: "Sol Kaplan"
       person_id: "100470"
     - department: "writing"
@@ -183,6 +200,18 @@ people:
       role: "Costume Design"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (in association with)"
       name: "Louis D'Almeida"
@@ -193,6 +222,9 @@ people:
     - role: "Producer"
       name: "Richard W Krakauer"
       person_id: "93230"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "press representative"
       name: "Ben Kornzweig"
@@ -227,6 +259,9 @@ people:
     - role: "Press Representative"
       name: "Robert E Feinberg"
       person_id: "94021"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -327,6 +362,7 @@ No pre-Broadway engagement recorded.
 | Performer | Constance Simmons |
 | Performer | Gertrude Corey |
 | Ralph Grenville | Marc Richman |
+| Ralph Grenville | Mark Richman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -338,6 +374,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Connie Simmons | Understudy/Swing |
 | Understudy | Gertrude Corey | Understudy/Swing |
 | Understudy | Jack Cannon | Understudy/Swing |
+| Understudy/Swing | Constance Simmons | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -352,6 +389,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Sol Kaplan |
+| Incidental music by | Sol Kaplan |
 | composer (incidental music) | Sol Kaplan |
 
 ## Direction and Choreography
@@ -366,8 +404,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | "ii" Robert Mackintosh |
 | scenic designer | Paul Morrison |
 
@@ -375,7 +416,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard W Krakauer |
+| Producer | Richard W Krakauer, Richard W. Krakeur |
 | producer | Richard W Krakauer |
 | producer (in association with) | Louis D'Almeida |
 
@@ -385,7 +426,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Edward Choate |
 | General Manager | Herman Bernstein |
-| Press Representative | Ben Kornzweig, Karl N Bernstein, Robert E Feinberg |
+| Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein, Robert E Feinberg |
 | Production Stage Manager | Herman Shapiro |
 | Stage Manager | William Callan |
 | company manager | Edward Choate |
@@ -434,3 +475,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Masquerade (play)](https://en.wikipedia.org/wiki/Masquerade_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/masquerade-2084): opening-night credits, orchestra and understudies.

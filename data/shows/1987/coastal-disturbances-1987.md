@@ -160,11 +160,69 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Leo Hart"
+      performer: "Don Fischer"
+      person_id: "23961"
+      covers: null
+      start: null
+      end: null
+    - character: "Miranda Bigelow"
+      performer: "Monique Lawrence"
+      person_id: "ibdbp-moniquelawrence"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Hamilton Adams, Andre Sor"
+      performer: "David Gale"
+      person_id: "21752"
+      covers: null
+      start: null
+      end: null
+    - character: "Miranda Bigelow"
+      performer: "Jami Lynne Grenham"
+      person_id: "ibdbp-jamilynnegrenham"
+      covers: null
+      start: null
+      end: null
+    - character: "Faith Bigelow, Holly Dancer, Ariel Took"
+      performer: "Mary Gordon Murray"
+      person_id: "75813"
+      covers: null
+      start: null
+      end: null
+    - character: "M. J. Adams"
+      performer: "Elizabeth Perry"
+      person_id: "29716"
+      covers: null
+      start: null
+      end: null
+    - character: "Holly Dancer, Ariel Took, Faith Bigelow"
+      performer: "Keliher Walsh"
+      person_id: "ibdbp-keliherwalsh"
+      covers: null
+      start: null
+      end: null
+    - character: "Leo Hart"
+      performer: "Thom Zimerle"
+      person_id: "ibdbp-thomzimerle"
+      covers: null
+      start: null
+      end: null
+    - character: "Winston Took"
+      performer: "Jimmy Ziomek"
+      person_id: "ibdbp-jimmyziomek"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "Incidental Music from the album \"Past Light\""
+      name: "William Ackerman"
+      person_id: "pbp-williamackerman"
+    - department: "music"
+      role: "Incidental music from the album \"Past Light\" by"
       name: "William Ackerman"
       person_id: "pbp-williamackerman"
     - department: "writing"
@@ -221,6 +279,26 @@ people:
       person_id: "37712"
     - department: "design"
       role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Designer"
       name: "Antonio Soddu"
       person_id: "6380"
   producers:
@@ -282,6 +360,12 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Production Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Original Casting by"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -708,10 +792,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -770,8 +854,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Andre Sor; Dr. Hamilton Adams | David Cryer | Understudy/Swing |
 | Ariel Took; Faith Bigelow; Holly Dancer | Susan Wands | Understudy/Swing |
+| Dr. Hamilton Adams, Andre Sor | David Gale | Understudy/Swing |
+| Faith Bigelow, Holly Dancer, Ariel Took | Mary Gordon Murray | Understudy/Swing |
+| Holly Dancer, Ariel Took, Faith Bigelow | Keliher Walsh | Understudy/Swing |
+| Leo Hart | Don Fischer | Understudy/Swing |
 | Leo Hart | Donald E Fischer | Understudy/Swing |
+| Leo Hart | Thom Zimerle | Understudy/Swing |
+| M. J. Adams | Elizabeth Perry | Understudy/Swing |
+| Miranda Bigelow | Jami Lynne Grenham | Understudy/Swing |
+| Miranda Bigelow | Monique Lawrence | Understudy/Swing |
 | Winston Took | Christopher Cunningham Jr. | Understudy/Swing |
+| Winston Took | Jimmy Ziomek | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -786,6 +879,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music from the album "Past Light" | William Ackerman |
+| Incidental music from the album "Past Light" by | William Ackerman |
 
 ## Direction and Choreography
 
@@ -800,10 +894,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair Design | Antonio Soddu |
+| Hair Designer | Antonio Soddu |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | Bob Shaw |
+| Scenic Designer | Bob Shaw |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Susan Hilferty |
 | hair designer | Antonio Soddu |
 | lighting designer | Dennis Parichy |
@@ -828,7 +927,8 @@ No guest appearances recorded.
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
-| Production Manager | Michael Ritchie |
+| Original Casting by | Simon & Kumin Casting, Inc. |
+| Production Manager | Michael F Ritchie, Michael Ritchie |
 | Production Stage Manager | Pamela Edington |
 | advertising | Don Josephson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -901,6 +1001,7 @@ Artist M.J. Adams, a senior, paints at a private beach on the north shore of Mas
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Coastal Disturbances](https://en.wikipedia.org/wiki/Coastal_Disturbances) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/coastal-disturbances-4442): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

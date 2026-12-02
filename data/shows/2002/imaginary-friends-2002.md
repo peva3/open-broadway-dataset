@@ -227,12 +227,24 @@ people:
       role: "Musical Supervisor"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "music"
+      role: "Lyricist"
+      name: "Craig Carnelia"
+      person_id: "19958"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Torrie Zito"
+      person_id: "106016"
     - department: "writing"
       role: "playwright"
       name: "Nora Ephron"
       person_id: "85185"
     - department: "writing"
       role: "Playwright"
+      name: "Nora Ephron"
+      person_id: "85185"
+    - department: "writing"
+      role: "Writer"
       name: "Nora Ephron"
       person_id: "85185"
     - department: "direction"
@@ -267,6 +279,10 @@ people:
       role: "Associate Choreographer"
       name: "Jim Osorno"
       person_id: "55532"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt August"
+      person_id: "76545"
     - department: "design"
       role: "associate sound designer"
       name: "Jason Strangfeld"
@@ -351,6 +367,22 @@ people:
       role: "Assistant Lighting Design in San Diego"
       name: "Travis C. Richardson"
       person_id: "pbp-traviscrichardson"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Levine"
+      person_id: "78896"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -437,6 +469,15 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
   orchestra:
     - instrument: "guitar/banjo/ukelele"
       performer: "Brian Koonin"
@@ -485,6 +526,14 @@ people:
     - instrument: "Trumpet"
       performer: "Bud Burridge"
       person_id: "13367"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hollis Burridge"
+      person_id: "47132"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Randy Andos"
+      person_id: "91347"
       chair: null
   replacements: []
   guest_appearances: []
@@ -688,9 +737,11 @@ No guest appearances recorded.
 | Assistant Conductor | Jonathan Smith |
 | Composer | Marvin Hamlisch |
 | Conductor | Ron Melrose |
+| Lyricist | Craig Carnelia |
 | Music Orchestrations | Torrie Zito |
 | Musical Director | Ron Melrose |
 | Musical Supervisor | Ron Melrose |
+| Orchestrator | Torrie Zito |
 | assistant conductor | Jonathan Smith |
 | composer | Marvin Hamlisch |
 | dance music arranger | Ron Melrose |
@@ -702,7 +753,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Choreographer | Jim Osorno |
-| Associate Director | Mathew August |
+| Associate Director | Mathew August, Matt August |
 | Choreographer | Jerry Mitchell |
 | Director | Jack O'Brien |
 | associate choreographer | Jim Osorno |
@@ -723,9 +774,13 @@ No guest appearances recorded.
 | Associate Scenic Design | Kip Marsh |
 | Associate Sound Design | Jason Strangfeld |
 | Costume Design | Robert Morgan |
+| Costume Designer | Robert Morgan |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Michael Levine |
+| Scenic Designer | Michael Levine |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | Video Projection Design | Jan Hartley |
 | associate lighting designer | Lara Dubin |
 | associate projection designer | Paul Vershbow |
@@ -749,15 +804,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Assistant Company Manager | Benny Burnett |
 | Associate General Manager | Maggie Edelman |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | LA Glassburn |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Evan Ensign |
 | Stage Manager | Jim Woolley, Joel Rosen |
 | assistant company manager | Benny Burnett |
@@ -779,8 +834,8 @@ No guest appearances recorded.
 | Guitar/Banjo/Ukelele | Brian Koonin |
 | Piano | Ron Melrose |
 | Saxophone/Woodwinds | Charles Pillow |
-| Trombone/Tuba | Randall Andos |
-| Trumpet | Bud Burridge |
+| Trombone/Tuba | Randall Andos, Randy Andos |
+| Trumpet | Bud Burridge, Hollis Burridge |
 | bass | Mary Ann McSweeney |
 | guitar/banjo/ukelele | Brian Koonin |
 | saxophone/woodwinds | Charles Pillow |
@@ -852,5 +907,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/imaginary-friends-13421): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

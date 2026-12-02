@@ -94,6 +94,10 @@ people:
       role: "Playwright"
       name: "Edward Albee"
       person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -166,6 +170,38 @@ people:
       role: "Assistant Costume Designer"
       name: "Angela Harner"
       person_id: "pbp-angelaharner"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nan Cibula"
+      person_id: "83350"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela R. Harner"
+      person_id: "ibdbp-angelarharner"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joshua Benghiat"
+      person_id: "pbp-joshuabenghiat"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "producer"
       name: "Will Trice"
@@ -239,6 +275,21 @@ people:
     - role: "Assistant Producer"
       name: "PJ Miller"
       person_id: "86525"
+    - role: "Producer"
+      name: "Amy Danis & Mark Johannes"
+      person_id: "ibdbp-amydanismarkjohannes"
+    - role: "Producer"
+      name: "Mark S. Golub & David S. Golub"
+      person_id: "ibdbp-marksgolubdavidsgolub"
+    - role: "Producer"
+      name: "Dramatic Forces/Angelina Fiordellisi"
+      person_id: "ibdbp-dramaticforcesangelinafiordellisi"
+    - role: "Producer"
+      name: "Luigi & Rose Caiola"
+      person_id: "ibdbp-luigirosecaiola"
+    - role: "Producer"
+      name: "Kirmser Ponturo Fund"
+      person_id: "ibdbp-kirmserponturofund"
   crew:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
@@ -269,7 +320,7 @@ people:
       person_id: "pbp-thomasraynor"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -279,6 +330,21 @@ people:
     - role: "Press Representative"
       name: "Laura Kaplow-Goldman"
       person_id: "pbp-laurakaplowgoldman"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Casting"
+      name: "Erica Daniels, C.S.A."
+      person_id: "ibdbp-ericadanielscsa"
+    - role: "Interactive Marketing Service"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
+    - role: "Press Associate"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Press Associate"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -670,10 +736,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -751,14 +817,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Angela R. Harner |
 | Assistant Costume Designer | Angela Harner |
+| Associate Lighting Design | Joshua Benghiat |
 | Associate Lighting Designer | Joshua Benghiat |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Nan Cibula Jenkins |
+| Costume Designer | Nan Cibula |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Todd Rosenthal |
+| Scenic Designer | Todd Rosenthal |
 | Scenic Designer Assistant | Scott A. Davis, Sean Renfro |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | costume designer | Nan Cibula Jenkins |
 | lighting designer | Allen Lee Hughes |
 | sets designer | Todd Buonopane |
@@ -769,7 +842,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Michael Crea, PJ Miller |
-| Producer | Amy Danis, Angelina Fiordellisi, Caiola Productions, Cheryl Lachowicz, Dramatic Forces, GFOUR Productions, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Group, Kit Seidel, Mark Johannes, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Michael Palitz, Patty Baker, Richard Gross, Susan Quint Gallin, Will Trice |
+| Producer | Amy Danis, Amy Danis & Mark Johannes, Angelina Fiordellisi, Caiola Productions, Cheryl Lachowicz, Dramatic Forces, Dramatic Forces/Angelina Fiordellisi, GFOUR Productions, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Greiner, Kirmser Ponturo Fund, Kirmser Ponturo Group, Kit Seidel, Luigi & Rose Caiola, Mark Johannes, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Mary Lu Roffe, Michael Palitz, Patty Baker, Richard Gross, Susan Quint Gallin, Will Trice |
 | producer | Will Trice |
 
 ## Stage Crew
@@ -777,10 +850,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Casting | Erica Daniels |
+| Casting | Erica Daniels, Erica Daniels, C.S.A. |
 | Company Manager | Andy Jones |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Service | Broadway's+Best+Shows |
+| Interactive Marketing Service | Andy Drachenberg, Broadway's+Best+Shows |
+| Press Associate | Christopher Pineda, Thomas Raynor |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Production Stage Manager | Malcolm Ewen |
 | Stage Manager | James Latus |
@@ -869,6 +944,7 @@ In …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/whos-afraid-of-virginia-woolf-493035): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

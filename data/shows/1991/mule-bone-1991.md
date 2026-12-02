@@ -289,6 +289,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bootsie"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Dave Carter; Jim; Lum Boger; Tony Taylor"
       performer: "Guy Davis"
@@ -392,6 +399,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Zora, Teets, Sister Hambo, Sister Lindsay"
+      performer: "Myra Taylor"
+      person_id: "83140"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -413,6 +432,10 @@ people:
       person_id: "102941"
     - department: "music"
       role: "Musical Supervisor"
+      name: "Taj Mahal"
+      person_id: "102941"
+    - department: "music"
+      role: "Incidental music by"
       name: "Taj Mahal"
       person_id: "102941"
     - department: "writing"
@@ -523,6 +546,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Serge Ossorguine"
+      person_id: "99288"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -756,6 +795,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bootsie | Vanessa Williams |
+| Bootsie | Vanessa Williams |
 | Bootsie | Vanessa A. Williams |
 | Daisy | Akosua Busia |
 | Dave Carter | Eric Ware |
@@ -800,6 +840,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bootsie; Mattie Clark; Sister Thomas | Oni Faida Lampley | Understudy/Swing |
+| Daisy | Vanessa Williams | Understudy/Swing |
 | Daisy | Vanessa A. Williams | Understudy/Swing |
 | Dave Carter; Jim; Lum Boger; Tony Taylor | Guy Davis | Understudy/Swing |
 | Deacon Hambo; Reverend Simms; Reverend Singletary; Willie Lewis | George Lee Miles | Understudy/Swing |
@@ -816,6 +857,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sister Blunt; Sister Lewis | Peggy Pettitt | Understudy/Swing |
 | Sister Hambo; Sister Lindsay; Teets; Zora | Myra Lucretia Taylor | Understudy/Swing |
 | Sister Taylor | Fanni Green | Understudy/Swing |
+| Zora, Teets, Sister Hambo, Sister Lindsay | Myra Taylor | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -830,6 +872,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Taj Mahal |
+| Incidental music by | Taj Mahal |
 | Musical Supervisor | Taj Mahal |
 | composer | Taj Mahal |
 | composer (incidental music) | Taj Mahal |
@@ -860,9 +903,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Lewis Brown |
+| Costume Designer | Lewis Brown |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | Sound Design | Serge Ossorguine |
+| Sound Designer | Serge Ossorguine |
 | assistant lighting designer | Susan A White |
 | costume designer | Lewis Brown |
 | lighting designer | Allen Lee Hughes |
@@ -961,5 +1008,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mule Bone](https://en.wikipedia.org/wiki/Mule_Bone) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mule-bone-4630): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

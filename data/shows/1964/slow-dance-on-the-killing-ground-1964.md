@@ -134,6 +134,18 @@ people:
       role: "Lighting Design"
       name: "Jack Brown"
       person_id: "50103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
       name: "Inc. Stevens Productions"
@@ -187,6 +199,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Stage Manager"
+      name: "William Ross"
+      person_id: "111418"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,10 +317,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -374,8 +392,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jack Brown |
+| Lighting Designer | Jack Brown |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Jack Brown |
 | scenic designer | Oliver Smith |
@@ -391,11 +412,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Ingram Ash, The Blaine Thompson Agency |
 | Casting | Terry Fay |
 | Company Manager | Richard Osorio |
 | Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
-| Production Stage Manager | Bill Ross |
+| Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Heinz Hohenwald |
 | press representative | Bob Ullman |
 | production stage manager | William Ross |
@@ -447,5 +468,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/slow-dance-on-the-killing-ground-2840): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

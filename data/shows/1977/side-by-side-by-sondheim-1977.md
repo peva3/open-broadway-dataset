@@ -212,6 +212,14 @@ people:
       role: "Musical Supervisor"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Howe"
@@ -268,6 +276,26 @@ people:
       role: "Hair Design"
       name: "Vidal Sassoon"
       person_id: "pbp-vidalsassoon"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Docherty"
+      person_id: "89111"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vidal Sassoon Salons"
+      person_id: "107343"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -321,6 +349,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Assistant Stage Manager"
+      name: "Artie Masella"
+      person_id: "7424"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -481,10 +512,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -561,6 +592,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Musical Director | Ray Cook |
 | Musical Supervisor | Paul Gemignani |
 | composer (additional music) | Jule Styne |
@@ -583,10 +616,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Vidal Sassoon |
+| Hair Designer | Vidal Sassoon Salons |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Peter Docherty |
+| Scenic Designer | Peter Docherty |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Florence Klotz |
 | hair designer | Vidal Sassoon Salons |
 | lighting designer | Ken Billington |
@@ -607,7 +645,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Assistant Stage Manager | Arthur Masella |
+| Assistant Stage Manager | Arthur Masella, Artie Masella |
 | Casting | Joanna Merlin |
 | General Manager | Howard Haines |
 | Press Representative | Mary Bryant |
@@ -689,5 +727,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side by Side by Sondheim](https://en.wikipedia.org/wiki/Side_by_Side_by_Sondheim) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/side-by-side-by-sondheim-music-box-theatre-vault-0000002599): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/side-by-side-by-sondheim-3995): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -124,6 +124,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "fight director"
       name: "J David Brimmer"
@@ -208,6 +212,42 @@ people:
       role: "Assistant Set Designer"
       name: "Lauren Alvarez"
       person_id: "65057"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
@@ -281,6 +321,12 @@ people:
     - role: "Original Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Scott Delman"
+      person_id: "98955"
+    - role: "Producer"
+      name: "Jamie deRoy/Carl Moellenberg"
+      person_id: "ibdbp-jamiederoycarlmoellenberg"
   crew:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
@@ -348,6 +394,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Associate"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -565,10 +629,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -646,12 +710,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez, Orit Jacoby Carroll |
 | Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez, Orit Jacoby Carroll |
+| Associate Costume Design | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
+| Associate Lighting Design | Caroline Chao, Michael O'Connor |
 | Associate Lighting Designer | Caroline Chao, Michael O'Connor |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | assistant scenic designer | Jeffrey Hinchee |
 | associate costume designer | Bobby Tilley |
 | associate lighting designer | Michael O'Connor |
@@ -665,7 +735,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Debbie Bisno, Rebecca Gold |
 | Original Producer | Lincoln Center Theater |
-| Producer | Adam Sansiveri, Alan D. Marks, Bat-Barry Productions, Blue Spruce Productions, Carl Moellenberg, Dede Harris, Ergo Entertainment, JAM Theatricals, JK Productions, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Ken Davenport, Nicholas Quinn Rosenkranz, Ostar Productions, Patty Ann McKinnon, Peggy Hill, Ronald Frankel, Scott M. Delman |
+| Producer | Adam Sansiveri, Alan D. Marks, Bat-Barry Productions, Blue Spruce Productions, Carl Moellenberg, Dede Harris, Ergo Entertainment, JAM Theatricals, JK Productions, Jamie deRoy, Jamie deRoy/Carl Moellenberg, Jeffrey Richards, Jerry Frankel, Ken Davenport, Nicholas Quinn Rosenkranz, Ostar Productions, Patty Ann McKinnon, Peggy Hill, Ronald Frankel, Scott Delman, Scott M. Delman |
 | associate producer | Rebecca Gold |
 | producer | JAM Theatricals |
 
@@ -673,13 +743,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | John E Gendron |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates |
-| Interactive Marketing | Situation Interactive |
+| Interactive Marketing | Situation Interactive, Situation Marketing |
+| Press Associate | Diana Rissetto, Elon Rutberg |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | David H Lurie |
 | advertising | Inc. Serino Coyne |
@@ -758,6 +830,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/speed-the-plow-480735): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

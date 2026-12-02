@@ -110,6 +110,18 @@ people:
       role: "Musical Director"
       name: "Bob Carten"
       person_id: "11956"
+    - department: "music"
+      role: "Composer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "music"
+      role: "Lyricist"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "writing"
+      role: "Writer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
     - department: "direction"
       role: "assistant to the director"
       name: "Nate Barnett"
@@ -150,8 +162,27 @@ people:
       role: "Sound Design"
       name: "Lou Gonzales"
       person_id: "68889"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert Lundell"
+      person_id: "63571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lou Gonzales"
+      person_id: "68889"
   producers:
     - role: "producer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - role: "Producer"
       name: "Melvin Van Peebles"
       person_id: "78184"
   crew:
@@ -188,6 +219,18 @@ people:
     - role: "Press Representative"
       name: "Bruce Lynn"
       person_id: "13210"
+    - role: "Production Stage Manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "General Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -308,6 +351,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Melvin Van Peebles |
+| Lyricist | Melvin Van Peebles |
 | Musical Director | Bob Carten |
 | composer | Melvin Van Peebles |
 | composer (additional music) | Ted Hayes |
@@ -326,9 +371,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Bernard Johnson |
 | Lighting Design | Shirley Prendergast |
+| Lighting Designer | Shirley Prendergast |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert Lundell |
 | Sound Design | Lou Gonzales |
+| Sound Designer | Lou Gonzales |
 | lighting designer | Shirley Prendergast |
 | scenic designer | Kert Lundell |
 | sound designer | Lou Gonzalez |
@@ -338,15 +387,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Melvin Van Peebles |
 | producer | Melvin Van Peebles |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart, Michael DeLuise |
 | Company Manager | Robb Lady |
 | General Manager | Theatre Now, Inc. |
+| General Press Representative | Susan L Schulman |
 | Press Representative | Bruce Lynn, Susan L Schulman |
+| Production Stage Manager | Nate Barnett |
 | Stage Manager | John N Concannon, Nate Barnett |
 | advertising | Michael DeLuise |
 | company manager | Robb Lady |
@@ -403,3 +456,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waltz of the Stork](https://en.wikipedia.org/wiki/Waltz_of_the_Stork) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waltz-of-the-stork-4154): opening-night credits, orchestra and understudies.

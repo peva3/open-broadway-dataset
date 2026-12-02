@@ -151,6 +151,30 @@ people:
       role: "Conductor"
       name: "Zalmen Mlotek"
       person_id: "112507"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Rumshinsky"
+      person_id: "59981"
+    - department: "music"
+      role: "Composer"
+      name: "Ben Yomen"
+      person_id: "9345"
+    - department: "music"
+      role: "Composer"
+      name: "Gioacchino Rossini"
+      person_id: "40649"
+    - department: "music"
+      role: "Composer"
+      name: "Lew Pollack"
+      person_id: "66969"
+    - department: "music"
+      role: "Composer"
+      name: "Sholom Secunda"
+      person_id: "99988"
+    - department: "music"
+      role: "Composer"
+      name: "Samuel Steinberg"
+      person_id: "pbp-samuelsteinberg"
     - department: "direction"
       role: "choreographer"
       name: "Eleanor Reissa"
@@ -203,6 +227,34 @@ people:
       role: "Hair Design"
       name: "Teddy Jenkins"
       person_id: "103341"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Sturge"
+      person_id: "105630"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gail Cooper Hecht"
+      person_id: "37510"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tom Sturge"
+      person_id: "105630"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jim Badrak"
+      person_id: "pbp-jimbadrak"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Alan Gregorie"
+      person_id: "1829"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Teddy Jenkins"
+      person_id: "103341"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mark O'Connor"
+      person_id: "ibdbp-markoconnor"
   producers:
     - role: "producer"
       name: "Moe Septee"
@@ -262,6 +314,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "keyboards"
       performer: "Alkiviades Steriopoulos"
@@ -504,10 +559,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -573,6 +628,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ben Yomen, Gioacchino Rossini, Joseph Rumshinsky, Lew Pollack, Samuel Steinberg, Sholom Secunda |
 | Conductor | Zalmen Mlotek |
 | Musical Director | Zalmen Mlotek |
 | composer | Sholom Secunda |
@@ -590,11 +646,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Mark O'Connor |
 | Costume Design | Gail Cooper Hecht |
+| Costume Designer | Gail Cooper Hecht |
 | Hair Design | Teddy Jenkins |
+| Hair Designer | Teddy Jenkins |
 | Lighting Design | Tom Sturge |
+| Lighting Designer | Tom Sturge |
 | Scenic Design | Tom Sturge |
+| Scenic Designer | Tom Sturge |
 | Sound Design | Alan Gregorie, Jim Badrak |
+| Sound Designer | Alan Gregorie, Jim Badrak |
 | costume designer | Gail Cooper Hecht |
 | hair designer | Teddy Jenkins |
 | lighting designer | Tom Sturge |
@@ -612,7 +674,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Company Manager | Abby Evans |
 | General Manager | Leonard Soloway |
 | General Press Representative | Max Eisen |
@@ -714,6 +776,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/those-were-the-days-4621): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

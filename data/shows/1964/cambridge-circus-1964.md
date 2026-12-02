@@ -89,6 +89,18 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Bill Oddie"
+      person_id: "11235"
+    - department: "music"
+      role: "Composer"
+      name: "Hugh MacDonald"
+      person_id: "pbp-hughmacdonald"
+    - department: "music"
+      role: "Composer"
+      name: "David Palmer"
+      person_id: "22120"
     - department: "writing"
       role: "Writer"
       name: "Tim Brooke Taylor"
@@ -147,6 +159,18 @@ people:
       person_id: "60763"
     - department: "design"
       role: "Lighting Design"
+      name: "Robert Darling"
+      person_id: "93959"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stephen Mullin"
+      person_id: "101353"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Birdwood"
+      person_id: "60763"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Robert Darling"
       person_id: "93959"
   producers:
@@ -297,7 +321,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Bill Oddie, David Palmer, Hugh MacDonald |
 
 ## Direction and Choreography
 
@@ -311,8 +337,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Birdwood |
+| Costume Designer | Judy Birdwood |
 | Lighting Design | Robert Darling |
+| Lighting Designer | Robert Darling |
 | Scenic Design | Stephen Mullin |
+| Scenic Designer | Stephen Mullin |
 | costume designer | Judy Birdwood |
 | lighting designer | Robert Darling |
 | scenic designer | Stephen Mullin |
@@ -378,3 +407,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cambridge Circus](https://en.wikipedia.org/wiki/Cambridge_Circus) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cambridge-circus-3216): opening-night credits, orchestra and understudies.

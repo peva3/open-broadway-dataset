@@ -237,6 +237,10 @@ people:
       role: "Incidental Music"
       name: "Galt MacDermot"
       person_id: "37568"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Galt MacDermot"
+      person_id: "37568"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -261,6 +265,10 @@ people:
       role: "Casting Director"
       name: "Milton Justice"
       person_id: "80089"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Allan Seidelman"
+      person_id: "6817"
     - department: "design"
       role: "sound designer"
       name: "Gary Harris"
@@ -287,6 +295,22 @@ people:
       person_id: "52592"
     - department: "design"
       role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Sound Designer"
       name: "Gary Harris"
       person_id: "37712"
   producers:
@@ -320,6 +344,9 @@ people:
     - role: "Associate Producer"
       name: "Myles Spector"
       person_id: "83107"
+    - role: "Associate Producer"
+      name: "Milton Justice"
+      person_id: "80089"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -355,6 +382,9 @@ people:
       name: "David Lipsky"
       person_id: "21997"
     - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
+    - role: "Advertising & Marketing"
       name: "Michael DeLuise"
       person_id: "78596"
   orchestra: []
@@ -496,6 +526,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Galt MacDermot |
+| Incidental music by | Galt MacDermot |
 | composer (incidental music) | Galt MacDermot |
 
 ## Direction and Choreography
@@ -503,7 +534,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting Director | Milton Justice |
-| Director | Arthur A Seidelman |
+| Director | Arthur A Seidelman, Arthur Allan Seidelman |
 | casting director | Milton Justice |
 | director | Arthur Allan Seidelman |
 
@@ -512,9 +543,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Jane Greenwood |
 | lighting designer | James Tilton |
 | sound designer | Gary Harris |
@@ -523,7 +558,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Christopher Rote, Eleanor Fortus, May Grindrod, Myles Spector |
+| Associate Producer | Christopher Rote, Eleanor Fortus, May Grindrod, Milton Justice, Myles Spector |
 | Producer | George R Nice, Golden Eagle Productions, Inc., Milton Justice |
 | associate producer | Myles Spector |
 | producer | George R Nice |
@@ -534,6 +569,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Michael DeLuise |
+| Advertising & Marketing | Michael DeLuise |
 | Assistant Stage Manager | Robert Colson, William Pomeroy |
 | Company Manager | Morry Efron |
 | General Manager | C Edwin Knill |
@@ -588,3 +624,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vieux Carré (play)](https://en.wikipedia.org/wiki/Vieux_Carr%C3%A9_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/vieux-carre-4001): opening-night credits, orchestra and understudies.

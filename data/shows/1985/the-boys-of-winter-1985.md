@@ -228,6 +228,22 @@ people:
       role: "Sound Design"
       name: "Jan Nebozenko"
       person_id: "52422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Bernie Sofronski"
@@ -284,6 +300,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Kingwill & Goossen, Inc."
+      person_id: "ibdbp-kingwillgoosseninc"
+    - role: "General Press Representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -445,9 +470,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | lighting designer | Pat Collins |
 | scenic designer | David Mitchell |
 | sound designer | Jan Nebozenko |
@@ -465,10 +494,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Howard Feuer, Marsha Kleinman |
-| General Manager | Kingwill &amp; Goossen, Inc. |
-| General Press Representative | The Jacksina Company, Inc. |
+| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
+| General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | Jay B Jacobson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -541,4 +570,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boys-of-winter-4385): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -95,6 +95,10 @@ people:
       role: "Playwright"
       name: "Athol Fugard"
       person_id: "7539"
+    - department: "writing"
+      role: "Writer"
+      name: "Athol Fugard"
+      person_id: "7539"
     - department: "direction"
       role: "director"
       name: "Gordon Edelstein"
@@ -147,6 +151,14 @@ people:
       role: "Roundabout Director of Marketing & Sales Promotion"
       name: "Thomas Mygatt"
       person_id: "pbp-thomasmygatt"
+    - department: "direction"
+      role: "Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "sound designer"
       name: "John Gromada"
@@ -197,6 +209,50 @@ people:
       person_id: "63548"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Matthew Walsh"
+      person_id: "pbp-matthewwalsh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Lauren Rockman"
+      person_id: "pbp-laurenrockman"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Matthew Walsh"
       person_id: "pbp-matthewwalsh"
   producers:
@@ -258,6 +314,21 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "General Manager, American Airlines Theatre"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,10 +475,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -474,6 +545,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director | Scott Ellis |
 | Assistant Director | Alexander Greenfield |
 | Director | Gordon Edelstein |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
@@ -482,6 +554,7 @@ No music credits recorded.
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen, Thomas Mygatt |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -491,15 +564,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Marina Reti |
+| Assistant Lighting Design | Keri Thibodeau, Peter Hoerburger |
 | Assistant Lighting Designer | Keri Thibodeau, Peter Hoerburger |
+| Assistant Scenic Design | Mikiko Suzuki MacAdams |
 | Assistant Scenic Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Design | Matthew Walsh |
 | Assistant Sound Designer | Matthew Walsh |
 | Associate Costume Designer | Marina Reti |
+| Associate Scenic Design | Lauren Rockman |
 | Associate Scenic Designer | Lauren Rockman |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Original Music and Sound Design | John Gromada |
+| Scenic Designer | Michael Yeargan |
+| Sound Designer | John Gromada |
 | costume designer | Susan Hilferty |
 | scenic designer | Michael Yeargan |
 | sound designer | John Gromada |
@@ -517,13 +600,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Carly DiFulvio Allen |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Denise Cooper |
+| General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Roy Harris |
 | Roundabout General Manager | Sydney Beers |
@@ -590,6 +675,7 @@ Miss Helen, a senior South African widow, has been working on an overgrown sculp
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Road to Mecca (play)](https://en.wikipedia.org/wiki/The_Road_to_Mecca_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-road-to-mecca-american-airlines-theatre-vault-0000013756): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-road-to-mecca-490641): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -139,6 +139,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Yvonne Fouchet"
+      performer: "Susie Spear"
+      person_id: "102280"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +154,10 @@ people:
       person_id: "84165"
     - department: "writing"
       role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
       name: "Neil Simon"
       person_id: "84165"
     - department: "direction"
@@ -198,6 +208,22 @@ people:
       role: "Assistant Sound Design"
       name: "Marc Salzberg"
       person_id: "72053"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Gottlieb"
+      person_id: "59032"
   producers:
     - role: "producer"
       name: "Ira Pittelman"
@@ -232,6 +258,9 @@ people:
     - role: "Associate Producer"
       name: "Marcia Roberts"
       person_id: "72183"
+    - role: "Producer"
+      name: "Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director)"
+      person_id: "ibdbp-centertheatregroupmarktaperforumgordondavidsonartisticdirect"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -287,6 +316,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
+    - role: "Stage Manager"
+      name: "Lisa J Snodgrass"
+      person_id: "68000"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Properties"
+      name: "Laura Koch"
+      person_id: "64949"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,6 +693,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Andre Bouville; Claude Pichon | John Boyle | Understudy/Swing |
 | Gabrielle Buonocelli; Mariette Levieux | Jennifer Harmon | Understudy/Swing |
 | Mariette Levieux; Yvonne Fouchet | Blair Sams | Understudy/Swing |
+| Yvonne Fouchet | Susie Spear | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -677,8 +722,12 @@ No music credits recorded.
 | Assistant Sound Design | Marc Salzberg |
 | Associate Costume Design | MaryAnn D Smith |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Jon Gottlieb |
+| Sound Designer | Jon Gottlieb |
 | costume designer | Jane Greenwood |
 | lighting designer | Brian MacDevitt |
 | scenic designer | John Lee Beatty |
@@ -689,7 +738,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ginger Montel, Marcia Roberts |
-| Producer | Center Theatre Group, Emanuel Azenberg, Eric Krebs, Gordon Davidson, Ira Pittelman, Scott Nederlander, ShowOnDemand.com |
+| Producer | Center Theatre Group, Center Theatre Group / Mark Taper Forum (Gordon Davidson, Artistic Director), Emanuel Azenberg, Eric Krebs, Gordon Davidson, Ira Pittelman, Scott Nederlander, ShowOnDemand.com |
 | associate producer | Marcia Roberts |
 | producer | Ira Pittelman |
 
@@ -697,15 +746,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Amy Lieberman, Jay Binder |
 | Company Manager | Edward J Nelson |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Jim Randolph |
-| Production Stage Manager | Lisa J Snodgrass |
-| Stage Manager | Jenny Dewar |
+| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Production Properties | Laura Koch |
+| Production Stage Manager | David O'Brien, Lisa J Snodgrass |
+| Stage Manager | Jenny Dewar, Lisa J Snodgrass |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Lieberman |
 | company manager | Edward J Nelson |
@@ -779,5 +829,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-dinner-party-12549): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

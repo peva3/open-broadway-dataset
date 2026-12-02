@@ -187,6 +187,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Cynthia Wood"
@@ -206,6 +218,9 @@ people:
     - role: "Producer"
       name: "Cynthia Wood"
       person_id: "20244"
+    - role: "Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "company manager"
       name: "Charles Willard"
@@ -258,6 +273,12 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "Stage Manager"
+      name: "Christopher A Cohen"
+      person_id: "17997"
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,8 +417,11 @@ No music credits recorded.
 | Assistant Lighting Design | Susan A White |
 | Assistant Scenic Design | Rosaria Sinisi |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | assistant lighting designer | Susan A White |
 | costume designer | Pearl Somner |
 | lighting designer | Marc B Weiss |
@@ -408,7 +432,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Roy A Somlyo |
-| Producer | Alexander H Cohen, Cynthia Wood, Hildy Parks |
+| Producer | Alexander H Cohen, Cynthia Wood, Hildy Parks, Roy A Somlyo |
 | producer | Cynthia Wood |
 | producer (co-producer) | Roy A Somlyo |
 
@@ -416,14 +440,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Assistant Company Manager | Jodi Moss |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Charles Willard |
 | General Manager | Roy A Somlyo |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Robert L Borod |
-| Stage Manager | Christopher Cohen |
+| Stage Manager | Christopher A Cohen, Christopher Cohen |
 | advertising | Scott Mauro |
 | assistant company manager | Jodi Moss |
 | casting | Meg Simon |
@@ -481,3 +505,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [84, Charing Cross Road](https://en.wikipedia.org/wiki/84%2C_Charing_Cross_Road) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/84-charing-cross-road-4194): opening-night credits, orchestra and understudies.

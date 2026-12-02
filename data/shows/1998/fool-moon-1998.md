@@ -102,6 +102,22 @@ people:
       role: "Assistant Sound Design"
       name: "Jack Babin"
       person_id: "pbp-jackbabin"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer"
       name: "James B Freydberg"
@@ -124,6 +140,12 @@ people:
     - role: "Associate Producer"
       name: "Sammi Cannold"
       person_id: "98266"
+    - role: "Producer"
+      name: "CTM Productions (David Jiranek, David Weil, Cricket Hooper)"
+      person_id: "ibdbp-ctmproductionsdavidjiranekdavidweilcrickethooper"
+    - role: "Associate Producer"
+      name: "Sammi Rose Cannold"
+      person_id: "98267"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -182,6 +204,18 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra:
     - instrument: "Banjo, Flute, Oboe, Tin Whistle, Keyboard"
       performer: "Mark Roberts"
@@ -370,8 +404,12 @@ No direction and choreography credits recorded.
 | Assistant Sound Design | Jack Babin |
 | Associate Lighting Design | Steven L Shelley |
 | Costume Design | Bill Kellard |
+| Costume Designer | Bill Kellard |
 | Lighting Design | Nancy Schertler |
+| Lighting Designer | Nancy Schertler |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Bill Kellard |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -381,8 +419,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Sammi Cannold |
-| Producer | CTM Productions, Dori Berinstein, James B Freydberg, Jeffrey Ash |
+| Associate Producer | Sammi Cannold, Sammi Rose Cannold |
+| Producer | CTM Productions, CTM Productions (David Jiranek, David Weil, Cricket Hooper), Dori Berinstein, James B Freydberg, Jeffrey Ash |
 | associate producer | Sammi Rose Cannold |
 | producer | James B Freydberg |
 
@@ -390,12 +428,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Assistant Stage Manager | Elizabeth Valsing |
 | Company Manager | Nick Kaledin |
-| General Manager | Fremont Associates, Robert Cole, Steven Chaikelson |
+| General Manager | Fremont Associates, Fremont Associates, Inc., Robert Cole, Robert Cole Productions, Inc., Steven Chaikelson |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Cindy Valk, Colleen Hughes, Jackie Green, Matt Polk |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Cindy Valk, Colleen Hughes, Jackie Green, Matt Polk |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Julie Baldauff |
 | advertising | Grey Entertainment & Media |
@@ -475,4 +513,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fool-moon-brooks-atkinson-theatre-vault-0000007998): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fool-moon-5703): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -416,6 +416,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tevye the Dairyman"
+      performer: "Topol"
+      person_id: "ibdbp-topol"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Tevye"
       performer: "Mark Zeller"
@@ -513,6 +520,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "James Horvath"
+      person_id: "51664"
+      covers: null
+      start: null
+      end: null
+    - character: "Mendel"
+      performer: "Gary John La Rosa"
+      person_id: "pbp-garyjohnlarosa"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable"
+      performer: "Jeffrey Wilkins"
+      person_id: "54369"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -560,6 +585,22 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -568,6 +609,10 @@ people:
       role: "source material (based on stories)"
       name: "Sholom Aleichem"
       person_id: "99985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -588,6 +633,14 @@ people:
       role: "Choreography Reproduced"
       name: "Sammy Bayes"
       person_id: "98269"
+    - department: "direction"
+      role: "Original production directed & choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreography reproduced by"
+      name: "Sammy Dallas Bayes"
+      person_id: "98271"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -624,6 +677,22 @@ people:
       role: "Hair Design"
       name: "Robert DiNiro"
       person_id: "93984"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
   producers:
     - role: "producer (in association with)"
       name: "\"Pashanel\" A. Deshe"
@@ -643,6 +712,9 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -698,7 +770,90 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-  orchestra: []
+    - role: "General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
+    - role: "General Manager"
+      name: "Connie Weinstein"
+      person_id: "ibdbp-connieweinstein"
+    - role: "Stage Manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+    - role: "General Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+  orchestra:
+    - instrument: "Drums"
+      performer: "John Gates"
+      person_id: "pbp-johngates"
+      chair: null
+    - instrument: "Bass"
+      performer: "Joseph Russo"
+      person_id: "59982"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Vin Bell"
+      person_id: "ibdbp-vinbell"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James Sedlar"
+      person_id: "52139"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Charles Affelt"
+      person_id: "ibdbp-charlesaffelt"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Porter Poindexter"
+      person_id: "90350"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kaitilin Mahony"
+      person_id: "ibdbp-kaitilinmahony"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Leise Anschuetz"
+      person_id: "ibdbp-leiseanschuetz"
+      chair: null
+    - instrument: "Mandolin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin"
+      performer: "Bernard Zeller"
+      person_id: "9713"
+      chair: null
+    - instrument: "Violin"
+      performer: "Nina Simon"
+      person_id: "84979"
+      chair: null
+    - instrument: "Violin"
+      performer: "Richard Henrickson"
+      person_id: "ibdbp-richardhenrickson"
+      chair: null
+    - instrument: "Violin"
+      performer: "David Tobey"
+      person_id: "ibdbp-davidtobey"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sam Kephart"
+      person_id: "98121"
+      chair: null
+    - instrument: "Cello"
+      performer: "Gregorio Follari"
+      person_id: "pbp-gregoriofollari"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Jeffrey Wilkins"
@@ -912,7 +1067,7 @@ awards:
     result: "nominated"
     recipient: "Topol"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-topol"
     productions:
       - "Fiddler on the Roof"
     production_ids:
@@ -957,7 +1112,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -976,10 +1130,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1067,6 +1221,7 @@ No pre-Broadway engagement recorded.
 | Russian Dancer | Brian Arsenault |
 | Shprintze | Kathy St George |
 | Tevye | Chaim Topol |
+| Tevye the Dairyman | Topol |
 | The Fiddler | Stephen Wright |
 | Tzeitel | Sharon Lawrence |
 | Yente | Ruth Jaroslow |
@@ -1079,12 +1234,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Avram; Constable; Mordcha | Marty Ross | Understudy/Swing |
 | Bielke; Chava; Shprintze | Stacey Lynn Brass | Understudy/Swing |
+| Constable | Jeffrey Wilkins | Understudy/Swing |
 | Fyedka | Brian Henry | Understudy/Swing |
 | Golde; Yente | Lou Williford | Understudy/Swing |
 | Grandma Tzeitel | Judy Dodd | Understudy/Swing |
 | Hodel | Beth Thompson | Understudy/Swing |
 | Lazar Wolf | Mike O'Carroll | Understudy/Swing |
 | Mendel | Todd Heughens | Understudy/Swing |
+| Mendel | Gary John La Rosa | Understudy/Swing |
 | Motel | David Pevsner | Understudy/Swing |
 | Perchik | Keith Keen | Understudy/Swing |
 | Rabbi | David Masters | Understudy/Swing |
@@ -1093,6 +1250,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tevye | Mark Zeller | Understudy/Swing |
 | The Fiddler | David Enriquez | Understudy/Swing |
 | Tzeitel | Lisa Cartmell | Understudy/Swing |
+| Understudy/Swing | James Horvath | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1111,10 +1269,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Sheila Walker |
+| Composer | Jerry Bock |
 | Conductor | Milton Greene |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrations | Don Walker |
 | Musical Director | Milton Greene |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Milton Greene |
+| Vocal arrangements by | Milton Greene |
 | associate conductor | Sheila Walker |
 | composer | Jerry Bock |
 | lyricist | Sheldon Harnick |
@@ -1127,7 +1289,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography Reproduced | Sammy Bayes |
+| Choreography reproduced by | Sammy Dallas Bayes |
 | Original Production Directed and Choreographed | Jerome Robbins |
+| Original production directed & choreographed by | Jerome Robbins |
 | choreographer (recreation) | Sammy Dallas Bayes |
 | director (recreation) | Ruth Mitchell |
 | director/choreographer | Jerome Robbins |
@@ -1137,9 +1301,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Robert DiNiro |
+| Hair Designer | Robert DiNiro |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert DiNiro |
 | lighting designer | Ken Billington |
@@ -1151,7 +1319,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler, PACE Theatrical Group, Inc. |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, PACE Theatrical Group, Inc. |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
 | producer (in association with) | "Pashanel" A. Deshe |
@@ -1160,14 +1328,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Gwendolyn M Gilliam |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Constance Weinstein |
-| General Manager | Charlotte W Wilcox, Constance Weinstein |
-| General Press Representative | Shirley+Herz+Associates |
+| General Manager | Charlotte W Wilcox, Charlotte Wilcox, Connie Weinstein, Constance Weinstein |
+| General Press Representative | Miller Wright, Shirley+Herz+Associates |
 | Production Stage Manager | Martin Gold |
-| Stage Manager | David O'Brien |
+| Stage Manager | David John O'Brien, David O'Brien |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Gwendolyn M Gilliam |
 | casting | Amy Schecter |
@@ -1179,7 +1347,18 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Joseph Russo |
+| Cello | Gregorio Follari |
+| Drums | John Gates |
+| French Horn | Kaitilin Mahony, Leise Anschuetz |
+| Guitar | Vin Bell |
+| Mandolin | Paul Woodiel |
+| Trombone | Dean Plank, Porter Poindexter |
+| Trumpet | Bud Burridge, Charles Affelt, James Sedlar |
+| Viola | Sam Kephart |
+| Violin | Bernard Zeller, David Tobey, Nina Simon, Richard Henrickson |
 
 ## Other Credits
 
@@ -1244,7 +1423,6 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1253,6 +1431,7 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiddler-on-the-roof-george-gershwin-theatre-vault-0000011040): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fiddler-on-the-roof-4625): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

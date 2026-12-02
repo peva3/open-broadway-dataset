@@ -422,6 +422,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Ensemble"
+      performer: "Christopher Lee Michaels"
+      person_id: "ibdbp-christopherleemichaels"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Agnes Smith; Tootie Smith"
       performer: "Victoria Lynn Burton"
@@ -501,6 +508,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lon Smith"
+      performer: "H David Gunderman"
+      person_id: "42564"
+      covers: null
+      start: null
+      end: null
+    - character: "John Truitt, Motorman"
+      performer: "Christopher Lee Michaels"
+      person_id: "ibdbp-christopherleemichaels"
+      covers: null
+      start: null
+      end: null
+    - character: "Esther Smith"
+      performer: "Rachel Jones"
+      person_id: "90851"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Smith"
+      performer: "Priscilla Quinby"
+      person_id: "pbp-priscillaquinby"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandpa Prophater, Mr. Alonzo Smith"
+      performer: "Jess Richards"
+      person_id: "55086"
+      covers: null
+      start: null
+      end: null
+    - character: "Lon Smith"
+      performer: "Robert Weber"
+      person_id: "pbp-robertweber"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -564,8 +607,44 @@ people:
       role: "Vocal Arrangements"
       name: "Bruce Pomahac"
       person_id: "13234"
+    - department: "music"
+      role: "Composer"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bruce Pomahac"
+      person_id: "13234"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Frederick Willard"
+      person_id: "37098"
     - department: "writing"
       role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Book Writer"
       name: "Hugh Wheeler"
       person_id: "47748"
     - department: "direction"
@@ -692,6 +771,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Howard Werner"
       person_id: "47564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Keith Anderson"
+      person_id: "62958"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Keith Anderson"
+      person_id: "62958"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Alan Stieb"
+      person_id: "1939"
+    - department: "design"
+      role: "Sound Designer"
+      name: "James Brousseau"
+      person_id: "pbp-jamesbrousseau"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jean Block"
+      person_id: "53445"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jean Block"
+      person_id: "53445"
   producers:
     - role: "producer"
       name: "Christopher Seabrooke"
@@ -763,6 +870,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
   orchestra:
     - instrument: "guitar/banjo"
       performer: "Andrew Schwartz"
@@ -862,7 +975,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Sandra Billingslea"
-      person_id: "pbp-sandrabillingslea"
+      person_id: "ibdbp-sandrabillingslea"
       chair: null
     - instrument: "Violin"
       performer: "Andrew Stein"
@@ -1242,10 +1355,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1282,6 +1395,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Agnes Smith | Rachael Graham |
+| Broadway debut Ensemble | Christopher Lee Michaels |
 | Clinton A. Badger | Craig A Meyer |
 | Clinton A. Badger; Ensemble | Craig A Meyer |
 | Douglas Moore | Gregg Whitney |
@@ -1347,14 +1461,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Agnes Smith; Tootie Smith | Victoria Lynn Burton | Understudy/Swing |
 | Douglas Moore | Ken Shepski | Understudy/Swing |
 | Dr. Bond | Jim Semmelman | Understudy/Swing |
+| Esther Smith | Rachel Jones | Understudy/Swing |
 | Esther Smith | Shauna Hicks | Understudy/Swing |
+| Grandpa Prophater, Mr. Alonzo Smith | Jess Richards | Understudy/Swing |
 | Grandpa Prophater; Mr. Alonzo Smith | Gordon Stanley | Understudy/Swing |
 | Ida Boothby | Christina Pawl | Understudy/Swing |
+| John Truitt, Motorman | Christopher Lee Michaels | Understudy/Swing |
 | John Truitt; Motorman | Christopher M. Russo | Understudy/Swing |
 | Katie | Georga L Osborne | Understudy/Swing |
 | Lon Smith | David Gunderman | Understudy/Swing |
+| Lon Smith | H David Gunderman | Understudy/Swing |
+| Lon Smith | Robert Weber | Understudy/Swing |
 | Lucille Ballard; Rose Smith | Rachelle Ottley | Understudy/Swing |
 | Mrs. Smith | Cynthia Thole | Understudy/Swing |
+| Mrs. Smith | Priscilla Quinby | Understudy/Swing |
 | Randy Travis | Frank Maio | Understudy/Swing |
 | Warren Sheffield | Sean Frank Sullivan | Understudy/Swing |
 
@@ -1382,11 +1502,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Frederick Willard |
+| Additional orchestrations by | Frederick Willard |
 | Assistant Conductor | Stephen Bates |
+| Composer | Hugh Martin, Ralph Blane |
+| Lyricist | Hugh Martin, Ralph Blane |
 | Music Orchestrations | Michael Gibson |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | Bruce Pomahac |
 | Musical Supervisor | Milton Rosenstock |
 | Vocal Arrangements | Bruce Pomahac, Hugh Martin |
+| Vocal arrangements by | Bruce Pomahac, Hugh Martin |
 | assistant conductor | Stephen Bates |
 | composer/lyricist (additional) | Kerry Mills |
 | dance music arranger | James Raitt |
@@ -1421,11 +1546,17 @@ No guest appearances recorded.
 | Assistant Scenic Design | Irene Bunis, Norbert U Kolb |
 | Associate Lighting Design | Jason Kantrowitz |
 | Costume Design | Keith Anderson |
+| Costume Designer | Keith Anderson |
 | Hair Design | Jean Block |
+| Hair Designer | Jean Block |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Jean Block |
+| Make-up Designer | Jean Block |
 | Scenic Design | Keith Anderson |
+| Scenic Designer | Keith Anderson |
 | Sound Design | Alan Stieb, James Brousseau |
+| Sound Designer | Alan Stieb, James Brousseau |
 | assistant costume designer | Robert Charles Vallance |
 | assistant lighting designer | Howard Werner |
 | assistant scenic designer | Norbert U Kolb |
@@ -1448,11 +1579,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jim Semmelman, Robin Rumpf |
 | Casting | Jay Binder |
 | General Manager | Weiler / Miller / Carrellas |
 | General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Jay Adler |
 | advertising | Inc. Serino Coyne |
@@ -1569,6 +1701,7 @@ Act II opens on Halloween, where Tootie and Agnes are getting ready to go trick 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Meet Me in St. Louis (musical)](https://en.wikipedia.org/wiki/Meet_Me_in_St._Louis_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/meet-me-in-st-louis-george-gershwin-theatre-vault-0000011042): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/meet-me-in-st-louis-4251): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

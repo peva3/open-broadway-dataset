@@ -159,6 +159,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Jensen"
+      person_id: "57841"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -181,6 +197,9 @@ people:
     - role: "Original Producer"
       name: "The Long Wharf Theatre"
       person_id: "pbp-thelongwharftheatre"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -367,9 +386,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | John T. Jensen, Jr. |
+| Scenic Designer | John Jensen |
 | costume designer | Bill Walker |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Ronald Wallace |
@@ -380,7 +403,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Long Wharf Theatre |
-| Producer | Lester Osterman Jr., Marc Howard, The John F. Kennedy Center for the Performing Arts |
+| Producer | Lester Osterman, Lester Osterman Jr., Marc Howard, The John F. Kennedy Center for the Performing Arts |
 | producer | Lester Osterman |
 | producer (in association with) | Spencer H Berlin |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -453,4 +476,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Watch on the Rhine (play)](https://en.wikipedia.org/wiki/Watch_on_the_Rhine_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/watch-on-the-rhine-3677): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

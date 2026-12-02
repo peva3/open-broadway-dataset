@@ -261,6 +261,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Susie Rogers"
+      performer: "Élan"
+      person_id: "ibdbp-elan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Doc Robinson; Gideon Temple; Injun Joe; Judge Thatcher; Lanyard Bellamy; Pap"
       performer: "Patrick Boll"
@@ -397,6 +404,22 @@ people:
       role: "Incidental Music"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Composer"
+      name: "Don Schlitz"
+      person_id: "24100"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Schlitz"
+      person_id: "24100"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Dance and incidental music by"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "bookwriter"
       name: "Ken Ludwig"
@@ -405,6 +428,10 @@ people:
       role: "source material (based on novel)"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ken Ludwig"
+      person_id: "63187"
     - department: "direction"
       role: "assistant director"
       name: "Darren Katz"
@@ -453,6 +480,10 @@ people:
       role: "Assistant Fight Director"
       name: "David DeBesse"
       person_id: "21665"
+    - department: "direction"
+      role: "Additional Choreography by"
+      name: "Jodi Moccia"
+      person_id: "56192"
     - department: "design"
       role: "costume designer"
       name: "\"i\" Anthony Powell"
@@ -569,6 +600,62 @@ people:
       role: "Assistant Sound Designer"
       name: "Charles Vorce"
       person_id: "17086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Curtis Wallin"
+      person_id: "20147"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Cory Ching"
+      person_id: "19853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lew Mead"
+      person_id: "66960"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Charles Vorce"
+      person_id: "17086"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Mercer"
+      person_id: "91382"
   producers:
     - role: "producer"
       name: "WattDobie Productions"
@@ -655,6 +742,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant Stage Manager"
+      name: "Scott Rollison"
+      person_id: "99049"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
+    - role: "Developmental Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -779,6 +887,14 @@ people:
     - instrument: "Woodwind"
       performer: "Martha Hyde"
       person_id: "pbp-marthahyde"
+      chair: null
+    - instrument: "Violin"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Viola"
+      performer: "Shelly Holland Moritz"
+      person_id: "99734"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1020,10 +1136,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1089,6 +1205,7 @@ No pre-Broadway engagement recorded.
 | Sally Bellamy | Stacia Fernandez |
 | Sereny Harper | Donna Lee Marshall |
 | Sid Sawyer | Marshall Pailet |
+| Susie Rogers | Élan |
 | Susie Rogers | Élan Luz Rivera |
 | Tom Sawyer | Joshua Park |
 | Widow Douglas | Jane Connell |
@@ -1129,9 +1246,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Nicholas Archer |
+| Composer | Don Schlitz |
 | Conductor | Paul Gemignani |
+| Dance and incidental music by | David Krane |
 | Incidental Music | David Krane |
+| Lyricist | Don Schlitz |
 | Music Orchestrations | Michael Starobin |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
 | associate conductor | Nicholas Archer |
 | lyricist | Don Schlitz |
@@ -1143,6 +1264,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Jodi Moccia |
+| Additional Choreography by | Jodi Moccia |
 | Assistant Director | Darren Katz |
 | Assistant Fight Director | David DeBesse |
 | Associate Choreographer | Rommy Sandhu |
@@ -1159,19 +1281,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Cory Ching |
 | Assistant Costume Designer | Cory Ching |
+| Assistant Lighting Design | Michele Disco |
 | Assistant Lighting Designer | Michele Disco |
+| Assistant Scenic Design | Bryan Johnson, Curtis Wallin |
 | Assistant Set Designer | Bryan Johnson, Curtis Wallin |
+| Assistant Sound Design | Charles Vorce |
 | Assistant Sound Designer | Charles Vorce |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Douglas Cox |
 | Associate Lighting Designer | Douglas Cox |
+| Associate Scenic Design | Richard Jaris |
 | Associate Set Designer | Richard Jaris |
 | Costume Design | Anthony Powell |
+| Costume Designer | Anthony Powell |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Kenneth Posner |
-| Make-up Designer | Randy Houston Mercer |
+| Lighting Designer | Kenneth Posner |
+| Make-up Designer | Randy Houston Mercer, Randy Mercer |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Ettinger |
 | Sound Design | Lewis Mead |
+| Sound Designer | Lew Mead |
 | Wig Design | David Brian Brown |
 | assistant costume designer | Cory Ching |
 | assistant lighting designer | Michele Disco |
@@ -1199,17 +1333,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | Scott Taylor Rollison |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Scott Rollison, Scott Taylor Rollison |
 | Associate Company Manager | Shelley Ott |
 | Casting | Jim Carnahan |
 | Company Manager | Sean Free |
-| Developmental Casting | Bernard Telsey |
+| Developmental Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | General Manager | Devin Keudell |
 | General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs |
-| Production Manager | Arthur P Siccardi |
+| Marketing | TMG - The Marketing Group, The Marketing Group |
+| Press Associate | Amy Jacobs |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | David Hyslop |
 | advertising | Inc. Spotco |
 | assistant stage manager | Scott Rollison |
@@ -1235,8 +1370,8 @@ No guest appearances recorded.
 | Piano | Paul Ford |
 | Trombone | Dean Plank |
 | Trumpet | Hiro Noguchi, Phil Granger |
-| Viola | Shelley Holland Moritz |
-| Violin | Andrea Andros, Jonathan Kass |
+| Viola | Shelley Holland Moritz, Shelly Holland Moritz |
+| Violin | Andrea Andros, Jonathan Kass, Marilyn Reynolds |
 | Woodwind | Kelly Peral, Martha Hyde, Scott Shachter, Thomas Sefcovic |
 | bass | Kermit Driscoll |
 | cello | Deborah Assaael |
@@ -1349,6 +1484,7 @@ At the annual town picnic the festivities start with the exploration of McDougal
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Adventures of Tom Sawyer (musical)](https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-adventures-of-tom-sawyer-12838): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

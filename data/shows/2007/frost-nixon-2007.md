@@ -173,6 +173,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Evonne Goolagong, Caroline Cushing"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Reston"
+      performer: "Triney Sandoval"
+      person_id: "106173"
+      covers: null
+      start: null
+      end: null
+    - character: "Evonne Goolagong, Caroline Cushing"
+      performer: "Meghan Andrews"
+      person_id: "77981"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -190,6 +208,10 @@ people:
       person_id: "89345"
     - department: "writing"
       role: "Playwright"
+      name: "Peter Morgan"
+      person_id: "89345"
+    - department: "writing"
+      role: "Writer"
       name: "Peter Morgan"
       person_id: "89345"
     - department: "direction"
@@ -284,6 +306,38 @@ people:
       role: "Costume Design Assistant"
       name: "Robert J Martin"
       person_id: "94291"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Oram"
+      person_id: "18129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Adam Cork"
+      person_id: "766"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Richard Mawbey"
+      person_id: "92966"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Associate Lighting Designer/Moving Lights Programmer"
+      name: "Victoria Smerdon"
+      person_id: "107316"
   producers:
     - role: "producer"
       name: "Matthew Byam Shaw"
@@ -318,6 +372,24 @@ people:
     - role: "Original Producer"
       name: "The Donmar Warehouse"
       person_id: "103741"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "David Binder"
+      person_id: "pbp-davidbinder"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Annette Niemtzow/Harlene Freezer"
+      person_id: "ibdbp-annetteniemtzowharlenefreezer"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "The Donmar Warehouse (Michael Grandage, Artistic Director)"
+      person_id: "ibdbp-thedonmarwarehousemichaelgrandageartisticdirector"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -382,6 +454,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "UK Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -754,10 +838,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -818,7 +902,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bob Zelnick; Swifty Lazar/Mike Wallace | Dennis Cockrum | Understudy/Swing |
 | Caroline Cushing; Evonne Goolagong | Roxanna Hope Radja | Understudy/Swing |
 | David Frost | Remy Auberjonois | Understudy/Swing |
+| Evonne Goolagong, Caroline Cushing | Meghan Andrews | Understudy/Swing |
+| Evonne Goolagong, Caroline Cushing | Roxanna Hope | Understudy/Swing |
 | Jack Brennan; John Birt | Antony Hagopian | Understudy/Swing |
+| Jim Reston | Triney Sandoval | Understudy/Swing |
 | Richard Nixon | Bob Ari | Understudy/Swing |
 
 ## Cast Replacements
@@ -855,14 +942,21 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Brian Russman |
 | Associate Costume Design | Scott Traugott |
-| Associate Lighting Design | Daniel L. Walker, Victoria Smerdon |
+| Associate Lighting Design | Daniel L. Walker, Daniel Walker, Victoria Smerdon |
+| Associate Lighting Designer/Moving Lights Programmer | Victoria Smerdon |
 | Associate Sound Design | Christopher Cronin |
 | Costume Design | Christopher Oram |
 | Costume Design Assistant | Cory Ching, Robert J Martin |
+| Costume Designer | Christopher Oram |
 | Hair Design | Richard Mawbey |
+| Hair and Wig Design by | Richard Mawbey |
 | Lighting Design | Neil Austin |
+| Lighting Designer | Neil Austin |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Christopher Oram |
 | Sound Design | Adam Cork |
+| Sound Designer | Adam Cork |
 | Wig Design | Richard Mawbey |
 | assistant costume designer | Brian Russman |
 | associate costume designer | Scott Traugott |
@@ -878,22 +972,25 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Annette Niemtzow, David Binder, Debra Black, Harlene Freezer, Weinstein Live Entertainment |
 | Original Producer | The Donmar Warehouse |
-| Producer | ACT Productions, Arielle Tepper, Matthew Byam Shaw, Robert Fox |
+| Producer | ACT Productions, Annette Niemtzow/Harlene Freezer, Arielle Tepper, Arielle Tepper Madover, David Binder, Debra Black, Matthew Byam Shaw, Robert Fox, The Donmar Warehouse (Michael Grandage, Artistic Director), The Weinstein Company |
 | producer | Matthew Byam Shaw |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Alexandra Gushin |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Heath Schwartz, Steven Padla |
 | Marketing | Eric Schnall |
+| Press Associate | Heath Schwartz |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Lisa Buxbaum |
 | U.K. Casting | Anne McNulty |
+| UK Casting | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk) | Anne McNulty |
@@ -986,6 +1083,7 @@ A dramatization of the events surrounding David Frost's 1977 television intervie
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frost/Nixon (play)](https://en.wikipedia.org/wiki/Frost/Nixon_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frost-nixon-453357): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

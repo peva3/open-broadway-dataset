@@ -258,6 +258,10 @@ people:
       role: "Managing Director"
       name: "Robert A Buckley"
       person_id: "93662"
+    - department: "direction"
+      role: "Director"
+      name: "George C Scott"
+      person_id: "38473"
     - department: "design"
       role: "costume designer"
       name: "Holly Hynes"
@@ -298,6 +302,30 @@ people:
       role: "Ms. Henritze's wig"
       name: "Michael T Costain"
       person_id: "79222"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Holly Hynes"
+      person_id: "47151"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Ms. Wright's wig by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Ms. Henritze's wig by"
+      name: "Michael Costain"
+      person_id: "ibdbp-michaelcostain"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -587,6 +615,7 @@ No music credits recorded.
 | --- | --- |
 | Artistic director | Theodore Mann |
 | Assistant Director | Allen Williams |
+| Director | George C Scott |
 | Managing Director | Robert A Buckley |
 | Staging | George C Scott |
 | director (staging) | George C Scott |
@@ -596,11 +625,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Holly Hynes |
+| Costume Designer | Holly Hynes |
 | Hair Design | Linda Rice |
+| Hair Designer | Linda Rice |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Ms. Henritze's wig | Michael T Costain |
+| Ms. Henritze's wig by | Michael Costain |
 | Ms. Wright's wig | Paul Huntley |
+| Ms. Wright's wig by | Paul Huntley |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Holly Hynes |
 | hair designer | Linda Rice |
 | lighting designer | Mary Jo Dondlinger |
@@ -694,5 +729,6 @@ The closing text reads: "And so they lived happily for all eternity—which, as 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Borrowed Time](https://en.wikipedia.org/wiki/On_Borrowed_Time) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/on-borrowed-time-4645): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

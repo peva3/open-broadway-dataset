@@ -317,6 +317,22 @@ people:
       role: "Vocal Arrangements"
       name: "William Cox"
       person_id: "110437"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "William Cox"
+      person_id: "110437"
     - department: "writing"
       role: "bookwriter"
       name: "George Abbott"
@@ -325,6 +341,10 @@ people:
       role: "source material (based on play)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -371,6 +391,18 @@ people:
       person_id: "67008"
     - department: "design"
       role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lewis D Rampino"
+      person_id: "67008"
+    - department: "design"
+      role: "Lighting Designer"
       name: "H R Poindexter"
       person_id: "42697"
   producers:
@@ -429,6 +461,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "Press Representative"
+      name: "Richard Kagey"
+      person_id: "ibdbp-richardkagey"
   orchestra:
     - instrument: "reeds"
       performer: "Donald Hettinger"
@@ -588,10 +626,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -683,9 +721,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Adler |
+| Lyricist | Will Holt |
+| Music orchestrated by | Hershy Kay |
 | Musical Director | Paul Gemignani |
 | Orchestrator | Hershy Kay |
 | Vocal Arrangements | William Cox |
+| Vocal arrangements by | William Cox |
 | composer | Richard Adler |
 | dance/vocal arrangements | William Cox |
 | lyricist | Will Holt |
@@ -708,8 +750,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lewis D Rampino |
+| Costume Designer | Lewis D Rampino |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Lewis D Rampino |
 | lighting designer | H R Poindexter |
 | scenic designer | Eldon Elder |
@@ -727,9 +772,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Christopher Adler |
-| Company Manager | Rob Wallner |
+| Company Manager | Rob Wallner, Robert H Wallner |
 | General Manager | Theatre Now, Inc. |
-| Press Representative | Mary Bryant |
+| Press Representative | Mary Bryant, Richard Kagey |
 | Production Stage Manager | Bob D Bernard |
 | Stage Manager | Elise Warner |
 | advertising | Ash  LeDonne |
@@ -826,5 +871,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Music Is](https://en.wikipedia.org/wiki/Music_Is) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/music-is-3882): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

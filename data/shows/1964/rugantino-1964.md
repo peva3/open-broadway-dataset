@@ -479,6 +479,26 @@ people:
       role: "Musical Director"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "music"
+      role: "Composer"
+      name: "Armando Trovaioli"
+      person_id: "6656"
+    - department: "music"
+      role: "Lyricist"
+      name: "Pietro Garinei"
+      person_id: "pbp-pietrogarinei"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sandro Giovannini"
+      person_id: "98527"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Pietro Garinei"
+      person_id: "pbp-pietrogarinei"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sandro Giovannini"
+      person_id: "98527"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -511,6 +531,10 @@ people:
       role: "Technical Director"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Sergio Somigli"
+      person_id: "99319"
     - department: "design"
       role: "costume designer"
       name: "Giulio Coltellacci"
@@ -529,6 +553,18 @@ people:
       person_id: "40688"
     - department: "design"
       role: "Lighting Design"
+      name: "Vannio Vanni"
+      person_id: "106726"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Giulio Coltellacci"
+      person_id: "40688"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Giulio Coltellacci"
+      person_id: "40688"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Vannio Vanni"
       person_id: "106726"
   producers:
@@ -756,6 +792,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Armando Trovaioli |
+| Lyricist | Pietro Garinei, Sandro Giovannini |
 | Musical Director | Anton Coppola |
 | composer | Armando Trovaioli |
 | lyricist | Sandro Giovannini |
@@ -765,6 +803,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Sergio Somigli |
 | Choreographer | Dania Krupska |
 | Director | Pietro Garinei, Sandro Giovannini |
 | Technical Director | Ralph Alswang |
@@ -778,8 +817,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Giulio Coltellacci |
+| Costume Designer | Giulio Coltellacci |
 | Lighting Design | Vannio Vanni |
+| Lighting Designer | Vannio Vanni |
 | Scenic Design | Giulio Coltellacci |
+| Scenic Designer | Giulio Coltellacci |
 | costume designer | Giulio Coltellacci |
 | lighting designer | Vannio Vanni |
 
@@ -854,3 +896,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rugantino (musical)](https://en.wikipedia.org/wiki/Rugantino_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rugantino-2816): opening-night credits, orchestra and understudies.

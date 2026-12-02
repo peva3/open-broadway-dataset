@@ -180,6 +180,10 @@ people:
       role: "Scenic Design"
       name: "Ed Wittstein"
       person_id: "26647"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
   producers:
     - role: "producer"
       name: "Inc. Stevens Productions"
@@ -212,6 +216,9 @@ people:
     - role: "Press Representative"
       name: "Judith S Davidson"
       person_id: "60734"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -344,6 +351,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | scenic designer | Ed Wittstein |
 
 ## Producing and Management
@@ -358,6 +366,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Judith S Davidson, Ruth Cage, Samuel Lurie |
+| Production Stage Manager | James S Gelb |
 | Stage Manager | James S Gelb, Joseph Olney |
 | press representative | Samuel Lurie |
 | production stage manager | James S Gelb |
@@ -402,3 +411,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-rainy-day-in-newark-3035): opening-night credits, orchestra and understudies.

@@ -249,6 +249,22 @@ people:
       role: "Sound Design"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Joseph P Harris"
@@ -262,6 +278,9 @@ people:
     - role: "Producer"
       name: "Ira Bernstein"
       person_id: "48351"
+    - role: "Producer"
+      name: "Joseph P Harris"
+      person_id: "59899"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -308,6 +327,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Ed Aldridge"
+      person_id: "26521"
+    - role: "Press Representative"
+      name: "Lisa Kasteler"
+      person_id: "ibdbp-lisakasteler"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -462,9 +487,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Alvin Colt |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -474,7 +503,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ira Bernstein, Joseph Harris, Paramount Pictures Corporation |
+| Producer | Ira Bernstein, Joseph Harris, Joseph P Harris, Paramount Pictures Corporation |
 | producer | Joseph P Harris |
 
 ## Stage Crew
@@ -485,8 +514,8 @@ No music credits recorded.
 | Assistant Stage Manager | James Lockhart |
 | Business Manager | Peter T Kulok |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
-| Press Representative | Kevin Patterson, Merrill Gaskin, Milly Schoenbaum |
-| Production Stage Manager | Edwin Aldridge |
+| Press Representative | Kevin Patterson, Lisa Kasteler, Merrill Gaskin, Milly Schoenbaum |
+| Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Victoria Merrill |
 | advertising | Ash  LeDonne |
 | assistant stage manager | James Lockhart |
@@ -540,4 +569,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-roast-3954): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

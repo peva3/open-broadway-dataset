@@ -154,6 +154,14 @@ people:
       role: "Original Stage and Film Adaptation"
       name: "Petter N&aelig;ss"
       person_id: "pbp-petternaeligss"
+    - department: "writing"
+      role: "New English Adaptation by"
+      name: "Simon Bent"
+      person_id: "100273"
+    - department: "writing"
+      role: "Stage and Film Adaptation by"
+      name: "Axel Hellstenius"
+      person_id: "7868"
     - department: "direction"
       role: "assistant director"
       name: "Alexander Greenfield"
@@ -242,6 +250,46 @@ people:
       role: "Associate Sound Designer"
       name: "David Sanderson"
       person_id: "22248"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
   producers:
     - role: "producer (in association with)"
       name: "Bob Boyett"
@@ -321,6 +369,30 @@ people:
     - role: "Executive Producer"
       name: "David Lazar"
       person_id: "21969"
+    - role: "Producer"
+      name: "Howard Panter/Ambassador Theatre Group"
+      person_id: "ibdbp-howardpanterambassadortheatregroup"
+    - role: "Producer"
+      name: "Bob Bartner"
+      person_id: "ibdbp-bobbartner"
+    - role: "Producer"
+      name: "Deborah Taylor"
+      person_id: "22715"
+    - role: "Producer"
+      name: "Burnt Umber"
+      person_id: "13525"
+    - role: "Producer"
+      name: "Finalo Dwyer"
+      person_id: "ibdbp-finalodwyer"
+    - role: "Producer"
+      name: "Elling Ellingsen and Magnus Karlsen"
+      person_id: "ibdbp-ellingellingsenandmagnuskarlsen"
+    - role: "Producer"
+      name: "Bill Ballard/David Mirvish"
+      person_id: "ibdbp-billballarddavidmirvish"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
   crew:
     - role: "company manager"
       name: "Adam J Miller"
@@ -385,6 +457,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -545,15 +632,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Nicole Moody, Ryan Park |
 | Associate Costume Designer | Nicole Moody, Ryan Park |
+| Associate Lighting Design | Justin Partier |
 | Associate Lighting Designer | Justin Partier |
+| Associate Scenic Design | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | associate costume designer | Ryan Park |
 | associate lighting designer | Justin Partier |
 | associate scenic designer | Christine Peters |
@@ -569,7 +665,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Tali Pelman |
 | Executive Producer | David Lazar |
-| Producer | Bill Kenwright, Burnt Umber Productions, Cameron/Mathieu, David Mirvish, Deborah Barrera, Elling Ellingsen, Finola Dwyer, Harris Karma Productions, Howard Panter, Jay Kuo, Jayne Baron Sherman, John O'Boyle, Lorenzo Thione, Magnus Karlsen, Robert Driemeyer, Robert G Bartner, Ronnie Planalp, The+Dodgers, Toledo Productions, William O.S. Ballard |
+| Producer | Bill Ballard/David Mirvish, Bill Kenwright, Bob Bartner, Burnt Umber, Burnt Umber Productions, Cameron/Mathieu, David Mirvish, Deborah Barrera, Deborah Taylor, Dodger Theatricals, Elling Ellingsen, Elling Ellingsen and Magnus Karlsen, Finalo Dwyer, Finola Dwyer, Harris Karma Productions, Howard Panter, Howard Panter/Ambassador Theatre Group, Jay Kuo, Jayne Baron Sherman, John O'Boyle, Lorenzo Thione, Magnus Karlsen, Robert Driemeyer, Robert G Bartner, Ronnie Planalp, The+Dodgers, Toledo Productions, William O.S. Ballard |
 | associate producer | Tali Pelman |
 | executive producer | David Lazar |
 | producer | Burnt Umber |
@@ -579,12 +675,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Adam J Miller |
 | General Manager | Marshall B Purdy, Stuart Thompson Productions |
-| Marketing | SpotCo |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Kelly Guiod, Susanne Tighe |
+| Marketing | SPOTCo, Inc., SpotCo |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Kelly Guiod, Susanne Tighe |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Beaulieu |
 | Website/Interactive Marketing | SpotCo |
@@ -655,4 +752,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Elling (play)](https://en.wikipedia.org/wiki/Elling_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/elling-488693): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

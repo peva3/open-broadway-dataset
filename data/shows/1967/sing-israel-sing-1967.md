@@ -146,8 +146,16 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Ami Gilad"
+      person_id: "4308"
     - department: "writing"
       role: "Libretto"
+      name: "Wolf Younin"
+      person_id: "112075"
+    - department: "writing"
+      role: "Libretto by"
       name: "Wolf Younin"
       person_id: "112075"
     - department: "direction"
@@ -160,6 +168,10 @@ people:
       person_id: "80204"
     - department: "design"
       role: "Costume Design"
+      name: "Judith"
+      person_id: "pbp-judith"
+    - department: "design"
+      role: "Costume Designer"
       name: "Judith"
       person_id: "pbp-judith"
   producers:
@@ -296,7 +308,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Ami Gilad |
 
 ## Direction and Choreography
 
@@ -310,6 +324,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judith |
+| Costume Designer | Judith |
 
 ## Producing and Management
 
@@ -370,3 +385,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sing-israel-sing-2944): opening-night credits, orchestra and understudies.

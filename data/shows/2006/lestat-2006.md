@@ -344,12 +344,44 @@ people:
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Composer"
+      name: "Elton John"
+      person_id: "30468"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bernie Taupin"
+      person_id: "9798"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Guy Babylon"
+      person_id: "42307"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Brad Haak"
+      person_id: "12570"
     - department: "writing"
       role: "source material (based on novels)"
       name: "Anne Rice"
       person_id: "5903"
     - department: "writing"
       role: "bookwriter"
+      name: "Linda Woolverton"
+      person_id: "67840"
+    - department: "writing"
+      role: "Book Writer"
       name: "Linda Woolverton"
       person_id: "67840"
     - department: "direction"
@@ -524,6 +556,82 @@ people:
       role: "Assistant Projections Coordinator"
       name: "C. Andrew Bauer"
       person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Visual Concept Designer"
+      name: "Dave McKean"
+      person_id: "21428"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Auszura"
+      person_id: "pbp-michaelauszura"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Raul Abrego"
+      person_id: "91442"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Brian Hsieh"
+      person_id: "12875"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Assistant. Projections Coordinator"
+      name: "Andrew Bauer"
+      person_id: "4644"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -531,6 +639,9 @@ people:
     - role: "Producer"
       name: "Warner Brothers Theatre Ventures"
       person_id: "pbp-warnerbrotherstheatreventures"
+    - role: "Producer"
+      name: "Warner Bros. Theatre Ventures Inc."
+      person_id: "109457"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -616,6 +727,33 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design/Online Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design/Online Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design/Online Marketing"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
+    - role: "Website Design/Online Marketing"
+      name: "Sara Fitzpatrick"
+      person_id: "ibdbp-sarafitzpatrick"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -740,6 +878,10 @@ people:
     - instrument: "Violin"
       performer: "Cecilia Hobbs Gardner"
       person_id: "15668"
+      chair: null
+    - instrument: "Violin"
+      performer: "Natalie Cenovia Cummins"
+      person_id: "ibdbp-nataliecenoviacummins"
       chair: null
   replacements: []
   guest_appearances: []
@@ -906,10 +1048,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1004,11 +1146,17 @@ No guest appearances recorded.
 | Additional Vocal Arrangements | Brad Haak |
 | Assistant Conductor | Thad Wheeler |
 | Associate Conductor | Andy Grobengieser |
+| Composer | Elton John |
 | Conductor | Brad Haak |
 | Incidental Music | Brad Haak |
+| Incidental music by | Brad Haak |
+| Lyricist | Bernie Taupin |
+| Musical Director | Brad Haak |
 | Musical Supervisor | Guy Babylon |
 | Orchestrations | Guy Babylon, Steve Margoshes |
+| Orchestrator | Guy Babylon, Steve Margoshes |
 | Vocal Arrangements | Todd Ellison |
+| Vocal arrangements by | Todd Ellison |
 | associate conductor | Andy Grobengieser |
 | composer | Elton John |
 | composer (incidental music) | Brad Haak |
@@ -1035,19 +1183,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amy Clark |
 | Assistant Costume Designer | Amy Clark |
+| Assistant Lighting Design | Patricia Nichols |
 | Assistant Lighting Designer | Patricia Nichols |
 | Assistant Projections Coordinator | C. Andrew Bauer |
+| Assistant Scenic Design | Court Watson, Michael Auszura, Raul Abrego, Shoko Kambara |
 | Assistant Scenic Designer | Court Watson, Michael Auszura, Raul Abrego, Shoko Kambara |
+| Assistant Sound Design | Brian Hsieh |
 | Assistant Sound Designer | Brian Hsieh |
+| Assistant. Projections Coordinator | Andrew Bauer |
+| Associate Costume Design | Maiko Matsushima, Nancy Palmatier |
 | Associate Costume Designer | Maiko Matsushima, Nancy Palmatier |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projections Coordinator | Howard Werner |
+| Scenic Designer | Derek McLane |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
+| Visual Concept Designer | Dave McKean |
 | Wig & Hair Design | Tom Watson |
 | assistant costume designer | Amy Clark |
 | assistant lighting designer | Patricia Nichols |
@@ -1070,25 +1233,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Warner Brothers Theatre Ventures |
+| Producer | Warner Bros. Theatre Ventures Inc., Warner Brothers Theatre Ventures |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Kimberly Russell |
 | Associate Company Manager | Maria Mazza |
 | Associate General Manager | Aaron Lustbader |
 | Casting | Jay Binder, Mark Brandon |
-| Company Manager | Mark Shacket |
+| Company Manager | Mark D Shacket, Mark Shacket |
+| General Manager | Alan Wasser Associates, Allan Williams |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
+| Press Representative | Andy Snyder, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | J Philip Bassett |
-| Website Design/Online Marketing | Situation Interactive |
+| Website Design/Online Marketing | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Kimberly Russell |
 | associate company manager | Maria Mazza |
@@ -1120,7 +1284,7 @@ No guest appearances recorded.
 | Percussion | Thad Wheeler |
 | Trombone/Euphonium | Matthew Ingman |
 | Viola | Maxine Roach |
-| Violin | Cecilia Hobbs Gardner, Cenovia Cummins |
+| Violin | Cecilia Hobbs Gardner, Cenovia Cummins, Natalie Cenovia Cummins |
 | bass | Brian Hamm |
 | cello | Chungsun Kim |
 | drums/percussion | Dave Ratajczak |
@@ -1227,6 +1391,7 @@ The light goes off. Lestat appears, dressed in modern clothes, and says "I am th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lestat (musical)](https://en.wikipedia.org/wiki/Lestat_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lestat-402876): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

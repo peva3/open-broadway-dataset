@@ -394,6 +394,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lois Lane / Bianca"
+      performer: "Christine Cornish Smith"
+      person_id: "17906"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -421,6 +427,34 @@ people:
       role: "Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Ned Paul Ginsburg"
+      person_id: "ibdbp-nedpaulginsburg"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - department: "writing"
       role: "bookwriter"
       name: "Sam Spewack"
@@ -429,6 +463,14 @@ people:
       role: "source material (based on play)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -501,6 +543,26 @@ people:
       role: "Associate Director"
       name: "Nikki DiLoreto"
       person_id: "pbp-nikkidiloreto"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Anastasia Le Gendre"
+      person_id: "ibdbp-anastasialegendre"
     - department: "design"
       role: "hair and wig design"
       name: "David Brian Brown"
@@ -557,6 +619,58 @@ people:
       role: "Associate Sound Designer"
       name: "Patrick LaChance"
       person_id: "87216"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Christian McCulloch"
+      person_id: "pbp-christianmcculloch"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Coby Chasman-Beck"
+      person_id: "ibdbp-cobychasmanbeck"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Patrick LaChance"
+      person_id: "87216"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jennifer Jacob"
+      person_id: "ibdbp-jenniferjacob"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christopher Annas-Lee"
+      person_id: "pbp-christopherannaslee"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -610,6 +724,18 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboard"
       performer: "Mark Mitchell"
@@ -686,6 +812,54 @@ people:
     - instrument: "Guitars/Mandolin"
       performer: "Justin Rothberg"
       person_id: "pbp-justinrothberg"
+      chair: null
+    - instrument: "Violin/Concertmaster"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Violin"
+      performer: "Bob Zubrycki"
+      person_id: "ibdbp-bobzubrycki"
+      chair: null
+    - instrument: "Drums, Percussion, Timpani"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "Guitars, Mandolin"
+      performer: "Justin Rothberg"
+      person_id: "pbp-justinrothberg"
+      chair: null
+    - instrument: "Flute, Piccolo, Clarinet, Soprano Sax, Soprano Recorder"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Flue, Clarinet, Alto Sax, Alto Recorder"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Oboe, English Horn, Clarinet, Tenor Sax"
+      performer: "Julie Pacheco"
+      person_id: "pbp-juliepacheco"
+      chair: null
+    - instrument: "Bassoon, Clarinet, Bass Clarinet, Baritone Sax"
+      performer: "Don McGeen"
+      person_id: "24038"
+      chair: null
+    - instrument: "Trumpet, Piccolo Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Bailey"
+      person_id: "pbp-johnbailey"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Lee"
+      person_id: "ibdbp-judylee"
+      chair: null
+    - instrument: "Trombone, Bass Trombone"
+      performer: "Bruce Eidem"
+      person_id: "13161"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1124,10 +1298,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1220,6 +1394,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hattie | Jesmille Darbouze | Understudy/Swing |
 | Lilli Vanessi | Marissa McGowan | Understudy/Swing |
 | Lois Lane | Christine Cornish | Understudy/Swing |
+| Lois Lane / Bianca | Christine Cornish Smith | Understudy/Swing |
 | Paul | Justin Prescott | Understudy/Swing |
 | Performer | Sarah Meahl | Understudy/Swing |
 | Swing | Travis Waldschmidt | Understudy/Swing |
@@ -1240,8 +1415,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations by | Michael Starobin, Ned Paul Ginsburg |
 | Associate Conductor | Mark Mitchell |
+| Composer | Cole Porter |
+| Conductor | Paul Gemignani |
+| Lyricist | Cole Porter |
 | Music Director | Paul Gemignani |
+| Music orchestrated by | Larry Hochman |
+| Musical Director | Paul Gemignani |
 | Orchestrations | Larry Hochman |
 | composer | Cole Porter |
 | music director | Paul Gemignani |
@@ -1254,6 +1435,7 @@ No guest appearances recorded.
 | Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
 | Artistic Director, Roundabout Theatre Company | Todd Haimes |
 | Assistant Director | Nikki DiLoreto |
+| Assistant Fight Director | Anastasia Le Gendre |
 | Associate Choreographer | Jason A. Sparks |
 | Associate Director | Nikki DiLoreto |
 | Choreographer | Warren Carlyle |
@@ -1263,6 +1445,10 @@ No guest appearances recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Fight Director | Christian Kelly Sordelet, Rick Sordelet |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | Technical Director | Steve Beers |
 | choreographer | Warren Carlyle |
 | director | Scott Ellis |
@@ -1273,18 +1459,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jennifer Jacob |
 | Assistant Costume Designer | Jennifer A. Jacob |
+| Assistant Lighting Design | Christopher Annas-Lee |
 | Assistant Lighting Designer | Christopher Annas-Lee |
+| Assistant Scenic Design | Gaetane Bertol |
 | Assistant Scenic Designer | Gaetane Bertol |
+| Associate Lighting Design | Coby Chasman-Beck |
 | Associate Lighting Designer | Jacob Chasman-Beck |
+| Associate Scenic Design | Dick Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design | Patrick LaChance |
 | Associate Sound Designer | Patrick LaChance |
 | Costume Design | Jeff Mahshie |
+| Costume Designer | Jeff Mahshie |
 | Hair & Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Christian McCulloch |
+| Make-up Designer | Christian McCulloch |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | hair and wig design | David Brian Brown |
 
 ## Producing and Management
@@ -1301,12 +1499,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Pamela Remler |
-| Casting | Jim Carnahan, Stephen Kopel |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Penelope Daulton |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Stage Manager | Jeffrey Rodriguez |
 | Stage Manager | Larry Smiglewski |
 
@@ -1316,20 +1515,30 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Keyboard Programmer | Sam Starobin, Tim Crook |
 | Bass | John Beal |
+| Bassoon, Clarinet, Bass Clarinet, Baritone Sax | Don McGeen |
 | Bassoon/Clarinet/Bass Clarinet/Baritone Sax/Recorder/Flute | Don Mageen |
 | Cello | Roger Shell |
+| Drums, Percussion, Timpani | Paul Pizzuti |
 | Drums/Percussion/Tympani | Paul Pizzuti |
+| Flue, Clarinet, Alto Sax, Alto Recorder | Greg Thymius |
+| Flute, Piccolo, Clarinet, Soprano Sax, Soprano Recorder | Eric Weidman |
 | Flute/Clarinet/Alto Sax/Recorder | Greg Thymius |
 | Flute/Piccolo/Clarinet/Alto Sax/Recorder | Eric Weidman |
-| French Horn | Judy Yin-Chi Lee |
+| French Horn | Judy Lee, Judy Yin-Chi Lee |
+| Guitars, Mandolin | Justin Rothberg |
 | Guitars/Mandolin | JJ McGeehan, Justin Rothberg |
 | Keyboard | Mark Mitchell |
 | Keyboard Programmer | Randy Cohen |
+| Oboe, English Horn, Clarinet, Tenor Sax | Julie Pacheco |
 | Oboe/English Horn/Clarinet/Tenor Sax/Recorder/Flute | Julie Pacheco |
 | Trombone | Bruce Eidem |
+| Trombone, Bass Trombone | Bruce Eidem |
+| Trumpet | John Bailey |
+| Trumpet, Piccolo Trumpet | Dominic Derasse |
 | Trumpet/Piccolo Trumpet | Dominic Derasse, John Bailey |
 | Viola | Richard Brice |
-| Violin | Robert Zubrycki |
+| Violin | Bob Zubrycki, Robert Zubrycki |
+| Violin/Concertmaster | Sylvia D'Avanzo |
 
 ## Other Credits
 
@@ -1419,6 +1628,7 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kiss-me-katestudio-54-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kiss-me-kate-518742): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

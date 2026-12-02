@@ -161,6 +161,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Stanley Chase"
@@ -196,6 +208,9 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,10 +329,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -395,8 +410,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | William Pitkin |
+| Scenic Designer | William Pitkin |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Peggy Clark |
 | scenic designer | William Pitkin |
@@ -413,7 +431,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Norman Maibaum |
-| Press Representative | Bill Doll, Bob Ullman |
+| Press Representative | Bill Doll, Bob Ullman, Robert Ullman |
 | Production Stage Manager | Gene Perlowin |
 | Stage Manager | Rome Smith |
 | press representative | Robert Ullman |
@@ -468,5 +486,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Potting Shed](https://en.wikipedia.org/wiki/The_Potting_Shed) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-potting-shed-2606): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

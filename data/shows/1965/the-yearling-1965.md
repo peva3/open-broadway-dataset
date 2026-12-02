@@ -402,6 +402,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Twink"
+      performer: "Mimi Wallace"
+      person_id: "80199"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -441,6 +447,26 @@ people:
       role: "Vocal Arrangements"
       name: "Julian Stein"
       person_id: "61109"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Leonard"
+      person_id: "78892"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herbert Martin"
+      person_id: "46670"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Dance Music by"
+      name: "David Baker"
+      person_id: "21516"
     - department: "writing"
       role: "bookwriter"
       name: "Lore Noto"
@@ -449,6 +475,14 @@ people:
       role: "source material (based on novel)"
       name: "Marjorie Kinnan Rawlings"
       person_id: "74425"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Martin"
+      person_id: "46670"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lore Noto"
+      person_id: "68530"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -469,6 +503,10 @@ people:
       role: "Managing Director of Alvin Theatre"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - department: "direction"
+      role: "Managing Director of Alvin Theatre"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "make-up designer"
       name: "Dorman Allison"
@@ -501,6 +539,26 @@ people:
       role: "Make-Up Design"
       name: "Dorman Allison"
       person_id: "24782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Dorman Allison"
+      person_id: "24782"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "assistant to the producer"
       name: "Alfa Betty Olsen"
@@ -517,6 +575,9 @@ people:
     - role: "Associate Producer"
       name: "Michael Balistreri"
       person_id: "78439"
+    - role: "Assistant to the Producer"
+      name: "Alfa Betty Olsen"
+      person_id: "2836"
   crew:
     - role: "press representative"
       name: "David Powers"
@@ -572,6 +633,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -714,6 +778,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ma Forrester | Barbara Miller | Understudy/Swing |
 | Ora Baxter | Lizabeth Pritchett | Understudy/Swing |
 | Twink | Mimi B Wallace | Understudy/Swing |
+| Twink | Mimi Wallace | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -727,10 +792,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael Leonard |
 | Dance Music | David Baker |
+| Dance Music by | David Baker |
+| Lyricist | Herbert Martin |
 | Music Orchestrations | Larry Wilcox |
+| Music orchestrated by | Larry Wilcox |
 | Musical Director | Julian Stein |
 | Vocal Arrangements | Julian Stein |
+| Vocal arrangements by | Julian Stein |
 | composer | Michael Leonard |
 | dance music | David Baker |
 | lyricist | Herbert Martin |
@@ -743,7 +813,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Ralph Beaumont |
 | Director | Lloyd Richards |
-| Managing Director of Alvin Theatre | Lester Osterman Jr. |
+| Managing Director of Alvin Theatre | Lester Osterman, Lester Osterman Jr. |
 | choreographer | Ralph Beaumont |
 | director | Lloyd Richards |
 
@@ -752,10 +822,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ed Wittstein |
+| Costume Designer | Ed Wittstein |
 | Hair Design | Dorman Allison |
+| Hair Designer | Dorman Allison |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Make-Up Design | Dorman Allison |
+| Make-up Designer | Dorman Allison |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | lighting designer | Jules Fisher |
 | make-up designer | Dorman Allison |
 | scenic designer | Ed Wittstein |
@@ -764,6 +839,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Alfa Betty Olsen |
 | Associate Producer | Michael Balistreri |
 | Producer | Lore Noto |
 | assistant to the producer | Alfa Betty Olsen |
@@ -781,7 +857,7 @@ No guest appearances recorded.
 | General Manager of Alvin Theatre | Richard Horner |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | David Powers |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Edward Julien |
 | advertising | Ingram Ash |
 | assistant stage manager | Frank Bouley |
@@ -838,3 +914,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-yearling-3273): opening-night credits, orchestra and understudies.

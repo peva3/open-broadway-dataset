@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Fighter"
+      performer: "Ellis \"Skeeter\" Williams"
+      person_id: "ibdbp-ellisskeeterwilliams"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Charlie"
       performer: "John Capodice"
@@ -240,6 +247,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Army Hakes"
+      performer: "Ellis \"Skeeter\" Williams"
+      person_id: "ibdbp-ellisskeeterwilliams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -249,6 +262,10 @@ people:
       person_id: "105383"
     - department: "music"
       role: "Incidental Music"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Incidental music by"
       name: "Tom Fay"
       person_id: "105383"
     - department: "writing"
@@ -315,6 +332,26 @@ people:
       role: "Mr. Lithgow's Make-Up Prosthesis"
       name: "Tom Burdman"
       person_id: "pbp-tomburdman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ron Wallace"
+      person_id: "95705"
+    - department: "design"
+      role: "Mr. Lithgow's Make-Up Prosthesis by"
+      name: "Tom Burdman"
+      person_id: "pbp-tomburdman"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -343,6 +380,9 @@ people:
     - role: "Associate Producer"
       name: "Jay M Coggan"
       person_id: "53313"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -392,6 +432,9 @@ people:
     - role: "Advertising"
       name: "Ash / LeDonne / Fisher"
       person_id: "pbp-ashledonnefisher"
+    - role: "Company Manager"
+      name: "Helen V. Meyer"
+      person_id: "ibdbp-helenvmeyer"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,10 +565,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -570,6 +613,7 @@ No pre-Broadway engagement recorded.
 | Fighter | Ellis E Williams |
 | Fighter | Herbert Rubens |
 | Fighter | John Capodice |
+| Fighter | Ellis "Skeeter" Williams |
 | Golda | Joyce Ebert |
 | Grace Miller | Maria Tucci |
 | Harlan "Mountain" McClintock | John Lithgow |
@@ -592,6 +636,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Army Hakes | Ellis E Williams | Understudy/Swing |
+| Army Hakes | Ellis "Skeeter" Williams | Understudy/Swing |
 | Charlie | John Capodice | Understudy/Swing |
 | Doctor; Fighter; Packy the Counterman; Photographer | Steven J Parris | Understudy/Swing |
 | Golda; Grace Miller | Kit Flanagan | Understudy/Swing |
@@ -613,6 +658,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Tom Fay |
+| Incidental music by | Tom Fay |
 | composer (incidental music) | Tom Fay |
 
 ## Direction and Choreography
@@ -629,10 +675,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ron Wallace |
+| Lighting Designer | Ron Wallace |
 | Mr. Lithgow's Make-Up Prosthesis | Tom Burdman |
+| Mr. Lithgow's Make-Up Prosthesis by | Tom Burdman |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Bill Walker |
 | lighting designer | Ron Wallace |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -644,7 +695,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jay M Coggan |
-| Producer | Ivan Bloch, Ken Butler, Walter Barnett, Zev Buffman |
+| Producer | Ivan Bloch, Ken Butler, Walter Barnett, Zev Buffman, Zev Bufman |
 | associate producer | Jay M Coggan |
 | producer | Ken Butler |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -656,7 +707,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash / LeDonne / Fisher |
 | Casting | Deborah Brown |
-| Company Manager | Rob Wallner |
+| Company Manager | Helen V. Meyer, Rob Wallner |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Susan L Schulman |
 | Press Representative | Ted Killmer |
@@ -729,5 +780,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Requiem for a Heavyweight](https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/requiem-for-a-heavyweight-4364): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -52,6 +52,10 @@ people:
       role: "playwright"
       name: "Jane Wagner"
       person_id: "52792"
+    - department: "writing"
+      role: "Writer"
+      name: "Jane Wagner"
+      person_id: "52792"
     - department: "direction"
       role: "director"
       name: "Jane Wagner"
@@ -100,6 +104,22 @@ people:
       role: "Assistant to the Sound Designer"
       name: "Nevin Steinberg"
       person_id: "84483"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer"
       name: "Lily Tomlin"
@@ -116,6 +136,9 @@ people:
     - role: "Producer"
       name: "Lily Tomlin"
       person_id: "67671"
+    - role: "Producer"
+      name: "Janet Beroza"
+      person_id: "52833"
   crew:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
@@ -165,6 +188,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "EGS"
+      person_id: "ibdbp-egs"
+    - role: "General Manager"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Marketing Consultant"
+      name: "Cheryl Dolby"
+      person_id: "ibdbp-cheryldolby"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Ms. Tomlin's Press Representative"
+      name: "PMK Public Relations"
+      person_id: "86526"
+    - role: "Press Assistant"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,10 +437,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -469,7 +513,10 @@ No music credits recorded.
 | Assistant to the Sound Designer | Nevin Steinberg |
 | Associate Lighting Designer | Benjamin Pearcy |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
+| Scenic Designer | Klara Zieglerova |
 | Sound Design | Mark Bennett, Tom Clark |
+| Sound Designer | Mark Bennett, Tom Clark |
 | lighting designer | Ken Billington |
 | scenic designer | Klara Zieglerova |
 | sound designer | Tom Clark |
@@ -479,7 +526,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Janet Beroza |
-| Producer | Lily Tomlin, Tomlin and Wagner Theatricalz |
+| Producer | Janet Beroza, Lily Tomlin, Tomlin and Wagner Theatricalz |
 | producer | Lily Tomlin |
 | producer (in association with) | Seattle Repertory Theatre |
 
@@ -487,13 +534,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant to the General Managers | Patrick Catullo |
 | Company Manager | Susan Sampliner |
-| General Manager | 321 Theatrical Management |
-| Marketing Consultant | Cheryl Sue Dolby |
-| Ms. Tomlin's Press Representative | PMK-BNC |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
+| General Manager | 321 Theatrical Management, David Stone, EGS |
+| Marketing Consultant | Cheryl Dolby, Cheryl Sue Dolby |
+| Ms. Tomlin's Press Representative | PMK Public Relations, PMK-BNC |
+| Press Assistant | Joe Perrotta |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Stage Manager | Ilyse Bosch |
 | advertising | Inc. Serino Coyne |
 | company manager | Susan Sampliner |
@@ -570,6 +618,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Search for Signs of Intelligent Life in the Universe](https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-booth-theatre-vault-0000001667): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-search-for-signs-of-intelligent-life-in-the-universe-12567): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

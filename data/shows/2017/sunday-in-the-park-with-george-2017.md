@@ -404,12 +404,36 @@ people:
       role: "Associate Music Supervisor Director"
       name: "Mark Mitchell"
       person_id: "74734"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Musical Director"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "Mark Mitchell"
+      person_id: "74734"
     - department: "writing"
       role: "source material (suggested by painting)"
       name: "Georges Seurat"
       person_id: "39667"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -528,6 +552,46 @@ people:
       role: "Assistant Hair/Wig Designer"
       name: "Robert Miller-Navarre"
       person_id: "pbp-robertmillernavarre"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Tal Yarden"
+      person_id: "102950"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mike Megliola"
+      person_id: "ibdbp-mikemegliola"
+    - department: "design"
+      role: "Video/Projection Programmer"
+      name: "Dan Mueller"
+      person_id: "ibdbp-danmueller"
   producers:
     - role: "producer (president & ceo, new york city center)"
       name: "Arlene Shuler"
@@ -580,6 +644,24 @@ people:
     - role: "Executive Producer"
       name: "Adam Speers"
       person_id: "830"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "Jere Harris and Darren DeVerna"
+      person_id: "ibdbp-jereharrisanddarrendeverna"
+    - role: "Producer"
+      name: "Benjamin Lowy & Adrian Salpeter"
+      person_id: "ibdbp-benjaminlowyadriansalpeter"
+    - role: "Producer"
+      name: "New York City Center (Arlene Shuler, President & CEO, Mark Litvin, Managing Director)"
+      person_id: "ibdbp-newyorkcitycenterarleneshulerpresidentceomarklitvinmanagingd"
+    - role: "Associate Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Associate Producer"
+      name: "The Silver Foxes"
+      person_id: "103910"
   crew:
     - role: "company manager"
       name: "Holly Sutton"
@@ -638,6 +720,15 @@ people:
     - role: "Marketing/ATG"
       name: "Damien Hewitt"
       person_id: "pbp-damienhewitt"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra:
     - instrument: "executive producer (ambassador theatre group)"
       performer: "Adam Speers"
@@ -694,6 +785,30 @@ people:
     - instrument: "Bass"
       performer: "Bill Ellison"
       person_id: "11117"
+      chair: null
+    - instrument: "Executive Producer for Ambassador Theatre Group"
+      performer: "Adam Speers"
+      person_id: "830"
+      chair: null
+    - instrument: "French Horn"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Ellison"
+      person_id: "110568"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mark Mitchell"
+      person_id: "74734"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Marco Paguia"
+      person_id: "72206"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -911,8 +1026,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Mark Mitchell |
 | Associate Music Supervisor Director | Mark Mitchell |
+| Associate Musical Supervisor | Mark Mitchell |
+| Composer | Stephen Sondheim |
 | Conductor | Chris Fenwick |
+| Lyricist | Stephen Sondheim |
 | Music Director | Chris Fenwick |
+| Music orchestrated by | Michael Starobin |
+| Musical Director | Chris Fenwick |
 | Orchestrations | Michael Starobin |
 | lyricist | Stephen Sondheim |
 | music director | Chris Fenwick |
@@ -934,20 +1054,29 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair/Wig Designer | Robert Miller-Navarre |
+| Assistant Lighting Design | Mike Megliola |
 | Assistant Lighting Designer | Michael A. Megliola |
 | Assistant Sound Designer | Ben Truppin-Brown |
+| Associate Costume Design | Evan Prizant |
 | Associate Costume Designer | Evan Prizant |
+| Associate Lighting Design | Ed McCarthy |
 | Associate Lighting Designer | Ed McCarthy |
+| Associate Scenic Design | Alexis Distler |
 | Associate Scenic Designer | Alexis Distler |
+| Associate Sound Design | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Co-Projections Designer | Christopher Ash |
 | Costume Designer | Clint Ramos |
 | Hair & Wig Designer | Cookie Jordan |
+| Hair and Wig Design by | Cookie Jordan |
 | Lighting Designer | Ken Billington |
+| Make-up Designer | Joe Dulude II |
 | Makeup Design | Joe Dulude II |
+| Projection Designer | Christopher Ash, Tal Yarden |
 | Projections Designer | Tal Yarden |
 | Scenic Designer | Beowulf Boritt |
 | Sound Designer | Kai Harada |
+| Video/Projection Programmer | Dan Mueller |
 | co-projection designer | Christopher Ash |
 | costume designer | Clint Ramos |
 | hair and wig designer | Cookie Jordan |
@@ -961,9 +1090,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Glass Half Full Productions, The Silver Foxes |
 | Executive Producer | Adam Speers |
 | Originating Producer | New York City Center |
-| Producer | ATG Entertainment, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Carole Shorenstein Hays, Claire-Bridget Kenwright, J/K/R/S, Jeanine Tesori, Jeffrey Finn, Jeremiah J. Harris &amp; Darren P. Deverna, LD Entertainment, Riva Marker, TulchinBartner Productions |
+| Producer | ATG Entertainment, Ambassador Theatre Group, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Caiola Productions, Carole Shorenstein Hays, Claire-Bridget Kenwright, J/K/R/S, Jeanine Tesori, Jeffrey Finn, Jere Harris and Darren DeVerna, Jeremiah J. Harris &amp; Darren P. Deverna, LD Entertainment, New York City Center (Arlene Shuler, President & CEO, Mark Litvin, Managing Director), Riva Marker, TulchinBartner Productions |
 | associate producer | The Silver Foxes |
 | producer | Jeanine Tesori |
 | producer (president & ceo, new york city center) | Arlene Shuler |
@@ -975,12 +1105,12 @@ No guest appearances recorded.
 | Advertising/Marketing | AKA |
 | Assistant Stage Manager | Kate Croasdale |
 | Associate General Manager | Ron Gubin |
-| Casting | Carrie Gardner, Stephen Kopel |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Holly Sutton, Jolie Gabler |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing/ATG | Damien Hewitt |
-| Press Representative | Chelsea Nachman, Michael Jorgensen, Molly Barnett, Rick Miramontez |
+| Press Representative | Chelsea Nachman, DKC/O&M, Michael Jorgensen, Molly Barnett, Rick Miramontez |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Stephen Milosevich |
 | associate general manager | Rob Gubin |
@@ -991,14 +1121,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Bill Ellison |
+| Bass | Bill Ellison, William Ellison |
 | Cello | Alisa Horn |
-| French Horn | RJ Kelly |
+| Executive Producer for Ambassador Theatre Group | Adam Speers |
+| French Horn | RJ Kelley, RJ Kelly |
 | Harp | Susan Jolles |
 | Keyboard | Marco Paguia, Mark Mitchell |
+| Keyboards | Marco Paguia, Mark Mitchell |
 | Percussion | Kory Grossman |
 | Viola | David Blinn |
-| Violin | Lisa Matricardi, Sylvia D'Avanso |
+| Violin | Lisa Matricardi, Sylvia D'Avanso, Sylvia D'Avanzo |
 | Woodwinds | James Ercole, Jeremy Clayton, Todd Groves |
 | executive producer (ambassador theatre group) | Adam Speers |
 
@@ -1069,4 +1201,5 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunday in the Park with George](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sunday-in-the-park-with-george-hudson-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sunday-in-the-park-with-george-512687): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

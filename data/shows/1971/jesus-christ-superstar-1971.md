@@ -683,6 +683,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "First Priest, Second Priest"
+      performer: "Cliff Lipson"
+      person_id: "19041"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "George Mansour"
+      person_id: "pbp-georgemansour"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Laura Michaels"
+      person_id: "64976"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Anthony White"
+      person_id: "6283"
+      covers: null
+      start: null
+      end: null
+    - character: "Jesus of Nazareth"
+      performer: "William Daniel Grey"
+      person_id: "110468"
+      covers: null
+      start: null
+      end: null
+    - character: "Judas Iscariot"
+      performer: "Reggie Mack"
+      person_id: "pbp-reggiemack"
+      covers: null
+      start: null
+      end: null
+    - character: "Judas Iscariot"
+      performer: "James Sbano"
+      person_id: "52133"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Magdalene"
+      performer: "Shirley Sypert"
+      person_id: "pbp-shirleysypert"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -722,6 +770,18 @@ people:
       role: "Music Orchestrations"
       name: "Andrew Lloyd+Webber"
       person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
     - department: "writing"
       role: "bookwriter"
       name: "Tom O'Horgan"
@@ -738,6 +798,10 @@ people:
       role: "Director"
       name: "Tom O'Horgan"
       person_id: "105542"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Harvey Milk"
+      person_id: "44588"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -782,6 +846,22 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Stereo Sound Designed by"
+      name: "Taplin Productions"
+      person_id: "103073"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -801,6 +881,9 @@ people:
     - role: "Producer"
       name: "Robert Stigwood"
       person_id: "94850"
+    - role: "Associate Producer"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -859,6 +942,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Maribeth Gilbert"
       person_id: "73300"
+    - role: "Mark Hellinger General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "General Press Representative for Robert Stigwood"
+      name: "Solters / Sabinson / Roskin Inc."
+      person_id: "ibdbp-solterssabinsonroskininc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1164,10 +1259,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1293,18 +1388,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Annas | Michael Jason | Understudy/Swing |
 | Caiaphas | Peter Schlosser | Understudy/Swing |
+| First Priest, Second Priest | Cliff Lipson | Understudy/Swing |
 | First Priest; Second Priest | Clifford Lipson | Understudy/Swing |
 | Jesus of Nazareth | Ted Neeley | Understudy/Swing |
+| Jesus of Nazareth | William Daniel Grey | Understudy/Swing |
 | Jesus of Nazareth | Dennis Cooley | Understudy/Swing |
+| Judas Iscariot | James Sbano | Understudy/Swing |
 | Judas Iscariot | Kurt Yaghjian | Understudy/Swing |
+| Judas Iscariot | Reggie Mack | Understudy/Swing |
 | King Herod | Michael Meadows | Understudy/Swing |
 | Mary Magdalene | Denise Delapenha | Understudy/Swing |
+| Mary Magdalene | Shirley Sypert | Understudy/Swing |
 | Peter | Willie Windsor | Understudy/Swing |
 | Pontius Pilate | Phil Jethro | Understudy/Swing |
 | Simon Zealotes | Robalee Barnes | Understudy/Swing |
 | Swing | Marsha Faye | Understudy/Swing |
 | Swing | Nat Morris | Understudy/Swing |
 | Third Priest | Doug Lucas | Understudy/Swing |
+| Understudy/Swing | Anthony White | Understudy/Swing |
+| Understudy/Swing | Laura Michaels | Understudy/Swing |
+| Understudy/Swing | George Mansour | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1356,7 +1459,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Seymour Miroff |
+| Composer | Andrew Lloyd+Webber |
+| Lyricist | Tim Rice |
 | Music Orchestrations | Andrew Lloyd+Webber |
+| Music orchestrated by | Andrew Lloyd+Webber |
 | Musical Director | Gordon Lowry Harrell, Marc Pressel |
 | assistant conductor | Seymour Miroff |
 | composer | Andrew Lloyd+Webber |
@@ -1368,6 +1474,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Harvey Milk |
 | Director | Tom O'Horgan |
 | assistant to the director | Harvey Milk |
 | director | Tom O'Horgan |
@@ -1378,9 +1485,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | Marjorie Kellogg, Ralph Funicello |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Abe Jacob |
+| Stereo Sound Designed by | Taplin Productions |
 | assistant scenic designer | Marjorie Kellogg |
 | costume designer | Randy Barcelo |
 | lighting designer | Jules Fisher |
@@ -1391,7 +1502,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Gatchell &amp; Neufeld, Ltd. |
+| Associate Producer | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | Producer | Robert Stigwood |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Robert Stigwood |
@@ -1402,13 +1513,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | Maribeth Gilbert |
 | Assistant Stage Manager | Frank Marino, Robert W Pitman |
 | Casting | Michael Shurtleff |
 | Company Manager | John Corkill |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Merle Debuskey |
+| General Press Representative for Robert Stigwood | Solters / Sabinson / Roskin Inc. |
+| Mark Hellinger General Manager | Arthur Rubin |
 | Press Representative | Leo Stern |
 | Stage Manager | Galen McKinley, William Schill |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1498,5 +1611,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jesus Christ Superstar](https://en.wikipedia.org/wiki/Jesus_Christ_Superstar) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jesus-christ-superstar-mark-hellinger-theatre-vault-0000005794): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jesus-christ-superstar-3614): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

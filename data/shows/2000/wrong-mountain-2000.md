@@ -257,6 +257,10 @@ people:
       role: "Playwright"
       name: "David Hirson"
       person_id: "21850"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hirson"
+      person_id: "21850"
     - department: "direction"
       role: "director"
       name: "Richard Jones"
@@ -313,6 +317,34 @@ people:
       role: "Assistant Sound Designer"
       name: "Michael Creason"
       person_id: "78555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Giles Cadle"
+      person_id: "40539"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Giles Cadle"
+      person_id: "40539"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Patrick Fahey"
+      person_id: "87175"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Les Dickert"
+      person_id: "66600"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -338,6 +370,15 @@ people:
     - role: "Executive Producer"
       name: "Matt Olin"
       person_id: "pbp-mattolin"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
+    - role: "Producer"
+      name: "American Conservatory Theatre of San Francisco"
+      person_id: "ibdbp-americanconservatorytheatreofsanfrancisco"
+    - role: "Executive Producer"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -396,6 +437,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "The Karpel Group"
+      person_id: "103808"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,13 +642,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Les Dickert |
 | Assistant Lighting Designer | Les Dickert |
+| Assistant Sound Design | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
+| Associate Scenic Design | Patrick Fahey |
 | Associate Scenic Designer | Patrick Fahey |
 | Costume Design | Giles Cadle |
+| Costume Designer | Giles Cadle |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Giles Cadle |
+| Scenic Designer | Giles Cadle |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | Wig Design | Rick Echols |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Giles Cadle |
@@ -605,8 +665,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Dodger Management Group, Matt Olin |
-| Producer | American Conservatory Theatre, Lauren Mitchell, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
+| Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Matt Olin |
+| Producer | American Conservatory Theatre, American Conservatory Theatre of San Francisco, Dodger Theatricals, Lauren Mitchell, The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Lauren Mitchell |
 
@@ -619,8 +679,9 @@ No music credits recorded.
 | Company Manager | Mary Miller |
 | General Manager | Robert C Strickstein |
 | General Press Representative | Aperture Public Relations |
-| Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
+| Marketing | Dodger Marketing, The Karpel Group |
+| Press Associate | Amy Jacobs, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens |
 | casting | Jay Binder |
@@ -692,5 +753,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wrong-mountain-12482): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

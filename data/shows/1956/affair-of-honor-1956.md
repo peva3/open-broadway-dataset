@@ -190,6 +190,10 @@ people:
       role: "Staging"
       name: "Robert Douglas"
       person_id: "93994"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Douglas"
+      person_id: "93994"
     - department: "design"
       role: "costume designer"
       name: "Gene Coffin"
@@ -210,6 +214,18 @@ people:
       role: "Costume Design"
       name: "Gene Coffin"
       person_id: "37914"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gene Coffin"
+      person_id: "37914"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Guild"
@@ -239,6 +255,12 @@ people:
     - role: "General Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Company Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,6 +388,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Douglas |
 | Staging | Robert Douglas |
 | director (staging) | Robert Douglas |
 
@@ -374,8 +397,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gene Coffin |
+| Costume Designer | Gene Coffin |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Gene Coffin |
 | scenic designer | Ralph Alswang |
 
@@ -391,8 +417,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Sam Handelsman |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Company Manager | SM Handelsman, Sam Handelsman |
+| General Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Charles Durand, Kenneth Mays |
 | stage manager | Charles Durand |
 
@@ -438,3 +464,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/affair-of-honor-2411): opening-night credits, orchestra and understudies.

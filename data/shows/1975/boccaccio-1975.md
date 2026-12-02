@@ -214,6 +214,26 @@ people:
       role: "Music Orchestrations"
       name: "Walt Levinsky"
       person_id: "pbp-waltlevinsky"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kenneth Cavander"
+      person_id: "63310"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ken Bichel"
+      person_id: "63138"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Walt Levinsky"
+      person_id: "pbp-waltlevinsky"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Julie Arenal"
@@ -278,6 +298,26 @@ people:
       role: "Make-Up Consultant"
       name: "Rober Winslow Baker"
       person_id: "93658"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Patrika Brown"
+      person_id: "87285"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Joanne Doloff"
+      person_id: "56121"
   producers:
     - role: "producer"
       name: "Norman Kean"
@@ -334,6 +374,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -457,8 +500,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Peaslee |
+| Lyricist | Kenneth Cavander |
 | Music Orchestrations | Richard Peaslee, Walt Levinsky |
-| Musical Director | Kenneth Bichel |
+| Music orchestrated by | Richard Peaslee, Walt Levinsky |
+| Musical Director | Ken Bichel, Kenneth Bichel |
 | composer | Richard Peaslee |
 | lyricist | Kenneth Cavander |
 | musical director | Ken Bichel |
@@ -478,11 +524,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Linda Fisher |
+| Costume Designer | Linda Fisher |
 | Hair Design | Steve Atha |
+| Hair Designer | Steve Atha |
 | Lighting Design | Patrika Brown |
+| Lighting Designer | Patrika Brown |
 | Make-Up Consultant | Rober Winslow Baker |
 | Scenic Design | Robert U Taylor |
+| Scenic Designer | Robert U Taylor |
 | Wig Design | Joanne Doloff |
+| Wig Designer | Joanne Doloff |
 | costume designer | Linda Fisher |
 | hair designer | Steve Atha |
 | lighting designer | Patrika Brown |
@@ -501,7 +552,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Claudia Burk |
 | Casting | Howard Feuer |
 | General Manager | Theatre Now, Inc. |
@@ -567,3 +618,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/boccaccio-13282): opening-night credits, orchestra and understudies.

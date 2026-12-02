@@ -253,6 +253,10 @@ people:
       role: "Writer"
       name: "HS Kraft"
       person_id: "42821"
+    - department: "writing"
+      role: "Writer"
+      name: "Hy Kraft"
+      person_id: "47830"
     - department: "direction"
       role: "director"
       name: "Martin Charnin"
@@ -291,6 +295,22 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair and Wig Design by"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -364,6 +384,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,10 +538,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -618,9 +644,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Wig Design | Paul Huntley |
 | costume designer | Santo Loquasto |
 | hair and wig designer | Paul Huntley |
@@ -639,10 +669,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
+| Advertising | Lawrence Weiner And Associates, Weiner Associates |
 | Casting | Nancy Piccione, Rosemarie Tichler |
 | General Manager | Joseph Harris, Peter T Kulok |
-| Press Representative | Richard Kornberg &amp; Associates, Shirley+Herz+Associates |
+| Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Shirley+Herz+Associates |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Lisa Buxbaum |
 | advertising | Lawrence Weiner And Associates |
@@ -718,6 +748,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cafe Crown](https://en.wikipedia.org/wiki/Cafe_Crown) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cafe-crown-4531): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

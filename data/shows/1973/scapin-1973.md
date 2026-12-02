@@ -135,10 +135,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Nerine, Carle"
+      performer: "Gisela Caldwell"
+      person_id: "40674"
+      covers: null
+      start: null
+      end: null
+    - character: "Hyancinthe"
+      performer: "Leah Chandler"
+      person_id: "65488"
+      covers: null
+      start: null
+      end: null
+    - character: "Geronte, Leandre, Octave"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      covers: null
+      start: null
+      end: null
+    - character: "Argante, Sylvestre"
+      performer: "Benjamin Hendrickson"
+      person_id: "9404"
+      covers: null
+      start: null
+      end: null
+    - character: "Zerbinette"
+      performer: "Mary Joan Negro"
+      person_id: "76362"
+      covers: null
+      start: null
+      end: null
+    - character: "Scapin"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Lyricist"
+      name: "Sam Tsoutsouvas"
+      person_id: "98221"
     - department: "writing"
       role: "Writer"
       name: "Molière"
@@ -165,6 +205,14 @@ people:
       person_id: "57233"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -232,12 +280,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -300,7 +346,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Argante, Sylvestre | Benjamin Hendrickson | Understudy/Swing |
+| Geronte, Leandre, Octave | Peter Dvorsky | Understudy/Swing |
+| Hyancinthe | Leah Chandler | Understudy/Swing |
+| Nerine, Carle | Gisela Caldwell | Understudy/Swing |
+| Scapin | Sam Tsoutsouvas | Understudy/Swing |
+| Zerbinette | Mary Joan Negro | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -312,7 +365,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyricist | Sam Tsoutsouvas |
 
 ## Direction and Choreography
 
@@ -326,7 +381,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John David Ridge |
+| Costume Designer | John David Ridge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 
@@ -375,7 +432,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -383,8 +439,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/scapin-3670): opening-night credits, orchestra and understudies.

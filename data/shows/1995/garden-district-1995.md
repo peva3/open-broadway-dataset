@@ -29,17 +29,96 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Cornelia"
+      performer: "Myra Carter"
+      person_id: "83118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace"
+      performer: "Pamela Payton Wright"
+      person_id: "86668"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Cornelia"
+      performer: "Peggy Cosgrave"
+      person_id: "88520"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace"
+      performer: "Maeve McGuire"
+      person_id: "71603"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kevin Farrell"
+      person_id: "63636"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
       person_id: "103405"
-  producers: []
-  crew: []
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing"
+      name: "Stephen Adler"
+      person_id: "101186"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bruce Cameron"
+      person_id: "13138"
+  producers:
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+  crew:
+    - role: "Company Manager"
+      name: "Gordon G Forbes"
+      person_id: "41279"
+    - role: "Company Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "Production Stage Manager"
+      name: "Linda Harris"
+      person_id: "ibdbp-lindaharris"
+    - role: "Stage Manager"
+      name: "Cheryl Zoldowski"
+      person_id: "17522"
+    - role: "Casting"
+      name: "Rosalie Joseph"
+      person_id: "95948"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -111,14 +190,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -160,11 +234,19 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Cornelia | Myra Carter |
+| Grace | Pamela Payton Wright |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cornelia | Peggy Cosgrave | Understudy/Swing |
+| Grace | Maeve McGuire | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -176,23 +258,41 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | Kevin Farrell |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Circle in the Square Director of Marketing | Stephen Adler |
+| Director | Theodore Mann |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Zack Brown |
+| Lighting Designer | Marc B Weiss |
+| Scenic Designer | Zack Brown |
+| Sound Designer | Bruce Cameron |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Circle in the Square |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Casting | Rosalie Joseph |
+| Company Manager | Don Roe, Gordon G Forbes |
+| General Press Representative | Jeffrey Richards Associates |
+| Production Stage Manager | Linda Harris |
+| Stage Manager | Cheryl Zoldowski |
 
 ## Orchestra
 
@@ -233,18 +333,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/garden-district-4306): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

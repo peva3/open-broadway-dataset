@@ -198,7 +198,126 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Patient"
+      performer: "Fayne Blackburn"
+      person_id: "pbp-fayneblackburn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Imogene Bliss"
+      person_id: "ibdbp-imogenebliss"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Beatrice Brooks"
+      person_id: "ibdbp-beatricebrooks"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Madlyn Cates"
+      person_id: "71490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Louise Clay"
+      person_id: "ibdbp-louiseclay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Robert Keegan"
+      person_id: "94333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard"
+      performer: "Samuel N Kirkham"
+      person_id: "98394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Zola Long"
+      person_id: "ibdbp-zolalong"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Helen Ross"
+      person_id: "45564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nun"
+      performer: "John Toland"
+      person_id: "ibdbp-johntoland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patient"
+      performer: "Geri Wolcott"
+      person_id: "ibdbp-geriwolcott"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charlotte Corday, Simonne Evrard"
+      performer: "Carol Teitel"
+      person_id: "14835"
+      covers: null
+      start: null
+      end: null
+    - character: "Herald"
+      performer: "Peter Blaxill"
+      person_id: "89030"
+      covers: null
+      start: null
+      end: null
+    - character: "Deuperret"
+      performer: "James Cahill"
+      person_id: "51301"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Paul Marat"
+      performer: "Robert Fields"
+      person_id: "ibdbp-robertfields"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Coulmier"
+      performer: "Allan Louw"
+      person_id: "3691"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacques Roux"
+      performer: "John Tormey"
+      person_id: "58687"
+      covers: null
+      start: null
+      end: null
+    - character: "Kokol, Polooch, Cucurucu"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -216,6 +335,10 @@ people:
       person_id: "93038"
     - department: "music"
       role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
       name: "Richard Peaslee"
       person_id: "93038"
     - department: "writing"
@@ -254,6 +377,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Zev Bufman"
@@ -261,6 +396,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "press representative"
       name: "Seymour Krawitz"
@@ -268,7 +406,32 @@ people:
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
-  orchestra: []
+    - role: "Stage Manager"
+      name: "Robert Keegan"
+      person_id: "94333"
+    - role: "Assistant Stage Manager"
+      name: "Louise Clay"
+      person_id: "ibdbp-louiseclay"
+    - role: "Press Representative"
+      name: "Stan Brody"
+      person_id: "ibdbp-stanbrody"
+  orchestra:
+    - instrument: "Guitar"
+      performer: "Bernie Moore"
+      person_id: "ibdbp-berniemoore"
+      chair: null
+    - instrument: "Flute-piccolo"
+      performer: "Roberta Russell"
+      person_id: "ibdbp-robertarussell"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Patrick Harrison"
+      person_id: "ibdbp-patrickharrison"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Frank Emerson"
+      person_id: "ibdbp-frankemerson"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -319,12 +482,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -371,6 +531,8 @@ No pre-Broadway engagement recorded.
 | Cucurucu | Leonard Drum |
 | Deuperret | Jered Barclay |
 | Father | Peter Blaxill |
+| Guard | Robert Keegan |
+| Guard | Samuel N Kirkham |
 | Herald | Douglas Watson |
 | Herald | Douglass Watson |
 | Jean-Paul Marat | Dennis Patrick |
@@ -382,7 +544,16 @@ No pre-Broadway engagement recorded.
 | Mr. Coulmier | Stephen Elliott |
 | Mrs. Coulmier | Barbara Cason |
 | Nun | Edmond Varrato |
+| Nun | John Toland |
 | Patient | Carol Teitel |
+| Patient | Helen Ross |
+| Patient | Madlyn Cates |
+| Patient | Beatrice Brooks |
+| Patient | Geri Wolcott |
+| Patient | Imogene Bliss |
+| Patient | Louise Clay |
+| Patient | Zola Long |
+| Patient | Fayne Blackburn |
 | Performer | Clive Revill |
 | Performer | Glenda Jackson |
 | Performer | Patrick Magee |
@@ -396,7 +567,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte Corday, Simonne Evrard | Carol Teitel | Understudy/Swing |
+| Deuperret | James Cahill | Understudy/Swing |
+| Herald | Peter Blaxill | Understudy/Swing |
+| Jacques Roux | John Tormey | Understudy/Swing |
+| Jean-Paul Marat | Robert Fields | Understudy/Swing |
+| Kokol, Polooch, Cucurucu | Edmond Varrato | Understudy/Swing |
+| Mr. Coulmier | Allan Louw | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -411,6 +590,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | composer | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 | lyricist | Peter Weiss |
@@ -427,8 +607,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lewis Brown |
+| Costume Designer | Lewis Brown |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | costume designer | Lewis Brown |
 | lighting designer | Martin Aronstein |
 | scenic designer | Edward Burbridge |
@@ -437,19 +620,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Zev Buffman |
+| Producer | Zev Buffman, Zev Bufman |
 | producer | Zev Bufman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Seymour Krawitz |
+| Assistant Stage Manager | Louise Clay |
+| Press Representative | Seymour Krawitz, Stan Brody |
+| Stage Manager | Robert Keegan |
 | press representative | Seymour Krawitz |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Flute-piccolo | Roberta Russell |
+| Guitar | Bernie Moore |
+| Percussion | Patrick Harrison |
+| Trumpet | Frank Emerson |
 
 ## Other Credits
 
@@ -481,16 +671,15 @@ The inmates of France's Charenton Asylum are instructed to perform a play detail
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-majestic-theatre-vault-0000007837): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-3365): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

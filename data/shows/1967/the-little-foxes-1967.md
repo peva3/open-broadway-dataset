@@ -254,6 +254,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "William Marshall, Horace Giddens"
+      performer: "Russell Gold"
+      person_id: "pbp-russellgold"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Hubbard"
+      performer: "Liam Sullivan"
+      person_id: "67116"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -301,6 +313,22 @@ people:
       role: "Hair Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -308,6 +336,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "stage manager"
       name: "Brent Sutton"
@@ -477,12 +508,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Addie | Ruth Attaway | Understudy/Swing |
 | Alexandra Giddens | Kathleen Eric | Understudy/Swing |
+| Benjamin Hubbard | Liam Sullivan | Understudy/Swing |
 | Benjamin Hubbard | Robert Symonds | Understudy/Swing |
 | Birdie Hubbard; Regina Giddens | Elizabeth Wilson | Understudy/Swing |
 | Cal | George Carter | Understudy/Swing |
 | Horace Giddens | Ray Fry | Understudy/Swing |
 | Leo Hubbard | Frank Bayer | Understudy/Swing |
 | Oscar Hubbard; William Marshall | John Braden | Understudy/Swing |
+| William Marshall, Horace Giddens | Russell Gold | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -510,9 +543,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
 | lighting designer | Howard Bay |
@@ -521,7 +558,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -588,3 +625,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-ethel-barrymore-theatre-vault-0000004355): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-foxes-2964): opening-night credits, orchestra and understudies.

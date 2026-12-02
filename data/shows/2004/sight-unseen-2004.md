@@ -105,6 +105,10 @@ people:
       role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "writing"
       role: "playwright"
       name: "Donald Margulies"
@@ -169,6 +173,14 @@ people:
       role: "MTC Artistic Director"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "MTC Production Manager / Director of Capital Projects"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "assistant scenic designer"
       name: "Chad Owens"
@@ -237,6 +249,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Ryan Rumery"
       person_id: "97556"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Chuck LaPointe"
+      person_id: "18219"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -302,6 +350,21 @@ people:
     - role: "Marketing Consultant"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -468,10 +531,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -539,6 +602,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Gromada |
+| Incidental music by | John Gromada |
 
 ## Direction and Choreography
 
@@ -552,7 +616,8 @@ No guest appearances recorded.
 | MTC Director of Capital Projects | Michael R Moody |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Andrew D Hamingson |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
+| MTC Production Manager / Director of Capital Projects | Michael R Moody |
 | MTC Technical Director | William Mohney |
 | mtc director of artistic development | Paige Evans |
 | mtc director of development | Andrew D Hamingson |
@@ -563,15 +628,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | China Lee |
 | Assistant Costume Designer | China Lee |
+| Assistant Lighting Design | D M Wood |
 | Assistant Lighting Designer | D M Wood |
+| Assistant Scenic Design | Chad Owens |
 | Assistant Scenic Designer | Chad Owens |
+| Assistant Sound Design | Ryan Rumery |
 | Assistant Sound Designer | Ryan Rumery |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design and Original Music | John Gromada |
+| Sound Designer | John Gromada |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Chuck LaPointe |
 | assistant costume designer | China Lee |
 | assistant lighting designer | D M Wood |
 | assistant scenic designer | Chad Owens |
@@ -593,12 +667,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
 | MTC Associate General Manager | Seth Shepsle |
 | MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Michael R Moody |
 | Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Jim Byk |
+| Press Associate | Aaron Meier, Jim Byk |
+| Press Representative | Aaron Meier, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jim Byk |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | casting | Nancy Piccione |
@@ -672,6 +748,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sight Unseen (play)](https://en.wikipedia.org/wiki/Sight_Unseen_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sight-unseen-13506): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

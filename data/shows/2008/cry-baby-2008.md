@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dupree"
+      performer: "Chester Gregory II"
+      person_id: "ibdbp-chestergregoryii"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Mona; Pepper"
       performer: "Lisa Gajda"
@@ -400,6 +407,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Wade \"Cry-Baby\" Walker, Dupree"
+      performer: "Andrew C Call"
+      person_id: "4665"
+      covers: null
+      start: null
+      end: null
+    - character: "Mona"
+      performer: "Sara Sheperd"
+      person_id: "98665"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -447,6 +466,34 @@ people:
       role: "Incidental Music"
       name: "Lynne Shankel"
       person_id: "70517"
+    - department: "music"
+      role: "Composer"
+      name: "David Javerbaum"
+      person_id: "21885"
+    - department: "music"
+      role: "Composer"
+      name: "Adam Schlesinger"
+      person_id: "822"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Javerbaum"
+      person_id: "21885"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adam Schlesinger"
+      person_id: "822"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Dance Music Arranged by"
+      name: "David Chase"
+      person_id: "21615"
     - department: "writing"
       role: "source material (based on film)"
       name: "John Waters"
@@ -455,6 +502,14 @@ people:
       role: "bookwriter"
       name: "Mark O'Donnell"
       person_id: "74753"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mark O'Donnell"
+      person_id: "74753"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "associate choreographer"
       name: "Joey Pizzi"
@@ -503,6 +558,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Christopher Bailey"
+      person_id: "18008"
     - department: "design"
       role: "assistant lighting designer"
       name: "Carrie J Wood"
@@ -615,6 +674,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Carrie J Wood"
       person_id: "15117"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lynn Bowling"
+      person_id: "70412"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carrie J Wood"
+      person_id: "15117"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
   producers:
     - role: "producer (in association with)"
       name: "Philip Morgaman"
@@ -737,6 +852,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "Assistant Stage Manager"
+      name: "Jenny Slattery"
+      person_id: "54674"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "General Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "General Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
   orchestra:
     - instrument: "trumpet/flugelhorn"
       performer: "Brian O'Flaherty"
@@ -865,6 +995,18 @@ people:
     - instrument: "Trumpet/Flugelhorn"
       performer: "Barry Danielian"
       person_id: "8521"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Chris Biesterfeldt"
+      person_id: "17676"
+      chair: null
+    - instrument: "Trombone/Bass Trombone/Tuba"
+      performer: "Dan Levine"
+      person_id: "20684"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1158,10 +1300,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1201,6 +1343,7 @@ No pre-Broadway engagement recorded.
 | Bailiff; Ensemble | Marty Lawson |
 | Baldwin | Christopher J Hanke |
 | Dupree | Chester Gregory |
+| Dupree | Chester Gregory II |
 | Ensemble | Spencer Liff |
 | Ensemble | Stacey Todd Holt |
 | Ensemble | Cameron Adams |
@@ -1250,6 +1393,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dupree | Eric L Christian | Understudy/Swing |
 | Dupree | Michael Buchanan | Understudy/Swing |
 | Judge Stone | Stacey Todd Holt | Understudy/Swing |
+| Mona | Sara Sheperd | Understudy/Swing |
 | Mrs. Vernon-Williams | Laura Jordan | Understudy/Swing |
 | Mrs. Vernon-Williams; Pepper | Tory Ross | Understudy/Swing |
 | Swing | Brendan King | Understudy/Swing |
@@ -1258,6 +1402,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Mona; Pepper | Lisa Gajda | Understudy/Swing |
 | Wade "Cry-Baby" Walker | Eric Sciotto | Understudy/Swing |
 | Wade "Cry-Baby" Walker | Ryan Silverman | Understudy/Swing |
+| Wade "Cry-Baby" Walker, Dupree | Andrew C Call | Understudy/Swing |
 | Wanda | Ashley Amber | Understudy/Swing |
 
 ## Cast Replacements
@@ -1277,9 +1422,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Henry Aronson |
+| Composer | Adam Schlesinger, David Javerbaum |
 | Conductor | Lynne Shankel |
+| Dance Music Arranged by | David Chase |
 | Incidental Music | Lynne Shankel |
+| Incidental music by | Lynne Shankel |
+| Lyricist | Adam Schlesinger, David Javerbaum |
 | Music Orchestrations | Christopher Jahnke |
+| Music orchestrated by | Christopher Jahnke |
 | Musical Director | Lynne Shankel |
 | Songwriter | Adam Schlesinger, David Javerbaum |
 | composer | Adam Schlesinger |
@@ -1291,7 +1441,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Chris Bailey, Spencer Liff |
+| Assistant Choreographer | Chris Bailey, Christopher Bailey, Spencer Liff |
 | Associate Choreographer | Joey Pizzi |
 | Associate Director | Moritz von Stuelpnagel |
 | Choreographer | Rob Ashford |
@@ -1307,18 +1457,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Court Watson, Lynn Bowling |
 | Assistant Costume Designer | Court Watson, Holly Cain, Lynn Bowling |
+| Assistant Lighting Design | Carrie J Wood |
 | Assistant Lighting Designer | Carrie J Wood |
+| Assistant Scenic Design | Jeffrey Hinchee |
 | Assistant Scenic Designer | Jeffrey Hinchee |
+| Associate Costume Design | Holly Cain |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Design | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Wig Design | Tom Watson |
 | assistant costume designer | Court Watson |
 | assistant lighting designer | Carrie J Wood |
@@ -1348,18 +1511,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | Jennifer Slattery |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | Jennifer Slattery, Jenny Slattery |
 | Associate Company Manager | Christopher D'Angelo |
 | Casting | Telsey + Company |
 | Company Manager | Laura Kirspel |
 | General Manager | Alan Wasser, Allan Williams |
-| General Press Representative | Richard Kornberg &amp; Associates |
+| General Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
 | Marketing | HHC Marketing |
 | Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Rolt Smith |
-| Stage Manager | Andrea Saraffian |
+| Stage Manager | Andrea O Saraffian, Andrea Saraffian |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jenny Slattery |
 | associate company manager | Christopher D'Angelo |
@@ -1378,7 +1541,9 @@ No guest appearances recorded.
 | Acoustic & electric bass | Steve Count |
 | Cello | Sarah Seiver |
 | Drums/Percussion | Frank Pagano |
+| Guitar 1 | John Benthal |
 | Guitar 1 (Electric/Acoustic/Harmonica/Banjo/Lap steel guitar) | John Benthal |
+| Guitar 2 | Chris Biesterfeldt |
 | Guitar 2 (Electric/Acoustic/Ukelele/Mandolin) | Chris Biesterfeldt |
 | Keyboard 1 | Lynne Shankel |
 | Keyboard 2/Accordion | Henry Aronson |
@@ -1387,6 +1552,7 @@ No guest appearances recorded.
 | Reed 2 (Alto sax/Clarinet/Bass Clarinet/Flute) | Clifford Lyons |
 | Reed 3 (Baritone sax/Bass Clarinet/Clarinet/Flute/ Bassoon) | Roger Rosenberg |
 | Trombone | Dan Levine |
+| Trombone/Bass Trombone/Tuba | Dan Levine |
 | Trumpet/Flugelhorn | Barry Danielian, Brian O'Flaherty |
 | Violin 1/Mandolin | Cenovia Cummins |
 | Violin 2/Mandolin | Maxim Moston |
@@ -1501,6 +1667,7 @@ Lenora, not actually pregnant, arrives with his "baby", a teddy bear, and states
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cry-Baby (musical)](https://en.wikipedia.org/wiki/Cry-Baby_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cry-baby-476233): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

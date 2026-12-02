@@ -617,6 +617,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sally Bowles"
+      performer: "Jill Haworth"
+      person_id: "55383"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Schneider"
+      performer: "Despo"
+      person_id: "pbp-despo"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Judy MacMurdo"
+      person_id: "pbp-judymacmurdo"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Kost"
+      performer: "Chevi Colton"
+      person_id: "17579"
+      covers: null
+      start: null
+      end: null
+    - character: "Master of Ceremonies"
+      performer: "Robert Scherkenbach"
+      person_id: "pbp-robertscherkenbach"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -652,6 +688,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on stories)"
       name: "Christopher Isherwood"
@@ -664,6 +712,10 @@ people:
       role: "source material (based on play)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "choreographer"
       name: "Ronald Field"
@@ -676,6 +728,10 @@ people:
       role: "Choreographer"
       name: "Ron Field"
       person_id: "95623"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ronald Field"
+      person_id: "95752"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -706,6 +762,26 @@ people:
       person_id: "53730"
     - department: "design"
       role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - department: "design"
+      role: "Hair Designer"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
   producers:
@@ -1084,10 +1160,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1210,12 +1286,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Clifford Bradshaw | Edward Winter | Understudy/Swing |
 | Clifford Bradshaw | George Reinholt | Understudy/Swing |
 | Ernst Ludwig | John Herbert | Understudy/Swing |
+| Fraulein Kost | Chevi Colton | Understudy/Swing |
 | Fraulein Kost | Mara Landi | Understudy/Swing |
 | Fraulein Schneider | Peg Murray | Understudy/Swing |
+| Fraulein Schneider | Despo | Understudy/Swing |
 | Herr Schultz | Sol Frieder | Understudy/Swing |
 | Master of Ceremonies | Bert Michaels | Understudy/Swing |
+| Master of Ceremonies | Robert Scherkenbach | Understudy/Swing |
+| Sally Bowles | Anita Gillette | Understudy/Swing |
 | Sally Bowles | Jayme Mylroie | Understudy/Swing |
+| Sally Bowles | Jill Haworth | Understudy/Swing |
 | Sally Bowles | Penny Fuller | Understudy/Swing |
+| Sally Bowles | Judy MacMurdo | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1236,7 +1318,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings, Michael Forman |
 | composer | John Kander |
 | dance music arranger | David Baker |
@@ -1248,7 +1333,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Ron Field |
+| Choreographer | Ron Field, Ronald Field |
 | Director | Harold Prince |
 | choreographer | Ronald Field |
 
@@ -1256,10 +1341,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | William H Batchelder |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | D Rusty Bonaccorso |
+| Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
@@ -1371,5 +1461,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cabaret-broadhurst-theatre-vault-0000002056): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cabaret-3348): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

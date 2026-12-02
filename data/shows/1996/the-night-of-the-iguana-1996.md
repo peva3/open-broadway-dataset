@@ -251,6 +251,10 @@ people:
       role: "Playwright"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David Steffen"
@@ -299,6 +303,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Michael Curry"
+      person_id: "78569"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David Steffen"
+      person_id: "22312"
     - department: "design"
       role: "hair designer"
       name: "David H Lawrence"
@@ -355,6 +367,26 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Brian Haynsworth"
       person_id: "12868"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -365,6 +397,9 @@ people:
     - role: "Original Producer"
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -426,6 +461,12 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -630,9 +671,10 @@ No music credits recorded.
 | Goodman Theatre Artistic Director | Robert Falls |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
-| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Marketing | David B Steffen, David Steffen |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Technical Director | Michael Curry |
+| Technical Director | Michael Curry |
 | director | Robert Falls |
 | roundabout director of development / public affairs | Julia C Levy |
 | roundabout director of marketing | David Steffen |
@@ -647,10 +689,15 @@ No music credits recorded.
 | Assistant to the Lighting Designer | Brian Haynsworth |
 | Assistant to the Set Designer | Myung Hee Cho |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Scenic Design | Loy Arcenas |
+| Scenic Designer | Loy Arcenas |
 | Sound Design | Richard Woodbury |
+| Sound Designer | Richard Woodbury |
 | costume designer | Susan Hilferty |
 | hair designer | David H Lawrence |
 | lighting designer | James F Ingalls |
@@ -662,7 +709,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Goodman Theatre |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -674,8 +721,9 @@ No music credits recorded.
 | Assistant General Manager | Kelly Welch |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
+| General Manager | Ellen Richard |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Andy Shearer, Patty Onagan |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Boneau  Bryan Brown, Patty Onagan |
 | Production Stage Manager | Janet Beroza |
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout General Manager | Ellen Richard |
@@ -747,4 +795,5 @@ A defrocked clergyman encounters inside disturbances amid outside disturbances a
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-night-of-the-iguana-criterion-center-stage-right-vault-0000003812): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-night-of-the-iguana-4323): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

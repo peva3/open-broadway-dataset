@@ -297,6 +297,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ruby Bush, Countess Aida, Kitty Stark"
+      performer: "Julia Lema Jackson"
+      person_id: "60985"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -328,6 +334,34 @@ people:
       role: "Vocal Arrangements"
       name: "George Broderick"
       person_id: "38426"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ralph Allen"
+      person_id: "ibdbp-ralphallen"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Campbell"
+      person_id: "21597"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Valenti"
+      person_id: "79256"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "George Broderick"
+      person_id: "38426"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ralph Allen"
+      person_id: "ibdbp-ralphallen"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Campbell"
+      person_id: "21597"
     - department: "direction"
       role: "director/choreographer"
       name: "Ernest O Flatt"
@@ -384,6 +418,26 @@ people:
       role: "Hair Design"
       name: "Marc Daniels"
       person_id: "71993"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Cothran"
+      person_id: "93918"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mardi Philips"
+      person_id: "72249"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Marc Daniels"
+      person_id: "71993"
   producers:
     - role: "producer"
       name: "Allen M Shore"
@@ -434,6 +488,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Casting"
+      name: "Stuart Howard Associates"
+      person_id: "101839"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub Public Relations"
+      person_id: "pbp-markgoldstaubpublicrelations"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -576,6 +639,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ivy Vine | Yolanda Graves | Understudy/Swing |
 | Lily Meadows | Susan Beaubian | Understudy/Swing |
 | Montgomery Boyd; Sparks Roberts; Winston Grey | Charles Bernard Murray | Understudy/Swing |
+| Ruby Bush, Countess Aida, Kitty Stark | Julia Lema Jackson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -589,9 +653,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael Valenti |
+| Lyricist | David Campbell, Ralph Allen |
 | Music Orchestrations | Jim Tyler |
 | Musical Director | George Broderick |
+| Orchestrator | Jim Tyler |
 | Vocal Arrangements | George Broderick |
+| Vocal arrangements by | George Broderick |
 | composer | Michael Valenti |
 | dance music arranger | David Krane |
 | lyricist | David Campbell |
@@ -612,10 +680,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mardi Philips |
+| Costume Designer | Mardi Philips |
 | Hair Design | Marc Daniels |
+| Hair Designer | Marc Daniels |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Robert Cothran |
+| Scenic Designer | Robert Cothran |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Mardi Philips |
 | hair designer | Marc Daniels |
 | lighting designer | Natasha Katz |
@@ -633,10 +706,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Clifford Schwartz |
-| Casting | Stuart Howard |
-| General Press Representative | Mark Goldstaub |
+| Casting | Stuart Howard, Stuart Howard Associates |
+| General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Mark Rubinsky |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -712,4 +785,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/honky-tonk-nights-biltmore-theatre-vault-0000001527): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/honky-tonk-nights-4418): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

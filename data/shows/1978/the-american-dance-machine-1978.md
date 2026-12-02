@@ -362,6 +362,122 @@ people:
       role: "Associate Director"
       name: "David Baker"
       person_id: "21516"
+    - department: "direction"
+      role: "Featuring choreography from \"Gentlemen Prefer Blondes,\" \"Carousel,\" and \"Brigadoon\" by"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Featuring choreography from \"George M!\" by"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Featuring choreography from \"Destry Rides Again\" and \"Can Can\" by"
+      name: "Michael Kidd"
+      person_id: "78848"
+    - department: "direction"
+      role: "Featuring choreography from \"The Boy Friend\" by"
+      name: "Buddy Schwab"
+      person_id: "13440"
+    - department: "direction"
+      role: "Featuring choreography from \"Cabaret\" by"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Featuring choreography from \"Shenandoah\" by"
+      name: "Bob Tucker"
+      person_id: "12169"
+    - department: "direction"
+      role: "Featuring choreography from \"Little Me\" by"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Featuring choreography from \"Half a Sixpence\" by"
+      name: "Onna White"
+      person_id: "86080"
+    - department: "direction"
+      role: "Featuring choreography from \"Television\" by"
+      name: "Carol Haney"
+      person_id: "14733"
+    - department: "direction"
+      role: "Featuring choreography from \"The Unsinkable Molly Brown\" by"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Featuring choreography from \"No, No, Nanette\" by"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Featuring choreography from \"Walking Happy\" by"
+      name: "Danny Daniels"
+      person_id: "21155"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Evelyn Taylor"
+      person_id: "33016"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Karin Baker"
+      person_id: "61862"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Patti Mariano"
+      person_id: "87356"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Gemze de Lappe"
+      person_id: "37882"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Swen Swenson"
+      person_id: "102440"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Eleonore Treiber"
+      person_id: "29276"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Marianne Selbert"
+      person_id: "73290"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Gene Gavin"
+      person_id: "37946"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Tom Panko"
+      person_id: "105550"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Ron Bostick"
+      person_id: "pbp-ronbostick"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Eric Paynter"
+      person_id: "pbp-ericpaynter"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Buzz Miller"
+      person_id: "13616"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Vito Durante"
+      person_id: "108100"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Jamie Jamieson"
+      person_id: "ibdbp-jamiejamieson"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Ken Urmstrom"
+      person_id: "pbp-kenurmstrom"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Helen Gallagher"
+      person_id: "45199"
+    - department: "direction"
+      role: "Choreographic reconstruction by"
+      name: "Dick Korthaze"
+      person_id: "23489"
     - department: "design"
       role: "lighting designer"
       name: "Jeremy Johnson"
@@ -382,6 +498,18 @@ people:
       role: "Lighting Design"
       name: "Jeremy Johnson"
       person_id: "54736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeremy Johnson"
+      person_id: "54736"
+    - department: "design"
+      role: "\"No, No, Nanette\" costume designed by"
+      name: "Rolande Guizart"
+      person_id: "pbp-rolandeguizart"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -401,6 +529,9 @@ people:
     - role: "Original Producer"
       name: "The American Dance Machine"
       person_id: "pbp-theamericandancemachine"
+    - role: "Producer"
+      name: "Gloria Sher"
+      person_id: "41134"
   crew:
     - role: "general press representative"
       name: "Alpert  LeVine"
@@ -429,6 +560,9 @@ people:
     - role: "Production Stage Manager"
       name: "Murray Gitlin"
       person_id: "83035"
+    - role: "Production Stage Manager"
+      name: "Bob Tucker"
+      person_id: "12169"
   orchestra:
     - instrument: "drums"
       performer: "Bernard Karl"
@@ -665,10 +799,23 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Director | David Baker |
 | Choreographic reconstruction | Buzz Miller, Eleonore Treiber, Eric Paynter, Evelyn Taylor, Gemze de Lappe, Gene Gavin, Helen Gallagher, James Jamieson, Karin Baker, Ken Urmstrom, Marianne Selbert, Patti Mariano, Richard Korthaze, Ron Bostick, Swen Swenson, Tom Panko, Vito Durante |
+| Choreographic reconstruction by | Buzz Miller, Dick Korthaze, Eleonore Treiber, Eric Paynter, Evelyn Taylor, Gemze de Lappe, Gene Gavin, Helen Gallagher, Jamie Jamieson, Karin Baker, Ken Urmstrom, Marianne Selbert, Patti Mariano, Ron Bostick, Swen Swenson, Tom Panko, Vito Durante |
 | Featured Choreography from "Cabaret" | Ron Field |
 | Featured Choreography from "George M!" | Joe Layton |
 | Featured Choreography from "Little Me" | Bob Fosse |
 | Featured Choreography from "No, No, Nanette" | Donald Saddler |
+| Featuring choreography from "Cabaret" by | Ron Field |
+| Featuring choreography from "Destry Rides Again" and "Can Can" by | Michael Kidd |
+| Featuring choreography from "Gentlemen Prefer Blondes," "Carousel," and "Brigadoon" by | Agnes de+Mille |
+| Featuring choreography from "George M!" by | Joe Layton |
+| Featuring choreography from "Half a Sixpence" by | Onna White |
+| Featuring choreography from "Little Me" by | Bob Fosse |
+| Featuring choreography from "No, No, Nanette" by | Donald Saddler |
+| Featuring choreography from "Shenandoah" by | Bob Tucker |
+| Featuring choreography from "Television" by | Carol Haney |
+| Featuring choreography from "The Boy Friend" by | Buddy Schwab |
+| Featuring choreography from "The Unsinkable Molly Brown" by | Peter Gennaro |
+| Featuring choreography from "Walking Happy" by | Danny Daniels |
 | Featuring choreography from Destry Rides Again and Can Can | Michael Kidd |
 | Featuring choreography from Gentlemen Prefer Blondes, Carousel and Brigadoon | Agnes de+Mille |
 | Featuring choreography from Half a Sixpence | Onna White |
@@ -683,8 +830,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "No, No Nanette" costume designed | Rolande Guizart |
+| "No, No, Nanette" costume designed by | Rolande Guizart |
 | Costume Design | John David Ridge |
+| Costume Designer | John David Ridge |
 | Lighting Design | Jeremy Johnson |
+| Lighting Designer | Jeremy Johnson |
 | costume designer | John David Ridge |
 | lighting designer | Jeremy Johnson |
 
@@ -693,7 +843,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The American Dance Machine |
-| Producer | Gloria Hope Sher, Lee Theodore, Louis K Sher |
+| Producer | Gloria Hope Sher, Gloria Sher, Lee Theodore, Louis K Sher |
 | producer | Lee Theodore |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -704,7 +854,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | General Manager | James Walsh |
 | General Press Representative | Alpert  LeVine |
-| Production Stage Manager | Murray Gitlin, Robert Tucker |
+| Production Stage Manager | Bob Tucker, Murray Gitlin, Robert Tucker |
 | advertising | Ash  LeDonne |
 | general manager | James Walsh |
 | general press representative | Alpert  LeVine |
@@ -771,3 +921,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-american-dance-machine-4064): opening-night credits, orchestra and understudies.

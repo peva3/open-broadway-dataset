@@ -154,6 +154,10 @@ people:
       role: "Playwright"
       name: "Florian Zeller"
       person_id: "34341"
+    - department: "writing"
+      role: "Writer"
+      name: "Florian Zeller"
+      person_id: "34341"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
@@ -194,6 +198,30 @@ people:
       role: "Artistic Director, Manhattan Theatre Club"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations & Communication"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Artistic Producing"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "scenic and costume designer"
       name: "Anthony Ward"
@@ -242,6 +270,42 @@ people:
       role: "Associate Sound Designer"
       name: "Andy Leviss"
       person_id: "pbp-andyleviss"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Groothuis"
+      person_id: "87653"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Andi Davis"
+      person_id: "4509"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Andy Leviss"
+      person_id: "pbp-andyleviss"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
   producers:
     - role: "Artistic Producer, Manhattan Theatre Club"
       name: "Nicki Hunter"
@@ -267,6 +331,9 @@ people:
     - role: "Co-Producer"
       name: "Trafalgar Theatre Productions"
       person_id: "pbp-trafalgartheatreproductions"
+    - role: "MTC Artistic Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "Original Casting"
       name: "Gabrielle Dawes"
@@ -304,6 +371,24 @@ people:
     - role: "Press Representative"
       name: "Amy Kass"
       person_id: "pbp-amykass"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Original Casting by"
+      name: "Gabrielle Dawes"
+      person_id: "37460"
+    - role: "Additional Casting by"
+      name: "Caparelliotis Casting"
+      person_id: "14156"
+    - role: "Additional Casting by"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -517,20 +602,34 @@ No guest appearances recorded.
 | Director of Development, Manhattan Theatre Club | Lynne Randall |
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
+| MTC Director of Artistic Development | Elizabeth Rothman |
+| MTC Director of Artistic Operations & Communication | Amy Gilkes Loe |
+| MTC Director of Artistic Producing | Stephen M Kaus |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Production | Joshua Helman |
 | director | Jonathan Kent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Daniel Urlie |
 | Assistant Costume Designer | Daniel Urlie |
+| Assistant Scenic Design | Mike Kaukl |
 | Assistant Scenic Designer | Mike Kaukl |
+| Associate Lighting Design | Andi Davis, Ken Wills |
 | Associate Lighting Designer | Andi Davis, Ken Wills |
+| Associate Sound Design | Andy Leviss |
 | Associate Sound Designer | Andy Leviss |
 | Costume Design | Anthony Ward |
+| Costume Designer | Anthony Ward |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Scenic Design | Anthony Ward |
+| Scenic Designer | Anthony Ward |
 | Sound Design | Paul Groothuis |
+| Sound Designer | Paul Groothuis |
 | lighting designer | Hugh Vanstone |
 | scenic and costume designer | Anthony Ward |
 | sound designer | Paul Groothuis |
@@ -542,6 +641,7 @@ No guest appearances recorded.
 | Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
 | Co-Producer | Trafalgar Theatre Productions |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
+| MTC Artistic Producer | Nicki Hunter |
 | Producer | Howard Panter, Manhattan+Theatre+Club, Mark Goucher, Scott Landis, Simon Friend |
 
 ## Stage Crew
@@ -549,10 +649,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Caparelliotis Casting, Nancy Piccione |
+| Additional Casting by | Caparelliotis Casting, Nancy Piccione |
+| Advertising | Serino Coyne |
 | Company Manager | Robert Carroll |
+| General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | Original Casting | Gabrielle Dawes |
-| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Original Casting by | Gabrielle Dawes |
+| Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Celeste Lagrotteria |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jereme Kyle Lewis |
@@ -615,5 +719,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Height of the Storm](https://en.wikipedia.org/wiki/The_Height_of_the_Storm) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-height-of-the-storm-521241): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

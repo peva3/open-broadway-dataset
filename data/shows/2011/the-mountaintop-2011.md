@@ -86,6 +86,10 @@ people:
       role: "Playwright"
       name: "Katori Hall"
       person_id: "62783"
+    - department: "writing"
+      role: "Writer"
+      name: "Katori Hall"
+      person_id: "62783"
     - department: "direction"
       role: "assistant director"
       name: "Kamilah Forbes"
@@ -198,6 +202,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Peter Hoerburger"
       person_id: "89225"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Projection Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan F Adamson"
+      person_id: "32704"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Steve Channon"
+      person_id: "101496"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela M Kahler"
+      person_id: "4966"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
   producers:
     - role: "associate producer"
       name: "Patrick Daly"
@@ -265,6 +317,24 @@ people:
     - role: "Associate Producer"
       name: "Patrick Daly"
       person_id: "87166"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "Alhadeff Productions/Lauren Doll"
+      person_id: "ibdbp-alhadeffproductionslaurendoll"
+    - role: "Producer"
+      name: "B Square + 4 Productions/Broadway Across America"
+      person_id: "ibdbp-bsquare4productionsbroadwayacrossamerica"
+    - role: "Producer"
+      name: "Jacki Barlia Florin/Cooper/Federman"
+      person_id: "ibdbp-jackibarliaflorincooperfederman"
+    - role: "Producer"
+      name: "Ronnie Planalp/Moellenberg Taylor"
+      person_id: "ibdbp-ronnieplanalpmoellenbergtaylor"
+    - role: "Producer"
+      name: "Marla Rubin Productions/Blumenthal Performing Arts"
+      person_id: "ibdbp-marlarubinproductionsblumenthalperformingarts"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -335,6 +405,24 @@ people:
     - role: "Company Manager"
       name: "Bruce Kagel"
       person_id: "13194"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design and Online Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -572,18 +660,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Angela M Kahler |
 | Assistant Costume Designer | Angela Kahler |
+| Assistant Lighting Design | Peter Hoerburger |
 | Assistant Lighting Designer | Peter Hoerburger |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Projection Design | Steve Channon |
 | Associate Projection Design/Animation | Steve Channon |
+| Associate Scenic Design | Evan F Adamson |
 | Associate Scenic Designer | Evan Adamson |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Constanza Romero |
+| Costume Designer | Constanza Romero |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Projection Design | David Gallo |
+| Projection Designer | David Gallo |
 | Prosthetic Makeup Design | Adam Bailey |
+| Scenic Designer | David Gallo |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | Angela M Kahler |
 | assistant lighting designer | Peter Hoerburger |
 | associate lighting designer | Jennifer Schriever |
@@ -602,7 +702,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Patrick Daly |
-| Producer | ATG Entertainment, Alhadeff Productions, B Square + 4 Productions, Blumenthal Performing Arts, Broadway+Across+America, Carl Moellenberg, Deborah Barrera, Jacki Barlia Florin, Jean Doumanian, Lauren Doll, Marla Rubin, Max Cooper, Raise the Roof 7, Ronnie Planalp, Sonia Friedman Productions, Ted Snowdon, Wendy Federman |
+| Producer | ATG Entertainment, Alhadeff Productions, Alhadeff Productions/Lauren Doll, Ambassador Theatre Group, B Square + 4 Productions, B Square + 4 Productions/Broadway Across America, Blumenthal Performing Arts, Broadway+Across+America, Carl Moellenberg, Deborah Barrera, Jacki Barlia Florin, Jacki Barlia Florin/Cooper/Federman, Jean Doumanian, Lauren Doll, Marla Rubin, Marla Rubin Productions/Blumenthal Performing Arts, Max Cooper, Raise the Roof 7, Ronnie Planalp, Ronnie Planalp/Moellenberg Taylor, Sonia Friedman Productions, Ted Snowdon, Wendy Federman |
 | Producer, ATG | Tali Pelman |
 | associate producer | Patrick Daly |
 | producer | Ted Snowdon |
@@ -612,14 +712,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Brig Berney, Bruce Kagel |
 | General Manager | RichardsCliman Inc |
-| Marketing | SpotCo |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, Philip Carrubba, Rick Miramontez, Sam Corbett |
+| Marketing | SPOTCo, Inc., SpotCo |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Molly Barnett, O+M Co, Philip Carrubba, Rick Miramontez, Sam Corbett |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Jimmie Lee Smith |
 | Stage Manager | Kenneth J McGee |
+| Website Design and Online Marketing | SPOTCo, Inc. |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Brig Berney |
 | general manager | Inc. Richards / Climan |
@@ -699,5 +801,6 @@ The Mountaintop is full of symbols that a multitude of readers skip over thinkin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mountaintop](https://en.wikipedia.org/wiki/The_Mountaintop) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mountaintop-bernard-b-jacobs-theatre-vault-0000013741): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-mountaintop-490429): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

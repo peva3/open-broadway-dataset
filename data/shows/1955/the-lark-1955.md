@@ -336,6 +336,14 @@ people:
       role: "Incidental Music"
       name: "Leonard Bernstein"
       person_id: "66345"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Choral singers by arrangement with"
+      name: "The New York Pro Musica Antiqua"
+      person_id: "ibdbp-thenewyorkpromusicaantiqua"
     - department: "writing"
       role: "playwright"
       name: "Jean Anouilh"
@@ -384,6 +392,18 @@ people:
       role: "Assistant Costume Design"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -434,6 +454,9 @@ people:
     - role: "Press Representative"
       name: "Martin Schwartz"
       person_id: "75354"
+    - role: "Assistant Stage Manager"
+      name: "Joe Bernard"
+      person_id: "56232"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -675,7 +698,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choral singers by arrangement with | The New York Pro Musica Antiqua |
 | Incidental Music | Leonard Bernstein |
+| Incidental music by | Leonard Bernstein |
 | composer (incidental music) | Leonard Bernstein |
 
 ## Direction and Choreography
@@ -692,8 +717,11 @@ No guest appearances recorded.
 | Assistant Costume Design | Frank Spencer |
 | Assistant Scenic Design | John Harvey |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Alvin Colt |
 | lighting designer | Jo Mielziner |
 
@@ -708,7 +736,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Joseph Bernard |
+| Assistant Stage Manager | Joe Bernard, Joseph Bernard |
 | Company Manager | Richard Skinner |
 | General Manager | Max Allentuck |
 | Press Representative | Martin Schwartz, Peggy Phillips, Richard Maney |
@@ -775,4 +803,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lark (play)](https://en.wikipedia.org/wiki/The_Lark_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-lark-2556): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

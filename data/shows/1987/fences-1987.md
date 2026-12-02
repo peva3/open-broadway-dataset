@@ -137,7 +137,7 @@ people:
       note: null
     - character: "Gabriel"
       performer: "Frankie Faison"
-      person_id: "pbp-frankiefaison"
+      person_id: "ibdbp-frankiefaison"
       billing: null
       start: null
       end: null
@@ -237,6 +237,18 @@ people:
       role: "Lighting Design"
       name: "Danianne Mizzy"
       person_id: "20850"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James D Sandefur"
+      person_id: "51384"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Danianne Mizzy"
+      person_id: "20850"
   producers:
     - role: "producer"
       name: "Carole Shorenstein Hays"
@@ -296,6 +308,9 @@ people:
     - role: "Advertising"
       name: "Spier  BBDO"
       person_id: "100699"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -803,7 +818,7 @@ awards:
     result: "nominated"
     recipient: "Frankie Faison"
     recipient_type: "person"
-    person_id: "pbp-frankiefaison"
+    person_id: "ibdbp-frankiefaison"
     productions:
       - "Fences"
     production_ids:
@@ -972,10 +987,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1067,8 +1082,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Candice Donnelly |
+| Costume Designer | Candice Donnelly |
 | Lighting Design | Danianne Mizzy |
+| Lighting Designer | Danianne Mizzy |
 | Scenic Design | James D Sandefur |
+| Scenic Designer | James D Sandefur |
 | costume designer | Candice Donnelly |
 | lighting designer | Danianne Mizzy |
 | scenic designer | James D Sandefur |
@@ -1086,7 +1104,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Spier  BBDO |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Kamlot |
 | General Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
@@ -1185,6 +1203,7 @@ Seven years later, Troy has died. Cory comes home for a visit from the military 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fences (play)](https://en.wikipedia.org/wiki/Fences_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fences-46th-street-theatre-vault-0000003088): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fences-4446): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

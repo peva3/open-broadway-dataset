@@ -336,6 +336,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Grandma Gellman, Rose Stopnick Gellman"
+      performer: "Sue Goodman"
+      person_id: "101924"
+      covers: null
+      start: null
+      end: null
+    - character: "The Radio, Dotty Moffett, The Moon"
+      performer: "Vanessa Jones"
+      person_id: "ibdbp-vanessajones"
+      covers: null
+      start: null
+      end: null
+    - character: "The Radio"
+      performer: "Brandi Chavonne Massey"
+      person_id: "12641"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Thibodeaux"
+      performer: "Cheryl Alexander"
+      person_id: "17487"
+      covers: null
+      start: null
+      end: null
+    - character: "The Radio"
+      performer: "Tanesha Gary"
+      person_id: "pbp-taneshagary"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandpa Gellman, Mr. Stopnick"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Thibodeaux, Jackie Thibodeaux"
+      performer: "Corwin Tuggles"
+      person_id: "19852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -383,6 +425,18 @@ people:
       role: "Musical Supervisor"
       name: "Kimberly Grigsby"
       person_id: "63848"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tony Kushner"
+      person_id: "105913"
+    - department: "music"
+      role: "Composer"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Tony Kushner"
+      person_id: "105913"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -503,6 +557,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Scott Davis"
       person_id: "98954"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -570,6 +672,9 @@ people:
     - role: "Producer"
       name: "Jeffrey A. Sine"
       person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "HBO"
+      person_id: "ibdbp-hbo"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -646,6 +751,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
   orchestra:
     - instrument: "Keyboards"
       performer: "Matthew Sklar"
@@ -688,6 +808,14 @@ people:
       person_id: "88100"
       chair: null
     - instrument: "Violin"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+    - instrument: "Violins"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violins"
       performer: "Christopher Cardona"
       person_id: "pbp-christophercardona"
       chair: null
@@ -1121,10 +1249,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1203,14 +1331,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Caroline Thibodeaux | Adriane Lenox | Understudy/Swing |
+| Caroline Thibodeaux | Cheryl Alexander | Understudy/Swing |
 | Dotty Moffett; The Moon; The Radio | Vanessa A Jones | Understudy/Swing |
 | Emmie Thibodeaux; The Radio | Shannon Antalan | Understudy/Swing |
+| Grandma Gellman, Rose Stopnick Gellman | Sue Goodman | Understudy/Swing |
 | Grandma Gellman; Rose Stopnick Gellman | Susan Goodman | Understudy/Swing |
+| Grandpa Gellman, Mr. Stopnick | John Jellison | Understudy/Swing |
 | Grandpa Gellman; Mr. Stopnick | Donald Grody | Understudy/Swing |
 | Jackie Thibodeaux; Joe Thibodeaux | Chevon Rutty | Understudy/Swing |
+| Joe Thibodeaux, Jackie Thibodeaux | Corwin Tuggles | Understudy/Swing |
 | Noah Gellman | Sy Adamowsky | Understudy/Swing |
 | Stuart Gellman | Adam Heller | Understudy/Swing |
 | The Bus; The Dryer | Milton Craig Nealy | Understudy/Swing |
+| The Radio | Brandi Chavonne Massey | Understudy/Swing |
+| The Radio | Tanesha Gary | Understudy/Swing |
+| The Radio, Dotty Moffett, The Moon | Vanessa Jones | Understudy/Swing |
 | The Radio; The Washing Machine | Ledisi | Understudy/Swing |
 
 ## Cast Replacements
@@ -1232,7 +1367,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Matthew Sklar |
+| Composer | Jeanine Tesori |
 | Conductor | Linda Twine |
+| Lyricist | Tony Kushner |
 | Musical Director | Linda Twine |
 | Musical Supervisor | Kimberly Grigsby |
 | Orchestrator | Buryl Red, Joseph Joubert, Rick Bassett |
@@ -1256,17 +1393,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Valerie Marcus Ramshur |
 | Assistant Costume Designer | Valerie Marcus Ramshur |
+| Assistant Lighting Design | Scott Davis |
 | Assistant Lighting Designer | Scott Davis |
+| Assistant Scenic Design | Chad McArver, Jenny B Sawyers |
 | Assistant Scenic Designer | Chad McArver, Jenny Sawyers |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair Design | Jeffrey Frank |
+| Hair Designer | Jeffrey Frank |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Riccardo Hernandez |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | assistant costume designer | Valerie Marcus Ramshur |
 | assistant lighting designer | Scott Davis |
 | assistant scenic designer | Jenny Sawyers |
@@ -1283,7 +1430,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carole Shorenstein Hays, Cheryl Wiesenfeld, Clear Channel Entertainment, Daryl Roth, Elisabeth Morten, Fox Theatricals, Freddy De Mann, Frederick Zollo, Greg Holland, Home Box Office, Inc., Jane Bergère, Jeffrey A. Sine, Jennifer Manocherian, Joan Cullman, Jujamcyn Theaters, Margo Lion, Roger Berlind, Ruth Hendel, Scott Nederlander, Scott Rudin |
+| Producer | Carole Shorenstein Hays, Cheryl Wiesenfeld, Clear Channel Entertainment, Daryl Roth, Elisabeth Morten, Fox Theatricals, Freddy De Mann, Frederick Zollo, Greg Holland, HBO, Home Box Office, Inc., Jane Bergère, Jeffrey A. Sine, Jennifer Manocherian, Joan Cullman, Jujamcyn Theaters, Margo Lion, Roger Berlind, Ruth Hendel, Scott Nederlander, Scott Rudin |
 | producer | Frederick Zollo |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1291,13 +1438,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Kevin Bertolacci |
 | Associate Company Manager | Bess Eckstein |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | TMG - The Marketing Group |
+| Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
 | Production Manager | Gene O'Donovan |
 | Production Stage Manager | Rick Steiger |
@@ -1326,6 +1474,7 @@ No guest appearances recorded.
 | Reeds | Paul Garment, Stephen Wisner |
 | Viola | David Creswell |
 | Violin | Christopher Cardona, Paul Woodiel |
+| Violins | Christopher Cardona, Paul Woodiel |
 
 ## Other Credits
 
@@ -1414,6 +1563,7 @@ At the Chanukah party, Noah educates Emmie about the holiday ("The Chanukah Part
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Caroline, or Change](https://en.wikipedia.org/wiki/Caroline%2C_or_Change) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/caroline-or-change-11975): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

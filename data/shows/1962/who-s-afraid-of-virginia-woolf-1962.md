@@ -206,6 +206,10 @@ people:
       role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joy Small"
+      person_id: "60469"
     - department: "design"
       role: "production designer"
       name: "William Ritman"
@@ -223,6 +227,15 @@ people:
     - role: "Producer"
       name: "Clinton Wilder"
       person_id: "19179"
+    - role: "Producer"
+      name: "Theater 1963 (Richard Barr, Clinton Wilder)"
+      person_id: "ibdbp-theater1963richardbarrclintonwilder"
+    - role: "Producer"
+      name: "A. B. W. Productions, Inc."
+      person_id: "ibdbp-abwproductionsinc"
+    - role: "Producer"
+      name: "Pisces Productions, Inc."
+      person_id: "ibdbp-piscesproductionsinc"
   crew:
     - role: "stage manager"
       name: "Arthur Pepine"
@@ -272,6 +285,12 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,10 +496,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -563,6 +582,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Joy Small |
 | Director | Alan Schneider |
 | assistant to the director | Joy Small |
 | director | Alan Schneider |
@@ -577,15 +597,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Clinton Wilder, Richard Barr, Theatre 1963 |
+| Producer | A. B. W. Productions, Inc., Clinton Wilder, Pisces Productions, Inc., Richard Barr, Theater 1963 (Richard Barr, Clinton Wilder), Theatre 1963 |
 | producer | Inc. Pisces Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Business Manager | Michael Goldreyer |
+| General Press Representative | Howard Atlee |
 | Press Representative | Eugene Secunda, Howard Atlee, Michael Sean O'Shea, Ruth Cage |
 | Production Stage Manager | Mark Wright |
 | Stage Manager | Arthur Pepine, Richard d'Anjou |
@@ -662,5 +683,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whos-afraid-of-virginia-woolf-2919): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

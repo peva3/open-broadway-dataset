@@ -201,6 +201,10 @@ people:
       role: "Staging"
       name: "Windsor Lewis"
       person_id: "111919"
+    - department: "direction"
+      role: "Director"
+      name: "Windsor Lewis"
+      person_id: "111919"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -221,6 +225,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -259,6 +275,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -393,6 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Windsor Lewis |
 | Staging | Windsor Lewis |
 | director (staging) | Windsor Lewis |
 
@@ -401,8 +421,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Noel Taylor |
 | scenic designer | Ralph Alswang |
 
@@ -420,7 +443,7 @@ No music credits recorded.
 | Assistant Stage Manager | Robert Livingston |
 | Casting Representative | Ruth Frankenstein |
 | General Manager | Peter Davis |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Robert Livingston |
 | general manager | Peter Davis |
@@ -470,3 +493,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/time-limit-2398): opening-night credits, orchestra and understudies.

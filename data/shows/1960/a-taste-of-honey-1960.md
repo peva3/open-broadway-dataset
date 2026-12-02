@@ -149,6 +149,10 @@ people:
       role: "Incidental Music"
       name: "Bobby Scott"
       person_id: "12333"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bobby Scott"
+      person_id: "12333"
     - department: "writing"
       role: "playwright"
       name: "Shelagh Delaney"
@@ -187,6 +191,14 @@ people:
       person_id: "25169"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -257,6 +269,12 @@ people:
     - role: "Company Manager"
       name: "Arthur M Brilant"
       person_id: "7159"
+    - role: "Company Manager"
+      name: "A Gino Giglio"
+      person_id: "198"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -347,10 +365,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -426,6 +444,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bobby Scott |
+| Incidental music by | Bobby Scott |
 | composer (incidental music) | Bobby Scott |
 
 ## Direction and Choreography
@@ -440,7 +459,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | costume designer | Dorothy Jeakins |
 | lighting designer | Jean Rosenthal |
 | production designer | Oliver Smith |
@@ -457,10 +478,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | James Stark |
 | Casting | Michael Shurtleff |
-| Company Manager | Arthur M Brilant, Gino Giglio |
+| Company Manager | A Gino Giglio, Arthur M Brilant, Gino Giglio |
 | General Manager | Jack Schlissel |
 | Press Representative | Bill Doll |
 | Production Stage Manager | Del Hughes |
@@ -531,5 +552,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Taste of Honey](https://en.wikipedia.org/wiki/A_Taste_of_Honey) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-taste-of-honey-2255): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

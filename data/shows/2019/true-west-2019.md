@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Sam Shepard"
       person_id: "98196"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Shepard"
+      person_id: "98196"
     - department: "direction"
       role: "director"
       name: "James Macdonald"
@@ -149,6 +153,22 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "lighting design"
       name: "Jane Cox"
@@ -197,6 +217,46 @@ people:
       role: "Associate Sound Designer"
       name: "John Daniel McKenna"
       person_id: "pbp-johndanielmckenna"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mimi Lien"
+      person_id: "80182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Abby J. Smith"
+      person_id: "pbp-abbyjsmith"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Alice Tavener"
+      person_id: "pbp-alicetavener"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John McKenna"
+      person_id: "58123"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -244,6 +304,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Rachel A. Zucker"
       person_id: "pbp-rachelazucker"
+    - role: "\"True West\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,22 +529,36 @@ No music credits recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Fight Choreographer | Thomas Schall |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | James Macdonald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Alice Tavener |
 | Associate Costume Designer | Alice Tavener |
+| Associate Lighting Design | Tess James |
 | Associate Lighting Designer | Tess James |
+| Associate Scenic Design | Abby J. Smith |
 | Associate Set Designer | Abby J. Smith |
+| Associate Sound Design | John McKenna |
 | Associate Sound Designer | John Daniel McKenna |
 | Costume Design | Kaye Voyce |
+| Costume Designer | Kaye Voyce |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
+| Make-up Designer | Tommy Kurzman |
 | Makeup Designer | Tommy Kurzman |
 | Scenic Design | Mimi Lien |
+| Scenic Designer | Mimi Lien |
 | Sound Design | Bray Poor |
+| Sound Designer | Bray Poor |
 | costume design | Kaye Voyce |
 | lighting design | Jane Cox |
 
@@ -483,13 +572,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "True West" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Rachel A. Zucker, Stephen Milosevich |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James Latus, Stephen Milosevich |
 
@@ -562,5 +654,6 @@ Austin is drunk and annoying Lee, who is now at the typewriter, laboriously tryi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [True West (play)](https://en.wikipedia.org/wiki/True_West_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/true-westamerican-airlines-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/true-west-518222): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -212,6 +212,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Chance Wayne"
+      performer: "Rip Torn"
+      person_id: "93428"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +227,10 @@ people:
       person_id: "87470"
     - department: "music"
       role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
       name: "Paul Bowles"
       person_id: "87470"
     - department: "writing"
@@ -271,6 +281,18 @@ people:
       role: "Assistant Scenic Design"
       name: "Hugh Hardy"
       person_id: "47673"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -321,6 +343,12 @@ people:
     - role: "Stage Manager"
       name: "Edward Shelton"
       person_id: "pbp-edwardshelton"
+    - role: "Production Stage Manager"
+      name: "David Pardoll"
+      person_id: "22121"
+    - role: "Stage Manager"
+      name: "Guy Thomajan"
+      person_id: "42386"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -477,10 +505,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -548,6 +576,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Chance Wayne | Rip Torn | Understudy/Swing |
 | Princess Kosmonopolis | M'el Dowd | Understudy/Swing |
 
 ## Cast Replacements
@@ -574,6 +603,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
@@ -590,8 +620,11 @@ No guest appearances recorded.
 | Assistant Scenic Design | Hugh Hardy |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Hugh Hardy |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Jo Mielziner |
@@ -611,7 +644,8 @@ No guest appearances recorded.
 | Company Manager | James Awe |
 | General Manager | Robert Rapport |
 | Press Representative | Lewis Harmon, Sol Jacobson |
-| Stage Manager | Bernard Pollack, Edward Shelton, Guy Edward Thomajan |
+| Production Stage Manager | David Pardoll |
+| Stage Manager | Bernard Pollack, Edward Shelton, Guy Edward Thomajan, Guy Thomajan |
 | advertising | Fred Golden |
 | company manager | James Awe |
 | general manager | Robert Rapport |
@@ -672,5 +706,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Bird of Youth](https://en.wikipedia.org/wiki/Sweet_Bird_of_Youth) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweet-bird-of-youth-2082): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -185,6 +185,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square PR Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "scenic designer"
       name: "David Jenkins"
@@ -207,6 +211,18 @@ people:
       person_id: "52592"
     - department: "design"
       role: "Lighting Design"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John McLain"
       person_id: "58126"
   producers:
@@ -253,6 +269,18 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Circle in the Square Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Circle in the Square Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
+    - role: "Circle in the Square Casting"
+      name: "Lynn Kressel"
+      person_id: "70446"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -400,6 +428,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square PR Director | Merle Debuskey |
 | Director | Waris Hussein |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -411,8 +440,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | costume designer | Jane Greenwood |
 | lighting designer | John McLain |
 | scenic designer | David Jenkins |
@@ -431,6 +463,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Casting | Lynn Kressel |
+| Circle in the Square Advertising | Ash  LeDonne |
+| Circle in the Square Casting | Lynn Kressel |
+| Circle in the Square Company Manager | William Conn |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Ken Marsolais |
@@ -492,4 +528,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-queen-and-the-rebels-4185): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

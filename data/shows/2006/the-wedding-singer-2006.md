@@ -385,6 +385,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Julia"
+      performer: "Tina Maddigan"
+      person_id: "105136"
+      covers: null
+      start: null
+      end: null
+    - character: "Holly"
+      performer: "Robyn Hurder"
+      person_id: "95215"
+      covers: null
+      start: null
+      end: null
+    - character: "Glen Guglia"
+      performer: "Andy Karl"
+      person_id: "4877"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -436,8 +454,28 @@ people:
       role: "Incidental & Dance Music Arranger"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Lyricist"
+      name: "Chad Beguelin"
+      person_id: "15762"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Sampliner"
+      person_id: "52125"
     - department: "writing"
       role: "source material (based on screenplay)"
+      name: "Tim Herlihy"
+      person_id: "104954"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Chad Beguelin"
+      person_id: "15762"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tim Herlihy"
       person_id: "104954"
     - department: "direction"
@@ -584,6 +622,70 @@ people:
       role: "Assistant Sound Designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Edmund A. Lefevre Jr."
+      person_id: "27272"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Janine Marie McCabe"
+      person_id: "ibdbp-janinemariemccabe"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "T J McEvoy"
+      person_id: "102803"
   producers:
     - role: "producer (in association with)"
       name: "Gary Winnick"
@@ -624,6 +726,12 @@ people:
     - role: "Executive Producer"
       name: "Mark Kaufman"
       person_id: "74684"
+    - role: "Producer"
+      name: "James D. Stern Productions"
+      person_id: "ibdbp-jamesdsternproductions"
+    - role: "Producer"
+      name: "Osher/Staton/Bell/Mayerson Group"
+      person_id: "ibdbp-osherstatonbellmayersongroup"
   crew:
     - role: "associate company manager"
       name: "Beverly Edwards"
@@ -694,6 +802,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "reeds"
       performer: "Clifford Lyons"
@@ -1304,10 +1421,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1392,7 +1509,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Glen Guglia | Andy Karl | Understudy/Swing |
 | Holly | Cara Cooper | Understudy/Swing |
+| Holly | Robyn Hurder | Understudy/Swing |
+| Julia | Tina Maddigan | Understudy/Swing |
 | Linda | Nicolette Hart | Understudy/Swing |
 | Robbie Hart | Matthew Stocke | Understudy/Swing |
 | Rosie | Christina Sivrich | Understudy/Swing |
@@ -1430,9 +1550,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | John Samorian |
+| Composer | Matthew Sklar |
 | Conductor | James Sampliner, Jim Vukovich |
 | Incidental & Dance Music Arranger | David Chase |
+| Lyricist | Chad Beguelin |
 | Music Director | James Sampliner, Jim Vukovich |
+| Musical Director | James Sampliner |
 | Orchestrator | Irwin Fisch |
 | associate conductor | John Samorian |
 | composer | Matthew Sklar |
@@ -1459,19 +1582,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Janine Marie McCabe |
 | Assistant Costume Designer | Janine McCabe |
+| Assistant Lighting Design | Anne McMills, Rachel Eichorn |
 | Assistant Lighting Designer | Anne McMills, Rachel Eichorn |
+| Assistant Scenic Design | Edmund A. Lefevre Jr., Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez, Ted LeFevre |
+| Assistant Sound Design | T J McEvoy |
 | Assistant Sound Designer | T J McEvoy |
+| Associate Costume Design | Brian Russman |
 | Associate Costume Designer | Brian Russman |
+| Associate Hair and Wig Design | Josh Marquette |
 | Associate Hair/Wig Designer | Josh Marquette |
+| Associate Lighting Design | Charles Pennebaker |
 | Associate Lighting Designer | Charles Pennebaker |
+| Associate Scenic Design | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Costume Design | Gregory Gale |
+| Costume Designer | Gregory Gale |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Wig/Hair Design | David Brian Brown |
 | assistant costume designer | Janine McCabe |
 | assistant scenic designer | Edmund A LeFevre, |
@@ -1489,7 +1626,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Mark Kaufman |
-| Producer | Douglas L. Meyer, JAM Theatricals, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, Roy Furman, The Araca Group, The Osher, Staton, Bell Mayerson Group |
+| Producer | Douglas L. Meyer, JAM Theatricals, James D Stern, James D. Stern Productions, Margo Lion, New Line Cinema, Osher/Staton/Bell/Mayerson Group, Rick Steiner, Roy Furman, The Araca Group, The Osher, Staton, Bell Mayerson Group |
 | executive producer | Mark Kaufman |
 | producer | JAM Theatricals |
 | producer (in association with) | Gary Winnick |
@@ -1498,11 +1635,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Janet Takami |
 | Associate Company Manager | Beverly Edwards |
-| Casting | Bernard Telsey |
-| Company Manager | Edward J Nelson |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
+| Company Manager | Edward J Nelson, Edward Nelson |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Araca Group |
@@ -1629,6 +1766,7 @@ Robbie realizes what he's done and drinks his sorrows away at a local bar ("All 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wedding Singer (musical)](https://en.wikipedia.org/wiki/The_Wedding_Singer_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-wedding-singer-402890): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

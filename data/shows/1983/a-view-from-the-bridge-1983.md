@@ -245,6 +245,18 @@ people:
       role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -273,6 +285,9 @@ people:
     - role: "Original Producer"
       name: "The Long Wharf Theatre"
       person_id: "pbp-thelongwharftheatre"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -328,6 +343,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Company Manager"
+      name: "Helen Meier"
+      person_id: "45444"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,10 +464,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -540,8 +561,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Hugh Landwehr |
+| Scenic Designer | Hugh Landwehr |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Hugh Landwehr |
@@ -553,7 +577,7 @@ No music credits recorded.
 | Associate Producer | Barbara Livitz |
 | Executive Producer | M Bufman |
 | Original Producer | The Long Wharf Theatre |
-| Producer | Sidney Shlenker, Zev Buffman |
+| Producer | Sidney Shlenker, Zev Buffman, Zev Bufman |
 | associate producer | Barbara Livitz |
 | executive producer | M Bufman |
 | producer | Sidney Shlenker |
@@ -567,9 +591,9 @@ No music credits recorded.
 | Assistant Stage Manager | Barbara Schneider |
 | Casting | Deborah Brown |
 | Casting Consultant | McCorkle/Sturtevant |
-| Company Manager | Helen V Meier |
+| Company Manager | Helen Meier, Helen V Meier |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
 | Production Stage Manager | James Harker |
 | advertising | Ash  LeDonne |
@@ -637,5 +661,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-view-from-the-bridge-ambassador-theatre-vault-0000000986): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-view-from-the-bridge-4205): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

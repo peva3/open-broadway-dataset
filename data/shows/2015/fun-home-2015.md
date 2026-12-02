@@ -229,6 +229,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Small Alison, John, Christian"
+      performer: "Alessandra Baldacchino"
+      person_id: "2437"
+      covers: null
+      start: null
+      end: null
+    - character: "Medium Alison, Joan, Medium Alison, Joan, Medium Alison, Joan"
+      performer: "Kally Duling"
+      person_id: "pbp-kallyduling"
+      covers: null
+      start: null
+      end: null
+    - character: "Small Alison, John, Christian"
+      performer: "Maya Grace Fischbein"
+      person_id: "pbp-mayagracefischbein"
+      covers: null
+      start: null
+      end: null
+    - character: "Alison, Helen"
+      performer: "Garrett Long"
+      person_id: "37633"
+      covers: null
+      start: null
+      end: null
+    - character: "Small Alison, John, Christian"
+      performer: "Presley Ryan"
+      person_id: "90381"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy / Mark / Pete / Bobby / Jeremy"
+      performer: "Perry Sherman"
+      person_id: "pbp-perrysherman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -248,6 +284,26 @@ people:
       role: "Orchestrations"
       name: "John Clancy"
       person_id: "57126"
+    - department: "music"
+      role: "Composer"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lisa Kron"
+      person_id: "68009"
+    - department: "music"
+      role: "Musical Director"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "John Clancy"
+      person_id: "57126"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lisa Kron"
+      person_id: "68009"
     - department: "direction"
       role: "choreographer"
       name: "Danny Mefford"
@@ -268,6 +324,10 @@ people:
       role: "Artistic Director, Circle in the Square Theatre and Theatre School"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Danny Mefford"
+      person_id: "21194"
     - department: "design"
       role: "lighting design"
       name: "Ben Stanton"
@@ -324,6 +384,54 @@ people:
       role: "Associate Hair Designer"
       name: "Rick Caroto"
       person_id: "pbp-rickcaroto"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair & Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Abigail Hahn"
+      person_id: "ibdbp-abigailhahn"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Sexton"
+      person_id: "22266"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Stephanie Celustka"
+      person_id: "101123"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Rick Caroto"
+      person_id: "pbp-rickcaroto"
   producers:
     - role: "producer"
       name: "Delman Whitney"
@@ -376,6 +484,12 @@ people:
     - role: "Original Producer"
       name: "The Public Theater"
       person_id: "103884"
+    - role: "Producer"
+      name: "Mint Theatricals"
+      person_id: "ibdbp-minttheatricals"
+    - role: "Producer"
+      name: "Kristin Caskey & Mike Isaacson"
+      person_id: "ibdbp-kristincaskeymikeisaacson"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -440,6 +554,36 @@ people:
     - role: "Assistant Company Manager"
       name: "Tyler Siems"
       person_id: "pbp-tylersiems"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Broadway Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Broadway Casting"
+      name: "Jillian Cimini, C.S.A."
+      person_id: "ibdbp-jillianciminicsa"
+    - role: "Original Casting"
+      name: "Jordan Thaler, C.S.A."
+      person_id: "ibdbp-jordanthalercsa"
+    - role: "Original Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website & Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "Chris Fenwick"
@@ -1454,10 +1598,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1525,10 +1669,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Alison, Helen | Garrett Long | Understudy/Swing |
 | Bruce | Jim Stanek | Understudy/Swing |
 | Helen; Alison | Nicole Van Giesen | Understudy/Swing |
+| Medium Alison, Joan, Medium Alison, Joan, Medium Alison, Joan | Kally Duling | Understudy/Swing |
 | Medium Alison; Joan | Lauren Patten | Understudy/Swing |
+| Roy / Mark / Pete / Bobby / Jeremy | Perry Sherman | Understudy/Swing |
 | Roy; Mark; Pete; Bobby Jeremy | Marrick Smith | Understudy/Swing |
+| Small Alison, John, Christian | Alessandra Baldacchino | Understudy/Swing |
+| Small Alison, John, Christian | Presley Ryan | Understudy/Swing |
+| Small Alison, John, Christian | Maya Grace Fischbein | Understudy/Swing |
 | Small Alison; John; Christian | Gabriella Pizzolo | Understudy/Swing |
 
 ## Cast Replacements
@@ -1549,8 +1699,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jeanine Tesori |
+| Lyricist | Lisa Kron |
 | Music Director | Chris Fenwick |
+| Musical Director | Chris Fenwick |
 | Orchestrations | John Clancy |
+| Orchestrations by | John Clancy |
 | bookwriter / lyricist | Lisa Kron |
 | composer | Jeanine Tesori |
 
@@ -1560,6 +1714,7 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director, Circle in the Square Theatre and Theatre School | Theodore Mann |
 | Associate Director | Portia Krieger |
+| Choreographer | Danny Mefford |
 | Choreography | Danny Mefford |
 | Director | Sam Gold |
 | choreographer | Danny Mefford |
@@ -1568,16 +1723,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Abigail Hahn |
 | Associate Costume Designer | Abby Hahn |
+| Associate Hair Design | Rick Caroto |
 | Associate Hair Designer | Rick Caroto |
+| Associate Lighting Design | David Sexton, Ken Elliott |
 | Associate Lighting Designer | David Sexton, Ken Elliott |
+| Associate Scenic Design | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
+| Associate Sound Design | Stephanie Celustka |
 | Associate Sound Designer | Stephanie Celustka |
+| Associate Wig Design | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
+| Costume Designer | David Zinn |
 | Hair & Wig Design | Paul Huntley |
+| Hair & Wig Design by | Paul Huntley |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Scenic & Costume Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | Kai Harada |
+| Sound Designer | Kai Harada |
 | lighting design | Ben Stanton |
 | set and costume designer | David Zinn |
 | sound design | Kai Harada |
@@ -1587,26 +1753,30 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Public Theater |
-| Producer | Barbara Whitman, Carole Shorenstein Hays, Delman Whitney, Elizabeth Armstrong, Fox Theatricals, JAM Theatricals, Kristin Caskey, Latitude Link, Mike Isaacson, Mint Theatrical, Nathan Vernon, Paula Marie Black, Terry Schnuck/Jack Lane, The Forstalls, Tom Casserly |
+| Producer | Barbara Whitman, Carole Shorenstein Hays, Delman Whitney, Elizabeth Armstrong, Fox Theatricals, JAM Theatricals, Kristin Caskey, Kristin Caskey & Mike Isaacson, Latitude Link, Mike Isaacson, Mint Theatrical, Mint Theatricals, Nathan Vernon, Paula Marie Black, Terry Schnuck/Jack Lane, The Forstalls, Tom Casserly |
 | producer | Delman Whitney |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Mattea Cogliano-Benedict, Tyler Siems |
 | Assistant Production Manager | Johnny Kruger |
 | Assistant Stage Manager | Kelly Stillwell, Lisa Buxbaum |
-| Broadway Casting | Jillian Cimini, Jim Carnahan |
+| Broadway Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Tracy Geltman |
+| General Manager | 321 Theatrical Management |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | DKC/O&amp;M |
-| Original Casting | Heidi Griffiths, Jordan Thaler |
-| Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, Rick Miramontez |
+| Marketing | SPOTCo, Inc. |
+| Original Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Jordan Thaler, C.S.A. |
+| Press Representative | Alexandra Kirshner, Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Lisa Dawn Cave |
 | Props and Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Kevin Bertolacci |
+| Website & Interactive Marketing | SPOTCo, Inc. |
 | general manager | 321 Theatrical Management |
 
 ## Orchestra
@@ -1727,6 +1897,7 @@ Alison remembers a time when Bruce took her and her brothers on a trip to New Yo
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fun Home (musical)](https://en.wikipedia.org/wiki/Fun_Home_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fun-home-497807): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

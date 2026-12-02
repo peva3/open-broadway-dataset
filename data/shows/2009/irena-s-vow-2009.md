@@ -151,7 +151,7 @@ people:
       note: null
     - character: "Lazar Hallar"
       performer: "Gene Silvers"
-      person_id: "pbp-genesilvers"
+      person_id: "ibdbp-genesilvers"
       billing: null
       start: null
       end: null

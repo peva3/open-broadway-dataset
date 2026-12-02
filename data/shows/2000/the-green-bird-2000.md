@@ -301,6 +301,14 @@ people:
       role: "Orchestrations"
       name: "Elliot Goldenthal"
       person_id: "30055"
+    - department: "music"
+      role: "Composer"
+      name: "Elliot Goldenthal"
+      person_id: "30055"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rick Martinez"
+      person_id: "93340"
     - department: "writing"
       role: "playwright"
       name: "Carlo Gozzi"
@@ -325,6 +333,10 @@ people:
       role: "Adaptation"
       name: "Ted Emery"
       person_id: "103200"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Carlo Gozzi"
+      person_id: "14479"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Daniel Ezralow"
@@ -501,6 +513,90 @@ people:
       role: "ZFX Flying Designer"
       name: "Paul Rubin"
       person_id: "87955"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Steven W Bryant"
+      person_id: "101727"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Steven W Bryant"
+      person_id: "101727"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Evan Alexander"
+      person_id: "pbp-evanalexander"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Joanie Schaffer"
+      person_id: "56070"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Betsy Ayer"
+      person_id: "10376"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jennifer Halpern"
+      person_id: "54536"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Lara Bohon"
+      person_id: "pbp-larabohon"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason Strengfeld"
+      person_id: "53195"
+    - department: "design"
+      role: "Flying Designer"
+      name: "Paul Rubin"
+      person_id: "87955"
   producers:
     - role: "producer"
       name: "Nina Lannan"
@@ -514,6 +610,12 @@ people:
     - role: "Producer"
       name: "Nina Lannan"
       person_id: "84947"
+    - role: "Producer"
+      name: "Theatre for a New Audience (Jeffrey Horowitz, Artistic Director)"
+      person_id: "ibdbp-theatreforanewaudiencejeffreyhorowitzartisticdirector"
+    - role: "Producer"
+      name: "OSTAR Enterprises"
+      person_id: "85635"
   crew:
     - role: "stage manager"
       name: "Amanda Sloan"
@@ -584,6 +686,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Devin M Keudell"
+      person_id: "23203"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
   orchestra:
     - instrument: "violin"
       performer: "Antoine Silverman"
@@ -788,10 +899,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -883,7 +994,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Richard Martinez |
+| Composer | Elliot Goldenthal |
+| Musical Director | Richard Martinez, Rick Martinez |
 | Orchestrations | Elliot Goldenthal |
 | lyricist (additional) | David Suehsdorf |
 | musical director | Rick Martinez |
@@ -906,20 +1018,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jennifer Halpern |
 | Assistant Costume Designer | Jennifer Halpern |
+| Assistant Lighting Design | Douglas Cox, Lara Bohon, Michele Disco, Michelle Habeck |
 | Assistant Lighting Designer | Douglas Cox, Lara Bohon, Michele Disco, Michelle Habeck |
+| Assistant Scenic Design | Evan Alexander, Joanie Schaffer, Larry Gruber |
 | Assistant Scenic Designer | Evan Alexander, Joanie Schaffer, Larry Gruber |
+| Assistant Sound Design | Jason Strengfeld |
 | Assistant Sound Designer | Jason Strangfeld |
+| Assistant to the Lighting Designer | Hilary Manners |
+| Assistant to the Scenic Designer | Betsy Ayer |
+| Associate Costume Design | Marion Williams |
 | Associate Costume Designer | Marion Williams |
 | Associate Lighting Design | Traci Klainer |
+| Associate Scenic Design | Todd Potter |
 | Associate Scenic Designer | Todd Potter |
 | Costume Design | Constance Hoffman |
+| Costume Designer | Constance Hoffman |
+| Flying Designer | Paul Rubin |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Steven W Bryant |
+| Make-up Designer | Steven W Bryant |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine J McCarthy |
 | Scenic Design | Christine Jones |
+| Scenic Designer | Christine Jones |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | Wig Design | Steven W Bryant |
+| Wig Designer | Steven W Bryant |
 | ZFX Flying Designer | Paul Rubin |
 | assistant costume designer | Jennifer Halpern |
 | assistant lighting designer | Michelle Habeck |
@@ -941,7 +1069,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Nina Lannan, Ostar Productions, Theatre for a New Audience |
+| Producer | Nina Lannan, OSTAR Enterprises, Ostar Productions, Theatre for a New Audience, Theatre for a New Audience (Jeffrey Horowitz, Artistic Director) |
 | producer | Nina Lannan |
 
 ## Stage Crew
@@ -952,11 +1080,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jennifer Marik |
 | Associate Company Manager | Maggie Edelman |
 | Casting | Deborah Brown |
-| General Manager | Devin Keudell, Nina Lannan Associates |
+| General Manager | Devin Keudell, Devin M Keudell, Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
 | Marketing | The Walton Group |
-| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Amanda Sloan |
 | associate company manager | Maggie Edelman |
@@ -1058,6 +1186,7 @@ Renzo finds the singing …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Green Bird](https://en.wikipedia.org/wiki/The_Green_Bird) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-green-bird-cort-theatre-vault-0000003477): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-green-bird-12493): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

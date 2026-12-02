@@ -354,7 +354,7 @@ people:
       note: null
     - character: "Mannequin; Dance Ensemble"
       performer: "Dottie Earle"
-      person_id: "pbp-dottieearle"
+      person_id: "ibdbp-dottieearle"
       billing: null
       start: null
       end: null
@@ -425,6 +425,13 @@ people:
     - character: "Flossie's Friend; Woman of Carnegie Hall; Person of New York"
       performer: "Chandra Wilson"
       person_id: "15807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mannequin"
+      performer: "Judine Richárd"
+      person_id: "60663"
       billing: null
       start: null
       end: null
@@ -532,6 +539,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madame Maude P. Dilly, Claire DeLoone, Hildy Esterhazy"
+      performer: "Janet Metz"
+      person_id: "52918"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Turnstiles' Announcer, Diana Dream, Senorita Dolores Dolores"
+      performer: "Judine Richárd"
+      person_id: "60663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -563,10 +582,34 @@ people:
       role: "Music Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Conductor"
+      name: "Kevin Stites"
+      person_id: "63724"
     - department: "writing"
       role: "source material (based on idea)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -611,6 +654,26 @@ people:
       role: "Public Theater/NYSF Managing Director"
       name: "Mark Litvin"
       person_id: "74711"
+    - department: "direction"
+      role: "Original 1944 production was choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Unbilled choreography by"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joy Tomasko"
+      person_id: "60474"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Lloyd Culbreath"
+      person_id: "68225"
+    - department: "direction"
+      role: "NYSF Senior Director, External Affairs"
+      name: "Margaret M Lioi"
+      person_id: "72538"
     - department: "design"
       role: "scenic designer"
       name: "Adrianne Lobel"
@@ -719,6 +782,66 @@ people:
       role: "Assistant Sound Designer"
       name: "Andrew Keister"
       person_id: "4733"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Douglas Huszti"
+      person_id: "25695"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Joel Reynolds"
+      person_id: "56605"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jim Feng"
+      person_id: "pbp-jimfeng"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nancy Palmetier"
+      person_id: "83560"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kristian Kraai"
+      person_id: "pbp-kristiankraai"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul D Miller"
+      person_id: "87533"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -814,6 +937,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "NYSF Casting"
+      name: "Jordan Thaler"
+      person_id: "59268"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "NYSF Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "NYSF Press Associate"
+      name: "Thomas V Naro"
+      person_id: "104787"
+    - role: "NYSF Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums"
       performer: "Brian Grice"
@@ -914,6 +1058,18 @@ people:
     - instrument: "Woodwinds"
       performer: "Edward Salkin"
       person_id: "28268"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Kenneth Adams"
+      person_id: "ibdbp-kennethadams"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Eddie Salkin"
+      person_id: "26813"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Lawrence Farrell"
+      person_id: "65290"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1094,10 +1250,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1164,6 +1320,7 @@ No pre-Broadway engagement recorded.
 | Lucy Schmeeler | Annie Golden |
 | Mannequin | Dottie Earle DeLuca |
 | Mannequin | Amy Heggins |
+| Mannequin | Judine Richárd |
 | Mannequin; Dance Ensemble | Dottie Earle |
 | Miss Turnstiles Announcer; Workman; Person of New York | Gregory Emanuel Rahming |
 | Mr. S. Uperman/Master of Ceremonies | Blake Hammond |
@@ -1207,7 +1364,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hildy Esterhazy; Little Old Lady; Madame Maude P. Dilly | Linda Mugleston | Understudy/Swing |
 | Ivy Smith; Pas de Deux Dancer | Dana Stackpole | Understudy/Swing |
 | Lucy Schmeeler | Chandra Wilson | Understudy/Swing |
+| Madame Maude P. Dilly, Claire DeLoone, Hildy Esterhazy | Janet Metz | Understudy/Swing |
 | Miss Turnstiles Announcer; Pitkin W. Bridgework; Workman | John Jellison | Understudy/Swing |
+| Miss Turnstiles' Announcer, Diana Dream, Senorita Dolores Dolores | Judine Richárd | Understudy/Swing |
 | Pas de Deux Dancer | RJ Durell | Understudy/Swing |
 | Swing; New Sailor in Town; Policeman; Primitive Man | Wes Pope | Understudy/Swing |
 | Swing; New Sailor in Town; Policeman; Primitive Man | Rommy Sandhu | Understudy/Swing |
@@ -1229,7 +1388,10 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Jeffrey Harris |
 | Composer | Leonard Bernstein |
+| Conductor | Kevin Stites |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Bruce Coughlin |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Kevin Stites |
 | associate conductor | Jeffrey Harris |
 | conductor | Kevin Stites |
@@ -1240,10 +1402,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Leah C Gardiner |
+| Assistant to the Director | Joy Tomasko |
+| Assistant. to the Choreographer | Lloyd Culbreath |
 | Choreographer | Keith Young |
 | Director | George C Wolfe |
+| NYSF Senior Director, External Affairs | Margaret M Lioi |
 | Original 1944 Production Choreographer | Jerome Robbins |
+| Original 1944 production was choreographed by | Jerome Robbins |
 | Public Theater/NYSF Managing Director | Mark Litvin |
+| Unbilled choreography by | Joey McKneely |
 | assistant director | Leah C Gardiner |
 | assistant to the choreographer | Lloyd Culbreath |
 | assistant to the director | Joy Tomasko |
@@ -1255,18 +1422,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kristian Kraai, Nancy Palmetier |
 | Assistant Costume Designer | Kristian Kraai, Nancy Palmatier |
+| Assistant Lighting Design | Jeff Nellis, Paul D Miller |
 | Assistant Lighting Designer | Jeff Nellis, Paul Miller |
+| Assistant Scenic Design | Dick Jaris, Jim Feng, Joel Reynolds |
 | Assistant Scenic Designer | Emmett Aiello, Jim Feng, Joel Reynolds, Richard Jaris |
+| Assistant Sound Design | Andrew Keister |
 | Assistant Sound Designer | Andrew Keister |
 | Associate Costume Designer | Moe Schell |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Douglas Huszti |
 | Associate Scenic Designer | Douglas Huszti |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Adrianne Lobel |
+| Scenic Designer | Adrianne Lobel |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | assistant costume designer | Nancy Palmetier |
 | assistant lighting designer | Jeff Nellis |
 | assistant scenic designer | Joel Reynolds |
@@ -1294,16 +1472,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Percy Gibson |
 | Casting | Heidi Griffiths, Jordan Thaler |
 | Company Manager | Julie Crosby |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Carol R Fineman, Thomas V Naro |
 | Marketing | FourFront, Inc. |
+| NYSF Casting | Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Manager | Michael Hurst |
+| NYSF Press Associate | Bill Coyle, Thomas V Naro |
+| NYSF Press Representative | Carol R Fineman |
 | Production Manager | Peter Fulbright |
-| Stage Manager | Donna A Drake, Karen Armstrong, Kenneth J McGee |
+| Stage Manager | Donna A Drake, Karen Armstrong, Kenneth J McGee, Kenneth McGee |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Percy Gibson |
 | company manager | Julie Crosby |
@@ -1324,9 +1505,9 @@ No guest appearances recorded.
 | French Horn | Roger Wendt, Theresa MacDonnell |
 | Percussion | Eric Kivnick |
 | Piano | Jeffrey Harris |
-| Trombone | Joel Shelton, Larry Farrell, Randall Andos |
+| Trombone | Joel Shelton, Larry Farrell, Lawrence Farrell, Randall Andos |
 | Trumpet | Christian Jaudes, Kamau Adilifu, Larry Lunetta |
-| Woodwind | Dennis Anderson, Edward Zuhlke, Roger Rosenberg, William Blount |
+| Woodwind | Dennis Anderson, Eddie Salkin, Edward Zuhlke, Kenneth Adams, Roger Rosenberg, William Blount |
 | Woodwinds | Edward Salkin, Ken Adams |
 | bass | Peter Donovan |
 | drums | Brian Grice |
@@ -1414,6 +1595,7 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-the-town-george-gershwin-theatre-vault-0000011027): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-town-5148): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

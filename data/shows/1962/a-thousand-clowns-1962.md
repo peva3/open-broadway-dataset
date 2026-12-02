@@ -113,6 +113,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nick Burns"
+      performer: "Jared Hershkowitz"
+      person_id: "pbp-jaredhershkowitz"
+      covers: null
+      start: null
+      end: null
+    - character: "Murray Burns"
+      performer: "Richard Mulligan"
+      person_id: "92997"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -148,6 +160,18 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -359,7 +383,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Murray Burns | Richard Mulligan | Understudy/Swing |
 | Nick Burns | Harry Nichols | Understudy/Swing |
+| Nick Burns | Jared Hershkowitz | Understudy/Swing |
 | Sandra Markowitz | Phyllis Wynn | Understudy/Swing |
 
 ## Cast Replacements
@@ -389,8 +415,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Ruth Morley |
 | scenic designer | George Jenkins |
 
@@ -465,4 +494,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Thousand Clowns (play)](https://en.wikipedia.org/wiki/A_Thousand_Clowns_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-thousand-clowns-eugene-oneill-theatre-vault-0000004736): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-thousand-clowns-2776): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -124,6 +124,10 @@ people:
       role: "Music Orchestrations"
       name: "Paul Shaffer"
       person_id: "87979"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Paul Shaffer"
+      person_id: "87979"
     - department: "writing"
       role: "playwright"
       name: "Alan Zweibel"
@@ -216,6 +220,30 @@ people:
       role: "Hair Design"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Karen Roston"
+      person_id: "61830"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bob Tischler"
+      person_id: "12166"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "associate producer"
       name: "Barbara Burns"
@@ -263,6 +291,12 @@ people:
     - role: "Advertising"
       name: "Concerts on the Green Advertising"
       person_id: "19419"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -393,6 +427,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Bob Christianson |
 | Music Orchestrations | Paul Shaffer |
+| Music orchestrated by | Paul Shaffer |
 | Musical Director | Howard Shore |
 | musical director | Howard Shore |
 | orchestrator | Paul Shaffer |
@@ -411,9 +446,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franne Lee, Karen Roston |
+| Costume Designer | Franne Lee, Karen Roston |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Sound Design | Abe Jacob, Bob Tischler |
+| Sound Designer | Abe Jacob, Bob Tischler |
 | costume designer | Karen Roston |
 | hair designer | Lyn Quiyou |
 | sound designer | Bob Tischler |
@@ -432,8 +471,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Concerts on the Green Advertising |
 | Associate General Manager | Gary Gunas |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Elizabeth Rodman, Solters &amp; Roskin, Inc. |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
+| General Press Representative | Elizabeth Rodman, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Alisa Adler |
 | advertising | Concerts on the Green Advertising |
 | associate general manager | Gary Gunas |
@@ -499,4 +538,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/gilda-radner-live-from-new-york-winter-garden-theatre-vault-0000011534): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gilda-radner-live-from-new-york-3805): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

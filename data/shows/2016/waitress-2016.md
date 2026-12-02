@@ -561,6 +561,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Andrew Fitch"
+      person_id: "4697"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Arica Jackson"
+      person_id: "6529"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Molly Jobe"
+      person_id: "pbp-mollyjobe"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brandon Kalm"
+      person_id: "12659"
+      covers: null
+      start: null
+      end: null
+    - character: "Becky"
+      performer: "Dayna Jarae Dantzler"
+      person_id: "pbp-daynajaraedantzler"
+      covers: null
+      start: null
+      end: null
+    - character: "Ogie"
+      performer: "Tyrone Davis, Jr."
+      person_id: "pbp-tyronedavisjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal"
+      performer: "Law Terrell Dunford"
+      person_id: "pbp-lawterrelldunford"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Benny Elledge"
+      person_id: "9497"
+      covers: null
+      start: null
+      end: null
+    - character: "Dawn"
+      performer: "Jessie Hooker-Bailey"
+      person_id: "pbp-jessiehookerbailey"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Pomatter, Earl"
+      performer: "Dan Tracy"
+      person_id: "pbp-dantracy"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tiffany Denise Hobbs"
+      person_id: "pbp-tiffanydenisehobbs"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Geoffrey Kidwell"
+      person_id: "pbp-geoffreykidwell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Olivia Phillip"
+      person_id: "86021"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Joe Cassidy"
+      person_id: "56270"
+      covers: null
+      start: null
+      end: null
+    - character: "Dawn"
+      performer: "Kayla Davion"
+      person_id: "62915"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Pomatter, Earl"
+      performer: "Matt DeAngelis"
+      person_id: "76567"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenna"
+      performer: "Keri René Fuller"
+      person_id: "pbp-kerirenefuller"
+      covers: null
+      start: null
+      end: null
+    - character: "Becky"
+      performer: "Tiffany Mann"
+      person_id: "104890"
+      covers: null
+      start: null
+      end: null
+    - character: "Becky"
+      performer: "Anastacia McCleskey"
+      person_id: "4481"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -596,6 +710,34 @@ people:
       role: "Orchestrations"
       name: "The Waitress Band"
       person_id: "pbp-thewaitressband"
+    - department: "music"
+      role: "Composer"
+      name: "Sara Bareilles"
+      person_id: "98603"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sara Bareilles"
+      person_id: "98603"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sara Bareilles"
+      person_id: "98603"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "The Waitress Band"
+      person_id: "pbp-thewaitressband"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Nadia DiGiallonardo"
+      person_id: "83295"
+    - department: "music"
+      role: "Associate Musical Supervisor"
+      name: "Adam Michael Kaufman"
+      person_id: "806"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jessie Nelson"
+      person_id: "55285"
     - department: "direction"
       role: "associate choreographer"
       name: "Abbey O'Brien"
@@ -704,6 +846,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jennifer Reiser"
       person_id: "pbp-jenniferreiser"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Suttirat Anne Larlarb"
+      person_id: "ibdbp-suttiratannelarlarb"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Wig & Make-up Design"
+      name: "Rachel Padula Shufelt"
+      person_id: "90862"
+    - department: "design"
+      role: "Wig & Make-up Design"
+      name: "Jason Allen"
+      person_id: "53103"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martin Schnellinger"
+      person_id: "pbp-martinschnellinger"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jerome K. Martin"
+      person_id: "ibdbp-jeromekmartin"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elizabeth Donelan"
+      person_id: "ibdbp-elizabethdonelan"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jennifer Reiser"
+      person_id: "pbp-jenniferreiser"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -762,6 +956,15 @@ people:
     - role: "Executive Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
+    - role: "Producer"
+      name: "Benjamin Simpson & Joseph Longthorne/Shira Friedman"
+      person_id: "ibdbp-benjaminsimpsonjosephlongthorneshirafriedman"
+    - role: "Producer"
+      name: "The American Repertory Theatre"
+      person_id: "ibdbp-theamericanrepertorytheatre"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -850,6 +1053,27 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "Company Manager"
+      name: "Eduardo M. Castro"
+      person_id: "ibdbp-eduardomcastro"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "Casting"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting"
+      name: "Patrick Goodwin C.S.A."
+      person_id: "87185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Piano"
       performer: "Nadia DiGiallonardo"
@@ -2397,10 +2621,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2511,15 +2735,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Becky | Tiffany Mann | Understudy/Swing |
 | Becky | Charity Angel Dawson | Understudy/Swing |
+| Becky | Anastacia McCleskey | Understudy/Swing |
 | Becky | Molly Hager | Understudy/Swing |
+| Becky | Dayna Jarae Dantzler | Understudy/Swing |
+| Cal | Law Terrell Dunford | Understudy/Swing |
 | Cal | Thay Floyd | Understudy/Swing |
+| Dawn | Kayla Davion | Understudy/Swing |
+| Dawn | Jessie Hooker-Bailey | Understudy/Swing |
+| Dr. Pomatter, Earl | Matt DeAngelis | Understudy/Swing |
+| Dr. Pomatter, Earl | Dan Tracy | Understudy/Swing |
 | Dr. Pomatter; Earl | Ryan Vasquez | Understudy/Swing |
+| Jenna | Keri René Fuller | Understudy/Swing |
 | Jenna; Dawn | Stephanie Torns | Understudy/Swing |
+| Joe | Joe Cassidy | Understudy/Swing |
+| Joe | Benny Elledge | Understudy/Swing |
 | Ogie | Jeremy Morse | Understudy/Swing |
+| Ogie | Tyrone Davis, Jr. | Understudy/Swing |
 | Swing; Dr. Pomatter; Earl; Ogie | Henry Gottfried | Understudy/Swing |
 | Swing; Jenna; Dawn | Ragan Pharris | Understudy/Swing |
 | Swing; Joe; Cal | Max Kumangai | Understudy/Swing |
+| Understudy/Swing | Brandon Kalm | Understudy/Swing |
+| Understudy/Swing | Andrew Fitch | Understudy/Swing |
+| Understudy/Swing | Arica Jackson | Understudy/Swing |
+| Understudy/Swing | Olivia Phillip | Understudy/Swing |
+| Understudy/Swing | Geoffrey Kidwell | Understudy/Swing |
+| Understudy/Swing | Molly Jobe | Understudy/Swing |
+| Understudy/Swing | Tiffany Denise Hobbs | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2577,8 +2820,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Adam Michael Kaufman |
 | Associate Music Supervisor | Adam Michael Kaufman |
+| Associate Musical Supervisor | Adam Michael Kaufman |
+| Composer | Sara Bareilles |
 | Conductor | Nadia DiGiallonardo |
+| Lyricist | Sara Bareilles |
+| Music orchestrated by | Sara Bareilles, The Waitress Band |
 | Musical Director | Nadia DiGiallonardo |
+| Musical Supervisor | Nadia DiGiallonardo |
 | Orchestrations | Sara Bareilles, The Waitress Band |
 | music supervisor and arrangements | Nadia DiGiallonardo |
 | orchestrator | Sara Bareilles |
@@ -2601,17 +2849,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Elizabeth Donelan |
 | Assistant Costume Designer | Lizzie Donelan |
+| Assistant Lighting Design | Jennifer Reiser |
 | Assistant Lighting Designer | Jennifer Reiser |
+| Assistant Scenic Design | Jerome K. Martin, Lauren Alvarez |
 | Assistant Scenic Designer | Jerome Martin, Lauren Alvarez |
+| Associate Costume Design | Martin Schnellinger |
 | Associate Costume Designer | Martin Schnellinger |
+| Associate Lighting Design | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
+| Associate Scenic Design | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Associate Sound Designer/Programmer | Drew Levy |
 | Costume Design | Suttirat Larlarb |
+| Costume Designer | Suttirat Anne Larlarb |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
+| Scenic Designer | Scott Pask |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | Wig & Make Up Design | Jason Allen, Rachel Padula Shufelt |
+| Wig & Make-up Design | Jason Allen, Rachel Padula Shufelt |
 | costume designer | Suttirat Larlarb |
 | lighting designer | Christopher Akerlind |
 | set designer | Scott Pask |
@@ -2624,7 +2883,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Brett England, Daniel M Posener |
 | Executive Producer | Alecia Parker |
-| Producer | 42nd.club/Square 1 Theatrics, A.C. Orange International, American Repertory Theater, Barry &amp; Fran Weissler, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, David I. Berley, Independent Presenters Network, JAM Theatricals, Ken Schur, Marisa Sechrest, Michael Roiff, Norton and Elayne Herrick, Peter May |
+| Producer | 42nd.club/Square 1 Theatrics, A.C. Orange International, American Repertory Theater, Barry & Fran Weissler, Barry &amp; Fran Weissler, Benjamin Simpson & Joseph Longthorne/Shira Friedman, Benjamin Simpson &amp; Joseph Longthorne/Shira Friedman, David I. Berley, Independent Presenters Network, JAM Theatricals, Ken Schur, Marisa Sechrest, Michael Roiff, Norton and Elayne Herrick, Peter May, The American Repertory Theatre |
 | associate producer | Daniel M Posener |
 | executive producer | Alecia Parker |
 | producer | Fran Weissler |
@@ -2633,16 +2892,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM, SpotCo |
+| Advertising | RPM, SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Becky Fleming, Marian DeWitt |
 | Associate General Manager | Amanda Murray |
-| Casting | Patrick Goodwin |
-| Company Manager | Dave Harris, Eduardo Castro, Katie Pope, Kelly Ann Gray, Marion Taylor |
+| Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
+| Company Manager | Dave Harris, Eduardo Castro, Eduardo M. Castro, Katie Pope, Kelly Ann Gray, Marion Taylor |
 | General Manager | BJ Holt |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | ARTHOUSE |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod, Lana Picciano |
-| Production Stage Manager | Becky Fleming |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod, Lana Picciano |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Becky Fleming, Thomas J Gates |
 | Stage Manager | Becky Fleming, Matthew Lacey, Rebecca Azenberg, Sherry Cohen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Telsey + Company |
@@ -2756,6 +3016,7 @@ Jenna …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waitress (musical)](https://en.wikipedia.org/wiki/Waitress_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/waitress-502861): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

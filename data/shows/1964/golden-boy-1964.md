@@ -338,6 +338,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anna"
+      performer: "Jeannette DuBois"
+      person_id: "54075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Neal"
+      person_id: "97962"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Lorna Moon"
       performer: "Sheila Sullivan"
@@ -405,6 +419,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eddie Satin"
+      performer: "Louis Gossett"
+      person_id: "69100"
+      covers: null
+      start: null
+      end: null
+    - character: "Lopez"
+      performer: "Buck Heller"
+      person_id: "13355"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry"
+      performer: "Stephen Taylor"
+      person_id: "101413"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -448,10 +480,30 @@ people:
       role: "Music Orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "source material (based on play)"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -500,6 +552,26 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Projections devised by"
+      name: "Richard Pilbrow"
+      person_id: "93041"
   producers:
     - role: "associate producer"
       name: "George Platt"
@@ -577,7 +649,17 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
-  orchestra: []
+    - role: "Business Administrator for Mr. Elkins"
+      name: "Bill Levine"
+      person_id: "11188"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+  orchestra:
+    - instrument: "Wurlitzer Grand Piano used on stage through special arrangement with"
+      performer: "The Wurlitzer Company"
+      person_id: "ibdbp-thewurlitzercompany"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Nat Horne"
@@ -692,7 +774,6 @@ flags:
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -748,6 +829,7 @@ No pre-Broadway engagement recorded.
 | Al; Ensemble | Albert Popwell |
 | Anna | Jeanette Du Bois |
 | Anna | Jeanette Dubois |
+| Anna | Jeannette DuBois |
 | Benny | Benny Payne |
 | Drake | Don Crabtree |
 | Driscoll; Ensemble; Reporter | Bob Daley |
@@ -768,6 +850,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Baayork Lee |
 | Ensemble | Ralph Vucci |
 | Ensemble | Robin Miller |
+| Ensemble | Sally Neal |
 | Ensemble | Sandy Neal |
 | Ensemble/Other Roles | Lamont Washington |
 | Ensemble; Hoodlum | Buck Heller |
@@ -798,13 +881,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Anna | Amy Rousselle | Understudy/Swing |
 | Drake; Driscoll | Bob Daley | Understudy/Swing |
+| Eddie Satin | Louis Gossett | Understudy/Swing |
 | Eddie Satin | Louis Gossett, Jr. | Understudy/Swing |
 | Frank; Ronnie | Albert Popwell | Understudy/Swing |
 | Joe Wellington | Lamont Washington | Understudy/Swing |
+| Lopez | Buck Heller | Understudy/Swing |
 | Lopez | Harold Pierson | Understudy/Swing |
 | Lorna Moon | Sheila Sullivan | Understudy/Swing |
 | Mr. Wellington | Maxwell Glanville | Understudy/Swing |
 | Roxy Gottlieb; Tokio | Ralph Vucci | Understudy/Swing |
+| Terry | Stephen Taylor | Understudy/Swing |
 | Terry | Baayork Lee | Understudy/Swing |
 | Tom Moody | Don Crabtree | Understudy/Swing |
 
@@ -826,8 +912,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Joyce Brown |
+| Composer | Charles Strouse |
 | Conductor | Joyce Brown |
+| Lyricist | Lee Adams |
 | Music Orchestrator | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Elliot Lawrence |
 | assistant musical director | Joyce Brown |
 | composer | Charles Strouse |
@@ -852,9 +941,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Projection Design | Tony Walton |
+| Projection Designer | Tony Walton |
+| Projections devised by | Richard Pilbrow |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | lighting designer | Tharon Musser |
 | settings/costumes/projections | Tony Walton |
 
@@ -872,8 +966,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bruce W Stark, Ralph Vucci, Vincent Lynne |
+| Business Administrator for Mr. Elkins | Bill Levine |
 | Company Manager | Sam Pagliaro |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
@@ -891,7 +986,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Wurlitzer Grand Piano used on stage through special arrangement with | The Wurlitzer Company |
 
 ## Other Credits
 
@@ -937,7 +1034,6 @@ A black boxer falls for his manager's white girlfriend in this musical adaptatio
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -949,4 +1045,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Boy (musical)](https://en.wikipedia.org/wiki/Golden_Boy_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/golden-boy-majestic-theatre-vault-0000007841): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/golden-boy-3220): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

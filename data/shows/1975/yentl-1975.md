@@ -341,6 +341,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Yachna, Pesheh, Frumka"
+      performer: "Mary Ellen Ashley"
+      person_id: "75733"
+      covers: null
+      start: null
+      end: null
+    - character: "Rivka"
+      performer: "Elaine Grollman"
+      person_id: "28877"
+      covers: null
+      start: null
+      end: null
+    - character: "Yachna, Necheleh"
+      performer: "Sonia Zomina"
+      person_id: "pbp-soniazomina"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -350,6 +368,10 @@ people:
       person_id: "78018"
     - department: "music"
       role: "Incidental Music"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Incidental music by"
       name: "Mel Marvin"
       person_id: "78018"
     - department: "writing"
@@ -404,6 +426,22 @@ people:
       role: "Hair Designer"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik Moreton"
+      person_id: "87284"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -428,7 +466,7 @@ people:
       person_id: "pbp-mrsvictorhpotamkin"
     - role: "Original Producer"
       name: "The Chelsea Theatre Center of Brooklyn"
-      person_id: "pbp-thechelseatheatrecenterofbrooklyn"
+      person_id: "ibdbp-thechelseatheatrecenterofbrooklyn"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -466,6 +504,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Stage Manager"
+      name: "Clint Jakeman"
+      person_id: "19144"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -673,10 +717,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -766,6 +810,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mordecai; Reb Todrus | Herman O Arbeit | Understudy/Swing |
 | Reb Alter; The Rabbi; Wedding Jester; Zelig | Bernie Passeltiner | Understudy/Swing |
 | Reb Nata | Leland Moss | Understudy/Swing |
+| Rivka | Elaine Grollman | Understudy/Swing |
+| Yachna, Necheleh | Sonia Zomina | Understudy/Swing |
+| Yachna, Pesheh, Frumka | Mary Ellen Ashley | Understudy/Swing |
 | Yentl | Robin Bartlett | Understudy/Swing |
 
 ## Cast Replacements
@@ -786,6 +833,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Mel Marvin |
+| Incidental music by | Mel Marvin |
 | composer (incidental music) | Mel Marvin |
 
 ## Direction and Choreography
@@ -800,9 +848,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
-| Hair Designer | Patrik D Moreton |
+| Costume Designer | Carrie F Robbins |
+| Hair Designer | Patrik D Moreton, Patrik Moreton |
 | Lighting Design | William Mintzer |
+| Lighting Designer | William Mintzer |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Carrie F Robbins |
 | hair designer | Patrik Moreton |
 | lighting designer | William Mintzer |
@@ -822,10 +873,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | Gino Giglio |
 | General Manager | Paul B Berkowsky |
 | General Press Representative | Betty Lee Hunt |
+| Production Stage Manager | Clint Jakeman |
 | Stage Manager | Clint Jakeman, Richard Manheim |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Gino Giglio |
@@ -891,5 +943,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Yentl (play)](https://en.wikipedia.org/wiki/Yentl_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/yentl-3762): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reverend Mosely"
+      performer: "Lou Leabengula Myers"
+      person_id: "ibdbp-louleabengulamyers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Understudy"
       performer: "Jerry Cleveland"
@@ -219,6 +226,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy"
+      performer: "Lou Leabengula Myers"
+      person_id: "ibdbp-louleabengulamyers"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -262,6 +275,18 @@ people:
       role: "Costume Design"
       name: "Mary Mease Warren"
       person_id: "76101"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary Mease Warren"
+      person_id: "76101"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,6 +294,9 @@ people:
     - role: "Producer"
       name: "Negro Ensemble Company"
       person_id: "pbp-negroensemblecompany"
+    - role: "Producer"
+      name: "The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders)"
+      person_id: "ibdbp-thenegroensemblecompanydouglasturnerwardroberthooksandgerald"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -382,10 +410,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -430,6 +458,7 @@ No pre-Broadway engagement recorded.
 | Milton Edwards | Moses Gunn |
 | Nate Edwards | Charles Brown |
 | Reverend Mosely | Lou Myers |
+| Reverend Mosely | Lou Leabengula Myers |
 | Sam Greene | Carl Crudup |
 | Understudy | Bill Cobbs |
 | Understudy | Jerry Cleveland |
@@ -450,6 +479,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Bebe Drake Hooks | Understudy/Swing |
 | Understudy | Roland Sanchez | Understudy/Swing |
 | Understudy | Samm Art Williams | Understudy/Swing |
+| Understudy | Lou Leabengula Myers | Understudy/Swing |
 | Understudy | Petronia | Understudy/Swing |
 
 ## Cast Replacements
@@ -476,8 +506,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Mease Warren |
+| Costume Designer | Mary Mease Warren |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | costume designer | Mary Mease Warren |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -486,7 +519,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Negro Ensemble Company |
+| Producer | Negro Ensemble Company, The Negro Ensemble Company (Douglas Turner Ward, Robert Hooks and Gerald S. Krone, Founders) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -556,5 +589,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-first-breeze-of-summer-3750): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

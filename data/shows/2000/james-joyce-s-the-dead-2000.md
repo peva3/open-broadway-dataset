@@ -270,6 +270,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mary Jane Morkan, Miss Molly Ivors"
+      performer: "Jennifer Lee Andrews"
+      person_id: "54561"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Julia Morkan, Aunt Kate Morkan, Mrs. Malins"
+      performer: "Alice Cannon"
+      person_id: "3185"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily, Rita, Young Julia Morkan"
+      performer: "Russell Arden Koplin"
+      person_id: "pbp-russellardenkoplin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -301,6 +319,14 @@ people:
       role: "Orchestrations"
       name: "Shaun Davey"
       person_id: "99570"
+    - department: "music"
+      role: "Composer"
+      name: "Shaun Davey"
+      person_id: "99570"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Shaun Davey"
+      person_id: "99570"
     - department: "writing"
       role: "source material (based on story)"
       name: "James Joyce"
@@ -317,6 +343,10 @@ people:
       role: "Playwrights Horizons Artistic Director"
       name: "Tim Sanford"
       person_id: "pbp-timsanford"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Nelson"
+      person_id: "93005"
     - department: "direction"
       role: "choreographer"
       name: "Seán Curran"
@@ -369,6 +399,26 @@ people:
       role: "Assistant Costume Design"
       name: "MaryAnn D Smith"
       person_id: "76366"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -449,6 +499,12 @@ people:
     - role: "Advertising"
       name: "Wilner Advertising"
       person_id: "111871"
+    - role: "Company Manager"
+      name: "Edward J Nelson"
+      person_id: "28009"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
   orchestra:
     - instrument: "flute"
       performer: "Shinkai"
@@ -495,6 +551,10 @@ people:
       person_id: "105551"
       chair: null
     - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Violinist"
       performer: "Louise Owen"
       person_id: "69572"
       chair: null
@@ -895,10 +955,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -968,11 +1028,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Aunt Julia Morkan, Aunt Kate Morkan, Mrs. Malins | Alice Cannon | Understudy/Swing |
 | Aunt Julia Morkan; Aunt Kate Morkan; Mrs. Malins | Patricia Kilgarriff | Understudy/Swing |
 | Bartell D'Arcy; Mr. Browne | Gannon McHale | Understudy/Swing |
 | Freddy Malins; Gabriel Conroy | Sean Cullen | Understudy/Swing |
 | Gretta Conroy | Anne Runolfsson | Understudy/Swing |
+| Lily, Rita, Young Julia Morkan | Russell Arden Koplin | Understudy/Swing |
 | Lily; Rita; Young Julia Morkan | Angela Christian | Understudy/Swing |
+| Mary Jane Morkan, Miss Molly Ivors | Jennifer Lee Andrews | Understudy/Swing |
 | Mary Jane Morkan; Miss Molly Ivors | Donna Lynne Champlin | Understudy/Swing |
 | Michael | Brandon Sean Wardell | Understudy/Swing |
 
@@ -993,7 +1056,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Deborah Abramson |
+| Composer | Shaun Davey |
 | Conductor | Charles Prince |
+| Music orchestrated by | Shaun Davey |
 | Musical Director | Charles Prince |
 | Orchestrations | Shaun Davey |
 | associate musical director | Deborah Abramson |
@@ -1014,10 +1079,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Paul Huntley |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
+| Scenic Designer | David Jenkins |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Jennifer Tipton |
 | sound designer | Scott Lehrer |
@@ -1039,10 +1109,11 @@ No guest appearances recorded.
 | Advertising | Wilner Advertising |
 | Assistant Stage Manager | Henry Meiman |
 | Casting | James Calleri, Mark Bennett |
+| Company Manager | Edward J Nelson |
 | General Manager | Edward J Nelson, Lynn Landis |
 | General Press Representative | The Publicity Office |
 | Marketing | The Karpel Group |
-| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | Daniel Da Silva |
 | casting | James Calleri |
@@ -1064,6 +1135,7 @@ No guest appearances recorded.
 | Percussion | Tom Partington |
 | Piano | Deborah Abramson |
 | Violin | Louise Owen |
+| Violinist | Louise Owen |
 | flute | Shinkai |
 | guitar | Steve Benson |
 | oboe/english horn | Jackie Leclair |
@@ -1152,6 +1224,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [James Joyce's The Dead](https://en.wikipedia.org/wiki/James_Joyce%27s_The_Dead) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/james-joyces-the-dead-12479): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

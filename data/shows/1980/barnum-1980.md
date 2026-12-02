@@ -356,6 +356,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Amos Scudder, Edgar Templeton"
+      performer: "Leonard John Crofoot"
+      person_id: "66398"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherwood Stratton"
+      performer: "Terrence V Mann"
+      person_id: "103499"
+      covers: null
+      start: null
+      end: null
+    - character: "Phineas Taylor Barnum"
+      performer: "Jess Richards"
+      person_id: "55086"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "S.J. Davis"
+      person_id: "ibdbp-sjdavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Fred Feldt"
+      person_id: "pbp-fredfeldt"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Colleen Flynn"
+      person_id: "pbp-colleenflynn"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Thumb"
+      performer: "Fred Garbo Garver"
+      person_id: "pbp-fredgarbogarver"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Scudder"
+      performer: "Steven Michael Harris"
+      person_id: "101690"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Robert Hoshour"
+      person_id: "94265"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherwood Stratton"
+      performer: "R. J. Lewis"
+      person_id: "pbp-rjlewis"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Navarre Matlovsky"
+      person_id: "83993"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Jerry Mitchell"
+      person_id: "54992"
+      covers: null
+      start: null
+      end: null
+    - character: "Chairy Barnum, Jenny Lind"
+      performer: "Sophie Schwab"
+      person_id: "100627"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -395,8 +473,32 @@ people:
       role: "Vocal Arrangements"
       name: "Jeremy Stone"
       person_id: "54757"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jeremy Stone"
+      person_id: "54757"
     - department: "writing"
       role: "bookwriter"
+      name: "Mark Bramble"
+      person_id: "74590"
+    - department: "writing"
+      role: "Book Writer"
       name: "Mark Bramble"
       person_id: "74590"
     - department: "direction"
@@ -415,6 +517,10 @@ people:
       role: "Musical Staging"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John Mineo"
+      person_id: "58173"
     - department: "design"
       role: "lighting designer"
       name: "Craig Miller"
@@ -455,6 +561,26 @@ people:
       role: "Hair Design"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (in association with)"
       name: "Irvin Feld"
@@ -474,6 +600,12 @@ people:
     - role: "Producer"
       name: "Lois F Rosenfield"
       person_id: "68320"
+    - role: "Associate Producer"
+      name: "Steven A. Greenberg"
+      person_id: "pbp-stevenagreenberg"
+    - role: "Associate Producer"
+      name: "Michael Scharf"
+      person_id: "pbp-michaelscharf"
   crew:
     - role: "press representative"
       name: "David Powers"
@@ -526,6 +658,9 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -916,10 +1051,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -999,16 +1134,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Amos Scudder | Steven Michael Harris | Understudy/Swing |
+| Amos Scudder, Edgar Templeton | Leonard John Crofoot | Understudy/Swing |
 | Amos Scudder; Edgar Templeton | Leonard Crofoot | Understudy/Swing |
+| Chairy Barnum, Jenny Lind | Sophie Schwab | Understudy/Swing |
 | Chairy Barnum; Jenny Lind | SuEllen Estey | Understudy/Swing |
 | Chester Lyman | Bruce Robertson | Understudy/Swing |
 | Ensemble | Bradley Steven Fields | Understudy/Swing |
+| Ensemble | Jerry Mitchell | Understudy/Swing |
+| Ensemble | Navarre Matlovsky | Understudy/Swing |
+| Ensemble | Robert Hoshour | Understudy/Swing |
+| Ensemble | S.J. Davis | Understudy/Swing |
+| Ensemble | Colleen Flynn | Understudy/Swing |
+| Ensemble | Fred Feldt | Understudy/Swing |
 | Humbert Morrissey; Julius Goldschmidt; Ringmaster | Dirk Lumbard | Understudy/Swing |
 | Joice Heth | Mary Testa | Understudy/Swing |
 | Mrs. Sherwood Stratton; Susan B. Anthony | Barbara Nadel | Understudy/Swing |
 | Phineas Taylor Barnum | Harvey Evans | Understudy/Swing |
+| Phineas Taylor Barnum | Jess Richards | Understudy/Swing |
 | Sherwood Stratton | Terrence Mann | Understudy/Swing |
+| Sherwood Stratton | Terrence V Mann | Understudy/Swing |
+| Sherwood Stratton | R. J. Lewis | Understudy/Swing |
 | Tom Thumb | Edward T Jacobs | Understudy/Swing |
+| Tom Thumb | Fred Garbo Garver | Understudy/Swing |
 | Wilton | Kelly Walters | Understudy/Swing |
 
 ## Cast Replacements
@@ -1040,9 +1188,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cy Coleman |
+| Lyricist | Michael Stewart |
 | Music Orchestrations | Hershy Kay |
 | Musical Director | Peter Howard |
+| Orchestrator | Hershy Kay |
 | Vocal Arrangements | Cy Coleman, Jeremy Stone |
+| Vocal arrangements by | Cy Coleman, Jeremy Stone |
 | composer | Cy Coleman |
 | lyricist | Michael Stewart |
 | musical director | Peter Howard |
@@ -1053,6 +1205,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John Mineo |
 | Director | Joe Layton |
 | Musical Staging | Joe Layton |
 | assistant to the director | John Mineo |
@@ -1063,10 +1216,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Craig Miller |
@@ -1077,6 +1235,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Michael Scharf, Steven A. Greenberg |
 | Producer | Cy Coleman, Judy Gordon, Lois F Rosenfield, Maurice Rosenfield |
 | producer | Lois F Rosenfield |
 | producer (in association with) | Irvin Feld |
@@ -1085,7 +1244,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Assistant Stage Manager | Michael Mann |
 | Casting | Howard Feuer, Jeremy Ritzer |
 | Company Manager | Susan Bell |
@@ -1181,5 +1340,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barnum (musical)](https://en.wikipedia.org/wiki/Barnum_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/barnum-st-james-theatre-vault-0000004184): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/barnum-3949): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

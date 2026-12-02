@@ -709,6 +709,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Longstreet"
+      performer: "Bobby Story"
+      person_id: "ibdbp-bobbystory"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -721,6 +728,18 @@ people:
       role: "Musical Director"
       name: "Raymond Hubbell"
       person_id: "91723"
+    - department: "music"
+      role: "Composer"
+      name: "Raymond Hubbell"
+      person_id: "91723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anne Caldwell"
+      person_id: "5786"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clyde North"
+      person_id: "19220"
     - department: "direction"
       role: "director"
       name: "Paul Dickey"
@@ -755,6 +774,14 @@ people:
       person_id: "60074"
     - department: "design"
       role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mabel E Johnston"
       person_id: "70978"
   producers:
@@ -927,6 +954,7 @@ No pre-Broadway engagement recorded.
 | Miss Buskminster | Lelia McGuire |
 | Miss Fairweather | Katherine Sacker |
 | Miss Glendening | Muriel Manners |
+| Miss Longstreet | Bobby Story |
 | Miss Maywood | Marge Lafayette |
 | Miss Nembury | Eunice Hall |
 | Miss Northcliffe | Edith Maeborne |
@@ -966,6 +994,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Raymond Hubbell |
+| Lyricist | Anne Caldwell |
 | Musical Director | Raymond Hubbell |
 | musical director | Raymond Hubbell |
 
@@ -983,7 +1013,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mabel E Johnston |
+| Costume Designer | Mabel E Johnston |
 | Scenic Design | Joseph Urban |
+| Scenic Designer | Joseph Urban |
 | costume designer | Mabel E Johnston |
 | scenic designer | Joseph Urban |
 
@@ -1044,3 +1076,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/yours-truly-10217): opening-night credits, orchestra and understudies.

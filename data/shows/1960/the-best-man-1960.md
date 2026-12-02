@@ -225,6 +225,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arthur Hockstader, Senator Carlin"
+      performer: "Tom Gorman"
+      person_id: "105410"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Reporter"
+      performer: "Lewis Steel"
+      person_id: "pbp-lewissteel"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Cantwell, Bill Blades"
+      performer: "Arthur Storch"
+      person_id: "7327"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -244,6 +262,10 @@ people:
       role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Morosco Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -288,6 +310,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Ming Cho Lee"
       person_id: "80250"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -589,6 +627,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alice Russell; Mabel Cantwell | Barbara Berjer | Understudy/Swing |
+| Arthur Hockstader, Senator Carlin | Tom Gorman | Understudy/Swing |
 | Arthur Hockstader; Senator Carlin | Howard Fischer | Understudy/Swing |
 | Assistant to Dick Jensen; Third Reporter | Ruth Tobin | Understudy/Swing |
 | Bill Blades; Joseph Cantwell | Tony Bickley | Understudy/Swing |
@@ -596,7 +635,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Artinian; Sheldon Marcus | Tom McDermott | Understudy/Swing |
 | First Reporter | Mitchell Erickson | Understudy/Swing |
 | Fourth Reporter | John Dorrin | Understudy/Swing |
+| Joseph Cantwell, Bill Blades | Arthur Storch | Understudy/Swing |
 | Mrs. Gamadge | Ruth Maynard | Understudy/Swing |
+| Second Reporter | Lewis Steel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -624,6 +665,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Joseph Anthony |
+| Morosco Theatre Managing Director | Louis A Lotito |
 | director | Joseph Anthony |
 
 ## Design
@@ -632,10 +674,14 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Hugh Hardy, Ming Cho Lee |
 | Associate Lighting Design | John Harvey |
+| Associate Scenic Design | John Harvey |
 | Associate Scenic Designer | John Harvey |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | associate scenic designer | John Harvey |
 | costume designer | Theoni V Aldredge |
@@ -721,4 +767,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Man (play)](https://en.wikipedia.org/wiki/The_Best_Man_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-man-morosco-theatre-vault-0000002426): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-best-man-2196): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

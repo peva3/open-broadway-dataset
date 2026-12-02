@@ -264,6 +264,34 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Maura Smollover"
+      person_id: "77054"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Greg Bolton"
+      person_id: "ibdbp-gregbolton"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Kristina Watson"
+      person_id: "64178"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -320,6 +348,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,10 +481,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -549,10 +580,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Costume Designer | Kristina Watson |
+| Assistant to Scenic Designer | Greg Bolton, Maura Smollover |
 | Costume Design | Zack Brown |
+| Costume Designer | Zack Brown |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | assistant to costume designer | Kristina Watson |
 | assistant to scenic designer | Maura Smollover |
 | costume designer | Zack Brown |
@@ -570,7 +607,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Cathy Perry, Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Cathy Perry, Don Josephson, The Blaine Thompson Agency |
 | Associate Company Manager | Alan Wasser |
 | Casting | Lynn Kressel |
 | Company Manager | William Conn |
@@ -644,5 +681,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tartuffe](https://en.wikipedia.org/wiki/Tartuffe) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000013265): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tartuffe-4012): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

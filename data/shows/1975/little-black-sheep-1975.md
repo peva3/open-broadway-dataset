@@ -133,6 +133,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Father Finley, Willie Schmidt, Henry Morlino"
+      performer: "Tom Toner"
+      person_id: "105643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +190,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -197,6 +215,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -255,6 +276,9 @@ people:
     - role: "NYSF Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "NYSF Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,6 +379,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Father Finley, Willie Schmidt, Henry Morlino | Tom Toner | Understudy/Swing |
 | Father Finley; Henry Morlino; Willie Schmidt | Thomas Toner | Understudy/Swing |
 | Jack Hassler; Johnnie Rock | Will Lyman | Understudy/Swing |
 | Michael George; Vinnie Caputo | Douglas Jones | Understudy/Swing |
@@ -385,8 +410,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Mitchell |
@@ -396,7 +424,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -404,7 +432,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| NYSF Advertising | Don Josephson, The Blaine Thompson Agency |
+| NYSF Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
@@ -464,3 +492,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-black-sheep-3746): opening-night credits, orchestra and understudies.

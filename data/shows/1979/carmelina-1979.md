@@ -412,8 +412,28 @@ people:
       role: "Vocal Arrangements"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Maurice Levine"
+      person_id: "77183"
     - department: "writing"
       role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joseph Stein"
       person_id: "60043"
     - department: "direction"
@@ -452,6 +472,22 @@ people:
       role: "Sound Design"
       name: "John McClure"
       person_id: "58098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John McClure"
+      person_id: "58098"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -471,6 +507,9 @@ people:
     - role: "Producer"
       name: "Whitehead-Stevens"
       person_id: "pbp-whiteheadstevens"
+    - role: "Producer"
+      name: "Jujamcyn Theaters (under the direction of Richard G. Wolff, President)"
+      person_id: "ibdbp-jujamcyntheatersunderthedirectionofrichardgwolffpresident"
   crew:
     - role: "company manager"
       name: "David Hedges"
@@ -609,10 +648,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -717,9 +756,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Fred Manzella |
+| Composer | Burton Lane |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | Don Jennings |
 | Orchestrator | Hershy Kay |
 | Vocal Arrangements | Maurice Levine |
+| Vocal arrangements by | Maurice Levine |
 | assistant conductor | Fred Manzella |
 | composer | Burton Lane |
 | dance music arranger | David Krane |
@@ -742,16 +784,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | John McClure |
+| Sound Designer | John McClure |
 | costume designer | Donald Brooks |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | J. W. Fisher, Joan Cullman, Jujamcyn Theaters, Roger L Stevens, Whitehead-Stevens |
+| Producer | J. W. Fisher, Joan Cullman, Jujamcyn Theaters, Jujamcyn Theaters (under the direction of Richard G. Wolff, President), Roger L Stevens, Whitehead-Stevens |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -831,5 +877,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carmelina](https://en.wikipedia.org/wiki/Carmelina) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/carmelina-3932): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

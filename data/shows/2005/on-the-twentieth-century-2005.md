@@ -478,6 +478,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Photographer"
+      performer: "Robert H Fowler"
+      person_id: "94186"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -510,6 +517,18 @@ people:
       role: "Additional Orchestrations"
       name: "Jesse C Vargas"
       person_id: "55097"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
     - department: "writing"
       role: "source material (based on play)"
       name: "Bruce Milholland"
@@ -522,6 +541,14 @@ people:
       role: "Concert Adaptation"
       name: "Tim Pinckney"
       person_id: "104985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -606,6 +633,30 @@ people:
       role: "Associate Costume Design"
       name: "Jeff Johnson Doherty"
       person_id: "54186"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Bevenger"
+      person_id: "93587"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Jon Jordan"
+      person_id: "59035"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Make Up For Ever"
+      person_id: "pbp-makeupforever"
   producers:
     - role: "executive producer"
       name: "Andrew Kato"
@@ -628,6 +679,9 @@ people:
     - role: "Executive Producer"
       name: "Andrew Kato"
       person_id: "4730"
+    - role: "Producer"
+      name: "The Actors'+Fund of+America"
+      person_id: "103664"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -719,6 +773,48 @@ people:
     - role: "Advertising"
       name: "Frank Verlizzo"
       person_id: "36044"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Stage Manager"
+      name: "Marti McIntosh"
+      person_id: "75194"
+    - role: "Stage Manager"
+      name: "Stephen Gruse"
+      person_id: "101282"
+    - role: "Stage Manager"
+      name: "Rina L Saltzman"
+      person_id: "93420"
+    - role: "Stage Manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "Stage Manager"
+      name: "Alissa Zulvergold"
+      person_id: "3618"
+    - role: "Stage Manager"
+      name: "Kerry B. Riffle"
+      person_id: "pbp-kerrybriffle"
+    - role: "Stage Manager"
+      name: "Amber Wedin"
+      person_id: "4228"
+    - role: "Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
+    - role: "Stage Manager"
+      name: "Alexis Gitman"
+      person_id: "ibdbp-alexisgitman"
+    - role: "Stage Manager"
+      name: "Dawn O'Conner"
+      person_id: "ibdbp-dawnoconner"
+    - role: "Stage Manager"
+      name: "James Valletti"
+      person_id: "52241"
+    - role: "Stage Manager"
+      name: "Townsend Teague"
+      person_id: "106038"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -843,6 +939,10 @@ people:
     - instrument: "Violin"
       performer: "Rick Dolan"
       person_id: "93315"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley D. Horne"
+      person_id: "ibdbp-ashleydhorne"
       chair: null
   replacements: []
   guest_appearances: []
@@ -993,6 +1093,7 @@ No pre-Broadway engagement recorded.
 | Performer | Mayumi Miguel |
 | Performer | Megan Sikora |
 | Photographer | Robert Fowler |
+| Photographer | Robert H Fowler |
 | Photographer | Bret Hanna-Shuford |
 | Porter | Brad Bradley |
 | Porter | Christopher Windom |
@@ -1019,7 +1120,9 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Jesse C Vargas |
 | Associate Musical Director | Steve Marzullo |
+| Composer | Cy Coleman |
 | Conductor | Seth Rudetsky |
+| Lyricist | Adolph Green, Betty Comden |
 | Musical Director | Seth Rudetsky |
 | composer | Cy Coleman |
 | lyricist | Adolph Green |
@@ -1043,11 +1146,17 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Costume Design | Jeff Johnson Doherty |
 | Costume Design | Rob Bevenger |
+| Costume Designer | Rob Bevenger |
 | Hair and Wig Design | Jon Jordan |
+| Hair and Wig Design by | Jon Jordan |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Make-Up Design | Make Up For Ever |
+| Make-up Designer | Make Up For Ever |
 | Scenic Design | Paul Weimer |
+| Scenic Designer | Paul Weimer |
 | Sound Design | Scott Stauffer |
+| Sound Designer | Scott Stauffer |
 | associate costume designer | Jeff Johnson Doherty |
 | costume designer | Rob Bevenger |
 | hair and wig designer | Jon Jordan |
@@ -1063,7 +1172,7 @@ No guest appearances recorded.
 | Artistic Producer | Seth Rudetsky |
 | Consulting Producer | Catherine Cooke |
 | Executive Producer | Andrew Kato |
-| Producer | The Entertainment Community Fund |
+| Producer | The Actors'+Fund of+America, The Entertainment Community Fund |
 | artistic producer | Seth Rudetsky |
 | consulting producer | Catherine Cooke |
 | executive producer | Andrew Kato |
@@ -1072,14 +1181,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff |
+| Advertising | Eliran Murphy Group, Frank Verlizzo, Jeff Matisoff, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Jason Truitt, Karen Monkel, Mary Kathryn Flynt, Susan Davison |
 | Casting Consultant | Mark Simon |
 | Event Marketing | Adam Jay, HHC Marketing |
 | Press Representative | Jeremy Shaffer, Shaffer Coyle Public Relations |
 | Production Stage Manager | Bernita Robinson |
 | Props Design | David Masenheimer, Jerry Marshall |
-| Stage Manager | Alex Lyu Volckhausen, Bradley Crews, Janet Friedman, Marci Glotzer, Michael Wilhoite, Rachel Wolff, Samuel-Moses Jones, Sarah Tschirpke, Sherry Cohen |
+| Stage Manager | Alex Lyu Volckhausen, Alexis Gitman, Alissa Zulvergold, Amber Wedin, Bradley Crews, David Sugarman, Dawn O'Conner, James Valletti, Janet Friedman, Justin Scribner, Kerry B. Riffle, Marci Glotzer, Marti McIntosh, Michael Pule, Michael Wilhoite, Rachel Wolff, Rina L Saltzman, Samuel-Moses Jones, Sarah Tschirpke, Sherry Cohen, Stephen Gruse, Townsend Teague |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jason Truitt |
 | casting consultant | Mark Simon |
@@ -1101,7 +1210,7 @@ No guest appearances recorded.
 | Trombone | Charles Gordon |
 | Trumpet | Don Downs, Tony Kadleck |
 | Viola | Debra Shufelt Dine, Maxine Roach |
-| Violin | Ashley Horne, Blair Lawhead, Ella Rutkovsky, Jorge Avila, Karl Kawahara, Rick Dolan |
+| Violin | Ashley D. Horne, Ashley Horne, Blair Lawhead, Ella Rutkovsky, Jorge Avila, Karl Kawahara, Rick Dolan |
 | bass | Brian Cassier |
 | bass trombone | Jack Schatz |
 | cello | Anik Oulianine |
@@ -1176,3 +1285,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Twentieth Century](https://en.wikipedia.org/wiki/On_the_Twentieth_Century) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-the-twentieth-centurybroadway-new-amsterdam-theatre-2005): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/on-the-twentieth-century-409414): opening-night credits, orchestra and understudies.

@@ -203,6 +203,10 @@ people:
       role: "Playwright"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Twain"
+      person_id: "74829"
     - department: "direction"
       role: "associate director"
       name: "Kim Weild"
@@ -315,6 +319,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Aaron Spivey"
       person_id: "504"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Music & Sound Design by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill DuBoff"
+      person_id: "55379"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -367,6 +415,9 @@ people:
     - role: "Associate Producer"
       name: "Robert G Bartner"
       person_id: "94129"
+    - role: "General Management/Executive Producers"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -419,6 +470,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -596,10 +653,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -690,15 +747,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Katie Irish |
 | Assistant Costume Designer | Katie Irish |
+| Assistant Lighting Design | Aaron Spivey, Aaron Sporer |
 | Assistant Lighting Designer | Aaron Spivey, Aaron Sporer |
+| Associate Scenic Design | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
+| Associate Sound Design | Jill DuBoff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Music & Sound Design by | David Van+Tieghem |
 | Scenic Design | Peter J Davison |
+| Scenic Designer | Peter J Davison |
 | Sound Design | David Van+Tieghem |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Katie Irish |
@@ -720,6 +787,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jacki Barlia Florin, Robert G Bartner |
 | Executive Producer | 101 Productions, Ltd. |
+| General Management/Executive Producers | 101 Productions, Ltd. |
 | Producer | ATG Entertainment, Bob Boyett, Daryl Roth, Elisabeth Morten, Jane Bergère, Jody &amp; Peter Robbins, John O'Boyle, Ricky Stevens, Roger Berlind, Roy Miller, Sonia Friedman Productions, Tim Levy |
 | associate producer | Jacki Barlia Florin |
 | producer | Daryl Roth |
@@ -728,12 +796,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Gregg Arst |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Steven Padla |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Steven Padla |
 | Production Manager | Aurora Productions |
 | Stage Manager | Alexander Libby |
 | advertising | Inc. Spotco |
@@ -814,6 +882,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Is He Dead?](https://en.wikipedia.org/wiki/Is_He_Dead%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/is-he-dead-466223): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

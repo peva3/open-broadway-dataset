@@ -181,6 +181,18 @@ people:
       role: "Lighting Design"
       name: "Paul Gallo"
       person_id: "87618"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dunya Ramicova"
+      person_id: "25945"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -243,6 +255,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,8 +422,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dunya Ramicova |
+| Costume Designer | Dunya Ramicova |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | costume designer | Dunya Ramicova |
 | lighting designer | Paul Gallo |
 | scenic designer | Andrew Jackness |
@@ -424,11 +445,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Marilyn Szatmary |
 | Company Manager | Linda Cohen |
 | General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Wayne Carson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -490,4 +511,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/grown-ups-4149): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

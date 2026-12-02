@@ -387,6 +387,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Citizen of New York"
+      performer: "Michael Reed"
+      person_id: "79104"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Gittel Mosca"
       performer: "Patti Karr"
@@ -409,6 +416,36 @@ people:
     - character: "Julio Gonzales; Sophie"
       performer: "Judy Gibson"
       person_id: "60783"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Ryan"
+      performer: "Nicolas Coster"
+      person_id: "84758"
+      covers: null
+      start: null
+      end: null
+    - character: "Gittel Mosca"
+      performer: "Suzanne Astor"
+      person_id: "102299"
+      covers: null
+      start: null
+      end: null
+    - character: "Julio Gonzales"
+      performer: "Loida Iglesias"
+      person_id: "68283"
+      covers: null
+      start: null
+      end: null
+    - character: "David"
+      performer: "Frank H. Newell"
+      person_id: "ibdbp-frankhnewell"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie"
+      performer: "Chris Wilzak"
+      person_id: "17786"
       covers: null
       start: null
       end: null
@@ -451,10 +488,34 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Fallon"
+      person_id: "64689"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Pippin"
+      person_id: "24069"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Pippin"
+      person_id: "24069"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
       person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Bennett"
+      person_id: "78460"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Grover Dale"
@@ -491,6 +552,14 @@ people:
       role: "Associate Choreographer"
       name: "Tommy Tune"
       person_id: "105772"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Robert Peitscher"
+      person_id: "94653"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -551,6 +620,30 @@ people:
       role: "Sound Design"
       name: "Bob Ring"
       person_id: "pbp-bobring"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dick Maitland"
+      person_id: "pbp-dickmaitland"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bob Ring"
+      person_id: "pbp-bobring"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lou Gonzales"
+      person_id: "68889"
   producers:
     - role: "producer"
       name: "Lorin E Price"
@@ -628,6 +721,21 @@ people:
     - role: "Stage Manager"
       name: "Marc B Weiss"
       person_id: "71979"
+    - role: "General Manager for the Uris Theatre"
+      name: "Paul Vroom"
+      person_id: "88067"
+    - role: "General Manager"
+      name: "Phil Adler"
+      person_id: "89545"
+    - role: "Production Stage Manager"
+      name: "Robert Borod"
+      person_id: "93788"
+    - role: "Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -952,10 +1060,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1014,6 +1122,7 @@ No pre-Broadway engagement recorded.
 | Citizen of New York | John Almberg |
 | Citizen of New York | Judy Gibson |
 | Citizen of New York | Judy McCauley |
+| Citizen of New York | Michael Reed |
 | Citizen of New York | Michon Peacock |
 | Citizen of New York | Baayork Lee |
 | Citizen of New York | Mitzi Hamilton |
@@ -1049,8 +1158,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| David | Frank H. Newell | Understudy/Swing |
+| Gittel Mosca | Suzanne Astor | Understudy/Swing |
 | Gittel Mosca | Patti Karr | Understudy/Swing |
+| Jerry Ryan | Nicolas Coster | Understudy/Swing |
+| Julio Gonzales | Loida Iglesias | Understudy/Swing |
 | Julio Gonzales; Sophie | Judy Gibson | Understudy/Swing |
+| Sophie | Chris Wilzak | Understudy/Swing |
 | Swing | Jerry Yoder | Understudy/Swing |
 | Swing | Merel Poloway | Understudy/Swing |
 
@@ -1090,9 +1204,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Skip Redwine |
+| Composer | Cy Coleman |
+| Lyricist | Dorothy Fields |
 | Music Orchestrations | Larry Fallon |
-| Musical Director | Donald Pippin |
+| Musical Director | Don Pippin, Donald Pippin |
+| Orchestrator | Larry Fallon |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Don Pippin |
 | composer | Cy Coleman |
 | dance music arranger | David Spangler |
 | lyricist | Dorothy Fields |
@@ -1103,8 +1221,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Robert Peitscher |
 | Associate Choreographer | Bob Avian, Tommy Tune |
-| Choreographer | Michael Bennett |
+| Choreographer | Grover Dale, Michael Bennett |
 | Co - Choreographer | Grover Dale |
 | Director | Michael Bennett |
 | assistant to the director | Robert Peitscher |
@@ -1118,11 +1237,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | John Kasarda |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hairstyles | Ernest Adler |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Projection System Devised by | Jules Fisher Associates |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Bob Ring, Dick Maitland, Jack Shearing, Lou Gonzales |
+| Sound Designer | Bob Ring, Dick Maitland, Lou Gonzales |
 | assistant scenic designer | John Kasarda |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
@@ -1140,12 +1263,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Gerry O'Hara |
 | Company Manager | Max Allentuck |
-| General Manager | Philip Adler |
-| Press Representative | Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
-| Production Stage Manager | Robert L Borod |
+| General Manager | Phil Adler, Philip Adler |
+| General Manager for the Uris Theatre | Paul Vroom |
+| Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc., Dick Williams, Virginia Holden |
+| Production Stage Manager | Robert Borod, Robert L Borod |
 | Stage Manager | Marc B Weiss, Nicholas Russiyan, Tony Manzi |
 | advertising | Mike Mones |
 | assistant stage manager | Gerry O'Hara |
@@ -1236,5 +1360,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seesaw (musical)](https://en.wikipedia.org/wiki/Seesaw_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/seesaw-uris-theatre-vault-0000011092): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seesaw-3183): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

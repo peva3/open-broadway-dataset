@@ -558,10 +558,30 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
     - department: "writing"
       role: "source material (based on film)"
       name: "Sidney Howard"
       person_id: "100109"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Loesser"
+      person_id: "35685"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -592,6 +612,18 @@ people:
       person_id: "83569"
     - department: "design"
       role: "Lighting Design"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
   producers:
@@ -756,10 +788,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -888,7 +920,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Alfonso Cavaliere |
+| Composer | Frank Loesser |
+| Conductor | Eric Stern |
+| Lyricist | Frank Loesser |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Andrew Meltzer |
 | associate conductor | Al Cavaliere |
 | conductor | Eric Stern |
@@ -909,8 +945,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | scenic designer | Douglas W Schmidt |
 
@@ -1008,5 +1047,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Most Happy Fella](https://en.wikipedia.org/wiki/The_Most_Happy_Fella) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-most-happy-fella-3814): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

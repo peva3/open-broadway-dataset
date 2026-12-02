@@ -616,6 +616,10 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer (in association with)"
       name: "Craig Zadan"
@@ -827,6 +831,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | lighting designer | Tharon Musser |
 
 ## Producing and Management
@@ -892,3 +897,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sondheim-a-musical-tribute-3181): opening-night credits, orchestra and understudies.

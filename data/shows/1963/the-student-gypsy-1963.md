@@ -306,8 +306,24 @@ people:
       role: "Music Orchestrations"
       name: "Arnold Goland"
       person_id: "6709"
+    - department: "music"
+      role: "Composer"
+      name: "Rick Besoyan"
+      person_id: "93312"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rick Besoyan"
+      person_id: "93312"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Arnold Goland"
+      person_id: "6709"
     - department: "writing"
       role: "bookwriter"
+      name: "Rick Besoyan"
+      person_id: "93312"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rick Besoyan"
       person_id: "93312"
     - department: "direction"
@@ -340,6 +356,10 @@ people:
       person_id: "91409"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -524,7 +544,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Rick Besoyan |
+| Lyricist | Rick Besoyan |
 | Music Orchestrations | Arnold Goland |
+| Music orchestrated by | Arnold Goland |
 | Musical Director | Shepard Coleman |
 | musical director | Shepard Coleman |
 | orchestrator | Arnold Goland |
@@ -544,6 +567,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Raoul Pène+Du+Bois |
 | scenic designer | Raoul Pène+Du+Bois |
 
@@ -614,4 +638,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-student-gypsy-3021): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -125,6 +125,14 @@ people:
       role: "Sound Design Assistant"
       name: "Geoff Fishburne"
       person_id: "pbp-geofffishburne"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Hastings"
+      person_id: "57671"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -172,6 +180,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -375,8 +389,10 @@ No guest appearances recorded.
 | --- | --- |
 | Lighting Design | John Hastings |
 | Lighting Design Assistant | Michael Gottlieb |
+| Lighting Designer | John Hastings |
 | Sound Design | Otts Munderloh |
 | Sound Design Assistant | Geoff Fishburne |
+| Sound Designer | Otts Munderloh |
 | sound designer | Otts Munderloh |
 
 ## Producing and Management
@@ -390,9 +406,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Mark Andrews |
-| General Manager | Marvin A. Krauss Associates, Nina Skriloff |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Nina Skriloff |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | James LL Morrison, Philip Rinaldi |
 | Production Stage Manager | George Darveris |
@@ -475,5 +491,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/patti-lupone-on-broadway-4307): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -211,6 +211,18 @@ people:
       role: "Costume Design"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
@@ -218,6 +230,9 @@ people:
     - role: "Producer"
       name: "Ethel Reiner"
       person_id: "32170"
+    - role: "Producer"
+      name: "Ethel Linder Reiner"
+      person_id: "32100"
   crew:
     - role: "press representative"
       name: "Ben Washer"
@@ -384,8 +399,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Ruth Morley |
 | scenic designer | David Hays |
 
@@ -393,7 +411,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ethel Reiner |
+| Producer | Ethel Linder Reiner, Ethel Reiner |
 | producer | Ethel Linder Reiner |
 
 ## Stage Crew
@@ -447,3 +465,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/roman-candle-2091): opening-night credits, orchestra and understudies.

@@ -465,6 +465,108 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Maria Rainer"
+      performer: "Barbara Meister"
+      person_id: "pbp-barbarameister"
+      covers: null
+      start: null
+      end: null
+    - character: "Liesl von Trapp"
+      performer: "Maureen Bailey"
+      person_id: "77058"
+      covers: null
+      start: null
+      end: null
+    - character: "Liesl von Trapp, Louisa von Trapp"
+      performer: "Imelda De Martin"
+      person_id: "48175"
+      covers: null
+      start: null
+      end: null
+    - character: "Friedrich von Trapp, Kurt von Trapp"
+      performer: "Kenny Doré"
+      person_id: "pbp-kennydore"
+      covers: null
+      start: null
+      end: null
+    - character: "Rolf Gruber"
+      performer: "Dan Ferrone"
+      person_id: "pbp-danferrone"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Berthe"
+      performer: "Cleo Fry"
+      person_id: "18989"
+      covers: null
+      start: null
+      end: null
+    - character: "Frau Schmidt"
+      performer: "Sarah Hageman"
+      person_id: "pbp-sarahhageman"
+      covers: null
+      start: null
+      end: null
+    - character: "Gretl von Trapp, Marta von Trapp"
+      performer: "Valerie Lee"
+      person_id: "106607"
+      covers: null
+      start: null
+      end: null
+    - character: "Liesl von Trapp"
+      performer: "Sara Letton"
+      person_id: "pbp-saraletton"
+      covers: null
+      start: null
+      end: null
+    - character: "Marta von Trapp, Brigitta von Trapp"
+      performer: "Evanna Lien"
+      person_id: "32745"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Sophia"
+      performer: "Shirley Mendonca"
+      person_id: "99935"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Zeller"
+      performer: "Steven Meyer"
+      person_id: "101689"
+      covers: null
+      start: null
+      end: null
+    - character: "Marta von Trapp, Gretl von Trapp"
+      performer: "Laura Michaels"
+      person_id: "64976"
+      covers: null
+      start: null
+      end: null
+    - character: "Louisa von Trapp"
+      performer: "Patty Michaels"
+      person_id: "pbp-pattymichaels"
+      covers: null
+      start: null
+      end: null
+    - character: "The Mother Abbess"
+      performer: "Lizabeth Pritchett"
+      person_id: "68162"
+      covers: null
+      start: null
+      end: null
+    - character: "Friedrich von Trapp, Kurt von Trapp"
+      performer: "Wayne Sullivan"
+      person_id: "pbp-waynesullivan"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Zeller, Franz, Admiral von Schreiber"
+      performer: "Webb Tilton"
+      person_id: "109635"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -508,6 +610,26 @@ people:
       role: "Choral Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "writing"
       role: "bookwriter"
       name: "Howard Lindsay"
@@ -516,6 +638,14 @@ people:
       role: "source material (based on novel)"
       name: "Maria Augusta Trapp"
       person_id: "73053"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Gloria Stevens"
@@ -536,6 +666,10 @@ people:
       role: "Musical Staging"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Gloria Stevens"
+      person_id: "41139"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -558,6 +692,18 @@ people:
       person_id: "69975"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -1011,10 +1157,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1110,17 +1256,34 @@ Roles are alphabetical; the source does not preserve billing order.
 | Brigitta von Trapp | Mary Susan Locke | Understudy/Swing |
 | Captain Georg von Trapp | Kenneth Harvey | Understudy/Swing |
 | Elsa Schraeder | Karen Shepard | Understudy/Swing |
+| Frau Schmidt | Sarah Hageman | Understudy/Swing |
 | Frau Schmidt; The Mother Abbess | Elizabeth Howell | Understudy/Swing |
+| Friedrich von Trapp, Kurt von Trapp | Kenny Doré | Understudy/Swing |
+| Friedrich von Trapp, Kurt von Trapp | Wayne Sullivan | Understudy/Swing |
 | Friedrich von Trapp; Kurt von Trapp | David Gress | Understudy/Swing |
+| Gretl von Trapp, Marta von Trapp | Valerie Lee | Understudy/Swing |
 | Gretl von Trapp; Marta von Trapp | Frances Underhill | Understudy/Swing |
+| Herr Zeller | Steven Meyer | Understudy/Swing |
 | Herr Zeller | Lucas Hoving | Understudy/Swing |
+| Herr Zeller, Franz, Admiral von Schreiber | Webb Tilton | Understudy/Swing |
+| Liesl von Trapp | Maureen Bailey | Understudy/Swing |
+| Liesl von Trapp | Sara Letton | Understudy/Swing |
+| Liesl von Trapp, Louisa von Trapp | Imelda De Martin | Understudy/Swing |
 | Liesl von Trapp; Louisa von Trapp | Joey Heatherton | Understudy/Swing |
+| Louisa von Trapp | Patty Michaels | Understudy/Swing |
 | Maria Rainer | Renee Guerin | Understudy/Swing |
+| Maria Rainer | Barbara Meister | Understudy/Swing |
+| Marta von Trapp, Brigitta von Trapp | Evanna Lien | Understudy/Swing |
+| Marta von Trapp, Gretl von Trapp | Laura Michaels | Understudy/Swing |
 | Max Detweiler | Sheppard Kerman | Understudy/Swing |
 | Rolf Gruber | Keith Prentice | Understudy/Swing |
+| Rolf Gruber | Dan Ferrone | Understudy/Swing |
+| Sister Berthe | Cleo Fry | Understudy/Swing |
 | Sister Berthe | Dorothy Dallas | Understudy/Swing |
 | Sister Margaretta | Nancy Reeves | Understudy/Swing |
 | Sister Sophia | Maria Kova | Understudy/Swing |
+| Sister Sophia | Shirley Mendonca | Understudy/Swing |
+| The Mother Abbess | Lizabeth Pritchett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1168,8 +1331,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | John Lesko, Peter Zeisler |
+| Assistant Conductor | John Lesko, Peter Howard, Peter Zeisler |
 | Choral Arrangements | Trude Rittman |
+| Choral arrangements by | Trude Rittman |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Frederick Dvonch |
 | Orchestrator | Robert Russell Bennett |
 | assistant conductor | John Lesko |
@@ -1182,6 +1349,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Gloria Stevens |
 | Director | Vincent J Donehue |
 | Musical Staging | Joe Layton |
 | assistant to the choreographer | Gloria Stevens |
@@ -1193,8 +1361,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -1333,5 +1504,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sound of Music](https://en.wikipedia.org/wiki/The_Sound_of_Music) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sound-of-music-lunt-fontanne-theatre-vault-0000005082): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sound-of-music-2796): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

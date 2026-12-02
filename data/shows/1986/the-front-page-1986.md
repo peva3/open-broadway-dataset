@@ -299,6 +299,10 @@ people:
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara M Groves"
+      person_id: "8301"
     - department: "design"
       role: "poster designer"
       name: "James McMullan"
@@ -337,6 +341,22 @@ people:
       person_id: "87618"
     - department: "design"
       role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
@@ -560,10 +580,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -657,7 +677,7 @@ No music credits recorded.
 | --- | --- |
 | Director | Jerry Zaks |
 | LCT Artistic Director | Gregory Mosher |
-| LCT Director of Development | Barbara Groves |
+| LCT Director of Development | Barbara Groves, Barbara M Groves |
 | LCT Director of Marketing | Thomas Cott |
 | director | Jerry Zaks |
 | lct director of development | Barbara M Groves |
@@ -668,9 +688,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Willa Kim |
 | lighting designer | Paul Gallo |
 | poster designer | James McMullan |
@@ -770,6 +794,7 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-front-page-vivian-beaumont-theatre-vault-0000011256): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-front-page-4432): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

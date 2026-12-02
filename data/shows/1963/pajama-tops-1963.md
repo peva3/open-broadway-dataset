@@ -130,6 +130,10 @@ people:
       role: "Writer"
       name: "Edward Allen Feilbert"
       person_id: "27661"
+    - department: "writing"
+      role: "Writer"
+      name: "Mawby Green"
+      person_id: "ibdbp-mawbygreen"
     - department: "direction"
       role: "director"
       name: "Richard Vath"
@@ -158,6 +162,18 @@ people:
       role: "Costume Design"
       name: "Vilma Auld"
       person_id: "107363"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vilma Auld"
+      person_id: "107363"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Stan Seiden"
@@ -168,6 +184,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "Stage Manager"
       name: "Don Whitney"
@@ -307,8 +326,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Vilma Auld |
+| Costume Designer | Vilma Auld |
 | Lighting Design | Leo B Meyer |
+| Lighting Designer | Leo B Meyer |
 | Scenic Design | Leo B Meyer |
+| Scenic Designer | Leo B Meyer |
 | costume designer | Vilma Auld |
 | scenic designer | Leo B Meyer |
 
@@ -316,7 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Stan Seiden, Zev Buffman |
+| Producer | Stan Seiden, Zev Buffman, Zev Bufman |
 | producer | Stan Seiden |
 
 ## Stage Crew
@@ -369,3 +391,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/pajama-tops-3011): opening-night credits, orchestra and understudies.

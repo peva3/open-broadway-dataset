@@ -194,6 +194,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Big Mama"
+      performer: "Rochelle Oliver"
+      person_id: "95235"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,6 +209,10 @@ people:
       person_id: "48151"
     - department: "music"
       role: "Incidental Music"
+      name: "Ilona Sekacz"
+      person_id: "48151"
+    - department: "music"
+      role: "Incidental music by"
       name: "Ilona Sekacz"
       person_id: "48151"
     - department: "writing"
@@ -269,6 +279,26 @@ people:
       role: "Associate Lighting Design"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -285,6 +315,9 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -337,7 +370,26 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
-  orchestra: []
+    - role: "General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Associate"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+  orchestra:
+    - instrument: "Harmonica Solo"
+      performer: "Marcial Howard"
+      person_id: "72197"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -599,7 +651,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -618,10 +669,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -685,6 +736,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Big Daddy | Jerome Dempsey | Understudy/Swing |
+| Big Mama | Rochelle Oliver | Understudy/Swing |
 | Brick; Gooper | Tom Stechschulte | Understudy/Swing |
 | Dixie | Suzy Bouffard | Understudy/Swing |
 | Dr. Baugh; Rev. Tooker | John Newton | Understudy/Swing |
@@ -703,6 +755,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ilona Sekacz |
+| Incidental music by | Ilona Sekacz |
 | composer (incidental music) | Ilona Sekacz |
 
 ## Direction and Choreography
@@ -718,10 +771,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Beverly Emmons |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Robert DiNiro |
+| Hair Designer | Robert DiNiro |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | William Dudley |
+| Scenic Designer | William Dudley |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | associate lighting designer | Beverly Emmons |
 | costume designer | Patricia Zipprodt |
 | hair designer | Robert DiNiro |
@@ -734,7 +792,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
 | associate producer | Alecia Parker |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | James Cushing |
@@ -743,12 +801,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Assistant Stage Manager | Ron Brice |
 | Casting | Amy Schecter, Stuart Howard |
-| Company Manager | Rob Wallner |
-| General Manager | Charlotte W Wilcox |
-| Press Representative | Shirley+Herz+Associates |
+| Company Manager | Rob Wallner, Robert H Wallner |
+| General Manager | Charlotte W Wilcox, Charlotte Wilcox |
+| Press Associate | Miller Wright |
+| Press Representative | Pete Sanders, Shirley+Herz+Associates |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Betsy Nicholson |
 | advertising | Grey Entertainment & Media |
@@ -762,7 +821,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Harmonica Solo | Marcial Howard |
 
 ## Other Credits
 
@@ -824,7 +885,6 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -833,6 +893,7 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cat-on-a-hot-tin-roof-4556): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

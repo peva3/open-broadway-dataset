@@ -393,6 +393,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Steven Yuhasz"
+      person_id: "101733"
+      covers: null
+      start: null
+      end: null
+    - character: "The Woman"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -440,6 +452,18 @@ people:
       role: "Musical Supervisor"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -448,6 +472,10 @@ people:
       role: "source material (based on novel)"
       name: "Nikos Kazantzakis"
       person_id: "84879"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -470,6 +498,10 @@ people:
       person_id: "41747"
     - department: "direction"
       role: "Additional Choreography"
+      name: "Theodore Pappas"
+      person_id: "104177"
+    - department: "direction"
+      role: "Additional choreography by"
       name: "Theodore Pappas"
       person_id: "104177"
     - department: "design"
@@ -524,6 +556,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -540,6 +596,9 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -598,7 +657,21 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
-  orchestra: []
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+  orchestra:
+    - instrument: "Accordion"
+      performer: "Charles Sauss"
+      person_id: "16949"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Tancredi"
+      person_id: "ibdbp-davidtancredi"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Jeff McCarthy"
@@ -693,7 +766,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -710,10 +782,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -807,7 +879,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Danielle R Striker | Understudy/Swing |
 | Swing | Jim Litten | Understudy/Swing |
 | The Widow | Susan Terry | Understudy/Swing |
+| The Woman | Cynthia Sophiea | Understudy/Swing |
 | The Woman | Angelina Fiordellisi | Understudy/Swing |
+| Understudy/Swing | Steven Yuhasz | Understudy/Swing |
 | Zorba | Charles Karel | Understudy/Swing |
 
 ## Cast Replacements
@@ -827,7 +901,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Antony Geralis |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Randolph Mauldin |
 | Musical Supervisor | Paul Gemignani |
 | assistant conductor | Antony Geralis |
@@ -843,6 +920,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Theodore Pappas |
+| Additional choreography by | Theodore Pappas |
 | Choreographer | Graciela Daniele |
 | Director | Michael Cacoyannis |
 | choreographer | Graciela Daniele |
@@ -855,11 +933,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Hal George |
+| Costume Designer | Hal George |
 | Hair Design | Steve Atha |
+| Hair Designer | Steve Atha |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Make-Up Design | Steve Atha |
+| Make-up Designer | Steve Atha |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | assistant lighting designer | Susan A White |
 | costume designer | Hal George |
 | hair designer | Steve Atha |
@@ -872,7 +956,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler, Kenneth John Productions |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Kenneth John Productions |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
 
@@ -884,9 +968,9 @@ No guest appearances recorded.
 | Assistant Company Manager | Kathryn Frawley |
 | Assistant Stage Manager | James Lockhart |
 | Casting | Howard Feuer, Jeremy Ritzer |
-| Company Manager | Rob Wallner |
+| Company Manager | Rob Wallner, Robert H Wallner |
 | General Manager | National Artists Management Company |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
 | advertising | Lawrence Weiner And Associates |
@@ -901,7 +985,10 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion | Charles Sauss |
+| Percussion | David Tancredi |
 
 ## Other Credits
 
@@ -948,7 +1035,6 @@ Their plans and relationships are overtaken by a series of tragedies. The commun
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -960,5 +1046,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Zorba (musical)](https://en.wikipedia.org/wiki/Zorba_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/zorba-broadway-theatre-vault-0000012262): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/zorba-4234): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

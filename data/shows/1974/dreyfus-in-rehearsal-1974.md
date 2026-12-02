@@ -200,6 +200,18 @@ people:
       role: "Lighting Design"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -231,8 +243,11 @@ people:
       person_id: "77741"
     - role: "Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "Press Representative"
       name: "Bud Westman"
       person_id: "13392"
   orchestra: []
@@ -383,8 +398,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Florence Klotz |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Boris Aronson |
@@ -403,7 +421,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press | Bud Westman |
-| Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Bud Westman, Solters / Sabinson / Roskin Inc. |
 | Production Stage Manager | Murray Gitlin |
 | Stage Manager | May Muth |
 | press representative | Bud Westman |
@@ -455,4 +473,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dreyfus-in-rehearsal-3482): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

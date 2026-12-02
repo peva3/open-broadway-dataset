@@ -263,6 +263,10 @@ people:
       role: "Playwright"
       name: "Bernard Pomerance"
       person_id: "9668"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Pomerance"
+      person_id: "9668"
     - department: "direction"
       role: "director"
       name: "Scott Ellis"
@@ -347,6 +351,50 @@ people:
       role: "Assistant to the Set Designer"
       name: "Kyu Shin"
       person_id: "pbp-kyushin"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Libby Stadstad"
+      person_id: "pbp-libbystadstad"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Claire Aquila"
+      person_id: "pbp-claireaquila"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
   producers:
     - role: "producer"
       name: "Scott Zeilinger"
@@ -414,6 +462,15 @@ people:
     - role: "Producer"
       name: "The Williamstown Theatre Festival"
       person_id: "pbp-thewilliamstowntheatrefestival"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "WLE MSG, LLC."
+      person_id: "ibdbp-wlemsgllc"
+    - role: "Producer"
+      name: "Scott & Brian Zeilinger"
+      person_id: "ibdbp-scottbrianzeilinger"
   crew:
     - role: "Production Stage Manager"
       name: "Davin De Santis"
@@ -451,6 +508,27 @@ people:
     - role: "Casting"
       name: "Calleri Casting"
       person_id: "14007"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Digital Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -797,10 +875,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -906,18 +984,29 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Set Designer | Kyu Shin |
+| Associate Costume Design | Claire Aquila |
 | Associate Costume Designer | Claire Aquila |
+| Associate Hair and Wig Design | Liz Printz |
 | Associate Hair and Wig Designer | Liz Printz |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design | Libby Stadstad |
 | Associate Scenic Designer | Deborah Wheatley, Libby Stadstad |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Clint Ramos |
+| Costume Designer | Clint Ramos |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Philip S Rosenberg |
+| Lighting Designer | Philip S Rosenberg |
 | Make-Up Designer | Ashley Ryan |
 | Projection Design | Timothy R Mackabee |
+| Projection Designer | Timothy R Mackabee |
 | Scenic Design | Timothy R Mackabee |
+| Scenic Designer | Timothy R Mackabee |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume design | Clint Ramos |
 | lighting design | Philip S Rosenberg |
 | scenic and projection design | Timothy R Mackabee |
@@ -927,19 +1016,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arielle Tepper, Caiola Productions, Catherine Adler, Douglas Smith, Edward M. Kaufmann, Hal Luftig, James L Nederlander, Jeffrey Finn Productions, Jonathan M Tisch, Larry Hirschhorn, MSG WLE, LLC, Patrick Catullo, Peter May, Roger Berlind, Roy Furman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, The Williamstown Theatre Festival, Van Kaplan, Zeilinger Productions |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Caiola Productions, Catherine Adler, Douglas Smith, Edward M. Kaufmann, Hal Luftig, James L Nederlander, Jeffrey Finn Productions, Jonathan M Tisch, Larry Hirschhorn, MSG WLE, LLC, Patrick Catullo, Peter May, Roger Berlind, Roy Furman, Scott & Brian Zeilinger, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, The Williamstown Theatre Festival, Van Kaplan, WLE MSG, LLC., Zeilinger Productions |
 | producer | Scott Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Andrew J. White |
 | Casting | Calleri Casting |
 | Company Manager | Bobby Driggers |
+| Digital Marketing | SPOTCo, Inc. |
+| General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Heath Schwartz |
+| Press Associate | Christine Olver, Heath Schwartz |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Heath Schwartz |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Davin De Santis, Diane DiVita |
 | Stage Manager | Diane DiVita, Stephen Ravet |
 
@@ -1027,6 +1120,7 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would �
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000014065): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-elephant-man-497261): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

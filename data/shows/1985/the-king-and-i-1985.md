@@ -507,6 +507,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Jamie Chung"
+      person_id: "ibdbp-jamiechung"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Diane Lam"
+      person_id: "23390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jennifer Wen"
+      person_id: "ibdbp-jenniferwen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "The King of Siam"
       performer: "Jonathan Farwell"
@@ -622,6 +643,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Sandy Sueoka"
+      person_id: "ibdbp-sandysueoka"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Eva"
+      performer: "Young Hee Cho"
+      person_id: "112327"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -645,10 +678,26 @@ people:
       role: "Musical Director"
       name: "Richard Parrinello"
       person_id: "93034"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Al Cavaliere"
+      person_id: "1549"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Landon"
       person_id: "72510"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Jerome Robbins"
@@ -673,6 +722,14 @@ people:
       role: "Original choreography"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Original choreography by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreography reproduced by"
+      name: "Rebecca West"
+      person_id: "91911"
     - department: "design"
       role: "based on the original costume designs by"
       name: "Irene Sharaff"
@@ -703,6 +760,22 @@ people:
       person_id: "97385"
     - department: "design"
       role: "Sound Design"
+      name: "Scott Marcellus"
+      person_id: "99020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ruth Roberts"
+      person_id: "97385"
+    - department: "design"
+      role: "Sound Designer"
       name: "Scott Marcellus"
       person_id: "99020"
   producers:
@@ -768,6 +841,9 @@ people:
       name: "Joshua Ellis"
       person_id: "60351"
     - role: "Advertising"
+      name: "SHOBIZADS"
+      person_id: "pbp-shobizads"
+    - role: "Marketing"
       name: "SHOBIZADS"
       person_id: "pbp-shobizads"
   orchestra: []
@@ -881,10 +957,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -934,6 +1010,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Valerie Lau Kee |
 | Ensemble | Carolyn DeLany |
 | Ensemble | Cornel Chan |
+| Ensemble | Diane Lam |
 | Ensemble | Alis Elaine Anderson |
 | Ensemble | Gary Bain Domasin |
 | Ensemble | Amy Chin |
@@ -954,6 +1031,8 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Bulos |
 | Ensemble | Michelle Nigalan |
 | Ensemble | Ron Stefan |
+| Ensemble | Jamie Chung |
+| Ensemble | Jennifer Wen |
 | Fan Dancer | Patricia Weber |
 | King Simon (ballet) | Rebecca West |
 | Lady Thiang | Irma Estel LaGuerre |
@@ -1001,6 +1080,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Eliza | Sylvia Yamada | Understudy/Swing |
 | Lady Thiang | Joyce Campana | Understudy/Swing |
 | Lead Royal Dancer | Evelina Deocares | Understudy/Swing |
+| Little Eva | Young Hee Cho | Understudy/Swing |
 | Little Eva | Irene Cho | Understudy/Swing |
 | Louis Leonowens | Luke Trainer | Understudy/Swing |
 | Lun Tha | Thomas Heath | Understudy/Swing |
@@ -1014,6 +1094,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | The Kralahome | Jae Woo Lee | Understudy/Swing |
 | Tuptim | Carolyn DeLany | Understudy/Swing |
 | Uncle Thomas | Maria F Bingham | Understudy/Swing |
+| Understudy/Swing | Sandy Sueoka | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1027,6 +1108,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Al Cavaliere |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Richard Parrinello |
 | associate conductor | Al Cavaliere |
 | composer | Richard Rodgers |
@@ -1038,8 +1122,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography reproduced | Rebecca West |
+| Choreography reproduced by | Rebecca West |
 | Director | Mitch Leigh |
 | Original choreography | Jerome Robbins |
+| Original choreography by | Jerome Robbins |
 | choreographer (original choreography) | Jerome Robbins |
 | choreographer (recreation) | Rebecca West |
 | director | Mitch Leigh |
@@ -1049,9 +1135,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Ruth Roberts |
+| Lighting Designer | Ruth Roberts |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | Sound Design | Scott Marcellus |
+| Sound Designer | Scott Marcellus |
 | based on the original costume designs by | Irene Sharaff |
 | costume designer | Stanley Simmons |
 | lighting designer | Ruth Roberts |
@@ -1075,6 +1165,7 @@ No guest appearances recorded.
 | Company Manager | Abbie M Strassler |
 | General Manager | Manny Kladitis |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Marketing | SHOBIZADS |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Kenneth L Peck |
 | Stage Manager | Charles Reif, John M Galo |
@@ -1160,6 +1251,7 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-broadway-theatre-vault-0000012260): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-king-and-i-4357): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

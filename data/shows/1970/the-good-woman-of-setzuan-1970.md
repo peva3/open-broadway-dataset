@@ -334,6 +334,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Third God"
+      performer: "Herbert Foster"
+      person_id: "46599"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -389,10 +395,25 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Fishbein Robbins"
+      person_id: "15104"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -409,6 +430,12 @@ people:
     - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Press Representative"
+      name: "Susan Bloch"
+      person_id: "102039"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,6 +568,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Shin; Mrs. Yang | Florence Tarlow | Understudy/Swing |
 | Shen Te | Elizabeth Huddle | Understudy/Swing |
 | Third God | Herb Foster | Understudy/Swing |
+| Third God | Herbert Foster | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -570,8 +598,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Fishbein Robbins |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Carrie Fishbein Robbins |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -580,12 +611,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Susan Bloch, William Schelble |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Patrick Horrigan, Paul Bengston |
 | production stage manager | Barbara Mae Phillips |
@@ -633,3 +666,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-good-woman-of-setzuan-3095): opening-night credits, orchestra and understudies.

@@ -631,6 +631,10 @@ people:
       role: "Incidental Music"
       name: "John Gardner"
       person_id: "57525"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Gardner"
+      person_id: "57525"
     - department: "writing"
       role: "playwright"
       name: "Christopher Marlowe"
@@ -667,6 +671,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leslie Hurry"
+      person_id: "66703"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Leslie Hurry"
+      person_id: "66703"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -699,6 +715,9 @@ people:
     - role: "General Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "General Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -922,6 +941,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Gardner |
+| Incidental music by | John Gardner |
 | Musical Director | Louis Applebaum |
 | composer (incidental music) | John Gardner |
 | musical director | Louis Applebaum |
@@ -938,8 +958,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Leslie Hurry |
+| Costume Designer | Leslie Hurry |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Leslie Hurry |
+| Scenic Designer | Leslie Hurry |
 | lighting designer | Paul Morrison |
 | scenic designer | Leslie Hurry |
 
@@ -956,7 +979,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Harold Kusell |
-| General Press Representative | Barry Hyams, Lila Glaser King, Martin Shwartz |
+| General Press Representative | Barry Hyams, Lila Glaser, Lila Glaser King, Martin Shwartz |
 | Production Stage Manager | Seymour Milbert |
 | Stage Manager for the Stratford Festival Foundation | Jack Merigold |
 | production stage manager | Seymour Milbert |
@@ -1010,4 +1033,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tamburlaine-the-great-2397): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -132,6 +132,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Billy"
+      performer: "David Burtka"
+      person_id: "21576"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin, Ross"
+      performer: "Seth Jones"
+      person_id: "pbp-sethjones"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -141,6 +153,10 @@ people:
       person_id: "27657"
     - department: "writing"
       role: "Playwright"
+      name: "Edward Albee"
+      person_id: "27657"
+    - department: "writing"
+      role: "Writer"
       name: "Edward Albee"
       person_id: "27657"
     - department: "direction"
@@ -223,6 +239,38 @@ people:
       role: "Assistant Lighting Designer"
       name: "Michele Disco"
       person_id: "79377"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michele Disco"
+      person_id: "79377"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mike Creason"
+      person_id: "79579"
   producers:
     - role: "producer"
       name: "Sine  ZPI"
@@ -260,6 +308,12 @@ people:
     - role: "Producer"
       name: "Jeffrey A. Sine"
       person_id: "pbp-jeffreyasine"
+    - role: "Producer"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
+    - role: "Producer"
+      name: "Sine  ZPI"
+      person_id: "100331"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -330,6 +384,15 @@ people:
     - role: "Advertising Photography"
       name: "Alastair Thain"
       person_id: "pbp-alastairthain"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Advertising Photographer"
+      name: "Alistair Thain"
+      person_id: "3621"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -768,7 +831,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Billy | Todd Swenson | Understudy/Swing |
+| Billy | David Burtka | Understudy/Swing |
 | Martin | Richard Thompson | Understudy/Swing |
+| Martin, Ross | Seth Jones | Understudy/Swing |
 | Ross | Stephen Schnetzer | Understudy/Swing |
 | Stevie | Felicity LaFortune | Understudy/Swing |
 
@@ -801,13 +866,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael McDonald |
 | Assistant Costume Designer | Michael McDonald |
+| Assistant Lighting Design | Michele Disco |
 | Assistant Lighting Designer | Michele Disco |
+| Assistant Scenic Design | Jesse Poleshuck |
 | Assistant Set Designer | Jesse Poleshuck |
+| Assistant Sound Design | Mike Creason |
 | Associate Sound Designer | Michael Creason |
 | Costume Design | Elizabeth Hope Clancy |
+| Costume Designer | Elizabeth Hope Clancy |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | John Arnone |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | assistant costume designer | Michael McDonald |
 | assistant lighting designer | Michele Disco |
 | assistant scenic designer | Jesse Poleshuck |
@@ -821,16 +894,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bob Boyett, Carole Shorenstein Hays, Daryl Roth, Elizabeth I McCann, Frederick Zollo, Jeffrey A. Sine, Nicholas Paleologos, Scott Nederlander, Scott Rudin, Terry Allen Kramer, ZPI |
+| Producer | Bob Boyett, Carole Shorenstein Hays, Daryl Roth, Elizabeth I McCann, Elizabeth Ireland McCann, Frederick Zollo, Jeffrey A. Sine, Nicholas Paleologos, Scott Nederlander, Scott Rudin, Sine  ZPI, Terry Allen Kramer, ZPI |
 | producer | Sine  ZPI |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Advertising Photographer | Alistair Thain |
 | Advertising Photography | Alastair Thain |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Elizabeth M Blitzer |
 | General Manager | Joey Parnes |
 | Marketing | TMG - The Marketing Group |
@@ -919,5 +993,6 @@ Stevie then enters, dragging a dead goat. With directions from Ross to the farm 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goat, or Who Is Sylvia?](https://en.wikipedia.org/wiki/The_Goat%2C_or_Who_Is_Sylvia%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-goat-or-who-is-sylvia-13285): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -566,6 +566,18 @@ people:
       role: "Orchestrations"
       name: "David Cullen"
       person_id: "21650"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Conductor"
+      name: "David Frame"
+      person_id: "21738"
     - department: "direction"
       role: "technical director"
       name: "Jake Bell"
@@ -606,6 +618,14 @@ people:
       role: "Producing Director of AMP"
       name: "Katharine Doré"
       person_id: "pbp-katharinedore"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jake Bell"
+      person_id: "51083"
+    - department: "direction"
+      role: "Technical Director"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
     - department: "design"
       role: "assistant costume designer"
       name: "Diane Williams"
@@ -650,6 +670,38 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ted Mather"
       person_id: "103246"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lez Brotherston"
+      person_id: "67095"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lez Brotherston"
+      person_id: "67095"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "U.S. Assistant Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "U.K. Assistant Scenic Designer"
+      name: "Colin Falconer"
+      person_id: "ibdbp-colinfalconer"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Diane Williams"
+      person_id: "23417"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -660,6 +712,9 @@ people:
     - role: "Producer"
       name: "Cameron Mackintosh"
       person_id: "14047"
+    - role: "Producer"
+      name: "Adventures in Motion Pictures (Katherine Doré, Producing Director)"
+      person_id: "ibdbp-adventuresinmotionpictureskatherinedoreproducingdirector"
   crew:
     - role: "company manager"
       name: "Adam Siegel"
@@ -727,6 +782,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Martin McCallum"
+      person_id: "75315"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Keyboard II"
       performer: "Jack Buckhannan"
@@ -1191,10 +1252,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1317,6 +1378,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jack Buckhannan |
+| Composer | Peter Ilyich Tchaikovsky |
+| Conductor | David Frame |
+| Music orchestrated by | David Cullen |
 | Musical Director | David Frame |
 | Orchestrations | David Cullen |
 | associate conductor | Jack Buckhannan |
@@ -1333,6 +1397,7 @@ No guest appearances recorded.
 | Choreographer | Matthew Bourne |
 | Director | Matthew Bourne |
 | Producing Director of AMP | Katharine Doré |
+| Technical Director | Jake Bell, John H. Paull, III |
 | U.K. Assistant Choreographer | Etta Murfitt, Iain Webb |
 | U.S. Assistant Choreographer | Ginger Thatcher |
 | director | Matthew Bourne |
@@ -1342,13 +1407,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Diane Williams |
 | Assistant Costume Designer | Diane Williams |
+| Assistant Lighting Design | Ted Mather |
 | Assistant Lighting Designer | Ted Mather |
 | Assistant Scenic Designer | Paul Weimer |
 | Costume Design | Lez Brotherston |
+| Costume Designer | Lez Brotherston |
 | Lighting Design | Rick Fisher |
+| Lighting Designer | Rick Fisher |
 | Scenic Design | Lez Brotherston |
+| Scenic Designer | Lez Brotherston |
 | Sound Design | Mark Menard |
+| Sound Designer | Mark Menard |
+| U.K. Assistant Scenic Designer | Colin Falconer |
+| U.S. Assistant Scenic Designer | Paul Weimer |
 | assistant costume designer | Diane Williams |
 | assistant lighting designer | Ted Mather |
 | lighting designer | Rick Fisher |
@@ -1358,17 +1431,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adventures in Motion Pictures, Cameron Mackintosh |
+| Producer | Adventures in Motion Pictures, Adventures in Motion Pictures (Katherine Doré, Producing Director), Cameron Mackintosh |
 | producer | Cameron Mackintosh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | Allan Williams |
 | Company Manager | Adam Siegel |
-| General Manager | Alan Wasser |
+| General Manager | Alan Wasser, Martin McCallum |
 | General Press Representative | The Publicity Office |
 | Marketing | Scott Walton Communications |
 | Press Representative | Marc Thibodeau |
@@ -1489,6 +1562,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/swan-lake-neil-simon-theatre-vault-0000000850): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/swan-lake-4875): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

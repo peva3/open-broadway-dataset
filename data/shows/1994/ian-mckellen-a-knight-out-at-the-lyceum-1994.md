@@ -65,10 +65,25 @@ people:
       role: "Sound Design"
       name: "Cynthia J Hawkins"
       person_id: "20209"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Norbert U Kolb"
+      person_id: "85247"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Cultural Festival of Gay Games IV"
+      person_id: "ibdbp-theculturalfestivalofgaygamesiv"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -103,6 +118,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -221,8 +242,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | Norbert U Kolb |
+| Scenic Designer | Norbert U Kolb |
 | Sound Design | Cynthia J Hawkins |
+| Sound Designer | Cynthia J Hawkins |
 | lighting designer | Richard Winkler |
 | scenic designer | Norbert U Kolb |
 | sound designer | Cynthia J Hawkins |
@@ -231,16 +255,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Cultural Festival of Gay Games IV |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Richard Grayson |
 | General Manager | Joann Swanson, Richard Martini |
-| General Press Representative | Peter Cromarty |
+| General Press Representative | Cromarty and Company, Peter Cromarty |
 | Production Stage Manager | Patrick Horrigan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Richard Grayson |
@@ -305,4 +330,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ian-mckellen-a-knight-out-at-the-lyceum-4611): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

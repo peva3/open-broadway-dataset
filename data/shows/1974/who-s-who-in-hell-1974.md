@@ -265,6 +265,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Bernard Delfont"
@@ -278,6 +290,9 @@ people:
     - role: "Producer"
       name: "Bernard Delfont"
       person_id: "9581"
+    - role: "Associate Producer"
+      name: "Roy Somlyo"
+      person_id: "96634"
   crew:
     - role: "stage manager"
       name: "Barbara Cohen"
@@ -435,8 +450,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -445,7 +463,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Roy A Somlyo |
+| Associate Producer | Roy A Somlyo, Roy Somlyo |
 | Producer | Alexander H Cohen, Bernard Delfont |
 | producer | Bernard Delfont |
 
@@ -500,3 +518,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whos-who-in-hell-3501): opening-night credits, orchestra and understudies.

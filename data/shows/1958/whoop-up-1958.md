@@ -470,8 +470,32 @@ people:
       role: "Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Moose Charlap"
+      person_id: "81769"
+    - department: "music"
+      role: "Lyricist"
+      name: "Norman Gimbel"
+      person_id: "85407"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Dan Cushman"
+      person_id: "20624"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ernest H Martin"
+      person_id: "31506"
+    - department: "writing"
+      role: "Book Writer"
       name: "Dan Cushman"
       person_id: "20624"
     - department: "direction"
@@ -514,6 +538,34 @@ people:
       role: "Make-up Supervisor"
       name: "Robert O'Bradovich"
       person_id: "94606"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Grady Bundrick"
+      person_id: "41751"
   producers:
     - role: "Producer"
       name: "Cy Feuer"
@@ -567,6 +619,9 @@ people:
     - role: "Press Assistant"
       name: "Robert E Feinberg"
       person_id: "94021"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -773,6 +828,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Moose Charlap |
+| Lyricist | Norman Gimbel |
+| Music orchestrated by | Philip J Lang |
 | Orchestrations | Philip J Lang |
 | composer | Moose Charlap |
 | musical director | Stanley Lebowsky |
@@ -789,10 +847,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Ming Cho Lee, Will Steven Armstrong |
+| Associate Scenic Design | John Harvey |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
+| Hair Stylist | Grady Bundrick |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Make-up Supervisor | Robert O'Bradovich |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | associate scenic designer | John Harvey |
 | lighting designer | Jo Mielziner |
@@ -809,7 +873,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Michael Kasdan, Paul Michael |
 | General Manager | Ira Bernstein |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Assistant | Robert E Feinberg |
 | Press Representative | Ben Kornzweig |
 | Production Stage Manager | Phil Friedman |
@@ -875,4 +939,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whoop-Up](https://en.wikipedia.org/wiki/Whoop-Up) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whoop-up-2729): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

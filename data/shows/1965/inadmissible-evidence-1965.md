@@ -186,6 +186,18 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -391,8 +403,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jocelyn Herbert |
+| Costume Designer | Jocelyn Herbert |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Jocelyn Herbert |
+| Scenic Designer | Jocelyn Herbert |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Jocelyn Herbert |
 
@@ -461,4 +476,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inadmissible Evidence](https://en.wikipedia.org/wiki/Inadmissible_Evidence) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/inadmissible-evidence-3268): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

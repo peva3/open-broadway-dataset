@@ -300,6 +300,30 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Rogers"
       person_id: "94746"
+    - department: "music"
+      role: "Composer"
+      name: "William Perry"
+      person_id: "111306"
+    - department: "music"
+      role: "Lyricist"
+      name: "Roger McGough"
+      person_id: "pbp-rogermcgough"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Perry"
+      person_id: "111306"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William D Brohn"
+      person_id: "110457"
+    - department: "music"
+      role: "Incidental and Dance Music by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Robert Rogers"
+      person_id: "94746"
     - department: "writing"
       role: "bookwriter"
       name: "Jane Iredale"
@@ -336,6 +360,14 @@ people:
       role: "Assistant Choreographer"
       name: "James Brennan"
       person_id: "51252"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mary C Robare"
+      person_id: "75642"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -390,6 +422,34 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sam Kirkpatrick"
+      person_id: "98124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
       name: "J Roy Helland"
       person_id: "49744"
   producers:
@@ -451,6 +511,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Assistant"
+      name: "Dennis Crowley"
+      person_id: "23021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,11 +719,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | William Perry |
 | Incidental and Dance Music | David Krane |
+| Incidental and Dance Music by | David Krane |
+| Lyricist | Roger McGough, William Perry |
 | Music Orchestrations | William David Brohn |
+| Music orchestrated by | William D Brohn |
 | Musical Director | Robert Rogers |
 | Musical Supervisor | Jonathan Tunick |
 | Vocal Arrangements | Robert Rogers |
+| Vocal arrangements by | Robert Rogers |
 | dance/incidental music | David Krane |
 | musical director | Robert Rogers |
 | musical supervisor | Jonathan Tunick |
@@ -665,7 +739,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | James Brennan |
+| Assistant. to the Choreographer | Mary C Robare |
 | Choreographer | Margery Beddow |
+| Director | Tony Stevens |
 | Staging | Tony Stevens |
 | assistant choreographer | James Brennan |
 | choreographer | Margery Beddow |
@@ -677,12 +753,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Scenic Design | Sam Kirkpatrick |
+| Scenic Designer | Sam Kirkpatrick |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Freddy Wittop |
 | hair designer | Angela Gari |
 | lighting designer | Craig Miller |
@@ -704,11 +787,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Scott Waara |
 | Casting | Johnson Liff Associates |
 | General Manager | Weiler / Miller Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Press Assistant | Dennis Crowley |
 | Production Stage Manager | Jim Woolley |
 | Stage Manager | Ellen Raphael |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -791,5 +875,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wind in the Willows (1985 musical)](https://en.wikipedia.org/wiki/Wind_in_the_Willows_%281985_musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wind-in-the-willows-4390): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

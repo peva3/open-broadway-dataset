@@ -227,6 +227,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Brandon Rubendall"
+      person_id: "12670"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -254,10 +260,34 @@ people:
       role: "Vocal Arrangements"
       name: "Michael McElroy"
       person_id: "78963"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael McElroy"
+      person_id: "78963"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Marzullo"
+      person_id: "101550"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Seth Rudetsky"
+      person_id: "99346"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Plotnik"
       person_id: "50565"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Seth Rudetsky"
+      person_id: "99346"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Plotnick"
+      person_id: "50564"
     - department: "direction"
       role: "director"
       name: "Jack Plotnick"
@@ -350,6 +380,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Kirk Fitzgerald"
       person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Starlet Jacobs"
+      person_id: "pbp-starletjacobs"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Arsenault"
+      person_id: "ibdbp-davidarsenault"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lisa Merik"
+      person_id: "pbp-lisamerik"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
   producers:
     - role: "producer"
       name: "James Wesley"
@@ -393,6 +479,9 @@ people:
     - role: "Associate Producer"
       name: "Adam S. Gordon"
       person_id: "pbp-adamsgordon"
+    - role: "Associate Producer"
+      name: "Gary & Jaime Rubenstein/Sherry Wehner"
+      person_id: "ibdbp-garyjaimerubensteinsherrywehner"
   crew:
     - role: "Production Stage Manager"
       name: "Paul J Smith"
@@ -439,6 +528,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "Eric Woodall, CSA"
+      person_id: "ibdbp-ericwoodallcsa"
+    - role: "Casting"
+      name: "Kaitlin Shaw, CSA"
+      person_id: "ibdbp-kaitlinshawcsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Steve Marzullo"
@@ -471,6 +578,14 @@ people:
     - instrument: "Bass"
       performer: "Carl Carter"
       person_id: "pbp-carlcarter"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steven Bargonetti"
+      person_id: "ibdbp-stevenbargonetti"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "Nickolas Marchione"
+      person_id: "ibdbp-nickolasmarchione"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -672,10 +787,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -748,6 +863,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Scott; Tony | Paul Castree | Understudy/Swing |
 | Swing; Sister Mary Downy; Shirley; Jackie; Ben; Lisa | Alyse Alan Louis | Understudy/Swing |
 | Ted; Maury | Manoel Felciano | Understudy/Swing |
+| Understudy/Swing | Brandon Rubendall | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -773,8 +889,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Larry Pressgrove |
 | Conductor | Steve Marzullo |
+| Musical Director | Steve Marzullo |
+| Musical Supervisor | Seth Rudetsky |
 | Orchestrations | Joseph Joubert |
+| Orchestrator | Joseph Joubert |
 | Vocal Arrangements | Michael McElroy |
+| Vocal arrangements by | Michael McElroy |
 | music director, conductor | Steve Marzullo |
 | orchestrator | Joseph Joubert |
 
@@ -792,19 +912,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Kirk Fitzgerald |
 | Assistant Lighting Designer | Kirk Fitzgerald |
+| Assistant Scenic Design | David Arsenault, Lisa Merik |
 | Assistant Scenic Designer | Lisa Merik |
 | Assistant Set Designer | David L. Arsenault |
+| Associate Costume Design | David Kaley |
 | Associate Costume Designer | David Kaley |
 | Associate Hair & Wig Design | Giovanna Calabretta |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | Ken Wills |
 | Associate Lighting Designer | Ken Wills |
+| Associate Scenic Design | Starlet Jacobs |
 | Associate Scenic Designer | Starlet Jacobs |
+| Associate Sound Design | Jessica Paz |
 | Associate Sound Designer | Jessica Paz |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Make-up Design | Anne Ford Coates |
+| Make-up Designer | Anne Ford Coates |
 | Scenic Design | Tobin Ost |
+| Scenic Designer | Tobin Ost |
 | Sound Design | Mark Menard |
+| Sound Designer | Mark Menard |
 | Wig and Hair Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | lighting designer | Jeff Croiter |
@@ -815,7 +948,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Adam S. Gordon, Gary &amp; Jaime Rubenstein/Sherry Wehner, Katherine Ann McGregor, Mary J. Davis, William Megevick/In Fine Company |
+| Associate Producer | Adam S. Gordon, Gary & Jaime Rubenstein/Sherry Wehner, Gary &amp; Jaime Rubenstein/Sherry Wehner, Katherine Ann McGregor, Mary J. Davis, William Megevick/In Fine Company |
 | Producer | Burba Hayes, Carl Daikeler, Hunter Arnold, James Wesley, Mickey Liddell/LD Entertainment, Robert Ahrens |
 | associate producer | Sherry Wehner |
 | producer | James Wesley |
@@ -828,11 +961,13 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Jasmin Jakobsen |
 | Assistant Stage Manager | Samantha Preiss |
-| Casting | Eric Woodall, Kaitlin Shaw, The TRC Company |
+| Casting | Eric Woodall, Eric Woodall, CSA, Kaitlin Shaw, Kaitlin Shaw, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Jim Brady |
 | General Manager | Chris Aniello, Robert Ahrens |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk |
+| Marketing | Serino Coyne |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Polk  Co |
+| Production Manager | Brian Lynch |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Megan Schneid |
 
@@ -842,12 +977,12 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Carl Carter |
 | Drums | Ray Marchica |
-| Guitar | Steve Bargonetti |
+| Guitar | Steve Bargonetti, Steven Bargonetti |
 | Keyboard 1 | Steve Marzullo |
 | Keyboard 2 | Larry Pressgrove |
 | Tenor Sax, Clarinet, Flute | Scott Kreitzer |
 | Trombone, Bass Trombone | Charles Gordon |
-| Trumpet, Flugelhorn | Nicholas Marchione |
+| Trumpet, Flugelhorn | Nicholas Marchione, Nickolas Marchione |
 
 ## Other Credits
 
@@ -927,6 +1062,7 @@ Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Disaster! (musical)](https://en.wikipedia.org/wiki/Disaster%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/disaster-503579): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

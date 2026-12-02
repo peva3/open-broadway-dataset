@@ -379,12 +379,20 @@ people:
       role: "Incidental Music"
       name: "Christopher Whelen"
       person_id: "18175"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Christopher Whelen"
+      person_id: "18175"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -417,6 +425,14 @@ people:
       person_id: "66703"
     - department: "design"
       role: "Costume Design"
+      name: "Leslie Hurry"
+      person_id: "66703"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leslie Hurry"
+      person_id: "66703"
+    - department: "design"
+      role: "Costume Designer"
       name: "Leslie Hurry"
       person_id: "66703"
   producers:
@@ -636,6 +652,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Arthur Lief |
 | Incidental Music | Christopher Whelen |
+| Incidental music by | Christopher Whelen |
 | composer (incidental music) | Christopher Whelen |
 | conductor | Arthur Lief |
 
@@ -654,7 +671,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Leslie Hurry |
+| Costume Designer | Leslie Hurry |
 | Scenic Design | Leslie Hurry |
+| Scenic Designer | Leslie Hurry |
 | scenic designer | Leslie Hurry |
 
 ## Producing and Management
@@ -734,3 +753,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-richard-ii-2571): opening-night credits, orchestra and understudies.

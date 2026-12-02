@@ -96,6 +96,10 @@ people:
       role: "Incidental Music"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
     - department: "writing"
       role: "playwright"
       name: "Bryony Lavery"
@@ -232,6 +236,46 @@ people:
       role: "Hanging Effects Designer"
       name: "ZFX, Inc."
       person_id: "pbp-zfxinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Makeup and Tattoo Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clifton Taylor"
+      person_id: "19137"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Steve O'Shea"
+      person_id: "101561"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Eric Cornwell"
+      person_id: "31135"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -302,6 +346,15 @@ people:
     - role: "Associate Producer"
       name: "Mary Fusco"
       person_id: "75791"
+    - role: "Producer"
+      name: "Harold Newman"
+      person_id: "43385"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
+    - role: "Producer"
+      name: "Mort Swinsky"
+      person_id: "ibdbp-mortswinsky"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -366,6 +419,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -612,10 +674,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -680,6 +742,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Van+Tieghem |
+| Incidental music by | David Van+Tieghem |
 | composer (incidental music) | David Van+Tieghem |
 
 ## Direction and Choreography
@@ -701,16 +764,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell |
 | Assistant Costume Designer | David Newell |
+| Assistant Lighting Design | Eric Cornwell, Steve O'Shea |
 | Assistant Lighting Designer | Eric Cornwell, Steve O'Shea |
+| Assistant Scenic Design | Timothy R Mackabee |
 | Assistant Scenic Designer | Timothy R Mackabee |
+| Associate Sound Design | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hanging Effects Designer | Paul Rubin, ZFX, Inc. |
 | Lighting Design | Clifton Taylor |
+| Lighting Designer | Clifton Taylor |
 | Make-up and Tattoo Design | Angelina Avallone |
+| Makeup and Tattoo Design | Angelina Avallone |
 | Scenic Design | Hugh Landwehr |
+| Scenic Designer | Hugh Landwehr |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Steve O'Shea |
 | assistant scenic designer | Timothy R Mackabee |
@@ -727,7 +799,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Edmund Fusco, Mary Fusco |
 | Original Producer | MCC Theater |
-| Producer | Beth Smith, Darren Bagert, Frederick Zollo, Hal Newman, Jeffrey A. Sine, Jim Baldassare, Lorie Cowen Levy, MCC Theater, Marianne Mills, Michael Filerman, Morton Swinsky, Nicholas Paleologos, Peggy Hill, Roy Gabay, Ruth Hendel, Spring Sirkin, Thompson H. Rogers |
+| Producer | Beth Smith, Darren Bagert, Frederick Zollo, Hal Newman, Harold Newman, Jeffrey A. Sine, Jeffrey Sine, Jim Baldassare, Lorie Cowen Levy, MCC Theater, Marianne Mills, Michael Filerman, Mort Swinsky, Morton Swinsky, Nicholas Paleologos, Peggy Hill, Roy Gabay, Ruth Hendel, Spring Sirkin, Thompson H. Rogers |
 | associate producer | Mary Fusco |
 | producer | Frederick Zollo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -736,14 +808,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Elizabeth Moloney, Neil Krasnow |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Kim Sellon |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Adriana Douzos, Chris Boneau |
+| Press Representative | Adriana Douzos, Boneau  Bryan Brown, Chris Boneau |
 | Production Manager | BD White |
 | Production Stage Manager | James FitzSimmons |
 | advertising | Inc. Spotco |
@@ -826,6 +898,7 @@ An Englishwoman confronts the man who kidnapped, abused and murdered her child, 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Frozen (play)](https://en.wikipedia.org/wiki/Frozen_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/frozen-circle-in-the-square-theatre-vault-0000003220): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/frozen-379664): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

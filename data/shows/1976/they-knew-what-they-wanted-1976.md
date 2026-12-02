@@ -187,6 +187,22 @@ people:
       role: "Hair Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -425,10 +441,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -512,9 +528,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Albert Wolsky |
 | hair designer | J Roy Helland |
 | scenic designer | James Tilton |
@@ -598,5 +618,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [They Knew What They Wanted (play)](https://en.wikipedia.org/wiki/They_Knew_What_They_Wanted_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/they-knew-what-they-wanted-3788): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

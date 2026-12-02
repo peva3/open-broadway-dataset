@@ -65,6 +65,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary Cavan Tyrone James' wife"
+      performer: "Inga Tidblad"
+      person_id: "ibdbp-ingatidblad"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -95,6 +102,14 @@ people:
       person_id: "38242"
     - department: "design"
       role: "Costume Design"
+      name: "Gunnar Gelbort"
+      person_id: "42165"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Georg Magnusson"
+      person_id: "38242"
+    - department: "design"
+      role: "Costume Designer"
       name: "Gunnar Gelbort"
       person_id: "42165"
   producers:
@@ -207,6 +222,7 @@ No pre-Broadway engagement recorded.
 | James Tyrone | Georg Rydeberg |
 | James Tyrone, Jr. | Ulf Palme |
 | Mary Cavan Tyrone | Inge Tidblad |
+| Mary Cavan Tyrone James' wife | Inga Tidblad |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -237,7 +253,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gunnar Gelbort |
+| Costume Designer | Gunnar Gelbort |
 | Scenic Design | Georg Magnusson |
+| Scenic Designer | Georg Magnusson |
 | costume designer | Gunnar Gelbort |
 | scenic designer | Georg Magnusson |
 
@@ -304,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/long-days-journey-into-night-cort-theatre-vault-0000003530): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/long-days-journey-into-night-2781): opening-night credits, orchestra and understudies.

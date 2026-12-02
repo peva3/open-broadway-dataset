@@ -304,6 +304,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ouisa"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty"
+      performer: "Holly Barron"
+      person_id: "pbp-hollybarron"
+      covers: null
+      start: null
+      end: null
+    - character: "Rick, Trent"
+      performer: "David Burke"
+      person_id: "21573"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey, Detective"
+      performer: "Richard Clarke"
+      person_id: "92600"
+      covers: null
+      start: null
+      end: null
+    - character: "Hustler, Ben, Doug, Woody"
+      performer: "James DuMont"
+      person_id: "pbp-jamesdumont"
+      covers: null
+      start: null
+      end: null
+    - character: "Woody, Doug, Hustler"
+      performer: "David Eigenberg"
+      person_id: "21697"
+      covers: null
+      start: null
+      end: null
+    - character: "Rick, Hustler, Ben, Trent"
+      performer: "Colin Mitchell"
+      person_id: "pbp-colinmitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Gregory Simmons"
+      person_id: "42011"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Frederick Weller"
+      person_id: "37094"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -427,6 +481,26 @@ people:
       role: "Assistant Costume Design"
       name: "Douglas C Petitjean"
       person_id: "25642"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1049,10 +1123,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1133,8 +1207,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Fine; Geoffrey | David Little | Understudy/Swing |
 | Elizabeth; Tess | Catherine Curtin | Understudy/Swing |
 | Flan; Larkin | Brian Evers | Understudy/Swing |
+| Geoffrey, Detective | Richard Clarke | Understudy/Swing |
+| Hustler, Ben, Doug, Woody | James DuMont | Understudy/Swing |
+| Kitty | Holly Barron | Understudy/Swing |
 | Kitty; Ouisa | Patricia Hodges | Understudy/Swing |
 | Larkin | Philip LeStrange | Understudy/Swing |
+| Ouisa | Kelly Bishop | Understudy/Swing |
+| Paul | Gregory Simmons | Understudy/Swing |
+| Rick, Hustler, Ben, Trent | Colin Mitchell | Understudy/Swing |
+| Rick, Trent | David Burke | Understudy/Swing |
+| Understudy/Swing | Frederick Weller | Understudy/Swing |
+| Woody, Doug, Hustler | David Eigenberg | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1179,10 +1262,15 @@ No music credits recorded.
 | Associate Lighting Design | Michael Lincoln |
 | Associate Scenic Design | Stephan Olson |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | assistant costume designer | Patricia White |
 | assistant scenic designer | Sharon Sprague |
 | associate lighting designer | Michael Lincoln |
@@ -1291,6 +1379,7 @@ Inspired by a true story, a group of wealthy New Yorkers are taken in by a conma
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six degrees of separation](https://en.wikipedia.org/wiki/Six_degrees_of_separation) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/six-degrees-of-separation-4622): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

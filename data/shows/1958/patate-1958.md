@@ -119,6 +119,14 @@ people:
       role: "Costume Design"
       name: "Kathryn B Miller"
       person_id: "62580"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kathryn B Miller"
+      person_id: "62580"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -299,7 +307,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathryn B Miller |
+| Costume Designer | Kathryn B Miller |
 | Scenic Design | Raymond Sovey |
+| Scenic Designer | Raymond Sovey |
 | costume designer | Kathryn B Miller |
 | scenic designer | Raymond Sovey |
 
@@ -370,4 +380,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/patate-2707): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

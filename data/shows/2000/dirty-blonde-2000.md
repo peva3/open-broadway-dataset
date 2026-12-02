@@ -135,6 +135,10 @@ people:
       role: "Playwright"
       name: "Claudia Shear"
       person_id: "18861"
+    - department: "writing"
+      role: "Writer"
+      name: "Claudia Shear"
+      person_id: "18861"
     - department: "direction"
       role: "associate director"
       name: "Gareth Hendee"
@@ -235,6 +239,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Catherine D Mardis"
       person_id: "15353"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Linda Ross"
+      person_id: "67818"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brenda Dolan"
+      person_id: "12711"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Catherine D Mardis"
+      person_id: "15353"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
@@ -251,6 +291,9 @@ people:
     - role: "Producer"
       name: "ABC, Inc."
       person_id: "pbp-abcinc"
+    - role: "Producer"
+      name: "OSTAR Enterprises"
+      person_id: "85635"
   crew:
     - role: "general manager"
       name: "Albert Poland"
@@ -312,6 +355,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Additional casting by"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Shubert Organization Creative Projects Director"
       performer: "D.S. Moynihan"
@@ -768,10 +817,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -859,15 +908,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Linda Ross |
 | Assistant Costume Designer | Linda Ross |
+| Assistant Lighting Design | Brenda Dolan |
 | Assistant Lighting Designer | Brenda Dolan |
+| Assistant Scenic Design | Antje Ellermann |
 | Assistant Set Designer | Antje Ellermann |
+| Assistant Sound Design | Catherine D Mardis |
 | Assistant Sound Designer | Catherine D Mardis |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | David Lander |
+| Lighting Designer | David J. Lander |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Tom Watson |
+| Wig Designer | Tom Watson |
 | assistant costume designer | Linda Ross |
 | assistant lighting designer | Brenda Dolan |
 | assistant scenic designer | Antje Ellermann |
@@ -881,7 +939,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | ABC, Inc., Chase Mishkin, Ostar Productions, The Shubert Organization |
+| Producer | ABC, Inc., Chase Mishkin, OSTAR Enterprises, Ostar Productions, The Shubert Organization |
 | producer | The Shubert Organization |
 
 ## Stage Crew
@@ -889,7 +947,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Ilene Starger |
-| Advertising | SpotCo |
+| Additional casting by | Ilene Starger C.S.A. |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Anthony Detrano |
 | Company Manager | Bruce Klinger |
 | General Manager | Albert Poland |
@@ -995,6 +1054,7 @@ Mae West material courtesy of the Estate of Mae West by the Roger Richman Agency
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dirty Blonde (play)](https://en.wikipedia.org/wiki/Dirty_Blonde_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dirty-blonde-12573): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Officer of the Pope's Guard"
+      performer: "Gerald E. McGonagill"
+      person_id: "ibdbp-geraldemcgonagill"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Father Riccardo Fontana, S.J."
       performer: "Ion Berger"
@@ -303,6 +310,48 @@ people:
     - character: "Father General; Papal Nuncio in Berlin; Prisoner"
       performer: "David Thomas"
       person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor, S.S. Lt. Kurt Gerstein"
+      performer: "Gerald E. McGonagill"
+      person_id: "ibdbp-geraldemcgonagill"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacobson, Brother Iranaeus"
+      performer: "Victor Arnold"
+      person_id: "107127"
+      covers: null
+      start: null
+      end: null
+    - character: "Monk, Vittorio, Prisoner, Scribe"
+      performer: "Richard Bengal"
+      person_id: "92515"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Girl"
+      performer: "Bianca Flores"
+      person_id: "pbp-biancaflores"
+      covers: null
+      start: null
+      end: null
+    - character: "Italian Militiaman, Photographer, Officer of the Pope's Guard"
+      performer: "Paul Flores"
+      person_id: "87604"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Salzer, Sergeant Witzel"
+      performer: "Roger Hamilton"
+      person_id: "95392"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl, Woman"
+      performer: "Barbara Schneider"
+      person_id: "8380"
       covers: null
       start: null
       end: null
@@ -343,6 +392,18 @@ people:
       person_id: "27129"
     - department: "design"
       role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Lutyens Bel Geddes"
+      person_id: "ibdbp-edithlutyensbelgeddes"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Harvey"
       person_id: "57667"
   producers:
@@ -552,6 +613,7 @@ No pre-Broadway engagement recorded.
 | Monk | David Thomas |
 | Officer of the Pope's Guard | Fred McGonagill |
 | Officer of the Pope's Guard | Guy Repp |
+| Officer of the Pope's Guard | Gerald E. McGonagill |
 | Officer of the Pope's Guard; Photographer | Guy Repp |
 | Officer of the Pope's Guard; Scribe | Gerald McGonagill |
 | Papal Nuncio in Berlin | Reynolds Evans |
@@ -573,11 +635,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Captain Salzer, Sergeant Witzel | Roger Hamilton | Understudy/Swing |
 | Cardinal | Jock Livingston | Understudy/Swing |
 | Count Fontana | Guy Repp | Understudy/Swing |
+| Doctor, S.S. Lt. Kurt Gerstein | Gerald E. McGonagill | Understudy/Swing |
 | Doctor; S.S. Lt. Kurt Gerstein | Gerald McGonagill | Understudy/Swing |
 | Father General; Papal Nuncio in Berlin; Prisoner | David Thomas | Understudy/Swing |
 | Father Riccardo Fontana, S.J. | Ion Berger | Understudy/Swing |
+| Girl, Woman | Barbara Schneider | Understudy/Swing |
+| Italian Militiaman, Photographer, Officer of the Pope's Guard | Paul Flores | Understudy/Swing |
+| Jacobson, Brother Iranaeus | Victor Arnold | Understudy/Swing |
+| Little Girl | Bianca Flores | Understudy/Swing |
+| Monk, Vittorio, Prisoner, Scribe | Richard Bengal | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -611,8 +680,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens Bel Geddes |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Edith Lutyens |
 | lighting designer | John Harvey |
 | scenic designer | Rouben Ter Arutunian |
@@ -692,4 +764,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Deputy](https://en.wikipedia.org/wiki/The_Deputy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-deputy-2822): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

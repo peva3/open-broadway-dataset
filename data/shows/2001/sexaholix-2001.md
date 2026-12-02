@@ -73,6 +73,10 @@ people:
       role: "Associate Lighting Design"
       name: "Ben Stanton"
       person_id: "9304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
   producers:
     - role: "producer"
       name: "Tate Entertainment Group"
@@ -80,6 +84,9 @@ people:
     - role: "Producer"
       name: "Tate Entertainment Group"
       person_id: "103110"
+    - role: "Producer"
+      name: "Tate Entertainment Group, Inc."
+      person_id: "ibdbp-tateentertainmentgroupinc"
   crew:
     - role: "general manager"
       name: "Entertainment Production Group"
@@ -138,6 +145,21 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Production Stage Manager"
+      name: "Todd Grove"
+      person_id: "105228"
+    - role: "Stage Manager"
+      name: "Pat Sosnow"
+      person_id: "86869"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
+    - role: "Advertising"
+      name: "Jim Weiner"
+      person_id: "55588"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -361,6 +383,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Design | Ben Stanton |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | associate lighting designer | Ben Stanton |
 | lighting designer | Kevin Adams |
 
@@ -368,22 +391,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Tate Entertainment Group |
+| Producer | Tate Entertainment Group, Tate Entertainment Group, Inc. |
 | producer | Tate Entertainment Group |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
+| Advertising | Jim Weiner, Lawrence Weiner And Associates, Weiner Associates |
 | Associate General Manager | Paul Morer |
 | Company Manager | Jonathan Shulman |
 | General Manager | Entertainment Production Group |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Karpel Group |
 | Personal Publicity for Mr. Leguizamo | Ina Treciokas, Lisa Kussell |
-| Press Representative | Jim Randolph, Terry M. Lilly |
-| Production Stage Manager | Pat Sosnow |
+| Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly |
+| Production Stage Manager | Pat Sosnow, Todd Grove |
+| Stage Manager | Pat Sosnow |
 | advertising | Jim Weiner |
 | associate general manager | Paul Morer Productions |
 | company manager | Jonathan Shulman |
@@ -462,5 +486,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/sexaholix-royale-theatre-vault-0000010185): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sexaholix-5653): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

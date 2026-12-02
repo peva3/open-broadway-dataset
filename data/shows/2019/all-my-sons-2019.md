@@ -149,6 +149,10 @@ people:
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -197,6 +201,22 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -273,6 +293,54 @@ people:
       role: "Associate Sound Designer"
       name: "Joel Abbott"
       person_id: "pbp-joelabbott"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Timothy Reed"
+      person_id: "105094"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joel Abbott"
+      person_id: "pbp-joelabbott"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Simon Harding"
+      person_id: "pbp-simonharding"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -326,6 +394,24 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "'All My Sons' General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -627,10 +713,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -714,6 +800,10 @@ No music credits recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Fight Director | Steve Rankin |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | Jack O'Brien |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -722,17 +812,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Simon Harding |
 | Assistant Lighting Designer | Simon Harding |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design | Timothy Reed, Travis McHale |
 | Associate Lighting Designer | Timothy Reed, Travis McHale |
+| Associate Scenic Design | Robert John Andrusko |
 | Associate Scenic Designer | Robert John Andrusko |
+| Associate Sound Design | Joel Abbott |
 | Associate Sound Designer | Joel Abbott |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Make-up Designer | Tommy Kurzman |
 | Makeup Design | Tommy Kurzman |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | Video and Projection Design | Jeff Sugg |
 | costume designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
@@ -754,13 +855,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 'All My Sons' General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Jason Hindelang |
-| Casting | Carrie Gardner, Jim Carnahan |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Tripp Phillips |
 
@@ -844,6 +948,7 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All My Sons](https://en.wikipedia.org/wiki/All_My_Sons) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-my-sons-519850): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

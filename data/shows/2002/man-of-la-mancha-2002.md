@@ -345,6 +345,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Kristine Bendul"
+      person_id: "64179"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Quixote (Cervantes"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Tenorio"
+      performer: "Julio Monge"
+      person_id: "61321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -396,6 +414,18 @@ people:
       role: "Original Dance Music"
       name: "Neil Warner"
       person_id: "84176"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Darion"
+      person_id: "56286"
+    - department: "music"
+      role: "Original Orchestrations by"
+      name: "Carlyle W. Hall, Sr."
+      person_id: "ibdbp-carlylewhallsr"
     - department: "writing"
       role: "source material (suggested by life and works)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -532,6 +562,42 @@ people:
       role: "Assistant Sound Design"
       name: "Ryan Powers"
       person_id: "97555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Brown"
+      person_id: "87481"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Brown"
+      person_id: "87481"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Assistant Scenic Design - UK"
+      name: "Luis Carvalho"
+      person_id: "pbp-luiscarvalho"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Christie Kelly"
+      person_id: "17849"
   producers:
     - role: "producer (in association with)"
       name: "Allen Spivak"
@@ -566,6 +632,12 @@ people:
     - role: "Associate Producer"
       name: "Mary Lu Roffe"
       person_id: "pbp-maryluroffe"
+    - role: "Executive Producer"
+      name: "Nina Essman"
+      person_id: "84921"
+    - role: "Executive Producer"
+      name: "Nancy Nagel Gibbs"
+      person_id: "83548"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -639,6 +711,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "EGS"
+      person_id: "ibdbp-egs"
+    - role: "Production Manager"
+      name: "O'Donovan  Bradford"
+      person_id: "85592"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
   orchestra:
     - instrument: "oboe"
       performer: "Blair Tindall"
@@ -751,6 +838,14 @@ people:
     - instrument: "Trumpet"
       performer: "John Dent"
       person_id: "57263"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randall Landau"
+      person_id: "91298"
+      chair: null
+    - instrument: "Timpani"
+      performer: "Michael Hinton"
+      person_id: "78766"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1174,10 +1269,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1260,6 +1355,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Captain of the Inquisition | Timothy J Alex | Understudy/Swing |
 | Captain of the Inquisition | Dennis Stowe | Understudy/Swing |
 | Cervantes/Don Quixote; Duke/Carrasco; Governor/Innkeeper | John Herrera | Understudy/Swing |
+| Don Quixote (Cervantes | Michael X Martin | Understudy/Swing |
 | Don Quixote (Cervantes); The Padre | Bradley Dean | Understudy/Swing |
 | Duke/Dr. Carrasco | Thom Sesma | Understudy/Swing |
 | Governor/ Innkeeper | Frederick B Owens | Understudy/Swing |
@@ -1268,7 +1364,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Captain of the Inquisition | Richard Montoya | Understudy/Swing |
 | Swing; Fermina; Maria | Jamie Karen | Understudy/Swing |
 | Swing; The Barber | Carlos Lopez | Understudy/Swing |
+| Tenorio | Julio Monge | Understudy/Swing |
 | The Housekeeper | Michelle Ríos | Understudy/Swing |
+| Understudy/Swing | Kristine Bendul | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1288,12 +1386,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Braden Toan |
 | Associate Conductor | Cherie Rosen |
+| Composer | Mitch Leigh |
 | Conductor | Robert Billig |
+| Lyricist | Joe Darion |
 | Musical Director | Robert Billig |
 | New Dance Music | David Krane |
 | New Dance Orchestrations | Brian Besterman |
 | Original Dance Music | Neil Warner |
 | Original Orchestrations | Music Makers, Inc. |
+| Original Orchestrations by | Carlyle W. Hall, Sr. |
 | associate conductor | Cherie Rosen |
 | conductor | Robert Billig |
 | dance music | David Krane |
@@ -1320,16 +1421,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | John Viesta |
+| Assistant Scenic Design - UK | Luis Carvalho |
 | Assistant Sound Design | Ryan Powers |
 | Associate Costume Design | Mary Nemecek Peterson |
-| Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
+| Associate Scenic Design | Brian Webb |
 | Associate Sound Design | Kai Harada |
 | Costume Design | Paul Brown |
+| Costume Designer | Paul Brown |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-Up Design | Christie Kelly |
+| Make-up Designer | Christie Kelly |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine J McCarthy |
 | Scenic Design | Paul Brown |
+| Scenic Designer | Paul Brown |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant lighting designer | John Viesta |
 | assistant sound designer | Ryan Powers |
 | associate costume designer | Mary Nemecek Peterson |
@@ -1346,6 +1455,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Mary Lu Roffe |
+| Executive Producer | Nancy Nagel Gibbs, Nina Essman |
 | Producer | David Stone, Jon B Platt, Sandy Gallin, Seth M. Siegel, Susan Quint Gallin, USA OSTAR Theatricals |
 | executive producer | Nancy Nagel Gibbs |
 | producer | USA OSTAR Theatricals |
@@ -1355,15 +1465,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Company Manager | Amy Merlino |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Penelope Daulton |
-| General Manager | 321 Theatrical Management |
+| General Manager | 321 Theatrical Management, EGS |
 | General Press Representative | The Publicity Office |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
-| Production Manager | O'Donovan &amp; Bradford |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Manager | O'Donovan  Bradford, O'Donovan &amp; Bradford |
 | Production Stage Manager | Mahlon Kruse |
 | Stage Manager | Bernita Robinson, Michael John Egan |
 | advertising | Inc. Spotco |
@@ -1380,7 +1490,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Randy Landau |
+| Bass | Randall Landau, Randy Landau |
 | Bass Trombone | Douglas Purviance |
 | Bassoon | Braden Toan |
 | Clarinet | Lino Gomez |
@@ -1392,6 +1502,7 @@ No guest appearances recorded.
 | Oboe | Blair Tindall |
 | Onstage Guitarist | Robin Polseno |
 | Percussion | David Yee |
+| Timpani | Michael Hinton |
 | Trombone | Dale Kirkland |
 | Trumpet | John Dent |
 | bass | Randall Landau |
@@ -1496,6 +1607,7 @@ The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man of La Mancha](https://en.wikipedia.org/wiki/Man_of_La_Mancha) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/man-of-la-mancha-broadway-al-hirschfeld-theatre-2002): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/man-of-la-mancha-13422): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

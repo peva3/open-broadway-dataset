@@ -275,6 +275,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Concubine, Na-Mi, Lei-An, Villager"
+      performer: "Christine Toy"
+      person_id: "ibdbp-christinetoy"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -302,6 +308,26 @@ people:
       role: "Music Orchestrations"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jim Haines"
+      person_id: "pbp-jimhaines"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Wohl"
+      person_id: "50762"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ted Allan"
+      person_id: "103163"
     - department: "direction"
       role: "director"
       name: "Albert Marre"
@@ -350,6 +376,22 @@ people:
       role: "Sound Design"
       name: "Gary M Stocker"
       person_id: "37735"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "robert mitchell"
+      person_id: "112671"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenneth M Yount"
+      person_id: "63396"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Sturm"
+      person_id: "53196"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary M Stocker"
+      person_id: "37735"
   producers:
     - role: "assistant to the producer"
       name: "Shelley Nadell"
@@ -363,6 +405,9 @@ people:
     - role: "Producer"
       name: "William D Rollnick"
       person_id: "110462"
+    - role: "Assistant to the Producer"
+      name: "Shelley Nadell"
+      person_id: "99717"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -421,6 +466,15 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Assistant to the General Manager"
+      name: "Richard Shulman"
+      person_id: "93146"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Brett Alan Sommer"
@@ -449,6 +503,10 @@ people:
     - instrument: "Guitar Synthesizer"
       performer: "Kevin Kuhn"
       person_id: "63658"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
       chair: null
   replacements: []
   guest_appearances: []
@@ -637,6 +695,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Chu Chem; Hong Ho (The Governor); Yakob | Michael Ingram | Understudy/Swing |
+| Concubine, Na-Mi, Lei-An, Villager | Christine Toy | Understudy/Swing |
 | Concubine; Lei-An; Na-Mi; Villager | Christine Toy Johnson | Understudy/Swing |
 | Daf-ah-Dil | Simone Gee | Understudy/Swing |
 | Guard; The Prompter | Jason Ma | Understudy/Swing |
@@ -658,7 +717,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Brett Alan Sommer |
+| Composer | Mitch Leigh |
+| Lyricist | Jack Wohl, Jim Haines |
 | Music Orchestrations | Michael Gibson |
+| Music orchestrated by | Michael Gibson |
 | composer | Mitch Leigh |
 | lyricist | Jack Wohl |
 | musical director | "i" Don Jones |
@@ -679,9 +741,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenneth M Yount |
+| Costume Designer | Kenneth M Yount |
 | Lighting Design | Jason Sturm |
+| Lighting Designer | Jason Sturm |
 | Scenic Design | Robert D Mitchell |
+| Scenic Designer | robert mitchell |
 | Sound Design | Gary M Stocker |
+| Sound Designer | Gary M Stocker |
 | costume designer | Kenneth M Yount |
 | lighting designer | Jason Sturm |
 | sound designer | Gary M Stocker |
@@ -690,6 +756,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Shelley Nadell |
 | Producer | The Mitch Leigh Company, William D Rollnick |
 | assistant to the producer | Shelley Nadell |
 | producer | William D Rollnick |
@@ -698,10 +765,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Company Manager | Erich Hamner |
 | Assistant Stage Manager | David Stoll |
-| General Manager | Abbie M Strassler, Niko Companies, Ltd. |
+| Assistant to the General Manager | Richard Shulman |
+| General Manager | Abbie M Strassler, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Glenna Freedman, Sam Rudy, Shirley+Herz+Associates |
 | Press Representative | Pete Sanders |
 | Production Stage Manager | Geraldine Teagarden |
@@ -719,7 +787,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Electric Bass | Raymond Kilday |
+| Electric Bass | Ray Kilday, Raymond Kilday |
 | Guitar Synthesizer | Kevin Kuhn |
 | Keyboard 1 | Don Jones |
 | Keyboard 2 | Brett Alan Sommer |
@@ -791,5 +859,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chu Chem](https://en.wikipedia.org/wiki/Chu_Chem) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chu-chem-4539): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

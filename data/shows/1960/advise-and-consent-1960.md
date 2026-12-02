@@ -423,6 +423,26 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Boxer"
+      person_id: "56944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -485,6 +505,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Assistant to General Manager"
+      name: "Sam Pagliaro"
+      person_id: "98168"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -679,10 +702,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boxer |
+| Costume Designer | John Boxer |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | costume designer | John Boxer |
 | hair designer | Ronald De Mann |
 | scenic designer | Rouben Ter Arutunian |
@@ -704,6 +732,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Arnold Margolin, Frank Roberts |
+| Assistant to General Manager | Sam Pagliaro |
 | Company Manager | David Lawlor |
 | General Manager | Ben F Stein |
 | Press Representative | Betty Lee Hunt |
@@ -771,4 +800,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Advise and Consent](https://en.wikipedia.org/wiki/Advise_and_Consent) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/advise-and-consent-2272): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

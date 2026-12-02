@@ -98,12 +98,24 @@ people:
       role: "Orchestrations"
       name: "Chris Egan"
       person_id: "pbp-chrisegan"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Chris Egan"
+      person_id: "pbp-chrisegan"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeffrey Saver"
+      person_id: "54344"
     - department: "writing"
       role: "playwright"
       name: "Peter Quilter"
       person_id: "89388"
     - department: "writing"
       role: "Playwright"
+      name: "Peter Quilter"
+      person_id: "89388"
+    - department: "writing"
+      role: "Writer"
       name: "Peter Quilter"
       person_id: "89388"
     - department: "direction"
@@ -148,6 +160,30 @@ people:
       person_id: "14905"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
@@ -205,6 +241,24 @@ people:
     - role: "Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "ShadowCatcher Entertainment/Alhadeff Productions"
+      person_id: "ibdbp-shadowcatcherentertainmentalhadeffproductions"
+    - role: "Producer"
+      name: "National Angels U.S. Inc."
+      person_id: "ibdbp-nationalangelsusinc"
+    - role: "Producer"
+      name: "Charles Diamond/Jenny Topper"
+      person_id: "ibdbp-charlesdiamondjennytopper"
+    - role: "Producer"
+      name: "Myla Lerner/Barbara & Buddy Freitag"
+      person_id: "ibdbp-mylalernerbarbarabuddyfreitag"
+    - role: "Producer"
+      name: "Spring Sirkin/Candy Gold"
+      person_id: "ibdbp-springsirkincandygold"
+    - role: "Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "Production Stage Manager"
       name: "Mark Dobrow"
@@ -233,6 +287,24 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Pat McCorkle, C.S.A."
+      person_id: "ibdbp-patmccorklecsa"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Bass"
       performer: "Louis Bruno"
@@ -253,6 +325,10 @@ people:
     - instrument: "Woodwind"
       performer: "Edward Salkin"
       person_id: "28268"
+      chair: null
+    - instrument: "Drums"
+      performer: "Richard Rosenzweig"
+      person_id: "93096"
       chair: null
   replacements: []
   guest_appearances: []
@@ -508,10 +584,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -575,6 +651,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music orchestrated by | Chris Egan |
+| Musical Director | Jeffrey Saver |
 | Orchestrations | Chris Egan |
 
 ## Direction and Choreography
@@ -589,31 +667,41 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
+| Associate Sound Design | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | William Dudley |
+| Costume Designer | William Dudley |
 | Hair & Wig Design | Jon Jordan |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Scenic Design | William Dudley |
+| Scenic Designer | William Dudley |
 | Sound Design | Gareth Owen |
+| Sound Designer | Gareth Owen |
 | sound designer | Gareth Owen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Alhadeff Productions, Barbara &amp; Buddy Freitag, Candy Kosow Gold, Charles Diamond, Chase Mishkin, Ellis Goodman, Hilary A Williams, Jenny Topper, Joey Parnes, John Johnson, Laurence Myers, Lee Dean, Myla Lerner, National Angels Limited, ShadowCatcher Entertainment, Spring Sirkin, Sue Wagner |
+| Producer | Alhadeff Productions, Barbara &amp; Buddy Freitag, Candy Kosow Gold, Charles Diamond, Charles Diamond/Jenny Topper, Chase Mishkin, Ellis Goodman, Hilary A Williams, Jenny Topper, Joey Parnes, John Johnson, Laurence Myers, Lee Dean, Myla Lerner, Myla Lerner/Barbara & Buddy Freitag, National Angels Limited, National Angels U.S. Inc., SD Wagner, ShadowCatcher Entertainment, ShadowCatcher Entertainment/Alhadeff Productions, Spring Sirkin, Spring Sirkin/Candy Gold, Sue Wagner |
 | producer | Hilary A Williams |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Kit Ingui |
-| Casting | Pat McCorkle |
+| Casting | Pat McCorkle, Pat McCorkle, C.S.A. |
 | Company Manager | Kim Sellon |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Rick Miramontez |
+| General Manager | Joey+Parnes+Productions |
+| Interactive Marketing | AKA |
+| Marketing | AKA |
+| Press Representative | Andy Snyder, DKC/O&amp;M, O+M Co, Rick Miramontez |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Rachel Zack |
 
@@ -622,7 +710,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Louis Bruno |
-| Drums | Richard Rosensweig |
+| Drums | Richard Rosensweig, Richard Rosenzweig |
 | Trombone | Wayne Goodman |
 | Trumpet | David Stahl |
 | Woodwind | Edward Salkin |
@@ -690,6 +778,7 @@ Judy Garland is staying in London, along with young new fiancé Mickey Deans and
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [End of the Rainbow](https://en.wikipedia.org/wiki/End_of_the_Rainbow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/end-of-the-rainbow-belasco-theatre-vault-0000013763): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/end-of-the-rainbow-491212): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

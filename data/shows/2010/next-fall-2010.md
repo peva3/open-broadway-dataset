@@ -127,6 +127,10 @@ people:
       role: "Playwright"
       name: "Geoffrey Nauffts"
       person_id: "38213"
+    - department: "writing"
+      role: "Writer"
+      name: "Geoffrey Nauffts"
+      person_id: "38213"
     - department: "direction"
       role: "fight director"
       name: "Drew Leary"
@@ -219,6 +223,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Alex Neumann"
       person_id: "2527"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Grant WS Yeager"
+      person_id: "41834"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer (in association with)"
       name: "Naked Angels"
@@ -277,6 +317,15 @@ people:
     - role: "Executive Producer"
       name: "Susan Mindell"
       person_id: "102149"
+    - role: "Producer"
+      name: "Carole L. Haber/Chase Mishkin"
+      person_id: "ibdbp-carolelhaberchasemishkin"
+    - role: "Producer"
+      name: "Ostar"
+      person_id: "ibdbp-ostar"
+    - role: "Producer"
+      name: "James Spry/Catherine Schreiber"
+      person_id: "ibdbp-jamessprycatherineschreiber"
   crew:
     - role: "marketing, promotional and digital services"
       name: "Allied Live"
@@ -335,6 +384,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Howie Cherpakov C.S.A."
+      person_id: "47580"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing, Promotional and Digital Services"
+      name: "Allied Live"
+      person_id: "3854"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -596,10 +666,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -683,15 +753,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
+| Associate Costume Design | China Lee |
 | Associate Costume Designer | China Lee |
+| Associate Lighting Design | Grant WS Yeager |
 | Associate Lighting Designer | Grant WS Yeager |
+| Associate Scenic Design | Mikiko Suzuki MacAdams |
 | Associate Scenic Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Original Music and Sound Design | John Gromada |
+| Original Music and Sound Design by | John Gromada |
 | Scenic Design | Wilson Chin |
+| Scenic Designer | Wilson Chin |
 | assistant sound designer | Alex Neumann |
 | associate costume designer | China Lee |
 | associate lighting designer | Grant WS Yeager |
@@ -706,7 +785,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Susan Mindell |
-| Producer | Anthony Barrile, Barbara Manocherian, Bob Boyett, Carole L. Haber, Catherine Schreiber, Chase Mishkin, David Furnish, Elton John, James Spry, Michael Palitz, Ostar Productions, Probo Productions, Richard Willis, Roy Furman, Tom Smedes |
+| Producer | Anthony Barrile, Barbara Manocherian, Bob Boyett, Carole L. Haber, Carole L. Haber/Chase Mishkin, Catherine Schreiber, Chase Mishkin, David Furnish, Elton John, James Spry, James Spry/Catherine Schreiber, Michael Palitz, Ostar, Ostar Productions, Probo Productions, Richard Willis, Roy Furman, Tom Smedes |
 | executive producer | Susan Mindell |
 | producer | Richard Willis |
 | producer (in association with) | Naked Angels |
@@ -715,11 +794,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Howie Cherpakov |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Howie Cherpakov, Howie Cherpakov C.S.A. |
 | Company Manager | Bobby Driggers |
+| General Manager | David Turner, Stuart Thompson Productions |
+| General Press Representative | Boneau  Bryan Brown |
 | Marketing, Promotional & Digital Services | Allied Live |
+| Marketing, Promotional and Digital Services | Allied Live |
 | Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
 | advertising | Inc. Spotco |
@@ -798,6 +881,7 @@ Luke believes in God. Adam believes in everything else. "Next Fall" portrays the
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Next Fall](https://en.wikipedia.org/wiki/Next_Fall) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/next-fall-485029): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

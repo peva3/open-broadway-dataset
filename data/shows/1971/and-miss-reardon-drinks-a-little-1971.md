@@ -107,6 +107,10 @@ people:
       role: "Assistant to the Director"
       name: "Barry Grove"
       person_id: "8536"
+    - department: "direction"
+      role: "Managing Director for the Morosco Theatre"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "scenic designer"
       name: "Fred Voelpel"
@@ -135,6 +139,22 @@ people:
       role: "Hairstyling"
       name: "Ray Iagnocco"
       person_id: "91545"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Hairstyling by"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer (in association with)"
       name: "Gordon Crowe"
@@ -160,6 +180,9 @@ people:
     - role: "Producer"
       name: "Maxine Fox"
       person_id: "pbp-maxinefox"
+    - role: "Assistant to the Producer"
+      name: "Linda Ford"
+      person_id: "67745"
   crew:
     - role: "advertising"
       name: "Jeff Ash"
@@ -187,7 +210,7 @@ people:
       person_id: "98497"
     - role: "Press Secretary"
       name: "Edie Kean"
-      person_id: "pbp-ediekean"
+      person_id: "ibdbp-ediekean"
     - role: "Advertising"
       name: "Jeffrey Ash"
       person_id: "pbp-jeffreyash"
@@ -197,6 +220,15 @@ people:
     - role: "Stage Manager"
       name: "James Haire"
       person_id: "51610"
+    - role: "General Manager for the Morosco Theatre"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,6 +383,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant to the Director | Barry Grove |
 | Director | Melvin Bernhardt |
+| Managing Director for the Morosco Theatre | Lester Osterman |
 | assistant to the director | Barry Grove |
 | director | Melvin Bernhardt |
 
@@ -359,9 +392,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Hairstyling | Ray Iagnocco |
+| Hairstyling by | Ray Iagnocco |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | Fred Voelpel |
@@ -370,6 +407,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Linda Ford |
 | Producer | James B McKenzie, Kenneth Waissman, Maxine Fox, Seth L Schapiro, Spofford J. Beadle |
 | assistant to the producer | Linda Ford |
 | producer | Kenneth Waissman |
@@ -379,8 +417,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Jeff Ash, Jeffrey Ash, The Blaine Thompson Agency |
 | General Manager | Ralph Roseman |
+| General Manager for the Morosco Theatre | Richard Horner |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Sandra Manley |
 | Press Secretary | Edie Kean |
@@ -441,4 +480,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [And Miss Reardon Drinks a Little](https://en.wikipedia.org/wiki/And_Miss_Reardon_Drinks_a_Little) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/and-miss-reardon-drinks-a-little-3585): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

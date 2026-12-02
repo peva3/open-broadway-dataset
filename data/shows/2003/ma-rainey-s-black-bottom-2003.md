@@ -183,12 +183,20 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight Andrews"
+      person_id: "25966"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
       person_id: "7678"
     - department: "writing"
       role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Writer"
       name: "August Wilson"
       person_id: "7678"
     - department: "direction"
@@ -299,6 +307,30 @@ people:
       role: "Miss Goldberg's Hair Design"
       name: "Julia Walker"
       person_id: "pbp-juliawalker"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair Supervisor / Design"
+      name: "Qodi Armstrong"
+      person_id: "90560"
   producers:
     - role: "associate producer"
       name: "Alice Chebba Walsh"
@@ -445,6 +477,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Internet Marketing/Web Design"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Internet Marketing/Web Design"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -586,10 +630,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -666,7 +710,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Dwight D Andrews |
+| Musical Director | Dwight Andrews, Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
@@ -690,11 +734,16 @@ No guest appearances recorded.
 | Associate Lighting Design | Hilary Manners |
 | Associate Sound Design | Christopher Cronin |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair Design | Qodi Armstrong |
+| Hair Supervisor / Design | Qodi Armstrong |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Miss Goldberg's Hair Design | Julia Walker |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | assistant scenic designer | Zhanna Gurvich |
 | assistant sound designer | Catherine D Mardis |
 | associate costume designer | Bonnie McCoy |
@@ -721,15 +770,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Adam J Miller |
 | Casting | Janet Foster |
 | Company Manager | Bobby Driggers |
 | General Manager | Roger Alan Gindi |
 | General Press Representative | Barlow Hartman |
 | Internet Marketing | Situation Interactive |
+| Internet Marketing/Web Design | Damian Bazadona, Situation Marketing |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Cynthia Kocher |
@@ -811,6 +861,7 @@ By the time Ma Rainey arrives with entourage in tow, recording has fallen badly 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ma Rainey's Black Bottom](https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/ma-raineys-black-bottom-royale-theatre-vault-0000010182): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ma-raineys-black-bottom-13462): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

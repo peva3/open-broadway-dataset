@@ -193,6 +193,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "David Filman"
       person_id: "21730"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Filman"
+      person_id: "21730"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "David Filman"
+      person_id: "21730"
     - department: "writing"
       role: "playwright"
       name: "Frederick Lonsdale"
@@ -259,6 +267,34 @@ people:
       person_id: "21808"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judith Bland"
+      person_id: "60674"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Miss Colbert's Scene One Costume Designed by"
+      name: "Tracy Mills"
+      person_id: "pbp-tracymills"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -350,6 +386,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Kingwill & Goossen, Inc."
+      person_id: "ibdbp-kingwillgoosseninc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -551,6 +593,8 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | David Filman |
 | Incidental Music Arrangements | David Filman |
+| Incidental music arranged by | David Filman |
+| Incidental music by | David Filman |
 | composer (incidental music) | David Filman |
 
 ## Direction and Choreography
@@ -565,12 +609,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judith Bland |
+| Costume Designer | Judith Bland |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Miss Colbert's Scene One Costume Design | Tracy Mills |
+| Miss Colbert's Scene One Costume Designed by | Tracy Mills |
 | Scenic Design | Finlay James |
+| Scenic Designer | Finlay James |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Judith Bland |
 | hair designer | David H Lawrence |
 | lighting designer | Natasha Katz |
@@ -592,11 +643,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Susan Sampliner |
 | Assistant Stage Manager | David Silber |
 | Casting | Hughes / Moss Casting |
-| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | William Weaver |
@@ -669,5 +720,6 @@ Meanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot,
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Aren't We All?](https://en.wikipedia.org/wiki/Aren%27t_We_All%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/arent-we-all-4371): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

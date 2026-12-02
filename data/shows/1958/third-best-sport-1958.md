@@ -164,6 +164,10 @@ people:
       role: "Staging"
       name: "Michael Howard"
       person_id: "78780"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Howard"
+      person_id: "78780"
     - department: "design"
       role: "costume designer"
       name: "J Michael Travis"
@@ -178,6 +182,14 @@ people:
       person_id: "75486"
     - department: "design"
       role: "Costume Design"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Designer"
       name: "J Michael Travis"
       person_id: "49640"
   producers:
@@ -230,6 +242,12 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Stage Manager"
+      name: "Spofford Beadle"
+      person_id: "100704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,6 +370,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Howard |
 | Staging | Michael Howard |
 | director (staging) | Michael Howard |
 
@@ -360,7 +379,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Scenic Design | Marvin Reiss |
+| Scenic Designer | Marvin Reiss |
 | costume designer | J Michael Travis |
 | scenic designer | Marvin Reiss |
 
@@ -380,8 +401,8 @@ No music credits recorded.
 | Assistant Stage Manager | Allen Collins |
 | Company Manager | Richard Skinner |
 | General Manager | Peter Davis |
-| Press Representative | Dick Weaver, Nat N Dorfman, Ned Armstrong |
-| Stage Manager | Karl Nielsen, Spofford J. Beadle |
+| Press Representative | Dick Weaver, Nat Dorfman, Nat N Dorfman, Ned Armstrong |
+| Stage Manager | Karl Nielsen, Spofford Beadle, Spofford J. Beadle |
 | company manager | Richard Skinner |
 | general manager | Peter Davis |
 | press representative | Dick Weaver |
@@ -428,3 +449,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/third-best-sport-2734): opening-night credits, orchestra and understudies.

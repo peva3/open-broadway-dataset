@@ -300,6 +300,26 @@ people:
       role: "Hair Design"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -526,10 +546,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Clifford Capone |
+| Costume Designer | Clifford Capone |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | Sound Design | David Rapkin |
+| Sound Designer | David Rapkin |
 | costume designer | Clifford Capone |
 | hair designer | Lyn Quiyou |
 | lighting designer | James Tilton |
@@ -603,4 +628,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/secret-service-3983): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

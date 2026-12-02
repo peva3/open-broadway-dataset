@@ -118,6 +118,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Martin Gabel"
@@ -147,6 +159,9 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -267,8 +282,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Ann Roth |
 | scenic designer | David Hays |
 
@@ -285,7 +303,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Victor Samrock |
 | Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Jim Oyster |
 | production stage manager | Paul A Foley |
 
@@ -327,3 +345,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mrs-dally-3245): opening-night credits, orchestra and understudies.

@@ -106,6 +106,10 @@ people:
       role: "Casting Director"
       name: "Marilyn Szatmary"
       person_id: "73884"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - department: "design"
       role: "lighting designer"
       name: "Dennis Parichy"
@@ -144,6 +148,26 @@ people:
       person_id: "104668"
     - department: "design"
       role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair Designer"
       name: "John D Quaglia"
       person_id: "57215"
   producers:
@@ -199,6 +223,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,7 +349,7 @@ No music credits recorded.
 | --- | --- |
 | Casting Director | Marilyn Szatmary |
 | Director | William Friedkin |
-| Technical Director | Arthur P Siccardi |
+| Technical Director | Arthur P Siccardi, Arthur Siccardi |
 | casting director | Marilyn Szatmary |
 | director | William Friedkin |
 | technical director | Arthur Siccardi |
@@ -329,10 +359,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | John D Quaglia |
+| Hair Designer | John D Quaglia |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Thomas Morse |
+| Sound Designer | Thomas Morse |
 | costume designer | Jane Greenwood |
 | hair designer | John D Quaglia |
 | lighting designer | Dennis Parichy |
@@ -350,9 +385,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Cathy B Blaser |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -402,3 +437,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Duet for One](https://en.wikipedia.org/wiki/Duet_for_One) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/duet-for-one-4151): opening-night credits, orchestra and understudies.

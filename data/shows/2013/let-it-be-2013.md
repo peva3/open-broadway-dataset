@@ -151,6 +151,10 @@ people:
       role: "Production & Creative Director"
       name: "Scott Christensen"
       person_id: "98945"
+    - department: "direction"
+      role: "U.S. Director"
+      name: "John Maher"
+      person_id: "58047"
     - department: "design"
       role: "Scenic Design"
       name: "Tim McQuillen-Wright"
@@ -165,6 +169,22 @@ people:
       person_id: "37598"
     - department: "design"
       role: "US Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim McQuillen-Wright"
+      person_id: "pbp-timmcquillenwright"
+    - department: "design"
+      role: "U.S. Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "U.S. Associate Sound Designer"
       name: "Joanna Lynne Staub"
       person_id: "56090"
   producers:
@@ -233,6 +253,18 @@ people:
       name: "Nicole Capatasto"
       person_id: "pbp-nicolecapatasto"
     - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Press & PR"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra: []
@@ -395,6 +427,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | John Maher |
 | Production & Creative Director | Scott Christensen |
+| U.S. Director | John Maher |
 
 ## Design
 
@@ -402,7 +435,11 @@ No guest appearances recorded.
 | --- | --- |
 | Lighting Design | Jason Lyons |
 | Scenic Design | Tim McQuillen-Wright |
+| Scenic Designer | Tim McQuillen-Wright |
 | Sound Design | Gareth Owen |
+| Sound Designer | Gareth Owen |
+| U.S. Associate Sound Designer | Joanna Lynne Staub |
+| U.S. Lighting Designer | Jason Lyons |
 | US Associate Sound Designer | Joanna Lynne Staub |
 
 ## Producing and Management
@@ -420,10 +457,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising and Marketing | AKA |
 | Associate General Manager | Danielle Saks, David Roth, Steve Dow |
 | Company Manager | Carol M. Oune |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
+| Marketing | AKA |
+| Press & PR | The Hartman Group |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
 | Production Stage Manager | Bonnie L Becker |
 | general manager | Bespoke Theatricals |
@@ -490,4 +531,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/let-it-be-st-james-theatre-vault-0000014014): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/let-it-be-494772): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -176,6 +176,10 @@ people:
       role: "Playwright"
       name: "Dion Boucicault"
       person_id: "23623"
+    - department: "writing"
+      role: "Writer"
+      name: "Dion Boucicault"
+      person_id: "23623"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -216,6 +220,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Development and Public Afairs"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "lighting designer"
       name: "Blake Burba"
@@ -256,6 +264,26 @@ people:
       role: "Assistant Sound Design"
       name: "Robert Kaplowitz"
       person_id: "94328"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Blake Burba"
+      person_id: "11708"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -263,6 +291,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -321,6 +352,12 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Roundabout Artistic Associate / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,10 +529,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -576,6 +613,7 @@ No music credits recorded.
 | --- | --- |
 | Director | Joe Dowling |
 | Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Development and Public Afairs | Julia C Levy |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Founding Director | Gene Feist |
@@ -591,9 +629,14 @@ No music credits recorded.
 | --- | --- |
 | Assistant Sound Design | Robert Kaplowitz |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Blake Burba |
+| Lighting Designer | Blake Burba |
+| Scenic Designer | Derek McLane |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | costume designer | Catherine Zuber |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Blake Burba |
@@ -604,7 +647,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -615,8 +658,9 @@ No music credits recorded.
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Paula Wenger |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Paula Wenger |
 | Production Stage Manager | Jay Adler |
+| Roundabout Artistic Associate / Casting | Jim Carnahan |
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout Casting | Jim Carnahan |
 | Roundabout General Manager | Ellen Richard |
@@ -702,6 +746,7 @@ Max prevents the duel and Grace insists on going through with the marriage to Si
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [London Assurance](https://en.wikipedia.org/wiki/London_Assurance) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/london-assurance-4752): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

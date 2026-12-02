@@ -179,6 +179,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Max"
+      performer: "Josip Elic"
+      person_id: "60410"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -222,6 +228,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "assistant to the producer"
       name: "Beverley Landau"
@@ -238,6 +256,9 @@ people:
     - role: "Producer"
       name: "J. I. Jahre"
       person_id: "pbp-jijahre"
+    - role: "Assistant to the Producer"
+      name: "Beverley Landau"
+      person_id: "10914"
   crew:
     - role: "stage manager"
       name: "Kenneth Geist"
@@ -414,6 +435,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | David Ragin | Kenneth Geist | Understudy/Swing |
 | Gloria Parodus; Mavis Parodus Bryson | Dorothy Sefton | Understudy/Swing |
 | Iris Parodus Brustein | Joyce Flynn | Understudy/Swing |
+| Max | Josip Elic | Understudy/Swing |
 | Max | Joseph Elic | Understudy/Swing |
 | Wally O'Hara | Dolph Sweet | Understudy/Swing |
 
@@ -441,8 +463,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Jack Blackman |
+| Scenic Designer | Jack Blackman |
 | costume designer | Fred Voelpel |
 | lighting designer | Jules Fisher |
 | scenic designer | Jack Blackman |
@@ -451,6 +476,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Beverley Landau |
 | Producer | Burton C. D'Lugoff, J. I. Jahre, Robert Nemiroff |
 | assistant to the producer | Beverley Landau |
 | producer | Robert Nemiroff |
@@ -522,4 +548,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sign in Sidney Brustein's Window](https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sign-in-sidney-brusteins-window-longacre-theatre-vault-0000013580): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sign-in-sidney-brusteins-window-3219): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

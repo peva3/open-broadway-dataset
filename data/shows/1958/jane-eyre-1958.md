@@ -246,6 +246,18 @@ people:
       role: "Costume Design"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "Courtney Burr"
@@ -290,6 +302,9 @@ people:
     - role: "Press Representative"
       name: "Madelin Blitzstein"
       person_id: "71285"
+    - role: "Press Representative"
+      name: "Madi Blitzstein"
+      person_id: "71472"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -449,7 +464,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Spencer |
+| Costume Designer | Frank Spencer, Motley |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Frank Spencer |
 | scenic designer | Ben Edwards |
 
@@ -467,7 +484,7 @@ No guest appearances recorded.
 | --- | --- |
 | Business Manager | Richard E French |
 | Company Manager | Edward Choate |
-| Press Representative | George Ross, Madelin Blitzstein |
+| Press Representative | George Ross, Madelin Blitzstein, Madi Blitzstein |
 | Stage Manager | Bob Paschall, Charles Durand, Tom McDermott |
 | business manager | Richard E French |
 | company manager | Edward Choate |
@@ -523,4 +540,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jane-eyre-2689): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

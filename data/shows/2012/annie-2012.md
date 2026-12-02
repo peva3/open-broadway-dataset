@@ -532,6 +532,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sandy"
+      performer: "Mikey"
+      person_id: "79659"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Danette Holden"
+      person_id: "20841"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alexandra Matteo"
+      person_id: "pbp-alexandramatteo"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie, Pepper, July, Tessie, Duffy"
+      performer: "Skye Alyssa Friedman"
+      person_id: "pbp-skyealyssafriedman"
+      covers: null
+      start: null
+      end: null
+    - character: "Tessie, July, Duffy, Molly, Kate"
+      performer: "Brooklyn Shuck"
+      person_id: "13082"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Gaby Bradbury"
+      person_id: "pbp-gabybradbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Mary Callanan"
+      person_id: "75645"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily St. Regis"
+      performer: "Tessa Grady"
+      person_id: "pbp-tessagrady"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Warbucks"
+      performer: "Justin Patterson"
+      person_id: "61589"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -587,6 +641,34 @@ people:
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Musical Director"
+      name: "Todd Ellison"
+      person_id: "105223"
     - department: "writing"
       role: "source material (based on the comic strip \"little orphan annie\")"
       name: "Harold Gray"
@@ -599,6 +681,10 @@ people:
       role: "source material (\"annie\" and \"little orphan annie\" rightsholder)"
       name: "Tribune Media Services"
       person_id: "106161"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -779,6 +865,78 @@ people:
       role: "Assistant Make-Up Designer"
       name: "Elias Aguirre"
       person_id: "29310"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rebecca Lasky"
+      person_id: "91878"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Anna Lacivita"
+      person_id: "pbp-annalacivita"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Eli Aguirre"
+      person_id: "29295"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -822,6 +980,12 @@ people:
     - role: "Producer"
       name: "Christina Papagjika"
       person_id: "pbp-christinapapagjika"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Executive Producer"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -919,6 +1083,21 @@ people:
     - role: "Press Representative"
       name: "Michelle Farabaugh"
       person_id: "pbp-michellefarabaugh"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Casting"
+      name: "Patrick Goodwin C.S.A."
+      person_id: "87185"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra:
     - instrument: "bass"
       performer: "Dave Kuhn"
@@ -1039,6 +1218,22 @@ people:
     - instrument: "Violin"
       performer: "Justin Smith"
       person_id: "61600"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dave Kuhn"
+      person_id: "21415"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1545,10 +1740,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1648,6 +1843,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Annie | Taylor Richardson | Understudy/Swing |
+| Annie | Gaby Bradbury | Understudy/Swing |
+| Annie, Pepper, July, Tessie, Duffy | Skye Alyssa Friedman | Understudy/Swing |
 | Annie; Pepper; Duffy; July; Tessie | Jaidyn Young | Understudy/Swing |
 | Annie; Tessie; Duffy; July; Pepper | Sadie Sink | Understudy/Swing |
 | Daddy Warbucks | Joel Hatch | Understudy/Swing |
@@ -1655,15 +1852,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Grace Farrell | Amanda Lea LaVergne | Understudy/Swing |
 | Kate | Madi Rae DiPietro | Understudy/Swing |
 | Lily | Ashley Blanchet | Understudy/Swing |
+| Lily St. Regis | Tessa Grady | Understudy/Swing |
 | Miss Hannigan | Jane Blass | Understudy/Swing |
 | Miss Hannigan | Liz McCartney | Understudy/Swing |
+| Miss Hannigan | Mary Callanan | Understudy/Swing |
 | Molly | Tyrah Skye Odoms | Understudy/Swing |
 | Molly | Junah Jang | Understudy/Swing |
+| Oliver Warbucks | Justin Patterson | Understudy/Swing |
 | Rooster Hannigan | Jeremy Davis | Understudy/Swing |
+| Sandy | Mikey | Understudy/Swing |
 | Sandy | Casey | Understudy/Swing |
 | Swing | Fred Inkley | Understudy/Swing |
 | Swing; Grace Farrell; Lily | Desi Oakley | Understudy/Swing |
 | Swing; Rooster Hannigan | David Rossetti | Understudy/Swing |
+| Tessie, July, Duffy, Molly, Kate | Brooklyn Shuck | Understudy/Swing |
+| Understudy/Swing | Danette Holden | Understudy/Swing |
+| Understudy/Swing | Alexandra Matteo | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1693,12 +1897,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Alex Lacamoire, Doug Besterman |
+| Additional Orchestrations by | Alex Lacamoire, Doug Besterman |
 | Associate Conductor | Joey Chancey |
+| Composer | Charles Strouse |
 | Conductor | Todd Ellison |
 | Dance Music Arrangements | Alex Lacamoire |
+| Lyricist | Martin Charnin |
 | Music Director | Todd Ellison |
+| Music orchestrated by | Michael Starobin |
+| Musical Director | Todd Ellison |
 | Orchestrations | Michael Starobin |
 | Vocal Arrangements | Todd Ellison |
+| Vocal arrangements by | Todd Ellison |
 | composer | Charles Strouse |
 | dance music arranger | Alex Lacamoire |
 | lyricist | Martin Charnin |
@@ -1724,22 +1934,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Anna Lacivita, Rebecca Lasky |
 | Assistant Costume Designer | Anna Lacivita, Becky Lasky |
+| Assistant Lighting Design | Carolyn Wong |
 | Assistant Lighting Designer | Carolyn Wong |
+| Assistant Make-Up Design | Eli Aguirre |
 | Assistant Make-Up Designer | Elias Aguirre |
 | Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Design | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Design | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
+| Associate Projection Design | Daniel Brodie, Michael Clark |
 | Associate Projection Designer | Daniel Brodie, Michael Clark |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant costume designer | Rebecca Lasky |
 | assistant lighting designer | Carolyn Wong |
 | assistant make-up designer | Eli Aguirre |
@@ -1761,7 +1987,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arielle Tepper, Christina Papagjika, Daryl Roth, Debbie Bisno, Eva Price, James M Nederlander, Jane Bergère, Roger Berlind, Roger Horchow, Roy Furman, Sally Horchow, Stacey Mindich |
+| Executive Producer | 101 Productions, Ltd. |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Christina Papagjika, Daryl Roth, Debbie Bisno, Eva Price, James M Nederlander, Jane Bergère, Roger Berlind, Roger Horchow, Roy Furman, Sally Horchow, Stacey Mindich |
 | executive producer | Ltd. 101 Productions |
 | producer | Daryl Roth |
 
@@ -1773,12 +2000,14 @@ No guest appearances recorded.
 | Assistant Company Manager | Mike McLinden |
 | Assistant Stage Manager | Derric Nolte, Mary Kathryn Flynt, Scott Rowen |
 | Associate Company Manager | Roseanna Sharrow |
-| Casting | Patrick Goodwin, Telsey + Company |
+| Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Heidi Neven |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
 | Marketing | bdb+marketing |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Emily Meagher, Jim Byk, Michelle Farabaugh |
+| Press Associate | Christine Olver, Jim Byk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Emily Meagher, Jim Byk, Michelle Farabaugh |
+| Production Manager | David Benken |
 | Production Stage Manager | Rachel Wolff |
 | Stage Manager | Charles Underhill, Mary Kathryn Flynt, Rachel Wolff, Scott Rowen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1796,8 +2025,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | David Kuhn |
-| Bass Trombone | Jeffrey Nelson |
+| Bass | Dave Kuhn, David Kuhn |
+| Bass Trombone | Jeff Nelson, Jeffrey Nelson |
 | Cello | Anik Oulianine, Diane Barere |
 | Drums | Eric Poland |
 | Guitar/Banjo | Scott Kuney |
@@ -1808,6 +2037,7 @@ No guest appearances recorded.
 | Piano/Keyboard | Joey Chancey |
 | Trombone | Mark Patterson |
 | Trumpet | Earl Gardner, Jim Hynes, Scott Wendholt |
+| Trumpets | Earl Gardner, Scott Wendholt |
 | Violin | Justin Smith, Sean Carney |
 | bass | Dave Kuhn |
 | bass trombone | Jeff Nelson |
@@ -1918,6 +2148,7 @@ Warbucks …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-palace-theatre-vault-0000013955): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/annie-492932): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

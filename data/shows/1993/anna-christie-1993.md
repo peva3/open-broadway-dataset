@@ -111,6 +111,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Anna Christopherson, Marthy Owen"
+      performer: "Angelica Torn"
+      person_id: "5005"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +126,10 @@ people:
       person_id: "25697"
     - department: "music"
       role: "Incidental Music"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "music"
+      role: "Incidental music by"
       name: "Douglas J Cuomo"
       person_id: "25697"
     - department: "writing"
@@ -194,6 +204,26 @@ people:
       role: "Sound Design"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -201,6 +231,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -238,6 +271,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,10 +545,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -562,6 +598,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anna Christopherson, Marthy Owen | Angelica Torn | Understudy/Swing |
 | Anna Christopherson; Marthy Owen | Angelica Page | Understudy/Swing |
 | Chris Christopherson | Christopher Wynkoop | Understudy/Swing |
 | Johnny-the-Priest; Larry | Jeffrey Shore | Understudy/Swing |
@@ -580,6 +617,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Douglas J Cuomo |
+| Incidental music by | Douglas J Cuomo |
 | composer (incidental music) | Douglas J Cuomo |
 
 ## Direction and Choreography
@@ -601,9 +639,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
+| Hair Designer | Bobby H Grayson |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Marc B Weiss |
 | scenic designer | John Lee Beatty |
@@ -612,7 +655,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -622,7 +665,7 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Assistant Stage Manager | Bill McComb |
 | Casting | McCorkleCole Casting |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Kathy J Faul |
 | Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -703,6 +746,7 @@ Anna Christie is the story of a former prostitute who falls in love, but runs in
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anna-christie-4702): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -139,6 +139,22 @@ people:
       role: "Music Orchestrations"
       name: "Danny Holgate"
       person_id: "21177"
+    - department: "music"
+      role: "Composer"
+      name: "Jill Williams"
+      person_id: "55416"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jill Williams"
+      person_id: "55416"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jill Williams"
+      person_id: "55416"
     - department: "direction"
       role: "director"
       name: "Gene Persson"
@@ -187,11 +203,26 @@ people:
       role: "Lighting Design"
       name: "Spencer Mosse"
       person_id: "100687"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Ferrer"
+      person_id: "92713"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Berton Harris"
+      person_id: "51220"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Spencer Mosse"
+      person_id: "100687"
   producers:
     - role: "producer (in association with)"
       name: "Phil Gillin"
       person_id: "89576"
     - role: "producer"
+      name: "Rubykate Inc"
+      person_id: "96764"
+    - role: "Producer"
       name: "Rubykate Inc"
       person_id: "96764"
   crew:
@@ -345,7 +376,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jill Williams |
+| Lyricist | Jill Williams |
 | Music Orchestrations | Danny Holgate |
+| Music orchestrated by | Danny Holgate |
 | Musical Director | Danny Holgate |
 | lyricist | Jill Williams |
 | musical director | Danny Holgate |
@@ -366,8 +400,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Berton Harris |
+| Costume Designer | James Berton Harris |
 | Lighting Design | Spencer Mosse |
+| Lighting Designer | Spencer Mosse |
 | Scenic Design | Richard Ferrer |
+| Scenic Designer | Richard Ferrer |
 | costume designer | James Berton Harris |
 | lighting designer | Spencer Mosse |
 | scenic designer | Richard Ferrer |
@@ -376,6 +413,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rubykate Inc |
 | producer | Rubykate Inc |
 | producer (in association with) | Phil Gillin |
 
@@ -436,3 +474,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rainbow-jones-3701): opening-night credits, orchestra and understudies.

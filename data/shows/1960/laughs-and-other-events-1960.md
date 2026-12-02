@@ -45,16 +45,35 @@ people:
       role: "bookwriter"
       name: "Stanley Holloway"
       person_id: "100894"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Stanley Holloway"
+      person_id: "100894"
     - department: "direction"
       role: "director"
+      name: "Tony Charmoli"
+      person_id: "105861"
+    - department: "direction"
+      role: "Director"
       name: "Tony Charmoli"
       person_id: "105861"
     - department: "design"
       role: "scenic designer"
       name: "John Robert Lloyd"
       person_id: "58444"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Robert Lloyd"
+      person_id: "58444"
   producers:
     - role: "producer"
+      name: "Martin Tahse"
+      person_id: "75375"
+    - role: "Producer"
       name: "Martin Tahse"
       person_id: "75375"
   crew:
@@ -64,7 +83,28 @@ people:
     - role: "press representative"
       name: "Florence Rabinovitch"
       person_id: "34215"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "David Haber"
+      person_id: "21813"
+    - role: "Press Representative"
+      name: "Reuben Rabinovitch"
+      person_id: "92292"
+    - role: "Press Representative"
+      name: "Florence Rabinovitch"
+      person_id: "34215"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Richmond Gale"
+      person_id: "ibdbp-richmondgale"
+      chair: null
+    - instrument: "Piano"
+      performer: "Arthur Siegel"
+      person_id: "7305"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Jerry Silverman"
+      person_id: "55024"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -106,7 +146,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -172,30 +211,39 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tony Charmoli |
 | director | Tony Charmoli |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | John Robert Lloyd |
+| Scenic Designer | John Robert Lloyd |
 | scenic designer | John Robert Lloyd |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Martin Tahse |
 | producer | Martin Tahse |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Florence Rabinovitch, Reuben Rabinovitch |
+| Production Stage Manager | David Haber |
 | press representative | Florence Rabinovitch |
 | production stage manager | David Haber |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Banjo | Jerry Silverman |
+| Piano | Arthur Siegel, Richmond Gale |
 
 ## Other Credits
 
@@ -221,7 +269,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -233,3 +280,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/laughs-and-other-events-2258): opening-night credits, orchestra and understudies.

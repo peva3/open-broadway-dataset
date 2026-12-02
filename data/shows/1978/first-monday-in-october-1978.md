@@ -192,6 +192,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Associate Justice Josiah Clewes, Nightwatchman"
+      performer: "P J Sidney"
+      person_id: "86467"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -239,6 +245,18 @@ people:
       role: "Lighting Design"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -249,6 +267,9 @@ people:
     - role: "Producer"
       name: "Plumstead Theatre Society, Inc."
       person_id: "pbp-plumsteadtheatresocietyinc"
+    - role: "Producer"
+      name: "Plumstead Theatre Society, Inc. (Martha Scott, Joel Spector, Bernard Wiesen)"
+      person_id: "ibdbp-plumsteadtheatresocietyincmarthascottjoelspectorbernardwiese"
   crew:
     - role: "assistant stage manager"
       name: "Eugene Stuckmann"
@@ -307,6 +328,9 @@ people:
     - role: "Advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -438,6 +462,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Associate Justice Daniel Snow | John Newton | Understudy/Swing |
 | Associate Justice Harold Webb; Blake | Alexander Reed | Understudy/Swing |
+| Associate Justice Josiah Clewes, Nightwatchman | P J Sidney | Understudy/Swing |
 | Associate Justice Josiah Clewes; Nightwatchman | P Jay Sidney | Understudy/Swing |
 | Chief Justice James Jefferson Crawford | Maurice Copeland | Understudy/Swing |
 | Judge Ruth Loomis | Carol Mayo Jenkins | Understudy/Swing |
@@ -468,8 +493,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Roger Morgan |
 | scenic designer | Oliver Smith |
@@ -478,7 +506,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Plumstead Theatre Society, Inc., The John F. Kennedy Center for the Performing Arts |
+| Producer | Plumstead Theatre Society, Inc., Plumstead Theatre Society, Inc. (Martha Scott, Joel Spector, Bernard Wiesen), The John F. Kennedy Center for the Performing Arts |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -489,7 +517,7 @@ No music credits recorded.
 | Assistant Stage Manager | Eugene Stuckmann, John Stewart |
 | Casting | Terry Fay |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | John Springer |
+| General Press Representative | John Springer, John Springer Associates |
 | Press Representative | Louis Sica, Suzanne Salter |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Robert Crawley |
@@ -550,4 +578,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Monday in October](https://en.wikipedia.org/wiki/First_Monday_in_October) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/first-monday-in-october-majestic-theatre-vault-0000007827): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/first-monday-in-october-3791): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

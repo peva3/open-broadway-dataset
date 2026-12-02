@@ -42,6 +42,14 @@ people:
       role: "composer"
       name: "Frederick Loewe"
       person_id: "36975"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
   producers: []
   crew: []
   orchestra: []
@@ -147,6 +155,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | composer | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 
@@ -211,3 +221,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lerner-and-loewe-a-very-special-evening-3945): opening-night credits, orchestra and understudies.

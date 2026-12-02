@@ -143,6 +143,22 @@ people:
       role: "Musical Supervisor"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ogden Nash"
+      person_id: "85683"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ogden Nash"
+      person_id: "85683"
     - department: "direction"
       role: "director"
       name: "Martin Charnin"
@@ -173,6 +189,18 @@ people:
       person_id: "104224"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -341,9 +369,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Milton Rosenstock |
+| Lyricist | Ogden Nash |
 | Music Orchestrations | John Morris |
 | Musical Director | Karen Gustafson |
 | Musical Supervisor | John Morris |
+| Orchestrator | John Morris |
 | composer | Milton Rosenstock |
 | lyricist | Ogden Nash |
 | musical director | Karen Gustafson |
@@ -361,8 +392,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Chapman |
@@ -439,3 +473,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nash-at-nine-3193): opening-night credits, orchestra and understudies.

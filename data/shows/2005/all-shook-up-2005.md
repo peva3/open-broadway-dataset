@@ -455,12 +455,24 @@ people:
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Oremus"
+      person_id: "101358"
     - department: "writing"
       role: "source material (inspiration and featuring songs)"
       name: "Elvis Presley"
       person_id: "30497"
     - department: "writing"
       role: "bookwriter"
+      name: "Joe DiPietro"
+      person_id: "56292"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joe DiPietro"
       person_id: "56292"
     - department: "direction"
@@ -507,6 +519,10 @@ people:
       role: "Associate Choreographer"
       name: "JoAnn M Hunter"
       person_id: "55798"
+    - department: "direction"
+      role: "Additional Choreography by"
+      name: "Sergio Trujillo"
+      person_id: "99320"
     - department: "design"
       role: "associate lighting design/automated lighting"
       name: "Aland Henderson"
@@ -614,7 +630,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Todd Ivins"
-      person_id: "pbp-toddivins"
+      person_id: "ibdbp-toddivins"
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Michael Auszara"
@@ -643,6 +659,46 @@ people:
       role: "Assistant Lighting Design"
       name: "Michael Jones"
       person_id: "78820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rob Andrusko"
+      person_id: "93577"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design/Automated Lighting"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer (in association with)"
       name: "Barney Rosenzweig"
@@ -713,6 +769,15 @@ people:
     - role: "Associate Producer"
       name: "Phil Ciasullo Conard"
       person_id: "pbp-philciasulloconard"
+    - role: "Producer"
+      name: "Bob & Harvey Weinstein"
+      person_id: "ibdbp-bobharveyweinstein"
+    - role: "Producer"
+      name: "Stanley Buchthal"
+      person_id: "ibdbp-stanleybuchthal"
+    - role: "Producer"
+      name: "Nina Essman/Nancy Nagel Gibbs"
+      person_id: "ibdbp-ninaessmannancynagelgibbs"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -795,6 +860,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Company Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Production Stage Manager"
+      name: "Lois L Griffing"
+      person_id: "68347"
+    - role: "Assistant Stage Manager"
+      name: "Megan J. Schneid"
+      person_id: "ibdbp-meganjschneid"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representation"
+      name: "Goodman Media"
+      person_id: "pbp-goodmanmedia"
   orchestra:
     - instrument: "reeds"
       performer: "Andy Snitzer"
@@ -1338,6 +1427,7 @@ No guest appearances recorded.
 | Music Orchestrations | Stephen Oremus |
 | Musical Supervisor | Stephen Oremus |
 | Orchestrations | Michael Gibson |
+| Orchestrator | Michael Gibson, Stephen Oremus |
 | associate conductor | August Eriksmoen |
 | composer (additional music) | George David Weiss |
 | conductor | Stephen Oremus |
@@ -1351,6 +1441,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Sergio Trujillo |
+| Additional Choreography by | Sergio Trujillo |
 | Associate Choreographer | JoAnn M Hunter, Lorna Ventura |
 | Associate Director | Daniel Goldstein |
 | Choreographer | Ken Roberson |
@@ -1365,17 +1456,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Daryl A Stone, E. Shura Pollatsek |
+| Assistant Costume Design | Daryl A Stone, Daryl Stone, E. Shura Pollatsek |
 | Assistant Lighting Design | Michael Jones |
-| Assistant Scenic Design | Daniel Kuchar, Edward Pisoni, Michael Auszara, Richard Jaris, Robert John Andrusko, Ted LeFevre, Todd Ivins |
+| Assistant Scenic Design | Dan Kuchar, Daniel Kuchar, Edward Pisoni, Michael Auszara, Richard Jaris, Rob Andrusko, Robert John Andrusko, Ted LeFevre, Todd Ivins |
 | Associate Costume Design | Kevin Brainerd |
 | Associate Lighting Design | Aland Henderson, Jeanne Koenig |
+| Associate Lighting Design/Automated Lighting | Aland Henderson |
 | Associate Scenic Design | Robert Bissinger |
 | Associate Sound Design | Mike Farfalla |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
+| Hair and Wig Designer | David H Lawrence |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | David Rockwell |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Wig & Hair Design | David H Lawrence |
 | assistant costume designer | Daryl Stone |
 | assistant lighting designer | Michael Jones |
@@ -1397,7 +1495,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Greg Schaffert, Marcia Goldberg, Phil Ciasullo Conard |
-| Producer | Barney Rosenzweig, Bernie Kukoff, Bob Weinstein, Clear Channel Entertainment, Eric Falkenstein, FGRW Investments, Harbor Entertainment, Harvey Weinstein, Jean Cheever, Jonathan Pollard, Karen Jason, Margaret Cotter, Meri Krassner, Miramax Films, Nancy Nagel Gibbs, Nina Essman, Stanley F. Buchthal |
+| Producer | Barney Rosenzweig, Bernie Kukoff, Bob & Harvey Weinstein, Bob Weinstein, Clear Channel Entertainment, Eric Falkenstein, FGRW Investments, Harbor Entertainment, Harvey Weinstein, Jean Cheever, Jonathan Pollard, Karen Jason, Margaret Cotter, Meri Krassner, Miramax Films, Nancy Nagel Gibbs, Nina Essman, Nina Essman/Nancy Nagel Gibbs, Stanley Buchthal, Stanley F. Buchthal |
 | associate producer | Greg Schaffert |
 | producer | Harvey Weinstein |
 | producer (in association with) | Barney Rosenzweig |
@@ -1406,16 +1504,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | Chris Zaccardi, Megan Schneid |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Chris Zaccardi, Megan J. Schneid, Megan Schneid |
 | Casting | Bernard Telsey |
-| Company Manager | Mark Shacket |
-| General Manager | Alan Wasser |
+| Company Manager | Mark D Shacket, Mark Shacket |
+| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Andy Snyder, Goodman Media, John Barlow, Michael Hartman, Wayne Wolfe |
+| Press Representation | Goodman Media |
+| Press Representative | Andy Snyder, Barlow Hartman Public Relations, Goodman Media, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
-| Production Stage Manager | Lois Griffing |
+| Production Stage Manager | Lois Griffing, Lois L Griffing |
 | Stage Manager | Paul J Smith |
 | advertising | Inc. Spotco |
 | assistant stage manager | Chris Zaccardi |
@@ -1533,5 +1632,6 @@ This synopsis is based on the current licensed version
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All Shook Up (musical)](https://en.wikipedia.org/wiki/All_Shook_Up_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-shook-up-383114): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -357,12 +357,44 @@ people:
       role: "Associate Music Director"
       name: "Andy Peterson"
       person_id: "pbp-andypeterson"
+    - department: "music"
+      role: "Composer"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Dean Sharenow"
+      person_id: "22593"
     - department: "writing"
       role: "source material"
       name: "Don McGuire"
       person_id: "24040"
     - department: "writing"
       role: "bookwriter"
+      name: "Robert Horn"
+      person_id: "94262"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert Horn"
       person_id: "94262"
     - department: "direction"
@@ -493,6 +525,86 @@ people:
       role: "Associate Sound Designer"
       name: "Cody Spencer"
       person_id: "19254"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yu-Hsuan Chen"
+      person_id: "pbp-yuhsuanchen"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sara Pisheh"
+      person_id: "pbp-sarapisheh"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Becky Bodurtha"
+      person_id: "pbp-beckybodurtha"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kathryn Bailey"
+      person_id: "pbp-kathrynbailey"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rebecca Freund"
+      person_id: "pbp-rebeccafreund"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lindsay McWilliams"
+      person_id: "pbp-lindsaymcwilliams"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Coby Chasman-Beck"
+      person_id: "ibdbp-cobychasmanbeck"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
@@ -620,6 +732,21 @@ people:
     - role: "Producer"
       name: "Independent Presenters Network"
       person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Carol Fineman"
+      person_id: "ibdbp-carolfineman"
+    - role: "Producer"
+      name: "Seriff Productions"
+      person_id: "ibdbp-seriffproductions"
+    - role: "Producer"
+      name: "Bob Boyett Thomas L. Miller"
+      person_id: "ibdbp-bobboyettthomaslmiller"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Jim Fantaci"
+      person_id: "ibdbp-jimfantaci"
   crew:
     - role: "casting"
       name: "Jim Carnahan C.S.A."
@@ -663,6 +790,21 @@ people:
     - role: "Marketing Supervision"
       name: "Michele Groner"
       person_id: "pbp-michelegroner"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising & Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Andrea Grody"
@@ -739,6 +881,46 @@ people:
     - instrument: "Electric Bass/Acoustic Bass"
       performer: "Logan Coale"
       person_id: "pbp-logancoale"
+      chair: null
+    - instrument: "Drums, Percussion"
+      performer: "Spencer Cohen"
+      person_id: "pbp-spencercohen"
+      chair: null
+    - instrument: "Timpani, Mallet, Afro-Cuban, Middle Eastern, African Percussion"
+      performer: "Grant Braddock"
+      person_id: "pbp-grantbraddock"
+      chair: null
+    - instrument: "Electric Bass, Acoustic Bass"
+      performer: "Logan Coale"
+      person_id: "pbp-logancoale"
+      chair: null
+    - instrument: "Electric Guitar, Acoustic Guitar, Mandolin"
+      performer: "Steve Roberts"
+      person_id: "101578"
+      chair: null
+    - instrument: "Alto Sax, Flute, Piccolo, Sopranino Recorder"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Tenor Sax, Clarinet, Flute, Soprano Sax"
+      performer: "Marc Phaneuf"
+      person_id: "72038"
+      chair: null
+    - instrument: "Baritone Sax, Bass Clarinet, Alto Flute, Clarinet"
+      performer: "Alden Banta"
+      person_id: "2356"
+      chair: null
+    - instrument: "Lead Trumpet, Flugelhorn"
+      performer: "Trevor D. Neumann"
+      person_id: "ibdbp-trevordneumann"
+      chair: null
+    - instrument: "Trumpet, Flugelhorn"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Violin 1, Concertmaster"
+      performer: "Mazz Swift"
+      person_id: "pbp-mazzswift"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1559,10 +1741,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1665,8 +1847,14 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Andy Peterson |
 | Associate Music Director | Andy Peterson |
+| Composer | David Yazbek |
 | Conductor | Andrea Grody |
+| Lyricist | David Yazbek |
+| Music orchestrated by | Simon Hale |
+| Musical Director | Andrea Grody |
+| Musical Supervisor | Andrea Grody, Dean Sharenow |
 | Orchestrations | Simon Hale |
+| Vocal arrangements by | Andrea Grody |
 | composer & lyricist | David Yazbek |
 | music director | Andrea Grody |
 | orchestrations | Simon Hale |
@@ -1686,19 +1874,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Becky Bodurtha, Kathryn Bailey, Lindsay McWilliams, Rebecca Freund |
 | Assistant Costume Designer | Becky Bodurtha, Kathryn Bailey, Lindsay McWilliams, Rebecca Freund |
+| Assistant Lighting Design | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Scenic Design | Charles Corcoran, Gaetane Bertol, Sara Pisheh, Yu-Hsuan Chen |
 | Assistant Scenic Designer | Charles Corcoran, Gaetane Bertol, Sara Pisheh, Yu-Hsuan Chen |
+| Associate Costume Design | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Richard Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | William Ivey Long |
 | hair and wig design | Paul Huntley |
 | lighting designer | Donald Holder |
@@ -1710,21 +1911,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | 2 J's and an A, Inc., Benjamin Lowy, Boyett/Miller, Brad Lamm, Brunish/Caiola/Fuld Jr./Epic Theatricals, Candy Spelling, Carol R Fineman, Char-Park Productions, Chris and Ashlee Clarke, Cindy and Jay Gutterman/Marlene and Gary Cohen, Columbia Live Stage, Drew Hodges and Peter Kukielski, Fakston Productions, Frederike and Bill Hecht, Independent Presenters Network, Iris Smith, JAA Productions/Stella LaRue/Silva Theatrical Group, JAM Theatricals, James Fantaci, James L Nederlander, Jamie DeRoy/Catherine Adler/Wendy Federman/Heni Koenigsberg, Janet and Marvin Rosen, John Gore Organization, Jonathan Littman, Judith Ann Abrams Productions, Larry J. Kroll/Douglas L. Meyer, Michael Harrison/David Ian, Peter May, Robert Greenblatt, Ronald Frankel, Roy Furman, Sally Horchow, Scott Sanders, Seriff Productions LLC, Stephanie P McClelland, TOHO Co., LTD., Ted Liebowitz/Lassen Blume Baldwin, The Woodland Hills Broadway Group, Tom McGrath/42nd.club, Unibail-Rodamco-Westfield, Victoria Lang/Scott Mauro |
+| Producer | 2 J's and an A, Inc., Benjamin Lowy, Bob Boyett Thomas L. Miller, Boyett/Miller, Brad Lamm, Brunish/Caiola/Fuld Jr./Epic Theatricals, Candy Spelling, Carol Fineman, Carol R Fineman, Char-Park Productions, Chris and Ashlee Clarke, Cindy and Jay Gutterman/Marlene and Gary Cohen, Columbia Live Stage, Drew Hodges and Peter Kukielski, Fakston Productions, Frederike and Bill Hecht, Independent Presenters Network, Iris Smith, JAA Productions/Stella LaRue/Silva Theatrical Group, JAM Theatricals, James Fantaci, James L Nederlander, Jamie DeRoy/Catherine Adler/Wendy Federman/Heni Koenigsberg, Janet and Marvin Rosen, Jim Fantaci, John Gore Organization, Jonathan Littman, Judith Ann Abrams Productions, Larry J. Kroll/Douglas L. Meyer, Michael Harrison/David Ian, Peter May, Robert Greenblatt, Ronald Frankel, Roy Furman, Sally Horchow, Scott Sanders, Seriff Productions, Seriff Productions LLC, Stephanie P McClelland, TOHO Co., LTD., Ted Liebowitz/Lassen Blume Baldwin, The John Gore Organization, The Woodland Hills Broadway Group, Tom McGrath/42nd.club, Unibail-Rodamco-Westfield, Victoria Lang/Scott Mauro |
 | producer | Columbia Live Stage |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | SPOTCo, Inc. |
 | Advertising and Marketing | SpotCo |
 | Assistant Stage Manager | Samantha Fremer |
 | Associate Company Manager | Todd Piskin |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Claire Trempe |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Supervision | Michele Groner |
-| Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Press Representative | Alex Seeley, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Matthew Lacey |
 | casting | Jim Carnahan C.S.A. |
@@ -1734,23 +1938,33 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Acoustic Guitar/Mandolin | Steve Roberts |
+| Alto Sax, Flute, Piccolo, Sopranino Recorder | Andrew Sterman |
 | Alto Sax/Flute/Piccolo/Sopranino Recorder | Andrew Sterman |
+| Baritone Sax, Bass Clarinet, Alto Flute, Clarinet | Alden Banta |
 | Baritone Sax/Bass Clarinet/Alto Flute/Clarinet | Alden Banta |
 | Bass Trombone | Joe Barati |
 | Cello | Emily Hope Price |
 | Concertmaster/Violin 1 | Mazz Swift |
+| Drums, Percussion | Spencer Cohen |
 | Drums/Percusssion | Spencer Cohen |
+| Electric Bass, Acoustic Bass | Logan Coale |
 | Electric Bass/Acoustic Bass | Logan Coale |
+| Electric Guitar, Acoustic Guitar, Mandolin | Steve Roberts |
 | French Horn | RJ Kelley |
 | Keyboard 1 | Andy Peterson |
 | Keyboard 2 | Andrea Grody |
+| Lead Trumpet, Flugelhorn | Trevor D. Neumann |
 | Lead Trumpet/Flugelhorn | Trevor Neumann |
+| Tenor Sax, Clarinet, Flute, Soprano Sax | Marc Phaneuf |
 | Tenor Sax/Clarinet/Flute/Soprano Sax | Marc Phaneuf |
+| Timpani, Mallet, Afro-Cuban, Middle Eastern, African Percussion | Grant Braddock |
 | Timpani/Mallet, Afro-Cuban, Middle Eastern, African Percussion | Grant Braddock |
 | Trombone | Michael Boschen |
 | Trumpet | David Neves |
+| Trumpet, Flugelhorn | Jeremy Miloszewicz |
 | Trumpet/Flugelhorn | Jeremy Miloszewicz |
 | Viola | Jessica Troy |
+| Violin 1, Concertmaster | Mazz Swift |
 | Violin 2 | Michael Hunter |
 
 ## Other Credits
@@ -1865,6 +2079,7 @@ Michael heads back home to tell Jeff about his day with Julie, which is interrup
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tootsie (musical)](https://en.wikipedia.org/wiki/Tootsie_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tootsie-519394): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

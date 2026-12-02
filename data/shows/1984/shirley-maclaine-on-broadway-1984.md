@@ -98,6 +98,14 @@ people:
       role: "Musical Director"
       name: "Jack French"
       person_id: "50251"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Adler"
+      person_id: "18001"
     - department: "direction"
       role: "choreographer"
       name: "Alan Johnson"
@@ -118,6 +126,10 @@ people:
       role: "Technical Director"
       name: "George Boyd"
       person_id: "38409"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Johnson"
+      person_id: "1852"
     - department: "design"
       role: "associate lighting designer"
       name: "Jeffrey Schissler"
@@ -142,6 +154,14 @@ people:
       role: "Associate Lighting Design"
       name: "Jeffrey Schissler"
       person_id: "54346"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pete Menefee"
+      person_id: "88980"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "executive producer"
       name: "Irving Squires"
@@ -347,6 +367,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Marvin Hamlisch |
+| Lyricist | Christopher Adler |
 | Musical Director | Jack French |
 | composer | Marvin Hamlisch |
 | lyricist | Christopher Adler |
@@ -357,6 +379,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Alan Johnson |
+| Director | Alan Johnson |
 | Staging | Alan Johnson |
 | Technical Director | George Boyd |
 | choreographer | Alan Johnson |
@@ -368,7 +391,9 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Jeffrey Schissler |
 | Costume Design | Pete Menefee |
+| Costume Designer | Pete Menefee |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | associate lighting designer | Jeffrey Schissler |
 | costume designer | Pete Menefee |
 | lighting designer | Ken Billington |
@@ -462,4 +487,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shirley-maclaine-on-broadway-4462): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

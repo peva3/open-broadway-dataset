@@ -779,6 +779,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut"
+      performer: "Chance Marshuan Hill"
+      person_id: "ibdbp-chancemarshuanhill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scorpius Malfoy - ?"
+      performer: "Erik C. Peterson"
+      person_id: "ibdbp-erikcpeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut"
+      performer: "William Rhem Jr."
+      person_id: "ibdbp-williamrhemjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rose Granger-Weasley - ?"
+      performer: "Maya Olivia Thomas"
+      person_id: "ibdbp-mayaoliviathomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -795,6 +823,10 @@ people:
       role: "Composer & Arranger"
       name: "Imogen Heap"
       person_id: "48181"
+    - department: "music"
+      role: "Composer"
+      name: "Imogen Heap"
+      person_id: "48181"
     - department: "writing"
       role: "original story"
       name: "JK Rowling"
@@ -805,6 +837,10 @@ people:
       person_id: "58679"
     - department: "writing"
       role: "Playwright"
+      name: "Jack Thorne"
+      person_id: "50705"
+    - department: "writing"
+      role: "Writer"
       name: "Jack Thorne"
       person_id: "50705"
     - department: "direction"
@@ -931,6 +967,30 @@ people:
       role: "Marketing Director, Broadway"
       name: "Jason Zammit"
       person_id: "pbp-jasonzammit"
+    - department: "direction"
+      role: "UK Resident Movement Director"
+      name: "Nuno Silva"
+      person_id: "pbp-nunosilva"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Diane Benjamin"
+      person_id: "23342"
+    - department: "direction"
+      role: "Director of Ticketing and Revenue"
+      name: "Brent McCreary"
+      person_id: "12759"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - department: "direction"
+      role: "UK Casting Director"
+      name: "Julia Horan CDG"
+      person_id: "ibdbp-juliahorancdg"
+    - department: "direction"
+      role: "International Marketing Director"
+      name: "Meg Massey"
+      person_id: "ibdbp-megmassey"
     - department: "design"
       role: "video designer"
       name: "Ash J Woodward"
@@ -1059,6 +1119,30 @@ people:
       role: "US Associate Sound Designer"
       name: "Will Pickens"
       person_id: "110030"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Carole Hancock"
+      person_id: "14866"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Carole Hancock"
+      person_id: "14866"
+    - department: "design"
+      role: "US Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "US Hair Associate"
+      name: "Elizabeth Printz"
+      person_id: "29718"
+    - department: "design"
+      role: "US Assistant Video Designer"
+      name: "Yana Birykova"
+      person_id: "ibdbp-yanabirykova"
   producers:
     - role: "producer"
       name: "Harry Potter Theatrical Productions"
@@ -1078,6 +1162,9 @@ people:
     - role: "Associate Producer for Sonia Friedman Productions"
       name: "Thomas Swayne"
       person_id: "pbp-thomasswayne"
+    - role: "Executive Producer"
+      name: "Pam Skinner"
+      person_id: "86603"
   crew:
     - role: "US Casting Associate"
       name: "Alexandre Bleau"
@@ -1274,6 +1361,21 @@ people:
     - role: "Company Manager"
       name: "Adam Jackson"
       person_id: "789"
+    - role: "Lyric Theatre General Manager"
+      name: "Hayley Sharples"
+      person_id: "ibdbp-hayleysharples"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Assistant Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "US Production Props Supervisor"
+      name: "Buist Bickley"
+      person_id: "13458"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -4130,10 +4232,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -4171,6 +4273,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albus | Sam Clemmett |
 | Albus Potter | Sam Clemmett |
+| Broadway debut | Chance Marshuan Hill |
+| Broadway debut | William Rhem Jr. |
 | Draco | Alex Price |
 | Draco Malfoy | Alex Price |
 | Ensemble | Stephen Bradbury |
@@ -4243,8 +4347,10 @@ No pre-Broadway engagement recorded.
 | Performer | Shirine Babb |
 | Ron | Paul Thornley |
 | Ron Weasley; Ensemble | Paul Thornley |
+| Rose Granger-Weasley - ? | Maya Olivia Thomas |
 | Scorpius | Anthony Boyle |
 | Scorpius Malfoy | Anthony Boyle |
+| Scorpius Malfoy - ? | Erik C. Peterson |
 | Unnamed role | Cara Ricketts |
 | Unnamed role | David Abeles |
 | Unnamed role | Diane Davis |
@@ -4400,6 +4506,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Imogen Heap |
 | Composer & Arranger | Imogen Heap |
 | Music Supervisor | Martin Lowe |
 | music supervisor and arranger | Martin Lowe |
@@ -4414,18 +4521,22 @@ No guest appearances recorded.
 | Associate Director | Conner Wilson |
 | Associate Movement Director | Benjamin Wheelwright |
 | Director | John Tiffany |
+| Director of Ticketing and Revenue | Brent McCreary |
+| Executive Director | Diane Benjamin |
 | International Associate Director | Des Kennedy |
 | International Associate Movement Director | Neil Bettles |
+| International Marketing Director | Meg Massey |
 | International Technical Director | Gary Beestone |
 | Marketing Director, Broadway | Jason Zammit |
 | Movement Director | John Alix, Steven Hoggett |
 | Resident Movement Director | Benjamin Wheelwright |
 | U.K. Resident Movement Director | Nuno Silva |
-| UK Casting Director | Julia Horan |
+| UK Casting Director | Julia Horan, Julia Horan CDG |
+| UK Resident Movement Director | Nuno Silva |
 | US Assistant Movement Director | Alessandra Marconi |
 | US Associate Director | Benjamin Shaw, Jimmy Maize, Whitney Mosery |
 | US Associate Movement Director | Chelsey Arce, Nuno Silva, Yasmine Lee |
-| US Casting Director | Alexandre Bleau, Jim Carnahan |
+| US Casting Director | Alexandre Bleau, Jim Carnahan, Jim Carnahan C.S.A. |
 | US Resident Director | Benjamin Shaw |
 | associate director | Des Kennedy |
 | associate movement director | Neil Bettles |
@@ -4442,20 +4553,25 @@ No guest appearances recorded.
 | Associate Sound Designer | Pete Malkin |
 | Co-Video Designer | Ash J Woodward, Finn Ross |
 | Costume Designer | Katrina Lindsay |
+| Hair and Wig Design by | Carole Hancock |
 | Hair, Wigs & Make-up | Carole Hancock |
 | International Associate Lighting Designer | Nick Solyom |
 | International Costume Design Associate | Sabine Lemaître |
 | Lighting Designer | Neil Austin |
+| Make-up Designer | Carole Hancock |
 | Original Special Effects Designer | Jeremy Chernick |
+| Scenic Designer | Christine Jones |
 | Set Designer | Christine Jones |
 | Sound Designer | Gareth Fry |
 | US Assistant Costume Designer | Dana Burkart, Rachel Townsend |
 | US Assistant Lighting Designer | Bailey Costa, Jennifer Reiser |
 | US Assistant Scenic Designer | A Ram Kim, Mary Hamrick, Mia Cook |
+| US Assistant Video Designer | Yana Birykova |
 | US Associate Costume Designer | Rachel Attridge |
+| US Associate Lighting Designer | Nick Solyom |
 | US Associate Scenic Designer | Jason Ardizzone-West |
 | US Associate Sound Designer | Alex Hawthorn, Will Pickens |
-| US Hair Associate | Liz Printz |
+| US Hair Associate | Elizabeth Printz, Liz Printz |
 | costume design supervisor | Sabine Lamaitre |
 | costume designer | Katrina Lindsay |
 | lighting designer | Neil Austin |
@@ -4469,6 +4585,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer for Sonia Friedman Productions | Thomas Swayne |
+| Executive Producer | Pam Skinner |
 | Producer | Colin Callender, Harry Potter Theatrical Productions, Sonia Friedman Productions |
 | executive producer | Pam Skinner |
 | producer | Harry Potter Theatrical Productions |
@@ -4480,7 +4597,7 @@ No guest appearances recorded.
 | Advertising/Marketing/Digital | AKA, Michele Groner |
 | Assistant Company Manager | Grace Murray, Jae Weit, Kaylin Kellin, Michael Rudd |
 | Assistant General Manager | Caroline Knapp, Kiana Alexander, Liam Bierley, Mattea Cogliano-Benedict, Taylor Courtney |
-| Assistant Stage Manager | Alexander Allen, Andrea Saraffian, Andrew Carnero, Christopher Flores, Derek Michael DiGregorio, Johnny Milani, Madison DeCoske, Maia Tivony, Matthew Kurtis Lutz, Nicholas Ibarguen, Rachel Sterner, Ryan B. Gibbs, Ryan W. Gardner, Vanessa M. Coakley |
+| Assistant Stage Manager | Alexander Allen, Andrea O Saraffian, Andrea Saraffian, Andrew Carnero, Christopher Flores, Derek Michael DiGregorio, Johnny Milani, Madison DeCoske, Maia Tivony, Matthew Kurtis Lutz, Nicholas Ibarguen, Rachel Sterner, Ryan B. Gibbs, Ryan W. Gardner, Vanessa M. Coakley |
 | Associate Company Manager | Grace Murray, Michael Rudd, Michelle Yard |
 | Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
 | Commercial Press Representative | LaForce |
@@ -4488,11 +4605,14 @@ No guest appearances recorded.
 | General Manager | Kate Egan, Mattea Cogliano-Benedict, Michael Demniak |
 | General Press Representative | Aperture Public Relations |
 | Influencer Marketing | Our Time Influence |
+| Lyric Theatre General Manager | Hayley Sharples |
 | Marketing Consultant | Michele Groner |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Chris Boneau, Heath Schwartz, Jordan Goins, Kelly Guiod, Michelle Farabaugh |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Jordan Goins, Kelly Guiod, Michelle Farabaugh |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Andrea Saraffian, Julie DeVore, Rachel Sterner, Rolt Smith, Timothy R Semon |
 | Stage Manager | Andrea Saraffian, Derek Michael DiGregorio, Frank Lombardi, Madison DeCoske, Melissa Chacón, Rachel Sterner |
 | US Casting Associate | Alexandre Bleau |
+| US Production Props Supervisor | Buist Bickley |
 
 ## Orchestra
 
@@ -4621,6 +4741,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harry Potter and the Cursed Child](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harry-potter-and-the-cursed-child-514844): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

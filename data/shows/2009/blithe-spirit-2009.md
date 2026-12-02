@@ -226,6 +226,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Megan Henninger"
       person_id: "77960"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Megan Henninger"
+      person_id: "77960"
   producers:
     - role: "producer"
       name: "Steve Traxler"
@@ -293,6 +329,15 @@ people:
     - role: "Producer"
       name: "Wendy Federman"
       person_id: "pbp-wendyfederman"
+    - role: "Producer"
+      name: "Jamie deRoy/Alan D. Marks"
+      person_id: "ibdbp-jamiederoyalandmarks"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
+    - role: "Producer"
+      name: "Barbara & Buddy Freitag/Wendy Federman"
+      person_id: "ibdbp-barbarabuddyfreitagwendyfederman"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -372,6 +417,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
+    - role: "Press Associate"
+      name: "Shane Marshall Brown"
+      person_id: "99475"
+    - role: "Press Associate"
+      name: "Diana Rissetto"
+      person_id: "pbp-dianarissetto"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -713,10 +779,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -799,16 +865,25 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Designer | Peter Hoerburger |
+| Assistant Sound Design | Megan Henninger |
 | Assistant Sound Designer | Megan Henninger |
+| Associate Costume Design | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Design | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
+| Associate Scenic Design | Ted LeFevre |
 | Associate Scenic Designer | Ted LeFevre |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Makeup Design | Jason Hayes |
 | Scenic Design | Peter J Davison |
+| Scenic Designer | Peter J Davison |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
+| Wig Designer | Paul Huntley |
 | assistant sound designer | Megan Henninger |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Caroline Chao |
@@ -823,19 +898,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alan D. Marks, Arlene Scanlan, Barbara &amp; Buddy Freitag, Bat-Barry Productions, Broadway+Across+America, JK Productions, Jamie deRoy, Jeffrey Finn, Jeffrey Richards, Jerry Frankel, Judith Resnick, Kathleen K Johnson, Ken Davenport, Michael Filerman, Patty Ann McKinnon, Ronald Frankel, Scott M. Delman, Steve Traxler, Terry Schnuck, Wendy Federman, Zev Buffman |
+| Producer | Alan D. Marks, Arlene Scanlan, Barbara & Buddy Freitag/Wendy Federman, Barbara &amp; Buddy Freitag, Bat-Barry Productions, Broadway+Across+America, JK Productions, Jamie deRoy, Jamie deRoy/Alan D. Marks, Jeffrey Finn, Jeffrey Richards, Jerry Frankel, Judith Resnick, Kathleen K Johnson, Ken Davenport, Michael Filerman, Patty Ann McKinnon, Ronald Frankel, Scott M. Delman, Steve Traxler, Terry Schnuck, Wendy Federman, Zev Buffman, Zev Bufman |
 | producer | Steve Traxler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | John E Gendron |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
+| General Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Interactive Marketing | Situation Interactive |
+| Press Associate | Alana Karpoff, Diana Rissetto, Elon Rutberg, Shane Marshall Brown |
 | Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Shane Marshall Brown |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Steven Zweigbaum |
@@ -928,6 +1005,7 @@ Ruth's ghost immediately comes back for revenge on Elvira, and though Charles ca
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/blithe-spirit-482340): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

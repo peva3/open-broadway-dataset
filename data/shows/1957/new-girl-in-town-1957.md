@@ -478,7 +478,98 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mat"
+      performer: "George Wallace"
+      person_id: "39584"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Marthy"
+      performer: "Lulu Bates"
+      person_id: "70188"
+      covers: null
+      start: null
+      end: null
+    - character: "Bartender, Oscar"
+      performer: "John Ford"
+      person_id: "90518"
+      covers: null
+      start: null
+      end: null
+    - character: "Alderman, Seaman, Politician"
+      performer: "Stokey Gray"
+      person_id: "101782"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "HF Green"
+      person_id: "42789"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily"
+      performer: "Jean Handzlik"
+      person_id: "53581"
+      covers: null
+      start: null
+      end: null
+    - character: "Pete"
+      performer: "Harvey Hohnecker"
+      person_id: "44572"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Joan Holloway"
+      person_id: "55930"
+      covers: null
+      start: null
+      end: null
+    - character: "Pearl"
+      performer: "Deedy Irwin"
+      person_id: "22782"
+      covers: null
+      start: null
+      end: null
+    - character: "Smith, Masher"
+      performer: "Harvey Jung"
+      person_id: "44577"
+      covers: null
+      start: null
+      end: null
+    - character: "Svenson"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnson"
+      performer: "Ripple Lewis"
+      person_id: "93430"
+      covers: null
+      start: null
+      end: null
+    - character: "Krimp"
+      performer: "Louis Polacek"
+      person_id: "69226"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Dowling"
+      performer: "Dorothy Stinnette"
+      person_id: "25416"
+      covers: null
+      start: null
+      end: null
+    - character: "Pearl"
+      performer: "Dorothy Dushock"
+      person_id: "25052"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -502,10 +593,34 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on play)"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "Director"
       name: "George Abbott"
@@ -522,6 +637,10 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "Producer"
       name: "Frederick Brisson"
@@ -529,6 +648,9 @@ people:
     - role: "Producer"
       name: "Robert E Griffith"
       person_id: "94023"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "stage manager"
       name: "Dennis Murray"
@@ -691,11 +813,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -785,6 +905,7 @@ No pre-Broadway engagement recorded.
 | Marthy | Thelma Ritter |
 | Masher | John Aristides |
 | Mat | George D Wallace |
+| Mat | George Wallace |
 | Mrs. Dowling; Singer | Ann Williams |
 | Mrs. Hammacher; Singer | Jean Handzlik |
 | Mrs. Smith | Dorothy Stinnette |
@@ -817,7 +938,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alderman, Seaman, Politician | Stokey Gray | Understudy/Swing |
+| Anna | Joan Holloway | Understudy/Swing |
+| Bartender, Oscar | John Ford | Understudy/Swing |
+| Chris | HF Green | Understudy/Swing |
+| Johnson | Ripple Lewis | Understudy/Swing |
+| Krimp | Louis Polacek | Understudy/Swing |
+| Lily | Jean Handzlik | Understudy/Swing |
+| Marthy | Lulu Bates | Understudy/Swing |
+| Mrs. Dowling | Dorothy Stinnette | Understudy/Swing |
+| Pearl | Deedy Irwin | Understudy/Swing |
+| Pearl | Dorothy Dushock | Understudy/Swing |
+| Pete | Harvey Hohnecker | Understudy/Swing |
+| Smith, Masher | Harvey Jung | Understudy/Swing |
+| Svenson | Jeff Killion | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -837,8 +973,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bob Merrill |
+| Lyricist | Bob Merrill |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
-| Musical Director | Harold Hastings |
+| Music orchestrated by | Philip J Lang, Robert Russell Bennett |
+| Musical Director | Hal Hastings, Harold Hastings |
 | composer | Bob Merrill |
 | lyricist | Bob Merrill |
 
@@ -854,13 +993,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | hair designer | Ronald De Mann |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Frederick Brisson, Robert E Griffith |
+| Producer | Frederick Brisson, Harold S Prince, Robert E Griffith |
 
 ## Stage Crew
 
@@ -921,16 +1061,16 @@ Anna, a former streetwalker recovering from tuberculosis, returns home to live w
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [New Girl in Town](https://en.wikipedia.org/wiki/New_Girl_in_Town) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/new-girl-in-town-2634): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

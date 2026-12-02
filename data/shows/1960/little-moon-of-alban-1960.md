@@ -317,6 +317,18 @@ people:
       role: "Assistant Costume Design"
       name: "George Sullivan"
       person_id: "39451"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Mildred Freed Alberg"
@@ -376,6 +388,12 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "Casting Consultant"
+      name: "Tom H Sand"
+      person_id: "105424"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -537,8 +555,11 @@ No music credits recorded.
 | Assistant Scenic Design | Richard Casler |
 | Associate Designer to Jo Mielziner | John Harvey |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant costume designer | George Sullivan |
 | assistant scenic designer | Richard Casler |
 | costume designer | Noel Taylor |
@@ -556,11 +577,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Roy Pritchard, Scott Middleton |
-| Casting Consultant | Tom Hughes Sand |
+| Casting Consultant | Tom H Sand, Tom Hughes Sand |
 | Company Manager | Richard Skinner |
 | General Manager | Herman Bernstein |
 | General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Press Representative | David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | Howard Whitfield |
 | assistant stage manager | Roy Pritchard |
 | casting consultant | Tom H Sand |
@@ -612,3 +633,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Moon of Alban](https://en.wikipedia.org/wiki/Little_Moon_of_Alban) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/little-moon-of-alban-2274): opening-night credits, orchestra and understudies.

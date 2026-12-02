@@ -164,6 +164,10 @@ people:
       role: "Incidental Music"
       name: "Ted Simons"
       person_id: "103280"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Ted Simons"
+      person_id: "103280"
     - department: "writing"
       role: "playwright"
       name: "John Bishop"
@@ -228,6 +232,34 @@ people:
       role: "Make-Up Design"
       name: "James Sarzoti"
       person_id: "52130"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Potts"
+      person_id: "22152"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Hair Designer"
+      name: "James Sarzoti"
+      person_id: "52130"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "James Sarzoti"
+      person_id: "52130"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -266,6 +298,9 @@ people:
     - role: "General Press Representative"
       name: "Jeffrey Richards Associates"
       person_id: "54339"
+    - role: "General Manager"
+      name: "George Elmer Productions, Ltd."
+      person_id: "ibdbp-georgeelmerproductionsltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,6 +519,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ted Simons |
+| Incidental music by | Ted Simons |
 | composer (incidental music) | Ted Simons |
 
 ## Direction and Choreography
@@ -498,11 +534,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Hair Design | James Sarzoti |
+| Hair Designer | James Sarzoti |
 | Lighting Design | Jeff Davis |
+| Lighting Designer | Jeff Davis |
 | Make-Up Design | James Sarzoti |
+| Make-up Designer | James Sarzoti |
 | Scenic Design | David Potts |
+| Scenic Designer | David Potts |
 | Sound Design | Chuck London Media, Stewart Werner |
+| Sound Designer | Chuck London Media, Stewart Werner |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | "ii" Jeff Davis |
 | make-up designer | James Sarzoti |
@@ -522,7 +564,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | George Elmer |
+| General Manager | George Elmer, George Elmer Productions, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Fred Reinglas |
 | Stage Manager | Leslie Loeb |
@@ -604,4 +646,5 @@ After things get underway, Marjorie is murdered and the body of Helsa is discove
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Musical Comedy Murders of 1940](https://en.wikipedia.org/wiki/The_Musical_Comedy_Murders_of_1940) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-musical-comedy-murders-of-1940-4451): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

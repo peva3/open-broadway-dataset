@@ -446,9 +446,67 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Girl in a Yellow Dress"
+      performer: "Holly Cruikshank"
+      person_id: "47141"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert M Armitage"
+      person_id: "94464"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Gomez"
+      person_id: "21780"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Danny Herman"
+      person_id: "21174"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rod McCune"
+      person_id: "95264"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leeanna Smith"
+      person_id: "pbp-leeannasmith"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kelly Sullivan"
+      person_id: "63110"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adam Zotovich"
+      person_id: "841"
+      covers: null
+      start: null
+      end: null
+    - character: "Girl in a Yellow Dress"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Weidman"
+      person_id: "58806"
     - department: "direction"
       role: "associate choreographer"
       name: "Chris Peterson"
@@ -509,6 +567,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Assistant Director/Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "hair and wig designer"
       name: "Paul Huntley"
@@ -561,6 +627,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Michele Disco"
       person_id: "79377"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "lct associate producer, musical theatre"
       name: "Ira Weitzman"
@@ -572,6 +658,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
     - role: "LCT Musical Theatre Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "LCT Associate Producer, Musical Theatre"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -644,6 +733,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Josh Lowenthal"
       person_id: "60313"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1772,10 +1864,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1867,6 +1959,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Frenchman | Robert Wersinger | Understudy/Swing |
+| Girl in a Yellow Dress | Holly Cruikshank | Understudy/Swing |
+| Girl in a Yellow Dress | Shannon Lewis | Understudy/Swing |
 | Girl in a Yellow Dress; Girl on a Swing; Wife | Holly Ireland | Understudy/Swing |
 | Girl on a Swing | Shannon Hammons | Understudy/Swing |
 | Headwaiter | Rocker Verastique | Understudy/Swing |
@@ -1877,6 +1971,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Frenchman; Headwaiter | Steve Geary | Understudy/Swing |
 | Swing; Girl in a Yellow Dress; Girl on a Swing | Joanne Manning | Understudy/Swing |
 | Swing; Girl on a Swing; Wife | Angelique Ilo | Understudy/Swing |
+| Understudy/Swing | Danny Herman | Understudy/Swing |
+| Understudy/Swing | David Gomez | Understudy/Swing |
+| Understudy/Swing | Kelly Sullivan | Understudy/Swing |
+| Understudy/Swing | Adam Zotovich | Understudy/Swing |
+| Understudy/Swing | Robert M Armitage | Understudy/Swing |
+| Understudy/Swing | Rod McCune | Understudy/Swing |
+| Understudy/Swing | Leeanna Smith | Understudy/Swing |
 | Wife | Nina Goldman | Understudy/Swing |
 
 ## Cast Replacements
@@ -1907,6 +2008,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Tara Young |
+| Assistant Director/Choreographer | Tara Young |
 | Associate Choreographer | Chris Peterson |
 | Choreographer | Susan Stroman, Tara Young |
 | Director | Susan Stroman |
@@ -1914,6 +2016,7 @@ No music credits recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing and Special Projects | Thomas Cott |
 | associate choreographer | Chris Peterson |
 | director | Susan Stroman |
@@ -1929,9 +2032,14 @@ No music credits recorded.
 | Assistant Lighting Design | Michele Disco |
 | Associate Sound Design | Robert Kaplowitz |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Scott Stauffer |
+| Sound Designer | Scott Stauffer |
 | Wigs and Hair Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
@@ -1943,6 +2051,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Associate Producer, Musical Theatre | Ira Weitzman |
 | LCT Executive Producer | Bernard Gersten |
 | LCT Musical Theatre Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
@@ -1957,7 +2066,7 @@ No music credits recorded.
 | Assistant Production Manager | Paul Smithyman |
 | Assistant Stage Manager | Lisa Iacucci, Scott A. Fagant |
 | Associate General Manager | Mala Yee Mosher |
-| Casting | Johnson Liff Associates, The TRC Company |
+| Casting | Johnson Liff Associates, Tara Rubin, The TRC Company |
 | Company Manager | Adam Siegel, Gillian Roth |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Representative | Philip Rinaldi |
@@ -2061,6 +2170,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Contact (musical)](https://en.wikipedia.org/wiki/Contact_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/contact-12487): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

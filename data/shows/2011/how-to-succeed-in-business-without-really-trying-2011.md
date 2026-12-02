@@ -484,6 +484,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Timothy J Alex"
+      person_id: "105069"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Holly Ann Butler"
+      person_id: "47137"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "J Austin Eyer"
+      person_id: "49265"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ian Liberto"
+      person_id: "47932"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karl Warden"
+      person_id: "pbp-karlwarden"
+      covers: null
+      start: null
+      end: null
+    - character: "Smitty"
+      performer: "Tanya Birl"
+      person_id: "103057"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pillkington"
+      performer: "Abby Church"
+      person_id: "ibdbp-abbychurch"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch, Bud Frump"
+      performer: "Robert Hager"
+      person_id: "94197"
+      covers: null
+      start: null
+      end: null
+    - character: "Hedy La Rue"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosemary Pillkington"
+      performer: "Synthia Link"
+      person_id: "102747"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Pierrepont Finch"
+      performer: "Charlie Sutton"
+      person_id: "17243"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -523,6 +589,26 @@ people:
       role: "Orchestrations"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Perri"
+      person_id: "76617"
     - department: "writing"
       role: "bookwriter"
       name: "Jack Weinstock"
@@ -531,6 +617,18 @@ people:
       role: "source material (based on book)"
       name: "Shepherd Mead"
       person_id: "99751"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack Weinstock"
+      person_id: "50737"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Willie Gilbert"
+      person_id: "pbp-williegilbert"
     - department: "direction"
       role: "director"
       name: "Rob Ashford"
@@ -559,6 +657,10 @@ people:
       role: "Assistant Choreographer"
       name: "Charlie Williams"
       person_id: "17246"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Christopher Bailey"
+      person_id: "18008"
     - department: "design"
       role: "assistant scenic designer"
       name: "Brett J Banakis"
@@ -651,6 +753,74 @@ people:
       role: "Assistant Sound Designer"
       name: "Michael Eisenberg"
       person_id: "78629"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nicole Moody"
+      person_id: "84789"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Liam O'Brien"
+      person_id: "67112"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sean Beach"
+      person_id: "99115"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Michael Eisenberg"
+      person_id: "78629"
   producers:
     - role: "producer"
       name: "Craig Zadan"
@@ -727,6 +897,30 @@ people:
     - role: "Associate Producer"
       name: "Stage Ventures"
       person_id: "pbp-stageventures"
+    - role: "Producer"
+      name: "Joseph Smith"
+      person_id: "60030"
+    - role: "Producer"
+      name: "Michael McCabe"
+      person_id: "78954"
+    - role: "Producer"
+      name: "Takonkiet Viravan/Scenario Thailand"
+      person_id: "ibdbp-takonkietviravanscenariothailand"
+    - role: "Producer"
+      name: "Jen Namoff/Fakston Productions"
+      person_id: "ibdbp-jennamofffakstonproductions"
+    - role: "Producer"
+      name: "Two Left Feet Productions/Power Arts"
+      person_id: "ibdbp-twoleftfeetproductionspowerarts"
+    - role: "Producer"
+      name: "Hop Theatricals, LLC/Paul Chau/Daniel Frishwasser/Michael Jackowitz"
+      person_id: "ibdbp-hoptheatricalsllcpaulchaudanielfrishwassermichaeljackowitz"
+    - role: "Producer"
+      name: "Michael Speyer-Bernie Abrams/Jacki Barlia Florin-Adam Blanshay/Arlene Scanlan/TBS Service"
+      person_id: "ibdbp-michaelspeyerbernieabramsjackibarliaflorinadamblanshayarlene"
+    - role: "Associate Producer"
+      name: "Stageventures 2010 Limited Partnership"
+      person_id: "100778"
   crew:
     - role: "Production Manager"
       name: "Juniper Street Productions"
@@ -803,6 +997,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Katrina Elliott"
       person_id: "pbp-katrinaelliott"
+    - role: "General Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Company Manager"
+      name: "Penny Daulton"
+      person_id: "88773"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Website and Internet Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
   orchestra:
     - instrument: "Piano/Synth"
       performer: "Matthew Antonio Perri"
@@ -876,6 +1082,30 @@ people:
       performer: "Larry Lelli"
       person_id: "64743"
       chair: null
+    - instrument: "Reeds"
+      performer: "Steve Kenyon"
+      person_id: "101534"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trombones"
+      performer: "John Allred"
+      person_id: "56766"
+      chair: null
+    - instrument: "Trombones"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "Piano/Synth"
+      performer: "Matt Perri"
+      person_id: "76617"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Nick Mayo"
@@ -891,7 +1121,7 @@ people:
       character: "J.B. Biggley"
     - role: "Replacement Performer"
       name: "Abby Church"
-      person_id: "pbp-abbychurch"
+      person_id: "ibdbp-abbychurch"
       character: "Kathy; Scrub Woman; Rosemary Pilkington"
     - role: "Replacement Performer"
       name: "Synthia Link"
@@ -1710,10 +1940,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1811,9 +2041,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bert Bratt | Joey Sorge | Understudy/Swing |
 | Bert Bratt | Nick Mayo | Understudy/Swing |
 | Bud Frump | Charlie Williams | Understudy/Swing |
+| Hedy La Rue | Shannon Lewis | Understudy/Swing |
 | Hedy La Rue; Miss Jones; Smitty | Megan Sikora | Understudy/Swing |
 | Hedy La Rue; Smitty | Paige Faure | Understudy/Swing |
+| J. Pierrepont Finch | Charlie Sutton | Understudy/Swing |
 | J. Pierrepont Finch | David Hull | Understudy/Swing |
+| J. Pierrepont Finch, Bud Frump | Robert Hager | Understudy/Swing |
 | J. Pierrepont Finch; Bud Frump | Justin Keyes | Understudy/Swing |
 | J.B. Biggley | Michael Park | Understudy/Swing |
 | J.B. Biggley | Rob Bartlett | Understudy/Swing |
@@ -1821,10 +2054,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Twimble; Wally Womper | Kevin Covert | Understudy/Swing |
 | Rosemary Pilkington | Stephanie Rothenberg | Understudy/Swing |
 | Rosemary Pilkington | Cameron Adams | Understudy/Swing |
+| Rosemary Pillkington | Synthia Link | Understudy/Swing |
+| Rosemary Pillkington | Abby Church | Understudy/Swing |
+| Smitty | Tanya Birl | Understudy/Swing |
 | Swing | Matt Wall | Understudy/Swing |
 | Swing | Michaeljon Slinger | Understudy/Swing |
 | Swing | Sarah O’Gleby | Understudy/Swing |
 | Swing; Miss Jones | Erica Mansfield | Understudy/Swing |
+| Understudy/Swing | Timothy J Alex | Understudy/Swing |
+| Understudy/Swing | Holly Ann Butler | Understudy/Swing |
+| Understudy/Swing | Ian Liberto | Understudy/Swing |
+| Understudy/Swing | J Austin Eyer | Understudy/Swing |
+| Understudy/Swing | Karl Warden | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1859,9 +2100,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Lawrence Goldberg, Matthew Antonio Perri |
+| Associate Conductor | Lawrence Goldberg, Matt Perri, Matthew Antonio Perri |
+| Composer | Frank Loesser |
 | Conductor | David Chase, Matthew Antonio Perri |
+| Lyricist | Frank Loesser |
 | Music Director | David Chase |
+| Music orchestrated by | Doug Besterman |
+| Musical Director | David Chase |
 | Orchestrations | Doug Besterman |
 | composer | Frank Loesser |
 | music arranger | David Chase |
@@ -1872,7 +2117,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Charlie Williams, Sarah O’Gleby |
-| Associate Choreographer | Chris Bailey |
+| Associate Choreographer | Chris Bailey, Christopher Bailey |
 | Associate Director | Stephen Sposito |
 | Choreographer | Rob Ashford |
 | Director | Rob Ashford |
@@ -1882,19 +2127,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell, Liam O'Brien, Nicole Moody, Ryan Park |
 | Assistant Costume Designer | David Newell, Liam O'Brian, Nicole Moody, Ryan Park |
+| Assistant Lighting Design | Amanda Zieve, Sean Beach |
 | Assistant Lighting Designer | Amanda Zieve, Sean Beach |
+| Assistant Scenic Design | Brett Banakis |
 | Assistant Scenic Designer | Brett J Banakis |
+| Assistant Sound Design | Michael Eisenberg |
 | Assistant Sound Designer | Michael Eisenberg |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer/Sound Engineer | Jason Strangfeld |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | assistant scenic designer | Brett J Banakis |
 | costume designer | Catherine Zuber |
 | hair designer | Tom Watson |
@@ -1906,9 +2164,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Stage Ventures |
+| Associate Producer | Stage Ventures, Stageventures 2010 Limited Partnership |
 | Executive Producer | Beth Williams |
-| Producer | Adam Blanshay, Arlene Scanlan, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Dan Frishwasser, Fakston Productions, Hilary A Williams, Hop Theatricals, Jacki Barlia Florin, Jen Namoff, Michael Jackowitz, Michael McCabeJoseph Smith, Michael Speyer, Neil Meron, Paul Chau, Power Arts, TBS Services, Inc., Takonkiet Viravan, Two Left Feet Productions |
+| Producer | Adam Blanshay, Arlene Scanlan, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Dan Frishwasser, Fakston Productions, Hilary A Williams, Hop Theatricals, Hop Theatricals, LLC/Paul Chau/Daniel Frishwasser/Michael Jackowitz, Jacki Barlia Florin, Jen Namoff, Jen Namoff/Fakston Productions, Joseph Smith, Michael Jackowitz, Michael McCabe, Michael McCabeJoseph Smith, Michael Speyer, Michael Speyer-Bernie Abrams/Jacki Barlia Florin-Adam Blanshay/Arlene Scanlan/TBS Service, Neil Meron, Paul Chau, Power Arts, TBS Services, Inc., Takonkiet Viravan, Takonkiet Viravan/Scenario Thailand, Two Left Feet Productions, Two Left Feet Productions/Power Arts |
 | associate producer | Stageventures 2010 Limited Partnership |
 | producer | Craig Zadan |
 
@@ -1920,9 +2178,9 @@ No guest appearances recorded.
 | Assistant Company Manager | Cathy Kwon, Katrina Elliott |
 | Assistant Stage Manager | Jeff Siebert, Jim Athens, Shannon Hammons |
 | Associate Company Manager | Cathy Kwon |
-| Casting | The TRC Company |
-| Company Manager | Penelope Daulton |
-| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
+| Casting | Tara Rubin Casting, The TRC Company |
+| Company Manager | Penelope Daulton, Penny Daulton |
+| General Manager | Alan Wasser, Allan Williams, Mark D Shacket, Mark Shacket |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Wayne Wolfe |
@@ -1930,6 +2188,7 @@ No guest appearances recorded.
 | Production Stage Manager | Kristen Harris, Michael J Passaro |
 | Stage Manager | Glynn David Turner, Pat Sosnow |
 | Website Design & Internet Marketing | Art Meets Commerce |
+| Website and Internet Marketing | Art Meets Commerce |
 
 ## Orchestra
 
@@ -1942,10 +2201,12 @@ No guest appearances recorded.
 | Horn | David Peel |
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Erik Charlston |
-| Piano/Synth | Lawrence Goldberg, Matthew Antonio Perri |
-| Reeds | Lawrence Feldman, Mark Thrasher, Steven Kenyon |
+| Piano/Synth | Lawrence Goldberg, Matt Perri, Matthew Antonio Perri |
+| Reeds | Lawrence Feldman, Mark Thrasher, Steve Kenyon, Steven Kenyon |
 | Trombone | George Flynn, John Allred |
+| Trombones | George Flynn, John Allred |
 | Trumpet | Nicholas Marchione, Scott Wendholt |
+| Trumpets | Nicholas Marchione, Scott Wendholt |
 
 ## Other Credits
 
@@ -2040,6 +2301,7 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/how-to-succeed-in-business-without-really-trying-488364): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

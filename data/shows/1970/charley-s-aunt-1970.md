@@ -159,6 +159,22 @@ people:
       role: "Wig Design"
       name: "Wig City Salons"
       person_id: "109813"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert T Williams"
+      person_id: "94871"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Richard Anderson"
+      person_id: "92472"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Wig City Salons"
+      person_id: "109813"
   producers:
     - role: "producer"
       name: "Jerry Schlossberg"
@@ -340,9 +356,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Richard Anderson |
+| Costume Designer | Richard Anderson |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Scenic Design | Robert T Williams |
+| Scenic Designer | Robert T Williams |
 | Wig Design | Wig City Salons |
+| Wig Designer | Wig City Salons |
 | costume designer | Richard Anderson |
 | lighting designer | F Mitchell Dana |
 | scenic designer | Robert T Williams |
@@ -417,3 +437,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charley's Aunt](https://en.wikipedia.org/wiki/Charley%27s_Aunt) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charleys-aunt-3084): opening-night credits, orchestra and understudies.

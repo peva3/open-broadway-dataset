@@ -52,6 +52,9 @@ people:
     - role: "Producer"
       name: "Endemol Theatre Productions"
       person_id: "pbp-endemoltheatreproductions"
+    - role: "Producer"
+      name: "Dodger Endemol Theatricals"
+      person_id: "23690"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -92,6 +95,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Piano"
       performer: "Paul Ford"
@@ -234,16 +246,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Endemol Theatre Productions |
+| Producer | Dodger Endemol Theatricals, Endemol Theatre Productions |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Dodger Management Group |
-| General Press Representative | Aperture Public Relations |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| General Manager | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Margery Singer |
 | Press Representative | Adrian Bryan Brown, Amy Jacobs, Ellen Levene, Jackie Green, Susanne Tighe |
 | advertising | Inc. Serino Coyne |
@@ -312,4 +324,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mandy-patinkin-in-concert-4737): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

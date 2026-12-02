@@ -400,6 +400,22 @@ people:
       role: "Associate Lighting Design"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sandy Hacker"
+      person_id: "98546"
   producers:
     - role: "producer"
       name: "Bernard Delfont"
@@ -413,6 +429,9 @@ people:
     - role: "Producer"
       name: "Bernard Delfont"
       person_id: "9581"
+    - role: "Associate Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "stage manager"
       name: "Alisa Jill Adler"
@@ -438,6 +457,12 @@ people:
     - role: "Advertising"
       name: "Jeffrey Ash"
       person_id: "pbp-jeffreyash"
+    - role: "Stage Manager"
+      name: "Alisa Jill Adler"
+      person_id: "3575"
+    - role: "Advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
   orchestra:
     - instrument: "bass & tuba"
       performer: "Austin Wallace"
@@ -482,6 +507,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Wallace Kane"
       person_id: "108835"
+      chair: null
+    - instrument: "Percussionist"
+      performer: "Irwin Cooper"
+      person_id: "48825"
       chair: null
   replacements: []
   guest_appearances: []
@@ -642,10 +671,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -765,9 +794,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Marc B Weiss |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | Sound Design | Sander Hacker |
+| Sound Designer | Sandy Hacker |
 | associate lighting designer | Marc B Weiss |
 | costume designer | Pearl Somner |
 | lighting designer | Jules Fisher |
@@ -778,6 +811,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Roy A Somlyo |
 | Producer | Alexander H Cohen, Bernard Delfont |
 | associate producer | Roy A Somlyo |
 | producer | Bernard Delfont |
@@ -786,10 +820,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Jeffrey Ash |
+| Advertising | Jeff Ash, Jeffrey Ash |
 | Assistant Stage Manager | Danny Ruvolo |
 | Press Representative | David Powers |
-| Stage Manager | Alisa Adler |
+| Stage Manager | Alisa Adler, Alisa Jill Adler |
 | advertising | Jeff Ash |
 | assistant stage manager | Danny Ruvolo |
 | press representative | David Powers |
@@ -802,6 +836,7 @@ No guest appearances recorded.
 | Bass & Tuba | Austin Wallace |
 | Guitar and Banjo | Howard Collins |
 | Keyboards | Peter Phillips |
+| Percussionist | Irwin Cooper |
 | Violinist | Leo Kahn |
 | Woodwinds | Wallace Kane |
 | bass & tuba | Austin Wallace |
@@ -869,5 +904,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ulysses in Nighttown](https://en.wikipedia.org/wiki/Ulysses_in_Nighttown) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ulysses-in-nighttown-3707): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -262,8 +262,16 @@ people:
       role: "playwright"
       name: "Georg Buchner"
       person_id: "38236"
+    - department: "writing"
+      role: "Writer"
+      name: "Georg Buchner"
+      person_id: "38236"
     - department: "direction"
       role: "director"
+      name: "Herbert Blau"
+      person_id: "46532"
+    - department: "direction"
+      role: "Director"
       name: "Herbert Blau"
       person_id: "46532"
     - department: "design"
@@ -274,14 +282,35 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofherbertbla"
   crew:
     - role: "production stage manager"
       name: "Frederick de Wilde"
       person_id: "37104"
+    - role: "Production Stage Manager"
+      name: "Frederick de Wilde"
+      person_id: "37104"
+    - role: "Production Stage Manager"
+      name: "James Kershaw"
+      person_id: "51750"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,12 +457,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Blau |
 | director | Herbert Blau |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | James Hart Stearns |
+| Lighting Designer | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | James Hart Stearns |
 | scenic designer | Jo Mielziner |
 
@@ -441,12 +474,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frederick de Wilde, James Kershaw |
 | production stage manager | Frederick de Wilde |
 
 ## Orchestra
@@ -489,3 +524,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Danton's Death](https://en.wikipedia.org/wiki/Danton%27s_Death) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dantons-death-3257): opening-night credits, orchestra and understudies.

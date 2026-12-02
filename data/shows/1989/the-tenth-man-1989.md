@@ -235,6 +235,10 @@ people:
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Judy Goldman"
+      person_id: "60785"
     - department: "design"
       role: "sound designer"
       name: "Daniel Schreier"
@@ -267,6 +271,22 @@ people:
       role: "Sound Design"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daniel Schreier"
+      person_id: "21057"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -317,6 +337,9 @@ people:
     - role: "LCT General Press Agent"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Press Representative"
+      name: "Bruce Campbell"
+      person_id: "pbp-brucecampbell"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -511,6 +534,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Judy Goldman |
 | Director | Ulu Grosbard |
 | LCT Artistic Director | Gregory Mosher |
 | LCT Director of Development | Hattie K Jutagir |
@@ -525,9 +549,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Daniel Schreier |
 | costume designer | Jane Greenwood |
 | lighting designer | Dennis Parichy |
 | scenic designer | Santo Loquasto |
@@ -550,6 +578,7 @@ No music credits recorded.
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Press Representative | Bruce Campbell |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Fredric H Orner |
 | assistant stage manager | David Pittu |
@@ -612,4 +641,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tenth Man](https://en.wikipedia.org/wiki/The_Tenth_Man) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-tenth-man-4260): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -188,6 +188,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Randy Hastings, Francis Geminiani"
+      performer: "Phillip Cates"
+      person_id: "89903"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Pompi, Bunny Weinberger"
+      performer: "Barbara Coggin"
+      person_id: "8181"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis Geminiani, Randy Hastings, Herschel Weinberger"
+      performer: "Michael K Klingher"
+      person_id: "78825"
+      covers: null
+      start: null
+      end: null
+    - character: "Fran Geminiani"
+      performer: "John LaGioia"
+      person_id: "57938"
+      covers: null
+      start: null
+      end: null
+    - character: "Judith Hastings"
+      performer: "Anne Newhall"
+      person_id: "ibdbp-annenewhall"
+      covers: null
+      start: null
+      end: null
+    - character: "Herschel Weinberger"
+      performer: "Warren Pincus"
+      person_id: "109544"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis Geminiani, Herschel Weinberger, Randy Hastings"
+      performer: "Larry Singer"
+      person_id: "ibdbp-larrysinger"
+      covers: null
+      start: null
+      end: null
+    - character: "Judith Hastings"
+      performer: "Lisa Sloan"
+      person_id: "68056"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Pompi"
+      performer: "Jennie Ventriss"
+      person_id: "54488"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -197,6 +251,10 @@ people:
       person_id: "2119"
     - department: "writing"
       role: "Playwright"
+      name: "Albert Innaurato"
+      person_id: "2119"
+    - department: "writing"
+      role: "Writer"
       name: "Albert Innaurato"
       person_id: "2119"
     - department: "direction"
@@ -209,6 +267,10 @@ people:
       person_id: "89317"
     - department: "direction"
       role: "Executive Director of The Circle Repertory Company"
+      name: "Jerry Arrow"
+      person_id: "54882"
+    - department: "direction"
+      role: "Executive Director of Circle Repertory Company"
       name: "Jerry Arrow"
       person_id: "54882"
     - department: "design"
@@ -255,6 +317,26 @@ people:
       role: "Hair Design"
       name: "Peter Brett"
       person_id: "pbp-peterbrett"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Nowak"
+      person_id: "18128"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Allen Smith"
+      person_id: "31441"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Larry Crimmins"
+      person_id: "64670"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leslie A. DeWeerdt, Jr"
+      person_id: "pbp-leslieadeweerdtjr"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jose Anselmi"
+      person_id: "59298"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -476,9 +558,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bunny Weinberger; Lucille Pompi | Maralyn Dossey | Understudy/Swing |
+| Fran Geminiani | John LaGioia | Understudy/Swing |
 | Fran Geminiani | Richard Boccelli | Understudy/Swing |
+| Francis Geminiani, Herschel Weinberger, Randy Hastings | Larry Singer | Understudy/Swing |
+| Francis Geminiani, Randy Hastings, Herschel Weinberger | Michael K Klingher | Understudy/Swing |
 | Francis Geminiani; Herschel Weinberger; Randy Hastings | Jeff Daniels | Understudy/Swing |
+| Herschel Weinberger | Warren Pincus | Understudy/Swing |
 | Judith Hastings | Stephanie Musnick | Understudy/Swing |
+| Judith Hastings | Lisa Sloan | Understudy/Swing |
+| Judith Hastings | Anne Newhall | Understudy/Swing |
+| Lucille Pompi | Jennie Ventriss | Understudy/Swing |
+| Lucille Pompi, Bunny Weinberger | Barbara Coggin | Understudy/Swing |
+| Randy Hastings, Francis Geminiani | Phillip Cates | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -500,6 +591,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Peter Mark Schifter |
+| Executive Director of Circle Repertory Company | Jerry Arrow |
 | Executive Director of The Circle Repertory Company | Jerry Arrow |
 | director | Peter Mark Schifter |
 
@@ -508,10 +600,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Allen Smith |
+| Costume Designer | Ernest Allen Smith |
 | Hair Design | Jose Anselmi, Peter Brett |
+| Hair Designer | Jose Anselmi |
 | Lighting Design | Larry Crimmins |
+| Lighting Designer | Larry Crimmins |
 | Scenic Design | Christopher Nowak |
+| Scenic Designer | Christopher Nowak |
 | Sound Design | Leslie A. DeWeerdt, Jr |
+| Sound Designer | Leslie A. DeWeerdt, Jr |
 | costume designer | Ernest Allen Smith |
 | hair designer | Jose Anselmi |
 | lighting designer | Larry Crimmins |
@@ -599,4 +696,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gemini (play)](https://en.wikipedia.org/wiki/Gemini_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gemini-4005): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

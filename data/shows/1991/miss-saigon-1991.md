@@ -1058,6 +1058,318 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John"
+      performer: "Alton F White"
+      person_id: "4056"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Richard Bassin"
+      person_id: "pbp-richardbassin"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Emy Baysic"
+      person_id: "pbp-emybaysic"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Frankie Braxton"
+      person_id: "ibdbp-frankiebraxton"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Capone"
+      person_id: "105853"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karl Christian"
+      person_id: "61885"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Paul Dobie"
+      person_id: "87560"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Samuel T. Gerongco"
+      person_id: "pbp-samueltgerongco"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tina Horii"
+      person_id: "105128"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sala Iwamatsu"
+      person_id: "97839"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Howard Kaye"
+      person_id: "47451"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shawn Ku"
+      person_id: "99589"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Frank Maio"
+      person_id: "35714"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Charles Munn"
+      person_id: "ibdbp-charlesmunn"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Orosco"
+      person_id: "ibdbp-robertorosco"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Blake Riley"
+      person_id: "pbp-blakeriley"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeff Siebert"
+      person_id: "54224"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Donnell Aarone"
+      person_id: "pbp-donnellaarone"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Frank Baiocchi"
+      person_id: "pbp-frankbaiocchi"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Robert Bartley"
+      person_id: "pbp-robertbartley"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Erik Bates"
+      person_id: "pbp-erikbates"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Sekiya Billman"
+      person_id: "pbp-sekiyabillman"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "C.C. Brown"
+      person_id: "pbp-ccbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Charlene Carabeo"
+      person_id: "pbp-charlenecarabeo"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Curtiss I' Cook"
+      person_id: "pbp-curtissicook"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Jay Douglas"
+      person_id: "53265"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Stephanie Douglas"
+      person_id: "pbp-stephaniedouglas"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Margaret Gates"
+      person_id: "pbp-margaretgates"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Ai Goeku"
+      person_id: "pbp-aigoeku"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Cliffton Hall"
+      person_id: "ibdbp-clifftonhall"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Jim Harrison"
+      person_id: "55486"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Devanand N Janki"
+      person_id: "23197"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Norman Wendall Kauahi"
+      person_id: "85521"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Thomas C. Kouo"
+      person_id: "pbp-thomasckouo"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Ming Lee"
+      person_id: "80251"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Heidi Meyer"
+      person_id: "ibdbp-heidimeyer"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Michelle Nigalan"
+      person_id: "79440"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Jenni Padua"
+      person_id: "pbp-jennipadua"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Raymond Patterson"
+      person_id: "91779"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Elizabeth Paw"
+      person_id: "pbp-elizabethpaw"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Juan P. Pineda"
+      person_id: "pbp-juanppineda"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Jeff Reid"
+      person_id: "pbp-jeffreid"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Andrea Rivette"
+      person_id: "pbp-andrearivette"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Ray Santos"
+      person_id: "91616"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Brad Sharp"
+      person_id: "pbp-bradsharp"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Thos Shipley"
+      person_id: "pbp-thosshipley"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Chloe Stewart"
+      person_id: "pbp-chloestewart"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Jade Kaiwalani Stice"
+      person_id: "51058"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Roxanne Taga"
+      person_id: "pbp-roxannetaga"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris"
+      performer: "Stephen Tewksbury"
+      person_id: "pbp-stephentewksbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellen"
+      performer: "Lucy Vance"
+      person_id: "pbp-lucyvance"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Frank Wright II"
+      person_id: "36108"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1137,6 +1449,22 @@ people:
       role: "Musical Supervisor"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alain Boublil"
+      person_id: "1729"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William D Brohn"
+      person_id: "110457"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alain Boublil"
+      person_id: "1729"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Avian"
@@ -1185,6 +1513,22 @@ people:
       role: "Associate Director"
       name: "Fred Hanson"
       person_id: "36433"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jodi Moccia"
+      person_id: "56192"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Maggie Goodwin"
+      person_id: "pbp-maggiegoodwin"
+    - department: "direction"
+      role: "Technical Director"
+      name: "John H. Paull, III"
+      person_id: "pbp-johnhpaulliii"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jake Bell"
+      person_id: "51083"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -1289,6 +1633,26 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Gregory Cohen"
       person_id: "41955"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -1411,6 +1775,15 @@ people:
     - role: "Assistant to General Manager"
       name: "Bill Klemm"
       person_id: "11179"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Blair Tindall"
@@ -1586,7 +1959,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Sandra Billingslea"
-      person_id: "pbp-sandrabillingslea"
+      person_id: "ibdbp-sandrabillingslea"
       chair: null
     - instrument: "Violin"
       performer: "Nicholas Milton"
@@ -1631,6 +2004,10 @@ people:
     - instrument: "Violin"
       performer: "Robert Shaw"
       person_id: "94803"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Doug Quinn"
+      person_id: "25604"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -4917,10 +5294,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -5098,21 +5475,73 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Chris | Christopher Pecaro | Understudy/Swing |
+| Chris | Jay Douglas | Understudy/Swing |
 | Chris | Sean McDermott | Understudy/Swing |
+| Chris | Cliffton Hall | Understudy/Swing |
+| Chris | Brad Sharp | Understudy/Swing |
+| Chris | Erik Bates | Understudy/Swing |
+| Chris | Frank Baiocchi | Understudy/Swing |
+| Chris | Robert Bartley | Understudy/Swing |
+| Chris | Stephen Tewksbury | Understudy/Swing |
+| Ellen | Jade Kaiwalani Stice | Understudy/Swing |
 | Ellen | Jane Bodle | Understudy/Swing |
+| Ellen | Heidi Meyer | Understudy/Swing |
+| Ellen | Ai Goeku | Understudy/Swing |
+| Ellen | Andrea Rivette | Understudy/Swing |
+| Ellen | Charlene Carabeo | Understudy/Swing |
+| Ellen | Lucy Vance | Understudy/Swing |
+| Ellen | Margaret Gates | Understudy/Swing |
+| Ellen | Sekiya Billman | Understudy/Swing |
+| Ellen | Stephanie Douglas | Understudy/Swing |
+| John | Frank Wright II | Understudy/Swing |
+| John | Alton F White | Understudy/Swing |
 | John | Alton Fitzgerald White | Understudy/Swing |
 | John | Leonard Joseph | Understudy/Swing |
+| John | Raymond Patterson | Understudy/Swing |
+| John | C.C. Brown | Understudy/Swing |
+| John | Curtiss I' Cook | Understudy/Swing |
+| John | Donnell Aarone | Understudy/Swing |
+| John | Jeff Reid | Understudy/Swing |
+| John | Thos Shipley | Understudy/Swing |
 | Kim | Imelda de+los+Reyes | Understudy/Swing |
 | Kim | Annette Calud | Understudy/Swing |
 | Kim | Melanie Mariko Tojio | Understudy/Swing |
+| Kim | Michelle Nigalan | Understudy/Swing |
+| Kim | Chloe Stewart | Understudy/Swing |
+| Kim | Elizabeth Paw | Understudy/Swing |
+| Kim | Jenni Padua | Understudy/Swing |
+| Kim | Roxanne Taga | Understudy/Swing |
 | Swing | Sylvia Dohi | Understudy/Swing |
 | Swing | Henry Menendez | Understudy/Swing |
 | Swing | Marc Oka | Understudy/Swing |
 | Swing | Todd Zamarripa | Understudy/Swing |
 | The Engineer | Tony C Avanti | Understudy/Swing |
+| The Engineer | Ming Lee | Understudy/Swing |
+| The Engineer | Norman Wendall Kauahi | Understudy/Swing |
 | The Engineer | Paul Matsumoto | Understudy/Swing |
+| The Engineer | Ray Santos | Understudy/Swing |
 | Thuy | Zar Acayan | Understudy/Swing |
+| Thuy | Devanand N Janki | Understudy/Swing |
+| Thuy | Jim Harrison | Understudy/Swing |
 | Thuy | Jason Ma | Understudy/Swing |
+| Thuy | Juan P. Pineda | Understudy/Swing |
+| Thuy | Thomas C. Kouo | Understudy/Swing |
+| Understudy/Swing | Tina Horii | Understudy/Swing |
+| Understudy/Swing | Tony Capone | Understudy/Swing |
+| Understudy/Swing | Frank Maio | Understudy/Swing |
+| Understudy/Swing | Howard Kaye | Understudy/Swing |
+| Understudy/Swing | Jeff Siebert | Understudy/Swing |
+| Understudy/Swing | Karl Christian | Understudy/Swing |
+| Understudy/Swing | Paul Dobie | Understudy/Swing |
+| Understudy/Swing | Sala Iwamatsu | Understudy/Swing |
+| Understudy/Swing | Shawn Ku | Understudy/Swing |
+| Understudy/Swing | Charles Munn | Understudy/Swing |
+| Understudy/Swing | Frankie Braxton | Understudy/Swing |
+| Understudy/Swing | Robert Orosco | Understudy/Swing |
+| Understudy/Swing | Blake Riley | Understudy/Swing |
+| Understudy/Swing | Emy Baysic | Understudy/Swing |
+| Understudy/Swing | Richard Bassin | Understudy/Swing |
+| Understudy/Swing | Samuel T. Gerongco | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -5220,9 +5649,11 @@ No guest appearances recorded.
 | Assistant Conductor | Braden Toan, Charles duChateau, Deborah Hurwitz, Matthew Sklar |
 | Associate Conductor | Braden Toan, Jay Alger, Joshua Rosenblum |
 | Conductor | Edward G Robinson, Jay Alger, Robert Billig |
+| Lyricist | Alain Boublil, Richard Maltby Jr. |
 | Musical Director | Edward G Robinson |
 | Musical Supervisor | David Caddick, Robert Billig |
 | Orchestrations | William David Brohn |
+| Orchestrator | William D Brohn |
 | assistant conductor | Braden Toan |
 | composer | Claude Michel Schönberg |
 | conductor | Edward G Robinson |
@@ -5233,11 +5664,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Jodi Moccia, Maggie Goodwin |
 | Associate Choreographer (U.K.) | Maggie Goodwin |
 | Associate Choreographer (U.S.) | Jodi Moccia |
 | Associate Director | Fred Hanson, Mitchell Lemsky, Peter Lawrence |
 | Director | Nicholas Hytner |
 | Musical Staging | Bob Avian |
+| Technical Director | Jake Bell, John H. Paull, III |
 | associate choreographer | Jodi Moccia |
 | associate director | Mitchell Lemsky |
 | choreographer (musical staging) | Bob Avian |
@@ -5256,9 +5689,13 @@ No guest appearances recorded.
 | Associate Scenic Design | Benedict Hilliard, Peter David Gould |
 | Associate Sound Design | Mark Menard |
 | Costume Design | Andreane Neofitou, Suzy Benzinger |
+| Costume Designer | Andreane Neofitou, Suzy Benzinger |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Make-Up Coordinator | Chris Evans |
+| Scenic Designer | John Napier |
 | Sound Design | Andrew Bruce |
+| Sound Designer | Andrew Bruce |
 | assistant scenic designer | Raymond Huessy |
 | associate costume designer | John Glaser |
 | associate lighting designer | Ted Mather |
@@ -5283,15 +5720,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Dave Ehle |
 | Assistant to General Manager | Bill Klemm |
 | Associate Company Manager | Thomas Schlenk |
 | Associate General Manager | Allan Williams |
-| Casting | Johnson Liff Associates |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Martin Cohen, Susan Bell |
 | General Manager | Alan Wasser |
-| General Press Representative | Fred Nathan &amp; Associates, The Publicity Office |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc., The Publicity Office |
 | Press Associate | Dennis Crowley, Merle Frimark |
 | Press Representative | Marc Thibodeau |
 | Production Stage Manager | Fred Hanson, Sherry Cohen |
@@ -5323,6 +5760,7 @@ No guest appearances recorded.
 | Flute/Piccolo | Timothy Malosh |
 | French Horn | Jerry W Peel, Patrick Milando, Russell Rizner |
 | French Horns | Daniel Culpepper |
+| Guitar | Doug Quinn |
 | Guitars | Doug Quinn, Greg Utzig |
 | Keyboard | Peter Calandra |
 | Keyboards | Joshua Rosenblum |
@@ -5448,6 +5886,7 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Saigon](https://en.wikipedia.org/wiki/Miss_Saigon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-saigon-4639): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

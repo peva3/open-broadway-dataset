@@ -110,6 +110,10 @@ people:
       role: "Playwright"
       name: "Conor McPherson"
       person_id: "19490"
+    - department: "writing"
+      role: "Writer"
+      name: "Conor McPherson"
+      person_id: "19490"
     - department: "direction"
       role: "director"
       name: "Conor McPherson"
@@ -182,6 +186,30 @@ people:
       role: "Assistant Costume Designer"
       name: "Barry Doss"
       person_id: "8525"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matthew Smethurst Evans"
+      person_id: "76776"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -237,6 +265,9 @@ people:
     - role: "Producer"
       name: "Max OnStage"
       person_id: "77379"
+    - role: "Producer"
+      name: "Keough Partners"
+      person_id: "ibdbp-keoughpartners"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -301,6 +332,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Casting"
+      name: "Laura Stanczyk"
+      person_id: "65013"
+    - role: "Casting"
+      name: "Howie Cherpakov"
+      person_id: "47579"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -587,10 +636,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -671,12 +720,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Barry Doss |
 | Assistant Costume Designer | Barry Doss |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
 | Costume Design | Rae Smith |
+| Costume Designer | Rae Smith |
 | Lighting Design | Neil Austin |
+| Lighting Designer | Neil Austin |
 | Scenic Design | Rae Smith |
+| Scenic Designer | Rae Smith |
 | Sound Design | Matthew Smethurst Evans |
+| Sound Designer | Matthew Smethurst Evans |
 | assistant costume designer | Barry Doss |
 | associate lighting designer | Aaron Spivey |
 | lighting designer | Neil Austin |
@@ -688,7 +743,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bill Rollnick, Bob Boyett, Donald Keough, Eric Falkenstein, JAM Theatricals, James D'Orta, Jon Avnet, Lawrence Horowitz, Max OnStage, Nancy Ellison Rollnick, National Theatre, Ostar Productions, Philip Geier, Ralph Guild, Roy Furman, Thomas S. Murphy |
+| Producer | Bill Rollnick, Bob Boyett, Donald Keough, Eric Falkenstein, JAM Theatricals, James D'Orta, Jon Avnet, Keough Partners, Lawrence Horowitz, Max OnStage, Nancy Ellison Rollnick, National Theatre, Ostar Productions, Philip Geier, Ralph Guild, Roy Furman, Thomas S. Murphy |
 | producer | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -696,12 +751,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | StanczykCherpakov Casting |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Howie Cherpakov, Laura Stanczyk, StanczykCherpakov Casting |
 | Company Manager | Thom Clay |
+| General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Christine Olver |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver |
 | Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Mary Kathryn Flynt |
@@ -784,6 +841,7 @@ A hardened alcoholic returns to his Dublin home to care for his brother, who was
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seafarer (play)](https://en.wikipedia.org/wiki/The_Seafarer_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-seafarer-462798): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

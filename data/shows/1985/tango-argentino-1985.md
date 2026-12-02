@@ -221,6 +221,22 @@ people:
       role: "Make-Up Design"
       name: "Jean Luc Don Vito"
       person_id: "53833"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Claudio Segovia"
+      person_id: "18880"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "Producer"
       name: "Mel Howard"
@@ -265,6 +281,12 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
   orchestra:
     - instrument: "violincello"
       performer: "Dino Carlos Quarleri"
@@ -317,6 +339,10 @@ people:
     - instrument: "Violincello"
       performer: "Dino Carlos Quarleri"
       person_id: "23607"
+      chair: null
+    - instrument: "Piano by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -564,10 +590,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -658,9 +684,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Claudio Segovia, Hector Orezzoli |
+| Costume Designer | Claudio Segovia |
 | Hair Design | Jean Luc Don Vito |
+| Hair Designer | Jean Luc Don Vito |
 | Make-Up Design | Jean Luc Don Vito |
+| Make-up Designer | Jean Luc Don Vito |
 | Scenic Design | Claudio Segovia, Hector Orezzoli |
+| Scenic Designer | Claudio Segovia |
 | hair designer | Jean Luc Don Vito |
 
 ## Producing and Management
@@ -674,8 +704,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
-| Company Manager | Daniel F Kearns |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Company Manager | Daniel F Kearns, Daniel Kearns |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | Press Representative | Marilynn LeVine, Meg Gordean |
 | Stage Manager | Otto von Breuning |
 | advertising | Jon Wilner |
@@ -691,6 +721,7 @@ No guest appearances recorded.
 | Bandoneón, Flute | Oscar Rubén Gonzalez |
 | Bass | Osvaldo Aulicino |
 | Piano | Oscar Palermo, Osvaldo Berlingieri |
+| Piano by | Steinway & Sons |
 | Violin | Eduardo Walczak, Juan Schiaffino, Mario Abramovich, Rodolfo Fernández |
 | Violincello | Dino Carlos Quarleri |
 | bass | Osvaldo Aulicino |
@@ -764,6 +795,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tango Argentino (musical)](https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/tango-argentino-mark-hellinger-theatre-vault-0000005777): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tango-argentino-4380): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

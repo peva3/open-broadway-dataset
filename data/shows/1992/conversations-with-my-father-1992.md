@@ -255,6 +255,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jimmy Scalso"
+      performer: "Richard E Council"
+      person_id: "92681"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "Rick Faugno"
+      person_id: "93319"
+      covers: null
+      start: null
+      end: null
+    - character: "Josh, Joey"
+      performer: "Ken Garito"
+      person_id: "pbp-kengarito"
+      covers: null
+      start: null
+      end: null
+    - character: "Gusta, Hannah Di Blindeh"
+      performer: "Joanna Glushak"
+      person_id: "56083"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Ronald Hunter"
+      person_id: "95770"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Joey"
+      performer: "Danny Peled"
+      person_id: "pbp-dannypeled"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie"
+      performer: "Joseph Siravo"
+      person_id: "60022"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -326,6 +368,22 @@ people:
       role: "Make-Up Consultant"
       name: "Michael Laudati"
       person_id: "78881"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Holten"
+      person_id: "78775"
   producers:
     - role: "producer (original producer)"
       name: "Seattle Repertory Theatre"
@@ -385,6 +443,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -821,10 +882,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -894,10 +955,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Blue; Finney the Book; Nick | Michael M Ryan | Understudy/Swing |
 | Charlie | John Procaccino | Understudy/Swing |
+| Charlie | Joseph Siravo | Understudy/Swing |
+| Charlie | Rick Faugno | Understudy/Swing |
+| Eddie | Ronald Hunter | Understudy/Swing |
+| Gusta, Hannah Di Blindeh | Joanna Glushak | Understudy/Swing |
 | Gusta; Hannah Di Blindeh | Cheryl Giannini | Understudy/Swing |
 | Jimmy Scalso | Richard Council | Understudy/Swing |
+| Jimmy Scalso | Richard E Council | Understudy/Swing |
 | Joey; Josh | Robert Canaan | Understudy/Swing |
+| Josh, Joey | Ken Garito | Understudy/Swing |
 | Young Charlie; Young Joey | Tristan Smith | Understudy/Swing |
+| Young Joey | Danny Peled | Understudy/Swing |
 | Zaretsky | Sidney Armus | Understudy/Swing |
 
 ## Cast Replacements
@@ -932,11 +1000,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Wojewodski |
+| Costume Designer | Robert Wojewodski |
 | Hair Consultant | Dale Brownell |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Consultant | Michael Laudati |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Michael Holten |
+| Sound Designer | Michael Holten |
 | costume designer | Robert Wojewodski |
 | lighting designer | Pat Collins |
 | make-up consultant | Michael Laudati |
@@ -955,7 +1027,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Anna Jo Gender, Deborah Clelland, Ruth E Rinklin |
 | Casting | Meg Simon |
 | Company Manager | Florie Seery |
@@ -1037,6 +1109,7 @@ Novelist Charlie remembers his relationship with his father, Eddie, a Jewish man
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Conversations with My Father](https://en.wikipedia.org/wiki/Conversations_with_My_Father) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/conversations-with-my-father-4669): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

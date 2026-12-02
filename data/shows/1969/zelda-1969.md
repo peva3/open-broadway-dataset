@@ -179,6 +179,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Steffi Hartman, Geraldine Hartman"
+      performer: "Dale Berg"
+      person_id: "ibdbp-daleberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Elliott Hartman, Norman Hartman"
+      performer: "Laurence Feinstein"
+      person_id: "ibdbp-laurencefeinstein"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -202,6 +214,10 @@ people:
       role: "Director"
       name: "Delbert Mann"
       person_id: "22836"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joy Small"
+      person_id: "60469"
     - department: "design"
       role: "costume designer"
       name: "Hazel Roy"
@@ -220,6 +236,18 @@ people:
       person_id: "110050"
     - department: "design"
       role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
       name: "Hazel Roy"
       person_id: "44804"
   producers:
@@ -272,6 +300,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,8 +411,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alexander Hartman | Robert H Harris | Understudy/Swing |
 | Christine Corey | Javotte Greene | Understudy/Swing |
 | David Hartman | Bob Hennessey | Understudy/Swing |
+| Elliott Hartman, Norman Hartman | Laurence Feinstein | Understudy/Swing |
 | Jim Corey | Stanley Greene | Understudy/Swing |
 | Rose Hartman | Viola Harris | Understudy/Swing |
+| Steffi Hartman, Geraldine Hartman | Dale Berg | Understudy/Swing |
 | Suzy Corey | Karen Anderson | Understudy/Swing |
 
 ## Cast Replacements
@@ -400,6 +433,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Joy Small |
 | Director | Delbert Mann |
 | assistant to the director | Joy Small |
 | director | Delbert Mann |
@@ -409,8 +443,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hazel Roy |
+| Costume Designer | Hazel Roy |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Hazel Roy |
 | scenic designer | Will Steven Armstrong |
 
@@ -426,7 +463,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | Ben Rosenberg |
 | General Manager | Victor Samrock |
 | General Press Representative | Frank Goodman |
@@ -482,3 +519,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/zelda-2855): opening-night credits, orchestra and understudies.

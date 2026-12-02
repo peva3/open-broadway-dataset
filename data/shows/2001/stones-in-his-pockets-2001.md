@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "Marie Jones"
       person_id: "73533"
+    - department: "writing"
+      role: "Writer"
+      name: "Marie Jones"
+      person_id: "73533"
     - department: "direction"
       role: "director"
       name: "Ian McElhinney"
@@ -116,6 +120,22 @@ people:
       person_id: "51288"
     - department: "design"
       role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack Kirwan"
+      person_id: "50386"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James C McFetridge"
+      person_id: "51288"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jack Kirwan"
+      person_id: "50386"
+    - department: "design"
+      role: "Sound Designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
   producers:
@@ -225,6 +245,18 @@ people:
     - role: "Company Manager"
       name: "Sean Free"
       person_id: "99131"
+    - role: "Assistant Stage Manager"
+      name: "Tom Taylor"
+      person_id: "105634"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -536,10 +568,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -614,9 +646,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jack Kirwan |
+| Costume Designer | Jack Kirwan |
 | Lighting Design | James C McFetridge |
+| Lighting Designer | James C McFetridge |
 | Scenic Design | Jack Kirwan |
+| Scenic Designer | Jack Kirwan |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | lighting designer | James C McFetridge |
 | scenic designer | Jack Kirwan |
 | sound designer | Peter Fitzgerald |
@@ -636,13 +672,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Bryan A. Giansanti |
+| Assistant Stage Manager | Tom Taylor |
 | Casting | Jay Binder |
 | Company Manager | Bob Reilly, Sean Free |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
+| Press Associate | Martine Sainvil |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Jim Byk, Martine Sainvil |
 | Production Manager | Patrick Molony |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Tom Taylor |
@@ -726,6 +764,7 @@ The drama is set in a rural town in County Kerry, Ireland, that is overrun by a 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stones in His Pockets](https://en.wikipedia.org/wiki/Stones_in_His_Pockets) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stones-in-his-pockets-12831): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -84,6 +84,22 @@ people:
       role: "Lighting Design"
       name: "Marilyn Rennagel"
       person_id: "73870"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nadine Baylis"
+      person_id: "pbp-nadinebaylis"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
   producers:
     - role: "producer"
       name: "David Singer"
@@ -219,8 +235,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nadine Baylis, Sara Brook |
+| Costume Designer | Nadine Baylis, Sara Brook |
 | Lighting Design | Marilyn Rennagel |
+| Lighting Designer | Marilyn Rennagel |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | costume designer | Sara Brook |
 | lighting designer | Marilyn Rennagel |
 | scenic designer | Tony Straiges |
@@ -280,3 +299,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/icedancing-3909): opening-night credits, orchestra and understudies.

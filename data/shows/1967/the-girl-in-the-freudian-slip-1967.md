@@ -155,6 +155,18 @@ people:
       role: "Lighting Design"
       name: "Clarke Dunham"
       person_id: "18736"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
   producers:
     - role: "producer"
       name: "James B McKenzie"
@@ -175,6 +187,21 @@ people:
     - role: "Production Stage Manager"
       name: "Gene Perlowin"
       person_id: "38015"
+    - role: "General Manager"
+      name: "Al Goldin"
+      person_id: "1585"
+    - role: "Assistant Stage Manager"
+      name: "James Secrest"
+      person_id: "ibdbp-jamessecrest"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Assistant Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,8 +327,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julia Sze |
+| Costume Designer | Julia Sze |
 | Lighting Design | Clarke Dunham |
+| Lighting Designer | Clarke Dunham |
 | Scenic Design | Leo B Meyer |
+| Scenic Designer | Leo B Meyer |
 | costume designer | Julia Sze |
 | lighting designer | Clarke Dunham |
 | scenic designer | Leo B Meyer |
@@ -317,6 +347,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Press Representative | Ellen Levene |
+| Assistant Stage Manager | James Secrest |
+| General Manager | Al Goldin |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Gene Perlowin |
 | production stage manager | Gene Perlowin |
 
@@ -358,3 +393,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-girl-in-the-freudian-slip-2945): opening-night credits, orchestra and understudies.

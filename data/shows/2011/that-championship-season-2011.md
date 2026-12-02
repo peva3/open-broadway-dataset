@@ -127,6 +127,10 @@ people:
       role: "Playwright"
       name: "Jason Miller"
       person_id: "53164"
+    - department: "writing"
+      role: "Writer"
+      name: "Jason Miller"
+      person_id: "53164"
     - department: "direction"
       role: "director"
       name: "Gregory Mosher"
@@ -219,6 +223,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Will Pickens"
       person_id: "110030"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Keri L Thibodeau"
+      person_id: "63545"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
@@ -256,6 +300,12 @@ people:
     - role: "Producer"
       name: "Lucky VIII"
       person_id: "69989"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "Scott M. Delman/Lucky VIII"
+      person_id: "ibdbp-scottmdelmanluckyviii"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -311,6 +361,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "General Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,14 +599,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Keri L Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
+| Assistant Scenic Design | Mikiko Suzuki MacAdams, Wilson Chin |
 | Assistant Scenic Designer | Mikiko Suzuki MacAdams, Wilson Chin |
+| Assistant Sound Design | Will Pickens |
 | Assistant Sound Designer | Will Pickens |
+| Associate Costume Design | Wade Laboissonniere |
 | Associate Costume Designer | Wade Laboissonniere |
+| Associate Sound Design | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant lighting designer | Keri L Thibodeau |
 | assistant scenic designer | Mikiko Suzuki MacAdams |
 | assistant sound designer | Will Pickens |
@@ -550,20 +630,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Brannon Wiles, Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, Second Chance Productions, Shelter Island Enterprises, The Shubert Organization, Weinstein Live Entertainment |
+| Producer | Brannon Wiles, Frederick Zollo, James P. MacGilvray, Lucky VIII, Orin Wolf, Robert Cole, Scott M. Delman, Scott M. Delman/Lucky VIII, Second Chance Productions, Shelter Island Enterprises, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
 | producer | Frederick Zollo |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Cindy Tolan |
 | Company Manager | Lisa M Poyer |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Lisa M Poyer, Robert Cole Productions, Inc. |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
+| Marketing | Situation Interactive |
 | Press Representative | Amy Kass, Chris Boneau, Matt Polk |
 | Production Manager | Aurora Productions |
-| Production Stage Manager | Jane Grey-Jones |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Cambra Overend |
 | advertising | Inc. Spotco |
 | casting | Cindy Tolan |
@@ -631,4 +714,5 @@ Four former basketball stars and their coach gather for a reunion and begin to r
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That Championship Season](https://en.wikipedia.org/wiki/That_Championship_Season) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/that-championship-season-bernard-b-jacobs-theatre-vault-0000013732): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/that-championship-season-489564): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

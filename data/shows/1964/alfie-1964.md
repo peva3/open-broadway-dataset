@@ -197,6 +197,14 @@ people:
       role: "Director"
       name: "Gilchrist Calder"
       person_id: "40524"
+    - department: "direction"
+      role: "Morosco Theatre Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Fred Herbert"
+      person_id: "36444"
     - department: "design"
       role: "production designer"
       name: "Lloyd Burlingame"
@@ -207,6 +215,10 @@ people:
       person_id: "103653"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -385,7 +397,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Fred Herbert |
 | Director | Gilchrist Calder |
+| Morosco Theatre Managing Director | Louis A Lotito |
 | assistant to the director | Fred Herbert |
 | director | Gilchrist Calder |
 
@@ -394,6 +408,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | lighting designer | Tharon Musser |
 | production designer | Lloyd Burlingame |
 
@@ -464,3 +479,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alfie-2846): opening-night credits, orchestra and understudies.

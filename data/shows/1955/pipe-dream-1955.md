@@ -339,10 +339,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doc"
+      performer: "William Johnson"
+      person_id: "110960"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Fauna"
       performer: "Ruth Kobart"
       person_id: "97255"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac, George Herman"
+      performer: "Warren Brown"
+      person_id: "109476"
+      covers: null
+      start: null
+      end: null
+    - character: "Ray Busch"
+      performer: "Keith Kaldenberg"
+      person_id: "62989"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc, Jim Blaikey"
+      performer: "Warren Kemmerling"
+      person_id: "109520"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny Boy"
+      performer: "Kazimir Kokich"
+      person_id: "ibdbp-kazimirkokich"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Jerry LaZarre"
+      person_id: "54960"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny Carriagra, Pedro"
+      performer: "Richard Mercado"
+      person_id: "pbp-richardmercado"
+      covers: null
+      start: null
+      end: null
+    - character: "Hazel"
+      performer: "Guy Raymond"
+      person_id: "42369"
+      covers: null
+      start: null
+      end: null
+    - character: "Millicent Henderson"
+      performer: "Mildred Slavin"
+      person_id: "79883"
+      covers: null
+      start: null
+      end: null
+    - character: "Suzy"
+      performer: "Patricia Wilson"
+      person_id: "87130"
+      covers: null
+      start: null
+      end: null
+    - character: "Ray Busch"
+      performer: "Don Blackey"
+      person_id: "23913"
+      covers: null
+      start: null
+      end: null
+    - character: "Bear Flag Girls"
+      performer: "Patty Karkalits"
+      person_id: "87396"
       covers: null
       start: null
       end: null
@@ -357,12 +430,28 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "source material (based on novel)"
       name: "John Steinbeck"
       person_id: "58604"
     - department: "writing"
       role: "bookwriter"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Oscar Hammerstein II"
       person_id: "86224"
     - department: "direction"
@@ -377,6 +466,14 @@ people:
       role: "Choreographer"
       name: "Boris Runanin"
       person_id: "12502"
+    - department: "direction"
+      role: "Casting Director"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Assistant Casting Director"
+      name: "Barbara Wolferman"
+      person_id: "8426"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -409,6 +506,26 @@ people:
       role: "Assistant Costume Design"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
@@ -416,6 +533,9 @@ people:
     - role: "Producer"
       name: "Rodgers &amp; Hammerstein"
       person_id: "pbp-rodgersamphammerstein"
+    - role: "Producer"
+      name: "Rodgers  Hammerstein"
+      person_id: "95297"
   crew:
     - role: "assistant stage manager"
       name: "Beau Tilden"
@@ -561,7 +681,7 @@ awards:
     result: "nominated"
     recipient: "William Johnson"
     recipient_type: "person"
-    person_id: "110959"
+    person_id: null
     productions:
       - "Pipe Dream"
     production_ids:
@@ -792,6 +912,7 @@ No pre-Broadway engagement recorded.
 | Cho Cho Sen | Pat Creighton |
 | Dizzy | Nicholas Orloff |
 | Doc | William Johnson |
+| Doc | William Johnson |
 | Doc | "ii" William Johnson |
 | Doc | Bill Johnson |
 | Dr. Ormondy | Calvin Thomas |
@@ -834,7 +955,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bear Flag Girls | Patty Karkalits | Understudy/Swing |
+| Doc, Jim Blaikey | Warren Kemmerling | Understudy/Swing |
 | Fauna | Ruth Kobart | Understudy/Swing |
+| Hazel | Guy Raymond | Understudy/Swing |
+| Joe | Jerry LaZarre | Understudy/Swing |
+| Johnny Carriagra, Pedro | Richard Mercado | Understudy/Swing |
+| Mac, George Herman | Warren Brown | Understudy/Swing |
+| Millicent Henderson | Mildred Slavin | Understudy/Swing |
+| Ray Busch | Don Blackey | Understudy/Swing |
+| Ray Busch | Keith Kaldenberg | Understudy/Swing |
+| Sonny Boy | Kazimir Kokich | Understudy/Swing |
+| Suzy | Patricia Wilson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -863,6 +995,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Salvatore Dell'Isola |
 | Orchestrations | Robert Russell Bennett |
 
@@ -870,6 +1005,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Casting Director | Barbara Wolferman |
+| Casting Director | John Fearnley |
 | Choreographer | Boris Runanin |
 | Director | Harold Clurman |
 | Musical Staging | Boris Runanin |
@@ -878,12 +1015,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Florence Klotz |
+| Assistant Costume Design | Florence Klotz, Frank Spencer |
 | Assistant Scenic Design | John Harvey |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
 
@@ -891,7 +1032,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Rodgers &amp; Hammerstein |
+| Producer | Rodgers  Hammerstein, Rodgers &amp; Hammerstein |
 | producer | Richard Rodgers |
 
 ## Stage Crew
@@ -987,4 +1128,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pipe Dream (musical)](https://en.wikipedia.org/wiki/Pipe_Dream_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pipe-dream-2560): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

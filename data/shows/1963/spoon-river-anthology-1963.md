@@ -103,6 +103,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Naomi Caryl Hirshhorn"
+      person_id: "83663"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Aidman"
+      person_id: "15885"
     - department: "writing"
       role: "playwright"
       name: "Edgar Lee Masters"
@@ -129,6 +137,14 @@ people:
       person_id: "60857"
     - department: "design"
       role: "Hair Design"
+      name: "Michel Kazan"
+      person_id: "79349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michel Kazan"
       person_id: "79349"
   producers:
@@ -288,7 +304,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Naomi Caryl Hirshhorn |
+| Lyricist | Charles Aidman |
 
 ## Direction and Choreography
 
@@ -302,7 +321,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Michel Kazan |
+| Hair Designer | Michel Kazan |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | hair designer | Michel Kazan |
 | lighting designer | Jules Fisher |
 
@@ -378,3 +399,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spoon-river-anthology-3020): opening-night credits, orchestra and understudies.

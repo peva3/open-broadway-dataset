@@ -156,6 +156,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kevin Rupnik"
+      person_id: "63709"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -169,6 +181,9 @@ people:
     - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "CBS Broadcast Group"
+      person_id: "ibdbp-cbsbroadcastgroup"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -215,6 +230,12 @@ people:
     - role: "Coordinator for CBS Broadcasting Group"
       name: "Richard Horner"
       person_id: "92828"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Advertising"
+      name: "DeLuise, Hirschman & Holley"
+      person_id: "ibdbp-deluisehirschmanholley"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -353,8 +374,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Kevin Rupnik |
+| Scenic Designer | Kevin Rupnik |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kevin Rupnik |
@@ -363,17 +387,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | CBS, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
+| Producer | CBS, CBS Broadcast Group, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | DeLuise, Hirschman &amp; Holley |
+| Advertising | DeLuise, Hirschman & Holley, DeLuise, Hirschman &amp; Holley |
 | Coordinator for CBS Broadcasting Group | Richard Horner |
 | General Manager | Alan Wasser |
-| General Press Representative | John Springer |
+| General Press Representative | John Springer, John Springer Associates |
 | John F. Kennedy Center Press Representative | Tiki Davies |
 | Press Representative | Meg Gordean |
 | Production Stage Manager | Mitchell Erickson |
@@ -431,3 +455,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghosts (play)](https://en.wikipedia.org/wiki/Ghosts_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ghosts-4181): opening-night credits, orchestra and understudies.

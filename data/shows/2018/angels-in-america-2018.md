@@ -443,7 +443,7 @@ people:
       person_id: "104963"
     - role: "Producer"
       name: "NT America"
-      person_id: "pbp-ntamerica"
+      person_id: "ibdbp-ntamerica"
     - role: "Producer"
       name: "Jordan Roth"
       person_id: "59264"

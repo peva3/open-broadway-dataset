@@ -520,6 +520,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cookie"
+      performer: "Élan"
+      person_id: "ibdbp-elan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Aurea Agrón (age 17-43); Mrs. Krzesinski; Mrs. Young; Wahzinak; Yolanda"
       performer: "Lada Boder"
@@ -647,6 +654,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Esmeralda Agrón, Mrs. Young"
+      performer: "René M Ceballos"
+      person_id: "92264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -670,6 +683,34 @@ people:
       role: "Choral Arrangements"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Simon"
+      person_id: "87990"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Simon"
+      person_id: "87990"
+    - department: "music"
+      role: "Lyricist"
+      name: "Derek Walcott"
+      person_id: "23134"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Simon"
+      person_id: "87990"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Derek Walcott"
+      person_id: "23134"
     - department: "direction"
       role: "assistant director"
       name: "James Latus"
@@ -794,6 +835,62 @@ people:
       role: "Assistant Sound Designer"
       name: "Janet Smith"
       person_id: "52948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Sage Carter"
+      person_id: "97808"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ruth Pongstaphone"
+      person_id: "97361"
+    - department: "design"
+      role: "Projections Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Harry Nadal"
+      person_id: "44265"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -823,6 +920,9 @@ people:
       name: "James L Nederlander"
       person_id: "51770"
     - role: "Co-Producer"
+      name: "Stephen Eich"
+      person_id: "101253"
+    - role: "Producer"
       name: "Stephen Eich"
       person_id: "101253"
   crew:
@@ -898,6 +998,33 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Devin M Keudell"
+      person_id: "23203"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Stage Manager"
+      name: "Valerie Lau Kee Lai"
+      person_id: "106606"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Assistant Stage Manager / Fight Captain"
+      name: "Frankie Ocasio"
+      person_id: "pbp-frankieocasio"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "John Barlow"
+      person_id: "56842"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
   orchestra:
     - instrument: "acoustic and upright bass"
       performer: "Bernie Minoso"
@@ -1046,6 +1173,10 @@ people:
     - instrument: "Violin"
       performer: "Héctor O. Falcón"
       person_id: "pbp-hectorofalcon"
+      chair: null
+    - instrument: "Violin"
+      performer: "Hector Falcon"
+      person_id: "ibdbp-hectorfalcon"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1307,10 +1438,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1362,6 +1493,7 @@ No pre-Broadway engagement recorded.
 | Children's Choir; Ensemble | Khalid Rivera |
 | Children's Choir; Ensemble | Sebastian Perez |
 | Children's Choir; Ensemble; Salvi Agrón (age 7) | Evan Jay Newman |
+| Cookie | Élan |
 | Cookie; Ensemble | Élan Luz Rivera |
 | Doo-Wop Group | Yassmin Alers |
 | Doo-Wop Group | Kia Joy Goodwin |
@@ -1435,6 +1567,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cookie | Myrna Lynn Gomila | Understudy/Swing |
 | Esmeralda Agrï¿½n; Mrs. Young | René Ceballos | Understudy/Swing |
 | Esmeralda Agrón | Claudette Sierra | Understudy/Swing |
+| Esmeralda Agrón, Mrs. Young | René M Ceballos | Understudy/Swing |
 | Lazarus | Stephen Lee Anderson | Understudy/Swing |
 | Lazarus; Master of Ceremonies; Salvador Agrón (age 36-42) | José Joaquín García | Understudy/Swing |
 | Reverend González | Ramón Saldaña | Understudy/Swing |
@@ -1460,6 +1593,10 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Oriente López |
 | Choral Arrangements | Stanley Silverman |
+| Choral arrangements by | Stanley Silverman |
+| Composer | Paul Simon |
+| Lyricist | Derek Walcott, Paul Simon |
+| Music orchestrated by | Stanley Silverman |
 | Musical Director | Oscar Hernandez |
 | Orchestrations | Stanley Silverman |
 | bookwriter/lyricist | Derek Walcott |
@@ -1480,19 +1617,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
+| Assistant to the Costume Designer | Harry Nadal |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Gregory Cohen |
 | Associate Lighting Designer | Gregory Cohen |
+| Associate Projection Design | Sage Carter |
 | Associate Projection Designer | Sage Marie Carter |
+| Associate Scenic Design | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
 | Associate Vari*Lite Designer | Richard Knight |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Ruth Pongstaphone |
+| Make-up Designer | Ruth Pongstaphone |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projections Programmer | Paul Vershbow |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | Wig Design | Paul Huntley |
 | assistant sound designer | Janet Smith |
 | associate costume designer | Scott Traugott |
@@ -1510,7 +1661,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Stephen Eich |
-| Producer | Brad Grey, Dan Klores, Edgar Dobie, James L Nederlander, Plenaro Productions |
+| Producer | Brad Grey, Dan Klores, Edgar Dobie, James L Nederlander, Plenaro Productions, Stephen Eich |
 | producer | Plenaro Productions |
 | producer (co-producer) | Stephen Eich |
 | producer (in association with) | DreamWorks Records, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1519,17 +1670,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Frankie Ocasio |
+| Assistant Stage Manager / Fight Captain | Frankie Ocasio |
 | Associate Company Manager | Amy Jacobs |
-| Casting | Bernard Telsey |
-| Company Manager | Devin Keudell |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
+| Company Manager | Devin Keudell, Devin M Keudell |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
-| Production Manager | Arthur P Siccardi |
+| Press Associate | Amy Jacobs, John Barlow |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, John Barlow |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Malcolm Ewen |
-| Stage Manager | Fredric H Orner, Valerie Lau Kee |
+| Stage Manager | Fredric H Orner, Valerie Lau Kee, Valerie Lau Kee Lai |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Amy Beth Jacobs |
 | casting | Inc. Bernard Telsey Casting |
@@ -1563,7 +1716,7 @@ No guest appearances recorded.
 | Trombone | Ozzie Melendez |
 | Trumpet | Barry Danielian, Jose Jerez |
 | Viola | John Dexter |
-| Violin | Francisco Salazar, Héctor O. Falcón |
+| Violin | Francisco Salazar, Hector Falcon, Héctor O. Falcón |
 | acoustic and upright bass | Bernie Minoso |
 | bassoon | Jorge Marera |
 | cello | Enrique Orenga |
@@ -1659,6 +1812,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Capeman](https://en.wikipedia.org/wiki/The_Capeman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-capeman-5147): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

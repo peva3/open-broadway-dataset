@@ -221,6 +221,26 @@ people:
       role: "Dance Music"
       name: "HB Barnum"
       person_id: "42762"
+    - department: "music"
+      role: "Composer"
+      name: "Alex Bradford"
+      person_id: "2459"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alex Bradford"
+      person_id: "2459"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Dance music by"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Robert (Butch) Sam"
+      person_id: "ibdbp-robertbutchsam"
     - department: "writing"
       role: "bookwriter"
       name: "Vinnette Carroll"
@@ -239,6 +259,10 @@ people:
       person_id: "102963"
     - department: "direction"
       role: "Choreography Re-Staging"
+      name: "Ralf Paul Haze"
+      person_id: "90990"
+    - department: "direction"
+      role: "Choreography restaged by"
       name: "Ralf Paul Haze"
       person_id: "90990"
     - department: "design"
@@ -277,6 +301,30 @@ people:
       role: "Ms. LaBelle's Hair"
       name: "Norma Harris"
       person_id: "pbp-normaharris"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Designer"
+      name: "R Shepard"
+      person_id: "90750"
+    - department: "design"
+      role: "Sound Designer"
+      name: "J. Esher"
+      person_id: "pbp-jesher"
+    - department: "design"
+      role: "Ms. LaBelle's Hair by"
+      name: "Norma Harris"
+      person_id: "pbp-normaharris"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,6 +344,12 @@ people:
     - role: "Co-Producer"
       name: "Urban Arts Theatre"
       person_id: "106450"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
+    - role: "Producer"
+      name: "Urban Arts Theatre (Anita MacShane, Producing Director)"
+      person_id: "ibdbp-urbanartstheatreanitamacshaneproducingdirector"
   crew:
     - role: "general manager"
       name: "Alecia Parker"
@@ -351,6 +405,12 @@ people:
     - role: "Advertising"
       name: "Winner Communications, Inc."
       person_id: "pbp-winnercommunicationsinc"
+    - role: "General Manager"
+      name: "Patricia M. Morinelli"
+      person_id: "ibdbp-patriciammorinelli"
+    - role: "Production Stage Manager"
+      name: "Robert Borod"
+      person_id: "93788"
   orchestra:
     - instrument: "trumpet and trombone"
       performer: "Butch Ingram"
@@ -419,6 +479,14 @@ people:
     - instrument: "Woodwinds"
       performer: "James Ingram"
       person_id: "51683"
+      chair: null
+    - instrument: "Organ and Synthesizer"
+      performer: "Robert (Butch) Sam"
+      person_id: "ibdbp-robertbutchsam"
+      chair: null
+    - instrument: "Percussionist"
+      performer: "Juan J Gutierrez"
+      person_id: "60589"
       chair: null
   replacements: []
   guest_appearances: []
@@ -566,10 +634,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Robert |
+| Assistant Conductor | Robert, Robert (Butch) Sam |
+| Composer | Alex Bradford |
 | Conductor | Michael Powell |
 | Dance Music | HB Barnum |
+| Dance music by | HB Barnum |
+| Lyricist | Alex Bradford |
 | Music Orchestrations | HB Barnum |
+| Music orchestrated by | HB Barnum |
 | Musical Director | Michael Powell |
 | assistant conductor | "Butch" Robert Sam |
 | composer (additional music) | Micki Grant |
@@ -583,6 +655,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Talley Beatty |
 | Choreography Re-Staging | Ralf Paul Haze |
+| Choreography restaged by | Ralf Paul Haze |
 | Director of Entire Production | Vinnette Carroll |
 | choreographer | Talley Beatty |
 
@@ -591,10 +664,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Schroder |
+| Costume Designer | William Schroder |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Ms. LaBelle's Hair | Norma Harris |
+| Ms. LaBelle's Hair by | Norma Harris |
 | Scenic Design | William Schroder |
+| Scenic Designer | William Schroder |
 | Sound Design | J. Esher, R Shepard |
+| Sound Designer | J. Esher, R Shepard |
 | costume designer | William Schroder |
 | lighting designer | Richard Winkler |
 | sound designer | R Shepard |
@@ -605,7 +683,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jerry R Moore |
 | Co-Producer | Urban Arts Theatre |
-| Producer | Barry &amp; Fran Weissler |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Urban Arts Theatre (Anita MacShane, Producing Director) |
 | associate producer | Jerry R Moore |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -617,10 +695,10 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates, Winner Communications, Inc. |
 | Assistant Stage Manager | Leslie Hardesty Sisson |
 | Company Manager | Stephanie S Hughley |
-| General Manager | Alecia Parker, Patricia Morinelli |
+| General Manager | Alecia Parker, Patricia M. Morinelli, Patricia Morinelli |
 | General Press Representative | Owen Levy |
 | National Press Representative | Burnham Callaghan Associates |
-| Production Stage Manager | Robert L Borod |
+| Production Stage Manager | Robert Borod, Robert L Borod |
 | Stage Manager | Jonathan Weiss |
 | advertising | Inc. Winner Communications |
 | assistant stage manager | Leslie Hardesty Sisson |
@@ -638,8 +716,9 @@ No guest appearances recorded.
 | Bass | Jerry Beckles |
 | Drums | John Ingram |
 | Guitar | William Ingram |
-| Organ and Synthesizer | Robert |
+| Organ and Synthesizer | Robert, Robert (Butch) Sam |
 | Percussion | Juan J Gutierrez |
+| Percussionist | Juan J Gutierrez |
 | Piano | Michael Powell |
 | Trumpet and Flugelhorn | Robert T Ingram |
 | Trumpet and Trombone | Butch Ingram |
@@ -710,4 +789,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Your Arms Too Short to Box with God](https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/your-arms-too-short-to-box-with-god-alvin-theatre-vault-0000000872): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/your-arms-too-short-to-box-with-god-4182): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

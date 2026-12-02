@@ -357,8 +357,48 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Paul Raiman"
       person_id: "87927"
+    - department: "music"
+      role: "Composer"
+      name: "David Pomeranz"
+      person_id: "22149"
+    - department: "music"
+      role: "Composer"
+      name: "David Friedman"
+      person_id: "21746"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kathie Lee Gifford"
+      person_id: "62429"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joel Fram"
+      person_id: "56577"
+    - department: "music"
+      role: "Incidental music arrangements by"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Additional Vocal Arrangements by"
+      name: "Paul Raiman"
+      person_id: "87927"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joel Fram"
+      person_id: "56577"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Alvin Hough"
+      person_id: "4096"
     - department: "writing"
       role: "bookwriter"
+      name: "Kathie Lee Gifford"
+      person_id: "62429"
+    - department: "writing"
+      role: "Book Writer"
       name: "Kathie Lee Gifford"
       person_id: "62429"
     - department: "direction"
@@ -485,6 +525,74 @@ people:
       role: "Assistant Make-up Designer"
       name: "Robert Amodeo"
       person_id: "93692"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregory A Poplyk"
+      person_id: "41944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley Enterprises, Inc."
+      person_id: "pbp-paulhuntleyenterprisesinc"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Aaron Mastin"
+      person_id: "pbp-aaronmastin"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Edward J Wilson"
+      person_id: "28014"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -510,6 +618,9 @@ people:
     - role: "Executive Producer"
       name: "Jeffrey Finn"
       person_id: "54293"
+    - role: "Producer"
+      name: "Betsy & Dick DeVos"
+      person_id: "ibdbp-betsydickdevos"
   crew:
     - role: "Production Stage Manager"
       name: "Amber White"
@@ -550,6 +661,21 @@ people:
     - role: "Marketing"
       name: "Anne Rippey"
       person_id: "5904"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Alvin Hough Jr."
@@ -610,6 +736,22 @@ people:
     - instrument: "Keyboard Programming"
       performer: "Synthlink LLC"
       person_id: "pbp-synthlinkllc"
+      chair: null
+    - instrument: "Assistant Conductor/Keyboard 2"
+      performer: "Matt Perri"
+      person_id: "76617"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Jeff Wilfore"
+      person_id: "pbp-jeffwilfore"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Will de Vos"
+      person_id: "ibdbp-willdevos"
       chair: null
   replacements: []
   guest_appearances: []
@@ -741,10 +883,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -842,12 +984,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Paul Raiman |
+| Additional Vocal Arrangements by | Paul Raiman |
 | Assistant Conductor | Matthew Antonio Perri |
-| Associate Conductor | Alvin Hough Jr. |
+| Associate Conductor | Alvin Hough, Alvin Hough Jr. |
+| Composer | David Friedman, David Pomeranz |
 | Conductor | Joel Fram |
 | Dance and Incidental Music Arrangements | Sam Davis |
+| Incidental music arrangements by | Sam Davis |
+| Lyricist | Kathie Lee Gifford |
+| Music orchestrated by | Bruce Coughlin |
+| Musical Director | Joel Fram |
 | Orchestrations | Bruce Coughlin |
 | Vocal Arrangements | Joel Fram |
+| Vocal arrangements by | Joel Fram |
 | composer | David Pomeranz |
 | musical director | Joel Fram |
 | orchestrator | Bruce Coughlin |
@@ -870,20 +1019,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Aaron Mastin, Justin Hall, Katie Irish, Sarah Cubbage |
 | Assistant Costume Designer | Aaron Mastin, Justin Hall, Katie Irish, Sarah Cubbage |
+| Assistant Hair Design | Edward J Wilson |
+| Assistant Lighting Design | Craig Stelzenmuller |
 | Assistant Lighting Designer | Craig Stelzenmuller |
 | Assistant Make-up Designer | Robert Amodeo |
+| Assistant Scenic Design | Melissa Shakun |
 | Assistant Scenic Designer | Melissa Shakun |
 | Assistant Wig Designer | Edward J Wilson |
+| Associate Costume Design | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Design | Aaron Spivey, Peter Hoerburger |
 | Associate Lighting Designer | Aaron Spivey, Peter Hoerburger |
+| Associate Sound Design | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Gregory A Poplyk |
+| Costume Designer | Gregory A Poplyk |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley Enterprises, Inc. |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Walt Spangler |
+| Scenic Designer | Walt Spangler |
 | Sound Design | Ken Travis |
+| Sound Designer | Ken Travis |
 | costume designer | Gregory A Poplyk |
 | lighting designer | Natasha Katz |
 | scenic designer | Walt Spangler |
@@ -894,7 +1056,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Jeffrey Finn |
-| Producer | Betsy &amp; Dick DeVos, Cantinas Ranch Foundation, Foursquare Foundation, The Stand Up Group |
+| Producer | Betsy & Dick DeVos, Betsy &amp; Dick DeVos, Cantinas Ranch Foundation, Foursquare Foundation, The Stand Up Group |
 | executive producer | Jeffrey Finn |
 | producer | The Stand Up Group |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -906,10 +1068,12 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Libby Unsworth |
 | Associate Company Manager | Daniel Hoyos |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Cathy Kwon |
+| General Manager | Alan Wasser, Allan Williams, Mark D Shacket |
 | Marketing | Anne Rippey, Type A Marketing |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Amber White |
 | Stage Manager | Kevin Bertolacci |
 
@@ -917,17 +1081,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor/Keyboard 2 | Matt Perri |
 | Bass | Brian Hamm |
 | Bass Trombone | Jennifer Wharton |
 | Cello | Summer Boggess |
 | Drums | Steve Bartosik |
-| French Horn | William De Vos |
+| French Horn | Will de Vos, William De Vos |
 | Keyboard 1 | Alvin Hough Jr. |
 | Keyboard 2 | Matthew Antonio Perri |
 | Keyboard Programming | Synthlink LLC |
 | Percussion | Billy Miller |
 | Reeds | Greg Thymius, Jacqueline Henderson, Vito Chiavuzzo |
 | Trumpet | Jeff Wilfore, Matthew Peterson |
+| Trumpets | Jeff Wilfore, Matthew Peterson |
 | Violin | Hiroko Taguchi |
 
 ## Other Credits
@@ -996,6 +1162,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Scandalous: The Life and Trials of Aimee Semple McPherson](https://en.wikipedia.org/wiki/Scandalous%3A_The_Life_and_Trials_of_Aimee_Semple_McPherson) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/scandalous-493183): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

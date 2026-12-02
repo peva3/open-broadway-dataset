@@ -123,6 +123,10 @@ people:
       role: "Incidental Music"
       name: "John Pattison"
       person_id: "58314"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Pattison"
+      person_id: "58314"
     - department: "writing"
       role: "playwright"
       name: "Alan Ayckbourn"
@@ -155,6 +159,10 @@ people:
       role: "Managing Director"
       name: "Robert A Buckley"
       person_id: "93662"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "William Schaeffer"
+      person_id: "111456"
     - department: "design"
       role: "hair designer"
       name: "Antonio Soddu"
@@ -193,6 +201,26 @@ people:
       person_id: "34477"
     - department: "design"
       role: "Hair Design"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gail Brassard"
+      person_id: "37509"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fox and Perla"
+      person_id: "34477"
+    - department: "design"
+      role: "Hair Designer"
       name: "Antonio Soddu"
       person_id: "6380"
   producers:
@@ -370,6 +398,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Pattison |
+| Incidental music by | John Pattison |
 | composer (incidental music) | John Pattison |
 
 ## Direction and Choreography
@@ -378,7 +407,7 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director | Theodore Mann |
 | Director | Alan Strachan |
-| Director of Marketing | Bill Schaeffer |
+| Director of Marketing | Bill Schaeffer, William Schaeffer |
 | Managing Director | Robert A Buckley |
 | director | Alan Strachan |
 | director of marketing | William Schaeffer |
@@ -388,10 +417,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gail Brassard |
+| Costume Designer | Gail Brassard |
 | Hair Design | Antonio Soddu |
+| Hair Designer | Antonio Soddu |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Scenic Design | James Morgan |
+| Scenic Designer | James Morgan |
 | Sound Design | Fox and Perla |
+| Sound Designer | Fox and Perla |
 | costume designer | Gail Brassard |
 | hair designer | Antonio Soddu |
 | lighting designer | Mary Jo Dondlinger |
@@ -464,3 +498,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Taking Steps](https://en.wikipedia.org/wiki/Taking_Steps) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/taking-steps-4631): opening-night credits, orchestra and understudies.

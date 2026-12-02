@@ -319,6 +319,14 @@ people:
       role: "Choral Director"
       name: "Clara Ward"
       person_id: "18548"
+    - department: "music"
+      role: "Composer"
+      name: "Jobe Huntley"
+      person_id: "56157"
+    - department: "music"
+      role: "Lyricist"
+      name: "Langston Hughes"
+      person_id: "64592"
     - department: "writing"
       role: "playwright"
       name: "Langston Hughes"
@@ -359,6 +367,18 @@ people:
       role: "Lighting Design"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Hunt"
+      person_id: "89233"
   producers:
     - role: "producer"
       name: "Sydney S Baron"
@@ -369,6 +389,9 @@ people:
     - role: "Producer"
       name: "Sydney S Baron"
       person_id: "102572"
+    - role: "Producer"
+      name: "S & H Venture"
+      person_id: "ibdbp-shventure"
   crew:
     - role: "stage manager"
       name: "Otis Young"
@@ -392,6 +415,15 @@ people:
       name: "Nat N Dorfman"
       person_id: "83740"
     - role: "Press"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Irvin Dorfman"
+      person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
   orchestra: []
@@ -544,6 +576,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Director | Clara Ward |
+| Composer | Jobe Huntley |
+| Lyricist | Langston Hughes |
 | choral director | Clara Ward |
 | composer | Jobe Huntley |
 
@@ -559,8 +593,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Conklin |
+| Costume Designer | John Conklin |
 | Lighting Design | Peter Hunt |
+| Lighting Designer | Peter Hunt |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | John Conklin |
 | lighting designer | Peter Hunt |
 
@@ -568,7 +605,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | S &amp; H Venture, Sydney S Baron |
+| Producer | S & H Venture, S &amp; H Venture, Sydney S Baron |
 | producer | Sydney S Baron |
 
 ## Stage Crew
@@ -576,7 +613,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press | Irvin Dorfman, Ted Goldsmith |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman, Ted Goldsmith |
 | Production Stage Manager | Richard Blofson |
 | Stage Manager | Otis Young |
 | press representative | Ted Goldsmith |
@@ -626,3 +663,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tambourines to Glory](https://en.wikipedia.org/wiki/Tambourines_to_Glory) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tambourines-to-glory-3040): opening-night credits, orchestra and understudies.

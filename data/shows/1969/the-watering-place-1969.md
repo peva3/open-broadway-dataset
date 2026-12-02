@@ -130,6 +130,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Jim Walsh"
@@ -146,6 +158,9 @@ people:
     - role: "Associate Producer"
       name: "Rick Hobard"
       person_id: "93330"
+    - role: "Producer"
+      name: "Jim Walsh"
+      person_id: "55584"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -307,8 +322,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | Jeanne Button |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -318,7 +336,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Rick Hobard |
-| Producer | Gene Persson, James Walsh |
+| Producer | Gene Persson, James Walsh, Jim Walsh |
 | associate producer | Rick Hobard |
 | producer | Jim Walsh |
 
@@ -374,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Watering Place](https://en.wikipedia.org/wiki/The_Watering_Place) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-watering-place-2857): opening-night credits, orchestra and understudies.

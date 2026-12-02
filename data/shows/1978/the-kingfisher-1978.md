@@ -142,6 +142,22 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Hinks Shimberg"
@@ -207,6 +223,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,9 +368,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Alan Tagg |
@@ -368,10 +394,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Casting | Marjorie Martin |
-| Company Manager | Rob Wallner |
+| Company Manager | Rob Wallner, Robert H Wallner |
 | General Manager | Victor Samrock |
 | General Press Representative | Seymour Krawitz |
-| Press Representative | Louise Weiner Ment, Patricia Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | Bill Weaver |
 | Stage Manager | Wally Peterson |
 | advertising | Ash  LeDonne |
@@ -429,4 +455,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-kingfisher-3906): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

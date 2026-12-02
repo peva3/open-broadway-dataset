@@ -132,6 +132,14 @@ people:
       role: "assistant to the designer (costumes)"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
       name: "Kenneth Wagg"
@@ -294,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | Klaus Holm, Patton Campbell |
 | assistant to the designer (costumes) | Patton Campbell |
 | assistant to the designer (scenery and lighting) | Klaus Holm |
 | production designer | Donald Oenslager |
@@ -358,3 +367,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Four Winds (play)](https://en.wikipedia.org/wiki/Four_Winds_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/four-winds-2638): opening-night credits, orchestra and understudies.

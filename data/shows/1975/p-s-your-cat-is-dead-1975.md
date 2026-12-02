@@ -157,6 +157,18 @@ people:
       role: "Costume Design"
       name: "Frank J Boros"
       person_id: "35593"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank J Boros"
+      person_id: "35593"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -210,6 +222,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,8 +390,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank J Boros |
+| Costume Designer | Frank J Boros |
 | Lighting Design | William Ritman |
+| Lighting Designer | William Ritman |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Frank J Boros |
 | scenic designer | William Ritman |
 
@@ -394,7 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Duncan Hoxworth |
 | General Manager | Michael Kasdan |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
@@ -453,4 +471,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [P.S. Your Cat Is Dead](https://en.wikipedia.org/wiki/P.S._Your_Cat_Is_Dead) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/p-s-your-cat-is-dead-3742): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

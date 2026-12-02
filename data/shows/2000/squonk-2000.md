@@ -121,6 +121,14 @@ people:
       role: "Collaborating Lyricist"
       name: "Jackie Dempsey"
       person_id: "50794"
+    - department: "music"
+      role: "Composer"
+      name: "Jackie Dempsey"
+      person_id: "50794"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jana Losey"
+      person_id: "52444"
     - department: "direction"
       role: "choreographer"
       name: "Peter Kope"
@@ -149,6 +157,14 @@ people:
       role: "Assistant Director"
       name: "Tim Brown"
       person_id: "104924"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Kope"
+      person_id: "89277"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michele De La Reza"
+      person_id: "pbp-micheledelareza"
     - department: "design"
       role: "lighting designer"
       name: "Tim Saternow"
@@ -193,6 +209,26 @@ people:
       role: "Assistant Sound Designer"
       name: "Joe Castellon"
       person_id: "pbp-joecastellon"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steve O'Hearn"
+      person_id: "101560"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Steve O'Hearn"
+      person_id: "101560"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tim Saternow"
+      person_id: "104996"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bernard Fox"
+      person_id: "9595"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Steve O'Hearn"
+      person_id: "101560"
   producers:
     - role: "producer (in association with)"
       name: "Michael Stoller"
@@ -273,6 +309,9 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,6 +460,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Kevin Kornicki |
 | Collaborating Lyricist | Jackie Dempsey |
+| Composer | Jackie Dempsey |
+| Lyricist | Jana Losey |
 | Musical Director | Jackie Dempsey |
 | assistant musical director | Kevin Kornicki |
 | lyricist | Jana Losey |
@@ -432,6 +473,7 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director/Co-Founder | Steve O'Hearn |
 | Assistant Director | Tim Brown |
+| Choreographer | Michele De La Reza, Peter Kope |
 | Choreography & Movement Direction | Michele De La Reza, Peter Kope |
 | Director | Tom Diamond |
 | choreographer | Peter Kope |
@@ -446,10 +488,15 @@ No guest appearances recorded.
 | Assistant Sound Designer | Joe Castellon |
 | Associate Projection Design | Casi Pacilio, Nick Fox-Geig |
 | Costume Design | Steve O'Hearn |
+| Costume Designer | Steve O'Hearn |
 | Lighting Design | Tim Saternow |
+| Lighting Designer | Tim Saternow |
 | Projection Design | Steve O'Hearn |
+| Projection Designer | Steve O'Hearn |
 | Scenic Design | Steve O'Hearn |
+| Scenic Designer | Steve O'Hearn |
 | Sound Design | Bernard Fox |
+| Sound Designer | Bernard Fox |
 | lighting designer | Tim Saternow |
 
 ## Producing and Management
@@ -473,7 +520,7 @@ No guest appearances recorded.
 | General Manager | William Repicci |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing Consultant | FourFront, Inc. |
-| Press Representative | Brett Kristofferson, Caral Craig |
+| Press Representative | Brett Kristofferson, Caral Craig, Jeffrey Richards Associates |
 | Production Stage Manager | Casi Pacilio |
 | Stage Manager | Hugh Hitchens |
 | casting (additional casting) | Stephanie Klapper |
@@ -552,4 +599,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/squonk-helen-hayes-theatre-vault-0000006708): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/squonk-12496): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

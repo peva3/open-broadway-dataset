@@ -169,6 +169,58 @@ people:
       role: "Make-Up Design"
       name: "Angelina Avallone"
       person_id: "5008"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Chris Akins"
+      person_id: "17668"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -240,6 +292,15 @@ people:
     - role: "Press Representative"
       name: "Carrie Friedman"
       person_id: "pbp-carriefriedman"
+    - role: "General Manager"
+      name: "Soloway  Levy"
+      person_id: "100505"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,19 +436,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
 | Assistant Costume Designer | MaryAnn D Smith |
+| Assistant Lighting Design | Chris Akins |
 | Assistant Lighting Designer | Chris Akins |
+| Assistant Projection Design | Michael Clark |
 | Assistant Projection Designer | Michael Clark |
+| Assistant Scenic Design | Warren Karp |
 | Assistant Set Designer | Warren Karp |
+| Associate Lighting Design | Jeff Nellis |
 | Associate Lighting Designer | Jeff Nellis |
+| Associate Sound Design | Janet Smith |
 | Associate Sound Designer | Janet Smith |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Chris Akins |
 | assistant projection designer | Michael Clark |
@@ -416,10 +490,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Eliran Murphy Group, Ltd. |
 | Casting | Pat McCorkle |
 | Casting Consultant for Elliot Martin Productions | Marjorie Martin |
+| General Manager | Soloway  Levy |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | Matthew Aaron Stern |
 | casting | Pat McCorkle |
@@ -486,4 +562,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oldest-living-confederate-widow-tells-all-13522): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

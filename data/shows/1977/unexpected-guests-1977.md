@@ -183,6 +183,18 @@ people:
       role: "Lighting Design"
       name: "Cheryl Thacker"
       person_id: "17518"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Cheryl Thacker"
+      person_id: "17518"
   producers:
     - role: "Producer"
       name: "Charles Grodin"
@@ -224,6 +236,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "House Manager"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -353,8 +371,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Cheryl Thacker |
+| Lighting Designer | Cheryl Thacker |
 | Scenic Design | Stuart Wurtzel |
+| Scenic Designer | Stuart Wurtzel |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Cheryl Thacker |
 | scenic designer | Stuart Wurtzel |
@@ -369,9 +390,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | John Corkill |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
+| House Manager | Ashton Springer |
 | Production Stage Manager | John Brigleb |
 | Stage Manager | Ellsworth Wright |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -424,3 +446,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/unexpected-guests-3898): opening-night credits, orchestra and understudies.

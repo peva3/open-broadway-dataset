@@ -399,12 +399,28 @@ people:
       role: "Benefit Director"
       name: "Anna Strout"
       person_id: "5710"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ryan Mekenian"
+      person_id: "97549"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Colette Robert"
+      person_id: "pbp-coletterobert"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David T. Little"
+      person_id: "pbp-davidtlittle"
     - department: "design"
       role: "lighting designer"
       name: "Josh Bradford"
       person_id: "60289"
     - department: "design"
       role: "Lighting Design"
+      name: "Josh Bradford"
+      person_id: "60289"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Josh Bradford"
       person_id: "60289"
   producers:
@@ -438,6 +454,18 @@ people:
     - role: "Producer"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "Producer"
+      name: "24 Hour Company"
+      person_id: "83"
+    - role: "Producer"
+      name: "Freestyle"
+      person_id: "pbp-freestyle"
+    - role: "Associate Producer"
+      name: "Sarah Bisman"
+      person_id: "98691"
+    - role: "Associate Producer"
+      name: "Philip Naudé"
+      person_id: "89805"
   crew:
     - role: "publicity"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -466,6 +494,15 @@ people:
     - role: "Publicity"
       name: "Rogers &amp; Cowan, Inc."
       person_id: "pbp-rogersampcowaninc"
+    - role: "Casting Consultant"
+      name: "Karen Kayser Benson"
+      person_id: "61797"
+    - role: "Publicity"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
+    - role: "Publicity"
+      name: "Rogers & Cowan, Inc."
+      person_id: "ibdbp-rogerscowaninc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -604,7 +641,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Alli Maxwell, Amanda White, Collette Robert, David Ruttura, Diana Basmajian, James Dacre, James Stover, Margaret McCloskey, Moira Boag, Sherri Barber |
+| Assistant Director | Alli Maxwell, Amanda White, Colette Robert, Collette Robert, David Ruttura, David T. Little, Diana Basmajian, James Dacre, James Stover, Margaret McCloskey, Moira Boag, Ryan Mekenian, Sherri Barber |
 | Benefit Director | Anna Strout |
 | Director | Ari Edelson, Christian Parker, Josie Rourke, Kwame Kwei Armah, Peter Ellenstein, Thomas Kail |
 | assistant director ("a bus stop play") | David Ruttura |
@@ -626,13 +663,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Josh Bradford |
+| Lighting Designer | Josh Bradford |
 | lighting designer | Josh Bradford |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Francesca Silvestri, Kevin Chinoy, Kurt Gardner, Lindsay Bowen, The 24 Hour Plays, The Joyful Heart Foundation, Tina Fallon, Working Playground |
+| Associate Producer | Philip Naudé, Sarah Bisman |
+| Producer | 24 Hour Company, Francesca Silvestri, Freestyle, Kevin Chinoy, Kurt Gardner, Lindsay Bowen, The 24 Hour Plays, The Joyful Heart Foundation, Tina Fallon, Working Playground |
 | associate producer | Philip Naudé |
 | producer | Francesca Silvestri |
 
@@ -642,7 +681,8 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Michael Alifanz |
 | Casting | Karen Kayser Benson |
-| Publicity | Keith Sherman &amp; Associates, Rogers &amp; Cowan, Inc. |
+| Casting Consultant | Karen Kayser Benson |
+| Publicity | Keith Sherman &amp; Associates, Keith Sherman Associates, Rogers & Cowan, Inc., Rogers &amp; Cowan, Inc. |
 | Stage Manager | Jennifer Marik |
 | assistant stage manager | Michael Alifanz |
 | casting consultant | Karen Kayser Benson |
@@ -694,3 +734,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-24-hour-plays-2007-471109): opening-night credits, orchestra and understudies.

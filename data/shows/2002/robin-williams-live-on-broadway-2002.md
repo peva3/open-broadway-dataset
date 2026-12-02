@@ -80,6 +80,12 @@ people:
     - role: "Associate Producer"
       name: "Carol Turner"
       person_id: "pbp-carolturner"
+    - role: "Producer"
+      name: "Home Box Office, Inc."
+      person_id: "pbp-homeboxofficeinc"
+    - role: "Executive Producer"
+      name: "David Steinberg"
+      person_id: "22314"
   crew:
     - role: "Production Manager"
       name: "Wes Thomas"
@@ -208,9 +214,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Carol Turner |
-| Executive Producer | Marsha Garces Williams |
+| Executive Producer | David Steinberg, Marsha Garces Williams |
 | Executive Producer/Manager | David Steinberg |
-| Producer | Marty Callner, Randall Gladstein |
+| Producer | Home Box Office, Inc., Marty Callner, Randall Gladstein |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -265,3 +271,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/robin-williams-live-on-broadway-13427): opening-night credits, orchestra and understudies.

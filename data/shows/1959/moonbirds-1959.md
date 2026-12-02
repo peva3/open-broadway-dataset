@@ -209,6 +209,14 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Leo Kerz"
@@ -247,6 +255,9 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,7 +393,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | costume designer | Frank Thompson |
 
 ## Producing and Management
@@ -397,7 +410,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Irving Cooper |
-| Press Representative | Barry Hyams, Lila Glaser King |
+| Press Representative | Barry Hyams, Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Sam Locante |
 | press representative | Barry Hyams |
@@ -444,3 +457,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/moonbirds-2753): opening-night credits, orchestra and understudies.

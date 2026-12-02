@@ -204,6 +204,10 @@ people:
       role: "Playwright"
       name: "William Nicholson"
       person_id: "111240"
+    - department: "writing"
+      role: "Writer"
+      name: "William Nicholson"
+      person_id: "111240"
     - department: "direction"
       role: "director"
       name: "Elijah Moshinsky"
@@ -232,6 +236,22 @@ people:
       role: "Lighting Design"
       name: "John Michael Deegan"
       person_id: "58155"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Michael Deegan"
+      person_id: "58155"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Lawrence"
+      person_id: "21966"
   producers:
     - role: "producer (by arrangement with)"
       name: "Armada Productions Limited"
@@ -291,6 +311,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,10 +545,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -616,8 +639,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
+| Hair Designer | David Lawrence |
 | Lighting Design | John Michael Deegan |
+| Lighting Designer | John Michael Deegan |
 | Scenic Design | Mark Thompson |
+| Scenic Designer | Mark Thompson |
 | costume designer | Mark Thompson |
 | lighting designer | John Michael Deegan |
 
@@ -633,7 +660,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Casting | Marjorie Martin |
 | General Manager | Ralph Roseman |
 | General Press Representative | Jeffrey Richards Associates |
@@ -706,6 +733,7 @@ The story follows Lewis as he meets an American fan, Joy Gresham, whom he befrie
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shadowlands (play)](https://en.wikipedia.org/wiki/Shadowlands_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/shadowlands-brooks-atkinson-theatre-vault-0000008009): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shadowlands-4623): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

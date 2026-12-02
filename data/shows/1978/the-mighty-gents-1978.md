@@ -143,6 +143,10 @@ people:
       role: "Incidental Music"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Link"
+      person_id: "89299"
     - department: "writing"
       role: "playwright"
       name: "Richard Wesley"
@@ -183,6 +187,18 @@ people:
       role: "Lighting Design"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "James Lipton Productions"
@@ -193,6 +209,9 @@ people:
     - role: "Producer"
       name: "James Lipton"
       person_id: "51816"
+    - role: "Producer"
+      name: "James Lipton Productions"
+      person_id: "51817"
   crew:
     - role: "casting"
       name: "Barry Moss"
@@ -245,6 +264,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,10 +382,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -434,6 +456,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Peter Link |
+| Incidental music by | Peter Link |
 | composer (incidental music) | Peter Link |
 
 ## Direction and Choreography
@@ -448,8 +471,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Judy Dearing |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | Santo Loquasto |
@@ -458,7 +484,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | James Lipton |
+| Producer | James Lipton, James Lipton Productions |
 | producer | James Lipton Productions |
 | producer (in association with) | Ron Dante |
 
@@ -466,7 +492,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | J Walter Thompson, The Entertainment Group of J. W. Thompson |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Maurice Schaded |
 | General Manager | Emanuel Azenberg, Jose Véga |
@@ -534,5 +560,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mighty Gents](https://en.wikipedia.org/wiki/The_Mighty_Gents) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mighty-gents-4056): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

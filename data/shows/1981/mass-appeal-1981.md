@@ -145,6 +145,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -225,7 +245,17 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-  orchestra: []
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+  orchestra:
+    - instrument: "Organist"
+      performer: "Gerard Caron"
+      person_id: "40030"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -398,7 +428,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -415,10 +444,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -493,9 +522,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
 | Sound Design | Sound Associates, Inc., T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald, Sound Associates, Inc. |
 | assistant lighting designer | Susan A White |
 | costume designer | William Ivey Long |
 | lighting designer | F Mitchell Dana |
@@ -520,10 +553,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Veronica Claypool |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | William Chance |
@@ -537,7 +570,9 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Organist | Gerard Caron |
 
 ## Other Credits
 
@@ -584,7 +619,6 @@ Dolson is a firebrand eager to change the Church. He enjoys attacking Farley's "
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -595,5 +629,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mass Appeal (play)](https://en.wikipedia.org/wiki/Mass_Appeal_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mass-appeal-4142): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

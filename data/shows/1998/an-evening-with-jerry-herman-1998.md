@@ -86,6 +86,14 @@ people:
       role: "composer/lyricist"
       name: "Jerry Herman"
       person_id: "54944"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
     - department: "direction"
       role: "Director"
       name: "Lee Roy Reams"
@@ -122,6 +130,18 @@ people:
       role: "Associate Lighting Design"
       name: "John McKernon"
       person_id: "58124"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -190,6 +210,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "bass"
       performer: "Jared Egan"
@@ -206,6 +235,10 @@ people:
     - instrument: "Piano"
       performer: "Jerry Herman"
       person_id: "54944"
+      chair: null
+    - instrument: "Bass"
+      performer: "Jared Egan"
+      person_id: "53063"
       chair: null
   replacements: []
   guest_appearances: []
@@ -351,6 +384,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Herman |
+| Lyricist | Jerry Herman |
 | composer/lyricist | Jerry Herman |
 
 ## Direction and Choreography
@@ -366,7 +401,10 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | John McKernon |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
+| Scenic Designer | Kenneth Foy |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | associate lighting designer | John McKernon |
 | lighting designer | Ken Billington |
 | scenic designer | Kenneth Foy |
@@ -386,11 +424,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Rick Shulman |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Peter Cromarty |
-| Press Representative | Alice C. Herrick, Dan Swartz, Peter Cromarty |
+| Press Representative | Alice C. Herrick, Cromarty and Company, Dan Swartz, Peter Cromarty |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -404,7 +442,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Jered Egan |
+| Bass | Jared Egan, Jered Egan |
 | Piano | Jerry Herman |
 | bass | Jared Egan |
 | piano | Jerry Herman |
@@ -466,4 +504,5 @@ Composer-lyricist Jerry Herman performs many of his classic songs on piano, with
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Evening with Jerry Herman](https://en.wikipedia.org/wiki/An_Evening_with_Jerry_Herman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-jerry-herman-booth-theatre-vault-0000001671): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/an-evening-with-jerry-herman-4733): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

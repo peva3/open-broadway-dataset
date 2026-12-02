@@ -154,6 +154,10 @@ people:
       role: "Incidental Music"
       name: "William Fisher"
       person_id: "110612"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Fisher"
+      person_id: "110612"
     - department: "writing"
       role: "playwright"
       name: "Lonnie Coleman"
@@ -190,6 +194,18 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
   producers:
     - role: "producer"
       name: "David G Meyers"
@@ -336,6 +352,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | William Fisher |
+| Incidental music by | William Fisher |
 | composer (incidental music) | William Fisher |
 
 ## Direction and Choreography
@@ -350,8 +367,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Clarke Dunham |
+| Lighting Designer | Clarke Dunham |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | costume designer | Frank Thompson |
 | lighting designer | Clarke Dunham |
 
@@ -410,3 +430,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-place-for-polly-3524): opening-night credits, orchestra and understudies.

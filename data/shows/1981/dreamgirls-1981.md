@@ -514,6 +514,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "One of \"The James Early Band\""
+      performer: "Thomas Scott Gordon"
+      person_id: "ibdbp-thomasscottgordon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of \"The Sweethearts\""
+      performer: "Carol Logen"
+      person_id: "ibdbp-carollogen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Brenda Braxton"
@@ -581,6 +595,168 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Deena Jones"
+      performer: "Phylicia Ayers Allen"
+      person_id: "89990"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Charles Bernard"
+      person_id: "15973"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Phillip Gilmore"
+      person_id: "89911"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Allison Williams"
+      person_id: "pbp-allisonwilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave"
+      performer: "Richie Abanes"
+      person_id: "pbp-richieabanes"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones, Michelle Morris"
+      performer: "Ethel Beatty"
+      person_id: "31941"
+      covers: null
+      start: null
+      end: null
+    - character: "Michelle Morris, Lorrell Robinson, Deena Jones"
+      performer: "Susan Beaubian"
+      person_id: "102028"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry"
+      performer: "Paul Binotto"
+      person_id: "87462"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorrell Robinson, Deena Jones"
+      performer: "Terry Burrell"
+      person_id: "103520"
+      covers: null
+      start: null
+      end: null
+    - character: "The M.C., Mr. Morgan"
+      performer: "Abe Clark"
+      person_id: "ibdbp-abeclark"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Frank di Filia"
+      person_id: "36119"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "Christopher Gregory"
+      person_id: "18083"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorrell Robinson"
+      performer: "Adriane Lenox"
+      person_id: "1188"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Kecia Lewis"
+      person_id: "62932"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Julia McGirt"
+      person_id: "pbp-juliamcgirt"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry, Dave, Frank"
+      performer: "Hal Miller"
+      person_id: "pbp-halmiller"
+      covers: null
+      start: null
+      end: null
+    - character: "Wayne, C.C. White"
+      performer: "Gordon Owens"
+      person_id: "41334"
+      covers: null
+      start: null
+      end: null
+    - character: "C.C. White, The M.C., Mr. Morgan"
+      performer: "Wellington Perkins"
+      person_id: "109653"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones, Effie Melody White, Michelle Morris"
+      performer: "Brenda Pressley"
+      person_id: "12725"
+      covers: null
+      start: null
+      end: null
+    - character: "Wayne"
+      performer: "Eric Riley"
+      person_id: "31233"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Roz Ryan"
+      person_id: "96688"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty"
+      performer: "Ronald \"Smokey\" Stevens"
+      person_id: "pbp-ronaldsmokeystevens"
+      covers: null
+      start: null
+      end: null
+    - character: "Marty"
+      performer: "Leon Summers, Jr."
+      person_id: "ibdbp-leonsummersjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Deena Jones, Michelle Morris"
+      performer: "Johnnie Teamer"
+      person_id: "ibdbp-johnnieteamer"
+      covers: null
+      start: null
+      end: null
+    - character: "M.C., Mr. Morgan"
+      performer: "Sean Walker"
+      person_id: "pbp-seanwalker"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank"
+      performer: "David Warren+Gibson"
+      person_id: "22403"
+      covers: null
+      start: null
+      end: null
+    - character: "Effie Melody White"
+      performer: "Lillias White"
+      person_id: "67599"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -624,8 +800,28 @@ people:
       role: "Vocal Arrangements"
       name: "Cleavant Derricks"
       person_id: "18944"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Eyen"
+      person_id: "105381"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Cleavant Derricks"
+      person_id: "18944"
     - department: "writing"
       role: "bookwriter"
+      name: "Tom Eyen"
+      person_id: "105381"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tom Eyen"
       person_id: "105381"
     - department: "direction"
@@ -656,6 +852,14 @@ people:
       role: "Assistant to the Choreographers"
       name: "Karen Burke"
       person_id: "61762"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Peters"
+      person_id: "79062"
+    - department: "direction"
+      role: "Assistant. to the Choreographers"
+      name: "Geneva Burke"
+      person_id: "38066"
     - department: "design"
       role: "sound designer"
       name: "Otts Munderloh"
@@ -700,6 +904,30 @@ people:
       role: "Associate Costume Design"
       name: "Frank Krenz"
       person_id: "35646"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "Producer"
       name: "Michael Bennett"
@@ -774,6 +1002,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Assistant Stage Manager"
+      name: "Jacqueline Yancey"
+      person_id: "ibdbp-jacquelineyancey"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -1353,10 +1590,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1434,10 +1671,12 @@ No pre-Broadway engagement recorded.
 | Mr. Morgan | Larry Stewart |
 | One of "Little Albert and the Tru-Tones" | Charles Randolph Wright |
 | One of "The Five Tuxedoes" | Charles Bernard |
+| One of "The James Early Band" | Thomas Scott Gordon |
 | One of "The Stepp Sisters" | Vanessa Bell |
 | One of "The Stepp Sisters" | Brenda Pressley |
 | One of "The Stepp Sisters"; Ensemble | Vanessa Bell Calloway |
 | One of "The Sweethearts" | Stephanie Eley |
+| One of "The Sweethearts" | Carol Logen |
 | Performer | Brenda Braxton |
 | Performer | Milton Craig Nealy |
 | The James Early Band | Wellington Perkins |
@@ -1469,16 +1708,43 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | C.C. White | Tony Franklin | Understudy/Swing |
+| C.C. White, The M.C., Mr. Morgan | Wellington Perkins | Understudy/Swing |
 | Curtis Taylor, Jr. | Vondie Curtis Hall | Understudy/Swing |
+| Dave | Richie Abanes | Understudy/Swing |
+| Deena Jones | Phylicia Ayers Allen | Understudy/Swing |
 | Deena Jones | Phylicia Rashad | Understudy/Swing |
+| Deena Jones, Effie Melody White, Michelle Morris | Brenda Pressley | Understudy/Swing |
+| Deena Jones, Michelle Morris | Ethel Beatty | Understudy/Swing |
+| Deena Jones, Michelle Morris | Johnnie Teamer | Understudy/Swing |
+| Effie Melody White | Kecia Lewis | Understudy/Swing |
+| Effie Melody White | Lillias White | Understudy/Swing |
+| Effie Melody White | Roz Ryan | Understudy/Swing |
 | Effie Melody White | Sheila Ellis | Understudy/Swing |
+| Effie Melody White | Julia McGirt | Understudy/Swing |
+| Frank | Christopher Gregory | Understudy/Swing |
+| Frank | David Warren+Gibson | Understudy/Swing |
+| Frank | Frank di Filia | Understudy/Swing |
 | Frank | Scott Plank | Understudy/Swing |
 | James Thunder Early | Larry Stewart | Understudy/Swing |
+| Jerry | Paul Binotto | Understudy/Swing |
+| Jerry, Dave, Frank | Hal Miller | Understudy/Swing |
+| Lorrell Robinson | Adriane Lenox | Understudy/Swing |
 | Lorrell Robinson | Cheryl Alexander | Understudy/Swing |
+| Lorrell Robinson, Deena Jones | Terry Burrell | Understudy/Swing |
+| M.C., Mr. Morgan | Sean Walker | Understudy/Swing |
+| Marty | Leon Summers, Jr. | Understudy/Swing |
+| Marty | Ronald "Smokey" Stevens | Understudy/Swing |
 | Michelle Morris | Linda Lloyd | Understudy/Swing |
+| Michelle Morris, Lorrell Robinson, Deena Jones | Susan Beaubian | Understudy/Swing |
 | Swing | Brenda Braxton | Understudy/Swing |
 | Swing; Jerry; Marty | Milton Craig Nealy | Understudy/Swing |
+| The M.C., Mr. Morgan | Abe Clark | Understudy/Swing |
+| Understudy/Swing | Charles Bernard | Understudy/Swing |
+| Understudy/Swing | Phillip Gilmore | Understudy/Swing |
+| Understudy/Swing | Allison Williams | Understudy/Swing |
 | Wayne | Weyman Thompson | Understudy/Swing |
+| Wayne | Eric Riley | Understudy/Swing |
+| Wayne, C.C. White | Gordon Owens | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1525,10 +1791,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Nicholas Cerrato |
+| Composer | Henry Krieger |
+| Lyricist | Tom Eyen |
 | Music Orchestrations | Harold Wheeler |
+| Music orchestrated by | Harold Wheeler |
 | Musical Director | Yolanda Segovia |
 | Musical Supervisor | Harold Wheeler |
 | Vocal Arrangements | Cleavant Derricks |
+| Vocal arrangements by | Cleavant Derricks |
 | assistant conductor | Nicholas Cerrato |
 | composer | Henry Krieger |
 | musical director | Yolanda Segovia |
@@ -1540,7 +1810,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographers | Karen Burke |
-| Choreographer | Michael Bennett |
+| Assistant. to the Choreographers | Geneva Burke |
+| Choreographer | Michael Bennett, Michael Peters |
 | Co-Choreographer | Michael Peters |
 | Director | Michael Bennett |
 | assistant to the choreographers | Geneva Burke |
@@ -1552,11 +1823,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Frank Krenz |
+| Associate Costume Designer | Frank Krenz |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -1573,10 +1850,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant Stage Manager | Jacqueline Yancey |
 | Casting | OLAIYA |
 | Casting Consultant | Johnson Liff Associates |
-| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Diane Judge |
 | Production Stage Manager | Jeff Hamlin |
@@ -1687,5 +1965,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dreamgirls-4152): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

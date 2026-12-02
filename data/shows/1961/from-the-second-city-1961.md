@@ -157,6 +157,10 @@ people:
       role: "composer"
       name: "William Mathieu"
       person_id: "111132"
+    - department: "music"
+      role: "Composer"
+      name: "William Mathieu"
+      person_id: "111132"
     - department: "direction"
       role: "director"
       name: "Paul Sills"
@@ -175,6 +179,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -369,6 +381,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | William Mathieu |
 | composer | William Mathieu |
 
 ## Direction and Choreography
@@ -383,7 +396,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
@@ -451,4 +466,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/from-the-second-city-2312): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

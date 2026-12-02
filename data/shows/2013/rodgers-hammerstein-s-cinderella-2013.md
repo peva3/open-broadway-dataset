@@ -380,6 +380,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Andy Jones"
+      person_id: "pbp-andyjones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Woodland Creature; Footman; Driver"
       performer: "Drew Franklin"
@@ -477,6 +484,126 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Topher"
+      performer: "Andy Jones"
+      person_id: "pbp-andyjones"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Callan Bergmann"
+      person_id: "14006"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cody Davis"
+      person_id: "pbp-codydavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Neil Haskell"
+      person_id: "84130"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dan Horn"
+      person_id: "20664"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brandon Leffler"
+      person_id: "12661"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shina Ann Morris"
+      person_id: "99866"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Michel"
+      performer: "Michael Callahan"
+      person_id: "pbp-michaelcallahan"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie, Madame"
+      performer: "Kristin Carbone"
+      person_id: "64150"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle, Ella"
+      performer: "Kaitlyn Davidson"
+      person_id: "61703"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle, Ella"
+      performer: "Kim Faure"
+      person_id: "63792"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte"
+      performer: "Paige Faure"
+      person_id: "86565"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella, Fox"
+      performer: "Tessa Grady"
+      person_id: "pbp-tessagrady"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella"
+      performer: "Jessica Hershberg"
+      person_id: "ibdbp-jessicahershberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Topher"
+      performer: "Sam Lips"
+      person_id: "98144"
+      covers: null
+      start: null
+      end: null
+    - character: "Woodland Creature, Lord Pinkleton, Jean-Michel"
+      performer: "Nathan Lucrezio"
+      person_id: "83933"
+      covers: null
+      start: null
+      end: null
+    - character: "Topher"
+      performer: "Jeff Pew"
+      person_id: "54213"
+      covers: null
+      start: null
+      end: null
+    - character: "Topher"
+      performer: "Sean Ronayne"
+      person_id: "pbp-seanronayne"
+      covers: null
+      start: null
+      end: null
+    - character: "Topher"
+      performer: "Conor Ryan"
+      person_id: "pbp-conorryan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -544,6 +671,42 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Bill Elliott"
+      person_id: "11116"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Perri"
+      person_id: "76617"
     - department: "writing"
       role: "bookwriter ((new book))"
       name: "Douglas Carter Beane"
@@ -744,6 +907,70 @@ people:
       role: "Assistant Make-Up Designer"
       name: "Robert Amodeo"
       person_id: "93692"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Robert Amodeo"
+      person_id: "93692"
   producers:
     - role: "associate producer"
       name: "Charles Salameno"
@@ -805,6 +1032,18 @@ people:
     - role: "Associate Producer"
       name: "Charles Salameno"
       person_id: "16942"
+    - role: "Producer"
+      name: "Luigi & Rose Caiola"
+      person_id: "ibdbp-luigirosecaiola"
+    - role: "Producer"
+      name: "Peter May/Sanford Robertson"
+      person_id: "ibdbp-petermaysanfordrobertson"
+    - role: "Producer"
+      name: "Glass Slipper Productions LLC/Eric Schmidt"
+      person_id: "ibdbp-glassslipperproductionsllcericschmidt"
+    - role: "Producer"
+      name: "Ted Liebowitz/James Spry"
+      person_id: "ibdbp-tedliebowitzjamesspry"
   crew:
     - role: "stage manager"
       name: "Alexis Shorter"
@@ -874,7 +1113,7 @@ people:
       person_id: "99475"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
@@ -899,6 +1138,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Holli Campbell"
       person_id: "pbp-hollicampbell"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing and Promotions"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra:
     - instrument: "french horn"
       performer: "Adam Krauthamer"
@@ -1091,6 +1342,18 @@ people:
     - instrument: "Violin"
       performer: "Shinwon Kim"
       person_id: "pbp-shinwonkim"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Matt Perri"
+      person_id: "76617"
+      chair: null
+    - instrument: "Trumpet 1/Fugelhorn/Piccolo Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet/Fugelhorn"
+      performer: "Gareth Flowers"
+      person_id: "37591"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1632,10 +1895,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1681,6 +1944,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Nelson |
 | Ensemble | Robert Hartwell |
 | Ensemble | Shonica Gooden |
+| Ensemble | Andy Jones |
 | Ensemble; Driver; Raccoon | Cody Williams |
 | Ensemble; Footman | Andy Mills |
 | Ensemble; Fox | Heidi Giberson |
@@ -1724,11 +1988,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Charlotte | Laura Irion | Understudy/Swing |
+| Charlotte | Paige Faure | Understudy/Swing |
 | Ella | Heidi Giberson | Understudy/Swing |
+| Ella | Jessica Hershberg | Understudy/Swing |
+| Ella, Fox | Tessa Grady | Understudy/Swing |
+| Gabrielle, Ella | Kaitlyn Davidson | Understudy/Swing |
+| Gabrielle, Ella | Kim Faure | Understudy/Swing |
 | Gabrielle; Charlotte | Stephanie Gibson | Understudy/Swing |
 | Gabrielle; Charlotte | Kendal Hartse | Understudy/Swing |
+| Jean-Michel | Michael Callahan | Understudy/Swing |
 | Lord Pinkleton; Jean-Michel | Kevin Worley | Understudy/Swing |
 | Lord Pinkleton; Sebastian | Branch Woodman | Understudy/Swing |
+| Marie, Madame | Kristin Carbone | Understudy/Swing |
 | Marie; Madame | Jill Abramovitz | Understudy/Swing |
 | Marie; Madame | Linda Mugleston | Understudy/Swing |
 | Sebastian | Phumzile Sojola | Understudy/Swing |
@@ -1737,8 +2008,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Woodland Creature; Footman; Driver | Drew Franklin | Understudy/Swing |
 | Swing; Woodland Creature; Footman; Driver; Raccoon | Adam Jepsen | Understudy/Swing |
 | Topher | Andy Huntington Jones | Understudy/Swing |
+| Topher | Jeff Pew | Understudy/Swing |
 | Topher | Nick Spangler | Understudy/Swing |
+| Topher | Sam Lips | Understudy/Swing |
+| Topher | Andy Jones | Understudy/Swing |
+| Topher | Conor Ryan | Understudy/Swing |
+| Topher | Sean Ronayne | Understudy/Swing |
 | Topher; Jean-Michel | Cody Williams | Understudy/Swing |
+| Understudy/Swing | Brandon Leffler | Understudy/Swing |
+| Understudy/Swing | Callan Bergmann | Understudy/Swing |
+| Understudy/Swing | Dan Horn | Understudy/Swing |
+| Understudy/Swing | Leslie Donna Flesner | Understudy/Swing |
+| Understudy/Swing | Neil Haskell | Understudy/Swing |
+| Understudy/Swing | Shina Ann Morris | Understudy/Swing |
+| Understudy/Swing | Cody Davis | Understudy/Swing |
+| Woodland Creature, Lord Pinkleton, Jean-Michel | Nathan Lucrezio | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1779,10 +2063,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Bill Elliott, Doug Besterman, Larry Hochman |
+| Additional Orchestrations by | Bill Elliott, Doug Besterman, Larry Hochman |
 | Assistant Conductor | Lawrence Goldberg |
-| Associate Conductor | Matthew Antonio Perri |
+| Associate Conductor | Matt Perri, Matthew Antonio Perri |
+| Composer | Richard Rodgers |
 | Conductor | Andy Einhorn, Constantine Kitsopoulos |
+| Lyricist | Oscar Hammerstein II |
 | Music Director | Andy Einhorn, Constantine Kitsopoulos |
+| Music orchestrated by | Danny Troob |
+| Musical Director | Andy Einhorn |
+| Musical Supervisor | David Chase |
 | Musical Supervisor/Arranger | David Chase |
 | Orchestrations | Danny Troob |
 | composer | Richard Rodgers |
@@ -1816,21 +2106,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Withrow, Martha Bromelmeier |
 | Assistant Costume Designer | David Withrow, Martha Bromelmeier |
+| Assistant Lighting Design | Nick Solyom |
 | Assistant Lighting Designer | Nick Solyom |
+| Assistant Make-Up Design | Robert Amodeo |
 | Assistant Make-Up Designer | Robert Amodeo |
+| Assistant Scenic Design | Aimee B Dombo |
 | Assistant Scenic Designer | Aimee B Dombo |
+| Associate Costume Design | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
 | Associate Hair & Wig Designer | Edward J Wilson |
+| Associate Hair and Wig Design | Edward J Wilson |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design | Hilary Noxon |
 | Associate Scenic Designer | Hilary Noxon |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | assistant costume designer | David Withrow |
 | assistant lighting designer | Nick Solyom |
 | assistant make-up designer | Robert Amodeo |
@@ -1852,7 +2157,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Charles Salameno |
-| Producer | Aged in Wood, Blanket Fort Productions, Caiola Productions, Edward Walson, Eric Schmidt, Glass Slipper Productions LLC, James Spry, Jill Furman, Peter May, Robyn Goodman, Roy Furman, Sanford Robertson, Stephen Kocis, Ted Liebowitz, The Araca Group, Venetian Glass Productions, Walter Grossman |
+| Producer | Aged in Wood, Blanket Fort Productions, Caiola Productions, Edward Walson, Eric Schmidt, Glass Slipper Productions LLC, Glass Slipper Productions LLC/Eric Schmidt, James Spry, Jill Furman, Luigi & Rose Caiola, Peter May, Peter May/Sanford Robertson, Robyn Goodman, Roy Furman, Sanford Robertson, Stephen Kocis, Ted Liebowitz, Ted Liebowitz/James Spry, The Araca Group, Venetian Glass Productions, Walter Grossman |
 | associate producer | Charles Salameno |
 | producer | Edward Walson |
 
@@ -1860,7 +2165,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Holli Campbell, James Viggiano |
 | Assistant Stage Manager | Allison A Lee, Amy Steinman, Jennifer N Rogers, Zac Chandler |
 | Casting | Adam Caldwell, Cindy Tolan |
@@ -1868,8 +2173,9 @@ No guest appearances recorded.
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Interactive Marketing | Situation Interactive |
-| Marketing and Promotions | SpotCo |
-| Press Representative | Bill Coyle, Sam Rudy, Shane Marshall Brown |
+| Marketing and Promotions | SPOTCo, Inc., SpotCo |
+| Press Associate | Bill Coyle |
+| Press Representative | Bill Coyle, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Alexis Shorter, Zac Chandler |
 | advertising | Inc. Spotco |
@@ -1897,13 +2203,15 @@ No guest appearances recorded.
 | Drums | Paul Pizzuti, Rich Rosenzweig |
 | French Horn | Aaron Korn, Adam Krauthamer, David Byrd Marrow, Eric Reed |
 | Harp | Susan Jolles |
-| Keyboard | Matthew Antonio Perri |
+| Keyboard | Matt Perri, Matthew Antonio Perri |
 | Oboe/English Horn | Laura Covey, Lynne Cohen |
 | Percussion | Bill Hayes |
 | Piccolo/Flute/Alto Flute | John Romeri, Katherine Fink |
 | Trombone/Bass Trombone | John Allred, Mark Patterson |
 | Trumpet 1/Flugelhorn/Piccolo Trumpet | Dominic Derasse |
+| Trumpet 1/Fugelhorn/Piccolo Trumpet | Dominic Derasse |
 | Trumpet/Flugelhorn | Gareth Flowers |
+| Trumpet/Fugelhorn | Gareth Flowers |
 | Viola | JJ Johnson |
 | Violin | Emily Bruskin Yarbrough, Lisa Matricardi, Louise Owen, Maxim Moston, Mineko Yajima, Shinwon Kim |
 | bass | Mark Vanderpoel |
@@ -2009,5 +2317,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rodgers-hammersteins-cinderella-493254): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -245,6 +245,10 @@ people:
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "Ivo van Hove"
@@ -345,6 +349,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Josh Liebert"
       person_id: "60312"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Wojciech Dziedzic"
+      person_id: "112069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Gibbons"
+      person_id: "105402"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel E. Silver"
+      person_id: "ibdbp-joelesilver"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Soule"
+      person_id: "pbp-danielsoule"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kara Harmon"
+      person_id: "pbp-karaharmon"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Alexander Fabozzi"
+      person_id: "pbp-alexanderfabozzi"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer"
       name: "JFL Theatricals"
@@ -421,6 +477,12 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
+    - role: "Producer"
+      name: "JFL Theatricals"
+      person_id: "50026"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -457,7 +519,7 @@ people:
       person_id: "pbp-amandakaus"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
@@ -488,6 +550,24 @@ people:
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Casting"
+      name: "Zoe E. Rotter, C.S.A."
+      person_id: "ibdbp-zoeerottercsa"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Chris Pineda"
+      person_id: "ibdbp-chrispineda"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -809,10 +889,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -914,19 +994,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kara Harmon |
 | Assistant Costume Designer | Kara Harmon |
+| Assistant Lighting Design | Alexander Fabozzi |
 | Assistant Lighting Designer | Alexander Fabozzi |
+| Assistant Scenic Design | Daniel Soule |
 | Assistant Scenic Designer | Daniel Soule |
+| Assistant Sound Design | Josh Liebert |
 | Assistant Sound Designer | Josh Liebert |
+| Associate Costume Design | Marina Reti |
 | Associate Costume Designer | Marina Reti |
+| Associate Lighting Design | Joel E. Silver |
 | Associate Lighting Designer | Joel Silver |
+| Associate Projection Design | Christopher Ash |
 | Associate Projections Designer | Christopher Ash |
+| Associate Scenic Design | Jason Ardizzone-West |
 | Associate Scenic Designer | Jason Ardizzone-West |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Wojciech Dziedzic |
+| Costume Designer | Wojciech Dziedzic |
 | Hair & Makeup Designer | Luc Verschueren |
+| Lighting Designer | Jan Versweyveld |
 | Scenic & Lighting Design | Jan Versweyveld |
+| Scenic Designer | Jan Versweyveld |
 | Sound Design | Tom Gibbons |
+| Sound Designer | Tom Gibbons |
 | costume designer | Wojciech Dziedzic |
 | hair and makeup designer | Luc Verschueren |
 | scenic and lighting designer | Jan Versweyveld |
@@ -938,7 +1031,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Jane Bergère, Jay Alix &amp; Una Jackman, Jon B Platt, Just+For+Laughs+Theatricals, Len Blavatnik, Megan Savage, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, Stacey Mindich, TulchinBartner Productions, William Berlind |
+| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, JFL Theatricals, Jane Bergère, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Just+For+Laughs+Theatricals, Len Blavatnik, Megan Savage, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, Stacey Mindich, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | JFL Theatricals |
 
@@ -946,12 +1039,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Katie Titley |
 | Assistant Stage Manager | Kathryn L McKee |
+| Casting | Heidi Griffiths, C.S.A., Zoe E. Rotter, C.S.A. |
 | Company Manager | Katrina Elliott |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
-| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Rick Miramontez, Scott Braun, Thomas Raynor |
+| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Chris Pineda, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Philip+Rinaldi+Publicity, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Justin Scribner |
@@ -1037,6 +1132,7 @@ Hale arrives at the …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-crucible-502500): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

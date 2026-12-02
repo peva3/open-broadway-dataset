@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Enid Pollack"
+      performer: "Beatrice Arthur"
+      person_id: "8733"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Enid Pollack"
       performer: "Tresa Hughes"
@@ -157,6 +164,26 @@ people:
       role: "Hair Design"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -170,6 +197,12 @@ people:
     - role: "Executive Producer"
       name: "McCann &amp; Nugent Productions, Inc."
       person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Producer"
+      name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
+      person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
+    - role: "Executive Producer"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -216,6 +249,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,10 +382,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -387,6 +423,7 @@ No pre-Broadway engagement recorded.
 | Betty | Ellen March |
 | Enid Pollack | Tresa Hughes |
 | Enid Pollack | Bea Arthur |
+| Enid Pollack | Beatrice Arthur |
 | Jerry Wexler | Jack Weston |
 | Max Pollack | Danny Aiello |
 | Paul Pollack | Brian Backer |
@@ -427,10 +464,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Werner Sherer |
+| Hair Designer | Werner Sherer |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Santo Loquasto |
 | hair designer | Werner Sherer |
 | lighting designer | Pat Collins |
@@ -441,15 +483,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | McCann &amp; Nugent Productions, Inc. |
-| Producer | Lincoln Center Theater, Richmond Crinkley |
+| Executive Producer | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Jean Passanante, Joey Parnes |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mario De Maria |
@@ -517,5 +559,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Floating Light Bulb](https://en.wikipedia.org/wiki/The_Floating_Light_Bulb) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-floating-light-bulb-4112): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

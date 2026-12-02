@@ -258,9 +258,19 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Thompson, Policeman 1, Drunk Two, Man with Socks, London Policeman, Voice Three, Roger Shears, Duty Sergeant, Mr. Wise, Man behind Counter, Drunk One, Voice Two"
+      performer: "Tom Patrick Stephens"
+      person_id: "105552"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Adrian Sutton"
+      person_id: "1177"
     - department: "writing"
       role: "source material"
       name: "Mark Haddon"
@@ -271,6 +281,10 @@ people:
       person_id: "100306"
     - department: "writing"
       role: "Playwright"
+      name: "Simon Stephens"
+      person_id: "100306"
+    - department: "writing"
+      role: "Writer"
       name: "Simon Stephens"
       person_id: "100306"
     - department: "direction"
@@ -317,6 +331,26 @@ people:
       role: "Assistant Director"
       name: "Hannah Ryan"
       person_id: "pbp-hannahryan"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Scott Graham"
+      person_id: "98981"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Frantic Assembly"
+      person_id: "ibdbp-franticassembly"
+    - department: "direction"
+      role: "US Associate Director"
+      name: "Benjamin E. Klein"
+      person_id: "ibdbp-benjamineklein"
+    - department: "direction"
+      role: "UK Associate Director"
+      name: "Katy Rudd"
+      person_id: "pbp-katyrudd"
     - department: "design"
       role: "designer"
       name: "Bunny Christie"
@@ -377,6 +411,54 @@ people:
       role: "Associate Video Designer"
       name: "Shawn Duan"
       person_id: "pbp-shawnduan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bunny Christie"
+      person_id: "13468"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bunny Christie"
+      person_id: "13468"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "US Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "UK Associate Costume Design"
+      name: "Lydia Crimp"
+      person_id: "pbp-lydiacrimp"
+    - department: "design"
+      role: "US Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "UK Associate Lighting Design"
+      name: "Rob Casey"
+      person_id: "pbp-robcasey"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "associate producer"
       name: "Franki De La Vega"
@@ -450,6 +532,15 @@ people:
     - role: "Associate Producer"
       name: "Kevin Emrick"
       person_id: "63635"
+    - role: "Producer"
+      name: "NT America"
+      person_id: "ibdbp-ntamerica"
+    - role: "Producer"
+      name: "Warner Bros. Theatre Ventures"
+      person_id: "ibdbp-warnerbrostheatreventures"
+    - role: "Producer"
+      name: "Nick Starr & Chris Harper"
+      person_id: "ibdbp-nickstarrchrisharper"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -505,6 +596,30 @@ people:
     - role: "Press Representative"
       name: "Kelly Guiod"
       person_id: "pbp-kellyguiod"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Assistant Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Casting"
+      name: "Daniel Swee, C.S.A."
+      person_id: "ibdbp-danielsweecsa"
+    - role: "Casting"
+      name: "Cindy Tolan, C.S.A."
+      person_id: "ibdbp-cindytolancsa"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -1476,10 +1591,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1553,6 +1668,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ed; Reverend Peters/Uncle Terry/Station Policeman/Station Guard/Voice Four | Tim Wright | Understudy/Swing |
+| Mr. Thompson, Policeman 1, Drunk Two, Man with Socks, London Policeman, Voice Three, Roger Shears, Duty Sergeant, Mr. Wise, Man behind Counter, Drunk One, Voice Two | Tom Patrick Stephens | Understudy/Swing |
 | Mr. Thompson/Policeman 1/Drunk Two/Man with Socks/London Policeman/Voice Three; Roger Shears/Duty Sergeant/Mr. Wise/Man behind Counter/Drunk One/Voice Two | Tom Stephens | Understudy/Swing |
 | Mrs. Shears/Mrs. Gascoyne/Woman on Train/Shopkeeper/Voice One; No. 37/Lady in Street/Information/Punk Girl/Voice Five | Keren Dukes | Understudy/Swing |
 | Siobhan; Judy; Mrs. Alexander/Posh Woman/Voice Six | Stephanie Roth Haberle | Understudy/Swing |
@@ -1571,7 +1687,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Adrian Sutton |
 
 ## Direction and Choreography
 
@@ -1581,25 +1699,39 @@ No music credits recorded.
 | Associate Choreographer | Lorin Latarro, Yasmine Lee |
 | Associate Director (UK) | Katy Rudd |
 | Associate Director (US) | Benjamin Endsley Klein |
+| Choreographer | Frantic Assembly, Scott Graham, Steven Hoggett |
 | Choreography | Scott Graham, Steven Hoggett |
 | Director | Marianne Elliott |
 | Recast Fight Choreography | Scott Graham, Steven Hoggett |
+| UK Associate Director | Katy Rudd |
+| US Associate Director | Benjamin E. Klein |
 | director | Marianne Elliott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | Paul Weimer |
 | Associate Set Designer | Paul Weimer |
+| Associate Sound Design | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Associate Video Designer | Shawn Duan |
+| Costume Designer | Bunny Christie |
 | Hair and Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Paule Constable |
+| Lighting Designer | Paule Constable |
+| Scenic Designer | Bunny Christie |
 | Scenic and Costume Design | Bunny Christie |
 | Sound Design | Autograph, Ian Dickinson |
+| Sound Designer | Autograph, Ian Dickinson |
+| UK Associate Costume Design | Lydia Crimp |
 | UK Associate Costume Designer | Lydia Crimp |
+| UK Associate Lighting Design | Rob Casey |
 | UK Associate Lighting Designer | Rob Casey |
+| US Associate Costume Design | China Lee |
 | US Associate Costume Designer | China Lee |
+| US Associate Lighting Design | Gina Scherr |
 | US Associate Lighting Designer | Gina Scherr |
 | designer | Bunny Christie |
 | lighting designer | Paule Constable |
@@ -1610,7 +1742,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Franki De La Vega, Kevin Emrick |
-| Producer | Bob Boyett, Chris Harper, Glass Half Full Productions, Jon B Platt, Just+For+Laughs+Theatricals, NT Productions, Nick Starr, Prime Number Group, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Shubert Organization, Tim Levy, Triple Play Broadway, Warner Brothers Theatre Ventures |
+| Producer | Bob Boyett, Chris Harper, Glass Half Full Productions, Jon B Platt, Just+For+Laughs+Theatricals, NT America, NT Productions, Nick Starr, Nick Starr & Chris Harper, Prime Number Group, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Stuart Thompson, The Shubert Organization, Tim Levy, Triple Play Broadway, Warner Bros. Theatre Ventures, Warner Brothers Theatre Ventures |
 | Producer (2) | Prime Number Group |
 | associate producer | Franki De La Vega |
 | producer | Stuart Thompson |
@@ -1620,13 +1752,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
-| Assistant Stage Manager | Emily Hayes, Luke Anderson |
-| Casting | Cindy Tolan, Daniel Swee |
+| Assistant Stage Manager | Emily Hayes, Glynn David Turner, Luke Anderson |
+| Casting | Cindy Tolan, Cindy Tolan, C.S.A., Daniel Swee, Daniel Swee, C.S.A. |
 | Company Manager | Elizabeth M Talmadge, Lisa Jaeger, Lizbeth Cone |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Kelly Guiod, Susanne Tighe |
+| Marketing | SPOTCo, Inc. |
+| Press Associate | Christine Olver |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Kelly Guiod, Susanne Tighe |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Glynn David Turner |
 | casting | Cindy Tolan |
@@ -1733,6 +1869,7 @@ In a short scene after the curtain call, Christopher reappears to brilliantly so
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Curious Incident of the Dog in the Night-Time (play)](https://en.wikipedia.org/wiki/The_Curious_Incident_of_the_Dog_in_the_Night-Time_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-curious-incident-of-the-dog-in-the-night-time-ethel-barrymore-theatre-vault-0000014052): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-curious-incident-of-the-dog-in-the-night-time-496544): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

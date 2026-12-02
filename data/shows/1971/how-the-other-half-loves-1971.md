@@ -129,6 +129,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -178,7 +190,10 @@ people:
       person_id: "66144"
     - role: "Press Representative"
       name: "Edie Kean"
-      person_id: "pbp-ediekean"
+      person_id: "ibdbp-ediekean"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -308,8 +323,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Winn Morton |
+| Costume Designer | Winn Morton |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Winn Morton |
 | lighting designer | Peggy Clark |
 | scenic designer | David Mitchell |
@@ -328,7 +346,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | G Warren McClane |
 | Press Representative | Edie Kean, Harvey B Sabinson, Lee Solters, Leo Stern |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Wayne Carson |
 | general manager | G Warren McClane |
 | press representative | Leo Stern |
@@ -377,3 +395,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [How the Other Half Loves](https://en.wikipedia.org/wiki/How_the_Other_Half_Loves) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/how-the-other-half-loves-3595): opening-night credits, orchestra and understudies.

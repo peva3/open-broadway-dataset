@@ -160,6 +160,18 @@ people:
       role: "Costume Design"
       name: "Alice Gibson"
       person_id: "3279"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alice Gibson"
+      person_id: "3279"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Meredith"
@@ -332,8 +344,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alice Gibson |
+| Costume Designer | Alice Gibson |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Alice Gibson |
 | scenic designer | Frederick Fox |
 
@@ -394,3 +409,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Speaking of Murder](https://en.wikipedia.org/wiki/Speaking_of_Murder) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/speaking-of-murder-2595): opening-night credits, orchestra and understudies.

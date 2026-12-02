@@ -161,12 +161,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "Obadiah Eaves"
+      person_id: "85640"
     - department: "writing"
       role: "playwright"
       name: "Samson Raphaelson"
       person_id: "98291"
     - department: "writing"
       role: "Playwright"
+      name: "Samson Raphaelson"
+      person_id: "98291"
+    - department: "writing"
+      role: "Writer"
       name: "Samson Raphaelson"
       person_id: "98291"
     - department: "direction"
@@ -237,6 +245,22 @@ people:
       role: "Associate Artistic Director"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -325,6 +349,50 @@ people:
       role: "Assistant Costume Designer"
       name: "Anya Klepikov"
       person_id: "pbp-anyaklepikov"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Anya Klepicov"
+      person_id: "6402"
   producers:
     - role: "producer (by special arrangement)"
       name: "Daryl Roth"
@@ -411,6 +479,18 @@ people:
     - role: "Assistant Production Manager"
       name: "Kelsey Martinez"
       person_id: "pbp-kelseymartinez"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -602,7 +682,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | Obadiah Eaves |
 
 ## Direction and Choreography
 
@@ -616,7 +698,11 @@ No music credits recorded.
 | Director of Development | Jill Turner Lloyd |
 | Director of Marketing | Debra Waxman Pilla |
 | Fight Director | Thomas Schall |
+| MTC Associate Artistic Director | Mandy Greenfield |
+| MTC Director of Artistic Development | Jerry Patch |
 | MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Rachel Slaven |
 | director | Daniel Sullivan |
 | fight director | Thomas Schall |
@@ -630,17 +716,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Anya Klepicov |
 | Assistant Costume Designer | Anya Klepikov |
+| Assistant Scenic Design | Yoshinori Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Associate Costume Design | Jennifer Moeller |
 | Associate Costume Designer | Jennifer Moeller |
+| Associate Lighting Design | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
+| Associate Sound Design | brandon wolcott |
 | Associate Sound Designer | brandon wolcott |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Obadiah Eaves |
+| Sound Designer | Obadiah Eaves |
 | assistant costume designer | Anya Klepicov |
 | assistant scenic designer | Yoshinori Tanokura |
 | associate costume designer | Jennifer Moeller |
@@ -666,14 +763,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
 | Associate General Manager | Lindsey Sag |
 | Associate Production Manager | Philip Naudé |
 | Company Manager | Seth Shepsle |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver |
+| MTC General Manager | Florie Seery |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
@@ -738,4 +837,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Accent on Youth](https://en.wikipedia.org/wiki/Accent_on_Youth) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/accent-on-youth-480514): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

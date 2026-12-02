@@ -136,6 +136,10 @@ people:
       role: "Playwright"
       name: "David Lindsay Abaire"
       person_id: "21994"
+    - department: "writing"
+      role: "Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -268,6 +272,46 @@ people:
       role: "Assistant Costume Designer"
       name: "Jacob A Climer"
       person_id: "50861"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gordon Olson"
+      person_id: "41332"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nick Kostner"
+      person_id: "84678"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Dave Sanderson"
+      person_id: "21446"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -342,6 +386,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -643,10 +696,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -737,16 +790,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jacob A Climer |
 | Assistant Costume Designer | Jacob A Climer |
+| Assistant Scenic Design | Nick Kostner |
 | Assistant Scenic Designer | Nick Kostner |
+| Assistant Sound Design | Dave Sanderson |
+| Associate Lighting Design | Gordon Olson |
 | Associate Lighting Designer | Gordon Olson |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | assistant costume designer | Jacob A Climer |
 | assistant scenic designer | Nick Kostner |
 | assistant sound designer | Dave Sanderson |
@@ -772,11 +835,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | MTC General Manager | Florie Seery |
+| Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
@@ -859,6 +923,7 @@ Later, Margie's landlady receives an envelope marked as having Margie's rent ins
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Good People (play)](https://en.wikipedia.org/wiki/Good_People_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-people-488093): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

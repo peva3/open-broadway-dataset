@@ -331,6 +331,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Inspector Barnes"
+      performer: "Robert Ari"
+      person_id: "ibdbp-robertari"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Blake Barton; Carl; Larry Hastings; Ludwig Smiley & Paul Arnold"
       performer: "James Hadley"
@@ -410,6 +417,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Carl"
+      performer: "Roy Harcourt"
+      person_id: "96545"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -453,6 +466,42 @@ people:
       role: "Incidental Music"
       name: "Mark Hummel"
       person_id: "74669"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Evans"
+      person_id: "21713"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "assistant director"
       name: "Coy Middlebrook"
@@ -589,6 +638,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "Karen Spahn"
       person_id: "61836"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Lara Dubin"
+      person_id: "64611"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Wanda Gregory"
+      person_id: "pbp-wandagregory"
   producers:
     - role: "associate producer"
       name: "Alan S Kopit"
@@ -699,6 +800,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Robert V. Straus Productions"
+      person_id: "ibdbp-robertvstrausproductions"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
   orchestra:
     - instrument: "trumpet"
       performer: "Bruce Staelens"
@@ -799,6 +906,14 @@ people:
     - instrument: "Woodwind"
       performer: "Kenneth Dybisz"
       person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Daniel Block"
+      person_id: "ibdbp-danielblock"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clinton Sharman"
+      person_id: "19174"
       chair: null
   replacements: []
   guest_appearances: []
@@ -994,10 +1109,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1064,6 +1179,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Telephone Girl | Alice Rietveld |
 | Francis | Jeffrey Bean |
 | Inspector Barnes | Bob Ari |
+| Inspector Barnes | Robert Ari |
 | Jeff Moss | Marc Kudisch |
 | Jeffrey Moss | Marc Kudisch |
 | Larry Hastings | David Brummel |
@@ -1085,6 +1201,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Blake Barton; Francis | Shane Kirkpatrick | Understudy/Swing |
 | Carl | Sydney James Harcourt | Understudy/Swing |
+| Carl | Roy Harcourt | Understudy/Swing |
 | Dr. Kitchell | Greg Reuter | Understudy/Swing |
 | Ella Peterson | Linda Romoff | Understudy/Swing |
 | Ella Peterson; Sue | Joan Hess | Understudy/Swing |
@@ -1110,11 +1227,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Joseph Baker |
+| Composer | Jule Styne |
 | Conductor | David Evans |
 | Incidental Music | David Evans, Mark Hummel |
+| Incidental music by | David Evans, Mark Hummel |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Don Sebesky |
+| Music orchestrated by | Don Sebesky |
 | Musical Director | David Evans |
 | Vocal Arrangements | David Evans |
+| Vocal arrangements by | David Evans |
 | composer | Jule Styne |
 | lyricist | Adolph Green |
 | orchestrator | Don Sebesky |
@@ -1138,17 +1260,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kevin Brainerd, Tracy Christensen |
 | Assistant Costume Designer | Kevin Brainerd, Tracy Christensen |
+| Assistant Lighting Design | Hilary Manners, Karen Spahn, Lara Dubin |
 | Assistant Lighting Designer | Hilary Manners, Karen Spahn, Lara Dubin |
+| Associate Hair Design | Wanda Gregory |
 | Associate Hair Designer | Wanda Gregory |
+| Associate Lighting Design | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
 | Associate Lighting Moving Light Designer | Warren Flynn |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | Riccardo Hernandez |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | Karen Spahn |
 | associate lighting designer | Jeanne Koenig |
@@ -1179,10 +1310,10 @@ No guest appearances recorded.
 | Associate Company Manager | Joseph Matthew Thompson |
 | Casting | Stephanie Klapper |
 | Company Manager | Bruce Kagel |
-| General Manager | Ellen Rusconi, Robert V Straus, Robert V. Straus Productions, Inc. |
+| General Manager | Ellen Rusconi, Robert V Straus, Robert V. Straus Productions, Robert V. Straus Productions, Inc. |
 | General Press Representative | Barlow Hartman |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Ash Curtis, Jeremy Shaffer, John Barlow, Michael Hartman |
+| Press Representative | Ash Curtis, Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Stage Manager | Erica Schwartz |
 | Stage Manager | James Latus |
 | assistant company manager | James Matthew Thompson |
@@ -1203,11 +1334,11 @@ No guest appearances recorded.
 | French Horn | Peter Gordon |
 | Keyboards | Joseph Baker |
 | Percussion | Rich Rosenzweig |
-| Trombone | Clint Sharman |
+| Trombone | Clint Sharman, Clinton Sharman |
 | Trumpet | Bruce Staelens, Stu Satalof |
 | Viola | Jill Jaffe |
 | Violin | Maura Giannini, Robert Lawrence |
-| Woodwind | Dan Block, Kenneth Dybisz, Ronald Jannelli, Steven Kenyon |
+| Woodwind | Dan Block, Daniel Block, Kenneth Dybisz, Ronald Jannelli, Steven Kenyon |
 | bass | Louis Bruno |
 | cello | Scott Ballantyne |
 | french horn | Peter Gordon |
@@ -1302,6 +1433,7 @@ Carl, a music nerd, thwarts Sandor's operation when he receives an order for "Be
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bells Are Ringing (musical)](https://en.wikipedia.org/wiki/Bells_Are_Ringing_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bells-are-ringing-plymouth-theatre-vault-0000009550): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bells-are-ringing-12824): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -238,6 +238,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sweeney Todd, Judge Turpin, The Beadle, Jonas Fogg"
+      performer: "David Hess"
+      person_id: "21842"
+      covers: null
+      start: null
+      end: null
+    - character: "Jonas Fogg"
+      performer: "Stephen McIntyre"
+      person_id: "101342"
+      covers: null
+      start: null
+      end: null
+    - character: "Beggar Woman, Pirelli"
+      performer: "Jessica Wright"
+      person_id: "55216"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -265,6 +283,14 @@ people:
       role: "Resident Music Supervisor"
       name: "David Loud"
       person_id: "22008"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
     - department: "writing"
       role: "source material (based on play)"
       name: "Christopher Bond"
@@ -273,6 +299,14 @@ people:
       role: "bookwriter"
       name: "Hugh Wheeler"
       person_id: "47748"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "From an Adaptation by"
+      name: "Christopher Bond"
+      person_id: "18020"
     - department: "direction"
       role: "director"
       name: "John Doyle"
@@ -365,6 +399,50 @@ people:
       role: "Assistant Hair Designer"
       name: "Giovanna Calabretta"
       person_id: "40659"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard G Jones"
+      person_id: "92741"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Set Designer, Broadway Production"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Designer, Broadway Production"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rosemary Lepre"
+      person_id: "96290"
+    - department: "design"
+      role: "Associate Lighting Designer, Broadway Production"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Sound Designer, Broadway Production"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer"
       name: "Thomas Viertel"
@@ -417,6 +495,15 @@ people:
     - role: "Original Producer on Broadway"
       name: "Martin Richards"
       person_id: "75342"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "Tulchin/Bartner/Bagert"
+      person_id: "ibdbp-tulchinbartnerbagert"
   crew:
     - role: "production stage manager"
       name: "Adam John Hunter"
@@ -499,6 +586,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Aja Kane"
       person_id: "pbp-ajakane"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Representative"
+      name: "Leslie Baden"
+      person_id: "ibdbp-lesliebaden"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1148,10 +1247,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1221,8 +1320,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anthony; Tobias; The Beadle; Keyboard, Clarinet | Benjamin Eakeley | Understudy/Swing |
+| Beggar Woman, Pirelli | Jessica Wright | Understudy/Swing |
 | Johanna; Beggar Woman; Cello, Accordion, Keyboard, Guitar | Elisa Winter | Understudy/Swing |
+| Jonas Fogg | Stephen McIntyre | Understudy/Swing |
 | Mrs. Lovett; Pirelli; Violin, Keyboard, Orchestra Bells, Percussion | Dorothy Stanley | Understudy/Swing |
+| Sweeney Todd, Judge Turpin, The Beadle, Jonas Fogg | David Hess | Understudy/Swing |
 | Sweeney Todd; Judge Turpin; Orchestra Bells, Percussion | Merwin Foard | Understudy/Swing |
 
 ## Cast Replacements
@@ -1241,6 +1343,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Musical Supervisor | Sarah Travis |
 | Orchestrator | Sarah Travis |
 | Resident Music Supervisor | David Loud |
@@ -1260,16 +1364,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rosemary Lepre |
 | Assistant Costume Designer | Rosemary Lepre |
 | Assistant Hair Designer | Giovanna Calabretta |
 | Associate Costume Designer | Patrick Chevillot |
+| Associate Costume Designer, Broadway Production | Patrick Chevillot |
 | Associate Lighting Designer | Paul Miller |
+| Associate Lighting Designer, Broadway Production | Paul Miller |
 | Associate Set Designer | Ted LeFevre |
+| Associate Set Designer, Broadway Production | Ted LeFevre |
 | Associate Sound Designer | David Bullard |
+| Associate Sound Designer, Broadway Production | David Bullard |
+| Costume Designer | John Doyle |
 | Designer | John Doyle |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Richard G Jones |
+| Lighting Designer | Richard G Jones |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | John Doyle |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig & Hair Design | Paul Huntley |
 | assistant costume designer | Rosemary Lepre |
 | associate costume designer (broadway production) | Patrick Chevillot |
@@ -1287,21 +1402,21 @@ No guest appearances recorded.
 | --- | --- |
 | Original Producer on Broadway | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
 | Originating Producer | The Watermill Theatre |
-| Producer | ATG Entertainment, Adam Kenwright, Darren Bagert, Marc Routh, Norman Tulchin, Richard Frankel, Robert G Bartner, Steven Baruch, Ted Tulchin, Tom Viertel |
+| Producer | ATG Entertainment, Adam Kenwright, Ambassador Theatre Group, Darren Bagert, Marc Routh, Norman Tulchin, Richard Frankel, Robert G Bartner, Steven Baruch, Ted Tulchin, Thomas Viertel, Tom Viertel, Tulchin/Bartner/Bagert |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Aja Kane, Newton Cole |
 | Associate Company Manager | Jason Pelusio |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Sammy Ledbetter |
 | General Manager | Jo Porter, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Leslie Papa, Michael Hartman, Rick Miramontez |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Leslie Baden, Leslie Papa, Michael Hartman, Rick Miramontez |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Julia P Jones, Newton Cole |
@@ -1406,6 +1521,7 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweeney-todd-400379): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

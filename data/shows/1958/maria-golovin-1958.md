@@ -98,8 +98,20 @@ people:
       role: "Conductor"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "music"
+      role: "Composer"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
     - department: "writing"
       role: "bookwriter"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "writing"
+      role: "Book Writer"
       name: "Gian Carlo Menotti"
       person_id: "40410"
     - department: "direction"
@@ -108,6 +120,10 @@ people:
       person_id: "40410"
     - department: "direction"
       role: "Staging"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "direction"
+      role: "Director"
       name: "Gian Carlo Menotti"
       person_id: "40410"
     - department: "design"
@@ -132,6 +148,18 @@ people:
       person_id: "45824"
     - department: "design"
       role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -178,6 +206,9 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -315,13 +346,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gian Carlo Menotti |
 | Conductor | Herbert Grossman |
+| Lyricist | Gian Carlo Menotti |
 | conductor | Herbert Grossman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gian Carlo Menotti |
 | Staging | Gian Carlo Menotti |
 | director (staging) | Gian Carlo Menotti |
 
@@ -330,8 +364,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Helene Pons |
 | lighting designer | Charles Elson |
 | scenic designer | Rouben Ter Arutunian |
@@ -350,7 +387,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Arthur Klein |
 | General Manager | Jack Schlissel |
-| Press Representative | David Powers, Harvey B Sabinson |
+| Press Representative | David Powers, Harvey B Sabinson, Harvey Sabinson |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | Tom Brennan |
 | company manager | Arthur Klein |
@@ -412,4 +449,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Maria Golovin](https://en.wikipedia.org/wiki/Maria_Golovin) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/maria-golovin-2713): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

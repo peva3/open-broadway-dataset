@@ -605,6 +605,96 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jeannette I Bayardelle"
+      person_id: "54084"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric L Christian"
+      person_id: "31185"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Deidra H. Brooks"
+      person_id: "pbp-deidrahbrooks"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "LaVon Fisher Wilson"
+      person_id: "64480"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ashley Renée Jordan"
+      person_id: "pbp-ashleyreneejordan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kemba Shannon"
+      person_id: "pbp-kembashannon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Teresa Stanley"
+      person_id: "pbp-teresastanley"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daniel J Watts"
+      person_id: "20953"
+      covers: null
+      start: null
+      end: null
+    - character: "Celie"
+      performer: "Darlesia Cearcy"
+      person_id: "21302"
+      covers: null
+      start: null
+      end: null
+    - character: "Ol' Mister"
+      performer: "Doug Eskew"
+      person_id: "25578"
+      covers: null
+      start: null
+      end: null
+    - character: "Celie, Nettie"
+      performer: "Montego Glover"
+      person_id: "81746"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpo"
+      performer: "Gavin Gregory"
+      person_id: "pbp-gavingregory"
+      covers: null
+      start: null
+      end: null
+    - character: "Harpo"
+      performer: "Todrick D. Hall"
+      person_id: "ibdbp-todrickdhall"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Harpo, Young Adam"
+      performer: "Jenny Mollet"
+      person_id: "pbp-jennymollet"
+      covers: null
+      start: null
+      end: null
+    - character: "Nettie, Celie"
+      performer: "Saycon Sengbloh"
+      person_id: "98898"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -660,6 +750,42 @@ people:
       role: "Dance Music Arrangements"
       name: "Daryl Waters"
       person_id: "21371"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brenda Russell"
+      person_id: "pbp-brendarussell"
+    - department: "music"
+      role: "Lyricist"
+      name: "Allee Willis"
+      person_id: "3733"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Bray"
+      person_id: "pbp-stephenbray"
+    - department: "music"
+      role: "Composer"
+      name: "Brenda Russell"
+      person_id: "pbp-brendarussell"
+    - department: "music"
+      role: "Composer"
+      name: "Allee Willis"
+      person_id: "3733"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Bray"
+      person_id: "pbp-stephenbray"
+    - department: "music"
+      role: "Musical Director"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kevin Stites"
+      person_id: "63724"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Alice Walker"
@@ -676,6 +802,10 @@ people:
       role: "bookwriter"
       name: "Regina Taylor"
       person_id: "92009"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "choreographer"
       name: "Donald Byrd"
@@ -716,6 +846,10 @@ people:
       role: "Fight Director"
       name: "J Steven White"
       person_id: "49773"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Ruthlyn Salomons"
+      person_id: "97517"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -828,6 +962,66 @@ people:
       role: "Assistant Lighting Designer"
       name: "Benjamin Travis"
       person_id: "9453"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshi Tanokura"
+      person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christine Field"
+      person_id: "17921"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -889,6 +1083,12 @@ people:
     - role: "Producer"
       name: "Todd Johnson"
       person_id: "pbp-toddjohnson"
+    - role: "Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -995,6 +1195,33 @@ people:
     - role: "Press Representative"
       name: "Kevin Robak"
       person_id: "pbp-kevinrobak"
+    - role: "General Manager"
+      name: "Amy Beth Jacobs"
+      person_id: "4337"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Sara Fitzpatrick"
+      person_id: "ibdbp-sarafitzpatrick"
   orchestra:
     - instrument: "bass"
       performer: "Ben Brown"
@@ -1107,6 +1334,38 @@ people:
     - instrument: "Woodwinds"
       performer: "Les Scott"
       person_id: "66611"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ben Brown"
+      person_id: "9150"
+      chair: null
+    - instrument: "Violins"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violins"
+      performer: "Mineko Yajima"
+      person_id: "80233"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2236,10 +2495,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2353,11 +2612,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Celie | Darlesia Cearcy | Understudy/Swing |
+| Celie, Nettie | Montego Glover | Understudy/Swing |
 | Celie; Nettie | Kenita R Miller | Understudy/Swing |
 | Harpo | James Brown III | Understudy/Swing |
 | Harpo | Nathaniel Stampley | Understudy/Swing |
+| Harpo | Todrick D. Hall | Understudy/Swing |
+| Harpo | Gavin Gregory | Understudy/Swing |
 | Mister | Charles Gray | Understudy/Swing |
 | Mister | JC Montgomery | Understudy/Swing |
+| Nettie, Celie | Saycon Sengbloh | Understudy/Swing |
+| Ol' Mister | Doug Eskew | Understudy/Swing |
 | Shug Avery | Angela Robinson | Understudy/Swing |
 | Shug Avery | Anika Ellis | Understudy/Swing |
 | Sofia | Carol Dennis | Understudy/Swing |
@@ -2367,6 +2632,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Bobby Daye | Understudy/Swing |
 | Swing | Corinne McFarlane | Understudy/Swing |
 | Swing; Celie; Nettie | Jeannette Bayardelle | Understudy/Swing |
+| Understudy/Swing | Daniel J Watts | Understudy/Swing |
+| Understudy/Swing | Eric L Christian | Understudy/Swing |
+| Understudy/Swing | Jeannette I Bayardelle | Understudy/Swing |
+| Understudy/Swing | LaVon Fisher Wilson | Understudy/Swing |
+| Understudy/Swing | Ashley Renée Jordan | Understudy/Swing |
+| Understudy/Swing | Deidra H. Brooks | Understudy/Swing |
+| Understudy/Swing | Kemba Shannon | Understudy/Swing |
+| Understudy/Swing | Teresa Stanley | Understudy/Swing |
+| Young Harpo, Young Adam | Jenny Mollet | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2424,11 +2698,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Joseph Joubert |
+| Composer | Allee Willis, Brenda Russell, Stephen Bray |
 | Conductor | Linda Twine |
 | Dance Music Arrangements | Daryl Waters |
 | Incidental Music Arrangements | Kevin Stites |
+| Lyricist | Allee Willis, Brenda Russell, Stephen Bray |
 | Music Director | Linda Twine |
 | Music Supervisor | Kevin Stites |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | Linda Twine |
+| Musical Supervisor | Kevin Stites |
 | Orchestrations | Jonathan Tunick |
 | composer/lyricist | Allee Willis |
 | conductor | Linda Twine |
@@ -2442,6 +2721,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Ruthlyn Salomons |
+| Assistant. to the Choreographer | Ruthlyn Salomons |
 | Associate Director | Nona Lloyd |
 | Choreographer | Donald Byrd |
 | Director | Gary Griffin |
@@ -2456,20 +2736,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christine Field, Dennis Ballard |
 | Assistant Costume Designer | Christine Field, Dennis Ballard |
+| Assistant Lighting Design | Benjamin Travis |
 | Assistant Lighting Designer | Benjamin Travis |
+| Assistant Scenic Design | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
 | Assistant to the Costume Designer | Jacob A Climer |
+| Associate Costume Design | Michael McAleer |
 | Associate Costume Designer | Michael McAleer |
+| Associate Lighting Design | Jennifer Schriever, Mark T Simpson |
 | Associate Lighting Designer | Jen Schriever, Mark T Simpson |
+| Associate Scenic Design | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair Design | Charles G LaPointe |
+| Hair Designer | Charles G LaPointe |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | assistant costume designer | Christine Field |
 | assistant lighting designer | Benjamin Travis |
 | associate costume designer | Michael McAleer |
@@ -2488,7 +2781,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lead Producer | Scott Sanders |
-| Producer | Adam Zotovich, Andrew Asnes, Anna Fantaci, Bob Weinstein, Cheryl Lachowicz, Creative Battery, David Lowy, Gary Winnick, Harvey Weinstein, Independent Presenters Network, Jan Kallish, Nederlander Presentations Inc, Oprah Winfrey, Quincy Jones, Roy Furman, Stephanie P McClelland, Todd Johnson |
+| Producer | Adam Zotovich, Andrew Asnes, Anna Fantaci, Bob Weinstein, Cheryl Lachowicz, Creative Battery, David Lowy, Gary Winnick, Harvey Weinstein, Independent Presenters Network, Jan Kallish, Nederlander Presentations Inc, Oprah Winfrey, Quincy Jones, Roy Furman, Scott Sanders, Stephanie McClelland, Stephanie P McClelland, Todd Johnson |
 | producer | Adam Zotovich |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -2496,19 +2789,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Doug Gaeta, Elizabeth M Talmadge |
 | Assistant Stage Manager | Kelly Stillwell, Neveen Mahmoud |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Kimberly Kelley, Tony Magner |
-| General Manager | Amy Jacobs, Nina Lannan Associates |
+| General Manager | Amy Beth Jacobs, Amy Jacobs, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman, Wayne Wolfe |
-| Production Manager | Arthur P Siccardi, Patrick Sullivan |
+| Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman, Wayne Wolfe |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | Production Stage Manager | Kristen Harris, Lisa Dawn Cave |
 | Stage Manager | Glynn David Turner |
-| Website Design & Online Marketing Strategy | Situation Interactive |
+| Website Design & Online Marketing Strategy | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant company manager | Doug Gaeta |
 | assistant stage manager | Kelly Stillwell |
@@ -2525,15 +2818,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Benjamin Franklin Brown |
+| Bass | Ben Brown, Benjamin Franklin Brown |
 | Cello | Clay C Ruede |
 | Drums/Percussion | Buddy Williams, Damien Bassman |
 | Guitar | Steve Bargonetti |
 | Keyboards | Joseph Joubert, Shelton Becton |
 | Trombone | Jason Jackson, Larry Farrell |
+| Trombones | Jason Jackson, Larry Farrell |
 | Trumpet | Barry Danielian, Brian O'Flaherty, Kamau Adilifu |
+| Trumpets | Barry Danielian, Brian O'Flaherty, Kamau Adilifu |
 | Viola | David Creswell |
 | Violin | Mineko Yajima, Paul Woodiel |
+| Violins | Mineko Yajima, Paul Woodiel |
 | Woodwinds | Jay Brandford, Lawrence Feldman, Les Scott |
 | bass | Ben Brown |
 | cello | Clay C Ruede |
@@ -2650,6 +2946,7 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-color-purple): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-color-purple-398535): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

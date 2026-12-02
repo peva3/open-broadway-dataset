@@ -309,6 +309,10 @@ people:
       role: "Musical Director"
       name: "Royston Nash"
       person_id: "96685"
+    - department: "music"
+      role: "Composer"
+      name: "Sir Arthur Sullivan"
+      person_id: "pbp-sirarthursullivan"
     - department: "writing"
       role: "librettist"
       name: "W S Gilbert"
@@ -333,6 +337,10 @@ people:
       role: "Technical & Stage Director for Bridget D'Oyly Carte Ltd."
       name: "Peter Riley"
       person_id: "pbp-peterriley"
+    - department: "direction"
+      role: "Technical & Stage Director for Bridget D'Oyly Carte Ltd"
+      name: "Peter Riley"
+      person_id: "pbp-peterriley"
     - department: "design"
       role: "costume designer"
       name: "Charles Ricketts"
@@ -341,6 +349,14 @@ people:
       role: "Costume Design"
       name: "Charles Ricketts"
       person_id: "16900"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles Ricketts"
+      person_id: "16900"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Disley Jones"
+      person_id: "23643"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -385,6 +401,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager for Bridget D'Oyly Carte Ltd"
+      name: "Frederic Lloyd"
+      person_id: "36814"
+    - role: "Company Manager for Bridget D'Oyly Carte Ltd"
+      name: "Herbert Newby"
+      person_id: "pbp-herbertnewby"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,6 +559,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sir Arthur Sullivan |
 | Musical Director | Royston Nash |
 | musical director | Royston Nash |
 
@@ -542,6 +568,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Michael Heyland |
+| Technical & Stage Director for Bridget D'Oyly Carte Ltd | Peter Riley |
 | Technical & Stage Director for Bridget D'Oyly Carte Ltd. | Peter Riley |
 | director | Michael Heyland |
 
@@ -550,6 +577,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles Ricketts |
+| Costume Designer | Charles Ricketts |
+| Scenic Designer | Disley Jones |
 | costume designer | Charles Ricketts |
 
 ## Producing and Management
@@ -565,9 +594,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Company Manager | Susan Gustafson |
+| Company Manager for Bridget D'Oyly Carte Ltd | Herbert Newby |
 | General Manager | Nelle Nugent |
+| General Manager for Bridget D'Oyly Carte Ltd | Frederic Lloyd |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
 | advertising | Blaine Thompson |
 | company manager | Susan Gustafson |
@@ -634,3 +665,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mikado](https://en.wikipedia.org/wiki/The_Mikado) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mikado-uris-theatre-vault-0000011069): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mikado-3838): opening-night credits, orchestra and understudies.

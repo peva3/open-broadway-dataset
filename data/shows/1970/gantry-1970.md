@@ -297,7 +297,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Townsperson, Revival Troupe, Student, Workman"
+      performer: "Kathleen Robey"
+      person_id: "62548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson, Revival Troupe, Student, Workman"
+      performer: "Mimi Wallace"
+      person_id: "80199"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Prout"
+      performer: "J Michael Bloom"
+      person_id: "49639"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Lefferts"
+      performer: "Kenneth Bridges"
+      person_id: "63296"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Morgan, Rev. Toomis, Rev. Garrison"
+      performer: "Robert Donahue"
+      person_id: "93990"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharon Falconer"
+      performer: "Beth Fowler"
+      person_id: "10295"
+      covers: null
+      start: null
+      end: null
+    - character: "Gunch, Trosper"
+      performer: "Keith Kaldenberg"
+      person_id: "62989"
+      covers: null
+      start: null
+      end: null
+    - character: "Deaf Man"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      covers: null
+      start: null
+      end: null
+    - character: "George F. Babbitt"
+      performer: "David Sabin"
+      person_id: "22242"
+      covers: null
+      start: null
+      end: null
+    - character: "Deaf Man's Wife"
+      performer: "Dixie Stewart"
+      person_id: "23668"
+      covers: null
+      start: null
+      end: null
+    - character: "Adelberta Shoup"
+      performer: "Diane Tarleton"
+      person_id: "23411"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman Possessed by the Devil"
+      performer: "Mimi Wallace"
+      person_id: "80199"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -329,6 +403,30 @@ people:
       role: "Music Orchestrations"
       name: "Jim Tyler"
       person_id: "55579"
+    - department: "music"
+      role: "Composer"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Tobias"
+      person_id: "36670"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Rubinstein"
+      person_id: "ibdbp-arthurrubinstein"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Seymour Rubinstein"
+      person_id: "ibdbp-seymourrubinstein"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Bellwood"
@@ -337,6 +435,10 @@ people:
       role: "source material (based on novel)"
       name: "Sinclair Lewis"
       person_id: "100328"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Bellwood"
+      person_id: "89021"
     - department: "direction"
       role: "associate director"
       name: "Martin Allen"
@@ -365,6 +467,10 @@ people:
       role: "Assistant Choreographer"
       name: "Patrick Cummings"
       person_id: "87165"
+    - department: "direction"
+      role: "Associate to the Director"
+      name: "Martin Allen"
+      person_id: "75207"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -385,6 +491,22 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Styles Designed by"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "associate producer"
       name: "Fred Menowitz"
@@ -417,6 +539,21 @@ people:
     - role: "Press Representative"
       name: "David Powers"
       person_id: "22154"
+    - role: "General Manager"
+      name: "Robert Weiner"
+      person_id: "94979"
+    - role: "General Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Stage Manager"
+      name: "William Letters"
+      person_id: "ibdbp-williamletters"
+    - role: "Assistant Stage Manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -453,11 +590,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -540,9 +675,11 @@ No pre-Broadway engagement recorded.
 | Townsperson, Revival Troupe, Student, Workman | Gloria Hodes |
 | Townsperson, Revival Troupe, Student, Workman | J Michael Bloom |
 | Townsperson, Revival Troupe, Student, Workman | Katherine Rober |
+| Townsperson, Revival Troupe, Student, Workman | Kathleen Robey |
 | Townsperson, Revival Troupe, Student, Workman | Keith Kaldenberg |
 | Townsperson, Revival Troupe, Student, Workman | Maralyn Thoma |
 | Townsperson, Revival Troupe, Student, Workman | Mimi B Wallace |
+| Townsperson, Revival Troupe, Student, Workman | Mimi Wallace |
 | Townsperson, Revival Troupe, Student, Workman | Patrick Cummings |
 | Townsperson, Revival Troupe, Student, Workman | Robert Donahue |
 | Townsperson, Revival Troupe, Student, Workman | Robert Lenn |
@@ -553,7 +690,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adelberta Shoup | Diane Tarleton | Understudy/Swing |
+| Bill Morgan, Rev. Toomis, Rev. Garrison | Robert Donahue | Understudy/Swing |
+| Deaf Man | Robert Lenn | Understudy/Swing |
+| Deaf Man's Wife | Dixie Stewart | Understudy/Swing |
+| George F. Babbitt | David Sabin | Understudy/Swing |
+| Gunch, Trosper | Keith Kaldenberg | Understudy/Swing |
+| Jim Lefferts | Kenneth Bridges | Understudy/Swing |
+| Prout | J Michael Bloom | Understudy/Swing |
+| Sharon Falconer | Beth Fowler | Understudy/Swing |
+| Woman Possessed by the Devil | Mimi Wallace | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -567,8 +715,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Seymour Rubinstein |
+| Composer | Stanley Lebowsky |
+| Lyricist | Fred Tobias |
 | Music Orchestrations | Jim Tyler |
+| Music orchestrated by | Jim Tyler |
+| Musical Director | Arthur Rubinstein |
 | Vocal Arrangements | Stanley Lebowsky |
+| Vocal arrangements by | Stanley Lebowsky |
 | composer | Stanley Lebowsky |
 | dance music arranger | Dorothea Freitag |
 | lyricist | Fred Tobias |
@@ -581,6 +735,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Patrick Cummings |
 | Associate Director | Martin Allen |
+| Associate to the Director | Martin Allen |
 | Choreographer | Onna White |
 | Director | Onna White |
 | assistant choreographer | Patrick Cummings |
@@ -592,8 +747,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair Styles Designed by | Ernest Adler |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
 
@@ -610,9 +769,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson |
+| Assistant Stage Manager | Mary Porter Hall |
+| General Manager | Nelle Nugent, Robert Weiner |
 | Press Representative | David Powers |
 | Production Stage Manager | Ben Janney |
-| Stage Manager | Will Letters |
+| Stage Manager | Will Letters, William Letters |
 | press representative | David Powers |
 | production stage manager | Ben Janney |
 
@@ -653,17 +815,17 @@ A preacher who works from revival tents in the 1920s gets mixed up with a female
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gantry (musical)](https://en.wikipedia.org/wiki/Gantry_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gantry-george-abbott-theatre-vault-0000003712): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gantry-3507): opening-night credits, orchestra and understudies.

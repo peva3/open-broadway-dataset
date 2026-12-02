@@ -302,8 +302,36 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Composer"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Music Direction & Vocal Arrangements"
+      name: "David Loud"
+      person_id: "22008"
     - department: "writing"
       role: "bookwriter"
+      name: "David Thompson"
+      person_id: "22341"
+    - department: "writing"
+      role: "Book Writer"
       name: "David Thompson"
       person_id: "22341"
     - department: "direction"
@@ -438,6 +466,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "James Milkey"
       person_id: "51919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nicky Tobolski"
+      person_id: "84741"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -541,6 +605,33 @@ people:
     - role: "Associate Producer"
       name: "Brett England"
       person_id: "12776"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
+    - role: "Producer"
+      name: "Janet Pailet/Sharon A. Carr/Patricia R. Klausner"
+      person_id: "ibdbp-janetpailetsharonacarrpatriciarklausner"
+    - role: "Producer"
+      name: "Adam Blanshay/R2D2 Productions"
+      person_id: "ibdbp-adamblanshayr2d2productions"
+    - role: "Producer"
+      name: "Rick Danzansky/Barry Tatelman"
+      person_id: "ibdbp-rickdanzanskybarrytatelman"
+    - role: "Producer"
+      name: "Bruce Robert Harris/Jack W. Batman"
+      person_id: "ibdbp-brucerobertharrisjackwbatman"
+    - role: "Producer"
+      name: "Allen Spivak/Jerry Frankel"
+      person_id: "ibdbp-allenspivakjerryfrankel"
+    - role: "Producer"
+      name: "Bard Theatricals/Probo Productions/Randy Donaldson"
+      person_id: "ibdbp-bardtheatricalsproboproductionsrandydonaldson"
+    - role: "Producer"
+      name: "Catherine Schreiber/Michael Palitz/Patti Laskawy"
+      person_id: "ibdbp-catherineschreibermichaelpalitzpattilaskawy"
+    - role: "Associate Producer"
+      name: "Ruth Eckerd Hall"
+      person_id: "ibdbp-rutheckerdhall"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -617,6 +708,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Robin S Walker"
       person_id: "95176"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Website Design/Online Marketing Strategy"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Michael Strassheim"
+      person_id: "pbp-michaelstrassheim"
   orchestra:
     - instrument: "clarinet/bass clarinet/flute/piccolo"
       performer: "Andrew Sterman"
@@ -677,6 +786,26 @@ people:
     - instrument: "Additional Drum and Percussion Arrangements"
       performer: "Bruce Doctor"
       person_id: "13156"
+      chair: null
+    - instrument: "Trumpet/Cornet/Flugel Horn"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet/Flute/Piccolo"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Upright Bass/Tuba"
+      performer: "Ernie Collins"
+      person_id: "31639"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Banjo/Guitar/Mandolin/Ukulele/Harmonica"
+      performer: "Greg Utzig"
+      person_id: "41919"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1012,10 +1141,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1108,8 +1237,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Wayne duMaine |
 | Associate Music Director | Paul Masse |
+| Composer | Fred Ebb, John Kander |
 | Conductor | Paul Masse |
+| Lyricist | Fred Ebb, John Kander |
+| Music Direction & Vocal Arrangements | David Loud |
 | Music Director | David Loud |
+| Music orchestrated by | Larry Hochman |
 | Orchestrations | Larry Hochman |
 | Vocal Arrangements | David Loud |
 | lyricist | Fred Ebb |
@@ -1139,17 +1272,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | James Milkey |
 | Assistant Lighting Designer | James Milkey |
+| Assistant Scenic Design | Alexis Distler |
 | Assistant Scenic Designer | Alexis Distler |
+| Associate Costume Design | Nicky Tobolski |
 | Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Scenic Design | Jo Winiarski |
 | Associate Scenic Designer | Jo Winiarski |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair, Wig & Make-Up Design | Wendy Parson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | assistant lighting designer | James Milkey |
 | assistant scenic designer | Alexis Distler |
 | associate costume designer | Nicky Tobolski |
@@ -1165,9 +1307,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Brett England, Carlos Arana, Ruth Eckerd Hall, Inc. |
+| Associate Producer | Brett England, Carlos Arana, Ruth Eckerd Hall, Ruth Eckerd Hall, Inc. |
 | Executive Producer | Alecia Parker |
-| Producer | Adam Blanshay, Allen Spivak, Bard Theatricals, Barry &amp; Fran Weissler, Barry Tatelman, Beechwood Entertainment, Broadway+Across+America, Bruce Robert Harris, Catherine Schreiber, Jack W. Batman, Jacki Barlia Florin, Janet Pailet, Jerry Frankel, Mark Zimmerman, Michael Palitz, Nederlander Presentations Inc, Patricia R. Klausner, Patti Laskawy, Probo Productions, R2D2 Productions, Randy Donaldson, Rick Danzansky, Sharon A. Carr, The Shubert Organization, Vineyard Theatre |
+| Producer | Adam Blanshay, Adam Blanshay/R2D2 Productions, Allen Spivak, Allen Spivak/Jerry Frankel, Bard Theatricals, Bard Theatricals/Probo Productions/Randy Donaldson, Barry & Fran Weissler, Barry &amp; Fran Weissler, Barry Tatelman, Beechwood Entertainment, Broadway+Across+America, Bruce Robert Harris, Bruce Robert Harris/Jack W. Batman, Catherine Schreiber, Catherine Schreiber/Michael Palitz/Patti Laskawy, Jack W. Batman, Jacki Barlia Florin, Janet Pailet, Janet Pailet/Sharon A. Carr/Patricia R. Klausner, Jerry Frankel, Mark Zimmerman, Michael Palitz, Nederlander Presentations Inc, Patricia R. Klausner, Patti Laskawy, Probo Productions, R2D2 Productions, Randy Donaldson, Rick Danzansky, Rick Danzansky/Barry Tatelman, Sharon A. Carr, The Shubert Organization, Vineyard Theatre |
 | associate producer | Brett England |
 | executive producer | Alecia Parker |
 | producer | Mark Zimmerman |
@@ -1178,18 +1320,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Cherene Snow, Robin S Walker |
 | Associate Company Manager | Elizabeth M Talmadge |
-| Casting | Jim Carnahan, Stephen Kopel |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | Kathy Lowe |
 | General Manager | RichardsCliman Inc |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Press Associate | Jim Byk, Michael Strassheim |
 | Press Representative | Chris Boneau, Jim Byk, Michael Strassheim |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Alex Lyu Volckhausen |
-| Website Design/Online Marketing Strategy | SpotCo |
+| Website Design/Online Marketing Strategy | SPOTCo, Inc., SpotCo |
 | advertising | Inc. Spotco |
 | assistant stage manager | Robin S Walker |
 | casting | Stephen Kopel |
@@ -1206,12 +1349,17 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Drum and Percussion Arrangements | Bruce Doctor |
 | Banjo, Guitar, Mandolin, Ukulele, Harmonica | Greg Utzig |
+| Banjo/Guitar/Mandolin/Ukulele/Harmonica | Greg Utzig |
 | Clarinet, Bass Clarinet, Flute, Piccolo | Andrew Sterman |
+| Clarinet/Bass Clarinet/Flute/Piccolo | Andrew Sterman |
 | Drums, Percussion | Bruce Doctor |
+| Drums/Percussion | Bruce Doctor |
 | Piano, Harmonium | Paul Masse |
 | Tenor Trombone | Charles Gordon |
 | Trumpet, Cornet, Flugel Horn | Wayne duMaine |
+| Trumpet/Cornet/Flugel Horn | Wayne duMaine |
 | Upright Bass, Tuba | Ernie Collins |
+| Upright Bass/Tuba | Ernie Collins |
 | Violin | Justin Smith |
 | banjo/guitar/mandolin/ukulele/harmonica | Greg Utzig |
 | clarinet/bass clarinet/flute/piccolo | Andrew Sterman |
@@ -1309,6 +1457,7 @@ The scene fades back to the bus stop, just as the bus arrives. The lady, who is,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Scottsboro Boys (musical)](https://en.wikipedia.org/wiki/The_Scottsboro_Boys_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-scottsboro-boys-lyceum-theatre-vault-0000013656): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-scottsboro-boys-488110): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

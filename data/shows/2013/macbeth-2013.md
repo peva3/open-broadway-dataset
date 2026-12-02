@@ -345,6 +345,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Malcolm son of Duncan"
+      performer: "Jonny Orsini"
+      person_id: "ibdbp-jonnyorsini"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Hecate; Lady Macduff"
       performer: "Stephanie Fieger"
@@ -453,6 +460,10 @@ people:
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -631,6 +642,70 @@ people:
       role: "Assistant Make-up Designer"
       name: "Robert Amodeo"
       person_id: "93692"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gary Slootskiy"
+      person_id: "37769"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Daniel Vatsky"
+      person_id: "21086"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Mitchell Beck"
+      person_id: "pbp-mitchellbeck"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "JT Franchuk"
+      person_id: "50027"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Robert Amodeo"
+      person_id: "93692"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -705,6 +780,15 @@ people:
     - role: "Marketing Promotion"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra:
     - instrument: "Major support provided by The Peter Jay Sharp Foundation's Special Fund for LCT"
       performer: "Peter Jay Sharp"
@@ -895,6 +979,7 @@ No pre-Broadway engagement recorded.
 | Macduff Boy | Zane King Beers |
 | Macduff Boy | Sam Poon |
 | Malcolm | Jon Orsini |
+| Malcolm son of Duncan | Jonny Orsini |
 | Menteth | Triney Sandoval |
 | Menteth; Ensemble | Triney Sandoval |
 | Murderer 1; Ensemble | Ben Horner |
@@ -973,19 +1058,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Design | JT Franchuk, Mitchell Beck |
 | Assistant Hair/Wigs Designer | JT Franchuk, Mitchell Beck |
+| Assistant Make-Up Design | Robert Amodeo |
 | Assistant Make-up Designer | Robert Amodeo |
+| Associate Costume Design | Ryan Park |
 | Associate Costume Designer | Ryan Park |
+| Associate Lighting Design | Gary Slootskiy |
 | Associate Lighting Designer | Gary Slootskiy |
+| Associate Projection Design | Daniel Vatsky |
 | Associate Projections Designer | Daniel Vatsky |
+| Associate Scenic Design | Frank McCullough, Jeffrey Hinchee |
 | Associate Set Designer | Frank McCullough, Jeffrey Hinchee |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
+| Hair and Wig Design by | David Brian Brown |
 | Hair/Wig Design | David Brian Brown |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music and Sound Design | Mark Bennett |
 | Projection Design | Jeff Sugg |
+| Projection Designer | Jeff Sugg |
+| Scenic Designer | Scott Pask |
+| Sound Designer | Mark Bennett |
 | assistant hair and wig designer | JT Franchuk |
 | assistant make-up designer | Robert Amodeo |
 | associate costume designer | Ryan Park |
@@ -1016,12 +1115,15 @@ No guest appearances recorded.
 | Assistant Stage Manager | Jason Hindelang |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
+| General Manager | Jessica Niebanck |
+| General Press Representative | Philip Rinaldi |
 | LCT Associate General Manager | Meghan Lantzy |
 | LCT General Manager | Jessica Niebanck |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Amanda Kaus |
 | LCT Production Manager | Jeff Hamlin |
 | Marketing Promotion | Serino Coyne |
+| Production Manager | Jeff Hamlin |
 | Stage Manager | Tripp Phillips |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Jessica Fried |
@@ -1106,5 +1208,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-vivian-beaumont-theater-vault-0000014025): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/macbeth-494910): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

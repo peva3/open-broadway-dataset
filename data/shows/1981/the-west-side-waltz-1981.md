@@ -156,6 +156,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -224,6 +236,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Stage Manager"
+      name: "Valentine Mayer"
+      person_id: "106562"
   orchestra:
     - instrument: "violin consultant"
       performer: "Louis Gabowitz"
@@ -394,8 +409,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ben Edwards |
@@ -420,7 +438,7 @@ No guest appearances recorded.
 | General Press Representative | Seymour Krawitz |
 | Press Representative | Patricia Krawitz |
 | Production Stage Manager | Ben Strobach |
-| Stage Manager | Val Mayer |
+| Stage Manager | Val Mayer, Valentine Mayer |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Sally Lapiduss |
 | casting | Terry Fay |
@@ -488,4 +506,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The West Side Waltz](https://en.wikipedia.org/wiki/The_West_Side_Waltz) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-west-side-waltz-4147): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

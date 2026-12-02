@@ -396,6 +396,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Monique Midgette"
+      person_id: "81679"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Chad Kimball"
+      person_id: "15769"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -427,10 +439,26 @@ people:
       role: "Musical Supervisor"
       name: "Jason Howland"
       person_id: "53134"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack Murphy"
+      person_id: "50521"
     - department: "writing"
       role: "bookwriter"
       name: "Frank Wildhorn"
       person_id: "36091"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gregory Boyd"
+      person_id: "41951"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -611,6 +639,46 @@ people:
       role: "Assistant Lighting Design"
       name: "Jeff Nellis"
       person_id: "54208"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Kyle O'Connor"
+      person_id: "64274"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Mickey Smith"
+      person_id: "79500"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Karl Richardson"
+      person_id: "61925"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "executive producer"
       name: "Gary Gunas"
@@ -654,6 +722,9 @@ people:
     - role: "Executive Producer"
       name: "Gary Gunas"
       person_id: "37708"
+    - role: "Producer"
+      name: "SFX Entertainment, Inc."
+      person_id: "ibdbp-sfxentertainmentinc"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -813,6 +884,14 @@ people:
     - instrument: "Woodwinds"
       performer: "Charles Pillow"
       person_id: "16839"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne J. du Maine"
+      person_id: "ibdbp-waynejdumaine"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Charlie Pillow"
+      person_id: "17228"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1174,10 +1253,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1273,6 +1352,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | David Michael Felty | Understudy/Swing |
 | Swing; Benjamin Reynolds; Clayton Toler; Frederick Douglass | Raun Ruffin | Understudy/Swing |
 | Swing; Bessie Toler; Harriet Jackson | Monique L Midgette | Understudy/Swing |
+| Understudy/Swing | Chad Kimball | Understudy/Swing |
+| Understudy/Swing | Monique Midgette | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1289,7 +1370,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | John Korba |
+| Composer | Frank Wildhorn |
 | Conductor | Jeff Lams |
+| Lyricist | Jack Murphy |
 | Musical Director | Jeff Lams |
 | Musical Supervisor | Jason Howland |
 | Orchestrator | Kim Scharnberg |
@@ -1320,16 +1403,24 @@ No guest appearances recorded.
 | Assistant Costume Design | Jennifer Arnold, Patrick Chevillot |
 | Assistant Lighting Design | Daniel Ordower, Jeff Nellis, Paul Miller |
 | Assistant Scenic Design | Craig Edelblut, Randall K Richards |
+| Assistant to the Costume Designer | Kyle O'Connor |
+| Assistant to the Lighting Designer | Mickey Smith |
 | Associate Costume Design | Wallace G. Lane, Jr. |
-| Associate Lighting Design | Philip S Rosenberg |
-| Associate Projection Design | Chelsea Pennebaker |
+| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
+| Associate Projection Design | Chelsea Pennebaker, Michael Clark |
 | Associate Scenic Design | Chad Owens |
 | Associate Sound Design | Cynthia J Hawkins |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Karl Richardson |
+| Sound Designer | Karl Richardson |
 | assistant costume designer | Patrick Chevillot |
 | assistant lighting designer | Daniel Ordower |
 | assistant scenic designer | Randall K Richards |
@@ -1353,7 +1444,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Chris Edgecomb, I. W. Marks, Michael Skipper |
 | Executive Producer | Gary Gunas, PACE Theatrical Group, Inc. |
-| Producer | Bomurwil Productions, Clear Channel Entertainment, Jujamcyn Theaters, Kathleen Raitt, PACE Theatrical Group, Inc., Pierre Cossette |
+| Producer | Bomurwil Productions, Clear Channel Entertainment, Jujamcyn Theaters, Kathleen Raitt, PACE Theatrical Group, Inc., Pierre Cossette, SFX Entertainment, Inc. |
 | associate producer | Michael Skipper |
 | executive producer | Gary Gunas |
 | producer | Kathleen Raitt |
@@ -1394,9 +1485,9 @@ No guest appearances recorded.
 | Percussion | Roger Squitero |
 | Piano | Jeff Lams |
 | Trombone | Birch Johnson |
-| Trumpet | Wayne duMaine |
+| Trumpet | Wayne J. du Maine, Wayne duMaine |
 | Violin | Carol Sharar |
-| Woodwinds | Charles Pillow |
+| Woodwinds | Charles Pillow, Charlie Pillow |
 | bass | Bill Holcomb |
 | cello | Laura Bontrager |
 | drums | Warren Odze |
@@ -1498,6 +1589,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Civil War (musical)](https://en.wikipedia.org/wiki/The_Civil_War_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-civil-war-7295): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -171,6 +171,10 @@ people:
       role: "Playwright"
       name: "Lucas Hnath"
       person_id: "69739"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucas Hnath"
+      person_id: "69739"
     - department: "direction"
       role: "director"
       name: "Sam Gold"
@@ -239,6 +243,62 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome K. Martin"
+      person_id: "ibdbp-jeromekmartin"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Oliver Wason"
+      person_id: "pbp-oliverwason"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Andrew Bauer"
+      person_id: "4644"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -318,6 +378,30 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Universal Stage Productions"
+      person_id: "106440"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
+    - role: "Producer"
+      name: "JFL Theatricals"
+      person_id: "50026"
+    - role: "Producer"
+      name: "Barbara Freitag & Patty Baker"
+      person_id: "ibdbp-barbarafreitagpattybaker"
+    - role: "Producer"
+      name: "Benjamin Lowy & Adrian Salpeter"
+      person_id: "ibdbp-benjaminlowyadriansalpeter"
+    - role: "Producer"
+      name: "John Mara, Jr. & Benjamin Simpson"
+      person_id: "ibdbp-johnmarajrbenjaminsimpson"
   crew:
     - role: "Casting"
       name: "Caparelliotis Casting"
@@ -364,6 +448,18 @@ people:
     - role: "Press Representative"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -775,10 +871,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -864,17 +960,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Lighting Design | Oliver Wason |
 | Associate Lighting Designer | Oliver Wason |
+| Associate Projection Design | Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
+| Associate Scenic Design | Jerome K. Martin |
 | Associate Scenic Designer | Jerome Martin |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Hair & Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Hair Designer | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
+| Make-up Designer | Campbell Young Associates, Luc Verschueren |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | Miriam Buether |
+| Scenic Designer | Miriam Buether |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | costume designer | David Zinn |
 | scenic designer | Miriam Buether |
 
@@ -883,19 +991,20 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | ATG Entertainment, Al Nocciolino, Barbara Freitag &amp; Patty Baker, Barry Diller, Benjamin Lowy &amp; Adrian Salpeter, Carole Shorenstein Hays, Diana DiMenna, Eli Bush, Heni Koenigsberg, James L Nederlander, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Peter May, Scott Rudin, Seth A. Goldstein, Stephanie P McClelland, True Love Productions, Universal Theatrical Group |
+| Producer | ATG Entertainment, Al Nocciolino, Ambassador Theatre Group, Barbara Freitag & Patty Baker, Barbara Freitag &amp; Patty Baker, Barry Diller, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Carole Shorenstein Hays, Diana DiMenna, Eli Bush, Heni Koenigsberg, JFL Theatricals, James L Nederlander, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. & Benjamin Simpson, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Peter May, Scott Rudin, Seth A. Goldstein, Stephanie P McClelland, The John Gore Organization, True Love Productions, Universal Stage Productions, Universal Theatrical Group |
 | producer | Scott Rudin, Stephanie P McClelland |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Tyler Siems |
 | Casting | Caparelliotis Casting |
 | Company Manager | Kendall Booher |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Andy Snyder, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Press Representative | Aaron Meier, Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | J. Jason Daunter |
 | Stage Manager | Lisa Buxbaum, Sherry Cohen |
@@ -971,6 +1080,7 @@ The play begins with a knock on the door — the same door that was slammed shut
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House, Part 2](https://en.wikipedia.org/wiki/A_Doll%27s_House%2C_Part_2) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-dolls-house-part-2-510743): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

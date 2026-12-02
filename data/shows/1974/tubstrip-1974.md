@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richie"
+      performer: "Eddie Rambeau"
+      person_id: "ibdbp-eddierambeau"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -137,6 +144,18 @@ people:
       role: "Lighting Design"
       name: "Edward I Byers"
       person_id: "27990"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jim Faber"
+      person_id: "55477"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Edward I Byers"
+      person_id: "27990"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -147,6 +166,9 @@ people:
     - role: "Producer"
       name: "K. G. Prods Ltd."
       person_id: "pbp-kgprodsltd"
+    - role: "Associate Producer"
+      name: "Fred Walker"
+      person_id: "36696"
   crew:
     - role: "press representative"
       name: "Max Eisen"
@@ -160,6 +182,12 @@ people:
     - role: "Press Representative"
       name: "Max Eisen"
       person_id: "77319"
+    - role: "General Manager"
+      name: "Jim Gordon"
+      person_id: "ibdbp-jimgordon"
+    - role: "Company Manager"
+      name: "Ken Gaston"
+      person_id: "pbp-kengaston"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -258,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Dusty | John Bruce Deaven |
 | Kevin | Michael Kearns |
 | Richie | Edward Rambeau |
+| Richie | Eddie Rambeau |
 | Tony | Gerald Grant |
 | Wally | Jake Everett |
 
@@ -291,8 +320,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jim Faber |
+| Costume Designer | Jim Faber |
 | Lighting Design | Edward I Byers |
+| Lighting Designer | Edward I Byers |
 | Scenic Design | Leo B Meyer |
+| Scenic Designer | Leo B Meyer |
 | costume designer | Jim Faber |
 | lighting designer | Edward I Byers |
 | scenic designer | Leo B Meyer |
@@ -301,6 +333,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Fred Walker |
 | Producer | K. G. Prods Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Mark Segal |
@@ -309,6 +342,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Ken Gaston |
+| General Manager | Jim Gordon |
 | Press Representative | Max Eisen |
 | Production Stage Manager | Robert LoBianco |
 | press representative | Max Eisen |
@@ -356,3 +391,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tubstrip](https://en.wikipedia.org/wiki/Tubstrip) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tubstrip-3487): opening-night credits, orchestra and understudies.

@@ -135,6 +135,18 @@ people:
       role: "Lighting Design"
       name: "Craig Miller"
       person_id: "19981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas A Walsh"
+      person_id: "104330"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Merrily Murray Walsh"
+      person_id: "78295"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
   producers:
     - role: "producer"
       name: "Noel Pearson"
@@ -322,8 +334,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Merrily Murray Walsh |
+| Costume Designer | Merrily Murray Walsh |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | Thomas A Walsh |
+| Scenic Designer | Thomas A Walsh |
 | costume designer | Merrily Murray Walsh |
 | lighting designer | Craig Miller |
 | scenic designer | Thomas A Walsh |
@@ -404,3 +419,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brothers-4236): opening-night credits, orchestra and understudies.

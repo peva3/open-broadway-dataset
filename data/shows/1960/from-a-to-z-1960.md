@@ -272,12 +272,36 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jay Brower"
+      person_id: "53253"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "writing"
       role: "bookwriter"
       name: "Nina Warner Hook"
       person_id: "84991"
     - department: "writing"
       role: "Book Adaptation"
+      name: "Nina Warner Hook"
+      person_id: "84991"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Woody Allen"
+      person_id: "112112"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Farjeon"
+      person_id: "46591"
+    - department: "writing"
+      role: "Book Writer"
       name: "Nina Warner Hook"
       person_id: "84991"
     - department: "direction"
@@ -300,6 +324,10 @@ people:
       role: "Choreographer"
       name: "Ray Harrison"
       person_id: "91530"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tom Hansen"
+      person_id: "105430"
     - department: "design"
       role: "scenic designer"
       name: "Fred Voelpel"
@@ -324,6 +352,22 @@ people:
       role: "Hair Design"
       name: "Serge Casal"
       person_id: "99281"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Serge Casal"
+      person_id: "99281"
   producers:
     - role: "producer"
       name: "Carroll Masterson"
@@ -337,6 +381,9 @@ people:
     - role: "Producer"
       name: "Harris Masterson"
       person_id: "43654"
+    - role: "Assistant to the Producer"
+      name: "Irl Mowery"
+      person_id: "48649"
   crew:
     - role: "general manager"
       name: "Al Goldin"
@@ -371,6 +418,9 @@ people:
     - role: "Press Representative"
       name: "Jane Randall"
       person_id: "52723"
+    - role: "Assistant Stage Manager"
+      name: "Edwin Aldridge"
+      person_id: "28422"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,8 +563,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Jay Brower, Jonathan Tunick |
+| Music orchestrated by | Jay Brower, Jonathan Tunick |
 | Musical Director | Milton Greene |
 | Vocal Arrangements | Milton Greene |
+| Vocal arrangements by | Milton Greene |
 | dance music arranger | Jack Holmes |
 | orchestrator | Jay Brower |
 | vocal music arranger | Milton Greene |
@@ -523,6 +575,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Tom Hansen |
 | Choreographer | Ray Harrison |
 | Director | Christopher Hewett |
 | associate director | Tom Hansen |
@@ -534,9 +587,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Hair Design | Serge Casal |
+| Hair Designer | Serge Casal |
 | Lighting Design | Fred Voelpel |
+| Lighting Designer | Fred Voelpel |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 | hair designer | Serge Casal |
 | scenic designer | Fred Voelpel |
 
@@ -544,6 +601,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Irl Mowery |
 | Producer | Carroll Masterson, Harris Masterson |
 | assistant to the producer | Irl Mowery |
 | producer | Carroll Masterson |
@@ -552,6 +610,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edwin Aldridge |
 | General Manager | Al Goldin |
 | General Press Representative | Irvin Dorfman |
 | Press Representative | Jane Randall |
@@ -615,3 +674,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [From A to Z](https://en.wikipedia.org/wiki/From_A_to_Z) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/from-a-to-z-2201): opening-night credits, orchestra and understudies.

@@ -30,147 +30,217 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
-      performer: "Douglas Allen"
-      person_id: "pbd-douglasallen"
+    - character: "Times Remembered"
+      performer: "Stanley Adams"
+      person_id: "100834"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "One of 'Les Boys'"
+      performer: "Douglas Allen"
+      person_id: "ibdbp-douglasallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
       performer: "Jonelle Allen"
       person_id: "59224"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Leonard Bernstein"
       person_id: "66345"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "One of 'Les Boys'"
       performer: "Kenneth Carr"
       person_id: "63307"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Jan Clayton"
       person_id: "52384"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Clifton Davis"
       person_id: "19128"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Times Remembered"
       performer: "Agnes de+Mille"
       person_id: "1397"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "One of 'Les Boys'"
       performer: "Ed Dixon"
       person_id: "26549"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Helen Gallagher"
       person_id: "45199"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
+      performer: "John Green"
+      person_id: "ibdbp-johngreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Times Remembered"
+      performer: "William Hammerstein"
+      person_id: "110796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Avind Harum"
+      person_id: "7836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
       performer: "Alexis Hoff"
       person_id: "2809"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Celeste Holm"
       person_id: "15706"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Richard Kiley"
       person_id: "92876"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Compere"
+      performer: "Leo Lerman"
+      person_id: "ibdbp-leolerman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gordon MacRae"
+      person_id: "41312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Times Remembered"
+      performer: "Armina Marshall"
+      person_id: "6666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
       performer: "Mary Martin"
       person_id: "76066"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Times Remembered"
+      performer: "James A Michener"
+      person_id: "51135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
       performer: "Pamela Myers"
       person_id: "86664"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Gene Nelson"
       person_id: "37999"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "One of 'Les Boys'"
       performer: "Frank Newell"
       person_id: "35808"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Tricia O'Neil"
       person_id: "106165"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "John Reardon"
       person_id: "58413"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Terry Saunders"
       person_id: "103582"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
+      performer: "Bobby Short"
+      person_id: "12336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joanna Simon"
+      person_id: "ibdbp-joannasimon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
       performer: "Benay Venuta"
       person_id: "9355"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
+    - character: "Performer"
       performer: "Walter Willison"
       person_id: "109369"
       billing: null
@@ -185,9 +255,86 @@ people:
       role: "lyricist"
       name: "Richard Rodgers"
       person_id: "93093"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Musical Director"
+      name: "Colin Romoff"
+      person_id: "19336"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+  producers:
+    - role: "Producer"
+      name: "Friends of the Theatre & Music Collection of the Museum of the City of New York"
+      person_id: "ibdbp-friendsofthetheatremusiccollectionofthemuseumofthecityofnewy"
+    - role: "Producer"
+      name: "Anna Sosenko"
+      person_id: "5697"
+  crew:
+    - role: "Stage Manager"
+      name: "Preston Fischer"
+      person_id: "90385"
+    - role: "Assistant Stage Manager"
+      name: "Robert Schear"
+      person_id: "94783"
+    - role: "Assistant Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Colin Romoff"
+      person_id: "19336"
+      chair: null
+    - instrument: "Piano"
+      performer: "Andrew Ackers"
+      person_id: "ibdbp-andrewackers"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Romoff"
+      person_id: "ibdbp-richardromoff"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Charles Macey"
+      person_id: "ibdbp-charlesmacey"
+      chair: null
+    - instrument: "Drums"
+      performer: "Ted Sommer"
+      person_id: "103284"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -229,8 +376,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -272,27 +417,37 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Unnamed role | Terry Saunders |
-| Unnamed role | Tricia O'Neil |
-| Unnamed role | Walter Willison |
-| Unnamed role | Agnes de+Mille |
-| Unnamed role | Celeste Holm |
-| Unnamed role | Clifton Davis |
-| Unnamed role | Ed Dixon |
-| Unnamed role | Alexis Hoff |
-| Unnamed role | Frank Newell |
-| Unnamed role | Gene Nelson |
-| Unnamed role | Helen Gallagher |
-| Unnamed role | Jan Clayton |
-| Unnamed role | John Reardon |
-| Unnamed role | Jonelle Allen |
-| Unnamed role | Kenneth Carr |
-| Unnamed role | Leonard Bernstein |
-| Unnamed role | Mary Martin |
-| Unnamed role | Pamela Myers |
-| Unnamed role | Richard Kiley |
-| Unnamed role | Benay Venuta |
-| Unnamed role | Douglas Allen |
+| Compere | Leo Lerman |
+| Dancer | Alexis Hoff |
+| Dancer | Avind Harum |
+| One of 'Les Boys' | Ed Dixon |
+| One of 'Les Boys' | Frank Newell |
+| One of 'Les Boys' | Kenneth Carr |
+| One of 'Les Boys' | Douglas Allen |
+| Performer | Terry Saunders |
+| Performer | Tricia O'Neil |
+| Performer | Walter Willison |
+| Performer | Bobby Short |
+| Performer | Celeste Holm |
+| Performer | Clifton Davis |
+| Performer | Gene Nelson |
+| Performer | Gordon MacRae |
+| Performer | Helen Gallagher |
+| Performer | Jan Clayton |
+| Performer | John Reardon |
+| Performer | Jonelle Allen |
+| Performer | Leonard Bernstein |
+| Performer | Mary Martin |
+| Performer | Pamela Myers |
+| Performer | Richard Kiley |
+| Performer | Benay Venuta |
+| Performer | Joanna Simon |
+| Performer | John Green |
+| Times Remembered | Stanley Adams |
+| Times Remembered | William Hammerstein |
+| Times Remembered | Agnes de+Mille |
+| Times Remembered | James A Michener |
+| Times Remembered | Armina Marshall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -312,27 +467,45 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Lorenz Hart, Martin Charnin, Oscar Hammerstein II, Richard Rodgers |
+| Musical Director | Colin Romoff |
 | lyricist | Richard Rodgers |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Donald Saddler |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Designer | Beverly Emmons, Jules Fisher |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Anna Sosenko, Friends of the Theatre & Music Collection of the Museum of the City of New York |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Philip Cusack, Robert Schear |
+| Press Representative | Martin Shwartz, Seymour Krawitz |
+| Stage Manager | Preston Fischer |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Richard Romoff |
+| Drums | Ted Sommer |
+| Guitar | Charles Macey |
+| Piano | Andrew Ackers, Colin Romoff |
 
 ## Other Credits
 
@@ -361,8 +534,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -374,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-celebration-of-richard-rodgers-3649): opening-night credits, orchestra and understudies.

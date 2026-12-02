@@ -539,6 +539,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Artful Dodger"
+      performer: "Paul Kroll"
+      person_id: "pbp-paulkroll"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Sowerberry"
+      performer: "Ruth Maynard"
+      person_id: "97310"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver Twist"
+      performer: "Blaise Morton"
+      person_id: "pbp-blaisemorton"
+      covers: null
+      start: null
+      end: null
+    - character: "Fagin"
+      performer: "Robin Ramsay"
+      person_id: "95171"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Sikes"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      covers: null
+      start: null
+      end: null
+    - character: "The Artful Dodger"
+      performer: "Malcolm Taylor"
+      person_id: "71790"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Corney, Mrs. Sowerberry"
+      performer: "Ann Tell"
+      person_id: "5443"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -586,10 +628,26 @@ people:
       role: "Orchestrator"
       name: "Eric Rogers"
       person_id: "31238"
+    - department: "music"
+      role: "Composer"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Eric Rogers"
+      person_id: "31238"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lionel Bart"
+      person_id: "67897"
     - department: "direction"
       role: "assistant to the director"
       name: "Larry Oaks"
@@ -602,6 +660,10 @@ people:
       role: "Director"
       name: "Peter Coe"
       person_id: "89070"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Larry Oaks"
+      person_id: "64765"
     - department: "design"
       role: "lighting designer"
       name: "John Wyckham"
@@ -620,6 +682,18 @@ people:
       person_id: "99145"
     - department: "design"
       role: "Lighting Design"
+      name: "John Wyckham"
+      person_id: "58866"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Wyckham"
       person_id: "58866"
   producers:
@@ -696,6 +770,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1021,10 +1101,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1128,21 +1208,28 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bet; Charlotte Sowerberry | Lesley Hunt | Understudy/Swing |
 | Bill Sikes | Jed Allan | Understudy/Swing |
+| Bill Sikes | Michael Roberts | Understudy/Swing |
 | Dr. Grimwig | John M Kimbro | Understudy/Swing |
 | Fagin | Barry Humphries | Understudy/Swing |
 | Fagin | Richard Miller | Understudy/Swing |
+| Fagin | Robin Ramsay | Understudy/Swing |
 | Mr. Brownlow | Allan Lokos | Understudy/Swing |
 | Mr. Bumble | John Call | Understudy/Swing |
 | Mr. Sowerberry | Ray Tudor | Understudy/Swing |
 | Mrs. Bedwin; Old Sally | Ruth Ramsey | Understudy/Swing |
 | Mrs. Corney | Helena Carroll | Understudy/Swing |
+| Mrs. Corney, Mrs. Sowerberry | Ann Tell | Understudy/Swing |
+| Mrs. Sowerberry | Ruth Maynard | Understudy/Swing |
 | Nancy | Maura K Wedge | Understudy/Swing |
 | Nancy; Mrs. Sowerberry | Rae Allen | Understudy/Swing |
 | Noah Claypool | Michael Lamont | Understudy/Swing |
 | Noah Claypool; The Artful Dodger | Johnny Borden | Understudy/Swing |
 | Oliver Twist | Eugene Endon | Understudy/Swing |
 | Oliver Twist | Randy Gaynes | Understudy/Swing |
+| Oliver Twist | Blaise Morton | Understudy/Swing |
 | The Artful Dodger | George Priolo | Understudy/Swing |
+| The Artful Dodger | Malcolm Taylor | Understudy/Swing |
+| The Artful Dodger | Paul Kroll | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1180,6 +1267,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Robert McNamee, Skip Redwine |
+| Composer | Lionel Bart |
+| Lyricist | Lionel Bart |
+| Music orchestrated by | Eric Rogers |
 | Musical Director | Donald Pippin, Milton Rosenstock, Oscar Kosarin, Robert McNamee |
 | Orchestrator | Eric Rogers |
 | assistant conductor | Skip Redwine |
@@ -1191,6 +1281,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Larry Oaks |
 | Director | Peter Coe |
 | assistant to the director | Larry Oaks |
 | director | Peter Coe |
@@ -1200,8 +1291,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sean Kenny |
+| Costume Designer | Sean Kenny |
 | Lighting Design | John Wyckham |
+| Lighting Designer | John Wyckham |
 | Scenic Design | Sean Kenny |
+| Scenic Designer | Sean Kenny |
 | lighting designer | John Wyckham |
 | scenic designer | Sean Kenny |
 
@@ -1216,13 +1310,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Moose Peting |
 | Casting | Alan Shayne, Michael Shurtleff |
 | Company Manager | Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
-| Press Representative | Lila Glaser King |
+| Press Representative | Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Ross Bowman |
 | Stage Manager | Edward Hastings |
 | advertising | Fred Golden |
@@ -1312,5 +1406,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oliver!](https://en.wikipedia.org/wiki/Oliver%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oliver-imperial-theatre-vault-0000006052): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oliver-2976): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

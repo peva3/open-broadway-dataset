@@ -73,6 +73,14 @@ people:
       role: "Lighting Design"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer (by arrangement with)"
       name: "Norma Millay"
@@ -218,7 +226,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Lee Watson |
+| Scenic Designer | Lee Watson |
 | lighting designer | Lee Watson |
 
 ## Producing and Management
@@ -284,3 +294,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-lovely-light-2092): opening-night credits, orchestra and understudies.

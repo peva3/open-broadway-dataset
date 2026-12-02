@@ -123,6 +123,46 @@ people:
       role: "Arrangements and/or orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Overture and other numbers orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Michael Biagi"
+      person_id: "78469"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Randall Biagi"
+      person_id: "pbp-randallbiagi"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Bob Holloway"
+      person_id: "pbp-bobholloway"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Dick Lieb"
+      person_id: "23497"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Michael Reeder"
+      person_id: "pbp-michaelreeder"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Alex Rybeck"
+      person_id: "2542"
+    - department: "music"
+      role: "Arrangements and/or orchestrations by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "director"
       name: "Jeff Calhoun"
@@ -199,6 +239,34 @@ people:
       role: "Sound Design"
       name: "David Dansky"
       person_id: "21658"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Dansky"
+      person_id: "21658"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ann Waugh"
+      person_id: "5457"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Brown"
+      person_id: "56976"
   producers:
     - role: "associate producer"
       name: "David Wolfe"
@@ -218,6 +286,9 @@ people:
     - role: "Associate Producer"
       name: "Phillip Oesterman"
       person_id: "89924"
+    - role: "Associate Producer"
+      name: "David Wolfe"
+      person_id: "22432"
   crew:
     - role: "company manager"
       name: "Alan R Markinson"
@@ -243,6 +314,9 @@ people:
     - role: "General Press Representative"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,8 +436,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements and/or orchestrations | Alex Rybeck, Bob Holloway, Dick Lieb, Harold Wheeler, Michael Biagi, Michael Reeder, Peter Matz, Randall Biagi, Wally Harper |
+| Arrangements and/or orchestrations by | Alex Rybeck, Bob Holloway, Dick Lieb, Harold Wheeler, Michael Biagi, Michael Reeder, Peter Matz, Randall Biagi, Wally Harper |
 | Musical Director | Michael Biagi |
 | Overture and other numbers orchestrated | Don Sebesky |
+| Overture and other numbers orchestrated by | Don Sebesky |
 | musical director | Michael Biagi |
 
 ## Direction and Choreography
@@ -378,10 +454,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | John Brown |
+| Associate Scenic Design | Ann Waugh |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | David Dansky |
+| Sound Designer | David Dansky |
 | costume designer | Willa Kim |
 | lighting designer | Jules Fisher |
 | logo designer | Todd Ruff |
@@ -392,7 +474,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Phillip Oesterman |
+| Associate Producer | David Wolfe, Phillip Oesterman |
 | Producer | James M Nederlander, Pierre Cossette, William E Simon |
 | associate producer | David Wolfe |
 | producer | William E Simon |
@@ -403,7 +485,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Alan R Markinson |
 | General Manager | Stuart Thompson |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Stage Manager | Jay Rabins |
 | company manager | Alan R Markinson |
 | general manager | Stuart Thompson |
@@ -464,4 +546,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tommy-tune-tonite-4701): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

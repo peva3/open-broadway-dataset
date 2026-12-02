@@ -336,6 +336,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Cleopatra"
+      performer: "Linda Martin"
+      person_id: "67790"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -345,6 +351,10 @@ people:
       person_id: "19513"
     - department: "music"
       role: "Incidental Music"
+      name: "Conrad Susa"
+      person_id: "19513"
+    - department: "music"
+      role: "Incidental music by"
       name: "Conrad Susa"
       person_id: "19513"
     - department: "writing"
@@ -407,6 +417,26 @@ people:
       role: "Make-Up Design"
       name: "Esther Teller"
       person_id: "31897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Esther Teller"
+      person_id: "31897"
   producers:
     - role: "producer"
       name: "Gladys Rackmil"
@@ -423,6 +453,9 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Gladys Rackmil"
+      person_id: "40857"
   crew:
     - role: "advertising"
       name: "Hy Jacobs"
@@ -487,6 +520,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Press Representative"
+      name: "Maria Pucci"
+      person_id: "73141"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -622,6 +658,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Apollodorus; Lucius Septimus | Eric Booth | Understudy/Swing |
 | Britannus | Ian Stuart | Understudy/Swing |
 | Charmian; Ftatateeta; Iris | Pawnee Sills | Understudy/Swing |
+| Cleopatra | Linda Martin | Understudy/Swing |
 | Cleopatra | Linda Giannini | Understudy/Swing |
 | Julius Caesar | James Valentine | Understudy/Swing |
 | Nubian Slave | Cain Richards | Understudy/Swing |
@@ -642,6 +679,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Conrad Susa |
+| Incidental music by | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
@@ -657,10 +695,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Make-Up Design | Esther Teller |
+| Make-up Designer | Esther Teller |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Thomas Skelton |
@@ -671,7 +714,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Elliot Martin, Gladys Nederlander, The John F. Kennedy Center for the Performing Arts |
+| Producer | Elliot Martin, Gladys Nederlander, Gladys Rackmil, The John F. Kennedy Center for the Performing Arts |
 | producer | Gladys Rackmil |
 | producer (in association with) | James M Nederlander |
 
@@ -684,7 +727,7 @@ No guest appearances recorded.
 | Casting | Marjorie Martin |
 | Company Manager | James Mennen |
 | General Manager | Leonard A Mulhern, Maurice Schaded |
-| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
+| General Press Representative | Betty Lee Hunt, Maria Cristina Pucci, Maria Pucci |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Ian Stuart, Michael Schaefer |
 | advertising | Hy Jacobs |
@@ -749,3 +792,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Caesar and Cleopatra (play)](https://en.wikipedia.org/wiki/Caesar_and_Cleopatra_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/caesar-and-cleopatra-palace-theatre-vault-0000009159): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/caesar-and-cleopatra-3897): opening-night credits, orchestra and understudies.

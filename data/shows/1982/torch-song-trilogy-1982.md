@@ -192,6 +192,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arnold Beckoff"
+      performer: "Philip Astor"
+      person_id: "pbp-philipastor"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Beckoff"
+      performer: "Donald Corren"
+      person_id: "24211"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -209,6 +221,10 @@ people:
       person_id: "84049"
     - department: "music"
       role: "Incidental Music"
+      name: "Ada Janik"
+      person_id: "690"
+    - department: "music"
+      role: "Incidental music by"
       name: "Ada Janik"
       person_id: "690"
     - department: "writing"
@@ -265,6 +281,22 @@ people:
       person_id: "102831"
     - department: "design"
       role: "Hair Design"
+      name: "Andre Tavernise"
+      person_id: "4557"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mardi Philips"
+      person_id: "72249"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Scott Pinkney"
+      person_id: "99038"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "Hair Designer"
       name: "Andre Tavernise"
       person_id: "4557"
   producers:
@@ -335,6 +367,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -529,10 +564,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -592,7 +627,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alan; David | Christopher Stryker | Understudy/Swing |
+| Arnold Beckoff | Donald Corren | Understudy/Swing |
 | Arnold Beckoff | Richard DeFabees | Understudy/Swing |
+| Arnold Beckoff | Philip Astor | Understudy/Swing |
 | Ed | Peter Ratray | Understudy/Swing |
 | Keyboard understudy | Scott Oakley | Keyboard understudy |
 | Lady Blues | Diane Tarleton | Understudy/Swing |
@@ -621,6 +658,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ada Janik |
+| Incidental music by | Ada Janik |
 | Musical Director | Ned Levy |
 | composer (incidental music) | Ada Janik |
 | music arranger | Ned Levy |
@@ -639,9 +677,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mardi Philips |
+| Costume Designer | Mardi Philips |
 | Hair Design | Andre Tavernise |
+| Hair Designer | Andre Tavernise |
 | Lighting Design | Scott Pinkney |
+| Lighting Designer | Scott Pinkney |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Mardi Philips |
 | hair designer | Andre Tavernise |
 | lighting designer | Scott Pinkney |
@@ -662,7 +704,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Billie McBride |
 | Casting | Hughes / Moss Casting |
 | General Manager | Edward H Davis, Theatre Now, Inc. |
@@ -734,5 +776,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Torch Song Trilogy](https://en.wikipedia.org/wiki/Torch_Song_Trilogy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/torch-song-trilogy-4176): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

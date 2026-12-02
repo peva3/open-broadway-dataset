@@ -341,6 +341,10 @@ people:
       role: "Choreographer"
       name: "Joey McKneely"
       person_id: "56662"
+    - department: "direction"
+      role: "Director"
+      name: "Dan Sullivan"
+      person_id: "20754"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -355,6 +359,14 @@ people:
       person_id: "12901"
     - department: "design"
       role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
       name: "Dan Moses Schreier"
       person_id: "20711"
   producers:
@@ -392,6 +404,12 @@ people:
     - role: "General Press Representative"
       name: "Barlow Hartman"
       person_id: "pbp-barlowhartman"
+    - role: "General Manager"
+      name: "EGS"
+      person_id: "ibdbp-egs"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,7 +552,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Joey McKneely |
-| Director | Daniel Sullivan |
+| Director | Dan Sullivan, Daniel Sullivan |
 | choreographer | Joey McKneely |
 | director | Dan Sullivan |
 
@@ -543,7 +561,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | lighting designer | Brian MacDevitt |
 | sound designer | Dan Moses Schreier |
 
@@ -561,8 +581,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Jim Brandeberry |
-| General Manager | 321 Theatrical Management |
-| General Press Representative | Barlow Hartman |
+| General Manager | 321 Theatrical Management, EGS |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Production Stage Manager | David O'Brien |
 | company manager | Jim Brandeberry |
 | general press representative | Barlow Hartman Public Relations |
@@ -616,3 +636,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/short-talks-on-the-universebroadway-eugene-oneill-theatre-2002): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/short-talks-on-the-universe-13472): opening-night credits, orchestra and understudies.

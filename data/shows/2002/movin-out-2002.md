@@ -471,6 +471,174 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Brenda"
+      performer: "Karine Bageot"
+      person_id: "61872"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda"
+      performer: "Holly Cruikshank"
+      person_id: "47141"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ted Banfalvi"
+      person_id: "pbp-tedbanfalvi"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Timothy W Bish"
+      person_id: "105109"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Body"
+      person_id: "pbp-christopherbody"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stuart Capps"
+      person_id: "101815"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ian Carney"
+      person_id: "pbp-iancarney"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carolyn Doherty"
+      person_id: "15000"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kurt Froman"
+      person_id: "64215"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lisa Gajda"
+      person_id: "67984"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Philip Gardner"
+      person_id: "pbp-philipgardner"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Charlie Neshyba Hodges"
+      person_id: "17225"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Travis Kelley"
+      person_id: "pbp-traviskelley"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marty Lawson"
+      person_id: "75419"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Letendre"
+      person_id: "12895"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mabel Modrono"
+      person_id: "pbp-mabelmodrono"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric Otto"
+      person_id: "31221"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Justin Peck"
+      person_id: "61592"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ron Todorowski"
+      person_id: "95701"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jessica Walker"
+      person_id: "55209"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Vocals"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony, Sergeant O'Leary, Drill Sergeant"
+      performer: "Michael Balderrama"
+      person_id: "78437"
+      covers: null
+      start: null
+      end: null
+    - character: "James"
+      performer: "Chris Body"
+      person_id: "ibdbp-chrisbody"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie, Tony, James"
+      performer: "Cody Green"
+      person_id: "19250"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Vocals"
+      performer: "Henry Haid"
+      person_id: "pbp-henryhaid"
+      covers: null
+      start: null
+      end: null
+    - character: "Lead Vocals"
+      performer: "Darren Holden"
+      person_id: "21325"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda, Judy"
+      performer: "Oriada"
+      person_id: "ibdbp-oriada"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -498,6 +666,18 @@ people:
       role: "Assistant Musical Supervisor"
       name: "David Rosenthal"
       person_id: "22214"
+    - department: "music"
+      role: "Composer"
+      name: "Billy Joel"
+      person_id: "11548"
+    - department: "music"
+      role: "Lyricist"
+      name: "Billy Joel"
+      person_id: "11548"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Billy Joel"
+      person_id: "11548"
     - department: "direction"
       role: "assistant choreographer"
       name: "Scott Wise"
@@ -658,6 +838,90 @@ people:
       role: "Assistant Sound Designer"
       name: "Janet Smith"
       person_id: "52948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ruggles"
+      person_id: "12941"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Swayze"
+      person_id: "pbp-davidswayze"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Lighting Designer / Automated Lighting"
+      name: "Aland Henderson"
+      person_id: "1974"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Amy Solomon"
+      person_id: "4438"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Thomas Hague"
+      person_id: "pbp-thomashague"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Keith Parham"
+      person_id: "63009"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "MAC Cosmetics"
+      person_id: "70888"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Patrick Eichler"
+      person_id: "87172"
   producers:
     - role: "producer"
       name: "James L Nederlander"
@@ -678,6 +942,12 @@ people:
       name: "Clear Channel Entertainment"
       person_id: "18943"
     - role: "Executive Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Scott E. Nederlander"
+      person_id: "ibdbp-scottenederlander"
+    - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
@@ -746,7 +1016,7 @@ people:
       person_id: "56842"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Dance Press Representation"
       name: "Ellen Jacobs"
       person_id: "pbp-ellenjacobs"
@@ -762,6 +1032,27 @@ people:
     - role: "Press Assistant"
       name: "Leslie Papa"
       person_id: "pbp-lesliepapa"
+    - role: "Production Stage Manager"
+      name: "Tom Bartlett"
+      person_id: "105289"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
+    - role: "Press Associate"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Dance Press Representation"
+      name: "Ellen Jacobs Associates"
+      person_id: "ibdbp-ellenjacobsassociates"
+    - role: "Casting"
+      name: "Binder Casting"
+      person_id: "ibdbp-bindercasting"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "trumpet"
       performer: "Barry Danielian"
@@ -838,6 +1129,10 @@ people:
     - instrument: "Keyboard Arrangements"
       performer: "David Rosenthal"
       person_id: "22214"
+      chair: null
+    - instrument: "Bass"
+      performer: "Greg Smith"
+      person_id: "41911"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2165,10 +2460,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2256,10 +2551,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Brenda | Holly Cruikshank | Understudy/Swing |
+| Brenda | Karine Bageot | Understudy/Swing |
 | Brenda | Karine Plantadit | Understudy/Swing |
 | Brenda | Holly Ireland | Understudy/Swing |
+| Brenda, Judy | Oriada | Understudy/Swing |
+| Eddie, Tony, James | Cody Green | Understudy/Swing |
 | James | Alexander Brady | Understudy/Swing |
 | James | Scott Fowler | Understudy/Swing |
+| James | Chris Body | Understudy/Swing |
+| Lead Vocals | Darren Holden | Understudy/Swing |
+| Lead Vocals | Paul Castree | Understudy/Swing |
+| Lead Vocals | Henry Haid | Understudy/Swing |
 | Swing | Aliane Baquerot | Understudy/Swing |
 | Swing | Laurie Kanyok | Understudy/Swing |
 | Swing; Eddie | William Marrie | Understudy/Swing |
@@ -2270,6 +2573,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Sergeant O'Leary/Drill Sergeant | John J Todd | Understudy/Swing |
 | Tony | David Gomez | Understudy/Swing |
 | Tony | Ron DeJesus | Understudy/Swing |
+| Tony, Sergeant O'Leary, Drill Sergeant | Michael Balderrama | Understudy/Swing |
+| Understudy/Swing | Stuart Capps | Understudy/Swing |
+| Understudy/Swing | Timothy W Bish | Understudy/Swing |
+| Understudy/Swing | Brian Letendre | Understudy/Swing |
+| Understudy/Swing | Carolyn Doherty | Understudy/Swing |
+| Understudy/Swing | Charlie Neshyba Hodges | Understudy/Swing |
+| Understudy/Swing | Eric Otto | Understudy/Swing |
+| Understudy/Swing | Jessica Walker | Understudy/Swing |
+| Understudy/Swing | Justin Peck | Understudy/Swing |
+| Understudy/Swing | Kurt Froman | Understudy/Swing |
+| Understudy/Swing | Lisa Gajda | Understudy/Swing |
+| Understudy/Swing | Lorin Latarro | Understudy/Swing |
+| Understudy/Swing | Marty Lawson | Understudy/Swing |
+| Understudy/Swing | Ron Todorowski | Understudy/Swing |
+| Understudy/Swing | Christopher Body | Understudy/Swing |
+| Understudy/Swing | Ian Carney | Understudy/Swing |
+| Understudy/Swing | Mabel Modrono | Understudy/Swing |
+| Understudy/Swing | Philip Gardner | Understudy/Swing |
+| Understudy/Swing | Ted Banfalvi | Understudy/Swing |
+| Understudy/Swing | Travis Kelley | Understudy/Swing |
 | keyboard / alternate piano | Wade Preston | keyboard / alternate piano |
 
 ## Cast Replacements
@@ -2322,7 +2645,10 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Musical Arrangements and Orchestrations | Stuart Malina |
 | Assistant Musical Supervisor | David Rosenthal |
+| Composer | Billy Joel |
+| Lyricist | Billy Joel |
 | Music Orchestrations | Billy Joel |
+| Orchestrator | Billy Joel |
 | lyricist | Billy Joel |
 | orchestrator | Billy Joel |
 | orchestrator (additional orchestrations) | Stuart Malina |
@@ -2342,21 +2668,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mitchell Bloom |
 | Assistant Costume Designer | Mitchell Bloom |
+| Assistant Lighting Design | Hilary Manners, Karen Spahn, Keith Parham, Michelle Habeck, Thomas Hague |
 | Assistant Lighting Designer | Hilary Manners, Karen Spahn, Keith Parham, Michelle Habeck, Thomas Hague |
+| Assistant Scenic Design | Emily Beck |
 | Assistant Set Designer | Emily Beck |
+| Assistant Sound Design | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
+| Associate Costume Design | Rory Powers |
 | Associate Costume Designer | Rory Powers |
+| Associate Hair Design | Amy Solomon |
 | Associate Hair Designer | Amy Solomon |
+| Associate Lighting Design | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
+| Associate Lighting Designer / Automated Lighting | Aland Henderson |
 | Associate Lighting Designer/Automated Lighting | Aland Henderson |
+| Associate Scenic Design | David Swayze |
 | Associate Set Designer | David Swayze |
 | Costume Design | Suzy Benzinger |
+| Costume Designer | Suzy Benzinger |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | MAC Cosmetics, Patrick Eichler |
+| Make-up Designer | MAC Cosmetics, Patrick Eichler |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Brian Ruggles, Peter Fitzgerald |
+| Sound Designer | Brian Ruggles, Peter J Fitzgerald |
 | assistant costume designer | Mitchell Bloom |
 | assistant lighting designer | Karen Spahn |
 | assistant scenic designer | Emily Beck |
@@ -2376,25 +2717,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Emanuel Azenberg |
-| Producer | Clear Channel Entertainment, Hal Luftig, James L Nederlander, Scott Nederlander, Terry Allen Kramer |
+| Producer | Clear Channel Entertainment, Emanuel Azenberg, Hal Luftig, James L Nederlander, Scott E. Nederlander, Scott Nederlander, Terry Allen Kramer |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jason Ferguson, Shelley Ott |
 | Assistant Stage Manager | Gregory Victor |
-| Casting | Jay Binder, Sarah Prosser |
+| Casting | Binder Casting, Jay Binder, Sarah Prosser |
 | Company Manager | Sean Free |
-| Dance Press Representation | Ellen Jacobs |
+| Dance Press Representation | Ellen Jacobs, Ellen Jacobs Associates |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
 | Press Assistant | Leslie Papa |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
-| Production Stage Manager | Thomas A Bartlett |
+| Press Associate | Bill Coyle, Joe Perrotta |
+| Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman |
+| Production Stage Manager | Thomas A Bartlett, Tom Bartlett |
 | Stage Manager | Kim Vernace |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Shelley Ott |
@@ -2411,6 +2753,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Greg Smith |
 | Bass/Back-up Vocals | Greg Smith |
 | Classical Piano Performance | Stuart Malina |
 | Drums | Chuck Bürgi |
@@ -2531,6 +2874,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/movin-out-13368): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

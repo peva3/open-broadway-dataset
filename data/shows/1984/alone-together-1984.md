@@ -171,6 +171,18 @@ people:
       role: "Lighting Design"
       name: "Arden Fingerhut"
       person_id: "6499"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -224,6 +236,9 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
+    - role: "Casting"
+      name: "Stuart Howard Associates"
+      person_id: "101839"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,8 +366,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Jane Greenwood |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Karl Eigsti |
@@ -371,7 +389,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Attisano Levine, Inc. |
-| Casting | Stuart Howard Associates Ltd. |
+| Casting | Stuart Howard Associates, Stuart Howard Associates Ltd. |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Mark Goldstaub Public Relations |
 | Production Stage Manager | Larry Forde |
@@ -427,3 +445,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/alone-together-4349): opening-night credits, orchestra and understudies.

@@ -68,6 +68,10 @@ people:
       role: "Playwright"
       name: "DL Coburn"
       person_id: "20397"
+    - department: "writing"
+      role: "Writer"
+      name: "DL Coburn"
+      person_id: "20397"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
@@ -140,6 +144,42 @@ people:
       role: "Assistant Set Designer"
       name: "Maruti Evans"
       person_id: "pbp-marutievans"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kristen Robinson"
+      person_id: "pbp-kristenrobinson"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
   producers:
     - role: "producer (in association with)"
       name: "Ron Simons"
@@ -186,6 +226,9 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Ostar"
+      person_id: "ibdbp-ostar"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -218,6 +261,15 @@ people:
       name: "Kelly Guiod"
       person_id: "pbp-kellyguiod"
     - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra:
@@ -450,15 +502,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Maruti Evans |
 | Assistant Set Designer | Maruti Evans |
+| Associate Costume Design | Dede Ayite |
 | Associate Costume Designer | Dede Ayite |
+| Associate Lighting Design | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
+| Associate Scenic Design | Kristen Robinson |
 | Associate Set Designer | Kristen Robinson |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic & Costume Design | Riccardo Hernandez |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | costume and scenic designer | Riccardo Hernandez |
 | lighting designer | Jules Fisher |
 | sound designer | David Van+Tieghem |
@@ -467,7 +527,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bob Boyett, Eric Falkenstein, Ira Pittelman, Jamie deRoy, Jon Bierman, Marianne Mills, Ostar Productions, Philip Geier, Roy Furman, Ruth Hendel, Sanford Robertson, The Shubert Organization, Wendy Federman |
+| Producer | Bob Boyett, Eric Falkenstein, Ira Pittelman, Jamie deRoy, Jon Bierman, Marianne Mills, Ostar, Ostar Productions, Philip Geier, Roy Furman, Ruth Hendel, Sanford Robertson, The Shubert Organization, Wendy Federman |
 | producer | Sanford Robertson |
 | producer (in association with) | Ron Simons |
 
@@ -475,11 +535,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Company Manager | Jeff Klein |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Kelly Guiod |
+| Marketing | Serino Coyne |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Kelly Guiod |
 | Production Stage Manager | Jill Cordle |
 | Props & Set Dressing | Faye Armon-Troncoso |
 | Stage Manager | Morgan R Holbrook |
@@ -548,5 +610,6 @@ While playing their games of gin, they engage in lengthy conversations about the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000014119): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-gin-game-500650): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

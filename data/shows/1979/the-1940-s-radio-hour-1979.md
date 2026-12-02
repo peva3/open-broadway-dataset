@@ -374,6 +374,14 @@ people:
       role: "Vocal Arrangements"
       name: "Paul Schierhorn"
       person_id: "87971"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gary S Fagin"
+      person_id: "37759"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Paul Schierhorn"
+      person_id: "87971"
     - department: "writing"
       role: "bookwriter"
       name: "Walton Jones"
@@ -442,6 +450,30 @@ people:
       role: "Make-Up Design"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Jujamcyn Productions"
@@ -461,6 +493,12 @@ people:
     - role: "Producer"
       name: "Roger Berlind"
       person_id: "95353"
+    - role: "Producer"
+      name: "Jujamcyn Theaters (under the direction of Richard G. Wolff, President)"
+      person_id: "ibdbp-jujamcyntheatersunderthedirectionofrichardgwolffpresident"
+    - role: "Producer"
+      name: "Joseph P Harris"
+      person_id: "59899"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -510,6 +548,12 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Production Stage Manager"
+      name: "Ed Aldridge"
+      person_id: "26521"
+    - role: "Advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -772,9 +816,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Paul Schierhorn |
 | Music Orchestrations | Gary S Fagin |
+| Music orchestrated by | Gary S Fagin |
 | Musical Director | Stanley Lebowsky |
 | Musical Supervisor | Stanley Lebowsky |
 | Vocal Arrangements | Paul Schierhorn |
+| Vocal arrangements by | Paul Schierhorn |
 | musical director | Thommie Walsh |
 | orchestrator | Gary S Fagin |
 | vocal music arranger | Paul Schierhorn |
@@ -792,11 +838,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Make-Up Design | Angela Gari |
+| Make-up Designer | Angela Gari |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Tharon Musser |
@@ -808,20 +860,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ira Bernstein, Joseph Harris, Jujamcyn Theaters, Richard G Wolff, Roger Berlind |
+| Producer | Ira Bernstein, Joseph Harris, Joseph P Harris, Jujamcyn Theaters, Jujamcyn Theaters (under the direction of Richard G. Wolff, President), Richard G Wolff, Roger Berlind |
 | producer | Jujamcyn Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | J Walter Thompson, The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | James Lockhart |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Bell |
 | General Manager | Frank Scardino |
 | General Press Representative | The Merlin Group, Ltd. |
-| Production Stage Manager | Edwin Aldridge |
+| Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Craig Jacobs |
 | advertising | J Walter Thompson |
 | assistant stage manager | James Lockhart |
@@ -890,4 +942,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 1940's Radio Hour](https://en.wikipedia.org/wiki/The_1940%27s_Radio_Hour) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-1940s-radio-hour-3811): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

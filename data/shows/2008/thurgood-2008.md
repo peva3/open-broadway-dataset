@@ -49,6 +49,10 @@ people:
       role: "Playwright"
       name: "George Stevens Jr."
       person_id: "39441"
+    - department: "writing"
+      role: "Writer"
+      name: "George Stevens Jr."
+      person_id: "39441"
     - department: "direction"
       role: "assistant director"
       name: "Cat Williams"
@@ -145,6 +149,30 @@ people:
       role: "Assistant Projection Design"
       name: "Shawn E Boyle"
       person_id: "99586"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine McCarthy"
+      person_id: "28909"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Randolph S Briggs"
+      person_id: "91337"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -200,6 +228,12 @@ people:
     - role: "Producer"
       name: "Amy Nederlander"
       person_id: "pbp-amynederlander"
+    - role: "Producer"
+      name: "Bill Rollnick/Nancy Ellison Rollnick"
+      person_id: "ibdbp-billrollnicknancyellisonrollnick"
+    - role: "Producer"
+      name: "Daryl Roth/Debra Black"
+      person_id: "ibdbp-darylrothdebrablack"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -255,6 +289,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Barbara Eliran"
+      person_id: "8205"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Advertising"
+      name: "Sasha DeFazio"
+      person_id: "98849"
+    - role: "Press Representative"
+      name: "Fifteen Minutes PR"
+      person_id: "ibdbp-fifteenminutespr"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,10 +517,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -545,10 +594,16 @@ No music credits recorded.
 | Associate Scenic Design | Warren Karp |
 | Associate Sound Design | Christopher Cronin |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Brian Nason |
+| Lighting Designer | Brian Nason |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine McCarthy |
+| Projection Programmer | Randolph S Briggs |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | Sound Design | Ryan Rumery |
+| Sound Designer | Ryan Rumery |
 | assistant costume designer | Christina Bullard |
 | assistant lighting designer | Michael Barczys |
 | assistant projection designer | Shawn E Boyle |
@@ -564,7 +619,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Amy Nederlander, Bill Rollnick, Daryl Roth, Debra Black, Eric Falkenstein, JAM Theatricals, James D'Orta, Jamie deRoy, Lawrence Horowitz, Matt Murphy, Max OnStage, Nancy Ellison Rollnick, Roy Furman, The Shubert Organization, Vernon Jordan |
+| Producer | Amy Nederlander, Bill Rollnick, Bill Rollnick/Nancy Ellison Rollnick, Daryl Roth, Daryl Roth/Debra Black, Debra Black, Eric Falkenstein, JAM Theatricals, James D'Orta, Jamie deRoy, Lawrence Horowitz, Matt Murphy, Max OnStage, Nancy Ellison Rollnick, Roy Furman, The Shubert Organization, Vernon Jordan |
 | producer | JAM Theatricals |
 | producer (in association with) | Ostar Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -573,12 +628,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Barbara Eliran, Eliran Murphy Group, Jon Bierman, Sasha DeFazio, The Eliran Murphy Group, Ltd. |
 | Company Manager | Dwayne Mann |
 | General Manager | Alan Wasser, Allan Williams |
 | General Press Representative | Fifteen Minutes Public Relations |
 | Marketing | Type A Marketing |
-| Press Representative | Clifton Guterman, Cory Martin, Pete Sanders |
+| Press Representative | Clifton Guterman, Cory Martin, Fifteen Minutes PR, Pete Sanders |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Marti McIntosh |
 | Stage Manager | Bernita Robinson |
@@ -656,6 +711,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thurgood (play)](https://en.wikipedia.org/wiki/Thurgood_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/thurgood-booth-theatre-vault-0000001655): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/thurgood-471162): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

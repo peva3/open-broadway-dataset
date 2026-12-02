@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Romain"
+      performer: "Hugh O'Brian"
+      person_id: "ibdbp-hughobrian"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Nina Kacew"
       performer: "Eugenia Rawls"
@@ -270,6 +277,10 @@ people:
       role: "Incidental Music"
       name: "Charles Paul"
       person_id: "pbp-charlespaul"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles Paul"
+      person_id: "pbp-charlespaul"
     - department: "writing"
       role: "playwright"
       name: "Samuel Taylor"
@@ -306,6 +317,18 @@ people:
       role: "Costume Design"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -449,6 +472,7 @@ No pre-Broadway engagement recorded.
 | Rene Bouchard | Tim O'Connor |
 | Rinaldi | Jack Bittner |
 | Romain | Hugh O'Brien |
+| Romain | Hugh O'Brian |
 | Second Schoolboy | Peter De Visé |
 | The Adolescent | Rex Thompson |
 | The Boy | Claude Gersene |
@@ -481,6 +505,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Charles Paul |
+| Incidental music by | Charles Paul |
 
 ## Direction and Choreography
 
@@ -494,8 +519,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Donald Oenslager |
 
@@ -560,3 +588,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [First Love (play)](https://en.wikipedia.org/wiki/First_Love_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/first-love-2908): opening-night credits, orchestra and understudies.

@@ -373,6 +373,18 @@ people:
       role: "Music Orchestrator"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
@@ -381,6 +393,10 @@ people:
       role: "source material (based on novel)"
       name: "Patrick Dennis"
       person_id: "87168"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "associate choreographer"
       name: "Cynthia Onrubia"
@@ -461,6 +477,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -529,6 +553,42 @@ people:
       role: "Assistant Sound Design"
       name: "Simon Mathews"
       person_id: "pbp-simonmathews"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jan Hartley"
+      person_id: "pbp-janhartley"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig Rubin"
+      person_id: "ibdbp-jeannekoenigrubin"
+    - department: "design"
+      role: "Associate Moving Lights Designer"
+      name: "Josh Weitzman"
+      person_id: "60331"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Simon Matthews"
+      person_id: "100289"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -536,6 +596,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -582,6 +645,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "woodwind"
       performer: "Dan Willis"
@@ -926,10 +992,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1030,8 +1096,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Robert Berman |
+| Composer | Cy Coleman |
 | Conductor | David Chase |
+| Lyricist | Carolyn Leigh |
 | Music Orchestrator | Harold Wheeler |
+| Music orchestrated by | Harold Wheeler |
 | Musical Director | David Chase |
 | composer | Cy Coleman |
 | conductor | David Chase |
@@ -1047,10 +1116,11 @@ No guest appearances recorded.
 | Associate Director | Cynthia Onrubia |
 | Choreographer | Rob Marshall |
 | Director | Rob Marshall |
-| Roundabout Administrative Director | Sydney Beers |
+| Roundabout Administrative Director | Sydney Beers, Sydney Davolos |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Associate | Jim Carnahan |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
@@ -1069,15 +1139,22 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Susan Ruddie |
 | Assistant Lighting Design | Michael O'Connor |
-| Assistant Sound Design | Simon Mathews |
-| Associate Lighting Design | Jeanne Koenig |
+| Assistant Sound Design | Simon Mathews, Simon Matthews |
+| Associate Lighting Design | Jeanne Koenig, Jeanne Koenig Rubin |
+| Associate Moving Lights Designer | Josh Weitzman |
 | Associate Scenic Design | Robert Bissinger |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Projection Design | Jan Hartley |
+| Projection Designer | Jan Hartley |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | Ann Hould Ward |
 | hair designer | David Brian Brown |
 | lighting designer | Kenneth Posner |
@@ -1089,7 +1166,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
@@ -1099,7 +1176,7 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Company Manager | Peilin Chou |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Lisa Arkin |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Lisa Arkin |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | David Sugarman |
@@ -1213,6 +1290,7 @@ Five …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/little-me-4871): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

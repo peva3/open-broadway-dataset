@@ -523,6 +523,10 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "William Wycherley"
@@ -555,6 +559,10 @@ people:
       role: "Assistant Director"
       name: "Tim Ward"
       person_id: "105009"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Timothy Ward"
+      person_id: "105112"
     - department: "design"
       role: "associate designer"
       name: "James F Göhl"
@@ -579,6 +587,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -586,6 +606,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofherbertbla"
   crew:
     - role: "press representative"
       name: "Barry Hyams"
@@ -797,13 +820,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Tim Ward |
+| Assistant Director | Tim Ward, Timothy Ward |
 | Choreographer | David Sullivan |
 | Director | Robert Symonds |
 | assistant director | Timothy Ward |
@@ -815,8 +839,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | James Hart Stearns |
+| Scenic Designer | James Hart Stearns |
 | associate designer | James F Göhl |
 | costume designer | James Hart Stearns |
 | lighting designer | Jean Rosenthal |
@@ -825,7 +852,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Herbert Blau and Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -883,3 +910,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Country Wife](https://en.wikipedia.org/wiki/The_Country_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-country-wife-3272): opening-night credits, orchestra and understudies.

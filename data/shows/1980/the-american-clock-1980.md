@@ -276,6 +276,10 @@ people:
       role: "Incidental Music"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Dennis"
+      person_id: "93980"
     - department: "writing"
       role: "playwright"
       name: "Arthur Miller"
@@ -322,6 +326,22 @@ people:
       person_id: "84161"
     - department: "design"
       role: "Hair Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Hair Designer"
       name: "Charles LoPresto"
       person_id: "16654"
   producers:
@@ -389,6 +409,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Al Isaac"
+      person_id: "1606"
+    - role: "Stage Manager"
+      name: "Jane Neufeld"
+      person_id: "52705"
+    - role: "General Press Representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -549,6 +581,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Robert Dennis |
+| Incidental music by | Robert Dennis |
 | composer (incidental music) | Robert Dennis |
 
 ## Direction and Choreography
@@ -563,9 +596,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Wojewodski |
+| Costume Designer | Robert Wojewodski |
 | Hair Design | Charles LoPresto |
+| Hair Designer | Charles LoPresto |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Robert Wojewodski |
 | hair designer | Charles LoPresto |
 | lighting designer | Neil Peter Jampolis |
@@ -584,13 +621,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Lynn Kressel |
-| Company Manager | Al J Isaac |
+| Company Manager | Al Isaac, Al J Isaac |
 | General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Joe Wolhandler |
+| General Press Representative | Joe Wolhandler, Joe Wolhandler Associates |
 | Production Stage Manager | Robert LoBianco |
-| Stage Manager | Jane E Neufeld |
+| Stage Manager | Jane E Neufeld, Jane Neufeld |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Lynn Kressel |
 | company manager | Al Isaac |
@@ -648,4 +685,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The American Clock](https://en.wikipedia.org/wiki/The_American_Clock) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-american-clock-4079): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -144,6 +144,22 @@ people:
       role: "Sound Design"
       name: "Ken Huncovsky"
       person_id: "63170"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Judy Rasmuson"
+      person_id: "60809"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Huncovsky"
+      person_id: "63170"
   producers:
     - role: "producer"
       name: "Charles H Duggan"
@@ -203,6 +219,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Tour General Manager"
+      name: "Shyrl Ponder"
+      person_id: "100006"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,9 +400,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Linda Fisher |
+| Costume Designer | Linda Fisher |
 | Lighting Design | Judy Rasmuson |
+| Lighting Designer | Judy Rasmuson |
 | Scenic Design | Loren Sherman |
+| Scenic Designer | Loren Sherman |
 | Sound Design | Ken Huncovsky |
+| Sound Designer | Ken Huncovsky |
 | costume designer | Linda Fisher |
 | lighting designer | Judy Rasmuson |
 | scenic designer | Loren Sherman |
@@ -391,13 +423,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Robert Tolaro |
 | Company Manager | Carla McQueen |
-| General Manager | Marvin A Krauss, Shyrl Ponder |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc., Shyrl Ponder |
+| Press Associate | Glenna Freedman |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Manager | J A Reedquist |
 | Production Stage Manager | Peter A Still |
+| Tour General Manager | Shyrl Ponder |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Robert Tolaro |
 | company manager | Carla McQueen |
@@ -463,5 +497,6 @@ The plot of A Tuna Christmas centers on the town's annual Christmas Yard Display
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Tuna Christmas](https://en.wikipedia.org/wiki/A_Tuna_Christmas) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-tuna-christmas-booth-theatre-vault-0000001676): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-tuna-christmas-4280): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

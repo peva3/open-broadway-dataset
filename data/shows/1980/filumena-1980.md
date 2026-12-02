@@ -247,6 +247,22 @@ people:
       role: "Hair Design"
       name: "Bobby Abbott"
       person_id: "12235"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raimonda Gaetani"
+      person_id: "90969"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raimonda Gaetani"
+      person_id: "90969"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Bobby Abbott"
+      person_id: "12235"
   producers:
     - role: "producer"
       name: "Danny O'Donovan"
@@ -345,6 +361,15 @@ people:
     - role: "Press Assistant"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "General Manager"
+      name: "William Court Cohen"
+      person_id: "ibdbp-williamcourtcohen"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Assistant"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -492,9 +517,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raimonda Gaetani |
+| Costume Designer | Raimonda Gaetani |
 | Hair Design | Bobby Abbott |
+| Hair Designer | Bobby Abbott |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Raimonda Gaetani |
+| Scenic Designer | Raimonda Gaetani |
 | hair designer | Bobby Abbott |
 | lighting designer | Thomas Skelton |
 | scenic designer | Raimonda Gaetani |
@@ -512,14 +541,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Dorie DonVito |
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Terence Erkkila |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen, William Court Cohen |
 | General Press Representative | Seymour Krawitz |
-| Press Assistant | Scott H. Mauro |
+| Press Assistant | Scott H. Mauro, Scott Mauro |
 | Press Representative | Patricia Krawitz |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Robert Rigamonti |
@@ -583,3 +612,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Filumena Marturano](https://en.wikipedia.org/wiki/Filumena_Marturano) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/filumena-3683): opening-night credits, orchestra and understudies.

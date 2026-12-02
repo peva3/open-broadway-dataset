@@ -247,6 +247,38 @@ people:
       role: "Associate Lighting Designer"
       name: "Daniel L. Walker"
       person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Murray"
+      person_id: "84155"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Neil Murray"
+      person_id: "84155"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Malcolm Rippeth"
+      person_id: "71785"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Gemma Carrington"
+      person_id: "pbp-gemmacarrington"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
   producers:
     - role: "producer (in association with)"
       name: "Dafydd Rogers"
@@ -324,6 +356,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager Assistant"
+      name: "David Solomon"
+      person_id: "22299"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -559,10 +600,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -663,11 +704,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Designer | Michael Clark |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design | Michael Clark |
 | Costume Design | Neil Murray |
+| Costume Designer | Neil Murray |
 | Lighting Design | Malcolm Rippeth |
+| Lighting Designer | Malcolm Rippeth |
 | Projection Design | Gemma Carrington, Jon Driscoll |
+| Projection Designer | Gemma Carrington, Jon Driscoll |
+| Scenic Designer | Neil Murray |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
 | associate scenic designer | Michael Clark |
 | costume designer | Neil Murray |
 | lighting designer | Malcolm Rippeth |
@@ -689,14 +737,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
+| Company Manager Assistant | David Solomon |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jon Krause |
 | U.K. Casting | Sam Jones |
-| U.S. Casting | Jim Carnahan, Stephen Kopel |
+| U.S. Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel |
 | casting (u.k.) | Sam Jones |
 | casting (u.s.) | Stephen Kopel |
 | company manager | Denise Cooper |
@@ -787,6 +836,7 @@ A parallel subplot involves the interactions of the station and refreshment room
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brief Encounter](https://en.wikipedia.org/wiki/Brief_Encounter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/brief-encounter-488164): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

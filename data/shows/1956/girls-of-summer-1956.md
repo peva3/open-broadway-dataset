@@ -138,6 +138,18 @@ people:
       role: "Lighting Design"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenn Barr"
+      person_id: "63272"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -320,8 +332,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenn Barr |
+| Costume Designer | Kenn Barr |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Kenn Barr |
 | lighting designer | Lee Watson |
 | scenic designer | Boris Aronson |
@@ -396,3 +411,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Girls of Summer](https://en.wikipedia.org/wiki/Girls_of_Summer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/girls-of-summer-2586): opening-night credits, orchestra and understudies.

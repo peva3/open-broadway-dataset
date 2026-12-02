@@ -96,6 +96,22 @@ people:
       role: "Miss Hagen's hair design"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lester Polakov"
+      person_id: "66863"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Miss Hagen's hair design by"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -155,6 +171,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Mitch Erickson"
+      person_id: "81165"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,9 +290,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Miss Hagen's hair design | Patrik D Moreton |
+| Miss Hagen's hair design by | Patrik D Moreton |
 | Scenic Design | Lester Polakov |
+| Scenic Designer | Lester Polakov |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Pat Collins |
 | scenic designer | Lester Polakov |
@@ -295,7 +318,7 @@ No music credits recorded.
 | General Manager | GRQ Productions, Ltd., Manny Kladitis |
 | General Press Representative | Merle Debuskey |
 | Press Representative | William Schelble |
-| Production Stage Manager | Mitchell Erickson |
+| Production Stage Manager | Mitch Erickson, Mitchell Erickson |
 | Stage Manager | Timothy Farmer |
 | advertising | Ash  LeDonne |
 | assistant company manager | Barbara Laney |
@@ -352,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/charlotte-3689): opening-night credits, orchestra and understudies.

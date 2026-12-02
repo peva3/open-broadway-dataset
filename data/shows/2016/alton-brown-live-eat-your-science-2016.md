@@ -98,6 +98,15 @@ people:
     - role: "Marketing Design"
       name: "Katie Perhai"
       person_id: "pbp-katieperhai"
+    - role: "Production Manager"
+      name: "Justin Borgelt"
+      person_id: "pbp-justinborgelt"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing Representation"
+      name: "MagicSpace Entertainment"
+      person_id: "71662"
   orchestra:
     - instrument: "Percussion"
       performer: "James Pace"
@@ -247,7 +256,9 @@ No guest appearances recorded.
 | Lighting/Production Manager | Justin Borgelt |
 | Marketing | Kristy Maple |
 | Marketing Design | Katie Perhai |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Juliana Hannett |
+| Marketing Representation | MagicSpace Entertainment |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Juliana Hannett |
+| Production Manager | Justin Borgelt |
 
 ## Orchestra
 
@@ -313,4 +324,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/alton-brown-live-eat-your-science-ethel-barrymore-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alton-brown-live-eat-your-science-510322): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

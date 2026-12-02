@@ -65,7 +65,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Performer"
+      performer: "Lenny Rush"
+      person_id: "pbp-lennyrush"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -79,6 +85,10 @@ people:
       person_id: "8557"
     - department: "music"
       role: "Uncredited orchestrations for opening sequence and incidental music"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Uncredited orchestrations for opening sequence and incidental music by"
       name: "Larry Blank"
       person_id: "64649"
     - department: "design"
@@ -129,6 +139,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Mike Baldassari"
       person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence Miller"
+      person_id: "65356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall Harrington"
+      person_id: "109665"
+    - department: "design"
+      role: "Lighting Design Services"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
+    - department: "design"
+      role: "Projection Graphics"
+      name: "Bo G Eriksson"
+      person_id: "11910"
   producers:
     - role: "producer"
       name: "44 Productions"
@@ -148,6 +186,9 @@ people:
     - role: "Associate Producer"
       name: "Sandra B. Greenblatt"
       person_id: "pbp-sandrabgreenblatt"
+    - role: "Associate Producer"
+      name: "Sandra Greenblatt"
+      person_id: "98481"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,7 +235,50 @@ people:
     - role: "Company Manager"
       name: "Daniel F Kearns"
       person_id: "20913"
-  orchestra: []
+    - role: "General Manager"
+      name: "Peter T. Kulok Enterprises, Inc."
+      person_id: "ibdbp-petertkulokenterprisesinc"
+    - role: "Company Manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "General Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Brian Brake"
+      person_id: "12807"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Gary Guzio"
+      person_id: "ibdbp-garyguzio"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Billy Kerr"
+      person_id: "ibdbp-billykerr"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Minkler"
+      person_id: "ibdbp-markminkler"
+      chair: null
+    - instrument: "Electric Guitar"
+      performer: "Robert Kirshoff"
+      person_id: "94353"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Joseph Baker"
+      person_id: "59403"
+      chair: null
+    - instrument: "Piano provided by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Lenny Rush"
@@ -543,11 +627,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -603,7 +684,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Lenny Rush | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -622,6 +705,7 @@ No guest appearances recorded.
 | --- | --- |
 | Musical Director | Barry Levitt |
 | Uncredited orchestrations for opening sequence and incidental music | Larry Blank |
+| Uncredited orchestrations for opening sequence and incidental music by | Larry Blank |
 | musical director | Barry Levitt |
 
 ## Direction and Choreography
@@ -632,11 +716,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Mike Baldassari |
+| Assistant Lighting Design | Michael Baldassari, Mike Baldassari |
 | Lighting Design | Peggy Eisenhauer |
+| Lighting Design Services | Jules Fisher |
+| Lighting Designer | Peggy Eisenhauer |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall Harrington |
+| Projection Graphics | Bo G Eriksson |
 | Scenic Design | Lawrence Miller |
+| Scenic Designer | Lawrence Miller |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant lighting designer | Michael Baldassari |
 | lighting designer | Peggy Eisenhauer |
 | logo designer | Frank Verlizzo |
@@ -649,7 +739,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Sandra B. Greenblatt |
+| Associate Producer | Sandra B. Greenblatt, Sandra Greenblatt |
 | Producer | 44 Productions, Kenneth D. Greenblatt, Stephen D. Fish |
 | associate producer | Sandra Greenblatt |
 | producer | 44 Productions |
@@ -658,10 +748,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Daniel F Kearns, Kathy Lowe |
-| General Manager | Fremont Associates, Peter T Kulok |
-| General Press Representative | Shirley Herz |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Company Manager | Daniel F Kearns, Kathleen Lowe, Kathy Lowe |
+| General Manager | Fremont Associates, Peter T Kulok, Peter T. Kulok Enterprises, Inc. |
+| General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Martin Gold, Robert L Borod |
 | Stage Manager | David O'Brien |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -673,7 +763,15 @@ No direction and choreography credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Mark Minkler |
+| Drums | Brian Brake |
+| Electric Guitar | Robert Kirshoff |
+| Keyboard | Joseph Baker |
+| Piano provided by | Steinway & Sons |
+| Saxophone | Billy Kerr |
+| Trumpet | Gary Guzio |
 
 ## Other Credits
 
@@ -728,16 +826,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/catskills-on-broadway-4652): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

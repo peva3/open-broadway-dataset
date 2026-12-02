@@ -382,6 +382,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mickey"
+      performer: "Rudy Tronto"
+      person_id: "96830"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey"
+      performer: "Maxie Furman"
+      person_id: "pbp-maxiefurman"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann"
+      performer: "Jane Summerhays"
+      person_id: "52771"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -465,6 +483,34 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Ralph Blane"
       person_id: "91008"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy McHugh"
+      person_id: "55682"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Dubin"
+      person_id: "1562"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Arthur Malvin"
+      person_id: "7167"
+    - department: "music"
+      role: "Additional Vocal Arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Additional Vocal Arrangements by"
+      name: "Ralph Blane"
+      person_id: "91008"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dick Hyman"
+      person_id: "23479"
     - department: "writing"
       role: "director (sketches director)"
       name: "Rudy Tronto"
@@ -475,6 +521,10 @@ people:
       person_id: "pbp-ralphgallen"
     - department: "writing"
       role: "Sketches Directed"
+      name: "Rudy Tronto"
+      person_id: "96830"
+    - department: "writing"
+      role: "Sketches Directed by"
       name: "Rudy Tronto"
       person_id: "96830"
     - department: "direction"
@@ -497,6 +547,14 @@ people:
       role: "Assistant Choreographer"
       name: "Toni Kaye"
       person_id: "105800"
+    - department: "direction"
+      role: "Director"
+      name: "Ernest Flatt"
+      person_id: "31490"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ernest Flatt"
+      person_id: "31490"
     - department: "design"
       role: "hair designer"
       name: "Joseph Dal Corso"
@@ -519,6 +577,14 @@ people:
       person_id: "40510"
     - department: "design"
       role: "Hair Design"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Hair Designer"
       name: "Joseph Dal Corso"
       person_id: "59522"
   producers:
@@ -604,6 +670,18 @@ people:
     - role: "General Manager:"
       name: "Larry Goossen"
       person_id: "64707"
+    - role: "Props Assistant to Mr. du Bois"
+      name: "Suri Bieler"
+      person_id: "ibdbp-suribieler"
+    - role: "Production Stage Manager"
+      name: "Thomas Kelly"
+      person_id: "104583"
+    - role: "Press Representative"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -867,10 +945,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -953,10 +1031,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ann | Jane Summerhays | Understudy/Swing |
 | Ann | Rose Scudder | Understudy/Swing |
 | Jack; Jimmy; Mickey; Peter; Sid | Tom Boyd | Understudy/Swing |
 | Jillian | Diane Duncan | Understudy/Swing |
 | Jillian | Michele Rogers | Understudy/Swing |
+| Mickey | Rudy Tronto | Understudy/Swing |
+| Mickey | Maxie Furman | Understudy/Swing |
 | Scot | Michael Radigan | Understudy/Swing |
 | Tom | Hank Brunjes | Understudy/Swing |
 
@@ -989,10 +1070,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Hugh Martin, Ralph Blane |
+| Additional Vocal Arrangements by | Hugh Martin, Ralph Blane |
 | Associate Conductor | Bill Grossman, Patrick Holland |
+| Composer | Jimmy McHugh |
+| Lyricist | Al Dubin, Dorothy Fields |
 | Music Orchestrations | Dick Hyman |
+| Music orchestrated by | Dick Hyman |
 | Musical Director | Glen Roven |
 | Vocal Arrangements | Arthur Malvin |
+| Vocal arrangements by | Arthur Malvin |
 | associate conductor | Patrick Holland |
 | composer (additional music) | Herbert Stothart |
 | composer (additional) | Herbert Stothart |
@@ -1012,7 +1098,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Toni Kaye |
-| Choreographer | Ernest O Flatt |
+| Choreographer | Ernest Flatt, Ernest O Flatt |
+| Director | Ernest Flatt |
 | Staging | Ernest O Flatt |
 | assistant choreographer | Toni Kaye |
 | director (staging) | Ernest Flatt |
@@ -1023,7 +1110,9 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Hair Design | Joseph Dal Corso |
+| Hair Designer | Joseph Dal Corso |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | Raoul Pène+Du+Bois |
 | hair designer | Joseph Dal Corso |
 | scenic designer | Raoul Pène+Du+Bois |
@@ -1047,7 +1136,9 @@ No guest appearances recorded.
 | General Manager | Jack Schlissel, Jay Kingwill, The Kingwill Office |
 | General Manager: | Larry Goossen |
 | General Press Representative | Henry Luhrman Associates, Kevin P McAnarney |
-| Production Stage Manager | Kay Vance, Thomas A Kelly |
+| Press Representative | Kevin P McAnarney, Terry M. Lilly |
+| Production Stage Manager | Kay Vance, Thomas A Kelly, Thomas Kelly |
+| Props Assistant to Mr. du Bois | Suri Bieler |
 | Stage Manager | Bob Burland |
 | assistant stage manager | Jay B Jacobson |
 | assistant to the general managers | Susan Sampliner |
@@ -1127,5 +1218,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sugar-babies-3812): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

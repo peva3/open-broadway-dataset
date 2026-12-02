@@ -162,6 +162,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "writing"
       role: "playwright"
       name: "Philip Barry"
@@ -198,6 +202,10 @@ people:
       role: "Managing Director"
       name: "Robert Bennett"
       person_id: "93759"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Stephen Adler"
+      person_id: "101186"
     - department: "design"
       role: "scenic designer"
       name: "Derek McLane"
@@ -238,6 +246,22 @@ people:
       role: "Make-Up Design"
       name: "Claus Lulla"
       person_id: "18886"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -291,6 +315,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,10 +452,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -497,7 +527,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | John Gromada |
 
 ## Direction and Choreography
 
@@ -505,7 +537,7 @@ No music credits recorded.
 | --- | --- |
 | Co-Artistic Director | Josephine Abady, Theodore Mann |
 | Director | David Warren |
-| Director of Marketing | Stephen R Adler |
+| Director of Marketing | Stephen Adler, Stephen R Adler |
 | Managing Director | Robert Bennett |
 | director | David Warren |
 | director of marketing | Stephen Adler |
@@ -515,11 +547,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Claus Lulla |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Claus Lulla |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Donald Holder |
 | scenic designer | Derek McLane |
@@ -537,11 +573,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Rosalie Joseph |
 | Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
 | General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Kevin Rehac |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates, Kevin Rehac |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Lori Lundquist |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -618,6 +654,7 @@ After Johnny makes $25,000, he plans to go away and enjoy life while he is still
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/holiday-circle-in-the-square-theatre-vault-0000003230): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/holiday-4318): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

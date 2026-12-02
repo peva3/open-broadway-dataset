@@ -240,6 +240,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Captain Townsend"
+      performer: "Timothy Tobin"
+      person_id: "105108"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -283,8 +289,40 @@ people:
       role: "Vocal Arrangements"
       name: "Patrick Jude"
       person_id: "87206"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Rost"
+      person_id: "66137"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jimmy Horowitz"
+      person_id: "pbp-jimmyhorowitz"
+    - department: "music"
+      role: "Composer"
+      name: "Jimmy Horowitz"
+      person_id: "pbp-jimmyhorowitz"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jimmy Horowitz"
+      person_id: "pbp-jimmyhorowitz"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jimmy Horowitz"
+      person_id: "pbp-jimmyhorowitz"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Patrick Jude"
+      person_id: "87206"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Don Rebic"
+      person_id: "24078"
     - department: "writing"
       role: "bookwriter"
+      name: "Leo Rost"
+      person_id: "66137"
+    - department: "writing"
+      role: "Book Writer"
       name: "Leo Rost"
       person_id: "66137"
     - department: "direction"
@@ -301,6 +339,10 @@ people:
       person_id: "24075"
     - department: "direction"
       role: "Fight Choreography"
+      name: "Peter Moore"
+      person_id: "89342"
+    - department: "direction"
+      role: "Fight Choreography by"
       name: "Peter Moore"
       person_id: "89342"
     - department: "design"
@@ -359,6 +401,38 @@ people:
       role: "Make-Up Artist"
       name: "Steve Wang"
       person_id: "pbp-stevewang"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cary Chalmers"
+      person_id: "15205"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Natalie Walker"
+      person_id: "83859"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mitch Acker"
+      person_id: "81161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Miss Mordente's Make-Up by"
+      name: "Hiram Ortiz"
+      person_id: "47086"
+    - department: "design"
+      role: "Miss Mordente's Hair by"
+      name: "Hiram Ortiz"
+      person_id: "47086"
   producers:
     - role: "producer (in association with)"
       name: "Billy Gaff"
@@ -381,6 +455,9 @@ people:
     - role: "Associate Producer"
       name: "Raymond Serra"
       person_id: "91795"
+    - role: "Producer"
+      name: "Robert R Blume"
+      person_id: "94691"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -418,7 +495,37 @@ people:
     - role: "Press Representative"
       name: "Max Eisen"
       person_id: "77319"
-  orchestra: []
+    - role: "Press Associate"
+      name: "Alan Eichler"
+      person_id: "1808"
+    - role: "Press Associate"
+      name: "Maria Somma"
+      person_id: "73151"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Kinny Landrum"
+      person_id: "63891"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Don Rebic"
+      person_id: "24078"
+      chair: null
+    - instrument: "Guitars"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Bill Washer"
+      person_id: "11314"
+      chair: null
+    - instrument: "Bass"
+      performer: "Chico Rindner"
+      person_id: "ibdbp-chicorindner"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Frank Vilardi"
+      person_id: "ibdbp-frankvilardi"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -471,7 +578,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -557,6 +663,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Archbishop Parker; Christopher Marlowe; Ingram Frizer | James Sbano | Understudy/Swing |
 | Audrey Walsingham; Emelia Bossano | Diane Pennington | Understudy/Swing |
 | Captain Townsend | Tim Tobin | Understudy/Swing |
+| Captain Townsend | Timothy Tobin | Understudy/Swing |
 | Queen Elizabeth I | Teri Gibson | Understudy/Swing |
 | Richard Burbage | Steve Hall | Understudy/Swing |
 | Swing | Willie Rosario | Understudy/Swing |
@@ -575,11 +682,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Don Rebic |
 | Choral Director | Billy Cunningham |
+| Composer | Jimmy Horowitz |
+| Lyricist | Jimmy Horowitz, Leo Rost |
 | Music Orchestrations | Jimmy Horowitz |
+| Music orchestrated by | Jimmy Horowitz |
 | Musical Director | Kinny Landrum |
 | Musical Supervisor | Larry Fallon |
 | Vocal Arrangements | Jimmy Horowitz, Patrick Jude |
+| Vocal arrangements by | Jimmy Horowitz, Patrick Jude |
 | choral director | Billy Cunningham |
 | musical director | Kinny Landrum |
 | musical supervisor | Larry Fallon |
@@ -591,6 +703,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Don Price |
 | Fight Choreography | Peter Moore |
+| Fight Choreography by | Peter Moore |
 | Musical Staging | Don Price |
 | director | Don Price |
 
@@ -599,13 +712,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Walker |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Mitch Acker, Rick Belzer |
+| Lighting Designer | Mitch Acker, Rick Belzer |
 | Make-Up Artist | Steve Wang |
 | Miss Mordente's Hair | Hiram Ortiz |
+| Miss Mordente's Hair by | Hiram Ortiz |
 | Miss Mordente's Make-Up | Hiram Ortiz |
+| Miss Mordente's Make-Up by | Hiram Ortiz |
 | Scenic Design | Cary Chalmers |
+| Scenic Designer | Cary Chalmers |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Natalie Walker |
 | hair designer | Phyllis Della |
 | lighting designer | Rick Belzer |
@@ -618,7 +738,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Raymond Serra |
 | Co-Producer | Robert R Blume |
-| Producer | John Annunziato, Tony Conforti |
+| Producer | John Annunziato, Robert R Blume, Tony Conforti |
 | associate producer | Raymond Serra |
 | producer (co-producer) | Robert R Blume |
 | producer (in association with) | Billy Gaff |
@@ -630,6 +750,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Tony Berk |
 | Company Manager | Barbara Carrellas |
 | General Manager | Weiler / Miller / Carrellas |
+| Press Associate | Alan Eichler, Maria Somma |
 | Press Representative | Max Eisen |
 | Production Stage Manager | Alisa Adler |
 | Stage Manager | Bo Metzler |
@@ -642,7 +763,13 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Chico Rindner |
+| Guitars | Bill Washer, John Putnam |
+| Keyboards | Don Rebic |
+| Percussion | Frank Vilardi |
+| Piano | Kinny Landrum |
 
 ## Other Credits
 
@@ -688,7 +815,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -700,4 +826,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marlowe (musical)](https://en.wikipedia.org/wiki/Marlowe_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marlowe-4858): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -51,6 +51,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brroadway debut Special Guest"
+      performer: "Jamie Barton"
+      person_id: "ibdbp-jamiebarton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Guest"
+      performer: "Brittney Johnson"
+      person_id: "13033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Performer"
+      performer: "MiMi Scardulla"
+      person_id: "pbp-mimiscardulla"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -107,6 +135,38 @@ people:
       role: "Orchestrations"
       name: "Bobby Brader"
       person_id: "pbp-bobbybrader"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bobby Brader"
+      person_id: "pbp-bobbybrader"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Alan Broadbent"
+      person_id: "pbp-alanbroadbent"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Nicholas Connors"
+      person_id: "pbp-nicholasconnors"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Mark Galinovsky"
+      person_id: "pbp-markgalinovsky"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ben Krauss"
+      person_id: "pbp-benkrauss"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Cam Moncur"
+      person_id: "pbp-cammoncur"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Benedict Braxton-Smith"
+      person_id: "pbp-benedictbraxtonsmith"
     - department: "direction"
       role: "director"
       name: "Richard Jay Alexander"
@@ -131,6 +191,18 @@ people:
       role: "Sound Design"
       name: "Bob Hanlon"
       person_id: "pbp-bobhanlon"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bob Hanlon"
+      person_id: "pbp-bobhanlon"
   producers:
     - role: "Producer"
       name: "James L Nederlander"
@@ -151,6 +223,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Live Wire Theatrical Management"
+      person_id: "ibdbp-livewiretheatricalmanagement"
+    - role: "House Manager"
+      name: "David R Calhoun"
+      person_id: "22168"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
+      name: "Matt Berman"
+      person_id: "76551"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Guitar/Violin"
       performer: "Elana Arian"
@@ -267,7 +354,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Performer | MiMi Scardulla |
+| Brroadway debut Special Guest | Jamie Barton |
+| Performer | Tyler Hanes |
 | Performer | Kristin Chenoweth |
+| Special Guest | Brittney Johnson |
 | Vocalist | Crystal Monee Hall |
 | Vocalist | Marissa Rosen |
 
@@ -293,6 +384,7 @@ No guest appearances recorded.
 | Associate Music Director | Benedict Braxton-Smith, Nicholas Connors |
 | Musical Director | Mary Mitchell Campbell |
 | Orchestrations | Alan Broadbent, Ben Krauss, Benedict Braxton-Smith, Bobby Brader, Cam Moncur, Mark Galinovsky, Mary Mitchell Campbell, Nicholas Connors |
+| Orchestrator | Alan Broadbent, Ben Krauss, Benedict Braxton-Smith, Bobby Brader, Cam Moncur, Mark Galinovsky, Mary Mitchell Campbell, Nicholas Connors |
 | musical director | Mary Mitchell Campbell |
 
 ## Direction and Choreography
@@ -308,7 +400,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Matt Berman |
+| Lighting Designer | Matt Berman |
 | Sound Design | Bob Hanlon, Matt Berman |
+| Sound Designer | Bob Hanlon, Matt Berman |
 
 ## Producing and Management
 
@@ -320,9 +414,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| General Manager | Chris Aniello, Live Wire Theatrical, Robert Ahrens |
+| Advertising | SPOTCo, Inc., SpotCo |
+| General Manager | Chris Aniello, Live Wire Theatrical, Live Wire Theatrical Management, Robert Ahrens |
+| House Manager | David R Calhoun |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Rocky Noel |
+| Stage Manager | Matt Berman |
 
 ## Orchestra
 
@@ -386,4 +483,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kristin Chenoweth: For the Girls](https://en.wikipedia.org/wiki/Kristin_Chenoweth%3A_For_the_Girls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kristin-chenoweth-for-the-girlsnederlander-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kristin-chenoweth-for-the-girls-524226): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

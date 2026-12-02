@@ -103,6 +103,18 @@ people:
       role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer"
       name: "Michael White"
@@ -119,6 +131,9 @@ people:
     - role: "Producer"
       name: "Michael White"
       person_id: "79289"
+    - role: "Producer"
+      name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
+      person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,7 +146,16 @@ people:
       person_id: "84976"
     - role: "Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
+    - role: "Stage Manager"
+      name: "Bryan Young"
+      person_id: "13320"
+    - role: "Press Representative"
+      name: "Bud Westman"
+      person_id: "13392"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -295,10 +319,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -367,8 +391,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Stuart Wurtzel |
+| Scenic Designer | Stuart Wurtzel |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Stuart Wurtzel |
@@ -377,15 +404,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bernard Delfont, Hillard Elkins, Lester Osterman Productions, Michael White |
+| Producer | Bernard Delfont, Hillard Elkins, Lester Osterman Productions, Lester Osterman Productions (Lester Osterman, Richard Horner), Michael White |
 | producer | Michael White |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Solters / Sabinson / Roskin Inc. |
+| Press Representative | Bud Westman, Solters / Sabinson / Roskin Inc., Ted Goldsmith |
 | Production Stage Manager | Nina Seely |
+| Stage Manager | Bryan Young |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Nina Seely |
 
@@ -440,5 +468,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sizwe Banzi Is Dead](https://en.wikipedia.org/wiki/Sizwe_Banzi_Is_Dead) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sizwe-banzi-is-dead-3493): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

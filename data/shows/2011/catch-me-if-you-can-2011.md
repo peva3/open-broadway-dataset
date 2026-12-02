@@ -380,6 +380,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Agent Carl Hanratty"
+      performer: "Joe Cassidy"
+      person_id: "56270"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Abagnale, Jr."
+      performer: "Brandon Wardell"
+      person_id: "12676"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -415,6 +427,30 @@ people:
       role: "Orchestrations"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Composer"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Lyricist"
+      name: "Scott Wittman"
+      person_id: "99090"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Musical Director"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "writing"
       role: "source material (based on motion picture)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -425,6 +461,10 @@ people:
       person_id: "101713"
     - department: "writing"
       role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -574,7 +614,7 @@ people:
     - department: "design"
       role: "Assistant Set Designer"
       name: "Todd Ivins"
-      person_id: "pbp-toddivins"
+      person_id: "ibdbp-toddivins"
     - department: "design"
       role: "Assistant Set Designer"
       name: "Richard Jaris"
@@ -585,6 +625,78 @@ people:
       person_id: "90824"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Todd Potter"
+      person_id: "79230"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Bartok"
+      person_id: "ibdbp-annbartok"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles Corcoran"
+      person_id: "16117"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Edward Ivins"
+      person_id: "105222"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Kathleen Dobbins"
       person_id: "62466"
   producers:
@@ -669,6 +781,24 @@ people:
     - role: "Associate Producer"
       name: "T. Rick Hayashi"
       person_id: "pbp-trickhayashi"
+    - role: "Producer"
+      name: "Scott and Brian Zeilinger"
+      person_id: "ibdbp-scottandbrianzeilinger"
+    - role: "Producer"
+      name: "Barbara and Buddy Freitag"
+      person_id: "ibdbp-barbaraandbuddyfreitag"
+    - role: "Producer"
+      name: "Jay & Cindy Gutterman/Pittsburgh CLO"
+      person_id: "ibdbp-jaycindyguttermanpittsburghclo"
+    - role: "Producer"
+      name: "Johnny Roscoe Productions/Van Dean"
+      person_id: "ibdbp-johnnyroscoeproductionsvandean"
+    - role: "Producer"
+      name: "Fakston Productions/Solshay Productions"
+      person_id: "ibdbp-fakstonproductionssolshayproductions"
+    - role: "Producer"
+      name: "Patty Baker/Richard Winkler"
+      person_id: "ibdbp-pattybakerrichardwinkler"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -733,6 +863,18 @@ people:
     - role: "Online Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra:
     - instrument: "trombone"
       performer: "Alan Ferber"
@@ -841,6 +983,30 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Synthlink LLC"
       person_id: "pbp-synthlinkllc"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alden C. Banta"
+      person_id: "ibdbp-aldencbanta"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Bass"
+      performer: "Vincent Fay"
+      person_id: "107420"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joseph Passaro"
+      person_id: "59909"
+      chair: null
+    - instrument: "Cello"
+      performer: "Clay Reude"
+      person_id: "18910"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1357,10 +1523,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1440,12 +1606,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Agent Carl Hanratty | Joe Cassidy | Understudy/Swing |
 | Agent Carl Hanratty | Joseph Cassidy | Understudy/Swing |
 | Brenda Strong | Alex Ellis | Understudy/Swing |
 | Brenda Strong | Katie Webber | Understudy/Swing |
 | Carol Strong | Jennifer Frankel | Understudy/Swing |
 | Carol Strong | Lisa Gajda | Understudy/Swing |
 | Frank Abagnale, Jr. | Brandon Sean Wardell | Understudy/Swing |
+| Frank Abagnale, Jr. | Brandon Wardell | Understudy/Swing |
 | Frank Abagnale, Jr. | Jay Armstrong Johnson | Understudy/Swing |
 | Frank Abagnale, Sr. | Bob Gaynor | Understudy/Swing |
 | Frank Abagnale, Sr.; Roger Strong | Michael X Martin | Understudy/Swing |
@@ -1469,8 +1637,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Lon Hoyt |
+| Composer | Marc Shaiman |
 | Conductor | John McDaniel |
+| Lyricist | Marc Shaiman, Scott Wittman |
 | Music Director | John McDaniel |
+| Music orchestrated by | Larry Blank, Marc Shaiman |
+| Musical Director | John McDaniel |
 | Orchestrations | Larry Blank, Marc Shaiman |
 | conductor | John McDaniel |
 | lyricist | Scott Wittman |
@@ -1496,18 +1668,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Design | Kathleen Dobbins |
 | Assistant Lighting Designer | Kathleen Dobbins |
+| Assistant Scenic Design | Ann Bartok, Charles Corcoran, Dick Jaris, Todd Edward Ivins |
 | Assistant Set Designer | Ann Bartek, Charles Corcoran, Richard Jaris, Todd Ivins |
+| Associate Costume Design | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
 | Associate Hair & Wig Designer | Edward J Wilson, Giovanna Calabretta |
+| Associate Hair and Wig Design | Edward J Wilson, Giovanna Calabretta |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Scenic Design | Michael Todd Potter |
 | Associate Set Designer | Todd Potter |
+| Associate Sound Design | Andrew Keister, Walter Trarbach |
 | Associate Sound Designer | Andrew Keister, Walter Trarbach |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | Wig & Hair Design | Paul Huntley |
 | associate costume designer | Martha Bromelmeier |
 | associate hair and wig designer | Edward J Wilson |
@@ -1525,7 +1710,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Brian Smith, T. Rick Hayashi |
-| Producer | Barbara &amp; Buddy Freitag, Elizabeth Williams, Fakston Productions, Hal Luftig, Jay and Cindy Gutterman, Johnny Roscoe Productions, Margo Lion, Michael Watt, Nederlander Presentations Inc, Patty Baker, Pittsburgh CLO, Richard Winkler, Solshay Productions, Stacey Mindich, The Araca Group, The Rialto Group, Van Dean, Warren Trepp, Yasuhiro Kawana, Zeilinger Productions |
+| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Elizabeth Williams, Fakston Productions, Fakston Productions/Solshay Productions, Hal Luftig, Jay & Cindy Gutterman/Pittsburgh CLO, Jay and Cindy Gutterman, Johnny Roscoe Productions, Johnny Roscoe Productions/Van Dean, Margo Lion, Michael Watt, Nederlander Presentations Inc, Patty Baker, Patty Baker/Richard Winkler, Pittsburgh CLO, Richard Winkler, Scott and Brian Zeilinger, Solshay Productions, Stacey Mindich, The Araca Group, The Rialto Group, Van Dean, Warren Trepp, Yasuhiro Kawana, Zeilinger Productions |
 | Producer, The Rialto Group | Carl Moellenberg |
 | associate producer | Brian Smith |
 | producer | Brian Zeilinger |
@@ -1536,18 +1721,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Katrina Elliott |
 | Assistant Stage Manager | Lisa Ann Chernoff |
 | Casting | Telsey + Company |
 | Company Manager | James Lawson |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Hartman Group |
-| Marketing | SpotCo |
+| Marketing | SPOTCo, Inc., SpotCo |
 | Online Marketing | Situation Interactive |
-| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman |
+| Press Representative | Alyssa Hart, Leslie Papa, Michael Hartman, The Hartman Group |
 | Production Stage Manager | Rolt Smith |
-| Stage Manager | Andrea Saraffian |
+| Stage Manager | Andrea O Saraffian, Andrea Saraffian |
 | advertising | Inc. Spotco |
 | casting | Telsey + Company |
 | company manager | James Lawson |
@@ -1560,18 +1745,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Vince Fay |
-| Cello | Clay C Ruede |
+| Bass | Vince Fay, Vincent Fay |
+| Cello | Clay C Ruede, Clay Reude |
 | Drums | Clint de Ganon |
 | Guitar | Larry Saltzman |
 | Keyboard Programmer | Synthlink LLC |
 | Keyboard/Guitar | Brian Koonin |
 | Keyboards | Jason Sherbundy, Lon Hoyt |
-| Percussion | Joe Passaro |
+| Percussion | Joe Passaro, Joseph Passaro |
 | Trombone | Alan Ferber |
 | Trumpet | Dave Trigg, Trevor Neumann |
+| Trumpets | Dave Trigg, Trevor Neumann |
 | Violin | Belinda Whitney |
-| Woodwinds | Alden Banta, Rick Heckman, Todd Groves |
+| Woodwinds | Alden Banta, Alden C. Banta, Rick Heckman, Todd Groves |
 | bass | Vincent Fay |
 | cello | Clay Reude |
 | drums | Clint de Ganon |
@@ -1682,6 +1868,7 @@ Hanratty is still searching for Frank, going through missing person reports ("Li
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Catch Me If You Can (musical)](https://en.wikipedia.org/wiki/Catch_Me_If_You_Can_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/catch-me-if-you-can-488876): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

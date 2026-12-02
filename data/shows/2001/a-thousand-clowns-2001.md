@@ -208,6 +208,38 @@ people:
       role: "Associate Lighting Design"
       name: "Jason Lyons"
       person_id: "53155"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Kate Carroll"
+      person_id: "62006"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "Randy Hansen"
+      person_id: "91368"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -233,6 +265,9 @@ people:
     - role: "Producer"
       name: "Irving Welzer"
       person_id: "48814"
+    - role: "Producer"
+      name: "Kardana Swinsky Productions"
+      person_id: "61745"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -288,6 +323,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Casting"
+      name: "Elizabeth R Woodman"
+      person_id: "29720"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -483,12 +530,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Kate Carroll |
+| Assistant to the Set Designer | Warren Karp |
+| Assistant to the Sound Designer | Randy Hansen |
 | Associate Lighting Design | Jason Lyons |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant to the costume designer | Kate Carroll |
 | assistant to the set designer | Warren Karp |
 | assistant to the sound designer | Randy Hansen |
@@ -503,7 +558,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Irving Welzer, James Fuld Jr., Jeffrey Richards, Norma Langworthy, Raymond J Greenwald |
+| Producer | Irving Welzer, James Fuld Jr., Jeffrey Richards, Kardana Swinsky Productions, Norma Langworthy, Raymond J Greenwald |
 | producer | Irving Welzer |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Previews At Duke |
 
@@ -511,15 +566,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Liz Woodman Casting |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Elizabeth R Woodman, Liz Woodman Casting |
 | Company Manager | Maggie Edelman |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | The Nancy Richards Group |
 | Press Representative | Irene Gandy |
-| Production Manager | Arthur P Siccardi |
-| Production Stage Manager | Jane Grey-Jones |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Robert Kellogg |
 | advertising | Inc. Serino Coyne |
 | casting | Elizabeth R Woodman |
@@ -585,4 +640,5 @@ A nonconformist television writer's custody of his young nephew is threatened wh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Thousand Clowns (play)](https://en.wikipedia.org/wiki/A_Thousand_Clowns_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-thousand-clowns-longacre-theatre-vault-0000006857): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-thousand-clowns-12872): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

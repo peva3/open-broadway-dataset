@@ -196,6 +196,18 @@ people:
       role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -264,6 +276,27 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "Production Stage Manager"
+      name: "Zoya Wyeth"
+      person_id: "112642"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Casting"
+      name: "Deborah Brown Casting"
+      person_id: "22666"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,10 +438,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -493,8 +526,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Hugh Landwehr |
+| Scenic Designer | Hugh Landwehr |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Hugh Landwehr |
@@ -516,11 +552,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Stacey Fleischer |
-| Casting | Deborah Brown |
+| Casting | Deborah Brown, Deborah Brown Casting |
 | Company Manager | Michael Gill |
 | General Manager | Darwall Associates |
-| Press Representative | Shirley Herz |
-| Production Stage Manager | Zoya Kachadurian |
+| Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
+| Press Representative | Shirley Herz, Shirley+Herz+Associates |
+| Production Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Stacey Fleischer |
 | casting | Deborah Brown Casting |
@@ -602,6 +639,7 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All My Sons](https://en.wikipedia.org/wiki/All_My_Sons) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/all-my-sons-john-golden-theatre-vault-0000008395): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-my-sons-4456): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

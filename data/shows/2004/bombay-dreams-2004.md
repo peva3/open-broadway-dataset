@@ -605,6 +605,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Vikram"
+      performer: "Sean MacLaughlin"
+      person_id: "99147"
+      covers: null
+      start: null
+      end: null
+    - character: "Priya"
+      performer: "Natasha Tabandera"
+      person_id: "pbp-natashatabandera"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -652,6 +664,30 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "music"
+      role: "Composer"
+      name: "AR Rahman"
+      person_id: "430"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Abbott"
+      person_id: "51145"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Vocal and Incidental Music Arrangements by"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Conductor"
+      name: "James Abbott"
+      person_id: "51145"
     - department: "writing"
       role: "source material (based on idea)"
       name: "Andrew Lloyd+Webber"
@@ -660,6 +696,14 @@ people:
       role: "bookwriter"
       name: "Meera Syal"
       person_id: "77938"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Meera Syal"
+      person_id: "77938"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "fight director"
       name: "J Steven White"
@@ -824,6 +868,78 @@ people:
       role: "Assistant Sound Designer"
       name: "Jeremy Lee"
       person_id: "54741"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Bruce Dean"
+      person_id: "13151"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "MAC Cosmetics"
+      person_id: "70888"
+    - department: "design"
+      role: "Makeup Supervisor"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John Gibson"
+      person_id: "57550"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Luke Cantarella"
+      person_id: "70161"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Jennifer Halpern"
+      person_id: "54536"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Trent Armstrong"
+      person_id: "ibdbp-trentarmstrong"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeremy Lee"
+      person_id: "54741"
   producers:
     - role: "producer (original producer)"
       name: "Andrew Lloyd+Webber"
@@ -867,6 +983,9 @@ people:
     - role: "Original London Production Producer"
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
+    - role: "Producer"
+      name: "TGA Entertainment, Ltd."
+      person_id: "ibdbp-tgaentertainmentltd"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -943,6 +1062,15 @@ people:
     - role: "Associate Company Manager"
       name: "Adam J Miller"
       person_id: "788"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "flute"
       performer: "Anders Bostrom"
@@ -1536,10 +1664,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1656,6 +1784,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Priya | Krystal Kiran Garib | Understudy/Swing |
 | Priya | Michelle Nigalan | Understudy/Swing |
 | Priya | Sheetal Gandhi | Understudy/Swing |
+| Priya | Natasha Tabandera | Understudy/Swing |
 | Rani | Jolly Abraham | Understudy/Swing |
 | Rani; Shanti | Anjali Bhimani | Understudy/Swing |
 | Rani; Shanti | Sarah Ripard | Understudy/Swing |
@@ -1666,6 +1795,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Nicole Winhoffer | Understudy/Swing |
 | Swing | Rommy Sandhu | Understudy/Swing |
 | Vikram | Gabriel Burrafato | Understudy/Swing |
+| Vikram | Sean MacLaughlin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1687,11 +1817,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Dan Riddle |
-| Conductor | Jim Abbott |
+| Composer | AR Rahman |
+| Conductor | James Abbott, Jim Abbott |
+| Lyricist | Don Black |
 | Music Orchestrations | Paul Bogaev |
-| Musical Director | Jim Abbott |
+| Musical Director | James Abbott, Jim Abbott |
 | Musical Supervisor | Paul Bogaev |
+| Orchestrator | Paul Bogaev |
 | Vocal and Incidental Music Arrangements | Paul Bogaev |
+| Vocal and Incidental Music Arrangements by | Paul Bogaev |
 | assistant conductor | Adam Ben David |
 | composer | AR Rahman |
 | conductor | James Abbott |
@@ -1717,19 +1851,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | John Viesta |
 | Assistant Lighting Designer | John Viesta |
+| Assistant Scenic Design | Luke Cantarella, Rachel Nemec |
 | Assistant Scenic Designer | Luke Cantarella, Rachel Nemec |
+| Assistant Sound Design | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
+| Assistant to the Costume Designer | Jennifer Halpern, Trent Armstrong |
+| Associate Costume Design | Irene Bohan, Nancy Palmatier |
 | Associate Costume Designer | Irene Bohan, Nancy Palmatier |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
+| Associate Sound Design | John Gibson |
 | Associate Sound Designer | John Gibson |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Bruce Dean, MAC Cosmetics |
 | Make-Up Supervisor | Angelina Avallone |
+| Make-up Designer | Bruce Dean, MAC Cosmetics |
+| Makeup Supervisor | Angelina Avallone |
 | Scenic Design | Mark Thompson |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Mick Potter |
+| Sound Designer | Mick Potter |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Rachel Nemec |
 | assistant sound designer | Jeremy Lee |
@@ -1751,7 +1899,7 @@ No guest appearances recorded.
 | Executive Producer | WaxWill Theatrical Division |
 | Original London Production Producer | LW Entertainment |
 | Original Producer | Andrew Lloyd+Webber |
-| Producer | TGA Entertainment, Waxman Williams Entertainment |
+| Producer | TGA Entertainment, TGA Entertainment, Ltd., Waxman Williams Entertainment |
 | associate producer | Sudhir Vaishnav |
 | executive producer | WaxWill Theatrical Division |
 | producer | Ltd. Tga Entertainment |
@@ -1762,15 +1910,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Company Manager | Adam J Miller, Ellen Szorady |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Susan Bell |
 | First Assistant Stage Manager | J Philip Bassett |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
 | Marketing | Margery Singer Company |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Bonnie L Becker |
 | Second Assistant Stage Manager | Charles Underhill |
@@ -1902,6 +2050,7 @@ The story also deals with the change of name from Bombay to Mumbai and the ident
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bombay Dreams](https://en.wikipedia.org/wiki/Bombay_Dreams) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bombay-dreams-13541): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

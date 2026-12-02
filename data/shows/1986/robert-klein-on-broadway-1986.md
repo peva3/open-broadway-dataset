@@ -41,6 +41,14 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Director"
+      name: "Bob Stein"
+      person_id: "12158"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert Klein"
+      person_id: "94354"
     - department: "direction"
       role: "director"
       name: "Thomas Schlamme"
@@ -59,6 +67,14 @@ people:
       person_id: "35689"
     - department: "design"
       role: "Lighting Design"
+      name: "Frank Lopez"
+      person_id: "35689"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frank Lopez"
+      person_id: "35689"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Frank Lopez"
       person_id: "35689"
   producers:
@@ -172,7 +188,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Director | Bob Stein |
 
 ## Direction and Choreography
 
@@ -186,7 +204,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frank Lopez |
+| Lighting Designer | Frank Lopez |
 | Scenic Design | Frank Lopez |
+| Scenic Designer | Frank Lopez |
 | scenic designer | Frank Lopez |
 
 ## Producing and Management
@@ -241,3 +261,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/robert-klein-on-broadway-4414): opening-night credits, orchestra and understudies.

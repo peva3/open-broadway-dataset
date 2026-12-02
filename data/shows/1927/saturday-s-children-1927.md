@@ -120,6 +120,10 @@ people:
       role: "Staging"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
   producers:
     - role: "producer"
       name: "The Actors Theatre"
@@ -255,6 +259,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
@@ -318,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saturday's Children (play)](https://en.wikipedia.org/wiki/Saturday%27s_Children_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saturdays-children-booth-theatre-vault-0000001855): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/saturdays-children-10218): opening-night credits, orchestra and understudies.

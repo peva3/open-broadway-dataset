@@ -37,6 +37,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Background Vocals"
+      performer: "Kye Brackett"
+      person_id: "64250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Background Vocals"
+      performer: "Sharon Hendrix"
+      person_id: "pbp-sharonhendrix"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -49,8 +63,16 @@ people:
       role: "Music Director"
       name: "Ron Walters Jr."
       person_id: "95706"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ron Walters Jr."
+      person_id: "95706"
     - department: "direction"
       role: "Staging"
+      name: "Kye Brackett"
+      person_id: "64250"
+    - department: "direction"
+      role: "Director"
       name: "Kye Brackett"
       person_id: "64250"
     - department: "design"
@@ -77,6 +99,10 @@ people:
       role: "Associate Production Designer"
       name: "Brent Sandrock"
       person_id: "pbp-brentsandrock"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Newman"
+      person_id: "63205"
   producers:
     - role: "executive producer"
       name: "Garry C Kief"
@@ -139,6 +165,27 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "General Manager"
+      name: "Stiletto Entertainment"
+      person_id: "101773"
+    - role: "Stage Manager"
+      name: "Amber Martin"
+      person_id: "ibdbp-ambermartin"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Press Representative"
+      name: "Varela Media"
+      person_id: "pbp-varelamedia"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Bass"
       performer: "Stan Sargeant"
@@ -163,6 +210,10 @@ people:
     - instrument: "Percussion"
       performer: "David Rozenblatt"
       person_id: "22223"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joe Melotti"
+      person_id: "56428"
       chair: null
   replacements: []
   guest_appearances: []
@@ -275,6 +326,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Background Vocals | Kye Brackett |
+| Background Vocals | Sharon Hendrix |
 | Performer | Barry Manilow |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -296,12 +349,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Director | Ron Walters Jr. |
+| Musical Director | Ron Walters Jr. |
 | musical director | Ron Walters Jr. |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Kye Brackett |
 | Staging | Kye Brackett |
 
 ## Design
@@ -311,6 +366,7 @@ No guest appearances recorded.
 | Associate Production Designer | Brent Sandrock, Nathan W Scheuer |
 | Production Designer | Seth Jackson |
 | Sound Design | Ken Newman, Ted Kujawski |
+| Sound Designer | Ken Newman |
 | sound design | Ken Newman |
 
 ## Producing and Management
@@ -329,13 +385,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Adam Kief |
+| General Manager | Bespoke Theatricals, Stiletto Entertainment |
 | General Press Representative | DKC/O&amp;M |
-| Marketing | SpotCo |
-| Press Representative | Andy Snyder, Michael Jorgensen, Philip Carrubba, Rick Miramontez |
+| Marketing | SPOTCo, Inc., SpotCo |
+| Press Representative | Andy Snyder, Michael Jorgensen, O+M Co, Philip Carrubba, Rick Miramontez, Varela Media |
 | Production Manager | Sacha Bambadji |
-| Stage Manager | Amber Jones |
+| Stage Manager | Amber Jones, Amber Martin |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra
@@ -345,7 +402,7 @@ No guest appearances recorded.
 | Bass | Stan Sargeant |
 | Drums | Russ McKinnon |
 | Guitar | Michael Lent |
-| Keyboards | Joey Melotti, Ron Pedley |
+| Keyboards | Joe Melotti, Joey Melotti, Ron Pedley |
 | Percussion | David Rozenblatt |
 
 ## Other Credits
@@ -405,4 +462,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/manilow-on-broadway-st-james-theatre-vault-0000013988): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/manilow-on-broadway-493626): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

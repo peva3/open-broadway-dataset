@@ -104,6 +104,10 @@ people:
       role: "Playwright"
       name: "Jez Butterworth"
       person_id: "55353"
+    - department: "writing"
+      role: "Writer"
+      name: "Jez Butterworth"
+      person_id: "55353"
     - department: "direction"
       role: "director"
       name: "Ian Rickson"
@@ -156,6 +160,42 @@ people:
       role: "Associate Costume Designer"
       name: "Kristin Dempsey"
       person_id: "pbp-kristindempsey"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ultz"
+      person_id: "106404"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ultz"
+      person_id: "106404"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Balfour"
+      person_id: "15941"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Kristin Dempsey"
+      person_id: "pbp-kristindempsey"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "associate producer"
       name: "JFL Theatricals"
@@ -196,6 +236,12 @@ people:
     - role: "Associate Producer"
       name: "1001 Nights Productions"
       person_id: "pbp-1001nightsproductions"
+    - role: "Associate Producer"
+      name: "JFL Theatricals"
+      person_id: "50026"
+    - role: "Associate Producer"
+      name: "1001 Nights"
+      person_id: "ibdbp-1001nights"
   crew:
     - role: "casting"
       name: "Jim Carnahan"
@@ -236,6 +282,27 @@ people:
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
+    - role: "U.S. General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "U.K. General Manager"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Digital Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -458,13 +525,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Kristin Dempsey |
 | Associate Costume Designer | Kristin Dempsey |
+| Associate Lighting Design | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
+| Associate Scenic Design | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
+| Costume Designer | Ultz |
 | Designer | Ultz |
 | Lighting Design | Charles Balfour |
+| Lighting Designer | Charles Balfour |
+| Scenic Designer | Ultz |
 | Sound Design | Autograph, Ian Dickinson |
+| Sound Designer | Autograph, Ian Dickinson |
 | lighting design | Charles Balfour |
 | sound design | Ian Dickinson |
 
@@ -472,7 +547,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | 1001 Nights Productions, Just+For+Laughs+Theatricals |
+| Associate Producer | 1001 Nights, 1001 Nights Productions, JFL Theatricals, Just+For+Laughs+Theatricals |
 | Originating Producer | The Royal Court Theatre |
 | Producer | Circle in the Square Theatre School, Colin Callender, Roger Berlind, Scott Landis, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, TulchinBartner Productions |
 | associate producer | JFL Theatricals |
@@ -482,14 +557,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Amy Ball, Jim Carnahan |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Amy Ball, Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Heidi Neven |
+| Digital Marketing | SPOTCo, Inc. |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Kelly Guiod |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
+| U.K. General Manager | Sonia Friedman Productions |
+| U.S. General Manager | Bespoke Theatricals |
 | UK Production Manager | Tariq Rifaat |
 | casting | Jim Carnahan |
 
@@ -557,5 +636,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-river-497103): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

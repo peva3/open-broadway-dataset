@@ -358,6 +358,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Rosemary Loar"
+      person_id: "96291"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Thom Christopher Warren"
+      person_id: "pbp-thomchristopherwarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Harry"
+      performer: "Nick Cokas"
+      person_id: "84654"
+      covers: null
+      start: null
+      end: null
+    - character: "Minstrel"
+      performer: "David Jennings"
+      person_id: "21888"
+      covers: null
+      start: null
+      end: null
+    - character: "The Royal Cellist"
+      performer: "Dana Winograd"
+      person_id: "pbp-danawinograd"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -405,6 +435,26 @@ people:
       role: "Vocal Arrangements"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "music"
+      role: "Composer"
+      name: "Mary Rodgers"
+      person_id: "76222"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Eric Stern"
+      person_id: "31258"
     - department: "writing"
       role: "source material (based on story)"
       name: "Hans Christian Andersen"
@@ -413,6 +463,18 @@ people:
       role: "bookwriter"
       name: "Jay Thompson"
       person_id: "53360"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jay Thompson"
+      person_id: "53360"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dean Fuller"
+      person_id: "22570"
     - department: "direction"
       role: "director"
       name: "Gerald Gutierrez"
@@ -533,6 +595,26 @@ people:
       role: "Assistant to Lighting Designer"
       name: "D M Wood"
       person_id: "20355"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -549,6 +631,12 @@ people:
     - role: "Executive Producer"
       name: "Dodger Management Group"
       person_id: "23691"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Executive Producer"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -631,6 +719,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
   orchestra:
     - instrument: "cello"
       performer: "David Miller"
@@ -715,6 +818,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Edward Joffe"
       person_id: "28024"
+      chair: null
+    - instrument: "Cello"
+      performer: "David Miller"
+      person_id: "22066"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1069,13 +1176,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jester; Prince Dauntless | Bob Walton | Understudy/Swing |
 | Lady Larken | Ann Brown | Understudy/Swing |
 | Master Merton | Stephen Reed | Understudy/Swing |
+| Minstrel | David Jennings | Understudy/Swing |
 | Minstrel | Jason Opsahl | Understudy/Swing |
 | Princess Winnifred | Janet Metz | Understudy/Swing |
 | Sir Harry | David Elder | Understudy/Swing |
+| Sir Harry | Nick Cokas | Understudy/Swing |
 | Swing | Thomas Titone | Understudy/Swing |
 | Swing | Pamela Gold | Understudy/Swing |
 | The King Sextimus | Tom Alan Robbins | Understudy/Swing |
 | The Queen Aggravain | Jennifer Smith | Understudy/Swing |
+| The Royal Cellist | Dana Winograd | Understudy/Swing |
+| Understudy/Swing | Rosemary Loar | Understudy/Swing |
+| Understudy/Swing | Thom Christopher Warren | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1106,11 +1218,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Todd Ellison |
+| Composer | Mary Rodgers |
 | Conductor | Eric Stern |
 | Incidental Music Arrangements | Eric Stern |
+| Incidental music arranged by | Eric Stern |
+| Lyricist | Marshall Barer |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Eric Stern |
 | Orchestrations | Bruce Coughlin |
 | Vocal Arrangements | Eric Stern |
+| Vocal arrangements by | Eric Stern |
 | assistant conductor | Adam Ben David |
 | composer | Mary Rodgers |
 | dance music arranger | Tom Fay |
@@ -1140,10 +1257,15 @@ No guest appearances recorded.
 | Associate Lighting Design | Rita Kogler |
 | Associate Sound Design | JR Conklin |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Alexandra Pontone |
 | assistant scenic designer | Eric Renschler |
@@ -1160,15 +1282,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | David, Strong, Warner, Inc., Dodger Management Group |
-| Producer | Joop Van+Den+Ende, The+Dodgers |
+| Executive Producer | David, Strong, Warner, Inc., Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
+| Producer | Dodger Productions, Joop Van+Den+Ende, The+Dodgers |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Brian Sumby |
 | Assistant Stage Manager | Tracy Burns |
 | Associate General Manager | Steven H David |
@@ -1176,9 +1298,10 @@ No guest appearances recorded.
 | Company Manager | Marcia Goldberg |
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Susanne Tighe |
+| Press Associate | Amy Jacobs, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Aperture Public Relations, Boneau  Bryan Brown, Susanne Tighe |
 | Production Manager | Peter Fulbright |
-| Production Stage Manager | Steven Beckler |
+| Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Brian Meister |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Brian Sumby |
@@ -1198,7 +1321,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Richard Sarpola |
-| Cello | Daniel D Miller, Laura Bontrager |
+| Cello | Daniel D Miller, David Miller, Laura Bontrager |
 | Drums/Percussion | John Meyers |
 | Keyboards | Adam Ben David, Todd Ellison |
 | Trombone | Keith O'Quinn |
@@ -1291,5 +1414,6 @@ The King, the Minstrel and the Jester catch Larken trying to run away, and they 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once Upon a Mattress](https://en.wikipedia.org/wiki/Once_Upon_a_Mattress) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/once-upon-a-mattress-broadhurst-theatre-vault-0000002002): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/once-upon-a-mattress-5141): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

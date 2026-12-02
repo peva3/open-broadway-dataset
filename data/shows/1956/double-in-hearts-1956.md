@@ -94,6 +94,14 @@ people:
       role: "Costume Design"
       name: "Natalie Barth Walker"
       person_id: "83782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sam Leve"
+      person_id: "98138"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Natalie Barth Walker"
+      person_id: "83782"
   producers:
     - role: "producer"
       name: "Paul Vroom"
@@ -248,7 +256,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Natalie Barth Walker |
+| Costume Designer | Natalie Barth Walker |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Sam Leve |
 | costume designer | Natalie Barth Walker |
 | scenic designer | Sam Leve |
 
@@ -311,3 +321,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/double-in-hearts-2569): opening-night credits, orchestra and understudies.

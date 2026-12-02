@@ -283,6 +283,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Osagi son of Lord Toranaga"
+      performer: "Jason Ma"
+      person_id: "pbp-jasonma"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Lady Mariko"
       performer: "Lydia Gaston"
@@ -392,6 +399,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lyd Lyd Gaston"
+      person_id: "70271"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Buntaro"
+      performer: "Eric Chan"
+      person_id: "31127"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -435,6 +454,26 @@ people:
       role: "Additional Orchestrations"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Driver"
+      person_id: "57315"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Chihara"
+      person_id: "87514"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Steven Margoshes"
+      person_id: "101686"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Driver"
+      person_id: "57315"
     - department: "direction"
       role: "assistant director"
       name: "J Steven White"
@@ -471,6 +510,10 @@ people:
       role: "Fight Director"
       name: "Masahiro Kunii"
       person_id: "76418"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kirk Peterson"
+      person_id: "63932"
     - department: "design"
       role: "assistant to the costume designer"
       name: "David C Paulin"
@@ -539,6 +582,34 @@ people:
       role: "Assistant Sound Design"
       name: "Mark Menard"
       person_id: "74729"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loren Sherman"
+      person_id: "68543"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Special Make-Up Designed by"
+      name: "Michael Laudati"
+      person_id: "78881"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "David C Paulin"
+      person_id: "21583"
   producers:
     - role: "producer"
       name: "Haruki Kadokawa"
@@ -559,6 +630,12 @@ people:
       name: "Hiroshi Sugawara"
       person_id: "47091"
     - role: "Co - Producer"
+      name: "Lloyd Phillips"
+      person_id: "pbp-lloydphillips"
+    - role: "Producer"
+      name: "Hiroshi Sugawara"
+      person_id: "47091"
+    - role: "Producer"
       name: "Lloyd Phillips"
       person_id: "pbp-lloydphillips"
   crew:
@@ -610,6 +687,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "John Blackthorne"
       performer: "Philip Casnoff"
@@ -813,10 +893,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -875,6 +955,7 @@ No pre-Broadway engagement recorded.
 | Ninja Attacker | Tito Abeleda |
 | Ninja Attacker | Cheri Nakamura |
 | Ninja Attacker | Ron Navarre |
+| Osagi son of Lord Toranaga | Jason Ma |
 | Performer | Ted Hewlett |
 | Performer | Victoria Lee |
 | Performer | Herman Sebek |
@@ -903,6 +984,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gyoko | Lesli Iishii | Understudy/Swing |
 | John Blackthorne | John Herrera | Understudy/Swing |
 | Kiku | Kathy Wilhelm | Understudy/Swing |
+| Lord Buntaro | Eric Chan | Understudy/Swing |
 | Lord Buntaro | Eric YL Chan | Understudy/Swing |
 | Lord Buntaro; Lord Ishido; Omi | Marc Oka | Understudy/Swing |
 | Lord Toranaga | Joseph Foronda | Understudy/Swing |
@@ -913,6 +995,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Victoria Lee | Understudy/Swing |
 | Swing; Captain General Ferriera | Herman Sebek | Understudy/Swing |
 | Swing; Lady Mariko | Lydia Gaston | Understudy/Swing |
+| Understudy/Swing | Lyd Lyd Gaston | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -927,8 +1010,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Steve Margoshes |
+| Additional orchestrations by | Steven Margoshes |
 | Associate Conductor | Janet Aycock |
+| Composer | Paul Chihara |
+| Lyricist | John Driver |
 | Music Orchestrations | David Cullen |
+| Music orchestrated by | David Cullen |
 | Musical Director | Edward G Robinson |
 | associate conductor | Janet Aycock |
 | bookwriter/lyricist | John Driver |
@@ -942,7 +1029,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | J Steven White |
-| Choreographer | Michael Smuin |
+| Choreographer | Kirk Peterson, Michael Smuin |
 | Co - Choreographer | Kirk Peterson |
 | Director | Michael Smuin |
 | Fight Director | Masahiro Kunii |
@@ -957,13 +1044,20 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Ted Mather |
 | Assistant Sound Design | Mark Menard |
+| Assistant to the Costume Designer | David C Paulin |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair and Wig Design by | Patrik D Moreton |
 | Japanese Costume Design Consultant | Atsuko Degawa |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Loren Sherman |
+| Scenic Designer | Loren Sherman |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | Special Make-Up Design | Michael Laudati |
+| Special Make-Up Designed by | Michael Laudati |
 | Wig Design | Patrik D Moreton |
 | assistant to the costume designer | David C Paulin |
 | costume designer | Patricia Zipprodt |
@@ -978,7 +1072,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Hiroshi Sugawara, Lloyd Phillips |
-| Producer | Haruki Kadokawa, James Clavell, Joseph Harris |
+| Producer | Haruki Kadokawa, Hiroshi Sugawara, James Clavell, Joseph Harris, Lloyd Phillips |
 | producer | Haruki Kadokawa |
 | producer (co-producer) | Hiroshi Sugawara |
 
@@ -986,7 +1080,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Robb Lady |
 | General Manager | Joseph Harris |
@@ -1114,6 +1208,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shōgun: The Musical](https://en.wikipedia.org/wiki/Sh%C5%8Dgun%3A_The_Musical) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shogun-the-musical-4624): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

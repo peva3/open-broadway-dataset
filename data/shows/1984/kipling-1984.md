@@ -73,6 +73,14 @@ people:
       role: "Lighting Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pamela Howard"
+      person_id: "86643"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -114,6 +122,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -246,7 +257,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Pamela Howard |
+| Scenic Designer | Pamela Howard |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Pamela Howard |
 
@@ -262,7 +275,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Jodi Moss |
 | Press Representative | Michael Alpert Public Relations |
 | Production Stage Manager | Thomas A Kelly |
@@ -324,4 +337,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kipling-4345): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

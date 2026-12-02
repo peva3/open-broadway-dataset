@@ -334,6 +334,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gustave"
+      performer: "Karl Kenzler"
+      person_id: "61902"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -347,6 +353,14 @@ people:
       person_id: "39348"
     - department: "writing"
       role: "Playwright"
+      name: "Edna Ferber"
+      person_id: "27428"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "writing"
+      role: "Writer"
       name: "Edna Ferber"
       person_id: "27428"
     - department: "direction"
@@ -389,6 +403,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Arin Arbus"
+      person_id: "6544"
     - department: "design"
       role: "make-up consultant"
       name: "Angelina Avallone"
@@ -465,6 +483,38 @@ people:
       role: "Assistant Sound Design"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Assistant to the Scenic Designer"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Michel Slubicki"
+      person_id: "79366"
+    - department: "design"
+      role: "Make-up Consultant"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Hair Supervisor and wigs designed by"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -530,6 +580,12 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Production Stage Manager"
+      name: "Karen Armstrong"
+      person_id: "61756"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -861,10 +917,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -944,6 +1000,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dora; Paula Jordan; Tina | Christy Pusz | Understudy/Swing |
 | Dr. J. Wayne Talbot; Larry Renault; Mr. Hatfield | Mark La Mura | Understudy/Swing |
 | Eddie; Max Kane; Ricci | Joseph Kamal | Understudy/Swing |
+| Gustave | Karl Kenzler | Understudy/Swing |
 | Hattie Loomis; Lucy Talbot | Charlotte Maier | Understudy/Swing |
 | Joe Stengel; Oliver Jordan | Philip LeStrange | Understudy/Swing |
 | Kitty Packard; Miss Alden; Tina | Natalie Griffith | Understudy/Swing |
@@ -968,6 +1025,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Arin Arbus |
 | Director | Gerald Gutierrez |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
@@ -986,10 +1044,18 @@ No music credits recorded.
 | Assistant Costume Design | David Newell |
 | Assistant Lighting Design | Chris Akins |
 | Assistant Sound Design | Tony Smolenski IV |
+| Assistant to the Costume Designer | Michel Slubicki |
+| Assistant to the Scenic Designer | Robert Jay Braun |
 | Associate Scenic Design | Eric Renschler |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
+| Hair Supervisor and wigs designed by | Lazaro Arencibia |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
+| Make-up Consultant | Angelina Avallone |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | Wig Design | Lazaro Arencibia |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Chris Akins |
@@ -1015,7 +1081,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Adam John Hunter, Claudia Lynch |
 | Company Manager | Gillian Roth |
@@ -1024,6 +1090,7 @@ No music credits recorded.
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Karen Armstrong |
 | Stage Manager | Karen Armstrong |
 | assistant company manager | Josh Lowenthal |
 | assistant stage manager | Claudia Lynch |
@@ -1111,6 +1178,7 @@ A couple in financial trouble invite a variety of socially prominent, social-cli
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dinner-at-eight-vivian-beaumont-theatre-vault-0000011224): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dinner-at-eight-13435): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

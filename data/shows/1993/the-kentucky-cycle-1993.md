@@ -376,6 +376,10 @@ people:
       role: "Incidental Music"
       name: "Jerome Ragland"
       person_id: "54834"
+    - department: "music"
+      role: "Incidental music by"
+      name: "James Ragland"
+      person_id: "52063"
     - department: "writing"
       role: "playwright"
       name: "Robert Schenkkan"
@@ -400,6 +404,10 @@ people:
       role: "Fight Director"
       name: "Randy Kovitz"
       person_id: "91377"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jerri Lee Young"
+      person_id: "ibdbp-jerrileeyoung"
     - department: "design"
       role: "costume designer"
       name: "Frances Kenny"
@@ -432,6 +440,38 @@ people:
       role: "Sound Design"
       name: "James Ragland"
       person_id: "52063"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Olich"
+      person_id: "79033"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frances Kenny"
+      person_id: "34702"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Maradudin"
+      person_id: "89313"
+    - department: "design"
+      role: "Sound Designer"
+      name: "James Ragland"
+      person_id: "52063"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "York Kennedy"
+      person_id: "112308"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Bruce D Cameron"
+      person_id: "13148"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Norm Scrivner"
+      person_id: "ibdbp-normscrivner"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Holly Poe Durbin"
+      person_id: "ibdbp-hollypoedurbin"
   producers:
     - role: "producer (in association with)"
       name: "Benjamin Mordecai"
@@ -463,6 +503,12 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Center Theatre Group / Mark Taper Forum"
+      person_id: "ibdbp-centertheatregroupmarktaperforum"
+    - role: "Producer"
+      name: "Intiman Theatre Company"
+      person_id: "ibdbp-intimantheatrecompany"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -506,6 +552,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Assistant Stage Manager"
+      name: "John Lovick"
+      person_id: "ibdbp-johnlovick"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -638,10 +693,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -746,12 +801,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jerome Ragland |
+| Incidental music by | James Ragland |
 | composer (incidental music) | Jerome Ragland |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jerri Lee Young |
 | Director | Warner Shook |
 | Fight Director | Randy Kovitz |
 | director | Warner Shook |
@@ -761,10 +818,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Holly Poe Durbin |
+| Assistant Scenic Design | Norm Scrivner |
+| Associate Lighting Design | York Kennedy |
+| Associate Sound Design | Bruce D Cameron |
 | Costume Design | Frances Kenny |
+| Costume Designer | Frances Kenny |
 | Lighting Design | Peter Maradudin |
+| Lighting Designer | Peter Maradudin |
 | Scenic Design | Michael Olich |
+| Scenic Designer | Michael Olich |
 | Sound Design | James Ragland |
+| Sound Designer | James Ragland |
 | costume designer | Frances Kenny |
 | lighting designer | Peter Maradudin |
 | scenic designer | Michael Olich |
@@ -774,7 +839,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Annette Niemtzow, Center Theatre Group, David Richenthal, Gene R. Korf, Intiman Theatre, Jennifer Manocherian, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
+| Producer | Annette Niemtzow, Center Theatre Group, Center Theatre Group / Mark Taper Forum, David Richenthal, Gene R. Korf, Intiman Theatre, Intiman Theatre Company, Jennifer Manocherian, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
 | producer | Roger L Stevens |
 | producer (in association with) | Benjamin Mordecai |
 
@@ -782,10 +847,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | John Lovick |
 | Casting | Pat McCorkle |
 | Company Manager | Alexander Holt |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Joan Toggenburger |
 | Stage Manager | Tracy Crum |
@@ -865,6 +931,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Kentucky Cycle](https://en.wikipedia.org/wiki/The_Kentucky_Cycle) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-kentucky-cycle-4582): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

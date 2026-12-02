@@ -147,6 +147,10 @@ people:
       role: "Incidental Music"
       name: "Claude Lochy"
       person_id: "18793"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Claude Lochy"
+      person_id: "18793"
     - department: "writing"
       role: "playwright"
       name: "Molière"
@@ -327,6 +331,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Claude Lochy |
+| Incidental music by | Claude Lochy |
 | composer (incidental music) | Claude Lochy |
 
 ## Direction and Choreography
@@ -407,3 +412,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tartuffe](https://en.wikipedia.org/wiki/Tartuffe) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tartuffe-vivian-beaumont-theatre-vault-0000011301): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tartuffe-3402): opening-night credits, orchestra and understudies.

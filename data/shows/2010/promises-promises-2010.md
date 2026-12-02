@@ -369,6 +369,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Eichelberger, Mike Kirkeby, Lum Ding Waiter"
+      performer: "Marty Lawson"
+      person_id: "75419"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Margot de+la+Barre"
+      person_id: "72900"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Simone De La Rue"
+      person_id: "pbp-simonedelarue"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ian Liberto"
+      person_id: "47932"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Steffens"
+      person_id: "76779"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -416,12 +446,32 @@ people:
       role: "Dance Music Arranger"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Burt Bacharach"
+      person_id: "13537"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hal David"
+      person_id: "42875"
+    - department: "music"
+      role: "Musical Director"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Billy Wilder"
       person_id: "11635"
     - department: "writing"
       role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Book Writer"
       name: "Neil Simon"
       person_id: "84165"
     - department: "direction"
@@ -468,6 +518,14 @@ people:
       role: "Technical Director"
       name: "Fred Gallo Jr."
       person_id: "36409"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Christopher Bailey"
+      person_id: "18008"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Christopher Bailey"
+      person_id: "18008"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -568,6 +626,58 @@ people:
       role: "Assistant Costume Designer"
       name: "Jessica Pabst"
       person_id: "55189"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bruce Pask"
+      person_id: "13230"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -632,6 +742,24 @@ people:
     - role: "Associate Producer"
       name: "Stage Ventures"
       person_id: "pbp-stageventures"
+    - role: "Producer"
+      name: "The Weinstein Company/Terry Allen Kramer"
+      person_id: "ibdbp-theweinsteincompanyterryallenkramer"
+    - role: "Producer"
+      name: "Pat Addiss"
+      person_id: "ibdbp-pataddiss"
+    - role: "Producer"
+      name: "Michael Speyer & Bernie Abrams"
+      person_id: "ibdbp-michaelspeyerbernieabrams"
+    - role: "Producer"
+      name: "Takonkiet Viravan/Scenario Thailand"
+      person_id: "ibdbp-takonkietviravanscenariothailand"
+    - role: "Producer"
+      name: "Norton Herrick/Barry & Fran Weissler/TBS Service/Laurel Oztemel"
+      person_id: "ibdbp-nortonherrickbarryfranweisslertbsservicelaureloztemel"
+    - role: "Associate Producer"
+      name: "StageVentures 2009 No. 2 Limited Partnership"
+      person_id: "ibdbp-stageventures2009no2limitedpartnership"
   crew:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
@@ -717,6 +845,27 @@ people:
     - role: "Company Manager"
       name: "Penelope Daulton"
       person_id: "88750"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "General Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Marketing"
+      name: "Allied Live"
+      person_id: "3854"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Interactive Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
   orchestra:
     - instrument: "percussion"
       performer: "Bill Hayes"
@@ -837,6 +986,22 @@ people:
     - instrument: "Violin"
       performer: "Elizabeth Lim Dutton"
       person_id: "29655"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "David Trigg"
+      person_id: "22358"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Dan Urness"
+      person_id: "20761"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Matthew Perri"
+      person_id: "76752"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1336,10 +1501,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1428,10 +1593,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Karl Kubelik | Ryan Watkinson | Understudy/Swing |
 | Marge MacDougall | Kristen Beth Williams | Understudy/Swing |
 | Miss Olson; Miss Polansky | Ashley Amber | Understudy/Swing |
+| Mr. Eichelberger, Mike Kirkeby, Lum Ding Waiter | Marty Lawson | Understudy/Swing |
 | Swing; Eugene; Jesse Vanderhof; Karl Kubelik; Lum Ding Waiter; Mike Kirkeby; Mr. Dobitch; Mr. Eichelberger; Night Watchman | Matt Wall | Understudy/Swing |
 | Swing; Eugene; Jesse Vanderhof; Karl Kubelik; Lum Ding Waiter; Mike Kirkeby; Mr. Dobitch; Mr. Eichelberger; Night Watchman | Nathan Balser | Understudy/Swing |
 | Swing; Ginger; Helen Sheldrake; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Orchestra Voice; Sylvia Gilhooley; Vivien | Wendi Bergamini | Understudy/Swing |
 | Swing; Ginger; Helen Sheldrake; Miss Della Hoya; Miss Kreplinski; Miss Olson; Miss Polansky; Miss Wong; Orchestra Voice; Sylvia Gilhooley; Vivien | Sarah O’Gleby | Understudy/Swing |
+| Understudy/Swing | Ian Liberto | Understudy/Swing |
+| Understudy/Swing | Margot de+la+Barre | Understudy/Swing |
+| Understudy/Swing | Matthew Steffens | Understudy/Swing |
+| Understudy/Swing | Simone De La Rue | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1458,9 +1628,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Mat Eisenstein, Matthew Antonio Perri |
+| Composer | Burt Bacharach |
 | Conductor | Phil Reno |
 | Dance Music Arranger | David Chase |
+| Lyricist | Hal David |
 | Music Director | Phil Reno |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | Phil Reno |
 | Orchestrations | Jonathan Tunick |
 | composer | Burt Bacharach |
 | conductor | Phil Reno |
@@ -1473,8 +1647,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Stephen Sposito |
-| Associate Choreographer | Chris Bailey |
-| Associate Director | Chris Bailey |
+| Associate Choreographer | Chris Bailey, Christopher Bailey |
+| Associate Director | Chris Bailey, Christopher Bailey |
 | Choreographer | Rob Ashford |
 | Director | Rob Ashford |
 | Fight Director | Thomas Schall |
@@ -1488,18 +1662,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jessica Pabst, Katie Irish |
 | Assistant Costume Designer | Jessica Pabst, Katie Irish |
+| Assistant Scenic Design | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Carolyn Wong, Karen Spahn |
 | Associate Lighting Designer | Carolyn Wong, Karen Spahn |
+| Associate Scenic Design | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Design | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | Bruce Pask |
+| Costume Designer | Bruce Pask |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Ashley Ryan |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant costume designer | Jessica Pabst |
 | assistant scenic designer | Lauren Alvarez |
 | associate costume designer | Matthew Pachtman |
@@ -1516,9 +1701,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Michael McCabeJoseph Smith, Stage Ventures |
+| Associate Producer | Michael McCabeJoseph Smith, Stage Ventures, StageVentures 2009 No. 2 Limited Partnership |
 | Executive Producer | Beth Williams |
-| Producer | Barry &amp; Fran Weissler, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Laurel Oztemel, Michael Speyer, Neil Meron, Norton Herrick, Patricia Flicker Addiss, TBS Services, Inc., Takonkiet Viravan, Terry Allen Kramer, Weinstein Live Entertainment |
+| Producer | Barry &amp; Fran Weissler, Bernard Abrams, Broadway+Across+America, Candy Spelling, Craig Zadan, Laurel Oztemel, Michael Speyer, Michael Speyer & Bernie Abrams, Neil Meron, Norton Herrick, Norton Herrick/Barry & Fran Weissler/TBS Service/Laurel Oztemel, Pat Addiss, Patricia Flicker Addiss, TBS Services, Inc., Takonkiet Viravan, Takonkiet Viravan/Scenario Thailand, Terry Allen Kramer, The Weinstein Company/Terry Allen Kramer, Weinstein Live Entertainment |
 | associate producer | Michael McCabeJoseph Smith |
 | executive producer | Beth Williams |
 | producer | Craig Zadan |
@@ -1528,13 +1713,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Cathy Kwon |
 | Assistant Stage Manager | Alex Lyu Volckhausen |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Laura Kirspel, Penelope Daulton |
+| General Manager | Alan Wasser Associates, Allan Williams, Mark D Shacket |
 | General Press Representative | The Hartman Group |
-| Marketing | Anne Rippey, Type A Marketing |
+| Interactive Marketing | Art Meets Commerce |
+| Marketing | Allied Live, Anne Rippey, Type A Marketing |
 | Press Representative | Matt Ross, Michael Hartman, Wayne Wolfe |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Michael J Passaro |
@@ -1562,12 +1749,13 @@ No guest appearances recorded.
 | Concertmaster | Rick Dolan |
 | Drums | Perry Cavari |
 | Guitar | Ed Hamilton |
-| Keyboard 1 | Matthew Antonio Perri |
+| Keyboard 1 | Matthew Antonio Perri, Matthew Perri |
 | Keyboard 2 | Mat Eisenstein |
 | Percussion | Bill Hayes |
 | Reeds | Jacqueline Henderson, James Ercole, Kenneth Dybisz, Les Scott |
 | Trombone | Jason Jackson |
 | Trumpet | Barry Danielian, Daniel Urness, Dave Trigg |
+| Trumpets | Barry Danielian, Dan Urness, David Trigg |
 | Viola | Liuh Wen Ting |
 | Violin | Elizabeth Lim Dutton |
 | bass | Michael Kuennen |
@@ -1672,6 +1860,7 @@ Miss Olsen soon discovers that Sheldrake's actions led to Fran almost killing he
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Promises, Promises (musical)](https://en.wikipedia.org/wiki/Promises%2C_Promises_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/promises-promises-485290): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

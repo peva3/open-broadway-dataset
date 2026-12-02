@@ -45,6 +45,8 @@ from .playbill_shows import apply as apply_playbill
 from .playbill_shows import cached_credits, choose as choose_playbill
 from .playbill_shows import fetch_credits, fill as fill_playbill, person_index, person_key
 from .playbill_shows import load_entries, save_entries, search, title_key
+from .ibdb_wayback import fill as fill_ibdb
+from .ibdb_wayback import load_pages as load_ibdb_pages
 from .render import file_slug, render_show
 from .roles import department
 from .tony import FIRST_YEAR as TONY_FIRST_YEAR
@@ -122,6 +124,10 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--vault-wayback", type=Path, default=Path("data/cache/playbill_vault"),
         help="archived Playbill Vault cast pages fetched from the Wayback Machine",
+    )
+    gen.add_argument(
+        "--ibdb-wayback", type=Path, default=Path("data/cache/ibdb_wayback/pages"),
+        help="Parsed archived IBDB pages written by scripts/fetch_ibdb_wayback.py",
     )
     gen.add_argument(
         "--bestplays", type=Path, default=Path("data/cache/bestplays"),
@@ -315,6 +321,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     bestplays_sources: dict[str, str] = {}
     vault_sources: dict[str, str] = {}
     scan_sources: dict[str, str] = {}
+    ibdb_sources: dict[str, str] = {}
+    ibdb_pages = load_ibdb_pages(args.ibdb_wayback) if args.ibdb_wayback.is_dir() else {}
     vault_index: dict[tuple[str, str], list] = {}
     if args.vault_wayback.is_dir():
         for path in sorted(args.vault_wayback.glob("*.json.gz")):
@@ -397,6 +405,13 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 bestplays_sources[show.id] = next(
                     identifier for row, identifier in matches if row is entry
                 )
+        page = ibdb_pages.get(show.id)
+        if page is not None:
+            new_credits, new_people = fill_ibdb(show, page, dataset.people, person_by_name)
+            if new_credits:
+                show.credits = show.credits + tuple(new_credits)
+                dataset.people.update({person.id: person for person in new_people})
+                ibdb_sources[show.id] = page.url
         if not any(department(credit.role) == "cast" for credit in show.credits):
             # The fetch command keys its cache by the rendered public id, while
             # the seed keys shows by the bare OBD numeric id.
@@ -441,6 +456,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
     matched_bestplays = 0
     matched_vault = 0
     matched_scans = 0
+    matched_ibdb = 0
     for show in shows:
         wiki = wiki_index.get(show.id)
         if wiki and not wiki.pageid:
@@ -468,6 +484,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         matched_vault += bool(vault)
         scan = scan_sources.get(show.id)
         matched_scans += bool(scan)
+        ibdb = ibdb_sources.get(show.id)
+        matched_ibdb += bool(ibdb)
         directory = args.out / _folder(show, box_office)
         slug = file_slug(show)
         if (str(directory), slug) in used:
@@ -487,6 +505,7 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
                 bestplays=bestplays,
                 vault=vault,
                 scan=scan,
+                ibdb=ibdb,
             ),
             encoding="utf-8",
         )
@@ -495,7 +514,8 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
         f"wrote {written} files under {args.out} "
         f"(wikipedia {matched_wiki}, box office {matched_box}, awards {matched_awards}, "
         f"synopsis {matched_synopsis}, variety {matched_variety}, "
-        f"bestplays {matched_bestplays}, vault {matched_vault}, scans {matched_scans})"
+        f"bestplays {matched_bestplays}, vault {matched_vault}, scans {matched_scans}, "
+        f"ibdb {matched_ibdb})"
     )
     return 0
 

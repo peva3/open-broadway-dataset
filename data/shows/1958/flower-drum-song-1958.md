@@ -499,10 +499,30 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "source material (based on novel)"
       name: "C Y Lee"
       person_id: "13877"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "direction"
       role: "choreographer"
       name: "Carol Haney"
@@ -547,6 +567,18 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Joseph Fields"
@@ -557,6 +589,9 @@ people:
     - role: "Producer"
       name: "Rodgers &amp; Hammerstein"
       person_id: "pbp-rodgersamphammerstein"
+    - role: "Producer"
+      name: "Rodgers  Hammerstein"
+      person_id: "95297"
   crew:
     - role: "casting"
       name: "Edward Blum"
@@ -790,10 +825,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -920,6 +955,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Salvatore Dell'Isola |
 | Orchestrations | Robert Russell Bennett |
 | composer | Richard Rodgers |
@@ -942,8 +980,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | costume designer | Irene Sharaff |
 | hair designer | Ronald De Mann |
 | lighting designer | Peggy Clark |
@@ -953,7 +994,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Rodgers &amp; Hammerstein |
+| Producer | Rodgers  Hammerstein, Rodgers &amp; Hammerstein |
 | producer | Rodgers  Hammerstein |
 | producer (in association with) | Joseph Fields |
 
@@ -1049,5 +1090,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flower Drum Song](https://en.wikipedia.org/wiki/Flower_Drum_Song) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/flower-drum-song-st-james-theatre-vault-0000004207): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flower-drum-song-2719): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -175,6 +175,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Devi"
+      performer: "Angela D'Ambrosia"
+      person_id: "pbp-angeladambrosia"
+      covers: null
+      start: null
+      end: null
+    - character: "Chandra"
+      performer: "Richard Dmitri"
+      person_id: "92665"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy"
+      performer: "Vincente Elias"
+      person_id: "pbp-vincenteelias"
+      covers: null
+      start: null
+      end: null
+    - character: "Shopkeeper, Muthu"
+      performer: "Vikas"
+      person_id: "pbp-vikas"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -214,6 +238,10 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Noel Weiss"
@@ -235,6 +263,12 @@ people:
       name: "Lee Solters"
       person_id: "65735"
     - role: "General Press Representative"
+      name: "Jay Russell"
+      person_id: "53347"
+    - role: "General Manager"
+      name: "Allentuck, Azenberg, and Wolsk"
+      person_id: "ibdbp-allentuckazenbergandwolsk"
+    - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
   orchestra: []
@@ -344,7 +378,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bhabani | Martin Meyers | Understudy/Swing |
+| Boy | Vincente Elias | Understudy/Swing |
+| Chandra | Richard Dmitri | Understudy/Swing |
+| Devi | Angela D'Ambrosia | Understudy/Swing |
 | Raju | Peter DeAnda | Understudy/Swing |
+| Shopkeeper, Muthu | Vikas | Understudy/Swing |
 | Velan | Ian Edward | Understudy/Swing |
 
 ## Cast Replacements
@@ -373,6 +411,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Pitkin |
 
@@ -387,7 +426,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Allentuck, Azenberg, and Wolsk |
 | General Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
+| Press Representative | Jay Russell |
 | Production Stage Manager | Roger Johnson Jr. |
 | Stage Manager | Donald King |
 
@@ -432,3 +473,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-guide-3148): opening-night credits, orchestra and understudies.

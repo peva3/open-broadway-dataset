@@ -392,6 +392,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arthur Owen, Jr."
+      performer: "Scotty Salmon"
+      person_id: "99101"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -419,8 +425,32 @@ people:
       role: "Music Orchestrator"
       name: "Larry Wilcox"
       person_id: "64826"
+    - department: "music"
+      role: "Composer"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Tobias"
+      person_id: "36670"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joe Rago"
+      person_id: "ibdbp-joerago"
     - department: "writing"
       role: "bookwriter"
+      name: "Jerome Weidman"
+      person_id: "54860"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jerome Weidman"
       person_id: "54860"
     - department: "direction"
@@ -471,6 +501,26 @@ people:
       role: "Lighting Design"
       name: "V C Fuqua"
       person_id: "106487"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "V C Fuqua"
+      person_id: "106487"
+    - department: "design"
+      role: "Hair Designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -512,6 +562,21 @@ people:
     - role: "Press Representative"
       name: "Dick Spittel"
       person_id: "pbp-dickspittel"
+    - role: "General Manager"
+      name: "Monty Shaff"
+      person_id: "81760"
+    - role: "Assistant Stage Manager"
+      name: "Hal Norman"
+      person_id: "42921"
+    - role: "General Press Representative"
+      name: "Bill Doll & Co."
+      person_id: "ibdbp-billdollco"
+    - role: "Press Representative"
+      name: "Bob Ganshaw"
+      person_id: "ibdbp-bobganshaw"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -643,6 +708,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Arthur Owen, Jr. | Scott Salmon | Understudy/Swing |
+| Arthur Owen, Jr. | Scotty Salmon | Understudy/Swing |
 | Artie | Charles Durning | Understudy/Swing |
 | Bill; Monty; Sourball | Martin Ross | Understudy/Swing |
 | Danny | Dom Angelo | Understudy/Swing |
@@ -666,7 +732,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Joe Rago |
+| Composer | Duke Ellington |
+| Lyricist | Fred Tobias, Marshall Barer |
 | Music Orchestrator | Larry Wilcox |
+| Music orchestrated by | Larry Wilcox |
 | Musical Director | Sherman Frank |
 | composer | Ellington |
 | lyricist | Fred Tobias |
@@ -688,8 +758,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky, Patricia Zipprodt |
+| Costume Designer | Albert Wolsky, Patricia Zipprodt |
+| Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | V C Fuqua |
+| Lighting Designer | V C Fuqua |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Patricia Zipprodt |
 | lighting designer | V C Fuqua |
 | scenic designer | Will Steven Armstrong |
@@ -707,7 +781,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Dick Spittel, Midori Tsuji, Robert Ganshaw |
+| Advertising | Ingram Ash |
+| Assistant Stage Manager | Hal Norman |
+| General Manager | Monty Shaff |
+| General Press Representative | Bill Doll & Co. |
+| Press Representative | Bill Doll, Bob Ganshaw, Dick Spittel, Midori Tsuji, Robert Ganshaw |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
 | press representative | Midori Tsuji |
@@ -757,3 +835,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pousse-cafe-3133): opening-night credits, orchestra and understudies.

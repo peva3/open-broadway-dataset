@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bernard"
+      performer: "John Tremaine"
+      person_id: "ibdbp-johntremaine"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Heloise"
       performer: "DeAnn Mears"
@@ -244,6 +251,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Guilbert, Robert de Montboissier"
+      performer: "John Tremaine"
+      person_id: "ibdbp-johntremaine"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -267,6 +280,10 @@ people:
       role: "Director"
       name: "Robin Phillips"
       person_id: "95166"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John Handy"
+      person_id: "57653"
     - department: "design"
       role: "scenic designer"
       name: "Christopher Morley"
@@ -289,6 +306,18 @@ people:
       person_id: "21232"
     - department: "design"
       role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Morley"
+      person_id: "18122"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Daphne Dare"
+      person_id: "21232"
+    - department: "design"
+      role: "Lighting Designer"
       name: "H R Poindexter"
       person_id: "42697"
   producers:
@@ -353,6 +382,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Representative"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,6 +516,7 @@ No pre-Broadway engagement recorded.
 | Alberic of Rheims | Byron Webster |
 | Belle Alys; Sister Laura | Barbara Lester |
 | Bernard | John Tremain |
+| Bernard | John Tremaine |
 | Denise | DeAnn Mears |
 | Fulbert | Barnard Hughes |
 | Gerard | Ronald Hale |
@@ -512,6 +545,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Denise; Heloise | Jennifer Moore | Understudy/Swing |
 | Fulbert | Kelly Fitzpatrick | Understudy/Swing |
 | Gilies de Vannes | Byron Webster | Understudy/Swing |
+| Guilbert, Robert de Montboissier | John Tremaine | Understudy/Swing |
 | Guilbert; Robert de Montboissier | John Tremain | Understudy/Swing |
 | Heloise | DeAnn Mears | Understudy/Swing |
 | Hugh; Peter Abelard; Robert de Montboissier | Christopher Pennock | Understudy/Swing |
@@ -535,6 +569,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John Handy |
 | Director | Robin Phillips |
 | assistant to the director | John Handy |
 | director | Robin Phillips |
@@ -544,8 +579,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Daphne Dare |
+| Costume Designer | Daphne Dare |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | Christopher Morley |
+| Scenic Designer | Christopher Morley |
 | costume designer | Daphne Dare |
 | lighting designer | H R Poindexter |
 | scenic designer | Christopher Morley |
@@ -566,7 +604,7 @@ No music credits recorded.
 | Casting | Michael Montel |
 | General Manager | Al Goldin |
 | General Manager for Brooks Atkinson Theatre | Elizabeth I McCann |
-| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky |
+| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Production Stage Manager | Norman Grogan |
 | Stage Manager | Dom Salinaro |
 | advertising | Ingram Ash |
@@ -627,4 +665,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abelard and Heloise](https://en.wikipedia.org/wiki/Abelard_and_Heloise) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/abelard-and-heloise-3589/): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

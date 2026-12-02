@@ -280,6 +280,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Danny"
+      performer: "Victor Wisehart"
+      person_id: "107264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -319,6 +325,38 @@ people:
       role: "Additional Dance & Vocal Arrangements"
       name: "Bruce Pomahac"
       person_id: "13234"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Additional Dance and Vocal Arrangements"
+      name: "Bruce Pomahac"
+      person_id: "13234"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gordon Greenberg"
+      person_id: "41284"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Chad Hodge"
+      person_id: "15766"
     - department: "direction"
       role: "choreographer"
       name: "Denis Jones"
@@ -375,6 +413,22 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "costume designer"
       name: "Alejo Vietti"
@@ -443,6 +497,58 @@ people:
       role: "Associate Hair & Wig Designer"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Robert Denton"
+      person_id: "pbp-robertdenton"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Seth Huling"
+      person_id: "pbp-sethhuling"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Benjamin Klemes"
+      person_id: "pbp-benjaminklemes"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jon Goldman"
+      person_id: "59031"
   producers:
     - role: "producer (executive producer, goodspeed musicals)"
       name: "Michael P Price"
@@ -508,6 +614,27 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Keyboards"
       performer: "Justin Hornback"
@@ -560,6 +687,22 @@ people:
     - instrument: "Acoustic Bass"
       performer: "Raymond Kilday"
       person_id: "91742"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Noland"
+      person_id: "ibdbp-davidnoland"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ron Janelli"
+      person_id: "ibdbp-ronjanelli"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Nick Marchione"
+      person_id: "ibdbp-nickmarchione"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -901,10 +1044,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -973,6 +1116,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Danny | Victor Wisehart | Understudy/Swing |
 | Danny | Victor J. Wisehart | Understudy/Swing |
 | Jim Hardy; Ted Hanover | Will Burton | Understudy/Swing |
 | Lila Dixon | Catherine Ricafort | Understudy/Swing |
@@ -1007,9 +1151,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance & Vocal Arrangements | Bruce Pomahac |
+| Additional Dance and Vocal Arrangements | Bruce Pomahac |
 | Assistant Conductor | Brett Rowe |
 | Associate Conductor | Justin Hornback |
+| Composer | Irving Berlin |
 | Conductor | Andy Einhorn |
+| Lyricist | Irving Berlin |
+| Music orchestrated by | Larry Blank |
+| Musical Director | Andy Einhorn |
+| Musical Supervisor | Andy Einhorn |
 | Orchestrations | Larry Blank |
 | additional dance and vocal arrangements | Bruce Pomahac |
 | music director/supervisor | Andy Einhorn |
@@ -1030,6 +1180,10 @@ No guest appearances recorded.
 | Director of Marketing & Audience Development, Roundabout Theatre Company | Robert Sweibel |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
+| Roundabout Founding Director | Gene Feist |
 | choreographer | Denis Jones |
 | director | Gordon Greenberg |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -1039,17 +1193,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Benjamin Klemes |
 | Assistant Costume Designer | Benjamin Klemes |
+| Assistant Lighting Design | Jon Goldman |
 | Assistant Lighting Designer | Jon Goldman |
+| Associate Costume Design | Rachel Attridge |
 | Associate Costume Designer | Rachel Attridge |
 | Associate Hair & Wig Designer | Ashley Rae Callahan |
+| Associate Hair and Wig Design | Ashley Rae Callahan |
+| Associate Lighting Design | Robert Denton |
 | Associate Lighting Designer | Robert Denton |
+| Associate Scenic Design | Adam Karavatakis |
 | Associate Set Designer | Adam Karavatakis |
+| Associate Sound Design | Seth Huling |
 | Associate Sound Designer | Seth Huling |
 | Costume Design | Alejo Vietti |
+| Costume Designer | Alejo Vietti |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Make-up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
+| Scenic Designer | Anna Louizos |
+| Sound Designer | Keith Caggiano |
 | costume designer | Alejo Vietti |
 | lighting designer | Jeff Croiter |
 | make-up designer | Joe Dulude II |
@@ -1072,12 +1239,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Kate Dial |
-| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Cathy Kwon |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Props | Julie Sandy |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
@@ -1087,13 +1257,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic Bass | Raymond Kilday |
+| Acoustic Bass | Ray Kilday, Raymond Kilday |
 | Drums | Rich Rosenzweig |
 | Keyboards | Brett Rowe, Justin Hornback |
 | Percussion | Ed Shea |
-| Reeds | Dave Noland, Jonathan Levine, Ronald Jannelli, Tom Murray |
+| Reeds | Dave Noland, David Noland, Jonathan Levine, Ron Janelli, Ronald Jannelli, Tom Murray |
 | Trombones | Dan Levine, Joe Barati |
-| Trumpets | John Walsh, Nicholas Marchione |
+| Trumpets | John Walsh, Nicholas Marchione, Nick Marchione |
 
 ## Other Credits
 
@@ -1189,6 +1359,7 @@ By the Valentine's Day show, Jim loves Linda, and he writes a song about her for
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday Inn (musical)](https://en.wikipedia.org/wiki/Holiday_Inn_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/holiday-inn-the-new-irving-berlin-musical-503850): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

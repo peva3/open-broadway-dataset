@@ -240,6 +240,18 @@ people:
       role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -290,6 +302,15 @@ people:
     - role: "Circle in the Square Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Company Manager"
+      name: "William Conn"
+      person_id: "110412"
+    - role: "Circle in the Square Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Circle in the Square Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,8 +475,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Steven Rubin |
+| Scenic Designer | Steven Rubin |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Steven Rubin |
@@ -472,8 +496,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Circle in the Square Advertising | Don Josephson, The Blaine Thompson Agency |
+| Circle in the Square Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Circle in the Square General Press Representative | Merle Debuskey |
+| Circle in the Square Press Representative | Susan L Schulman |
+| Company Manager | William Conn |
 | Press | Susan L Schulman |
 | Production Stage Manager | Nina Seely |
 | Stage Manager | James Bernardi |
@@ -531,4 +557,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ah-wilderness-3754): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

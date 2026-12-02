@@ -84,6 +84,10 @@ people:
       role: "Incidental Music"
       name: "William Bolcom"
       person_id: "110271"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Bolcom"
+      person_id: "110271"
     - department: "writing"
       role: "playwright"
       name: "Arthur Miller"
@@ -144,6 +148,26 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Herb Alpert"
@@ -175,6 +199,12 @@ people:
     - role: "Associate Producer"
       name: "Herbert Goldsmith"
       person_id: "pbp-herbertgoldsmith"
+    - role: "Producer"
+      name: "Terri & Timothy Childs"
+      person_id: "ibdbp-territimothychilds"
+    - role: "Associate Producer"
+      name: "Herb Goldsmith"
+      person_id: "46492"
   crew:
     - role: "press representative"
       name: "Bill Evans +Associates"
@@ -221,6 +251,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -364,10 +400,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -428,6 +464,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | William Bolcom |
+| Incidental music by | William Bolcom |
 | composer (incidental music) | William Bolcom |
 
 ## Direction and Choreography
@@ -444,10 +481,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Brian Nason |
+| Lighting Designer | Brian Nason |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Santo Loquasto |
 | lighting designer | Brian Nason |
 | sound designer | T Richard Fitzgerald |
@@ -457,8 +499,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Herbert Goldsmith |
-| Producer | Lars Schmidt, Robert Whitehead, Roger L Stevens, Spring Sirkin, Terri B. Childs, Timothy Childs |
+| Associate Producer | Herb Goldsmith, Herbert Goldsmith |
+| Producer | Lars Schmidt, Robert Whitehead, Roger L Stevens, Spring Sirkin, Terri & Timothy Childs, Terri B. Childs, Timothy Childs |
 | associate producer | Herb Goldsmith |
 | producer | Robert Whitehead |
 | producer (in association with) | Herb Alpert |
@@ -467,11 +509,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jay Binder, Terry Fay |
 | Company Manager | Tom Santopietro |
 | General Manager | Stuart Thompson |
-| Press Representative | Bill Evans |
+| Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Pamela Singer |
 | Stage Manager | Diane DiVita |
 | advertising | Inc. Serino Coyne |
@@ -546,6 +588,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broken Glass (play)](https://en.wikipedia.org/wiki/Broken_Glass_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/broken-glass-booth-theatre-vault-0000001677): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/broken-glass-4604): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

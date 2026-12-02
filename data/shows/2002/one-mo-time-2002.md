@@ -112,6 +112,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ma Reed, Bertha"
+      performer: "Aisha de+Haas"
+      person_id: "1514"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +133,18 @@ people:
       role: "Vocal Arrangements"
       name: "Topsy Chapman"
       person_id: "pbp-topsychapman"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lars Edegran"
+      person_id: "pbp-larsedegran"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Topsy Chapman"
+      person_id: "pbp-topsychapman"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Vernel Bagneris"
+      person_id: "106985"
     - department: "direction"
       role: "choreographer"
       name: "Eddie D Robinson"
@@ -203,6 +221,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Chris Akins"
       person_id: "17668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Campbell Baird"
+      person_id: "14102"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kurt Kellenberger"
+      person_id: "64223"
+    - department: "design"
+      role: "Wig Maker/Hair Designer"
+      name: "Bettie O Rogers"
+      person_id: "10434"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Evans Morris"
+      person_id: "pbp-davidevansmorris"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Julie Doyle"
+      person_id: "pbp-juliedoyle"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christopher Akins"
+      person_id: "ibdbp-christopherakins"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sunil Rajan"
+      person_id: "pbp-sunilrajan"
   producers:
     - role: "producer (in association with)"
       name: "Bob Boyett"
@@ -222,6 +284,9 @@ people:
     - role: "Associate Producer"
       name: "Lisa Albright"
       person_id: "67949"
+    - role: "Producer"
+      name: "The Williamstown Theatre Festival (Michael Ritchie, Producer)"
+      person_id: "ibdbp-thewilliamstowntheatrefestivalmichaelritchieproducer"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -289,6 +354,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra:
     - instrument: "piano"
       performer: "Conal Fowkes"
@@ -454,6 +528,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ma Reed, Bertha | Aisha de+Haas | Understudy/Swing |
 | Papa Du | Eugene Fleming | Understudy/Swing |
 | Theatre Owner | John Ahlin | Understudy/Swing |
 | Thelma | Enga Davis | Understudy/Swing |
@@ -472,6 +547,7 @@ No guest appearances recorded.
 | --- | --- |
 | Musical Supervisor | Orange Kellin |
 | Vocal Arrangements | Lars Edegran, Topsy Chapman |
+| Vocal arrangements by | Lars Edegran, Topsy Chapman |
 
 ## Direction and Choreography
 
@@ -486,15 +562,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Julie Doyle |
 | Assistant Costume Designer | Julie Doyle |
+| Assistant Lighting Design | Christopher Akins, John Demous |
 | Assistant Lighting Designer | Chris Akins, John Demous |
+| Assistant Scenic Design | David Evans Morris |
 | Assistant Scenic Designer | David Evans Morris |
+| Assistant Sound Design | Sunil Rajan |
+| Associate Costume Design | Bonnie McCoy |
 | Associate Costume Designer | Bonnie McCoy |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair and Wig Design | Bettie Rogers |
 | Lighting Design | John McKernon |
+| Lighting Designer | John McKernon |
 | Scenic Design | Campbell Baird |
+| Scenic Designer | Campbell Baird |
 | Sound Design | Kurt Kellenberger |
+| Sound Designer | Kurt Kellenberger |
+| Wig Maker/Hair Designer | Bettie O Rogers |
 | costume designer | Toni Leslie James |
 | hair and wig designer | Bettie O Rogers |
 | lighting designer | John McKernon |
@@ -506,7 +592,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lisa Albright |
-| Producer | The Williamstown Theatre Festival |
+| Producer | The Williamstown Theatre Festival, The Williamstown Theatre Festival (Michael Ritchie, Producer) |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
 | associate producer | Lisa Albright |
 | producer | Williamstown Theatre Festival |
@@ -516,14 +602,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | John Ahlin |
 | Casting | Amy Christopher |
 | Company Manager | Rick Shulman |
 | General Manager | Albert Poland |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | The Walton Group |
-| Press Representative | Glenna Freedman, Pete Sanders, Rick Miramontez |
+| Press Associate | Glenna Freedman |
+| Press Representative | Glenna Freedman, Pete Sanders, Rick Miramontez, The Pete Sanders Group |
 | Production Stage Manager | Grayson Meritt |
 | Special Marketing | Irene Gandy |
 | Stage Manager | Leila Knox |
@@ -609,4 +696,5 @@ One Mo' Time follows an evening of African-American vaudeville at the Lyric Thea
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Mo' Time (musical)](https://en.wikipedia.org/wiki/One_Mo%27_Time_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/one-mo-time-13302): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -231,6 +231,30 @@ people:
       role: "Assistant Sound Design"
       name: "Marc Salzberg"
       person_id: "72053"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael McGarty"
+      person_id: "78965"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Eriksson Design, Inc"
+      person_id: "pbp-erikssondesigninc"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -296,6 +320,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -941,10 +971,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1035,11 +1065,17 @@ No guest appearances recorded.
 | Assistant Lighting Design | Jean Paul Szczepanski |
 | Assistant Sound Design | Marc Salzberg |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Projection Design | Eriksson Design, Inc |
+| Projection Designer | Eriksson Design, Inc |
 | Scenic Design | Michael McGarty |
+| Scenic Designer | Michael McGarty |
 | Sound Design | Jon Gottlieb |
+| Sound Designer | Jon Gottlieb |
 | costume designer | Jane Greenwood |
 | hair designer | Paul Huntley |
 | lighting designer | Brian MacDevitt |
@@ -1058,14 +1094,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Linda Barnes |
 | Casting | Alan Filderman |
 | Casting Associate | Cindi Rush |
 | Company Manager | Bruce Klinger |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Bill Evans |
-| Press Representative | Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
+| Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly, Tom D'Ambrosio |
 | Production Stage Manager | Dianne Trulock |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Alan Filderman |
@@ -1146,6 +1182,7 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Master Class](https://en.wikipedia.org/wiki/Master_Class) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/master-class-4314): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

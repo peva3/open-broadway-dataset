@@ -136,6 +136,10 @@ people:
       role: "Incidental Music"
       name: "Claude Kerry White"
       person_id: "18789"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Claude Kerry White"
+      person_id: "18789"
     - department: "writing"
       role: "playwright"
       name: "William Gibson"
@@ -174,6 +178,18 @@ people:
       person_id: "14791"
     - department: "design"
       role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carol Oditz"
+      person_id: "14791"
+    - department: "design"
+      role: "Lighting Designer"
       name: "F Mitchell Dana"
       person_id: "33240"
   producers:
@@ -389,6 +405,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Claude Kerry White |
+| Incidental music by | Claude Kerry White |
 | composer (incidental music) | Claude Kerry White |
 
 ## Direction and Choreography
@@ -403,8 +420,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carol Oditz |
+| Costume Designer | Carol Oditz |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | costume designer | Carol Oditz |
 | lighting designer | F Mitchell Dana |
 | scenic designer | John Lee Beatty |
@@ -486,4 +506,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/monday-after-the-miracle-4197): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -401,6 +401,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Beiçola"
+      person_id: "ibdbp-beicola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brechó"
+      person_id: "ibdbp-brecho"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -441,6 +455,10 @@ people:
       role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer (co-producer)"
       name: "Dino Cuzzoni"
@@ -452,6 +470,9 @@ people:
       name: "Franco Fontana"
       person_id: "35132"
     - role: "Co-Producer"
+      name: "Dino Cuzzoni"
+      person_id: "23608"
+    - role: "Producer"
       name: "Dino Cuzzoni"
       person_id: "23608"
   crew:
@@ -482,6 +503,9 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub Public Relations"
+      person_id: "pbp-markgoldstaubpublicrelations"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -646,6 +670,8 @@ No pre-Broadway engagement recorded.
 | Performer | Pedro Pottier |
 | Performer | Roberto Silva |
 | Performer | Rosemary Silva |
+| Performer | Beiçola |
+| Performer | Brechó |
 | Performer | Bebeto |
 | Performer | Bei&ccedil;ola |
 | Performer | Borracha |
@@ -690,6 +716,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | sound designer | Peter Fitzgerald |
 
 ## Producing and Management
@@ -697,7 +724,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Dino Cuzzoni |
-| Producer | Franco Fontana |
+| Producer | Dino Cuzzoni, Franco Fontana |
 | producer | Franco Fontana |
 | producer (co-producer) | Dino Cuzzoni |
 
@@ -708,7 +735,7 @@ No guest appearances recorded.
 | Advertising | Fisher / LeDonne / Wilner |
 | Company Manager | Kathryn Frawley |
 | General Manager | Irving Siders, Marvin A Krauss |
-| General Press Representative | Mark Goldstaub |
+| General Press Representative | Mark Goldstaub, Mark Goldstaub Public Relations |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Kathryn Frawley |
 | general manager | Irving Siders |
@@ -770,4 +797,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oba-oba-4500): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

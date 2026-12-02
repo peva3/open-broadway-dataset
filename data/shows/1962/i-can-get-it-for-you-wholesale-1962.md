@@ -304,6 +304,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sheldon Bushkin"
+      performer: "Larry Gradus"
+      person_id: "pbp-larrygradus"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Marmelstein"
+      performer: "Louise Lasser"
+      person_id: "69517"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldon Bushkin"
+      performer: "Eliot Feld"
+      person_id: "29374"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Marmelstein"
+      performer: "Elly Stone"
+      person_id: "30125"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -335,6 +359,30 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Dance and incidental music arranged by"
+      name: "Peter Howard"
+      person_id: "89231"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Weidman"
+      person_id: "54860"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -363,6 +411,10 @@ people:
       role: "Assistant to the Choreographer"
       name: "Nora Kaye"
       person_id: "85195"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Nora Kaye"
+      person_id: "85195"
     - department: "design"
       role: "hair designer"
       name: "Nino Raffaello"
@@ -389,6 +441,22 @@ people:
       person_id: "104224"
     - department: "design"
       role: "Hair Design"
+      name: "Nino Raffaello"
+      person_id: "85010"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Hair Designer"
       name: "Nino Raffaello"
       person_id: "85010"
   producers:
@@ -465,6 +533,9 @@ people:
     - role: "Company Manager"
       name: "Vince McKnight"
       person_id: "107382"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -646,8 +717,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Blanche Bushkin; Martha Mills | Wilma Curley | Understudy/Swing |
 | Harry Bogen | Kelly Brown | Understudy/Swing |
 | Maurice Pulvermacher; Meyer Bushkin | Stanley Simmonds | Understudy/Swing |
+| Miss Marmelstein | Elly Stone | Understudy/Swing |
+| Miss Marmelstein | Louise Lasser | Understudy/Swing |
 | Mrs. Bogen | Phoebe Brand | Understudy/Swing |
 | Ruthie Rivkin | Francine Bond | Understudy/Swing |
+| Sheldon Bushkin | Eliot Feld | Understudy/Swing |
+| Sheldon Bushkin | Larry Gradus | Understudy/Swing |
 | Teddy Asch | William Reilly | Understudy/Swing |
 | Tootsie Maltz | Ed Collins | Understudy/Swing |
 
@@ -672,10 +747,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Rome |
 | Dance and Incidental Music Arrangements | Peter Howard |
+| Dance and incidental music arranged by | Peter Howard |
+| Lyricist | Harold Rome |
 | Music Orchestrations | Sid Ramin |
+| Music orchestrated by | Sid Ramin |
 | Musical Director | Lehman Engel |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | composer/lyricist | Harold Rome |
 | musical director | Lehman Engel |
 | orchestrator | Sid Ramin |
@@ -685,6 +765,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Nora Kaye |
+| Assistant. to the Choreographer | Nora Kaye |
 | Director | Arthur Laurents |
 | Musical Staging | Herbert Ross |
 | assistant to the choreographer | Nora Kaye |
@@ -697,9 +778,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Nino Raffaello |
+| Hair Designer | Nino Raffaello |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Theoni V Aldredge |
 | hair designer | Nino Raffaello |
 | lighting designer | Will Steven Armstrong |
@@ -715,7 +800,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Robert Schear |
 | Casting | Alan Shayne |
 | Company Manager | Gino Giglio, Vince McKnight |
@@ -792,4 +877,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Can Get It for You Wholesale](https://en.wikipedia.org/wiki/I_Can_Get_It_for_You_Wholesale) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-can-get-it-for-you-wholesale-2773): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

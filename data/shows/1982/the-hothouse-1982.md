@@ -115,6 +115,18 @@ people:
       role: "Costume Design"
       name: "William Lane"
       person_id: "111034"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Lane"
+      person_id: "111034"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
   producers:
     - role: "producer (in association with)"
       name: "Adrian Hall"
@@ -270,10 +282,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -345,8 +357,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Lane |
+| Costume Designer | William Lane |
 | Lighting Design | Eugene Lee |
+| Lighting Designer | Eugene Lee |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | costume designer | William Lane |
 | scenic designer | Eugene Lee |
 
@@ -426,5 +441,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Hothouse](https://en.wikipedia.org/wiki/The_Hothouse) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-hothouse-4170): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

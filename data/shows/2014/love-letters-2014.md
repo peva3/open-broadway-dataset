@@ -72,6 +72,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Melissa Gardner"
+      performer: "Maureen Anderman"
+      person_id: "77056"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -81,6 +87,10 @@ people:
       person_id: "429"
     - department: "writing"
       role: "Playwright"
+      name: "AR Gurney"
+      person_id: "429"
+    - department: "writing"
+      role: "Writer"
       name: "AR Gurney"
       person_id: "429"
     - department: "direction"
@@ -137,6 +147,30 @@ people:
       person_id: "55161"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Keri Thibodeau"
+      person_id: "63548"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Keri Thibodeau"
       person_id: "63548"
   producers:
@@ -212,6 +246,15 @@ people:
     - role: "Associate Producer"
       name: "Jonathan Demar"
       person_id: "59118"
+    - role: "Producer"
+      name: "Lou Spisto"
+      person_id: "ibdbp-louspisto"
+    - role: "Producer"
+      name: "Postmark Entertainment Group"
+      person_id: "ibdbp-postmarkentertainmentgroup"
+    - role: "Producer"
+      name: "Judith Ann Abrams/Pat Flicker Addiss"
+      person_id: "ibdbp-judithannabramspatflickeraddiss"
   crew:
     - role: "company manager"
       name: "Elizabeth M Talmadge"
@@ -264,6 +307,21 @@ people:
     - role: "Marketing/Promotions"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Casting"
+      name: "Andrew Femenella, CSA"
+      person_id: "ibdbp-andrewfemenellacsa"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "General Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -441,6 +499,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Andrew Makepeace Ladd III | Steve Vinovich | Understudy/Swing |
+| Melissa Gardner | Maureen Anderman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -469,12 +528,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Jessica Ford |
+| Assistant Lighting Design | Keri Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
+| Associate Sound Design | Walter Trarbach |
 | Associate Sound Designer | Walter Trarbach |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume design | Jane Greenwood |
 | lighting design | Peter Kaczorowski |
 | scenic design | John Lee Beatty |
@@ -486,7 +551,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jeffrey Solis, Jonathan Demar |
 | Co-Producer | Dan Frishwasser, Elliott Masie, Joe Sirola, Jon Bierman, Mai Nguyen, Paige Patel, Scott Lane, Tim Degraye |
-| Producer | Barbara Broccoli, Colleen Camp, Frederick Zollo, Judith Ann Abrams, Kenneth Teaton, Louis G. Spisto, Michael G. Wilson, Nelle Nugent, Olympus Theatricals, Patricia Flicker Addiss, Postmark Entertainment |
+| Producer | Barbara Broccoli, Colleen Camp, Frederick Zollo, Judith Ann Abrams, Judith Ann Abrams/Pat Flicker Addiss, Kenneth Teaton, Lou Spisto, Louis G. Spisto, Michael G. Wilson, Nelle Nugent, Olympus Theatricals, Patricia Flicker Addiss, Postmark Entertainment, Postmark Entertainment Group |
 | associate producer | Jeffrey Solis |
 | producer | Fredrick Zollo |
 | producer (in association with) | Joseph Sirola |
@@ -495,11 +560,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising/Marketing/Digital | AKA |
-| Casting | Andrew Femenella, Telsey + Company, William Cantler |
+| Casting | Andrew Femenella, Andrew Femenella, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Elizabeth M Talmadge |
 | General Manager | Peter Bogyo |
-| General Press Representative | Polk &amp; Co. |
+| General Press Representative | Polk  Co, Polk &amp; Co. |
+| Marketing | AKA |
 | Marketing/Promotions | Leanne Schanzer Promotions |
 | Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
 | Production Stage Manager | Matthew Farrell |
@@ -565,4 +632,5 @@ Told through a lifetime of letters, we meet Melissa Gardner and Andrew Makepeace
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love Letters (play)](https://en.wikipedia.org/wiki/Love_Letters_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/love-letters-brooks-atkinson-theatre-vault-0000014075): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/love-letters-497779): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

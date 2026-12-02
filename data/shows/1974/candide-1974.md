@@ -365,6 +365,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rich Jew, Judge Gomez, Man in Black, Cartagenian, Pirate, German, Botanist, Guest"
+      performer: "David Horwitz"
+      person_id: "21859"
+      covers: null
+      start: null
+      end: null
+    - character: "Candide"
+      performer: "Kelly Walters"
+      person_id: "63112"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rhoda Butler Blank"
+      person_id: "ibdbp-rhodabutlerblank"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Holly Shunaman"
+      person_id: "pbp-hollyshunaman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -396,6 +420,14 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Wilbur"
+      person_id: "93263"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -440,6 +472,18 @@ people:
       role: "Assistant Director"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Lynne Gannaway"
+      person_id: "70498"
     - department: "design"
       role: "scenic designer"
       name: "Franne Lee"
@@ -476,10 +520,37 @@ people:
       role: "Sound Design"
       name: "Robert Maybaum"
       person_id: "94508"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Maybaum"
+      person_id: "94508"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Chelsea Theatre Center of Brooklyn"
+      person_id: "ibdbp-thechelseatheatrecenterofbrooklyn"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -526,6 +597,9 @@ people:
     - role: "Stage Manager"
       name: "Errol Selsby"
       person_id: "31680"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -913,10 +987,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1001,13 +1075,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | 1st Recruiting Officer; Agent; Cartagenian; Eunuch; Huntsman; Priest; Sailor; Spanish Don | Jeff Keller | Understudy/Swing |
 | Baron Von Thunder; Captain; Grand Inquisitor; Guest; Slave Driver | Peter Vogt | Understudy/Swing |
+| Candide | Kelly Walters | Understudy/Swing |
 | Cow | Chip Garnett | Understudy/Swing |
 | Cunegonde | Kathryn Ritter | Understudy/Swing |
 | Dr. Pangloss; Governor; Host; Sage; Voltaire | Sam Freed | Understudy/Swing |
 | Maximilian | Robert Henderson | Understudy/Swing |
 | Old Lady | Renee Semes | Understudy/Swing |
 | Paquette | Lynne Gannaway | Understudy/Swing |
+| Rich Jew, Judge Gomez, Man in Black, Cartagenian, Pirate, German, Botanist, Guest | David Horwitz | Understudy/Swing |
 | Swing | Rhoda Butler | Understudy/Swing |
+| Understudy/Swing | Rhoda Butler Blank | Understudy/Swing |
+| Understudy/Swing | Holly Shunaman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1026,6 +1104,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leonard Bernstein |
+| Lyricist | Richard Wilbur |
 | Musical Director | John Mauceri, Paul Gemignani |
 | Orchestrator | Hershy Kay |
 | composer | Leonard Bernstein |
@@ -1038,6 +1118,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Ruth Mitchell |
+| Assistant to the Director | Annette Brafman Meyers |
+| Assistant. to the Choreographer | Lynne Gannaway |
+| Choreographer | Patricia Birch |
 | Choreography | Patricia Birch |
 | Director | Harold Prince |
 | assistant to the choreographer | Lynne Gannaway |
@@ -1050,9 +1133,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eugene Lee, Franne Lee |
+| Costume Designer | Eugene Lee, Franne Lee |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Eugene Lee, Franne Lee |
+| Scenic Designer | Eugene Lee, Franne Lee |
 | Sound Design | Robert Maybaum |
+| Sound Designer | Robert Maybaum |
 | lighting designer | Tharon Musser |
 | scenic designer | Franne Lee |
 | sound designer | Robert Maybaum |
@@ -1061,13 +1148,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Chelsea Theatre Center of Brooklyn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | Terry Grossman |
 | Assistant Stage Manager | Carlos Gorbea |
 | Company Manager | Howard Haines |
@@ -1167,5 +1255,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candide (operetta)](https://en.wikipedia.org/wiki/Candide_%28operetta%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candide-3708): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

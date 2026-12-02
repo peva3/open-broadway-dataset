@@ -122,6 +122,10 @@ people:
       role: "Playwright"
       name: "Edward Albee"
       person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "assistant to the director"
       name: "Brendan Clifford"
@@ -170,6 +174,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Brendan Clifford"
+      person_id: "12735"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -242,6 +250,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Julie Pittman"
       person_id: "61231"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mikiko Suzuki"
+      person_id: "79668"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Julie Pittman"
+      person_id: "61231"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -298,6 +346,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,6 +566,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Evan Cabnet |
+| Assistant to the Director | Brendan Clifford |
 | Director | Mark Lamos |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
@@ -528,15 +583,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell, Michael Zecker |
 | Assistant Costume Designer | David Newell, Michael Zecker |
+| Assistant Lighting Design | Hilary Manners |
 | Assistant Lighting Designer | Hilary Manners |
+| Assistant Scenic Design | Mikiko Suzuki |
 | Assistant Set Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Design | Julie Pittman |
 | Assistant Sound Designer | Julie Pittman |
+| Associate Sound Design | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Hilary Manners |
 | assistant scenic designer | Mikiko Suzuki |
@@ -558,9 +622,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Elizabeth Miller |
 | Company Manager | Brig Berney |
+| General Press Representative | Philip Rinaldi |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
@@ -641,5 +706,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seascape (play)](https://en.wikipedia.org/wiki/Seascape_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seascape-402652): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

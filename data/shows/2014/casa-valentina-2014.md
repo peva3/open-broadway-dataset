@@ -174,6 +174,10 @@ people:
       role: "Playwright"
       name: "Harvey Fierstein"
       person_id: "44564"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -218,6 +222,10 @@ people:
       role: "MTC Artistic Director"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Perlow"
+      person_id: "ibdbp-davidperlow"
     - department: "design"
       role: "hair designer"
       name: "Jason Hayes"
@@ -284,6 +292,66 @@ people:
       person_id: "pbp-justinstasiw"
     - department: "design"
       role: "Assistant Hair, Wig & Make-up Designer"
+      name: "Davion Edwards"
+      person_id: "pbp-davionedwards"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Jason P. Hayes"
+      person_id: "ibdbp-jasonphayes"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jason P. Hayes"
+      person_id: "ibdbp-jasonphayes"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Davion Edwards"
+      person_id: "pbp-davionedwards"
+    - department: "design"
+      role: "Assistant Make-Up Design"
       name: "Davion Edwards"
       person_id: "pbp-davionedwards"
   producers:
@@ -369,6 +437,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -617,10 +697,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -700,7 +780,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | David Nathan Perlow |
+| Assistant Director | David Nathan Perlow, David Perlow |
 | Director | Joe Mantello |
 | MTC Artistic Director | Lynne Meadow |
 | MTC Director of Artistic Development | Jerry Patch |
@@ -716,17 +796,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Design | Davion Edwards |
 | Assistant Hair, Wig & Make-up Designer | Davion Edwards |
+| Assistant Lighting Design | Kirk Fitzgerald |
 | Assistant Lighting Designer | Kirk Fitzgerald |
+| Assistant Make-Up Design | Davion Edwards |
+| Assistant Scenic Design | Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
 | Assistant Scenic Designer | Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
+| Assistant Sound Design | Justin Stasiw |
 | Assistant Sound Designer | Justin Stasiw |
+| Associate Costume Design | Richard Schurkamp |
 | Associate Costume Designer | Richard Schurkamp |
+| Associate Scenic Design | Orit Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
 | Costume Design | Rita Ryack |
+| Costume Designer | Rita Ryack |
+| Hair and Wig Design by | Jason P. Hayes |
 | Hair, Wig & Make-up Design | Jason Hayes |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
+| Make-up Designer | Jason P. Hayes |
 | Original Music & Sound Design | Fitz Patton |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
+| Sound Designer | Fitz Patton |
 | costume designer | Rita Ryack |
 | hair designer | Jason Hayes |
 | lighting designer | Justin Townsend |
@@ -750,8 +843,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Telsey + Company |
-| Advertising | SpotCo |
-| Casting | Caparelliotis Casting |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Caparelliotis Casting, Nancy Piccione |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
 | MTC Assistant Production Manager | Steven Dalton |
@@ -759,7 +852,8 @@ No guest appearances recorded.
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Kathryn L McKee |
 | general manager | Florie Seery |
@@ -835,6 +929,7 @@ Casa Valentina is a small hotel in the resort area of the Catskill Mountains in 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Casa Valentina](https://en.wikipedia.org/wiki/Casa_Valentina) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/casa-valentina-495296): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -178,6 +178,10 @@ people:
       role: "Incidental Music"
       name: "Lucia Hwong"
       person_id: "69760"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Lucia Hwong"
+      person_id: "69760"
     - department: "writing"
       role: "playwright"
       name: "David Henry Hwang"
@@ -278,6 +282,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Ted Sullivan"
       person_id: "103288"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Peter Cabuay"
+      person_id: "pbp-petercabuay"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -309,6 +341,12 @@ people:
     - role: "Associate Producer"
       name: "Singapore Repertory Theatre"
       person_id: "pbp-singaporerepertorytheatre"
+    - role: "Producer"
+      name: "Talia Shire Schwartzman"
+      person_id: "ibdbp-taliashireschwartzman"
+    - role: "Associate Producer"
+      name: "The Singapore Repertory Theater"
+      person_id: "ibdbp-thesingaporerepertorytheater"
   crew:
     - role: "production stage manager"
       name: "Allison Sommers"
@@ -379,6 +417,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Marketing"
+      name: "The Richards Group"
+      person_id: "103895"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -575,10 +625,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -654,6 +704,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Lucia Hwong |
+| Incidental music by | Lucia Hwong |
 | composer (incidental music) | Lucia Hwong |
 
 ## Direction and Choreography
@@ -675,13 +726,20 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Karen Lim, Stephanie Kim |
 | Assistant Lighting Design | Ted Sullivan |
+| Assistant Scenic Design | Peter Cabuay |
 | Associate Sound Design | Michael Creason |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair and Wig Design | Judy Chin |
+| Hair and Wig Designer | Judy Chin |
 | Lighting Design | David Lander |
+| Lighting Designer | David J. Lander |
 | Make-Up Design | Judy Chin |
+| Make-up Designer | Judy Chin |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Martin Pakledinaz |
 | lighting designer | "iii" David Lander |
 | make-up designer | Judy Chin |
@@ -692,9 +750,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Singapore Repertory Theatre |
+| Associate Producer | Singapore Repertory Theatre, The Singapore Repertory Theater |
 | Original Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
-| Producer | Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, The John F. Kennedy Center for the Performing Arts |
+| Producer | Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, Talia Shire Schwartzman, The John F. Kennedy Center for the Performing Arts |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Talia Shire |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -703,13 +761,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jay Binder |
 | Company Manager | Heather Hamilton, Mitchell Weiss |
 | General Manager | Kathryn Frawley |
-| Marketing | The Nancy Richards Group |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Rick Miramontez |
+| Marketing | The Nancy Richards Group, The Richards Group |
+| NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
 | Production Stage Manager | Allison Sommers |
 | Stage Manager | Brendan Smith |
 | advertising | Inc. Serino Coyne |
@@ -792,6 +850,7 @@ Back in the present, Andrew is afraid he'll fail as a father and husband like Ti
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golden Child (play)](https://en.wikipedia.org/wiki/Golden_Child_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/golden-child-4864): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

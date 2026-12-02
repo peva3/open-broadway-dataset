@@ -219,7 +219,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Marius Hanford"
+      person_id: "ibdbp-mariushanford"
+      covers: null
+      start: null
+      end: null
+    - character: "Defense Attorney"
+      performer: "Dan Kruger"
+      person_id: "ibdbp-dankruger"
+      covers: null
+      start: null
+      end: null
+    - character: "OCS Sergeant"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      covers: null
+      start: null
+      end: null
+    - character: "Prosecutor"
+      performer: "Gene Curty"
+      person_id: "37921"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge, Defense Attorney"
+      performer: "Walt Hunter"
+      person_id: "108895"
+      covers: null
+      start: null
+      end: null
+    - character: "Third General"
+      performer: "Clark James"
+      person_id: "18716"
+      covers: null
+      start: null
+      end: null
+    - character: "Third Reporter"
+      performer: "Beth Kennedy"
+      person_id: "ibdbp-bethkennedy"
+      covers: null
+      start: null
+      end: null
+    - character: "Clergyman, First Reporter, Second Reporter"
+      performer: "Jim Patrick McMahon"
+      person_id: "55599"
+      covers: null
+      start: null
+      end: null
+    - character: "Chaplain"
+      performer: "Eugene Moose"
+      person_id: "32398"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant"
+      performer: "Joseph Pugliese"
+      person_id: "59930"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain"
+      performer: "Burt Rodriguez"
+      person_id: "13561"
+      covers: null
+      start: null
+      end: null
+    - character: "Recruiting Sergeant, Senator, First Congressman"
+      performer: "Danny Taylor"
+      person_id: "21212"
+      covers: null
+      start: null
+      end: null
+    - character: "New Recruit"
+      performer: "Tom Tofel"
+      person_id: "105642"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -233,6 +311,42 @@ people:
       person_id: "18231"
     - department: "music"
       role: "Musical Director"
+      name: "Chuck Strand"
+      person_id: "18231"
+    - department: "music"
+      role: "Composer"
+      name: "Gene Curty"
+      person_id: "37921"
+    - department: "music"
+      role: "Composer"
+      name: "Nitra Scharfman"
+      person_id: "pbp-nitrascharfman"
+    - department: "music"
+      role: "Composer"
+      name: "Chuck Strand"
+      person_id: "18231"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gene Curty"
+      person_id: "37921"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nitra Scharfman"
+      person_id: "pbp-nitrascharfman"
+    - department: "music"
+      role: "Lyricist"
+      name: "Chuck Strand"
+      person_id: "18231"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gene Curty"
+      person_id: "37921"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nitra Scharfman"
+      person_id: "pbp-nitrascharfman"
+    - department: "writing"
+      role: "Book Writer"
       name: "Chuck Strand"
       person_id: "18231"
     - department: "direction"
@@ -275,6 +389,22 @@ people:
       role: "Sound Design"
       name: "Bill Merrill"
       person_id: "11211"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bill Merrill"
+      person_id: "11211"
   producers:
     - role: "producer"
       name: "Joseph S Kutrzeba"
@@ -307,7 +437,55 @@ people:
     - role: "Press Representative"
       name: "Marilyn Percy"
       person_id: "73867"
-  orchestra: []
+    - role: "General Manager"
+      name: "Spofford J. Beadle"
+      person_id: "pbp-spoffordjbeadle"
+    - role: "Company Manager"
+      name: "James O'Neill"
+      person_id: "51990"
+    - role: "Production Stage Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
+    - role: "Assistant Stage Manager"
+      name: "Marius Hanford"
+      person_id: "ibdbp-mariushanford"
+    - role: "Casting Consultant"
+      name: "Ruby Theodore"
+      person_id: "ibdbp-rubytheodore"
+    - role: "General Press Representative"
+      name: "Alan Eichler"
+      person_id: "1808"
+    - role: "Assistant Press Representative"
+      name: "Marilyn Percy"
+      person_id: "73867"
+    - role: "Advertising"
+      name: "Gamut International"
+      person_id: "ibdbp-gamutinternational"
+  orchestra:
+    - instrument: "Rhythm Guitar"
+      performer: "John Angelori"
+      person_id: "ibdbp-johnangelori"
+      chair: null
+    - instrument: "Organ"
+      performer: "Alan Bowin"
+      person_id: "ibdbp-alanbowin"
+      chair: null
+    - instrument: "Lead Guitar"
+      performer: "Mark Cianfrani"
+      person_id: "ibdbp-markcianfrani"
+      chair: null
+    - instrument: "Drums"
+      performer: "Joe DiCarlo"
+      person_id: "ibdbp-joedicarlo"
+      chair: null
+    - instrument: "Bass Guitar"
+      performer: "James Marino"
+      person_id: "ibdbp-jamesmarino"
+      chair: null
+    - instrument: "Piano"
+      performer: "Chuck Strand"
+      person_id: "18231"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -508,12 +686,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -526,10 +701,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -592,7 +767,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain | Burt Rodriguez | Understudy/Swing |
+| Chaplain | Eugene Moose | Understudy/Swing |
+| Clergyman, First Reporter, Second Reporter | Jim Patrick McMahon | Understudy/Swing |
+| Defense Attorney | Dan Kruger | Understudy/Swing |
+| Judge, Defense Attorney | Walt Hunter | Understudy/Swing |
+| Lieutenant | Joseph Pugliese | Understudy/Swing |
+| New Recruit | Tom Tofel | Understudy/Swing |
+| OCS Sergeant | Steven Boockvor | Understudy/Swing |
+| Prosecutor | Gene Curty | Understudy/Swing |
+| Recruiting Sergeant, Senator, First Congressman | Danny Taylor | Understudy/Swing |
+| Third General | Clark James | Understudy/Swing |
+| Third Reporter | Beth Kennedy | Understudy/Swing |
+| Understudy/Swing | Marius Hanford | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -606,6 +795,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Chuck Strand, Gene Curty, Nitra Scharfman |
+| Lyricist | Chuck Strand, Gene Curty, Nitra Scharfman |
 | Musical Director | Chuck Strand |
 | composer | Chuck Strand |
 | musical director | Chuck Strand |
@@ -623,9 +814,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank J Boros |
+| Costume Designer | Frank J Boros |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
 | Scenic Design | Frank J Boros |
+| Scenic Designer | Frank J Boros |
 | Sound Design | Bill Merrill |
+| Sound Designer | Bill Merrill |
 | costume designer | Frank J Boros |
 | lighting designer | Ian Calderon |
 | sound designer | Bill Merrill |
@@ -641,8 +836,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Gamut International |
+| Assistant Press Representative | Marilyn Percy |
+| Assistant Stage Manager | Marius Hanford |
+| Casting Consultant | Ruby Theodore |
+| Company Manager | James O'Neill |
+| General Manager | Spofford J. Beadle |
+| General Press Representative | Alan Eichler |
 | Press Representative | Alan Eichler, Marilyn Percy |
-| Production Stage Manager | Bruce A Hoover |
+| Production Stage Manager | Bruce A Hoover, Bruce Hoover |
 | Stage Manager | Phillip Moser |
 | press representative | Marilyn Percy |
 | production stage manager | Bruce Hoover |
@@ -650,7 +852,14 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass Guitar | James Marino |
+| Drums | Joe DiCarlo |
+| Lead Guitar | Mark Cianfrani |
+| Organ | Alan Bowin |
+| Piano | Chuck Strand |
+| Rhythm Guitar | John Angelori |
 
 ## Other Credits
 
@@ -697,17 +906,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lieutenant-3731): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

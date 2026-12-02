@@ -191,6 +191,18 @@ people:
       role: "Incidental Music and Lyrics"
       name: "Melba Moore"
       person_id: "78060"
+    - department: "music"
+      role: "Incidental music and lyrics by"
+      name: "Gene McFadden"
+      person_id: "pbp-genemcfadden"
+    - department: "music"
+      role: "Incidental music and lyrics by"
+      name: "John Whitehead"
+      person_id: "pbp-johnwhitehead"
+    - department: "music"
+      role: "Incidental music and lyrics by"
+      name: "Melba Moore"
+      person_id: "78060"
     - department: "writing"
       role: "playwright"
       name: "A Marcus Hemphill"
@@ -255,6 +267,26 @@ people:
       role: "Make-Up Consultant"
       name: "Raymond Shelton"
       person_id: "91797"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Felix E Cochren"
+      person_id: "33609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marty Pakledinaz"
+      person_id: "75429"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tim Phillips"
+      person_id: "104983"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Joseph Donohue"
+      person_id: "59548"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Gene Sheppard"
+      person_id: "38036"
   producers:
     - role: "executive producer"
       name: "Ashton Springer"
@@ -449,6 +481,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Barry Eastmond |
 | Incidental Music and Lyrics | Gene McFadden, John Whitehead, Melba Moore |
+| Incidental music and lyrics by | Gene McFadden, John Whitehead, Melba Moore |
 | conductor | Barry Eastmond |
 
 ## Direction and Choreography
@@ -463,11 +496,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Marty Pakledinaz |
 | Hair Design | Gene Sheppard |
+| Hair Designer | Gene Sheppard |
 | Lighting Design | Tim Phillips |
+| Lighting Designer | Tim Phillips |
 | Make-Up Consultant | Raymond Shelton |
 | Scenic Design | Felix E Cochren |
+| Scenic Designer | Felix E Cochren |
 | Sound Design | Joseph Donohue |
+| Sound Designer | Joseph Donohue |
 | costume designer | Marty Pakledinaz |
 | hair designer | Gene Sheppard |
 | lighting designer | Tim Phillips |
@@ -550,3 +588,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/inacent-black-4116): opening-night credits, orchestra and understudies.

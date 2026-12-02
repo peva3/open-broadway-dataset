@@ -119,6 +119,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Katherine Glass, Rhonda Milne"
+      performer: "Joyce O'Connor"
+      person_id: "60544"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,6 +134,10 @@ people:
       person_id: "84644"
     - department: "music"
       role: "Incidental Music"
+      name: "Nick Bicât"
+      person_id: "84644"
+    - department: "music"
+      role: "Incidental music by"
       name: "Nick Bicât"
       person_id: "84644"
     - department: "writing"
@@ -152,6 +162,10 @@ people:
       person_id: "21818"
     - department: "direction"
       role: "Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
+    - department: "direction"
+      role: "NYSF Technical Director"
       name: "Mervyn Haines Jr."
       person_id: "78318"
     - department: "design"
@@ -186,6 +200,22 @@ people:
       role: "Hair Design"
       name: "Aaron F Quaries"
       person_id: "468"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Aaron F. Quarles"
+      person_id: "ibdbp-aaronfquarles"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -257,6 +287,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "NYSF General Manager"
+      name: "Bob MacDonald"
+      person_id: "12076"
+    - role: "NYSF Casting"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Press Representative"
+      name: "Reva Cooper"
+      person_id: "pbp-revacooper"
+    - role: "Press Representative"
+      name: "Carol R Fineman"
+      person_id: "14804"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,6 +466,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Irwin Posner; Tom French | Armand Schultz | Understudy/Swing |
 | Isobel Glass; Marion French | Alma Cuervo | Understudy/Swing |
+| Katherine Glass, Rhonda Milne | Joyce O'Connor | Understudy/Swing |
 | Katherine Glass; Rhonda Milne | Joyce Lynn O'Connor | Understudy/Swing |
 
 ## Cast Replacements
@@ -433,6 +482,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Nick Bicât |
+| Incidental music by | Nick Bicât |
 | composer (incidental music) | Nick Bicât |
 
 ## Direction and Choreography
@@ -440,6 +490,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | David Hare |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | Technical Director | Mervyn Haines Jr. |
 | director | David Hare |
 | nysf technical director | Mervyn Haines Jr. |
@@ -449,9 +500,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Aaron F Quaries |
+| Hair Designer | Aaron F. Quarles |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Jane Greenwood |
 | hair designer | Aaron F Quaries |
 | lighting designer | Richard Nelson |
@@ -472,11 +527,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Nancy Piccione, Rosemarie Tichler |
 | Company Manager | Steven H David |
 | General Manager | Bob MacDonald |
 | General Press Representative | Richard Kornberg |
+| NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Bob MacDonald |
+| Press Representative | Barbara Carroll, Carol R Fineman, Reva Cooper |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Buzz Cohen |
 | advertising | Inc. Serino Coyne |
@@ -561,5 +619,6 @@ Back at Robert's house, Marion, Tom and Katherine reinstate its furniture and pr
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Secret Rapture (play)](https://en.wikipedia.org/wiki/The_Secret_Rapture_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-secret-rapture-4248): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

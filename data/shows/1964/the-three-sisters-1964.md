@@ -338,6 +338,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kulygin Masha's husband"
+      performer: "Albert Paulsen"
+      person_id: "ibdbp-albertpaulsen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Anfisa (the nanny)"
       performer: "Janice Mars"
@@ -424,6 +431,30 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Associate Designer to Mr. Armstrong"
+      name: "Robert Darling"
+      person_id: "93959"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -465,6 +496,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "For her aid in production details, Lee Strasberg wishes to express his gratitude to"
+      name: "Tamara Daykarhanova"
+      person_id: "102980"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -574,6 +608,7 @@ No pre-Broadway engagement recorded.
 | Irina (Andrei's sister) | Shirley Knight |
 | Kulygin | Albert Paulson |
 | Kulygin (Masha's husband) | Albert Paulson |
+| Kulygin Masha's husband | Albert Paulsen |
 | Maid | Janice Mars |
 | Maid; Musician | Janice Mars |
 | Masha | Joan Potter |
@@ -633,10 +668,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer to Mr. Armstrong | Robert Darling |
 | Costume Design | Ray Diffen, Theoni V Aldredge |
+| Costume Designer | Ray Diffen, Theoni V Aldredge |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Ray Diffen |
 | hair designer | Ronald De Mann |
 | scenic designer | Will Steven Armstrong |
@@ -655,6 +695,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Fred Golden |
 | Assistant Stage Manager | Delos V. Smith, Jr. |
+| For her aid in production details, Lee Strasberg wishes to express his gratitude to | Tamara Daykarhanova |
 | General Manager | Arthur Waxman |
 | Production Stage Manager | Martin Fried |
 | Stage Manager | John Strasberg |
@@ -711,3 +752,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-morosco-theatre-vault-0000002412): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-3205): opening-night credits, orchestra and understudies.

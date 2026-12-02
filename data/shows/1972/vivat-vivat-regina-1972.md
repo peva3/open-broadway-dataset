@@ -391,6 +391,14 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -432,6 +440,9 @@ people:
     - role: "Press Representative"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "Press Representative"
+      name: "Arthur Cantor Associates"
+      person_id: "6902"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -568,10 +579,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -693,7 +704,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Carl Toms |
 
@@ -711,7 +724,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Cantor, Ellen Levene |
+| Press Representative | Arthur Cantor, Arthur Cantor Associates, Ellen Levene |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
 | press representative | Ellen Levene |
@@ -769,5 +782,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vivat! Vivat Regina!](https://en.wikipedia.org/wiki/Vivat%21_Vivat_Regina%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/vivat-vivat-regina-3637): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

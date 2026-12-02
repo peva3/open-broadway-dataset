@@ -161,6 +161,18 @@ people:
       role: "Lighting Design"
       name: "Charles Lisanby"
       person_id: "16650"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Lisanby"
+      person_id: "16650"
   producers:
     - role: "producer (in association with)"
       name: "Julius Fleischmann"
@@ -174,6 +186,9 @@ people:
     - role: "Producer"
       name: "Richard Meyers"
       person_id: "92984"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "stage manager"
       name: "Elliot Martin"
@@ -337,8 +352,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Lighting Design | Charles Lisanby |
+| Lighting Designer | Charles Lisanby |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 | lighting designer | Charles Lisanby |
 | scenic designer | Cecil Beaton |
 
@@ -346,7 +364,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Aldrich, Richard Meyers |
+| Producer | Richard Aldrich, Richard Meyers, Richard Myers |
 | producer | Richard Meyers |
 | producer (in association with) | Julius Fleischmann |
 
@@ -405,4 +423,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-glass-clock-2409): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

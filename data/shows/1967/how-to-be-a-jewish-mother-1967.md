@@ -90,6 +90,18 @@ people:
       role: "Musical Director"
       name: "Julian Stein"
       person_id: "61109"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Leonard"
+      person_id: "78892"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herbert Martin"
+      person_id: "46670"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Seymour Vall"
+      person_id: "99394"
     - department: "direction"
       role: "director"
       name: "Avery Schreiber"
@@ -130,6 +142,18 @@ people:
       role: "Lighting Design"
       name: "John J. Moore"
       person_id: "pbp-johnjmoore"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
   producers:
     - role: "associate producer"
       name: "Rick Mandell"
@@ -156,6 +180,15 @@ people:
     - role: "Production Stage Manager"
       name: "William Krot"
       person_id: "111014"
+    - role: "Stage Manager"
+      name: "John Glennon"
+      person_id: "57565"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Ruth Cage"
+      person_id: "97082"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -263,6 +296,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael Leonard |
+| Lyricist | Herbert Martin |
 | Musical Director | Julian Stein |
 | composer | Michael Leonard |
 | lyricist | Herbert Martin |
@@ -282,8 +317,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Lighting Design | John J. Moore |
+| Lighting Designer | John J. Moore |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | J Michael Travis |
 | lighting designer | John Jay Moore |
 | scenic designer | Robert Randolph |
@@ -301,7 +339,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ruth Cage, Seymour Krawitz |
 | Production Stage Manager | William Krot |
+| Stage Manager | John Glennon |
 | production stage manager | William Krot |
 
 ## Orchestra
@@ -349,3 +389,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/how-to-be-a-jewish-mother-3108): opening-night credits, orchestra and understudies.

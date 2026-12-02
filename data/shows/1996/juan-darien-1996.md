@@ -297,10 +297,22 @@ people:
       role: "Conductor"
       name: "Richard Cordova"
       person_id: "92617"
+    - department: "music"
+      role: "Composer"
+      name: "Elliot Goldenthal"
+      person_id: "30055"
     - department: "writing"
       role: "bookwriter"
       name: "Julie Taymor"
       person_id: "61244"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Elliot Goldenthal"
+      person_id: "30055"
     - department: "direction"
       role: "lct director of development"
       name: "Hattie K Jutagir"
@@ -401,6 +413,30 @@ people:
       role: "Assistant Sound Design"
       name: "Jason P Krueger"
       person_id: "53169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "G.W. Mercier"
+      person_id: "pbp-gwmercier"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "design"
+      role: "Costume Designer"
+      name: "G.W. Mercier"
+      person_id: "pbp-gwmercier"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
   producers:
     - role: "producer (in association with)"
       name: "Music Theatre Group"
@@ -513,6 +549,10 @@ people:
     - instrument: "Violin"
       performer: "Svetoslav J Slavov"
       person_id: "102434"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Valerie Naranjo"
+      person_id: "106618"
       chair: null
   replacements: []
   guest_appearances: []
@@ -808,10 +848,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -902,6 +942,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Elliot Goldenthal |
 | Conductor | Richard Cordova |
 | Musical Director | Richard Cordova |
 | composer | Elliot Goldenthal |
@@ -930,9 +971,13 @@ No guest appearances recorded.
 | Assistant Sound Design | Jason P Krueger, Marie Renee Foucher |
 | Associate Lighting Design | Jeanne Koenig |
 | Costume Design | G.W. Mercier, Julie Taymor |
+| Costume Designer | G.W. Mercier, Julie Taymor |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | G.W. Mercier, Julie Taymor |
+| Scenic Designer | G.W. Mercier, Julie Taymor |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | lighting designer | Donald Holder |
 | mask designer | Julie Taymor |
 | sound designer | Tony Meola |
@@ -973,7 +1018,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Keyboards | Bruce Williamson, Richard Martinez |
-| Percussion | Geoffrey Gordon, Valerie Dee Naranjo |
+| Percussion | Geoffrey Gordon, Valerie Dee Naranjo, Valerie Naranjo |
 | Trumpet, Didjeridu | John C Thomas |
 | Tuba | Ray Stewart |
 | Violin | Svetoslav J Slavov |
@@ -1066,6 +1111,7 @@ The musical, based on a modern fable of the same name by Horacio Quiroga, is set
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Juan Darién: A Carnival Mass](https://en.wikipedia.org/wiki/Juan_Dari%C3%A9n%3A_A_Carnival_Mass) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/juan-darien-5139): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

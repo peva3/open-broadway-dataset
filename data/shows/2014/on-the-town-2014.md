@@ -532,6 +532,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hildy"
+      performer: "Angela Brydon"
+      person_id: "4942"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Alvarez"
+      person_id: "21491"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kathryn Terza"
+      person_id: "ibdbp-kathrynterza"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kevin Worley"
+      person_id: "63730"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabey"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabey"
+      performer: "Max Clayton"
+      person_id: "77310"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy"
+      performer: "Ashley Blair Fitzgerald"
+      person_id: "7468"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      covers: null
+      start: null
+      end: null
+    - character: "Figment"
+      performer: "Manny Stark"
+      person_id: "pbp-mannystark"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -555,10 +609,34 @@ people:
       role: "Assistant Conductor"
       name: "John Bell"
       person_id: "pbp-johnbell"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Moore"
+      person_id: "51931"
     - department: "writing"
       role: "source material (based on idea)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -591,6 +669,10 @@ people:
       role: "Marketing Director"
       name: "Carol Chiavetta"
       person_id: "14690"
+    - department: "direction"
+      role: "Original 1944 production of \"On the Town\" was choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "scenic design"
       name: "Beowulf Boritt"
@@ -675,6 +757,70 @@ people:
       role: "Assistant Projection/Video Designer"
       name: "Christopher Ash"
       person_id: "18004"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Leah Loukas"
+      person_id: "65503"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Caite Hevner Kemp"
+      person_id: "ibdbp-caitehevnerkemp"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Greg Goff"
+      person_id: "pbp-greggoff"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
   producers:
     - role: "producer"
       name: "Bryan Weingarten"
@@ -735,7 +881,7 @@ people:
       person_id: "pbp-nealrubinsteinjeremyhandelman"
     - role: "Producer"
       name: "Allan S. Gordon/Adam S. Gordon"
-      person_id: "pbp-allansgordonadamsgordon"
+      person_id: "ibdbp-allansgordonadamsgordon"
     - role: "Producer"
       name: "Lizbeth Bintz"
       person_id: "pbp-lizbethbintz"
@@ -757,6 +903,33 @@ people:
     - role: "Associate Producer"
       name: "Daniel Rakowski"
       person_id: "21048"
+    - role: "Producer"
+      name: "Howard & Janet Kagan"
+      person_id: "ibdbp-howardjanetkagan"
+    - role: "Producer"
+      name: "Mahoney/Alden/Badway"
+      person_id: "ibdbp-mahoneyaldenbadway"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "Brunish & Trinchero"
+      person_id: "ibdbp-brunishtrinchero"
+    - role: "Producer"
+      name: "LaRuffa & Hinderliter"
+      person_id: "ibdbp-laruffahinderliter"
+    - role: "Producer"
+      name: "Rubinstein/Handelman"
+      person_id: "ibdbp-rubinsteinhandelman"
+    - role: "Producer"
+      name: "24 Hour Adventure Production"
+      person_id: "ibdbp-24houradventureproduction"
+    - role: "Producer"
+      name: "A & A Gordon"
+      person_id: "ibdbp-aagordon"
+    - role: "Producer"
+      name: "Matt Ross/Ben Feldman/Pamela Cooper"
+      person_id: "ibdbp-mattrossbenfeldmanpamelacooper"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -827,6 +1000,27 @@ people:
     - role: "Press Representative"
       name: "Stacey Abeles"
       person_id: "pbp-staceyabeles"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "Casting"
+      name: "Duncan Stewart, C.S.A."
+      person_id: "ibdbp-duncanstewartcsa"
+    - role: "Casting"
+      name: "Benton Whitley, C.S.A."
+      person_id: "ibdbp-bentonwhitleycsa"
+    - role: "Casting"
+      name: "Pat McCorkle, C.S.A."
+      person_id: "ibdbp-patmccorklecsa"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Matt Ross Public Relations"
+      person_id: "ibdbp-mattrosspublicrelations"
   orchestra:
     - instrument: "Keyboards"
       performer: "Brett Rowe"
@@ -963,6 +1157,14 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Tim Crook"
       person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Christopher Olness"
+      person_id: "ibdbp-christopherolness"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Richard Rosenzweig"
+      person_id: "93096"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1607,10 +1809,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1713,11 +1915,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chip | Mikey Winslow | Understudy/Swing |
 | Chip; Ozzie | Cody Williams | Understudy/Swing |
 | Chip; Ozzie | Cory Lingner | Understudy/Swing |
+| Claire | Erica Mansfield | Understudy/Swing |
 | Claire De Loone | Eloise Kropp | Understudy/Swing |
 | Claire De Loone | Holly Ann Butler | Understudy/Swing |
+| Figment | Manny Stark | Understudy/Swing |
+| Gabey | Tyler Hanes | Understudy/Swing |
 | Gabey | Brandon Leffler | Understudy/Swing |
+| Gabey | Max Clayton | Understudy/Swing |
 | Gabey | Michael Rosen | Understudy/Swing |
+| Hildy | Angela Brydon | Understudy/Swing |
 | Hildy; Lucy Schmeeler | Tanya Birl | Understudy/Swing |
+| Ivy | Ashley Blair Fitzgerald | Understudy/Swing |
 | Ivy Smith | Skye Mattox | Understudy/Swing |
 | Ivy Smith; Lucy Schmeeler | Samantha Sturm | Understudy/Swing |
 | Judge Pitkin | Stephen DeRosa | Understudy/Swing |
@@ -1727,6 +1935,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Chip Abbott | Understudy/Swing |
 | Swing | Paloma Garcia Lee | Understudy/Swing |
 | Swing | Peter Chursin | Understudy/Swing |
+| Understudy/Swing | David Alvarez | Understudy/Swing |
+| Understudy/Swing | Kevin Worley | Understudy/Swing |
+| Understudy/Swing | Kathryn Terza | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1759,8 +1970,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | John Bell |
 | Associate Conductor | Brett Rowe |
+| Composer | Leonard Bernstein |
 | Conductor | James Moore |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Director | James Moore |
+| Musical Director | James Moore |
 | musical director | James Moore |
 
 ## Direction and Choreography
@@ -1773,6 +1987,7 @@ No guest appearances recorded.
 | Choreographer | Joshua Bergasse |
 | Director | John Rando |
 | Marketing Director | Carol Chiavetta |
+| Original 1944 production of "On the Town" was choreographed by | Jerome Robbins |
 | choreographer | Joshua Bergasse |
 | director | John Rando |
 
@@ -1780,20 +1995,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Bevilacqua, Rachel Attridge |
 | Assistant Costume Designer | Patrick Bevilacqua, Rachel Attridge |
+| Assistant Lighting Design | Greg Goff |
 | Assistant Lighting Designer | Greg Goff |
 | Assistant Projection/Video Designer | Christopher Ash |
+| Assistant Sound Design | Ken Goodwin |
 | Assistant Sound Designer | Ken Goodwin |
+| Associate Costume Design | Rory Powers |
 | Associate Costume Designer | Rory Powers |
+| Associate Lighting Design | Grant Wilcoxen |
 | Associate Lighting Designer | Grant Wilcoxen |
+| Associate Projection Design | Caite Hevner Kemp |
 | Associate Projection Designer | Caite Hevner |
+| Associate Scenic Design | Alexis Distler, Jason Lajka |
 | Associate Scenic Designer | Alexis Distler, Jason Lajka |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
+| Hair Designer | Leah Loukas |
 | Hair and Wig Design | Leah J Loukas |
 | Lighting Design | Jason Lyons |
+| Lighting Designer | Jason Lyons |
 | Make-up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
+| Projection Designer | Beowulf Boritt |
 | Scenic & Projection Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Kai Harada |
+| Sound Designer | Kai Harada |
 | costume design | Jess Goldstein |
 | hair designer | Leah Loukas |
 | lighting design | Jason Lyons |
@@ -1805,7 +2034,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Daniel Rakowski |
-| Producer | ATG Entertainment, Allan S. Gordon/Adam S. Gordon, Barrington Stage Company, Ben Feldman, Bruce Robert Harris and Jack W. Batman, Corey Brunish and Brisa Trinchero, Dennis Grimaldi/Robert Sher/Mary Maggio/Hello Entertainment, Dominick LaRuffa Jr. &amp; Rob Hinderliter, Howard &amp; Janet Kagan, Ken Mahoney/Michael A. Alden/Dale Badway, Kim Schall, Lizbeth Bintz, Margie and Bryan Weingarten, Matt Ross, Michael J. Moritz, Jr., Michael Rubenstein, Neal Rubinstein/Jeremy Handelman, Nigel Lythgoe, Pamela Cooper, Paula Marie Black, Riki Kane Larimer, Severn Partners Entertainment, Stephanie Rosenberg, Terry/Louise/Chris Lingner |
+| Producer | 24 Hour Adventure Production, A & A Gordon, ATG Entertainment, Allan S. Gordon/Adam S. Gordon, Ambassador Theatre Group, Barrington Stage Company, Ben Feldman, Bruce Robert Harris and Jack W. Batman, Brunish & Trinchero, Corey Brunish and Brisa Trinchero, Dennis Grimaldi/Robert Sher/Mary Maggio/Hello Entertainment, Dominick LaRuffa Jr. &amp; Rob Hinderliter, Howard & Janet Kagan, Howard &amp; Janet Kagan, Ken Mahoney/Michael A. Alden/Dale Badway, Kim Schall, LaRuffa & Hinderliter, Lizbeth Bintz, Mahoney/Alden/Badway, Margie and Bryan Weingarten, Matt Ross, Matt Ross/Ben Feldman/Pamela Cooper, Michael J. Moritz, Jr., Michael Rubenstein, Neal Rubinstein/Jeremy Handelman, Nigel Lythgoe, Pamela Cooper, Paula Marie Black, Riki Kane Larimer, Rubinstein/Handelman, Severn Partners Entertainment, Stephanie Rosenberg, Terry/Louise/Chris Lingner |
 | associate producer | Daniel Rakowski |
 | producer | Bryan Weingarten |
 
@@ -1813,13 +2042,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising, Marketing & Interactive | SpotCo |
 | Assistant Company Manager | Allison Bressi, Justin Gleiberman, Kaitlin Boland, Reeve Pierson |
 | Assistant Stage Manager | Charlene Speyerer, Julie DeVore |
-| Casting | Benton Whitley, Duncan Stewart, Pat McCorkle, StewartWhitley |
+| Casting | Benton Whitley, Benton Whitley, C.S.A., Duncan Stewart, Duncan Stewart, C.S.A., Pat McCorkle, Pat McCorkle, C.S.A., StewartWhitley |
 | Company Manager | Carol M. Oune |
+| General Manager | Foresight Theatrical |
 | General Press Representative | Print Shop PR |
-| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto, Stacey Abeles |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Claire Wojciechowski, Matt Ross, Matt Ross Public Relations, Nancy Alligood, Nicole Capatasto, Stacey Abeles |
 | Production Stage Manager | Bonnie L Becker, Matthew Aaron Stern |
 | Stage Manager | Charlene Speyerer, Scott Rowen |
 | general manager | Foresight Theatrical |
@@ -1831,11 +2063,11 @@ No guest appearances recorded.
 | Associate Keyboard Programmer | Taylor Williams, Tim Crook |
 | Bass | Bill Ellison |
 | Cello | Caryl Paisner, Katherine Cherbas, Sarah Hewitt Roth |
-| Drums/Percussion | Charles Descarfino, Rich Rosenzweig |
+| Drums/Percussion | Charles Descarfino, Rich Rosenzweig, Richard Rosenzweig |
 | French Horn | Rheagan Osteen, William De Vos |
 | Keyboard Programmer | Randy Cohen |
 | Keyboards | Brett Rowe, John Bell |
-| Trombone | Chris Olness, Dick Clark, Tim Albright, Timothy Sessions |
+| Trombone | Chris Olness, Christopher Olness, Dick Clark, Tim Albright, Timothy Sessions |
 | Trumpet | Bud Burridge, Dylan Schwab, Jason Covey, John Sheppard |
 | Viola | Carla Fabiani, Jessica Troy, Richard Brice |
 | Violin | Ashley Horne, Kiku Enomoto, Maxim Moston, Robert Shaw, Susan French |
@@ -1929,6 +2161,7 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-town-497107): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

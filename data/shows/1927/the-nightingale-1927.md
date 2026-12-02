@@ -561,8 +561,28 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Armand Vecsey"
+      person_id: "6651"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "Lyricist"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Goodman"
+      person_id: "2946"
     - department: "writing"
       role: "bookwriter"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
       name: "Guy Bolton"
       person_id: "42312"
     - department: "direction"
@@ -581,6 +601,10 @@ people:
       role: "Choreographer"
       name: "Carl Hemmer"
       person_id: "14296"
+    - department: "direction"
+      role: "Director"
+      name: "Lewis Morton"
+      person_id: "67046"
     - department: "design"
       role: "costume designer"
       name: "George Barbier"
@@ -597,6 +621,14 @@ people:
       role: "Costume Design"
       name: "George Barbier"
       person_id: "38341"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Designer"
+      name: "George Barbier"
+      person_id: "38341"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -607,6 +639,9 @@ people:
     - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -785,7 +820,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Al Goodman |
+| Composer | Armand Vecsey |
+| Lyricist | Clifford Grey, P G Wodehouse |
+| Musical Director | Al Goodman, Alfred Goodman |
 | composer | Armand Vecsey |
 | lyricist | P G Wodehouse |
 | musical director | Alfred Goodman |
@@ -795,6 +832,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Carl Hemmer |
+| Director | Lewis Morton |
 | Staging | Lew Morton |
 | choreographer | Carl Hemmer |
 | director (staging) | Lewis Morton |
@@ -804,7 +842,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Barbier |
+| Costume Designer | George Barbier |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | George Barbier |
 | scenic designer | Watson Barratt |
 
@@ -812,7 +852,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -866,3 +906,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-nightingale-10196): opening-night credits, orchestra and understudies.

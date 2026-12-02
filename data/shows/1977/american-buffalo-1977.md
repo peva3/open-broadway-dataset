@@ -126,6 +126,14 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
@@ -378,10 +386,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -457,7 +465,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | lighting designer | Jules Fisher |
 | scenic designer | Santo Loquasto |
 
@@ -545,5 +555,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/american-buffalo-ethel-barrymore-theatre-vault-0000004323): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/american-buffalo-3895): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

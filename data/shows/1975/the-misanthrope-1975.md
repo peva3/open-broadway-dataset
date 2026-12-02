@@ -263,6 +263,18 @@ people:
       role: "Lighting Design"
       name: "Andy Phillips"
       person_id: "4894"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -313,6 +325,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Press Representative"
+      name: "Bud Westman"
+      person_id: "13392"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,10 +461,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -545,8 +563,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tanya Moiseiwitsch |
+| Costume Designer | Tanya Moiseiwitsch |
 | Lighting Design | Andy Phillips |
+| Lighting Designer | Andy Phillips |
 | Scenic Design | Tanya Moiseiwitsch |
+| Scenic Designer | Tanya Moiseiwitsch |
 | lighting designer | Andy Phillips |
 | scenic designer | Tanya Moiseiwitsch |
 
@@ -565,7 +586,8 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency |
 | Company Manager | Gino Giglio |
 | General Manager | Helen L Nickerson |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Press Representative | Bud Westman |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Claudia Wilkens |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -637,5 +659,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Misanthrope](https://en.wikipedia.org/wiki/The_Misanthrope) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-misanthrope-3734): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

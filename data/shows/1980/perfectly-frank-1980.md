@@ -195,6 +195,22 @@ people:
       role: "Music Orchestrations"
       name: "Bill Byers"
       person_id: "11063"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kenny Solms"
+      person_id: "63512"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Barbara Hanks"
@@ -215,6 +231,10 @@ people:
       role: "Choreographer"
       name: "Tony Stevens"
       person_id: "105971"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Barbara Hanks"
+      person_id: "8244"
     - department: "design"
       role: "lighting designer"
       name: "Ken Billington"
@@ -247,6 +267,26 @@ people:
       role: "Hair Design"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Emhan"
@@ -260,6 +300,12 @@ people:
     - role: "Producer"
       name: "Fred Levinson"
       person_id: "pbp-fredlevinson"
+    - role: "Producer"
+      name: "Gladys Rackmil"
+      person_id: "40857"
+    - role: "Associate Producer"
+      name: "Vivian Serota"
+      person_id: "ibdbp-vivianserota"
   crew:
     - role: "casting"
       name: "Amos Abrams"
@@ -459,8 +505,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Marvin Laird |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Music Orchestrations | Bill Byers |
 | Musical Director | Yolanda Segovia |
+| Orchestrator | Bill Byers |
 | assistant conductor | Marvin Laird |
 | dance music arranger | Ronald Melrose |
 | lyricist | Frank Loesser |
@@ -471,6 +520,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Barbara Hanks |
 | Choreographer | Tony Stevens |
 | Director | Fritz Holt |
 | assistant to the choreographer | Barbara Hanks |
@@ -482,10 +532,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Falabella |
+| Costume Designer | John Falabella |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | John Falabella |
+| Scenic Designer | John Falabella |
 | Sound Design | Larry Spurgeon |
+| Sound Designer | Larry Spurgeon |
 | hair designer | Ted Azar |
 | lighting designer | Ken Billington |
 | sound designer | Larry Spurgeon |
@@ -494,7 +549,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Fred Levinson, Gladys Nederlander |
+| Associate Producer | Vivian Serota |
+| Producer | Fred Levinson, Gladys Nederlander, Gladys Rackmil |
 | producer | Gladys Rackmil |
 | producer (in association with) | Inc. Emhan |
 
@@ -580,4 +636,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/perfectly-frank-4081): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

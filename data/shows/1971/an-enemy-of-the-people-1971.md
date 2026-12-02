@@ -156,7 +156,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Townsperson"
+      performer: "Esther Benson"
+      person_id: "31832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Robert Benson"
+      person_id: "93761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Joseph Boley"
+      person_id: "59433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Richard Bowler"
+      person_id: "92547"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Blaine Cordner"
+      person_id: "11686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Ronald Frazier"
+      person_id: "95757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Robert Levine"
+      person_id: "94416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "David Little"
+      person_id: "21998"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "George Van Den Houten"
+      person_id: "ibdbp-georgevandenhouten"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Stockmann"
+      performer: "Esther Benson"
+      person_id: "31832"
+      covers: null
+      start: null
+      end: null
+    - character: "Morten Kiil"
+      performer: "Richard Bowler"
+      person_id: "92547"
+      covers: null
+      start: null
+      end: null
+    - character: "Hovstad"
+      performer: "David Little"
+      person_id: "21998"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Thomas Stockmann"
+      performer: "Macon McCalman"
+      person_id: "71213"
+      covers: null
+      start: null
+      end: null
+    - character: "Petra"
+      performer: "Susan Sharkey"
+      person_id: "102187"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Stockmann"
+      performer: "George Van Den Houten"
+      person_id: "ibdbp-georgevandenhouten"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +306,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Fishbein Robbins"
+      person_id: "15104"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -207,6 +325,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -256,10 +377,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -328,13 +447,30 @@ No pre-Broadway engagement recorded.
 | Petra | Tandy Cronyn |
 | The Drunk | Macon McCalman |
 | Townsperson | Susan Sharkey |
+| Townsperson | Blaine Cordner |
+| Townsperson | David Little |
+| Townsperson | Esther Benson |
 | Townsperson | James Cook |
+| Townsperson | Joseph Boley |
+| Townsperson | Richard Bowler |
+| Townsperson | Robert Benson |
+| Townsperson | Robert Levine |
+| Townsperson | Ronald Frazier |
+| Townsperson | George Van Den Houten |
+| Townsperson | Michael Miller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Thomas Stockmann | Macon McCalman | Understudy/Swing |
+| Hovstad | David Little | Understudy/Swing |
+| Morten Kiil | Richard Bowler | Understudy/Swing |
+| Mrs. Stockmann | Esther Benson | Understudy/Swing |
+| Peter Stockmann | George Van Den Houten | Understudy/Swing |
+| Petra | Susan Sharkey | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -360,8 +496,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Fishbein Robbins |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Carrie Fishbein Robbins |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -370,7 +509,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -410,17 +549,17 @@ A small-town doctor considers himself a proud, upstanding member of his close-kn
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-enemy-of-the-people-vivian-beaumont-theatre-vault-0000011288): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-enemy-of-the-people-3590): opening-night credits, orchestra and understudies.

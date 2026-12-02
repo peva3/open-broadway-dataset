@@ -176,6 +176,10 @@ people:
       role: "Incidental Music"
       name: "Keith Levenson"
       person_id: "62997"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Keith Levenson"
+      person_id: "62997"
     - department: "writing"
       role: "playwright"
       name: "Clifford Odets"
@@ -240,6 +244,26 @@ people:
       role: "Hair and Wig Design"
       name: "Bobby H Grayson"
       person_id: "12285"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -296,6 +320,12 @@ people:
     - role: "General Press Representative"
       name: "Springer Associates PR"
       person_id: "pbp-springerassociatespr"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,6 +493,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Keith Levenson |
+| Incidental music by | Keith Levenson |
 | composer (incidental music) | Keith Levenson |
 
 ## Direction and Choreography
@@ -479,10 +510,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair and Wig Design | Bobby H Grayson |
+| Hair and Wig Design by | Bobby H Grayson |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Ray Recht |
+| Scenic Designer | Ray Recht |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | Bobby H Grayson |
 | lighting designer | Richard Nelson |
@@ -504,8 +540,8 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Elizabeth R Woodman |
 | Company Manager | Brig Berney |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Manager | John H. Paull, III, Rhys Williams, Technical Theater Services, Ltd. |
 | Production Stage Manager | Suzanne Prueter |
 | casting | Elizabeth R Woodman |
@@ -568,4 +604,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Flowering Peach](https://en.wikipedia.org/wiki/The_Flowering_Peach) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flowering-peach-4597): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

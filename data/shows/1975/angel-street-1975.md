@@ -118,6 +118,10 @@ people:
       role: "Staging"
       name: "Shepard Traube"
       person_id: "99749"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
     - department: "design"
       role: "lighting designer"
       name: "Leon DiLeone"
@@ -136,6 +140,18 @@ people:
       person_id: "86912"
     - department: "design"
       role: "Lighting Design"
+      name: "Leon DiLeone"
+      person_id: "66194"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Leon DiLeone"
       person_id: "66194"
   producers:
@@ -179,6 +195,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative"
+      name: "Lenny Traube"
+      person_id: "65982"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,6 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Shepard Traube |
 | Staging | Shepard Traube |
 | director (staging) | Shepard Traube |
 
@@ -332,8 +352,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Adshead |
+| Costume Designer | Patricia Adshead |
 | Lighting Design | Leon DiLeone |
+| Lighting Designer | Leon DiLeone |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Patricia Adshead |
 | lighting designer | Leon DiLeone |
 
@@ -351,6 +374,7 @@ No music credits recorded.
 | Advertising | Mike Mones, The Blaine Thompson Agency |
 | General Manager | Max Gendel |
 | Press | Lenny Traube |
+| Press Representative | Lenny Traube |
 | Production Stage Manager | Audrey Koran |
 | Stage Manager | Rick Ralston |
 | advertising | Mike Mones |
@@ -406,4 +430,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel Street](https://en.wikipedia.org/wiki/Angel_Street) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angel-street-3779): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

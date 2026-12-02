@@ -461,8 +461,28 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Dance music by"
+      name: "Danny Troob"
+      person_id: "21214"
     - department: "writing"
       role: "bookwriter"
+      name: "John Weidman"
+      person_id: "58806"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Weidman"
       person_id: "58806"
     - department: "direction"
@@ -481,6 +501,14 @@ people:
       role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Annette Brafman Meyers"
+      person_id: "5966"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Haruki Fujimoto"
+      person_id: "44545"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -531,6 +559,34 @@ people:
       person_id: "92466"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -955,10 +1011,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1076,9 +1132,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Les Scott |
+| Composer | Stephen Sondheim |
 | Dance Music | Danny Troob |
+| Dance music by | Danny Troob |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Jonathan Tunick |
 | associate conductor | Les Scott |
 | dance music | Danny Troob |
 | lyricist | Stephen Sondheim |
@@ -1089,6 +1149,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Annette Brafman Meyers |
+| Assistant. to the Choreographer | Haruki Fujimoto |
 | Choreographer | Patricia Birch |
 | Director | Harold Prince |
 | assistant to the director | Annette Brafman Meyers |
@@ -1099,11 +1161,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Make-Up Design | Richard Allen |
+| Make-up Designer | Richard Allen |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | Wig Design | Paul Huntley, Richard Allen |
+| Wig Designer | Paul Huntley, Richard Allen |
 | costume designer | Florence Klotz |
 | lighting designer | Tharon Musser |
 | make-up designer | Richard Allen |
@@ -1229,5 +1297,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pacific Overtures](https://en.wikipedia.org/wiki/Pacific_Overtures) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/pacific-overtures-3785): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

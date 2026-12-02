@@ -40,7 +40,75 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Composer"
+      name: "Robert Schumann"
+      person_id: "ibdbp-robertschumann"
+    - department: "music"
+      role: "Composer"
+      name: "Riccardo Drigo"
+      person_id: "ibdbp-riccardodrigo"
+    - department: "music"
+      role: "Composer"
+      name: "Leon Minkus"
+      person_id: "ibdbp-leonminkus"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Strauss"
+      person_id: "93176"
+    - department: "music"
+      role: "Composer"
+      name: "Claude Debussy"
+      person_id: "ibdbp-claudedebussy"
+    - department: "music"
+      role: "Composer"
+      name: "Roman Haubenstock-Ramati"
+      person_id: "ibdbp-romanhaubenstockramati"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hans van Manen"
+      person_id: "ibdbp-hansvanmanen"
+    - department: "direction"
+      role: "choreography by"
+      name: "Marius Petipa"
+      person_id: "ibdbp-mariuspetipa"
+    - department: "direction"
+      role: "choreography by"
+      name: "Jules Perrot"
+      person_id: "ibdbp-julesperrot"
+    - department: "direction"
+      role: "choreography by"
+      name: "Rudi van Dantzig"
+      person_id: "ibdbp-rudivandantzig"
+    - department: "direction"
+      role: "choreography by"
+      name: "Toer van Schayk"
+      person_id: "ibdbp-toervanschayk"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Toer van Schayk"
+      person_id: "ibdbp-toervanschayk"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toer van Schayk"
+      person_id: "ibdbp-toervanschayk"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Toer van Schayk"
+      person_id: "ibdbp-toervanschayk"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean-Paul Vroom"
+      person_id: "ibdbp-jeanpaulvroom"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jean-Paul Vroom"
+      person_id: "ibdbp-jeanpaulvroom"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Bristow"
+      person_id: "ibdbp-charlesbristow"
   producers: []
   crew: []
   orchestra: []
@@ -146,15 +214,24 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Claude Debussy, Leon Minkus, Riccardo Drigo, Richard Strauss, Robert Schumann, Roman Haubenstock-Ramati |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Hans van Manen |
+| choreography by | Jules Perrot, Marius Petipa, Rudi van Dantzig, Toer van Schayk |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Jean-Paul Vroom, Toer van Schayk |
+| Lighting Designer | Charles Bristow, Toer van Schayk |
+| Scenic Designer | Jean-Paul Vroom, Toer van Schayk |
 
 ## Producing and Management
 
@@ -205,3 +282,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dutch-national-ballet-501214): opening-night credits, orchestra and understudies.

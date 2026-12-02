@@ -367,6 +367,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jean Fordham"
+      performer: "Anne Berkowitz"
+      person_id: "pbp-anneberkowitz"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnna Monevata, Ivy Weston, Karen Weston"
+      performer: "Avia Bushyhead"
+      person_id: "pbp-aviabushyhead"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Fordham, Steve Heidebrecht, Little Charles, Sheriff Deon Gilbeau"
+      performer: "Aaron Serotsky"
+      person_id: "501"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Aiken, Steve Heidebrecht, Bill Fordham, Beverly Weston, Sheriff Deon Gilbeau"
+      performer: "Frank Deal"
+      person_id: "ibdbp-frankdeal"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Deon Gilbeau, Steve Heidebrecht, Bill Fordham, Charlie Aiken, Beverly Weston"
+      performer: "Scott Jaeck"
+      person_id: "99000"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Aiken, Beverly Weston"
+      performer: "Stephen Payne"
+      person_id: "101364"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy Weston, Barbara Fordham, Karen Weston"
+      performer: "Drew Richardson"
+      person_id: "ibdbp-drewrichardson"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Aiken, Bill Fordham, Beverly Weston, Sheriff Deon Gilbeau, Steve Heidebrecht"
+      performer: "Jeff Still"
+      person_id: "54229"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Fordham"
+      performer: "Emily Walton"
+      person_id: "pbp-emilywalton"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -380,6 +434,10 @@ people:
       person_id: "106077"
     - department: "writing"
       role: "Playwright"
+      name: "Tracy Letts"
+      person_id: "106077"
+    - department: "writing"
+      role: "Writer"
       name: "Tracy Letts"
       person_id: "106077"
     - department: "direction"
@@ -486,6 +544,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Joanna Lynne Staub"
       person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ana Kuzmanic"
+      person_id: "4465"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ann G Wrightson"
+      person_id: "5272"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kevin Depinet"
+      person_id: "pbp-kevindepinet"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew D. Jordan"
+      person_id: "pbp-matthewdjordan"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Martin Andrew Orlowicz"
+      person_id: "pbp-martinandreworlowicz"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen T Sorenson"
+      person_id: "101412"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kathleen Dobbins"
+      person_id: "62466"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "assistant producer"
       name: "Ben West"
@@ -540,13 +646,31 @@ people:
       person_id: "pbp-statonbellgroup"
     - role: "Assistant Producer"
       name: "Mark Barber"
-      person_id: "pbp-markbarber"
+      person_id: "ibdbp-markbarber"
     - role: "Assistant Producer"
       name: "Patrick Daly"
       person_id: "87166"
     - role: "Assistant Producer"
       name: "Ben West"
       person_id: "9337"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "Debra Black/Daryl Roth"
+      person_id: "ibdbp-debrablackdarylroth"
+    - role: "Producer"
+      name: "Ronald & Marc Frankel/Barbara Freitag"
+      person_id: "ibdbp-ronaldmarcfrankelbarbarafreitag"
+    - role: "Producer"
+      name: "Rick Steiner/Staton Bell Group"
+      person_id: "ibdbp-ricksteinerstatonbellgroup"
+    - role: "Producer"
+      name: "The Steppenwolf Theatre Company"
+      person_id: "ibdbp-thesteppenwolftheatrecompany"
+    - role: "Assistant Producer"
+      name: "Noah Himmelstein"
+      person_id: "85057"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -629,6 +753,42 @@ people:
     - role: "Assistant Company Manager"
       name: "Erica Ezold"
       person_id: "31296"
+    - role: "New York Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "New York Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "New York Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design/Internet Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design/Internet Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design/Internet Marketing"
+      name: "John Lanasa"
+      person_id: "ibdbp-johnlanasa"
+    - role: "Press Associate"
+      name: "Judith Hansen"
+      person_id: "pbp-judithhansen"
+    - role: "Press Associate"
+      name: "Noah Himmelstein"
+      person_id: "85057"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1477,10 +1637,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1568,11 +1728,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Barbara Fordham; Ivy Weston; Karen Weston | Dee Pelletier | Understudy/Swing |
 | Beverly Weston; Charlie Aiken | Munson Hicks | Understudy/Swing |
+| Bill Fordham, Steve Heidebrecht, Little Charles, Sheriff Deon Gilbeau | Aaron Serotsky | Understudy/Swing |
 | Bill Fordham; Sheriff Deon Gilbeau; Steve Heidebrecht | Jay Patterson | Understudy/Swing |
+| Charlie Aiken, Beverly Weston | Stephen Payne | Understudy/Swing |
+| Charlie Aiken, Bill Fordham, Beverly Weston, Sheriff Deon Gilbeau, Steve Heidebrecht | Jeff Still | Understudy/Swing |
+| Charlie Aiken, Steve Heidebrecht, Bill Fordham, Beverly Weston, Sheriff Deon Gilbeau | Frank Deal | Understudy/Swing |
+| Ivy Weston, Barbara Fordham, Karen Weston | Drew Richardson | Understudy/Swing |
 | Jean Fordham | Molly Ranson | Understudy/Swing |
+| Jean Fordham | Anne Berkowitz | Understudy/Swing |
+| Jean Fordham | Emily Walton | Understudy/Swing |
 | Johnna Monevata | Kristina Valada Viars | Understudy/Swing |
+| Johnna Monevata, Ivy Weston, Karen Weston | Avia Bushyhead | Understudy/Swing |
 | Little Charles | Troy West | Understudy/Swing |
 | Mattie Fae Aiken; Violet Weston | Susanne Marley | Understudy/Swing |
+| Sheriff Deon Gilbeau, Steve Heidebrecht, Bill Fordham, Charlie Aiken, Beverly Weston | Scott Jaeck | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1612,14 +1781,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amelia Dombrowski |
 | Assistant Costume Designer | Amelia Dombrowski |
+| Assistant Lighting Design | Kathleen Dobbins, Kristina Kloss |
 | Assistant Lighting Designer | Kathleen Dobbins, Kristina Kloss |
+| Assistant Scenic Design | Kevin Depinet, Martin Andrew Orlowicz, Matthew D. Jordan, Stephen T Sorenson |
 | Assistant Set Designer | Kevin Depinet, Martin Andrew Orlowicz, Matthew D. Jordan, Stephen T Sorenson |
+| Assistant Sound Design | Joanna Lynne Staub |
 | Assistant Sound Designer | Joanna Lynne Staub |
 | Costume Design | Ana Kuzmanic |
+| Costume Designer | Ana Kuzmanic |
 | Lighting Design | Ann G Wrightson |
+| Lighting Designer | Ann G Wrightson |
 | Scenic Design | Todd Rosenthal |
+| Scenic Designer | Todd Rosenthal |
 | Sound Design | Richard Woodbury |
+| Sound Designer | Richard Woodbury |
 | assistant costume designer | Amelia Dombrowski |
 | assistant lighting designer | Kristina Kloss |
 | assistant scenic designer | Stephen T Sorenson |
@@ -1633,8 +1810,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Producer | Ben West, Mark Barber, Patrick Daly |
-| Producer | Barbara Freitag, Daryl Roth, Debra Black, Jean Doumanian, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Marc Frankel, Ostar Productions, Rick Steiner, Ronald Frankel, Staton Bell Group, Steve Traxler, Weinstein Live Entertainment |
+| Assistant Producer | Ben West, Mark Barber, Noah Himmelstein, Patrick Daly |
+| Producer | Barbara Freitag, Daryl Roth, Debra Black, Debra Black/Daryl Roth, Jean Doumanian, Jeffrey Richards, Jennifer Manocherian, Jerry Frankel, Marc Frankel, Ostar Productions, Rick Steiner, Rick Steiner/Staton Bell Group, Ronald & Marc Frankel/Barbara Freitag, Ronald Frankel, Staton Bell Group, Steve Traxler, The Steppenwolf Theatre Company, The Weinstein Company, Weinstein Live Entertainment |
 | assistant producer | Ben West |
 | original producer (commissioned by and world premiere production) | Steppenwolf Theatre Company |
 | producer | Steve Traxler |
@@ -1643,18 +1820,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Erica Ezold |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Mary Miller |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
+| Marketing | TMG - The Marketing Group |
 | Marketing Services | TMG - The Marketing Group |
+| New York Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Original Casting | Erica Daniels |
-| Press Representative | Elon Rutberg, Irene Gandy, Judith Hansen, Noah Himmelstein |
+| Press Associate | Elon Rutberg, Judith Hansen, Noah Himmelstein |
+| Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Judith Hansen, Noah Himmelstein |
 | Production Stage Manager | Deb Styer |
 | Stage Manager | Cambra Overend |
-| Website Design/Internet Marketing | Situation Interactive |
+| Website Design/Internet Marketing | Damian Bazadona, John Lanasa, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | casting (new york) | Amy Schecter |
 | casting (original) | Erica Daniels |
@@ -1754,6 +1934,7 @@ The action takes place over the course of several weeks in August inside the thr
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [August: Osage County](https://en.wikipedia.org/wiki/August%3A_Osage_County) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/august-osage-county-467754): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

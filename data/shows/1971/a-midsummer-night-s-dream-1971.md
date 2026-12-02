@@ -221,6 +221,10 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "adaptation"
       name: "Caca Rosset"
@@ -261,6 +265,18 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -271,6 +287,9 @@ people:
     - role: "Producer"
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
+    - role: "Producer"
+      name: "The Royal Shakespeare Company (Trevor Nunn, Artistic Director)"
+      person_id: "ibdbp-theroyalshakespearecompanytrevornunnartisticdirector"
   crew:
     - role: "general manager"
       name: "Jack Schlissel"
@@ -322,7 +341,7 @@ people:
       person_id: "66144"
     - role: "Press Associate"
       name: "Edie Kean"
-      person_id: "pbp-ediekean"
+      person_id: "ibdbp-ediekean"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,10 +474,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -538,6 +557,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | composer | William Penn |
 | composer (incidental music) | Richard Peaslee |
 
@@ -553,8 +573,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sally Jacobs |
+| Costume Designer | Sally Jacobs |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Sally Jacobs |
+| Scenic Designer | Sally Jacobs |
 | costume designer | Sally Jacobs |
 | lighting designer | Lloyd Burlingame |
 
@@ -562,7 +585,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | David Merrick Arts Foundation, The Royal Shakespeare Company |
+| Producer | David Merrick Arts Foundation, The Royal Shakespeare Company, The Royal Shakespeare Company (Trevor Nunn, Artistic Director) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -636,5 +659,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Midsummer Night's Dream](https://en.wikipedia.org/wiki/A_Midsummer_Night%27s_Dream) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-midsummer-nights-dream-billy-rose-theatre-vault-0000002742): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-midsummer-nights-dream-3581): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

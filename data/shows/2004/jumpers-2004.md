@@ -226,6 +226,10 @@ people:
       role: "Incidental Music"
       name: "Corin Buckeridge"
       person_id: "19759"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Corin Buckeridge"
+      person_id: "19759"
     - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
@@ -304,8 +308,8 @@ people:
       person_id: "57972"
     - department: "design"
       role: "Sound Design"
-      name: "Aura Sound Design, Ltd"
-      person_id: "pbp-aurasounddesignltd"
+      name: "Aura Sound Design, Ltd."
+      person_id: "ibdbp-aurasounddesignltd"
     - department: "design"
       role: "Associate Scenic Designer"
       name: "Bryan Johnson"
@@ -316,6 +320,38 @@ people:
       person_id: "pbp-daniellwalker"
     - department: "design"
       role: "Associate Sound Designer/Production Sound Supervisor"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nicky Gillibrand"
+      person_id: "84737"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aura Sound Design, Ltd."
+      person_id: "ibdbp-aurasounddesignltd"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Associate Sound Designer / Production Sound Supervisor"
       name: "Christopher Cronin"
       person_id: "18047"
   producers:
@@ -349,6 +385,12 @@ people:
     - role: "Original Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -413,6 +455,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "drums"
       performer: "James Saporito"
@@ -679,10 +727,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -765,6 +813,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Tim Weil |
 | Incidental Music | Corin Buckeridge |
+| Incidental music by | Corin Buckeridge |
 | composer (incidental music) | Corin Buckeridge |
 | conductor | Tim Weil |
 
@@ -783,13 +832,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
+| Associate Sound Designer / Production Sound Supervisor | Christopher Cronin |
 | Associate Sound Designer/Production Sound Supervisor | Christopher Cronin |
 | Costume Design | Nicky Gillibrand |
+| Costume Designer | Nicky Gillibrand |
 | Lighting Design | Paule Constable |
+| Lighting Designer | Paule Constable |
 | Scenic Design | Vicki Mortimer |
-| Sound Design | Aura Sound Design, Ltd, John Leonard |
+| Scenic Designer | Vicki Mortimer |
+| Sound Design | Aura Sound Design, Ltd., John Leonard |
+| Sound Designer | Aura Sound Design, Ltd., John Leonard |
 | associate scenic designer | Bryan Johnson |
 | associate sound designer | Christopher Cronin |
 | costume designer | Nicky Gillibrand |
@@ -803,7 +859,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | National Theatre |
-| Producer | Arielle Tepper, Bob Boyett, Freddy De Mann, Jean Doumanian, Nederlander Presentations Inc, Ostar Productions, Stephanie P McClelland |
+| Producer | Arielle Tepper, Bob Boyett, Boyett Ostar Productions, Freddy De Mann, Jean Doumanian, Nederlander Presentations Inc, Ostar Productions, Stephanie McClelland, Stephanie P McClelland |
 | producer | Boyett Ostar Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -811,14 +867,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Bonnie Burke |
 | Company Manager | Brig Berney |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
 | Press Associate | Jim Byk, Juliana Hannett |
-| Press Representative | Adrian Bryan Brown |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Laurie Goldfeder |
 | U.S. Casting | Jim Carnahan |
@@ -912,6 +968,7 @@ The British Moon landing parodies the 1910–1913 Terra Nova expedition to the S
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jumpers (play)](https://en.wikipedia.org/wiki/Jumpers_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jumpers-13598): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

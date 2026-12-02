@@ -169,6 +169,22 @@ people:
       role: "Hair Design"
       name: "Marylou Conforti"
       person_id: "76400"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Kasarda"
+      person_id: "57861"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Graham"
+      person_id: "12009"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Marylou Conforti"
+      person_id: "76400"
   producers:
     - role: "associate producer"
       name: "Howard Effron"
@@ -191,6 +207,12 @@ people:
     - role: "Associate Producer"
       name: "Howard P. Effron"
       person_id: "pbp-howardpeffron"
+    - role: "Associate Producer"
+      name: "Michael E. Bash"
+      person_id: "ibdbp-michaelebash"
+    - role: "Associate Producer"
+      name: "Howard Effron"
+      person_id: "47397"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,9 +370,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bob Graham |
+| Costume Designer | Bob Graham |
 | Hair Design | Marylou Conforti |
+| Hair Designer | Marylou Conforti |
 | Lighting Design | Rick Belzer |
+| Lighting Designer | Rick Belzer |
 | Scenic Design | John Kasarda |
+| Scenic Designer | John Kasarda |
 | costume designer | Bob Graham |
 | hair designer | Marylou Conforti |
 | lighting designer | Rick Belzer |
@@ -360,7 +386,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Howard P. Effron, Michael Bash |
+| Associate Producer | Howard Effron, Howard P. Effron, Michael Bash, Michael E. Bash |
 | Producer | Manny Taustine, Robert R Blume, Tony Conforti |
 | associate producer | Howard Effron |
 | producer | Manny Taustine |
@@ -424,3 +450,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/manny-3937): opening-night credits, orchestra and understudies.

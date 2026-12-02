@@ -420,6 +420,10 @@ people:
       role: "composer (incidental music)"
       name: "Mark Bennett"
       person_id: "74580"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Mark Bennett"
+      person_id: "74580"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -488,6 +492,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Matt August"
+      person_id: "76545"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Eli Gonda"
+      person_id: "29296"
     - department: "design"
       role: "associate costume designer"
       name: "Alejo Vietti"
@@ -576,6 +588,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Charles Pennebaker"
       person_id: "16828"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Randall K Richards"
+      person_id: "91296"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Sean Kane"
+      person_id: "99144"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -638,6 +698,15 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1020,10 +1089,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1131,6 +1200,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Mark Bennett |
 | composer (incidental music) | Mark Bennett |
 
 ## Direction and Choreography
@@ -1138,7 +1208,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Fight Director | Wayne Kohanek |
-| Associate Director | Mathew August |
+| Assistant to the Director | Eli Gonda |
+| Associate Director | Mathew August, Matt August |
 | Director | Jack O'Brien |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
@@ -1156,15 +1227,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Charles Pennebaker |
 | Assistant Lighting Designer | Charles Pennebaker |
+| Assistant to the Costume Designer | China Lee |
+| Assistant to the Lighting Designer | Sean Kane |
+| Associate Costume Design | Alejo Vietti |
 | Associate Costume Designer | Alejo Vietti |
+| Associate Scenic Design | Randall K Richards |
 | Associate Set Designer | Randall K Richards |
+| Associate Sound Design | Michael Creason |
 | Associate Sound Designer | Michael Creason |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music & Sound Design | Mark Bennett |
+| Scenic Designer | Ralph Funicello |
+| Sound Designer | Mark Bennett |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles LaPointe |
 | assistant lighting designer | Charles Pennebaker |
 | assistant to the costume designer | China Lee |
 | assistant to the lighting designer | Sean Kane |
@@ -1191,15 +1274,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Julie Baldauff |
 | Company Manager | Gillian Roth |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Michael Brunner |
 | Stage Manager | Michael Brunner |
 | assistant company manager | Josh Lowenthal |
 | assistant stage manager | Julie Baldauff |
@@ -1295,6 +1380,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/henry-iv-13517): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

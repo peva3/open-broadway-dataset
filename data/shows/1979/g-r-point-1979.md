@@ -114,7 +114,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Deacon"
+      performer: "Howard E. Rollins, Jr."
+      person_id: "pbp-howarderollinsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Johnston, Zan, Tito"
+      performer: "Elliot Berk"
+      person_id: "30050"
+      covers: null
+      start: null
+      end: null
+    - character: "Mama-San"
+      performer: "Arlene Quiyou"
+      person_id: "6581"
+      covers: null
+      start: null
+      end: null
+    - character: "Micah, Straw"
+      performer: "Robert Schenkkan"
+      person_id: "94784"
+      covers: null
+      start: null
+      end: null
+    - character: "K.P., Deacon, Shoulders"
+      performer: "Johnny \"Sugar Bear\" Willis"
+      person_id: "ibdbp-johnnysugarbearwillis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +153,20 @@ people:
       role: "playwright"
       name: "David Berry"
       person_id: "21545"
+    - department: "writing"
+      role: "Originally given as a staged reading for the 1976 National Playwrights Conference at"
+      name: "The Eugene O'Neill Memorial Theatre Center"
+      person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+    - department: "writing"
+      role: "Writer"
+      name: "David Berry"
+      person_id: "21545"
     - department: "direction"
       role: "director"
+      name: "William Devane"
+      person_id: "110490"
+    - department: "direction"
+      role: "Director"
       name: "William Devane"
       person_id: "110490"
     - department: "design"
@@ -134,8 +177,29 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
+      name: "Donald Warfield"
+      person_id: "24398"
+    - role: "Producer"
+      name: "Robert S Fishko"
+      person_id: "94768"
+    - role: "Producer"
+      name: "Rick Hobard"
+      person_id: "93330"
+    - role: "Producer"
       name: "Donald Warfield"
       person_id: "24398"
   crew:
@@ -154,6 +218,24 @@ people:
     - role: "general press representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "General Manager"
+      name: "Robert S Fishko"
+      person_id: "94768"
+    - role: "Company Manager"
+      name: "Harris Goldman"
+      person_id: "43648"
+    - role: "Production Stage Manager"
+      name: "Michael J Frank"
+      person_id: "78791"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "Ash  LeDonne"
+      person_id: "7455"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -190,11 +272,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -249,6 +329,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Deacon | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Deacon | Howard E. Rollins, Jr. |
 | Johnston | Elliot Berk |
 | Johnston | Paul Espel |
 | K.P. | Brent Jennings |
@@ -265,7 +346,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Johnston, Zan, Tito | Elliot Berk | Understudy/Swing |
+| K.P., Deacon, Shoulders | Johnny "Sugar Bear" Willis | Understudy/Swing |
+| Mama-San | Arlene Quiyou | Understudy/Swing |
+| Micah, Straw | Robert Schenkkan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -283,12 +369,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Devane |
 | director | William Devane |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | Jane Reisman, Neil Peter Jampolis |
+| Scenic Designer | Peter Larkin |
 | lighting designer | Jane Reisman |
 | scenic designer | Peter Larkin |
 
@@ -296,12 +385,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Warfield, Rick Hobard, Robert S Fishko |
 | producer | Donald Warfield |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Company Manager | Harris Goldman |
+| General Manager | Robert S Fishko |
+| General Press Representative | Milly Schoenbaum, Solters & Roskin, Inc. |
+| Production Stage Manager | Michael J Frank |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Harris Goldman |
@@ -340,7 +435,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -348,9 +442,10 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [G. R. Point](https://en.wikipedia.org/wiki/G._R._Point) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/g-r-point-3935): opening-night credits, orchestra and understudies.

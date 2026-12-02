@@ -184,6 +184,22 @@ people:
       role: "Wig Design"
       name: "Charles LoPresto"
       person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -267,6 +283,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Chairman of the Shubert Organization"
       performer: "Gerald Schoenfeld"
@@ -475,10 +497,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -557,9 +579,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Wig Design | Charles LoPresto |
+| Wig Designer | Charles LoPresto |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -580,11 +606,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | David Tochterman |
 | Company Manager | Lilli Afan |
 | General Manager | Bruce Birkenhead, Richard Berg |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Press Representative | Jim Baldassare, Leslie Anderson, Sandra Manley |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Kathy J Faul |
@@ -658,5 +684,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joe-egg-4365): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

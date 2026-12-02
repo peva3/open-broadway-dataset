@@ -371,6 +371,10 @@ people:
       role: "Playwright"
       name: "Euginia Ginzburg"
       person_id: "32519"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugenia Ginzburg"
+      person_id: "ibdbp-eugeniaginzburg"
     - department: "direction"
       role: "director"
       name: "Vladimir Poglazov"
@@ -427,6 +431,22 @@ people:
       role: "Assistant Costume Design"
       name: "Yekaterina Kukarkina"
       person_id: "pbp-yekaterinakukarkina"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mikhail Frenkel"
+      person_id: "79663"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mikhail Frenkel"
+      person_id: "79663"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mikhail Frenkel"
+      person_id: "79663"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sergei Platonov"
+      person_id: "99301"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -637,8 +657,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Yekaterina Kukarkina |
+| Costume Designer | Mikhail Frenkel |
 | Lighting Design | Alexander Zeygerman, Vladimir Ishkov, Vladimir Korneev, Vladimir Urazbahtin |
+| Lighting Designer | Mikhail Frenkel |
+| Scenic Designer | Mikhail Frenkel |
 | Sound Design | Sergei Platonov |
+| Sound Designer | Sergei Platonov |
 | scenic designer | Mikhail Frenkel |
 | sound designer | Sergei Platonov |
 
@@ -707,3 +731,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/into-the-whirlwind-4802): opening-night credits, orchestra and understudies.

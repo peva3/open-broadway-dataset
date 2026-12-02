@@ -29,11 +29,180 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "The Old Captain in \"Dance of the Zaporozhian Cossacks\" Alternate"
+      performer: "Nikolai Badrak"
+      person_id: "ibdbp-nikolaibadrak"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Tatiana Egorova"
+      person_id: "ibdbp-tatianaegorova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alla Fetisova"
+      person_id: "ibdbp-allafetisova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Artem Gogydzhe"
+      person_id: "ibdbp-artemgogydzhe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanislav Guseltov"
+      person_id: "ibdbp-stanislavguseltov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Pavel Ivailov"
+      person_id: "ibdbp-pavelivailov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alexei Kalish"
+      person_id: "ibdbp-alexeikalish"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Victor Litvinenko"
+      person_id: "ibdbp-victorlitvinenko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elena Lobzova"
+      person_id: "ibdbp-elenalobzova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Anatoli Lukyanchuk"
+      person_id: "ibdbp-anatolilukyanchuk"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nikolai Lusenko"
+      person_id: "ibdbp-nikolailusenko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Young Cossack in \"Dance of the Zaporozhian Cossacks\""
+      performer: "Valeri Magitov"
+      person_id: "ibdbp-valerimagitov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy in \"Under the Cherry Tree\" Alternate"
+      performer: "Sergei Makarov"
+      person_id: "ibdbp-sergeimakarov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Valeri Makarov"
+      person_id: "ibdbp-valerimakarov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Victor Mishko"
+      person_id: "ibdbp-victormishko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Old Suitor in \"Under the Cherry Tree\" Alternate"
+      performer: "Nikolai Nazarenko"
+      person_id: "ibdbp-nikolainazarenko"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Galina Nedostup"
+      person_id: "ibdbp-galinanedostup"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boy in \"Under the Cherry Tree\" Alternate"
+      performer: "Vyacheslav Nedostup"
+      person_id: "ibdbp-vyacheslavnedostup"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl in \"Under the Cherry Tree\" Alternate"
+      performer: "Tatiana Platonova"
+      person_id: "ibdbp-tatianaplatonova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Old Captain in \"Dance of the Zaporozhian Cossacks\" Alternate"
+      performer: "Yuri Sardakovsky"
+      person_id: "ibdbp-yurisardakovsky"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Girl in \"Under the Cherry Tree\" Alternate"
+      performer: "Lora Sokolova"
+      person_id: "ibdbp-lorasokolova"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nikolai Voloshin"
+      person_id: "ibdbp-nikolaivoloshin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Yuri Vrazhkin"
+      person_id: "ibdbp-yurivrazhkin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Principal Conductor"
+      name: "Stanislav Savchuk"
+      person_id: "ibdbp-stanislavsavchuk"
+    - department: "music"
+      role: "Conductor"
+      name: "Vitaly Redko"
+      person_id: "ibdbp-vitalyredko"
     - department: "direction"
       role: "director"
       name: "Miroslav Vantukh"
@@ -54,6 +223,74 @@ people:
       role: "Choreographer"
       name: "Evgeni Averyanov"
       person_id: "pbp-evgeniaveryanov"
+    - department: "direction"
+      role: "Artistic Director and Choreographer"
+      name: "Miroslav Vantukh"
+      person_id: "80459"
+    - department: "direction"
+      role: "Choreography for 'We are From the Ukraine' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'The Nine of Us' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'The Squat Dance' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'Wedding Dance' from a scenario by K. Balog by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'The Competition - Ukrainian Lads' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'The Embroiderers' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'Dance of the Zaporozhian Cossacks' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'The Shoemakers' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'Under the Cherry Tree' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'The Sailors' Dance' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'New Boots' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'Gopak' by"
+      name: "Pavlo Virsky"
+      person_id: "ibdbp-pavlovirsky"
+    - department: "direction"
+      role: "Choreography for 'The Carpathians' by"
+      name: "Miroslav Vantukh"
+      person_id: "80459"
+    - department: "direction"
+      role: "Choreography for 'Russian Dance' by"
+      name: "Miroslav Vantukh"
+      person_id: "80459"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Boris Chernousov"
+      person_id: "pbp-borischernousov"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Evgeni Averyanov"
+      person_id: "pbp-evgeniaveryanov"
     - department: "design"
       role: "costume designer"
       name: "Anatoli Petritsky"
@@ -66,6 +303,14 @@ people:
       role: "Costume Design"
       name: "Fedor Nirod"
       person_id: "pbp-fedornirod"
+    - department: "design"
+      role: "Designer"
+      name: "Anatoli Petritsky"
+      person_id: "4492"
+    - department: "design"
+      role: "Designer"
+      name: "Fedor Nirod"
+      person_id: "pbp-fedornirod"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -76,8 +321,15 @@ people:
     - role: "Producer"
       name: "ICM Artists"
       person_id: "pbp-icmartists"
+    - role: "Producer"
+      name: "ICM Artists, Ltd., (Lee Lamont, President)"
+      person_id: "ibdbp-icmartistsltdleelamontpresident"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Executive Producer for the Nederlander Organization"
+      performer: "Peter H Russell"
+      person_id: "89199"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -113,15 +365,12 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -162,7 +411,33 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Dancer | Alexei Kalish |
+| Dancer | Alla Fetisova |
+| Dancer | Anatoli Lukyanchuk |
+| Dancer | Artem Gogydzhe |
+| Dancer | Elena Lobzova |
+| Dancer | Galina Nedostup |
+| Dancer | Nikolai Lusenko |
+| Dancer | Nikolai Voloshin |
+| Dancer | Pavel Ivailov |
+| Dancer | Stanislav Guseltov |
+| Dancer | Tatiana Egorova |
+| Dancer | Valeri Makarov |
+| Dancer | Victor Litvinenko |
+| Dancer | Victor Mishko |
+| Dancer | Yuri Vrazhkin |
+| The Boy in "Under the Cherry Tree" Alternate | Sergei Makarov |
+| The Boy in "Under the Cherry Tree" Alternate | Vyacheslav Nedostup |
+| The Girl in "Under the Cherry Tree" Alternate | Lora Sokolova |
+| The Girl in "Under the Cherry Tree" Alternate | Tatiana Platonova |
+| The Old Captain in "Dance of the Zaporozhian Cossacks" Alternate | Nikolai Badrak |
+| The Old Captain in "Dance of the Zaporozhian Cossacks" Alternate | Yuri Sardakovsky |
+| The Old Suitor in "Under the Cherry Tree" Alternate | Nikolai Nazarenko |
+| The Young Cossack in "Dance of the Zaporozhian Cossacks" | Valeri Magitov |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -178,13 +453,32 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Conductor | Vitaly Redko |
+| Principal Conductor | Stanislav Savchuk |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director and Choreographer | Miroslav Vantukh |
+| Assistant Choreographer | Boris Chernousov, Evgeni Averyanov |
 | Choreographer | Boris Chernousov, Evgeni Averyanov, Miroslav Vantukh |
+| Choreography for 'Dance of the Zaporozhian Cossacks' by | Pavlo Virsky |
+| Choreography for 'Gopak' by | Pavlo Virsky |
+| Choreography for 'New Boots' by | Pavlo Virsky |
+| Choreography for 'Russian Dance' by | Miroslav Vantukh |
+| Choreography for 'The Carpathians' by | Miroslav Vantukh |
+| Choreography for 'The Competition - Ukrainian Lads' by | Pavlo Virsky |
+| Choreography for 'The Embroiderers' by | Pavlo Virsky |
+| Choreography for 'The Nine of Us' by | Pavlo Virsky |
+| Choreography for 'The Sailors' Dance' by | Pavlo Virsky |
+| Choreography for 'The Shoemakers' by | Pavlo Virsky |
+| Choreography for 'The Squat Dance' by | Pavlo Virsky |
+| Choreography for 'Under the Cherry Tree' by | Pavlo Virsky |
+| Choreography for 'We are From the Ukraine' by | Pavlo Virsky |
+| Choreography for 'Wedding Dance' from a scenario by K. Balog by | Pavlo Virsky |
 | Director | Miroslav Vantukh |
 | director | Miroslav Vantukh |
 
@@ -193,13 +487,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anatoli Petritsky, Fedor Nirod |
+| Designer | Anatoli Petritsky, Fedor Nirod |
 | costume designer | Anatoli Petritsky |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | ICM Artists, James M Nederlander |
+| Producer | ICM Artists, ICM Artists, Ltd., (Lee Lamont, President), James M Nederlander |
 | producer | James M Nederlander |
 
 ## Stage Crew
@@ -208,7 +503,9 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Executive Producer for the Nederlander Organization | Peter H Russell |
 
 ## Other Credits
 
@@ -233,9 +530,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -243,8 +538,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/virskys-ukrainian-state-dance-company-4490): opening-night credits, orchestra and understudies.

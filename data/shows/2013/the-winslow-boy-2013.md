@@ -144,6 +144,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Desmond Curry, Sir Robert Morton, Fred"
+      performer: "Anthony Crane"
+      person_id: "ibdbp-anthonycrane"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -153,6 +159,10 @@ people:
       person_id: "103426"
     - department: "writing"
       role: "Playwright"
+      name: "Terence Rattigan"
+      person_id: "103426"
+    - department: "writing"
+      role: "Writer"
       name: "Terence Rattigan"
       person_id: "103426"
     - department: "direction"
@@ -219,6 +229,14 @@ people:
       role: "Roundabout Associate Managing Director"
       name: "Greg Backstrom"
       person_id: "41875"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gabriel Weissman"
+      person_id: "ibdbp-gabrielweissman"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "\"iii\" David Lander"
@@ -269,6 +287,50 @@ people:
       person_id: "90860"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Stephanie Celustka"
+      person_id: "101123"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter McKintosh"
+      person_id: "89333"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter McKintosh"
+      person_id: "89333"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "UK Assistant Set Designer"
+      name: "Simon Wells"
+      person_id: "ibdbp-simonwells"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Stephanie Celustka"
       person_id: "101123"
   producers:
@@ -324,6 +386,27 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "\"The Winslow Boy\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,6 +618,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Arthur Winslow | Anthony Newfield | Understudy/Swing |
 | Catherine Winslow | Meredith Forlenza | Understudy/Swing |
+| Desmond Curry, Sir Robert Morton, Fred | Anthony Crane | Understudy/Swing |
 | Desmond Curry; Sir Robert Morton; Fred | J Anthony Crane | Understudy/Swing |
 | Grace Winslow; Violet; Miss Barnes | Glynis Bell | Understudy/Swing |
 | John Watherstone; Dickie Winslow | Stephen Pilkington | Understudy/Swing |
@@ -556,8 +640,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Gabriel Vega Weissman |
+| Assistant Director | Gabriel Vega Weissman, Gabriel Weissman |
 | Director | Lindsay Posner |
+| Founding Director | Gene Feist |
 | Period Movement & Choreography | Frank Ventura |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
@@ -577,16 +662,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Rachel Nemec |
 | Assistant Set Designer | Rachel Nemec |
+| Assistant Sound Design | Stephanie Celustka |
 | Assistant Sound Designer | Stephanie Celustka |
+| Associate Costume Design | Brian J Bustos |
 | Associate Costume Designer | Brian J Bustos |
+| Associate Lighting Design | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
+| Costume Designer | Peter McKintosh |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | David Lander |
+| Lighting Designer | David Lander |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Original UK Sound Design | Fergus O'Hare |
+| Scenic Designer | Peter McKintosh |
 | Set and Costume Design | Peter McKintosh |
 | Sound Design | Drew Levy |
+| Sound Designer | Drew Levy |
+| UK Assistant Set Designer | Simon Wells |
 | lighting designer | "iii" David Lander |
 | set & costume designer | Peter McKintosh |
 | sound designer | Drew Levy |
@@ -603,14 +699,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Winslow Boy" General Manager | Denise Cooper |
 | <i>The Winslow Boy</i> General Manager | Denise Cooper |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Maggie Cantrick |
-| Casting | Jim Carnahan, Stephen Kopel |
-| Company Manager | Carly DiFulvio Allen |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Nevin Hedley |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Janet Takami |
@@ -680,5 +778,6 @@ Although the family has won the case at law and lifted the cloud over Ronnie, it
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Winslow Boy](https://en.wikipedia.org/wiki/The_Winslow_Boy) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-winslow-boy-american-airlines-theatre-vault-0000014032): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-winslow-boy-495075): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

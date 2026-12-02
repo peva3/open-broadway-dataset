@@ -123,7 +123,7 @@ people:
       note: null
     - character: "Ensemble"
       performer: "Abby Church"
-      person_id: "pbp-abbychurch"
+      person_id: "ibdbp-abbychurch"
       billing: null
       start: null
       end: null
@@ -137,7 +137,7 @@ people:
       note: null
     - character: "Ensemble"
       performer: "Chad Harlow"
-      person_id: "pbp-chadharlow"
+      person_id: "ibdbp-chadharlow"
       billing: null
       start: null
       end: null
@@ -172,7 +172,7 @@ people:
       note: null
     - character: "Ensemble"
       performer: "Taryn Molnar"
-      person_id: "pbp-tarynmolnar"
+      person_id: "ibdbp-tarynmolnar"
       billing: null
       start: null
       end: null
@@ -186,14 +186,14 @@ people:
       note: null
     - character: "Ensemble; Mrs. Snoring Man; Sheldrake's Secretary"
       performer: "Denise Nolin"
-      person_id: "pbp-denisenolin"
+      person_id: "ibdbp-denisenolin"
       billing: null
       start: null
       end: null
       note: null
     - character: "Ensemble"
       performer: "Dennis O'Bannion"
-      person_id: "pbp-dennisobannion"
+      person_id: "ibdbp-dennisobannion"
       billing: null
       start: null
       end: null
@@ -207,7 +207,7 @@ people:
       note: null
     - character: "Ensemble"
       performer: "Kristyn Pope"
-      person_id: "pbp-kristynpope"
+      person_id: "ibdbp-kristynpope"
       billing: null
       start: null
       end: null
@@ -262,13 +262,13 @@ people:
       end: null
     - character: "Swing"
       performer: "Matthew J. Kilgore"
-      person_id: "pbp-matthewjkilgore"
+      person_id: "ibdbp-matthewjkilgore"
       covers: null
       start: null
       end: null
     - character: "Swing"
       performer: "Jason Luks"
-      person_id: "pbp-jasonluks"
+      person_id: "ibdbp-jasonluks"
       covers: null
       start: null
       end: null
@@ -304,7 +304,7 @@ people:
       end: null
     - character: "Susan Waverly"
       performer: "Tori Heinlein"
-      person_id: "pbp-toriheinlein"
+      person_id: "ibdbp-toriheinlein"
       covers: null
       start: null
       end: null
@@ -316,13 +316,13 @@ people:
       end: null
     - character: "Martha Watson"
       performer: "Denise Nolin"
-      person_id: "pbp-denisenolin"
+      person_id: "ibdbp-denisenolin"
       covers: null
       start: null
       end: null
     - character: "Ed Sullivan Announcer; Mike Nulty"
       performer: "Chad Harlow"
-      person_id: "pbp-chadharlow"
+      person_id: "ibdbp-chadharlow"
       covers: null
       start: null
       end: null
@@ -369,6 +369,34 @@ people:
       role: "Dance & Vocal Arrangements"
       name: "Bruce Pomahac"
       person_id: "13234"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bruce Pomahac"
+      person_id: "13234"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steven Freeman"
+      person_id: "101647"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Peter Myers"
+      person_id: "89350"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rob Berman"
+      person_id: "93584"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Norman Panama"
@@ -377,6 +405,14 @@ people:
       role: "source material (based on film)"
       name: "Paramount Pictures Corporation"
       person_id: "86722"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Ives"
+      person_id: "21876"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Blake"
+      person_id: "pbp-paulblake"
     - department: "direction"
       role: "choreographer"
       name: "Randy Skinner"
@@ -469,6 +505,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Bridget O'Connor"
       person_id: "12989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Principle Wigs Designed by"
+      name: "Paul Huntley Enterprises, Inc."
+      person_id: "pbp-paulhuntleyenterprisesinc"
+    - department: "design"
+      role: "Ensemble Wigs Designed by"
+      name: "Howard Leonard/Wigboys, Inc."
+      person_id: "pbp-howardleonardwigboysinc"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mike Carnahan"
+      person_id: "ibdbp-mikecarnahan"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Lee Austin"
+      person_id: "65553"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nicholas Borisjuk"
+      person_id: "ibdbp-nicholasborisjuk"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "producer (in association with)"
       name: "Paramount Pictures Corporation"
@@ -509,6 +597,18 @@ people:
     - role: "Associate Producer"
       name: "James D Stern"
       person_id: "51385"
+    - role: "Producer"
+      name: "Tom McGrath"
+      person_id: "ibdbp-tommcgrath"
+    - role: "Producer"
+      name: "Dan Markley"
+      person_id: "pbp-danmarkley"
+    - role: "Producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
+    - role: "'Irving Berlin's White Christmas' on Broadway is dedicated to our friend and fellow producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
   crew:
     - role: "company manager"
       name: "Barbara Crompton"
@@ -579,6 +679,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Stage Manager"
+      name: "Jay McLeod"
+      person_id: "53322"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "Scott Moore"
+      person_id: "99028"
   orchestra:
     - instrument: "Keyboards"
       performer: "Matthew Antonio Perri"
@@ -646,7 +758,7 @@ people:
       chair: null
     - instrument: "Woodwinds"
       performer: "Harry Hassell"
-      person_id: "pbp-harryhassell"
+      person_id: "ibdbp-harryhassell"
       chair: null
     - instrument: "Woodwinds"
       performer: "Dave Pietro"
@@ -655,6 +767,26 @@ people:
     - instrument: "Woodwinds"
       performer: "Eugene Scholtens"
       person_id: "32440"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Matt Perri"
+      person_id: "76617"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Micah Young"
+      person_id: "pbp-micahyoung"
+      chair: null
+    - instrument: "Cello"
+      performer: "Danny Miller"
+      person_id: "21195"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lou Bruno"
+      person_id: "68871"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -870,10 +1002,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -971,12 +1103,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Peter Myers |
+| Additional Orchestrations by | Peter Myers |
 | Associate Music Director | Matthew Antonio Perri |
+| Composer | Irving Berlin |
 | Conductor | Steven Freeman |
 | Dance & Vocal Arrangements | Bruce Pomahac |
+| Lyricist | Irving Berlin |
 | Music Director | Steven Freeman |
 | Music Supervisor | Robert Berman |
+| Music orchestrated by | Larry Blank |
+| Musical Director | Steven Freeman |
+| Musical Supervisor | Rob Berman |
 | Orchestrations | Larry Blank |
+| Vocal arrangements by | Bruce Pomahac |
 | musical supervisor | Rob Berman |
 | orchestrator | Larry Blank |
 | vocal music arranger | Bruce Pomahac |
@@ -998,17 +1137,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Sound Design | Bridget O'Connor |
 | Assistant Sound Designer | Bridget O'Connor |
+| Associate Costume Design | Lee Austin |
 | Associate Costume Designer | Lee Austin |
+| Associate Lighting Design | Ed McCarthy |
 | Associate Lighting Designer | Ed McCarthy |
+| Associate Scenic Design | Mike Carnahan |
 | Associate Set Designer | Michael Carnahan |
+| Associate Sound Design | Nicholas Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Ensemble Wigs Design | Howard Leonard |
+| Ensemble Wigs Designed by | Howard Leonard/Wigboys, Inc. |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Principle Wigs Design | Paul Huntley Enterprises, Inc. |
+| Principle Wigs Designed by | Paul Huntley Enterprises, Inc. |
+| Scenic Designer | Anna Louizos |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | costume designer | Carrie Robbins |
 | lighting designer | Ken Billington |
 | scenic designer | Anna Louizos |
@@ -1018,8 +1169,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 'Irving Berlin's White Christmas' on Broadway is dedicated to our friend and fellow producer | Sonny Everett |
 | Associate Producer | Dan Markley, Douglas L. Meyer, James D Stern, Richard A Smith, Sonny Everett |
-| Producer | Broadway+Across+America, John Gore, Kevin McCollum, Paul Blake, The Producing Office, Thomas B. McGrath |
+| Producer | Broadway+Across+America, Dan Markley, John Gore, Kevin McCollum, Paul Blake, Sonny Everett, The Producing Office, Thomas B. McGrath, Tom McGrath |
 | producer | The Producing Office |
 | producer (in association with) | Paramount Pictures Corporation |
 
@@ -1027,16 +1179,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jim Athens |
 | Associate Company Manager | Andy Jones |
 | Casting | Jay Binder, Nikole Vallins |
 | Company Manager | Barbara Crompton |
 | General Manager | Barbara Crompton, John S Corker |
-| Marketing | Scott A Moore |
+| General Press Representative | Boneau  Bryan Brown |
+| Marketing | Scott A Moore, Scott Moore |
 | Press Representative | Aperture Public Relations, Chris Boneau, Joe Perrotta, Kelly Guiod |
 | Production Stage Manager | Peter Wolf |
-| Stage Manager | Jack McLeod |
+| Stage Manager | Jack McLeod, Jay McLeod |
 | Website/Internet Marketing | SpotCo |
 | advertising | Inc. Spotco |
 | casting | Jay Binder |
@@ -1050,13 +1203,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Louis Bruno |
-| Cello | Daniel D Miller |
+| Bass | Lou Bruno, Louis Bruno |
+| Cello | Daniel D Miller, Danny Miller |
 | Drums | Eric Halvorson |
 | French Horn | David Byrd Marrow |
+| Keyboard | Matt Perri, Micah Young |
 | Keyboards | Matthew Antonio Perri, Micha Young |
 | Percussion | Bill Hayes |
-| Trombone | Clint Sharman, Jeffrey Nelson, Larry Farrell |
+| Trombone | Clint Sharman, Jeff Nelson, Jeffrey Nelson, Larry Farrell |
 | Trumpet | Anthony Gorruso, Dave Trigg, Mike Ponella |
 | Violin | Marilyn Reynolds |
 | Woodwinds | Aaron Heick, Dave Pietro, Eugene Scholtens, Harry Hassell, Scott Shachter |
@@ -1136,6 +1290,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/irving-berlins-white-christmas-484859): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

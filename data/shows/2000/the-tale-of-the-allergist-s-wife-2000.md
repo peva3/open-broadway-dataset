@@ -146,6 +146,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marjorie, Lee"
+      performer: "Kit Flanagan"
+      person_id: "63957"
+      covers: null
+      start: null
+      end: null
+    - character: "Mohammed"
+      performer: "Charles Daniel Sandoval"
+      person_id: "pbp-charlesdanielsandoval"
+      covers: null
+      start: null
+      end: null
+    - character: "Mohammed"
+      performer: "Sam Younis"
+      person_id: "ibdbp-samyounis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +201,10 @@ people:
       person_id: "103518"
     - department: "direction"
       role: "Associate Artistic Director"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
       name: "Michael Bush"
       person_id: "78508"
     - department: "design"
@@ -253,6 +275,46 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jeff Brangan"
       person_id: "54146"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Brangan"
+      person_id: "54146"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bruce Ellman"
+      person_id: "13162"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Ms. Lavin's Hair by"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Ms. Lavin's Make-Up by"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
@@ -324,6 +386,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing/Promotions"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -977,10 +1048,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1040,7 +1111,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Frieda | Rose Arrick | Understudy/Swing |
 | Ira | Jamie Ross | Understudy/Swing |
 | Lee; Marjorie | Jana Robbins | Understudy/Swing |
+| Marjorie, Lee | Kit Flanagan | Understudy/Swing |
 | Mohammed | Deep Katdare | Understudy/Swing |
+| Mohammed | Sam Younis | Understudy/Swing |
+| Mohammed | Charles Daniel Sandoval | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1067,6 +1141,7 @@ No music credits recorded.
 | Assistant Director | Terry Berliner |
 | Associate Artistic Director | Michael Bush |
 | Director | Lynne Meadow |
+| MTC Associate Artistic Director | Michael Bush |
 | assistant director | Terry Berliner |
 | director | Lynne Meadow |
 | mtc associate artistic director | Michael Bush |
@@ -1075,15 +1150,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michelle Matland |
 | Assistant Costume Designer | Michelle Matland |
+| Assistant Lighting Design | Jeff Brangan |
 | Assistant Lighting Designer | Jeff Brangan |
+| Assistant Scenic Design | Emily Beck |
 | Assistant Scenic Designer | Emily Beck |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Ms. Lavin's Hair | J Roy Helland |
+| Ms. Lavin's Hair by | J Roy Helland |
 | Ms. Lavin's Make-Up | J Roy Helland |
+| Ms. Lavin's Make-Up by | J Roy Helland |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Brian Ronan, Bruce Ellman |
+| Sound Designer | Brian Ronan, Bruce Ellman |
 | assistant costume designer | Michelle Matland |
 | assistant lighting designer | Jeff Brangan |
 | assistant scenic designer | Emily Beck |
@@ -1104,12 +1188,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Sean Free |
 | General Manager | Stuart Thompson Productions |
-| Marketing/Promotions | TMG - The Marketing Group |
-| Press Representative | Aperture Public Relations |
+| Marketing/Promotions | TMG - The Marketing Group, The Marketing Group |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Laurie Goldfeder |
 | advertising | Inc. Spotco |
@@ -1187,6 +1271,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tale of the Allergist's Wife](https://en.wikipedia.org/wiki/The_Tale_of_the_Allergist%27s_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-tale-of-the-allergists-wife-12550): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

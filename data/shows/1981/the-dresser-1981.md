@@ -242,6 +242,26 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Laurie Dennett"
+      person_id: "65180"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stephen Doncaster"
+      person_id: "101247"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ian Gibson"
+      person_id: "47917"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
@@ -310,6 +330,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Production Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,10 +470,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -534,10 +563,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stephen Doncaster |
+| Costume Designer | Stephen Doncaster |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Laurie Dennett |
+| Scenic Designer | Laurie Dennett |
 | Sound Design | Ian Gibson |
+| Sound Designer | Ian Gibson |
 | costume designer | Stephen Doncaster |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Beverly Emmons |
@@ -556,12 +590,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Carolyne A Jones |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Becky Flora, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
-| Production Stage Manager | Steven Beckler |
+| Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Arlene Grayson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
@@ -630,5 +664,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dresser](https://en.wikipedia.org/wiki/The_Dresser) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dresser-4140): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

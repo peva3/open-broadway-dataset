@@ -129,8 +129,20 @@ people:
       role: "composer"
       name: "Arthur Brander"
       person_id: "6873"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Brander"
+      person_id: "6873"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Brander"
+      person_id: "6873"
     - department: "writing"
       role: "bookwriter"
+      name: "Sarah Ellis Hyman"
+      person_id: "98716"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sarah Ellis Hyman"
       person_id: "98716"
     - department: "direction"
@@ -139,6 +151,10 @@ people:
       person_id: "27846"
     - department: "direction"
       role: "Staging"
+      name: "Edward Elsner"
+      person_id: "27846"
+    - department: "direction"
+      role: "Director"
       name: "Edward Elsner"
       person_id: "27846"
     - department: "design"
@@ -165,6 +181,22 @@ people:
       role: "Costume Design"
       name: "Sophie Rosenberg"
       person_id: "100625"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "R N Robbins"
+      person_id: "90723"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beau Mode Frocks"
+      person_id: "pbp-beaumodefrocks"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sophie Rosenberg"
+      person_id: "100625"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brilliant & O'Neil"
+      person_id: "ibdbp-brilliantoneil"
   producers:
     - role: "producer"
       name: "Inc. Lionel Productions"
@@ -290,12 +322,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Brander |
+| Lyricist | Arthur Brander |
 | composer | Arthur Brander |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Elsner |
 | Staging | Edward Elsner |
 | director (staging) | Edward Elsner |
 
@@ -304,7 +339,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beau Mode Frocks, Brilliant &amp; O'Neil, Sophie Rosenberg |
+| Costume Designer | Beau Mode Frocks, Brilliant & O'Neil, Sophie Rosenberg |
 | Scenic Design | R N Robbins |
+| Scenic Designer | R N Robbins |
 | costume designer | Sophie Rosenberg |
 | scenic designer | R N Robbins |
 
@@ -365,3 +402,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-seventh-heart-10298): opening-night credits, orchestra and understudies.

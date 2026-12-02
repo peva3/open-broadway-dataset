@@ -154,12 +154,20 @@ people:
       role: "Director of Lighting of Theatre National Populaire"
       name: "Pierre Saveron"
       person_id: "pbp-pierresaveron"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Vilar"
+      person_id: "53789"
     - department: "design"
       role: "costume designer"
       name: "Leon Gischia"
       person_id: "66211"
     - department: "design"
       role: "Costume Design"
+      name: "Leon Gischia"
+      person_id: "66211"
+    - department: "design"
+      role: "Costume Designer"
       name: "Leon Gischia"
       person_id: "66211"
   producers:
@@ -344,6 +352,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Vilar |
 | Director of Lighting of Theatre National Populaire | Pierre Saveron |
 | Director of Scenic Construction of Theatre National Populaire | Andre Bataille, Jacques Le Marquet |
 | Director of Theatre National Populaire | Jean Vilar |
@@ -355,6 +364,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Leon Gischia |
+| Costume Designer | Leon Gischia |
 | costume designer | Leon Gischia |
 
 ## Producing and Management
@@ -444,4 +454,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Le Cid](https://en.wikipedia.org/wiki/Le_Cid) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/le-cid-2709): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

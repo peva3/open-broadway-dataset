@@ -194,6 +194,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -224,6 +228,22 @@ people:
       person_id: "93005"
     - department: "design"
       role: "Wig Design"
+      name: "Peg Schierholz"
+      person_id: "88456"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Wig Designer"
       name: "Peg Schierholz"
       person_id: "88456"
   producers:
@@ -270,6 +290,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Circle in the Square Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,6 +462,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Stephen Porter |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -447,9 +474,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Wig Design | Peg Schierholz |
+| Wig Designer | Peg Schierholz |
 | costume designer | Ann Roth |
 | lighting designer | Richard Nelson |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -468,9 +499,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | A Robert Scott |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
@@ -530,4 +562,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Misanthrope](https://en.wikipedia.org/wiki/The_Misanthrope) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-misanthrope-4204): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -129,6 +129,10 @@ people:
       role: "Playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "director"
       name: "Howard Davies"
@@ -221,6 +225,30 @@ people:
       role: "Assistant Lighting Designer"
       name: "Daniel L. Walker"
       person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Colin Pink"
+      person_id: "19334"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
   producers:
     - role: "producer"
       name: "Max Weitzenhoffer"
@@ -261,6 +289,12 @@ people:
     - role: "Producer"
       name: "James L Nederlander"
       person_id: "51770"
+    - role: "Producer"
+      name: "The Old Vic Company"
+      person_id: "ibdbp-theoldviccompany"
+    - role: "Producer"
+      name: "Thomas Steven Perakos"
+      person_id: "ibdbp-thomasstevenperakos"
   crew:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
@@ -337,6 +371,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Theatretech, Inc."
+      person_id: "pbp-theatretechinc"
+    - role: "Production Manager"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "American Casting"
+      name: "Stuart Howard Associates"
+      person_id: "101839"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,10 +575,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -609,15 +661,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Daniel Walker |
 | Assistant Lighting Designer | Daniel L. Walker |
+| Associate Sound Design | Colin Pink |
 | Associate Sound Designer | Colin Pink |
 | Associate U.S. Set Designer | Bryan Johnson |
 | Associate UK Set Designer | Alistair Turner, Paul Atkinson |
 | Costume Design | Lynette Mauro |
+| Costume Designer | Lynette Mauro |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Original London Lighting Design | Paule Constable |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Christopher Shutt |
+| Sound Designer | Christopher Shutt |
 | associate sound designer | Colin Pink |
 | associate u.s. set designer | Bryan Johnson |
 | associate uk set designer | Alistair Turner |
@@ -632,20 +690,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ben Sprecher, Elliot Martin, Ian Osborne, James L Nederlander, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Nica Burns, Spring Sirkin, The Old Vic Theatre, Thomas S. Perakos, Wendy Federman |
+| Producer | Ben Sprecher, Elliot Martin, Ian Osborne, James L Nederlander, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Nica Burns, Spring Sirkin, The Old Vic Company, The Old Vic Theatre, Thomas S. Perakos, Thomas Steven Perakos, Wendy Federman |
 | producer | Max Weitzenhoffer |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| American Casting | Amy Schecter, Paul Hardt, Stuart Howard, Stuart Howard Associates Ltd. |
+| Advertising | SPOTCo, Inc., SpotCo |
+| American Casting | Amy Schecter, Paul Hardt, Stuart Howard, Stuart Howard Associates, Stuart Howard Associates Ltd. |
 | Casting | Maggie Lunn |
 | Casting Consultant | Marjorie Martin |
 | Company Manager | Mary Miller |
 | General Manager | Peter Bogyo |
 | General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
+| Press Representative | Barlow Hartman Public Relations, Dennis Crowley |
+| Production Manager | Brian Lynch, Theatretech, Inc. |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Bernita Robinson |
 | advertising | Inc. Spotco |
@@ -729,6 +789,7 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-moon-for-the-misbegotten-brooks-atkinson-theatre-vault-0000007983): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-moon-for-the-misbegotten-453966): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

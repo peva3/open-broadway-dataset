@@ -502,6 +502,126 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Pamela Fabello"
+      person_id: "ibdbp-pamelafabello"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Deanna Aguinaga"
+      person_id: "pbp-deannaaguinaga"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dena DiGiacinto"
+      person_id: "pbp-denadigiacinto"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kurt Domoney"
+      person_id: "pbp-kurtdomoney"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Courtney Laine Mazza"
+      person_id: "19907"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Josh Walden"
+      person_id: "60329"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Deone Zanotto"
+      person_id: "pbp-deonezanotto"
+      covers: null
+      start: null
+      end: null
+    - character: "Al, Bobby, Greg, Mike"
+      performer: "Todd Anderson"
+      person_id: "105214"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "Tommy Berklund"
+      person_id: "pbp-tommyberklund"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry, Mark, Richie, Paul"
+      performer: "Eric Dysart"
+      person_id: "31146"
+      covers: null
+      start: null
+      end: null
+    - character: "Val, Sheila, Judy"
+      performer: "Emily Fletcher"
+      person_id: "30697"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie, Val, Judy, Sheila"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "Michael Gruber"
+      person_id: "78736"
+      covers: null
+      start: null
+      end: null
+    - character: "Al, Bobby, Greg, Mike"
+      performer: "Denis Lambert"
+      person_id: "22943"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila, Cassie"
+      performer: "Kimberly Dawn Neumann"
+      person_id: "63843"
+      covers: null
+      start: null
+      end: null
+    - character: "Val, Sheila"
+      performer: "Kim Shriver"
+      person_id: "pbp-kimshriver"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -573,6 +693,30 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Kleban"
+      person_id: "28043"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Pippin"
+      person_id: "24069"
     - department: "writing"
       role: "bookwriter"
       name: "James Kirkwood"
@@ -585,6 +729,14 @@ people:
       role: "Lighting Design Adaptation"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Kirkwood"
+      person_id: "51756"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nicholas Dante"
+      person_id: "84553"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Baayork Lee"
@@ -629,6 +781,18 @@ people:
       role: "Assistant Choreographer"
       name: "Michael Gorman"
       person_id: "78714"
+    - department: "direction"
+      role: "Originally choreographed by"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Originally co-choreographed by"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Choreography Re-Staged by"
+      name: "Baayork Lee"
+      person_id: "8018"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -707,6 +871,50 @@ people:
       person_id: "504"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Michael Creason"
+      person_id: "78555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Suzy Benzinger"
+      person_id: "102414"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Michael Creason"
       person_id: "78555"
   producers:
@@ -834,6 +1042,36 @@ people:
     - role: "Marketing Manager"
       name: "Apel"
       person_id: "pbp-apel"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Casting"
+      name: "Binder Casting"
+      person_id: "ibdbp-bindercasting"
+    - role: "Casting"
+      name: "Megan Larche"
+      person_id: "77962"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Sara Fitzpatrick"
+      person_id: "ibdbp-sarafitzpatrick"
+    - role: "Website Design & Online Marketing Strategy"
+      name: "Steve Tate"
+      person_id: "101602"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Ann Gerschefski"
@@ -974,6 +1212,30 @@ people:
     - instrument: "Trumpet 3"
       performer: "Jason Aspinwall"
       person_id: "pbp-jasonaspinwall"
+      chair: null
+    - instrument: "Trumpet 1/Flugelhorn"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpet 2/Flugelhorn"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trumpet 3/Flugelhorn"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Acoustic & electric bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Greg Anthony"
+      person_id: "41872"
+      chair: null
+    - instrument: "Percussion/Mallets/Latin/Timpani"
+      performer: "Dan McMillan"
+      person_id: "20702"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1701,10 +1963,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1806,6 +2068,8 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Al, Bobby, Greg, Mike | Todd Anderson | Understudy/Swing |
+| Al, Bobby, Greg, Mike | Denis Lambert | Understudy/Swing |
 | Al; Bobby; Greg; Mike | David Baum | Understudy/Swing |
 | Al; Mark; Mike; Richie | Mike Cannon | Understudy/Swing |
 | Bebe; Connie; Diana; Maggie | Michelle Aravena | Understudy/Swing |
@@ -1815,9 +2079,27 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cassie; Val | Nadine Isenegger | Understudy/Swing |
 | Don; Greg; Larry; Zach | Grant Turner | Understudy/Swing |
 | Don; Larry; Paul; Richie | E Clayton Cornelious | Understudy/Swing |
+| Larry, Mark, Richie, Paul | Eric Dysart | Understudy/Swing |
+| Maggie, Val, Judy, Sheila | Jenifer Foote | Understudy/Swing |
+| Sheila, Cassie | Kimberly Dawn Neumann | Understudy/Swing |
 | Swing; Bebe; Connie; Kristine; Maggie | Lyndy Franklin | Understudy/Swing |
 | Swing; Judy; Kristine; Sheila; Val | Pamela Jordan | Understudy/Swing |
 | Swing; Mark; Paul | Joey Dudding | Understudy/Swing |
+| Understudy/Swing | Courtney Laine Mazza | Understudy/Swing |
+| Understudy/Swing | Dylis Croman | Understudy/Swing |
+| Understudy/Swing | Eric Sciotto | Understudy/Swing |
+| Understudy/Swing | Aaron J Albano | Understudy/Swing |
+| Understudy/Swing | Jessica Lea Patty | Understudy/Swing |
+| Understudy/Swing | Josh Walden | Understudy/Swing |
+| Understudy/Swing | Pamela Fabello | Understudy/Swing |
+| Understudy/Swing | Deanna Aguinaga | Understudy/Swing |
+| Understudy/Swing | Dena DiGiacinto | Understudy/Swing |
+| Understudy/Swing | Deone Zanotto | Understudy/Swing |
+| Understudy/Swing | Kurt Domoney | Understudy/Swing |
+| Val, Sheila | Kim Shriver | Understudy/Swing |
+| Val, Sheila, Judy | Emily Fletcher | Understudy/Swing |
+| Zach | Michael Gruber | Understudy/Swing |
+| Zach | Tommy Berklund | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1858,11 +2140,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | John O'Neill, Maggie Torre |
 | Associate Conductor | Jim Laev, Maggie Torre |
+| Composer | Marvin Hamlisch |
 | Conductor | Jim Laev, Patrick Vaccariello |
+| Lyricist | Edward Kleban |
 | Musical Director | Patrick Vaccariello |
 | Musical Supervisor | Patrick Vaccariello |
 | Orchestrations | Bill Byers, Hershy Kay, Jonathan Tunick |
+| Orchestrator | Bill Byers, Hershy Kay, Jonathan Tunick |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Don Pippin |
 | composer | Marvin Hamlisch |
 | lyricist | Edward Kleban |
 | musical director | Patrick Vaccariello |
@@ -1875,11 +2161,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Michael Gorman |
 | Assistant Director | Peter Pileski |
+| Choreography Re-Staged by | Baayork Lee |
 | Choreography Re-Staging | Baayork Lee |
 | Director | Bob Avian |
 | Original Choreographer | Michael Bennett |
 | Original Co-Choreographer | Bob Avian |
 | Original Director | Michael Bennett |
+| Originally choreographed by | Michael Bennett |
+| Originally co-choreographed by | Bob Avian |
 | assistant choreographer | Michael Gorman |
 | choreographer (original) | Michael Bennett |
 | choreographer (recreation) | Baayork Lee |
@@ -1889,16 +2178,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Wiley |
 | Assistant Costume Designer | Patrick Wiley |
+| Assistant Lighting Design | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
+| Assistant Scenic Design | David Peterson |
 | Assistant Scenic Designer | David Peterson |
+| Assistant Sound Design | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
+| Associate Costume Design | Suzy Benzinger |
 | Associate Costume Designer | Suzy Benzinger |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
+| Lighting Designer | Tharon Musser |
 | Original Production Lighting Design | Tharon Musser |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Aaron Spivey |
 | assistant scenic designer | David Peterson |
@@ -1922,22 +2221,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Michael Altbaum |
 | Assistant Stage Manager | Jon Krause, Kathryn L McKee, Michael Gorman, Timothy R Semon |
 | Associate Company Manager | Adam J Miller |
 | Associate General Manager | Aaron Lustbader |
-| Casting | Jay Binder, Megan Larche Dominick |
+| Casting | Binder Casting, Jay Binder, Megan Larche, Megan Larche Dominick |
 | Company Manager | Adam J Miller, Susan Bell |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
 | Marketing Manager | Apel |
 | Marketing Services | TMG - The Marketing Group |
-| Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Andy Snyder, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Justin Scribner, Laurie Goldfeder, Timothy R Semon |
-| Website Design & Online Marketing Strategy | Situation Interactive |
+| Website Design & Online Marketing Strategy | Damian Bazadona, Sara Fitzpatrick, Situation Interactive, Situation Marketing, Steve Tate |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Adam J Miller |
 | casting | Megan Larche |
@@ -1954,18 +2254,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic & electric bass | Bill Sloat |
 | Bass | William Sloat |
 | Bass Trombone | Jack Schatz |
 | Drums | Brian Brake |
-| Keyboard 1 | Ann Gerschefski, Greg Anthony Rassen |
+| Keyboard 1 | Ann Gerschefski, Greg Anthony, Greg Anthony Rassen |
 | Keyboard 2 | Jim Laev, John O'Neill |
 | Keyboard 3 | Maggie Torre |
 | Percussion | Dan McMillan |
+| Percussion/Mallets/Latin/Timpani | Dan McMillan |
 | Trombone 1 | Michael Seltzer |
 | Trombone 2 | Ben Herrington |
 | Trumpet 1 | John Chudoba |
+| Trumpet 1/Flugelhorn | John Chudoba |
 | Trumpet 2 | Scott Wendholt, Trevor Neumann |
+| Trumpet 2/Flugelhorn | Trevor Neumann |
 | Trumpet 3 | Jason Aspinwall, Scott Wendholt |
+| Trumpet 3/Flugelhorn | Scott Wendholt |
 | Woodwind 1 | Ted Nash |
 | Woodwind 2 | Lino Gomez |
 | Woodwind 3 | David Young |
@@ -2068,6 +2373,7 @@ Zach calls Paul San Marco, who has been reluctant to share his past, onstage for
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Chorus Line](https://en.wikipedia.org/wiki/A_Chorus_Line) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-chorus-line-gerald-schoenfeld-theatre-vault-0000009540): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-chorus-line-402597): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

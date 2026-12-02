@@ -171,6 +171,18 @@ people:
       role: "Lighting Design"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
   producers:
     - role: "producer (in association with)"
       name: "Bernard Sandler"
@@ -343,10 +355,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -429,8 +441,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ralph Koltai |
+| Costume Designer | Ralph Koltai |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Ralph Koltai |
+| Scenic Designer | Ralph Koltai |
 | lighting designer | Natasha Katz |
 | scenic designer | Ralph Koltai |
 
@@ -513,5 +528,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pack of Lies](https://en.wikipedia.org/wiki/Pack_of_Lies) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pack-of-lies-4359): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -397,6 +397,18 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Conductor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nick Cerrato"
+      person_id: "84651"
     - department: "writing"
       role: "bookwriter"
       name: "Bob Fosse"
@@ -405,6 +417,10 @@ people:
       role: "source material (based on film)"
       name: "Mario Monicelli"
       person_id: "73932"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -429,6 +445,10 @@ people:
       role: "Associate Choreographer"
       name: "Christopher Chadman"
       person_id: "18039"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Linda Haberman"
+      person_id: "67755"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -469,6 +489,46 @@ people:
       role: "Hair Design"
       name: "Romaine Green"
       person_id: "95573"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Romaine Greene"
+      person_id: "95574"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "William Barclay"
+      person_id: "110223"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles Beals"
+      person_id: "ibdbp-charlesbeals"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Arnold S Levine"
+      person_id: "6738"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "producer (in association with)"
       name: "Jonathan Farkas"
@@ -543,6 +603,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "keyboard 3"
       performer: "Myles Chase"
@@ -579,6 +648,10 @@ people:
     - instrument: "Bass"
       performer: "Luico Hopper"
       person_id: "70104"
+      chair: null
+    - instrument: "On-Stage Band - Piano"
+      performer: "Leonard Oxley"
+      person_id: "66430"
       chair: null
   replacements: []
   guest_appearances: []
@@ -850,10 +923,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -959,7 +1032,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Nick Cerrato |
+| Conductor | Gordon Lowry Harrell |
 | Music Orchestrations | Ralph Burns |
+| Orchestrator | Ralph Burns |
 | conductor | Gordon Lowry Harrell |
 | lyricist | Joseph Young |
 | lyricist (english) | Irving Caesar |
@@ -969,6 +1045,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Linda Haberman |
 | Associate Choreographer | Christopher Chadman |
 | Choreographer | Bob Fosse |
 | Director | Bob Fosse |
@@ -980,11 +1057,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Arnold S Levine |
+| Assistant Hair Design | Werner Sherer |
+| Assistant Lighting Design | Peggy Eisenhauer |
+| Assistant Scenic Design | Charles Beals |
+| Associate Scenic Design | William Barclay |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Romaine Green |
+| Hair Designer | Romaine Greene |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Patricia Zipprodt |
 | hair designer | Romaine Greene |
 | lighting designer | Jules Fisher |
@@ -1004,12 +1091,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Kenneth Hanson, Randall Whitescarver |
 | Casting | Howard Feuer |
 | Company Manager | Steven H David |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Barry Kearsley, Perry Cline |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1030,7 +1117,7 @@ No guest appearances recorded.
 | On-Stage Band - Bass | Earl May |
 | On-Stage Band - Clarinet | William Shadel |
 | On-Stage Band - Drums | Brian Brake |
-| On-Stage Band - Piano | J Leonard Oxley |
+| On-Stage Band - Piano | J Leonard Oxley, Leonard Oxley |
 | On-Stage Band - Trombone | Britt Woodman |
 | On-Stage Band - Trumpet | Joe Mosello |
 | keyboard 3 | Myles Chase |
@@ -1149,6 +1236,7 @@ In Chicago in the 1930s a group of small-time unemployed African-American men pl
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Deal (musical)](https://en.wikipedia.org/wiki/Big_Deal_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/big-deal-4406): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -212,6 +212,22 @@ people:
       role: "Hair Design"
       name: "Ray Iagnocco"
       person_id: "91545"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Irwin Meyer"
@@ -274,6 +290,18 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "James G Mennen"
+      person_id: "51535"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -407,9 +435,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ray Iagnocco |
+| Hair Designer | Ray Iagnocco |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ray Iagnocco |
 | lighting designer | Marc B Weiss |
@@ -428,10 +460,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Casting | Feuer &amp; Ritzer |
-| Company Manager | James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| Company Manager | James G Mennen, James Mennen |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Fred Chalfy, Jim Woolley |
 | advertising | Ash  LeDonne |
@@ -489,3 +521,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/break-a-leg-3940): opening-night credits, orchestra and understudies.

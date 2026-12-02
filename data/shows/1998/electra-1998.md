@@ -156,6 +156,22 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Johan Engels"
+      person_id: "56675"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Johan Engels"
+      person_id: "56675"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fergus O'Hare"
+      person_id: "33675"
   producers:
     - role: "producer (original producer)"
       name: "Duncan C Weldon"
@@ -269,6 +285,18 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Eric Krebs Theatrical Management, Inc."
+      person_id: "pbp-erickrebstheatricalmanagementinc"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "James LL Morrison & Associates"
+      person_id: "ibdbp-jamesllmorrisonassociates"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -563,10 +591,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -641,8 +669,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Johan Engels |
+| Costume Designer | Johan Engels |
 | Lighting Design | Paul Pyant |
+| Lighting Designer | Paul Pyant |
+| Scenic Designer | Johan Engels |
 | Sound Design | Fergus O'Hare, T Richard Fitzgerald |
+| Sound Designer | Fergus O'Hare |
 | lighting designer | Paul Pyant |
 | scenic designer | Johan Engels |
 | sound designer | Fergus O'Hare |
@@ -662,13 +694,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Bernard Telsey |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Bob Reilly |
-| General Manager | Eric Krebs, Jonathan Shulman |
+| General Manager | Eric Krebs, Eric Krebs Theatrical Management, Inc., Jonathan Shulman |
 | General Press Representative | James LL Morrison |
 | Marketing | Pro-Marketing |
-| Press Representative | Candi Adams, Faith Wilson, James Morrison, Judith Schell, Tom D'Ambrosio |
+| Press Representative | Candi Adams, Faith Wilson, James LL Morrison & Associates, James Morrison, Judith Schell, Tom D'Ambrosio |
 | Production Stage Manager | Robert I Cohen |
 | Stage Manager | Emily N Wells |
 | advertising | Grey Entertainment & Media |
@@ -756,6 +788,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/electra-ethel-barrymore-theatre-vault-0000004301): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/electra-5701): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

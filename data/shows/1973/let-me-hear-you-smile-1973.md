@@ -99,6 +99,18 @@ people:
       role: "Lighting Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "Barclay Macrae"
@@ -135,6 +147,9 @@ people:
       name: "Harriett Trachtenberg"
       person_id: "43623"
     - role: "Press Representative: Betty Lee Hunt Associates, Inc.; <br> Press Representative"
+      name: "Maria Cristina Pucci"
+      person_id: "73072"
+    - role: "Press Representative"
       name: "Maria Cristina Pucci"
       person_id: "73072"
   orchestra: []
@@ -254,8 +269,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Carrie F Robbins |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Peter Larkin |
@@ -271,7 +289,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
 | Press Representative: Betty Lee Hunt Associates, Inc.; <br> Press Representative | Maria Cristina Pucci |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Philip Cusack |
@@ -318,3 +336,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/let-me-hear-you-smile-3167): opening-night credits, orchestra and understudies.

@@ -182,6 +182,18 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Selma Tamber"
@@ -339,8 +351,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Frank Thompson |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -401,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/viva-madison-avenue-2197): opening-night credits, orchestra and understudies.

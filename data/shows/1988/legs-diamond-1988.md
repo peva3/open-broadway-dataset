@@ -506,6 +506,26 @@ people:
       role: "Vocal Arrangements"
       name: "Eric Stern"
       person_id: "31258"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Allen"
+      person_id: "88997"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Allen"
+      person_id: "88997"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Danny Troob"
+      person_id: "21214"
     - department: "writing"
       role: "bookwriter"
       name: "Charles Suppon"
@@ -514,6 +534,14 @@ people:
       role: "source material (based on film)"
       name: "Warner Brothers"
       person_id: "109459"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Suppon"
+      person_id: "17026"
     - department: "direction"
       role: "director"
       name: "Robert Allan Ackerman"
@@ -602,6 +630,30 @@ people:
       role: "Assistant Costume Design"
       name: "David Roberts"
       person_id: "pbp-davidroberts"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Howard Leonard"
+      person_id: "47468"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jonathan L Quitt"
+      person_id: "59158"
   producers:
     - role: "producer"
       name: "George M. Steinbrenner III"
@@ -688,6 +740,12 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "concertmaster"
       performer: "Bernard Zeller"
@@ -828,6 +886,18 @@ people:
     - instrument: "Violin"
       performer: "Frank Wang"
       person_id: "36070"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russ Rizner"
+      person_id: "96907"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kathy Livolsi"
+      person_id: "ibdbp-kathylivolsi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Al Cavaliere"
+      person_id: "1549"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1029,10 +1099,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1152,10 +1222,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Danny Troob |
+| Additional orchestrations by | Danny Troob |
 | Assistant Conductor | Tim Stella |
+| Composer | Peter Allen |
+| Lyricist | Peter Allen |
 | Music Orchestrations | Michael Starobin |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Eric Stern |
 | Vocal Arrangements | Eric Stern |
+| Vocal arrangements by | Eric Stern |
 | composer | Peter Allen |
 | dance music arranger | Mark Hummel |
 | musical director | Eric Stern |
@@ -1178,11 +1253,17 @@ No guest appearances recorded.
 | Associate Lighting Design | Peggy Eisenhauer |
 | Associate Producer for Projections | Wendy Ehrlich |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Hair Design | Howard Leonard |
+| Hair Designer | Howard Leonard |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Projection Design | Jonathan L Quitt |
+| Projection Designer | Jonathan L Quitt |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | assistant costume designer | Richard Schurkamp |
 | associate lighting designer | Peggy Eisenhauer |
 | costume designer | Willa Kim |
@@ -1209,9 +1290,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Stage Manager | Robert B Gould |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Nina Skriloff |
 | General Manager | Gary Gunas, Joey Parnes |
 | General Press Representative | Shirley+Herz+Associates |
@@ -1237,13 +1318,13 @@ No guest appearances recorded.
 | Concertmaster | Bernard Zeller |
 | Drums | Bruce Doctor, Glenn Rhian |
 | Flute | Louis Cortelezzi |
-| French Horn | Russell Rizner |
+| French Horn | Russ Rizner, Russell Rizner |
 | Guitar | Larry Saltzman |
 | Oboe | Peter Angelo |
 | Trombone | James Miller, Porter Poindexter |
 | Trumpet | James Hynes, Phil Granger |
 | Viola | Richard Spencer, Susan Follari |
-| Violin | Alfonso Cavaliere, Frank Wang, Katherine Livolsi-Landau |
+| Violin | Al Cavaliere, Alfonso Cavaliere, Frank Wang, Katherine Livolsi-Landau, Kathy Livolsi |
 | bass | Mark Berger |
 | cello | Bruce Wang |
 | clarinet | John Purcell |
@@ -1330,6 +1411,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Legs Diamond (musical)](https://en.wikipedia.org/wiki/Legs_Diamond_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/legs-diamond-4526): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

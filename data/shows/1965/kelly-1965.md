@@ -458,6 +458,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Stickpin Sidney Crane"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Dan Kelly; Hop Kelly"
       performer: "Hamilton Camp"
@@ -532,6 +539,22 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Composer"
+      name: "Moose Charlap"
+      person_id: "81769"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eddie Lawrence"
+      person_id: "26770"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Eddie Lawrence"
+      person_id: "26770"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -609,6 +632,12 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -751,6 +780,7 @@ No pre-Broadway engagement recorded.
 | Singer | Lorene Latine |
 | Singer | Maggie Task |
 | Sparkenbroke (the butler) | Bill Richards |
+| Stickpin Sidney Crane | Jesse White |
 | Stickpin Sidney Crane | Jessie White |
 | The Drunk | Ron Stratton |
 | The Redhead | Lynn Fields |
@@ -787,6 +817,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Moose Charlap |
+| Lyricist | Eddie Lawrence |
+| Music orchestrated by | Hershy Kay |
 | Musical Director | Samuel Matlovsky |
 | Orchestrator | Hershy Kay |
 | composer | Moose Charlap |
@@ -828,7 +861,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
+| Production Stage Manager | Randall Brooks |
 | Stage Manager | Randall Brooks, Tom Porter |
 | press representative | Irvin Dorfman |
 | production stage manager | Randall Brooks |
@@ -879,3 +913,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kelly (musical)](https://en.wikipedia.org/wiki/Kelly_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kelly-3225): opening-night credits, orchestra and understudies.

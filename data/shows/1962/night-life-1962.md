@@ -308,12 +308,20 @@ people:
       role: "Writer"
       name: "Sidney Kingsley"
       person_id: "100116"
+    - department: "writing"
+      role: "Writer"
+      name: "Sidney S Kingsley"
+      person_id: "100159"
     - department: "direction"
       role: "director (staging)"
       name: "Sidney Kingsley"
       person_id: "100116"
     - department: "direction"
       role: "Staging"
+      name: "Sidney Kingsley"
+      person_id: "100116"
+    - department: "direction"
+      role: "Director"
       name: "Sidney Kingsley"
       person_id: "100116"
     - department: "design"
@@ -336,6 +344,18 @@ people:
       role: "Costume Design"
       name: "Alice Gibson"
       person_id: "3279"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alice Gibson"
+      person_id: "3279"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
   producers:
     - role: "associate producer"
       name: "M Kirshner"
@@ -377,6 +397,9 @@ people:
     - role: "General Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,6 +546,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sidney Kingsley |
 | Staging | Sidney Kingsley |
 | director (staging) | Sidney Kingsley |
 
@@ -531,8 +555,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alice Gibson |
+| Costume Designer | Alice Gibson |
 | Lighting Design | Albert R Johnson |
+| Lighting Designer | Albert R Johnson |
 | Scenic Design | Albert R Johnson |
+| Scenic Designer | Albert R Johnson |
 | costume designer | Alice Gibson |
 | lighting designer | Albert R Johnson |
 
@@ -549,7 +576,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Guy Cimbalo |
 | General Manager | Ben A Boyar |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| General Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Manager | Jose Véga |
 | Stage Manager | Joseph Kapfer |
 | assistant stage manager | Guy Cimbalo |
@@ -599,3 +626,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/night-life-2923): opening-night credits, orchestra and understudies.

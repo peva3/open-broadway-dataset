@@ -277,6 +277,10 @@ people:
       role: "Incidental Music"
       name: "Peter Kater"
       person_id: "89264"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Kater"
+      person_id: "89264"
     - department: "writing"
       role: "Writer"
       name: "Anton Chekhov"
@@ -333,6 +337,30 @@ people:
       role: "Hair Design"
       name: "Robert Fama"
       person_id: "94086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -386,6 +414,12 @@ people:
     - role: "N.A.T. Advertising"
       name: "Ziff Marketing"
       person_id: "112590"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -573,6 +607,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Peter Kater |
+| Incidental music by | Peter Kater |
 | composer (incidental music) | Peter Kater |
 
 ## Direction and Choreography
@@ -587,10 +622,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Laura Crow |
+| Costume Designer | Laura Crow |
 | Hair Design | Robert Fama |
+| Hair Designer | Robert Fama |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Sound Design | Chuck London, Stewart Werner |
+| Sound Designer | Chuck London, Stewart Werner |
 | costume designer | Laura Crow |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -611,8 +651,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Georgianne Walken, Sheila Jaffe |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | N.A.T. Advertising | Ziff Marketing |
 | Production Stage Manager | James Harker |
 | Stage Manager | Glen Gardali, John M Atherlay |
@@ -690,4 +730,5 @@ It is winter two years later, in the drawing room that has been …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Seagull](https://en.wikipedia.org/wiki/The_Seagull) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-seagull-lyceum-theatre-vault-0000007111): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-seagull-4698): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

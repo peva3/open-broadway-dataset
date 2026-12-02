@@ -528,6 +528,14 @@ people:
       role: "Musical Director"
       name: "Donald Johnston"
       person_id: "24285"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Oliver"
+      person_id: "pbp-stephenoliver"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Oliver"
+      person_id: "pbp-stephenoliver"
     - department: "writing"
       role: "playwright"
       name: "Charles Dickens"
@@ -600,6 +608,30 @@ people:
       role: "American Lighting Design Associate"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Scenic design from an original design by John Napier and"
+      name: "Dermot Hayes"
+      person_id: "pbp-dermothayes"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Costume design from an original concept by"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -674,6 +706,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -815,10 +853,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -945,6 +983,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Oliver |
+| Lyricist | Stephen Oliver |
 | Musical Director | Donald Johnston |
 | musical director | Donald Johnston |
 
@@ -965,9 +1005,15 @@ No guest appearances recorded.
 | --- | --- |
 | American Lighting Design Associate | Beverly Emmons |
 | Costume Design | Andreane Neofitou |
+| Costume Designer | Andreane Neofitou |
+| Costume design from an original concept by | John Napier |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Scenic Design | John Napier |
+| Scenic Designer | John Napier |
+| Scenic design from an original design by John Napier and | Dermot Hayes |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Andreane Neofitou |
 | lighting designer | David Hersey |
 | scenic designer | John Napier |
@@ -988,12 +1034,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ian Barber |
 | Company Manager | Mario De Maria |
 | Deputy Stage Manager | Philip MacDonald, Rachael Artingstall |
 | General Manager | Brent Peek Productions |
-| Press Representative | Fred Nathan &amp; Associates |
+| Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | RSC General Manager | David Brierley |
 | Stage Manager | Michael Townsend |
 | U.S. Production Stage Manager | Zane Weiner |
@@ -1071,6 +1117,7 @@ An epic, two-part adaptation from Charles Dickens' classic novel about a boy pro
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-broadhurst-theatre-vault-0000002013): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-life-and-adventures-of-nicholas-nickleby-4421): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -660,7 +660,130 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mingo The Undertaker"
+      performer: "Timothy Allen"
+      person_id: "ibdbp-timothyallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Milton B. Grayson, Jr."
+      person_id: "pbp-miltonbgraysonjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Herbert Lee Rawlings, Jr."
+      person_id: "ibdbp-herbertleerawlingsjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Porgy, Crown"
+      performer: "Duane Clenton Carter"
+      person_id: "25860"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective"
+      performer: "Richert Easley"
+      person_id: "93292"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Beno Foster"
+      person_id: "9505"
+      covers: null
+      start: null
+      end: null
+    - character: "Frazier"
+      performer: "Earl Grandison"
+      person_id: "26387"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Elvira Green"
+      person_id: "30486"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Gurcell Henry"
+      person_id: "42170"
+      covers: null
+      start: null
+      end: null
+    - character: "Mingo"
+      performer: "David Michael Johnson"
+      person_id: "22455"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Leavata Johnson"
+      person_id: "65531"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Donald Walter Kase"
+      person_id: "24396"
+      covers: null
+      start: null
+      end: null
+    - character: "Strawberry Woman"
+      performer: "Y Yvonne Matthews"
+      person_id: "112202"
+      covers: null
+      start: null
+      end: null
+    - character: "Robbins"
+      performer: "John McDaniels"
+      person_id: "58108"
+      covers: null
+      start: null
+      end: null
+    - character: "Nelson"
+      performer: "William Moize"
+      person_id: "111190"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim"
+      performer: "Byron Onque"
+      person_id: "13651"
+      covers: null
+      start: null
+      end: null
+    - character: "Sportin' Life"
+      performer: "Herbert Lee Rawlings, Jr."
+      person_id: "ibdbp-herbertleerawlingsjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Crab Man"
+      performer: "Myles Gregory Savage"
+      person_id: "83104"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily"
+      performer: "Sheryl Shell"
+      person_id: "99850"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Rodney Wing"
+      person_id: "95323"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -684,8 +807,36 @@ people:
       role: "associate conductor"
       name: "John Miner"
       person_id: "58174"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Musical Director"
+      name: "C William Harwood"
+      person_id: "13870"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Miner"
+      person_id: "58174"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Edward Strauss"
+      person_id: "28320"
     - department: "writing"
       role: "librettist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto by"
       name: "DuBose Heyward"
       person_id: "25854"
     - department: "direction"
@@ -696,6 +847,18 @@ people:
       role: "director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Helaine Head"
+      person_id: "44958"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -708,6 +871,18 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -716,6 +891,15 @@ people:
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Virginia Hymes"
+      person_id: "107909"
+    - role: "Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
+    - role: "Producer"
+      name: "Sherwin M. Goldman Productions"
+      person_id: "ibdbp-sherwinmgoldmanproductions"
+    - role: "Associate Producer"
       name: "Virginia Hymes"
       person_id: "107909"
   crew:
@@ -734,6 +918,24 @@ people:
     - role: "second assistant stage manager"
       name: "Richert Easley"
       person_id: "93292"
+    - role: "General Manager"
+      name: "Mario De Maria"
+      person_id: "73921"
+    - role: "Company Manager"
+      name: "Herbert Scholder"
+      person_id: "46715"
+    - role: "Production Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "First Assistant Stage Manager"
+      name: "Andre Love"
+      person_id: "4540"
+    - role: "Second Assistant Stage Manager"
+      name: "Richert Easley"
+      person_id: "93292"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -800,11 +1002,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -930,12 +1130,15 @@ No pre-Broadway engagement recorded.
 | Ensemble | Seraiah Carol |
 | Ensemble | Sheryl Shell |
 | Ensemble | Shirley Black Brown |
+| Ensemble | Herbert Lee Rawlings, Jr. |
+| Ensemble | Milton B. Grayson, Jr. |
 | Frazier | Raymond H Bazemore |
 | Jake | Alexander Smalls |
 | Jake | James Tyeska |
 | Jasbo Brown | Edward Strauss |
 | Maria | Gwendolyn Shepherd |
 | Maria | Loretta Holkmann |
+| Mingo The Undertaker | Timothy Allen |
 | Nelson | Everett McCorvey |
 | Peter | Mervin Bertel Wallace |
 | Policeman | William Moize |
@@ -955,7 +1158,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie | Leavata Johnson | Understudy/Swing |
+| Clara | Gurcell Henry | Understudy/Swing |
+| Crab Man | Myles Gregory Savage | Understudy/Swing |
+| Detective | Richert Easley | Understudy/Swing |
+| Frazier | Earl Grandison | Understudy/Swing |
+| Jake | Donald Walter Kase | Understudy/Swing |
+| Jake | Rodney Wing | Understudy/Swing |
+| Jim | Byron Onque | Understudy/Swing |
+| Lily | Sheryl Shell | Understudy/Swing |
+| Maria | Elvira Green | Understudy/Swing |
+| Mingo | David Michael Johnson | Understudy/Swing |
+| Nelson | William Moize | Understudy/Swing |
+| Peter | Beno Foster | Understudy/Swing |
+| Porgy, Crown | Duane Clenton Carter | Understudy/Swing |
+| Robbins | John McDaniels | Understudy/Swing |
+| Sportin' Life | Herbert Lee Rawlings, Jr. | Understudy/Swing |
+| Strawberry Woman | Y Yvonne Matthews | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -969,6 +1190,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Edward Strauss |
+| Associate Conductor | John Miner |
+| Composer | George Gershwin |
+| Lyricist | DuBose Heyward, Ira Gershwin |
+| Musical Director | C William Harwood |
 | assistant conductor | Edward Strauss |
 | associate conductor | John Miner |
 | composer | George Gershwin |
@@ -979,6 +1205,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Helaine Head |
+| Choreographer | George Faison |
+| Director | Jack O'Brien |
 | choreographer | George Faison |
 | director | Jack O'Brien |
 
@@ -986,6 +1215,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Nancy Potts |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | Douglas W Schmidt |
@@ -994,6 +1226,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Virginia Hymes |
+| Producer | Radio City Music Hall Productions, Sherwin M. Goldman Productions |
 | associate producer | Virginia Hymes |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1002,6 +1236,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Herbert Scholder |
+| First Assistant Stage Manager | Andre Love |
+| General Manager | Mario De Maria |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Production Stage Manager | John Actman |
+| Second Assistant Stage Manager | Richert Easley |
 | company manager | Herbert Scholder |
 | general manager | Mario De Maria |
 | general press representative | Inc. Gifford / Wallace |
@@ -1046,16 +1286,16 @@ Time: The early 1920s.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/porgy-and-bess-4861): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

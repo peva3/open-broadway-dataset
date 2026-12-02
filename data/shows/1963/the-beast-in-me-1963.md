@@ -146,6 +146,26 @@ people:
       role: "Music Orchestrations"
       name: "Bill Byers"
       person_id: "11063"
+    - department: "music"
+      role: "Composer"
+      name: "Don Elliott"
+      person_id: "23954"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Costigan"
+      person_id: "51364"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Costigan"
+      person_id: "51364"
     - department: "direction"
       role: "choreographer"
       name: "John Butler"
@@ -160,6 +180,10 @@ people:
       person_id: "57968"
     - department: "direction"
       role: "Musical Staging"
+      name: "John Butler"
+      person_id: "57004"
+    - department: "direction"
+      role: "Choreographer"
       name: "John Butler"
       person_id: "57004"
     - department: "design"
@@ -182,6 +206,18 @@ people:
       role: "Costume Design"
       name: "Leo Van Witsen"
       person_id: "66148"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Leo Van Witsen"
+      person_id: "66148"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Bonard Productions"
@@ -328,8 +364,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Don Elliott |
+| Lyricist | James Costigan |
 | Music Orchestrations | Bill Byers |
-| Musical Director | Don Elliott |
+| Music orchestrated by | Bill Byers |
+| Musical Director | Don Elliott, Lehman Engel |
 | bookwriter/lyricist | James Costigan |
 | composer | Don Elliott |
 | dance music arranger | Judd Woldin |
@@ -340,6 +379,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | John Butler |
 | Director | John Lehne |
 | Musical Staging | John Butler |
 | choreographer | John Butler |
@@ -350,8 +390,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Leo Van Witsen |
+| Costume Designer | Leo Van Witsen |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Jean Rosenthal |
+| Scenic Designer | Jean Rosenthal |
 | costume designer | Leo Van Witsen |
 | scenic designer | Jean Rosenthal |
 
@@ -421,3 +464,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-beast-in-me-3008): opening-night credits, orchestra and understudies.

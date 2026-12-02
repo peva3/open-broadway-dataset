@@ -149,7 +149,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Tony Hoty"
+      person_id: "105905"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joyce Mandell"
+      person_id: "ibdbp-joycemandell"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +171,10 @@ people:
       person_id: "71841"
     - department: "music"
       role: "Incidental Music"
+      name: "Man Parrish"
+      person_id: "71841"
+    - department: "music"
+      role: "Incidental music by"
       name: "Man Parrish"
       person_id: "71841"
     - department: "writing"
@@ -217,6 +233,22 @@ people:
       role: "Sound Design"
       name: "David S. Schnirman"
       person_id: "pbp-davidsschnirman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gordon Micunis"
+      person_id: "41321"
+    - department: "design"
+      role: "Costume Designer"
+      name: "George Potts"
+      person_id: "39256"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Todd Lichtenstein"
+      person_id: "105242"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Schnirman"
+      person_id: "22254"
   producers:
     - role: "producer"
       name: "Bavar +Culver Productions"
@@ -227,6 +259,9 @@ people:
     - role: "Producer"
       name: "Bavar &amp; Culver Productions"
       person_id: "pbp-bavarampculverproductions"
+    - role: "Producer"
+      name: "Bavar +Culver Productions"
+      person_id: "8696"
   crew:
     - role: "press representative"
       name: "Shirley Herz"
@@ -279,11 +314,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -356,7 +389,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | Tony Hoty | Understudy/Swing |
+| Understudy/Swing | Joyce Mandell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -371,6 +407,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Man Parrish |
+| Incidental music by | Man Parrish |
 | composer (incidental music) | Man Parrish |
 
 ## Direction and Choreography
@@ -387,9 +424,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | George Potts |
+| Costume Designer | George Potts |
 | Lighting Design | Todd Lichtenstein |
+| Lighting Designer | Todd Lichtenstein |
 | Scenic Design | Gordon Micunis |
+| Scenic Designer | Gordon Micunis |
 | Sound Design | David S. Schnirman |
+| Sound Designer | David Schnirman |
 | costume designer | George Potts |
 | lighting designer | Todd Lichtenstein |
 | scenic designer | Gordon Micunis |
@@ -399,7 +440,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bavar &amp; Culver Productions |
+| Producer | Bavar &amp; Culver Productions, Bavar +Culver Productions |
 | producer | Bavar +Culver Productions |
 | producer (in association with) | James R Cunningham |
 
@@ -441,16 +482,16 @@ The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ritz (play)](https://en.wikipedia.org/wiki/The_Ritz_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ritz-4223): opening-night credits, orchestra and understudies.

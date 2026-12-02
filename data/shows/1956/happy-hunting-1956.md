@@ -684,6 +684,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Duke of Granada"
+      performer: "Mitchell M Gregg"
+      person_id: "81203"
+      covers: null
+      start: null
+      end: null
+    - character: "Terence, Tom, Albert, Waiter"
+      performer: "James Moore"
+      person_id: "51931"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Mills, Margaret"
+      performer: "Jane Johnston"
+      person_id: "52633"
+      covers: null
+      start: null
+      end: null
+    - character: "Newspaperman, Photographer"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph, Barman, Police Sergeant"
+      performer: "Henry Lawrence"
+      person_id: "46231"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Mills, Margaret"
+      performer: "Betty Jane McGuire"
+      person_id: "ibdbp-bettyjanemcguire"
+      covers: null
+      start: null
+      end: null
+    - character: "Newspaperman, Photographer, Harry Watson, Jack Adams"
+      performer: "Jack K. Rains"
+      person_id: "pbp-jackkrains"
+      covers: null
+      start: null
+      end: null
+    - character: "Sanford Stewart, Jr."
+      performer: "Mike Rayhill"
+      person_id: "pbp-mikerayhill"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph, Barman, Police Sergeant"
+      performer: "Michael Roberts"
+      person_id: "79117"
+      covers: null
+      start: null
+      end: null
+    - character: "Waiter"
+      performer: "Charles Rule"
+      person_id: "16922"
+      covers: null
+      start: null
+      end: null
+    - character: "Waiter, Albert, Terence, Tom"
+      performer: "Adolph J. Sambogna"
+      person_id: "ibdbp-adolphjsambogna"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -743,10 +809,42 @@ people:
       role: "Additional Orchestrations"
       name: "Seymour Ginzler"
       person_id: "99373"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Karr"
+      person_id: "43334"
+    - department: "music"
+      role: "Lyricist"
+      name: "Matt Dubey"
+      person_id: "76573"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Seymour Ginzler"
+      person_id: "99373"
     - department: "writing"
       role: "bookwriter"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Alex Romero"
@@ -775,6 +873,14 @@ people:
       role: "Technical Director"
       name: "John Harvey"
       person_id: "57667"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Bob Herget"
+      person_id: "12026"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "George Martin"
+      person_id: "39096"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -803,6 +909,22 @@ people:
       role: "Assistant Designer to Jo Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair styles by"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "Producer"
       name: "Jo Mielziner"
@@ -1219,12 +1341,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arturo; Barman | David Collyer | Understudy/Swing |
 | Beth Livingstone | Jane Fischer | Understudy/Swing |
 | Duke of Granada | Mitchell Gregg | Understudy/Swing |
+| Duke of Granada | Mitchell M Gregg | Understudy/Swing |
+| Joseph, Barman, Police Sergeant | Henry Lawrence | Understudy/Swing |
+| Joseph, Barman, Police Sergeant | Michael Roberts | Understudy/Swing |
 | Joseph; Police Sergeant | Warren J Brown | Understudy/Swing |
 | Margaret; Mary Mills | Betty McGuire | Understudy/Swing |
+| Mary Mills, Margaret | Jane Johnston | Understudy/Swing |
+| Mary Mills, Margaret | Betty Jane McGuire | Understudy/Swing |
 | Maud Foley | Florence Dunlap | Understudy/Swing |
 | Mrs. B.; Mrs. D.; Mrs. L. | Helene Whitney | Understudy/Swing |
 | Mrs. Sanford Stewart, Sr. | Madeleine Clive | Understudy/Swing |
+| Newspaperman, Photographer | Richard Korthaze | Understudy/Swing |
+| Newspaperman, Photographer, Harry Watson, Jack Adams | Jack K. Rains | Understudy/Swing |
 | Sanford Stewart, Jr. | Seth Riggs | Understudy/Swing |
+| Sanford Stewart, Jr. | Mike Rayhill | Understudy/Swing |
+| Terence, Tom, Albert, Waiter | James Moore | Understudy/Swing |
+| Waiter | Charles Rule | Understudy/Swing |
+| Waiter, Albert, Terence, Tom | Adolph J. Sambogna | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1266,7 +1399,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Don Walker, Joe Glover, Seymour Ginzler |
+| Additional orchestrations by | Don Walker, Joe Glover, Seymour Ginzler |
 | Assistant Conductor | Max Tarr |
+| Composer | Harold Karr |
+| Lyricist | Matt Dubey |
+| Music orchestrated by | Ted Royal |
 | Musical Director | Irving Actman, Jay Blackton |
 | Orchestrations | Ted Royal |
 | assistant conductor | Max Tarr |
@@ -1281,8 +1418,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | George Martin |
 | Director | Abe Burrows |
-| Musical Staging | Alex Romero, George Martin |
+| Musical Staging | Alex Romero, Bob Herget, George Martin |
 | Technical Director | John Harvey |
 | assistant choreographer | George Martin |
 | choreographer (musical staging) | Alex Romero |
@@ -1294,9 +1432,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Designer to Jo Mielziner | John Harvey |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Hair Styles | Ronald Demann |
+| Hair styles by | Ronald Demann |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Irene Sharaff |
 | scenic designer | Jo Mielziner |
 
@@ -1385,4 +1527,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy Hunting (musical)](https://en.wikipedia.org/wiki/Happy_Hunting_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/happy-hunting-2594): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

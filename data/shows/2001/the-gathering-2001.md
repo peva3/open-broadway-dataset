@@ -129,12 +129,20 @@ people:
       role: "Composer"
       name: "Andy Stein"
       person_id: "4908"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Andy Stein"
+      person_id: "4908"
     - department: "writing"
       role: "playwright"
       name: "Arje Shaw"
       person_id: "6551"
     - department: "writing"
       role: "Playwright"
+      name: "Arje Shaw"
+      person_id: "6551"
+    - department: "writing"
+      role: "Writer"
       name: "Arje Shaw"
       person_id: "6551"
     - department: "direction"
@@ -189,6 +197,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Shawn Kaufman"
       person_id: "pbp-shawnkaufman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Soetaert"
+      person_id: "102193"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Scott Clyve"
+      person_id: "98946"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Daniel S Wise"
@@ -229,6 +253,9 @@ people:
     - role: "Associate Producer"
       name: "Esther Shaw"
       person_id: "31885"
+    - role: "Associate Producer"
+      name: "Elsa Daspin Haft"
+      person_id: "ibdbp-elsadaspinhaft"
   crew:
     - role: "company manager"
       name: "Bobby Driggers"
@@ -284,6 +311,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Press Representative"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
+    - role: "Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -425,6 +467,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Andy Stein |
+| Incidental music by | Andy Stein |
 | composer (incidental music) | Andy Stein |
 
 ## Direction and Choreography
@@ -441,9 +484,13 @@ No guest appearances recorded.
 | Assistant Lighting Design | Shawn Kaufman |
 | Assistant Scenic Design | Regina Garcia, Ted Simpson |
 | Costume Design | Susan Soetaert |
+| Costume Designer | Susan Soetaert |
 | Lighting Design | Scott Clyve |
+| Lighting Designer | Scott Clyve |
 | Scenic Design | Michael Anania |
+| Scenic Designer | Michael Anania |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Susan Soetaert |
 | lighting designer | Scott Clyve |
 | scenic designer | Michael Anania |
@@ -453,7 +500,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Elsa Daspin Suisman, Esther Shaw, Michael H. Goldsmith |
+| Associate Producer | Elsa Daspin Haft, Elsa Daspin Suisman, Esther Shaw, Michael H. Goldsmith |
 | Producer | Bruce Lazarus, Daniel S Wise, Lawrence S Toppall, Martha R. Gasparian, Martin Markinson, Robert Massimi, Steve Alpert |
 | associate producer | Esther Shaw |
 | producer | Daniel S Wise |
@@ -463,14 +510,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Laurie Smith |
 | Company Manager | Bobby Driggers |
 | General Manager | Roger Alan Gindi |
 | General Press Representative | Keith Sherman &amp; Associates |
+| Press Representative | Keith Sherman Associates, Miller Wright |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
 | Production Stage Manager | Dom Ruggerio |
-| Stage Manager | Betsy Herst |
+| Stage Manager | Betsy Herst, Robert Kellogg |
 | advertising | Jon Bierman |
 | casting | Laurie Smith |
 | company manager | Bobby Driggers |
@@ -538,4 +586,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gathering-12840): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

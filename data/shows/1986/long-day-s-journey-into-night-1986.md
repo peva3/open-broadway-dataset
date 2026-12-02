@@ -172,6 +172,30 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Richard Schurkamp"
+      person_id: "93127"
   producers:
     - role: "associate producer"
       name: "Mona Berwald Schlachter"
@@ -243,6 +267,12 @@ people:
     - role: "General Press Representative"
       name: "Bill Evans &amp; Associates"
       person_id: "pbp-billevansampassociates"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -454,10 +484,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -536,11 +566,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Costume Designer | Richard Schurkamp |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant to costume designer | Richard Schurkamp |
 | costume designer | Willa Kim |
 | lighting designer | Richard Nelson |
@@ -562,11 +598,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne & Nappi |
 | Assistant Stage Manager | Laura MacDermott |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Leslie Butler |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Stage Manager | Barbara Mae Phillips, Martin Herzer |
 | assistant company manager | Sammy Ledbetter |
 | assistant stage manager | Laura MacDermott |
@@ -649,6 +686,7 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/long-days-journey-into-night-broadhurst-theatre-vault-0000002014): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/long-days-journey-into-night-4410): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

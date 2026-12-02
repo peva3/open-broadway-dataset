@@ -92,11 +92,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jack, Finbar"
+      performer: "Gerald Doyle"
+      person_id: "39863"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "playwright"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "writing"
+      role: "Writer"
       name: "Conor McPherson"
       person_id: "19490"
     - department: "direction"
@@ -151,6 +161,22 @@ people:
       role: "Jujamcyn Theaters Chairman"
       name: "James H. Binger"
       person_id: "pbp-jameshbinger"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -200,6 +226,12 @@ people:
     - role: "Original Producer"
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
   crew:
     - role: "production stage manager"
       name: "Brian Meister"
@@ -267,6 +299,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Richard Frankel Productions"
+      person_id: "92732"
+    - role: "US Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "US Production Manager"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - role: "US Production Manager"
+      name: "Elliot Bertoni"
+      person_id: "ibdbp-elliotbertoni"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Marketing"
+      name: "TMG Marketing & Publicity"
+      person_id: "ibdbp-tmgmarketingpublicity"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -583,6 +633,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Finbar; Jack | Gerard Doyle | Understudy/Swing |
+| Jack, Finbar | Gerald Doyle | Understudy/Swing |
 | Valerie | Fiana Toibin | Understudy/Swing |
 
 ## Cast Replacements
@@ -612,10 +663,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rae Smith |
+| Costume Designer | Rae Smith |
 | Jujamcyn Theaters Chairman | James H. Binger |
 | Lighting Design | Paule Constable |
+| Lighting Designer | Paule Constable |
 | Scenic Design | Rae Smith |
+| Scenic Designer | Rae Smith |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | costume designer | Rae Smith |
 | lighting designer | Paule Constable |
 | sound designer | Paul Arditti |
@@ -627,7 +682,7 @@ No music credits recorded.
 | Associate Producer | James D Stern, Judith Marinoff, Nancy Myers |
 | Manhattan Theatre Club Executive Producer | Barry Grove |
 | Original Producer | The Royal Court Theatre |
-| Producer | ATG Entertainment, Jujamcyn Theaters, Manhattan+Theatre+Club, Marc Routh, Richard Frankel, Steven Baruch, The Turnstyle Group, Tom Viertel |
+| Producer | ATG Entertainment, Ambassador Theatre Group, Jujamcyn Theaters, Manhattan+Theatre+Club, Marc Routh, Richard Frankel, Steven Baruch, The Turnstyle Group, Thomas Viertel, Tom Viertel |
 | associate producer | James D Stern |
 | producer | Thomas Viertel |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -636,17 +691,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Marc Borsak |
-| General Manager | Laura Green, Richard Frankel |
+| General Manager | Laura Green, Richard Frankel, Richard Frankel Productions |
 | General Press Representative | Helene Davis Publicity |
-| Marketing | Scott Walton Communications, TMG - The Marketing Group |
+| Marketing | Scott Walton Communications, TMG - The Marketing Group, TMG Marketing & Publicity |
 | Press Representative | Beth Stevens, Helene Davis |
 | Production Stage Manager | Brian Meister |
 | Stage Manager | Pamela Edington |
 | U.S. Casting | Charlotte Moore, Ciaran O'Reilly |
 | UK Casting | Lisa Makin |
 | UK Production Manager | Ed Wilson, Front Row Productions |
+| US Production Manager | Elliot Bertoni, Peter Fulbright, Tech Production Services, Inc. |
 | advertising | Inc. Serino Coyne |
 | company manager | Marc Borsak |
 | general manager | Richard Frankel Productions |
@@ -722,5 +778,6 @@ The building of a hydroelectric dam, or weir, on a local waterway many years bef
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Weir](https://en.wikipedia.org/wiki/The_Weir) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-weir-walter-kerr-theatre-vault-0000010044): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-weir-7301): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

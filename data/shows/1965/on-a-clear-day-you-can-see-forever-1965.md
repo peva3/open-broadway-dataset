@@ -479,6 +479,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singing Ensemble"
+      performer: "Stokely Gray"
+      person_id: "pbp-stokelygray"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Daisy Gamble; Melinda"
       performer: "Rita Gardner"
@@ -540,6 +547,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Evans Bolagard"
+      performer: "Paul Eichel"
+      person_id: "87581"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Conrad Bruckner"
+      performer: "Howard Kahl"
+      person_id: "47450"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -575,6 +594,26 @@ people:
       role: "Dance music"
       name: "Betty Walberg"
       person_id: "10844"
+    - department: "music"
+      role: "Composer"
+      name: "Burton Lane"
+      person_id: "13578"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Dance music by"
+      name: "Betty Walberg"
+      person_id: "10844"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "\"ii\" Herbert Ross"
@@ -599,6 +638,14 @@ people:
       role: "Choreographer"
       name: "Herbert Ross"
       person_id: "46704"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Judd Mathison"
+      person_id: "60646"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Nora Kaye"
+      person_id: "85195"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -621,6 +668,22 @@ people:
       person_id: "pbp-feder"
     - department: "design"
       role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -688,6 +751,9 @@ people:
     - role: "General Manager"
       name: "Barry Kobrin"
       person_id: "8554"
+    - role: "Business Manager"
+      name: "Ronald Lee"
+      person_id: "95779"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -844,10 +910,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -938,6 +1004,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Rita Golden |
 | Singing Ensemble | Bennett Hill |
 | Singing Ensemble | Rudy Challenger |
+| Singing Ensemble | Stokely Gray |
 | Sir Hubert Insdale | Byron Webster |
 | Student | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | T.A.A. Official | "ii" David Thomas |
@@ -954,8 +1021,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Daisy Gamble; Melinda | Rita Gardner | Understudy/Swing |
+| Dr. Conrad Bruckner | Howard Kahl | Understudy/Swing |
 | Dr. Conrad Bruckner | Art Matthews | Understudy/Swing |
 | Dr. Mark Bruckner; Edward Moncrief | Hal Linden | Understudy/Swing |
+| Evans Bolagard | Paul Eichel | Understudy/Swing |
 | Evans Bolagard | David Thomas | Understudy/Swing |
 | Mrs. Hatch | Pat Lysinger | Understudy/Swing |
 | Mrs. Welles | Jeannette Seibert | Understudy/Swing |
@@ -987,8 +1056,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Burton Lane |
 | Dance music | Betty Walberg |
+| Dance music by | Betty Walberg |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Robert Russell Bennett |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Theodore Saidenberg |
 | composer | Richard Rodgers |
 | dance music | Betty Walberg |
@@ -1000,6 +1073,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Judd Mathison |
+| Assistant. to the Choreographer | Nora Kaye |
 | Choreographer | Herbert Ross |
 | Director | Robert Lewis |
 | assistant to the choreographer | Nora Kaye |
@@ -1012,9 +1087,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Freddy Wittop |
 | hair designer | Ronald De Mann |
 
@@ -1032,7 +1111,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | Bill Siegler, Louis Kosman |
-| Business Manager | Ronald S Lee |
+| Business Manager | Ronald Lee, Ronald S Lee |
 | General Manager | Barry Kobrin, Irving Squires |
 | General Press Representative | Barry Kobrin, The Mike Merrick Company |
 | Production Stage Manager | Ross Bowman |
@@ -1120,5 +1199,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On a Clear Day You Can See Forever](https://en.wikipedia.org/wiki/On_a_Clear_Day_You_Can_See_Forever) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-a-clear-day-you-can-see-forever-mark-hellinger-theatre-vault-0000005805): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-a-clear-day-you-can-see-forever-3255): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

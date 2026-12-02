@@ -97,6 +97,22 @@ people:
       role: "Wig Maintained"
       name: "Joseph Dal Corso"
       person_id: "59522"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Martin Tilley"
+      person_id: "75378"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Tilley"
+      person_id: "75378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Watt"
+      person_id: "58797"
+    - department: "design"
+      role: "Wig maintained by"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
   producers:
     - role: "producer"
       name: "Hildy Parks"
@@ -150,6 +166,9 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -269,9 +288,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Tilley |
+| Costume Designer | Martin Tilley |
 | Lighting Design | John Watt |
+| Lighting Designer | John Watt |
 | Scenic Design | Martin Tilley |
+| Scenic Designer | Martin Tilley |
 | Wig Maintained | Joseph Dal Corso |
+| Wig maintained by | Joseph Dal Corso |
 | costume designer | Martin Tilley |
 | lighting designer | John Watt |
 
@@ -289,7 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Company Manager | Jodi Moss |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Alan Hall |
@@ -350,3 +373,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/edmund-kean-4233): opening-night credits, orchestra and understudies.

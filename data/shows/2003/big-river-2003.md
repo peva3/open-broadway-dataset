@@ -377,12 +377,24 @@ people:
       role: "Conductor"
       name: "Steven Landau"
       person_id: "101672"
+    - department: "music"
+      role: "Composer"
+      name: "Roger Miller"
+      person_id: "95426"
+    - department: "music"
+      role: "Lyricist"
+      name: "Roger Miller"
+      person_id: "95426"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Mark Twain"
       person_id: "74829"
     - department: "writing"
       role: "bookwriter"
+      name: "William Hauptman"
+      person_id: "110824"
+    - department: "writing"
+      role: "Book Writer"
       name: "William Hauptman"
       person_id: "110824"
     - department: "direction"
@@ -457,6 +469,18 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Director / Choreographer"
+      name: "Coy Middlebrook"
+      person_id: "19919"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Dan Dinero"
+      person_id: "20634"
     - department: "design"
       role: "hair and wig designer"
       name: "Carol F Doran"
@@ -545,6 +569,50 @@ people:
       role: "Assistant Wig Designer"
       name: "Joyce Ann Litrell"
       person_id: "60479"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David R Zyla"
+      person_id: "22173"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Carol F Doran"
+      person_id: "14715"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Caroline Quiroga"
+      person_id: "14954"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Joyce Ann Litrell"
+      person_id: "60479"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -558,6 +626,9 @@ people:
     - role: "Producer"
       name: "Deaf West Theatre"
       person_id: "22553"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -622,6 +693,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Stage Manager"
+      name: "C Scott Crawford"
+      person_id: "13838"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Los Angeles Casting"
+      name: "Bruce Newberg, CSA"
+      person_id: "ibdbp-brucenewbergcsa"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "Piano"
       performer: "Steven Landau"
@@ -867,10 +953,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -974,7 +1060,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Roger Miller |
 | Conductor | Steven Landau |
+| Lyricist | Roger Miller |
 | Musical Director | Steven Landau |
 | lyricist | Roger Miller |
 | musical director | Steven Landau |
@@ -983,13 +1071,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Dan Dinero |
 | Associate Choreographer | Coy Middlebrook |
 | Associate Director | Coy Middlebrook |
+| Associate Director / Choreographer | Coy Middlebrook |
 | Choreographer | Jeff Calhoun |
 | Director | Jeff Calhoun |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -1006,17 +1097,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian J Bustos, Caroline Quiroga |
 | Assistant Costume Designer | Brian J Bustos, Caroline Quiroga |
 | Assistant Hair Designer | Joyce Ann Litrell |
+| Assistant Hair and Wig Design | Joyce Ann Litrell |
+| Assistant Lighting Design | John Viesta |
 | Assistant Lighting Designer | John Viesta |
+| Assistant Scenic Design | Randall Parsons |
 | Assistant Set Designer | Randall Parsons |
+| Assistant Sound Design | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
 | Assistant Wig Designer | Joyce Ann Litrell |
 | Costume Design | David R Zyla |
+| Costume Designer | David R Zyla |
 | Hair Design | Carol F Doran |
+| Hair and Wig Design by | Carol F Doran |
 | Lighting Design | Michael Gilliam |
+| Lighting Designer | Michael Gilliam |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | Wig Design | Carol F Doran |
 | assistant costume designer | Caroline Quiroga |
 | assistant lighting designer | John Viesta |
@@ -1032,7 +1133,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Deaf West Theatre, Roundabout Theatre Company |
+| Producer | Deaf West Theatre, Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1040,16 +1141,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | C Scott Crawford |
 | Associate General Manager | Greg Backstrom |
 | Company Manager | Jean Haring |
 | General Manager | Don Scott Cooper |
 | General Press Representative | Aperture Public Relations |
-| Los Angeles Casting | Amy Lieberman, Bruce H Newberg |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
+| Los Angeles Casting | Amy Lieberman, Bruce H Newberg, Bruce Newberg, CSA |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Stage Manager | C Scott Crawford |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Greg Backstrom |
 | company manager | Jean Haring |
@@ -1150,6 +1252,7 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/big-river-13526): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -64,6 +64,14 @@ people:
       role: "Incidental Music"
       name: "Howard Goodall"
       person_id: "47415"
+    - department: "music"
+      role: "Composer"
+      name: "Howard Goodall"
+      person_id: "47415"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steven Margoshes"
+      person_id: "101686"
     - department: "writing"
       role: "playwright"
       name: "Ben Elton"
@@ -112,6 +120,18 @@ people:
       role: "Sound Design"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Bowen"
+      person_id: "109926"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
@@ -153,6 +173,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Press Consultant"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra:
     - instrument: "keyboards"
       performer: "Myles Chase"
@@ -283,8 +306,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Howard Goodall |
 | Incidental Music | Howard Goodall |
-| Musical Director | Steve Margoshes |
+| Musical Director | Steve Margoshes, Steven Margoshes |
 | composer (incidental music) | Howard Goodall |
 | musical director | Steven Margoshes |
 
@@ -300,8 +324,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | William Bowen |
+| Scenic Designer | Will Bowen |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | lighting designer | Mark Henderson |
 | scenic designer | Will Bowen |
 | sound designer | Tony Meola |
@@ -321,6 +348,7 @@ No guest appearances recorded.
 | Advertising | Fred Golden, The Golden Group |
 | Company Manager | Alexander Fraser |
 | General Manager | Alexander Fraser |
+| Press Consultant | Jeffrey Richards Associates |
 | Press Representative | Arthur Cantor Associates |
 | Stage Manager | John Handy |
 | advertising | The Golden Group |
@@ -391,4 +419,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rowan-atkinson-at-the-atkinson-4423): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

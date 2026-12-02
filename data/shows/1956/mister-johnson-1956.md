@@ -303,6 +303,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Moma"
+      performer: "Earl Jones"
+      person_id: "ibdbp-earljones"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Brimah; Moma"
       performer: "Percival Borde"
@@ -409,6 +416,18 @@ people:
       person_id: "pbp-williamandjeaneckart"
     - department: "design"
       role: "Lighting Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Designer"
       name: "William and Jean Eckart"
       person_id: "pbp-williamandjeaneckart"
   producers:
@@ -596,6 +615,7 @@ No pre-Broadway engagement recorded.
 | Guard | Samuel Phills |
 | Matumbi | Rosetta LeNoire |
 | Mister Johnson | Earle Hyman |
+| Moma | Earl Jones |
 | Mother | Ruth Attaway |
 | Performer | Earle C. Jones |
 | Policeman | Clayton Corbin |
@@ -646,8 +666,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William and Jean Eckart |
+| Costume Designer | William and Jean Eckart |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | assistant to the costume designer | Betty Coe Armstrong |
 | assistant to the scenic designer | Ralph Holmes |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -720,4 +743,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mister Johnson (novel)](https://en.wikipedia.org/wiki/Mister_Johnson_%28novel%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mister-johnson-2410): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

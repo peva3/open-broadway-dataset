@@ -200,6 +200,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Clarinet, Bass Clarinet, Tin Whistle"
+      performer: "Doug Wieselman"
+      person_id: "25623"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -231,8 +237,32 @@ people:
       role: "Orchestrations"
       name: "Aaron Halva"
       person_id: "477"
+    - department: "music"
+      role: "Composer"
+      name: "Lisa Gutkin"
+      person_id: "pbp-lisagutkin"
+    - department: "music"
+      role: "Composer"
+      name: "Aaron Halva"
+      person_id: "477"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Aaron Halva"
+      person_id: "477"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lisa Gutkin"
+      person_id: "pbp-lisagutkin"
+    - department: "music"
+      role: "Musical Director"
+      name: "Aaron Halva"
+      person_id: "477"
     - department: "writing"
       role: "Playwright"
+      name: "Paula Vogel"
+      person_id: "88192"
+    - department: "writing"
+      role: "Writer"
       name: "Paula Vogel"
       person_id: "88192"
     - department: "direction"
@@ -331,6 +361,46 @@ people:
       role: "Associate Sound Designer"
       name: "Will Pickens"
       person_id: "110030"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt Hubbs"
+      person_id: "76591"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Tal Yarden"
+      person_id: "102950"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Steven M. Rotramel"
+      person_id: "ibdbp-stevenmrotramel"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "William J. Pickens"
+      person_id: "ibdbp-williamjpickens"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Keith Skretch"
+      person_id: "pbp-keithskretch"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -404,6 +474,21 @@ people:
     - role: "Producer"
       name: "Marc Platt"
       person_id: "72040"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
+    - role: "Producer"
+      name: "GLS Productions"
+      person_id: "ibdbp-glsproductions"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Jenn Maley"
+      person_id: "ibdbp-jennmaley"
+    - role: "Associate Producer"
+      name: "National Yiddish Theatre Folksbiene"
+      person_id: "ibdbp-nationalyiddishtheatrefolksbiene"
   crew:
     - role: "production stage manager"
       name: "James Latus"
@@ -453,7 +538,34 @@ people:
     - role: "Marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
-  orchestra: []
+    - role: "General Manager"
+      name: "DR Theatrical Management"
+      person_id: "pbp-drtheatricalmanagement"
+    - role: "General Manager"
+      name: "Grant A Rice"
+      person_id: "41802"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+  orchestra:
+    - instrument: "Clarinet, Bass Clarinet, Tin Whistle"
+      performer: "Matt Darriau"
+      person_id: "pbp-mattdarriau"
+      chair: null
+    - instrument: "Violin, Mandolin"
+      performer: "Lisa Gutkin"
+      person_id: "pbp-lisagutkin"
+      chair: null
+    - instrument: "Accordion, Baritone Ukulele, Percussion"
+      performer: "Aaron Halva"
+      person_id: "477"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -775,7 +887,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -794,10 +905,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -863,6 +974,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Actor | Eleanor Reissa | Understudy/Swing |
 | Actor | Andrea Goss | Understudy/Swing |
 | Actor; Lemml | Ben Cherry | Understudy/Swing |
+| Clarinet, Bass Clarinet, Tin Whistle | Doug Wieselman | Understudy/Swing |
 | Clarinet, Bass Clarinet, Tin Whistle | Douglas Wieselman | Understudy/Swing |
 | Violin, Mandolin | Zoë Aqua | Understudy/Swing |
 
@@ -880,6 +992,9 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Composer | Aaron Halva, Lisa Gutkin |
 | Co-Music Director | Aaron Halva, Lisa Gutkin |
+| Composer | Aaron Halva, Lisa Gutkin |
+| Music orchestrated by | Aaron Halva |
+| Musical Director | Aaron Halva, Lisa Gutkin |
 | Orchestrations | Aaron Halva, Lisa Gutkin |
 | co-composer/co-music director | Aaron Halva |
 
@@ -899,17 +1014,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Steven M. Rotramel |
 | Associate Costume Designer | Steven Rotramel |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Projection Design | Keith Skretch |
 | Associate Projection Designer | Keith Skretch |
 | Associate Scenic Designer | Taísa Malouf |
+| Associate Sound Design | William J. Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Emily Rebholz |
+| Costume Designer | Emily Rebholz |
 | Hair and Wig Design | Dave Bova, J Jared Janas |
+| Hair and Wig Design by | Dave Bova, J Jared Janas |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Projection Design | Tal Yarden |
+| Projection Designer | Tal Yarden |
 | Scenic Design | Riccardo Hernandez |
 | Sound Design | Matthew Hubbs |
+| Sound Designer | Matt Hubbs |
 | costume designer | Emily Rebholz |
 | lighting designer | Chris Akerlind |
 | projection designer | Tal Yarden |
@@ -920,8 +1044,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Adam Hess, Sharon Fallon, The National Yiddish Theatre – Folksbiene |
-| Producer | CoGro Partners, Cody Lassen, Dana M. Lerner, Daryl Roth, Elizabeth Armstrong, Elizabeth I McCann, Four Star Productions, JJ Maley, Jay Alix &amp; Una Jackman, Jerry Meyer, John Gore Organization, Julie Boardman, Kathleen K Johnson, Liebowitz/Grossman/Shields Productions, Mano-Horn Productions, Marc David Levine, Marc Platt, Nicole Eisenberg, Storyboard Entertainment |
+| Associate Producer | Adam Hess, National Yiddish Theatre Folksbiene, Sharon Fallon, The National Yiddish Theatre – Folksbiene |
+| Producer | CoGro Partners, Cody Lassen, Dana M. Lerner, Daryl Roth, Elizabeth Armstrong, Elizabeth I McCann, Four Star Productions, GLS Productions, JJ Maley, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jenn Maley, Jerry Meyer, John Gore Organization, Julie Boardman, Kathleen K Johnson, Liebowitz/Grossman/Shields Productions, Mano-Horn Productions, Marc David Levine, Marc Platt, Nicole Eisenberg, Storyboard Entertainment, The John Gore Organization |
 | associate producer | Actors Theatre |
 | producer | Daryl Roth |
 
@@ -929,13 +1053,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Brian Tucker |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Lisa M Poyer |
+| General Manager | DR Theatrical Management, Grant A Rice |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Shane Marshall Brown |
+| Press Representative | Jim Byk, Joe Trentacosta, Miguel Mendiola, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Stage Manager | James Latus |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Amanda Spooner |
@@ -944,7 +1069,11 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion, Baritone Ukulele, Percussion | Aaron Halva |
+| Clarinet, Bass Clarinet, Tin Whistle | Matt Darriau |
+| Violin, Mandolin | Lisa Gutkin |
 
 ## Other Credits
 
@@ -1020,7 +1149,6 @@ In 1952, Asch and Madje are packing up their house in Staten Island to relocate 
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
@@ -1029,6 +1157,7 @@ In 1952, Asch and Madje are packing up their house in Staten Island to relocate 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Indecent (play)](https://en.wikipedia.org/wiki/Indecent_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/indecent-cort-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/indecent-511164): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

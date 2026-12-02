@@ -565,6 +565,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Precious McGuire"
+      performer: "Sarah Solie Shannon"
+      person_id: "98804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -620,8 +626,32 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Incidental music arrangements by"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Loud"
+      person_id: "22008"
     - department: "writing"
       role: "bookwriter"
+      name: "David Thompson"
+      person_id: "22341"
+    - department: "writing"
+      role: "Book Writer"
       name: "David Thompson"
       person_id: "22341"
     - department: "direction"
@@ -740,6 +770,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Marie Renee Foucher"
       person_id: "73672"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jane Mancini"
+      person_id: "52672"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Lynn Bowling"
+      person_id: "70412"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -805,6 +883,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Head Props"
+      name: "Laura Koch"
+      person_id: "64949"
   orchestra:
     - instrument: "drums"
       performer: "Bruce Doctor"
@@ -945,6 +1035,10 @@ people:
     - instrument: "Woodwind"
       performer: "Ken Berger"
       person_id: "63137"
+      chair: null
+    - instrument: "Violin"
+      performer: "Alexander Vselensky"
+      person_id: "2721"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1585,10 +1679,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1702,6 +1796,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mick Hamilton | Timothy Warmen | Understudy/Swing |
 | Precious McGuire | Mary Illes | Understudy/Swing |
 | Precious McGuire | Sarah Solie | Understudy/Swing |
+| Precious McGuire | Sarah Solie Shannon | Understudy/Swing |
 | Rita Racine | Valerie Wright | Understudy/Swing |
 | Rita Racine; Shelby Stevens | Cady Huffman | Understudy/Swing |
 | Shelby Stevens | Alison Bevan | Understudy/Swing |
@@ -1726,11 +1821,16 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | James Moore |
 | Associate Conductor | James Moore |
+| Composer | John Kander |
 | Conductor | David Loud |
 | Incidental Music Arrangements | Glen Kelly |
+| Incidental music arrangements by | Glen Kelly |
+| Lyricist | Fred Ebb |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | David Loud |
 | Orchestrations | Michael Gibson |
 | Vocal Arrangements | David Loud |
+| Vocal arrangements by | David Loud |
 | associate conductor | "i" James Moore |
 | composer | John Kander |
 | conductor | David Loud |
@@ -1756,15 +1856,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Martha Bromelmeier |
+| Assistant Scenic Design | Daniel Kuchar, Jane Mancini, Larry Gruber |
 | Assistant Scenic Designer | Daniel Kuchar, Jane Mancini, Larry Gruber |
+| Assistant Sound Design | Marie Renee Foucher |
 | Assistant Sound Designer | Marie Renee Foucher |
+| Associate Costume Design | Lynn Bowling, Martha Bromelmeier |
 | Associate Costume Designer | Lynn Bowling |
 | Associate Lighting Designer | Amy Appleyard |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant scenic designer | Jane Mancini |
 | assistant sound designer | Marie Renee Foucher |
 | associate costume designer | Martha Bromelmeier |
@@ -1788,12 +1897,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | James Marr |
 | Casting | Johnson Liff Associates |
 | Company Manager | Carl Pasbjerg |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Aperture Public Relations |
+| Head Props | Laura Koch |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Beverley Randolph |
 | Stage Manager | Frank Lombardi |
 | advertising | Inc. Serino Coyne |
@@ -1821,7 +1932,7 @@ No guest appearances recorded.
 | Tenor Trombone | Charles Gordon |
 | Trumpet | Christian Jaudes, Jeffrey Kievit, Richard Kelley |
 | Viola / Violin | Jill Jaffe, Susan Follari |
-| Violin | Christopher Cardona, Paul Woodiel, Sasha Vselensky |
+| Violin | Alexander Vselensky, Christopher Cardona, Paul Woodiel, Sasha Vselensky |
 | Woodwind | Andy Drelles, Ken Berger, Lawrence Feldman, William Shadel |
 | bass | Robert Renino |
 | bass trombone / tuba | Earl McIntyre |
@@ -1955,6 +2066,7 @@ As the publicity stunt wedding approaches, Rita is drawn even closer to Bill. Du
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Steel Pier (musical)](https://en.wikipedia.org/wiki/Steel_Pier_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/steel-pier-4747): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

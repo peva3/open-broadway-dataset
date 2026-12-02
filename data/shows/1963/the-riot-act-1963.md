@@ -174,6 +174,10 @@ people:
       role: "Incidental Music"
       name: "George Becker"
       person_id: "38364"
+    - department: "music"
+      role: "Incidental music by"
+      name: "George Becker"
+      person_id: "38364"
     - department: "writing"
       role: "playwright"
       name: "Will Greene"
@@ -204,6 +208,14 @@ people:
       person_id: "111395"
     - department: "design"
       role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
       name: "Noel Taylor"
       person_id: "85110"
   producers:
@@ -392,6 +404,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | George Becker |
+| Incidental music by | George Becker |
 | composer | George Becker |
 | music arranger | George Becker |
 
@@ -407,7 +420,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Noel Taylor |
 | scenic designer | William Ritman |
 
@@ -484,3 +499,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-riot-act-2992): opening-night credits, orchestra and understudies.

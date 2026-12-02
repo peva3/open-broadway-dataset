@@ -280,6 +280,18 @@ people:
       role: "Lighting Design"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "W John Herman"
@@ -312,6 +324,12 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Stage Manager"
+      name: "Kenneth Mays"
+      person_id: "pbp-kennethmays"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,8 +513,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | lighting designer | John Harvey |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -511,8 +532,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
-| Stage Manager | Edward Stevlingson, Ken Mays |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
+| Stage Manager | Edward Stevlingson, Ken Mays, Kenneth Mays |
 | press representative | Nat Dorfman |
 | stage manager | Edward Stevlingson |
 
@@ -564,4 +585,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Passage to India (play)](https://en.wikipedia.org/wiki/A_Passage_to_India_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-passage-to-india-2763): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

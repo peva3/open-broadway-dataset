@@ -240,6 +240,10 @@ people:
       role: "Playwright"
       name: "JB Priestley"
       person_id: "49863"
+    - department: "writing"
+      role: "Writer"
+      name: "JB Priestley"
+      person_id: "49863"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -292,6 +296,18 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -360,6 +376,58 @@ people:
       role: "Associate Hair Designer"
       name: "Kaitlyn Adams"
       person_id: "pbp-kaitlynadams"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt Hubbs"
+      person_id: "76591"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amy Price"
+      person_id: "pbp-amyprice"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Brandon Stirling Baker"
+      person_id: "ibdbp-brandonstirlingbaker"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Stephen Dee"
+      person_id: "pbp-stephendee"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Kaitlyn Adams"
+      person_id: "pbp-kaitlynadams"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Cate McCrea"
+      person_id: "ibdbp-catemccrea"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -425,6 +493,27 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"Time and the Conways\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Jillian Cimini, C.S.A."
+      person_id: "ibdbp-jillianciminicsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,6 +738,9 @@ No music credits recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Fight Director | Thomas Schall |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | Rebecca Taichman |
 | fight director | Thomas Schall |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -658,17 +750,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jacob Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Scenic Design | Caleb Levengood, Cate McCrea |
 | Assistant Set Designer | Caleb Levengood, Catherine A. McCrea |
+| Associate Costume Design | Amy Price |
 | Associate Costume Designer | Amy Price |
+| Associate Hair Design | Kaitlyn Adams |
 | Associate Hair Designer | Kaitlyn Adams |
+| Associate Lighting Design | Brandon Stirling Baker |
 | Associate Lighting Designer | Brandon Baker |
+| Associate Sound Design | Stephen Dee |
 | Associate Sound Designer | Stephen Dee |
 | Costume Design | Paloma Young |
+| Costume Designer | Paloma Young |
 | Hair and Wig Design | Leah J Loukas |
+| Hair and Wig Design by | Leah J Loukas |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
+| Make-up Designer | Leah J Loukas |
 | Makeup Designer | Leah J Loukas |
+| Scenic Designer | Neil Patel |
 | Sound Design | Matthew Hubbs |
+| Sound Designer | Matt Hubbs |
 | costume designer | Paloma Young |
 | hair and wig design | Leah J Loukas |
 | lighting designer | Christopher Akerlind |
@@ -688,13 +792,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Time and the Conways" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Stephen Milosevich |
-| Casting | Jillian Cimini, Jim Carnahan |
+| Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | James Latus |
 | assistant stage manager | Stephen Milosevich |
@@ -768,5 +876,6 @@ Act Three returns us to 1919 and we see how the seeds of the downfall of the Con
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time and the Conways](https://en.wikipedia.org/wiki/Time_and_the_Conways) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/time-and-the-conways-american-airlines-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/time-and-the-conways-514921): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

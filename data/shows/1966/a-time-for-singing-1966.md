@@ -450,7 +450,86 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Cyfartha Lewis"
+      performer: "George Mathews"
+      person_id: "39098"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beth Morgan"
+      performer: "Travis Hudson"
+      person_id: "106102"
+      covers: null
+      start: null
+      end: null
+    - character: "Angharad Morgan, Bronwen Jenkins"
+      performer: "Mari Nettum"
+      person_id: "73046"
+      covers: null
+      start: null
+      end: null
+    - character: "Evan Morgan"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      covers: null
+      start: null
+      end: null
+    - character: "Huw Morgan"
+      performer: "Peter Falzone"
+      person_id: "89136"
+      covers: null
+      start: null
+      end: null
+    - character: "Huw Morgan"
+      performer: "Dewey Golkin"
+      person_id: "23216"
+      covers: null
+      start: null
+      end: null
+    - character: "Iestyn Evans"
+      performer: "Jay Gregory"
+      person_id: "53282"
+      covers: null
+      start: null
+      end: null
+    - character: "David Griffith"
+      performer: "George Hearn"
+      person_id: "38879"
+      covers: null
+      start: null
+      end: null
+    - character: "Owen Morgan"
+      performer: "Reid Klein"
+      person_id: "92079"
+      covers: null
+      start: null
+      end: null
+    - character: "Gwillym Morgan"
+      performer: "George Mathews"
+      person_id: "39098"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Evans, Cyfartha Lewis"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Davey Morgan, Ivor Morgan"
+      performer: "Harry Theyard"
+      person_id: "44449"
+      covers: null
+      start: null
+      end: null
+    - character: "Dai Bando"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -470,10 +549,34 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Richard Llewellyn"
       person_id: "92925"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Morris"
+      person_id: "58197"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -514,6 +617,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -546,6 +661,9 @@ people:
     - role: "General Press Representative"
       name: "Robert Larkin"
       person_id: "94390"
+    - role: "General Press Representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -582,10 +700,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -649,6 +765,7 @@ No pre-Broadway engagement recorded.
 | Child | Laura Michaels |
 | Child | Paul Dwyer |
 | Child | Peter Falzone |
+| Cyfartha Lewis | George Mathews |
 | Cyfartha Lewis | George Matthews |
 | Dai Bando | John Call |
 | Dancer | Sterling Clark |
@@ -706,7 +823,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angharad Morgan, Bronwen Jenkins | Mari Nettum | Understudy/Swing |
+| Beth Morgan | Travis Hudson | Understudy/Swing |
+| Dai Bando | David Thomas | Understudy/Swing |
+| Davey Morgan, Ivor Morgan | Harry Theyard | Understudy/Swing |
+| David Griffith | George Hearn | Understudy/Swing |
+| Evan Morgan | Sterling Clark | Understudy/Swing |
+| Gwillym Morgan | George Mathews | Understudy/Swing |
+| Huw Morgan | Dewey Golkin | Understudy/Swing |
+| Huw Morgan | Peter Falzone | Understudy/Swing |
+| Iestyn Evans | Jay Gregory | Understudy/Swing |
+| Mr. Evans, Cyfartha Lewis | Michael Quinn | Understudy/Swing |
+| Owen Morgan | Reid Klein | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -720,7 +850,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Morris |
+| Lyricist | Gerald Freedman, John Morris |
 | Music Orchestrator | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Jay Blackton |
 | musical director | Jay Blackton |
 | orchestrator | Don Walker |
@@ -739,8 +872,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Ming Cho Lee |
@@ -758,7 +894,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Roy A Somlyo |
-| General Press Representative | James D Proctor, Robert Larkin |
+| General Press Representative | James D Proctor, Robert Larkin, Robert W Larkin |
 | Production Stage Manager | George Thorn, Jake Hamilton |
 | general manager | Roy A Somlyo |
 | production stage manager | George Thorn |
@@ -798,7 +934,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -806,9 +941,10 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Time for Singing](https://en.wikipedia.org/wiki/A_Time_for_Singing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-time-for-singing-3141): opening-night credits, orchestra and understudies.

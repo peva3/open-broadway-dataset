@@ -69,6 +69,26 @@ people:
       role: "Sound Design"
       name: "Tom Nicks"
       person_id: "105535"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Featherstone"
+      person_id: "pbp-johnfeatherstone"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Irish"
+      person_id: "pbp-fredirish"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Norm Schwab"
+      person_id: "85264"
+    - department: "design"
+      role: "Sound Designer"
+      name: "On Stage Audio"
+      person_id: "pbp-onstageaudio"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Nicks"
+      person_id: "105535"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -110,6 +130,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra:
     - instrument: "keyboards, vocals"
       performer: "Pat Caddick"
@@ -132,6 +161,10 @@ people:
       person_id: "86770"
       chair: null
     - instrument: "Keyboards/Guitar, Vocals"
+      performer: "Tim Manfredi"
+      person_id: "104967"
+      chair: null
+    - instrument: "Keyboards, Guitar, Vocals"
       performer: "Tim Manfredi"
       person_id: "104967"
       chair: null
@@ -256,7 +289,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Fred Irish, John Featherstone, Norm Schwab |
+| Lighting Designer | Fred Irish, John Featherstone, Norm Schwab |
 | Sound Design | On Stage Audio, Tom Nicks |
+| Sound Designer | On Stage Audio, Tom Nicks |
 | lighting designer | Norm Schwab |
 | sound designer | Tom Nicks |
 
@@ -271,11 +306,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Steven M Levy |
 | General Manager | Leo K Cohen |
 | General Press Representative | The Pete Sanders Group |
-| Press Representative | Glenna Freedman, Michael Hartman, Pete Sanders |
+| Press Associate | Glenna Freedman |
+| Press Representative | Glenna Freedman, Michael Hartman, Pete Sanders, The Pete Sanders Group |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Steven M Levy |
 | general manager | Leo K Cohen |
@@ -286,6 +322,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Drums, Vocals | Raphael Erardy |
+| Keyboards, Guitar, Vocals | Tim Manfredi |
 | Keyboards, Vocals | Pat Caddick |
 | Keyboards/Guitar, Vocals | Tim Manfredi |
 | drums, vocals | Raphael Erardy |
@@ -343,4 +380,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/danny-gans-on-broadway-the-man-of-many-voices-4315): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -49,6 +49,10 @@ people:
       role: "Lighting Design"
       name: "Charles Bugbee"
       person_id: "16019"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Bugbee"
+      person_id: "16019"
   producers:
     - role: "producer"
       name: "Bonnie Nelson Schwartz"
@@ -93,6 +97,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General / Company Manager"
+      name: "Harvey Elliott"
+      person_id: "44561"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -177,10 +184,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -240,6 +247,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Charles Bugbee |
+| Lighting Designer | Charles Bugbee |
 | lighting designer | Charles Bugbee |
 
 ## Producing and Management
@@ -257,6 +265,7 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Company Manager | Harvey Elliott |
+| General / Company Manager | Harvey Elliott |
 | General Manager | Harvey Elliott |
 | General Press Representative | Arthur Cantor Associates |
 | Stage Manager | Mitchell Erickson |
@@ -312,5 +321,6 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ian-mckellen-acting-shakespeare-4331): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

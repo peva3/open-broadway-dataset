@@ -140,6 +140,22 @@ people:
       role: "Hair Design"
       name: "Keith Benedict"
       person_id: "62963"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Wojewodski"
+      person_id: "12183"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Keith Benedict"
+      person_id: "62963"
   producers:
     - role: "producer (original producer)"
       name: "Harold Clurman Theater"
@@ -205,6 +221,12 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "General Press Representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,9 +373,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Wojewodski |
+| Costume Designer | Bob Wojewodski |
 | Hair Design | Keith Benedict |
+| Hair Designer | Keith Benedict |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Bob Wojewodski |
 | hair designer | Keith Benedict |
 | lighting designer | Richard Nelson |
@@ -374,9 +400,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
+| Advertising | Mike Mones, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | General Manager | Albert Poland |
-| General Press Representative | Joe Wolhandler |
+| General Press Representative | Joe Wolhandler, Joe Wolhandler Associates |
 | Press Representative | C George Willard, Marilyn White, Richard Dahl |
 | Production Stage Manager | David S Rosenak |
 | Stage Manager | Daniel Pollack, Susan Lang |
@@ -437,4 +463,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-price-playhouse-theatre-vault-0000013703): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-price-3801): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

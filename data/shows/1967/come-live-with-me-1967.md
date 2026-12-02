@@ -176,6 +176,18 @@ people:
       role: "Costume Design"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Ritman"
+      person_id: "111395"
   producers:
     - role: "producer"
       name: "Morton Gottlieb"
@@ -336,8 +348,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Lighting Design | William Ritman |
+| Lighting Designer | William Ritman |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Patton Campbell |
 | scenic designer | William Ritman |
 
@@ -396,3 +411,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-live-with-me-3369): opening-night credits, orchestra and understudies.

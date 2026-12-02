@@ -147,6 +147,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Arthur Pape, Perry Sellars, Buzz Hauser"
+      performer: "Michael Mastro"
+      person_id: "78943"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby Brahms, Ramon Fornos"
+      performer: "Alex Sanchez"
+      person_id: "2543"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -198,6 +210,10 @@ people:
       role: "Associate Artistic Director"
       name: "Michael Bush"
       person_id: "78508"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -228,6 +244,22 @@ people:
       person_id: "12901"
     - department: "design"
       role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
       name: "John Kilgore"
       person_id: "57885"
   producers:
@@ -301,6 +333,12 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "Manhattan Theatre Club General Manager"
+      name: "Victoria Bailey"
+      person_id: "107273"
+    - role: "Marketing Consultant"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -750,10 +788,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -809,7 +847,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Arthur Pape, Perry Sellars, Buzz Hauser | Michael Mastro | Understudy/Swing |
 | Arthur Pape; Buzz Hauser; Perry Sellars | Steven Skybell | Understudy/Swing |
+| Bobby Brahms, Ramon Fornos | Alex Sanchez | Understudy/Swing |
 | Bobby Brahms; Ramon Fornos | David Noroña | Understudy/Swing |
 | Gregory Mitchell; James Jeckyll; John Jeckyll; Perry Sellars | Kirk Jackson | Understudy/Swing |
 
@@ -837,6 +877,7 @@ No music credits recorded.
 | Associate Artistic Director | Michael Bush |
 | Choreographer | John Carrafa |
 | Director | Joe Mantello |
+| MTC Associate Artistic Director | Michael Bush |
 | Managing Director | Barry Grove |
 | assistant director | William Sanders |
 | choreographer | John Carrafa |
@@ -848,9 +889,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Loy Arcenas |
+| Scenic Designer | Loy Arcenas |
 | Sound Design | John Kilgore |
+| Sound Designer | John Kilgore |
 | costume designer | Jess Goldstein |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Loy Arcenas |
@@ -873,7 +918,9 @@ No music credits recorded.
 | Company Manager | Denise Cooper |
 | General Manager | Victoria Bailey |
 | General Press Representative | Kevin P McAnarney |
+| Manhattan Theatre Club General Manager | Victoria Bailey |
 | Marketing | Benjamin Mordecai |
+| Marketing Consultant | Benjamin Mordecai |
 | Press Representative | Helene Davis |
 | Production Manager | Michael R Moody |
 | Production Stage Manager | William Joseph Barnes |
@@ -961,6 +1008,7 @@ The setting is at a lakeside summer vacation house in Dutchess County, two hours
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love! Valour! Compassion!](https://en.wikipedia.org/wiki/Love%21_Valour%21_Compassion%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/love-valour-compassion-4284): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

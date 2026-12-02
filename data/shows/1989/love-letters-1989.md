@@ -226,6 +226,10 @@ people:
       role: "Lighting Design"
       name: "Dennis Parichy"
       person_id: "23065"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
   producers:
     - role: "producer"
       name: "Thomas Viertel"
@@ -242,6 +246,9 @@ people:
     - role: "Producer"
       name: "Richard Frankel"
       person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -282,6 +289,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Chris Boneau"
+      person_id: "pbp-chrisboneau"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,24 +503,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | lighting designer | Dennis Parichy |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Frankel, Roger L Stevens, Steven Baruch, Tom Viertel |
+| Producer | Richard Frankel, Roger L Stevens, Steven Baruch, Thomas Viertel, Tom Viertel |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Linda Wright |
 | Company Manager | Kim Sellon |
 | General Manager | Marc Routh, Richard Frankel Productions |
 | General Press Representative | The Joshua Ellis Office |
+| Press Representative | Chris Boneau |
 | Production Stage Manager | William H Lang |
 | advertising | Inc. Serino Coyne |
 | casting | Linda Wright |
@@ -579,4 +594,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love Letters (play)](https://en.wikipedia.org/wiki/Love_Letters_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/love-letters-edison-theatre-vault-0000013329): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-letters-4249): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

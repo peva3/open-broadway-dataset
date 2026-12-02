@@ -119,6 +119,18 @@ people:
       role: "Costume Design"
       name: "John Boxer"
       person_id: "56944"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Boxer"
+      person_id: "56944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "David Susskind"
@@ -276,8 +288,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Boxer |
+| Costume Designer | John Boxer |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | John Boxer |
 | lighting designer | Howard Bay |
 
@@ -339,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-very-special-baby-2584): opening-night credits, orchestra and understudies.

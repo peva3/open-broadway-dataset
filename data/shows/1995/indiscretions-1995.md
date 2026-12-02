@@ -145,6 +145,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Yvonne"
+      performer: "Leslie Hendrix"
+      person_id: "66697"
+      covers: null
+      start: null
+      end: null
+    - character: "Madeleine"
+      performer: "Patricia Jones"
+      person_id: "87018"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +166,10 @@ people:
       person_id: "53111"
     - department: "music"
       role: "Incidental Music"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "Incidental music by"
       name: "Jason Carr"
       person_id: "53111"
     - department: "writing"
@@ -224,6 +240,22 @@ people:
       role: "Associate Lighting Design"
       name: "Mike Baldassari"
       person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stephen Brimson Lewis"
+      person_id: "101212"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan F Suffolk"
+      person_id: "59124"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,6 +318,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Stage Manager"
+      name: "David J O'Brien"
+      person_id: "21879"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -738,10 +779,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -794,8 +835,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | George | Lewis Arlt | Understudy/Swing |
 | Leonie | Sandra Shipley | Understudy/Swing |
 | Madeleine | Carrie Preston | Understudy/Swing |
+| Madeleine | Patricia Jones | Understudy/Swing |
 | Michael | Jim Stanek | Understudy/Swing |
 | Yvonne | Leslie C Hendrix | Understudy/Swing |
+| Yvonne | Leslie Hendrix | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -812,6 +855,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jason Carr |
+| Incidental music by | Jason Carr |
 | composer (incidental music) | Jason Carr |
 
 ## Direction and Choreography
@@ -829,9 +873,13 @@ No guest appearances recorded.
 | Associate Lighting Design | Mike Baldassari |
 | Associate Scenic Design | Mark Nayden |
 | Costume Design | Stephen Brimson Lewis |
+| Costume Designer | Stephen Brimson Lewis |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | Stephen Brimson Lewis |
+| Scenic Designer | Stephen Brimson Lewis |
 | Sound Design | Jonathan F Suffolk |
+| Sound Designer | Jonathan F Suffolk |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Mike Baldassari |
 | associate scenic designer | Mark Nayden |
@@ -852,13 +900,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | LA Glassburn |
 | Casting | Johnson Liff Associates |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Viator Associates |
 | Production Stage Manager | Arthur Gaffin |
-| Stage Manager | David O'Brien |
+| Stage Manager | David J O'Brien, David O'Brien |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff Associates |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -939,6 +987,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/indiscretions-4296): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

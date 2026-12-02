@@ -398,6 +398,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Baby June, Baby Louise"
+      performer: "Donna Elio"
+      person_id: "24442"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -433,6 +439,22 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -441,6 +463,10 @@ people:
       role: "source material (suggested by memoirs)"
       name: "Gypsy Rose Lee"
       person_id: "42489"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -467,6 +493,14 @@ people:
       person_id: "54836"
     - department: "direction"
       role: "Choreography Reproduction"
+      name: "Robert Tucker"
+      person_id: "94909"
+    - department: "direction"
+      role: "Original New York production directed, choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreography reproduced by"
       name: "Robert Tucker"
       person_id: "94909"
     - department: "design"
@@ -509,6 +543,22 @@ people:
       role: "Miss Lansbury's Hair Styles"
       name: "Vincent Prestia"
       person_id: "107458"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Miss Lansbury's Hair Styles by"
+      name: "Vincent Prestia"
+      person_id: "107458"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
@@ -574,6 +624,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -750,10 +803,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -840,6 +893,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Baby June, Baby Louise | Donna Elio | Understudy/Swing |
 | Baby June; Baby Louise | Donna Marie Asbury | Understudy/Swing |
 | Cigar; Herbie | Ed Riley | Understudy/Swing |
 | Electra; Mazeppa; Tessie Tura | Bonnie Walker | Understudy/Swing |
@@ -864,8 +918,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Robert Ginzler, Sid Ramin |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Robert Ginzler, Sid Ramin |
 | composer | Jule Styne |
 | dance music arranger | John Kander |
 | lyricist | Stephen Sondheim |
@@ -877,9 +934,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography Reproduction | Robert Tucker |
+| Choreography reproduced by | Robert Tucker |
 | Director | Arthur Laurents |
 | Original Broadway Director | Jerome Robbins |
 | Original Choreography | Jerome Robbins |
+| Original New York production directed, choreographed by | Jerome Robbins |
 | choreographer | Jerome Robbins |
 | choreographer (recreation) | "i" Robert Tucker |
 | director | Arthur Laurents |
@@ -890,9 +949,13 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Miss Lansbury's Hair Styles | Vincent Prestia |
+| Miss Lansbury's Hair Styles by | Vincent Prestia |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Raoul Pène+Du+Bois |
 | costume designer (additional) | "ii" Robert Mackintosh |
 | lighting designer | Robert Randolph |
@@ -914,7 +977,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Serhij Bohdan |
 | Casting | Amos Abrams |
 | Company Manager | Charles Willard |
-| General Manager | Marvin A Krauss |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | The Merlin Group, Ltd. |
 | Production Stage Manager | Kathleen A Sullivan |
 | Stage Manager | Moose Peting |
@@ -1002,5 +1065,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gypsy-3469): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

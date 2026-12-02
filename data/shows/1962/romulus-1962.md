@@ -305,6 +305,18 @@ people:
       role: "Assistant Costume Design"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer (in association with)"
       name: "Henry Guettel"
@@ -520,8 +532,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Florence Klotz |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | assistant costume designer | Florence Klotz |
 | costume designer | Lucinda Ballard |
 | lighting designer | Peggy Clark |
@@ -599,3 +614,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/romulus-2761): opening-night credits, orchestra and understudies.

@@ -194,11 +194,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Josephine Nicholas Ark Trip, Paula Andrea Bow, Jackie"
+      performer: "Caroline Clay"
+      person_id: "14906"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "Vocal Arrangements for \"Didn't It Rain\" and \"Ship of Zion\""
+      name: "Ebony Jo Ann"
+      person_id: "26511"
+    - department: "music"
+      role: "Vocal arrangements for \"Didn't It Rain\" and \"Ship of Zion\" by"
       name: "Ebony Jo Ann"
       person_id: "26511"
     - department: "writing"
@@ -211,6 +221,10 @@ people:
       person_id: "92009"
     - department: "writing"
       role: "Playwright"
+      name: "Regina Taylor"
+      person_id: "92009"
+    - department: "writing"
+      role: "Writer"
       name: "Regina Taylor"
       person_id: "92009"
     - department: "direction"
@@ -281,6 +295,10 @@ people:
       role: "MTC Artistic Director"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -373,6 +391,58 @@ people:
       role: "Assistant Video Designer"
       name: "Miranda Hardy"
       person_id: "80360"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ken Larson"
+      person_id: "pbp-kenlarson"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dan Kucher"
+      person_id: "pbp-dankucher"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Projection Associate"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -447,6 +517,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -609,6 +691,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Eugene Dawn; Peter Nicholas; Sammy Bow | Ronald Wyche | Understudy/Swing |
 | Hannah Jordan; Mary Bow | Tiffany Thompson | Understudy/Swing |
 | Jackie; Josephine Nicholas Ark Trip; Paula Andrea Bow | Caroline Stefanie Clay | Understudy/Swing |
+| Josephine Nicholas Ark Trip, Paula Andrea Bow, Jackie | Caroline Clay | Understudy/Swing |
 | Okra; Robert Alexander Trigor; Simon; Yak | Joseph Edward | Understudy/Swing |
 
 ## Cast Replacements
@@ -624,6 +707,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Vocal Arrangements for "Didn't It Rain" and "Ship of Zion" | Ebony Jo Ann |
+| Vocal arrangements for "Didn't It Rain" and "Ship of Zion" by | Ebony Jo Ann |
 
 ## Direction and Choreography
 
@@ -637,7 +721,7 @@ No guest appearances recorded.
 | MTC Director of Artistic Development | Paige Evans |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Andrew D Hamingson |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | MTC Production Manager / Director of Capital Projects | Michael R Moody |
 | assistant director | Alyse Rothman |
 | choreographer | Ken Roberson |
@@ -651,17 +735,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael McAleer |
 | Assistant Costume Designer | Michael McAleer |
+| Assistant Lighting Design | John McKernon |
 | Assistant Lighting Designer | John McKernon |
+| Assistant Scenic Design | Dan Kucher, Josh Zangen, Ken Larson |
 | Assistant Set Designer | Josh Zangen, Ken Larson |
 | Assistant Set Designers | Dan Kucher |
+| Assistant Sound Design | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
 | Assistant Video Designer | Miranda Hardy |
+| Assistant Wig Design | Tom Watson |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Projection Associate | Paul Vershbow |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wigs | Tom Watson |
 | assistant costume designer | Michael McAleer |
 | assistant lighting designer | John McKernon |
@@ -687,13 +782,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Gilbert Medina |
+| Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
 | MTC Business Manager | Jeffrey Bledsoe |
 | MTC General Manager | Harold Wolpert |
 | Press Associate | Aaron Meier, Chris Boneau, Jim Byk, Karalee Dawn |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Cynthia Kocher |
 | advertising | Inc. Spotco |
@@ -766,4 +862,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/drowning-crow-13507): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

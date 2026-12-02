@@ -150,6 +150,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nick"
+      performer: "Louis Criscuolo"
+      person_id: "ibdbp-louiscriscuolo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -186,6 +193,14 @@ people:
       role: "Musical Supervisor"
       name: "Lee Norris"
       person_id: "65690"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Finkle"
+      person_id: "21733"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Lee Norris"
+      person_id: "65690"
     - department: "writing"
       role: "bookwriter"
       name: "Susan Perkis"
@@ -196,6 +211,18 @@ people:
       person_id: "pbp-leekalcheim"
     - department: "writing"
       role: "Writer"
+      name: "Susan Perkis"
+      person_id: "102160"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jeremiah Morris"
+      person_id: "54706"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lee Kalcheim"
+      person_id: "pbp-leekalcheim"
+    - department: "writing"
+      role: "Book Writer"
       name: "Susan Perkis"
       person_id: "102160"
     - department: "direction"
@@ -238,6 +265,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Peter Grad"
@@ -273,6 +312,24 @@ people:
     - role: "Press Representative"
       name: "Marilynn LeVine"
       person_id: "73889"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "David Wyler"
+      person_id: "22438"
+    - role: "Assistant Stage Manager"
+      name: "Don Fenwick"
+      person_id: "23959"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -370,6 +427,7 @@ No pre-Broadway engagement recorded.
 | Muffy Weathersford | Mary Bracken Phillips |
 | Native No. 1 | Robert Darnell |
 | Nick | Lou Criscuolo |
+| Nick | Louis Criscuolo |
 | Not-So-Grand Lama | Randee Heller |
 | Uncle Larry | Phil Leeds |
 | Writer | Liz Sheridan |
@@ -393,7 +451,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Bill Weeden |
+| Lyricist | David Finkle |
 | Music Orchestrations | Lee Norris |
+| Music orchestrated by | Lee Norris |
 | Musical Director | Arthur Azenzer |
 | Musical Supervisor | Lee Norris |
 | composer | Bill Weeden |
@@ -415,8 +475,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 | costume designer | Sara Brook |
 | lighting designer | Martin Aronstein |
 | scenic designer | Fred Voelpel |
@@ -433,6 +496,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Company |
+| Assistant Stage Manager | Don Fenwick |
+| Company Manager | David Wyler |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Harvey B Sabinson, Lee Solters, Marilynn LeVine |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | Harvey Landa |
@@ -482,3 +550,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hurry-harry-3553): opening-night credits, orchestra and understudies.

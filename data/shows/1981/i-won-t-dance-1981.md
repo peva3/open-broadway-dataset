@@ -59,6 +59,10 @@ people:
       role: "Incidental Music"
       name: "Tom O'Horgan"
       person_id: "105542"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Tom O'Horgan"
+      person_id: "105542"
     - department: "writing"
       role: "playwright"
       name: "Oliver Hailey"
@@ -97,6 +101,18 @@ people:
       person_id: "75332"
     - department: "design"
       role: "Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bill Stabile"
+      person_id: "11286"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marty Pakledinaz"
+      person_id: "75429"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Craig Miller"
       person_id: "19981"
   producers:
@@ -143,6 +159,18 @@ people:
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "Louise Ment"
+      person_id: "69553"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "Advertising"
+      name: "Interart Marketing & Advertising"
+      person_id: "ibdbp-interartmarketingadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,6 +288,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Tom O'Horgan |
+| Incidental music by | Tom O'Horgan |
 
 ## Direction and Choreography
 
@@ -273,8 +302,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Marty Pakledinaz |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | Bill Stabile |
+| Scenic Designer | Bill Stabile |
 | costume designer | Marty Pakledinaz |
 | lighting designer | Craig Miller |
 | scenic designer | Bill Stabile |
@@ -292,9 +324,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Interart |
-| Casting | Feuer &amp; Ritzer |
-| General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Advertising | Interart, Interart Marketing & Advertising |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
+| General Press Representative | Joshua Ellis, Louise Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -346,3 +378,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Won't Dance (play)](https://en.wikipedia.org/wiki/I_Won%27t_Dance_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-wont-dance-4119): opening-night credits, orchestra and understudies.

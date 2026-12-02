@@ -588,6 +588,10 @@ people:
       role: "Incidental Music"
       name: "William Balcom"
       person_id: "110217"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Balcom"
+      person_id: "110217"
     - department: "writing"
       role: "playwright"
       name: "Edmond Rostand"
@@ -596,6 +600,10 @@ people:
       role: "Writer"
       name: "Edmond Rostand"
       person_id: "27264"
+    - department: "direction"
+      role: "Director"
+      name: "Carl Weber"
+      person_id: "14411"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -620,6 +628,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -627,6 +647,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Timothy Ward"
@@ -634,6 +657,9 @@ people:
     - role: "Production Stage Manager"
       name: "Tim Ward"
       person_id: "105009"
+    - role: "Production Stage Manager"
+      name: "Timothy Ward"
+      person_id: "105112"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -824,19 +850,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | William Balcom |
+| Incidental music by | William Balcom |
 | composer (incidental music) | William Balcom |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Carl Weber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | James Hart Stearns |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -845,14 +877,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Production Stage Manager | Tim Ward |
+| Production Stage Manager | Tim Ward, Timothy Ward |
 | production stage manager | Timothy Ward |
 
 ## Orchestra
@@ -898,3 +930,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-vivian-beaumont-theatre-vault-0000011304): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-3392): opening-night credits, orchestra and understudies.

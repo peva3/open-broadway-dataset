@@ -373,7 +373,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Olga"
+      performer: "Claribel Baird"
+      person_id: "18672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Chuck Daniel"
+      person_id: "18212"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "G-Man"
+      performer: "Robert Moss"
+      person_id: "94574"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martin Vanderhof"
+      performer: "Joseph Bird"
+      person_id: "59426"
+      covers: null
+      start: null
+      end: null
+    - character: "Essie, Olga"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald, Wilbur C. Henderson"
+      performer: "Chuck Daniel"
+      person_id: "18212"
+      covers: null
+      start: null
+      end: null
+    - character: "G-Man"
+      performer: "Sean Gillespie"
+      person_id: "99134"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Kirby"
+      performer: "Gordon Gould"
+      person_id: "41282"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Sycamore, Mr. DePinna"
+      performer: "James Greene"
+      person_id: "51580"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Sycamore"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Penelope Sycamore, Mrs. Kirby"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed Carmichael, Tony Kirby, Wilbur C. Henderson"
+      performer: "George Pentecost"
+      person_id: "39236"
+      covers: null
+      start: null
+      end: null
+    - character: "Rheba, Gay Wellington"
+      performer: "Mira Waters"
+      person_id: "80359"
+      covers: null
+      start: null
+      end: null
+    - character: "Penelope Sycamore, Mrs. Kirby, Olga, Gay Wellington"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald, Wilbur C. Henderson"
+      performer: "Herb Davis"
+      person_id: "pbp-herbdavis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -405,6 +498,10 @@ people:
       role: "Assistant Director"
       name: "Jack O'Brien"
       person_id: "50540"
+    - department: "direction"
+      role: "Phoenix Theatre Publicity Director"
+      name: "Ben Kornzweig"
+      person_id: "9235"
     - department: "design"
       role: "lighting designer"
       name: "Gilbert V. Hemsley Jr."
@@ -429,6 +526,18 @@ people:
       role: "Lighting Design"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
@@ -436,7 +545,28 @@ people:
     - role: "Producer"
       name: "APA Phoenix Repertory Company"
       person_id: "450"
-  crew: []
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
+  crew:
+    - role: "General Manager"
+      name: "Norman Kean"
+      person_id: "85425"
+    - role: "Production Stage Manager"
+      name: "Robert Moss"
+      person_id: "94574"
+    - role: "Stage Manager"
+      name: "Bruce A Hoover"
+      person_id: "13111"
+    - role: "Stage Manager"
+      name: "Sean Gillespie"
+      person_id: "99134"
+    - role: "Press Representative"
+      name: "Reginald Denenholz"
+      person_id: "92034"
+    - role: "Press Representative"
+      name: "Anne Woll"
+      person_id: "5946"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -602,14 +732,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -681,10 +808,12 @@ No pre-Broadway engagement recorded.
 | Essie [Alternate] | Jennifer Harmon |
 | G-Man | Stephen Peters |
 | G-Man | Alan Fudge |
+| G-Man | Chuck Daniel |
 | G-Man | Dan Bly |
 | G-Man | James Storm |
 | G-Man | Michael Alan MacDonald |
 | G-Man | Nikos Kafkalis |
+| G-Man | Robert Moss |
 | G-Man [Alternate] | Stephen Peters |
 | G-Man [Alternate] | Dan Bly |
 | G-Man [Alternate] | Michael Alan MacDonald |
@@ -702,6 +831,7 @@ No pre-Broadway engagement recorded.
 | Mr. Kirby | Gordon Gould |
 | Mr. Kirby | Richard Woods |
 | Mrs. Kirby | Betty Miller |
+| Olga | Claribel Baird |
 | Olga | Anne Francine |
 | Paul Sycamore | Sydney Walker |
 | Paul Sycamore | James Greene |
@@ -717,7 +847,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Sycamore | Jennifer Harmon | Understudy/Swing |
+| Donald, Wilbur C. Henderson | Chuck Daniel | Understudy/Swing |
+| Donald, Wilbur C. Henderson | Herb Davis | Understudy/Swing |
+| Ed Carmichael, Tony Kirby, Wilbur C. Henderson | George Pentecost | Understudy/Swing |
+| Essie, Olga | Patricia Conolly | Understudy/Swing |
+| G-Man | Sean Gillespie | Understudy/Swing |
+| Martin Vanderhof | Joseph Bird | Understudy/Swing |
+| Mr. Kirby | Gordon Gould | Understudy/Swing |
+| Paul Sycamore, Mr. DePinna | James Greene | Understudy/Swing |
+| Penelope Sycamore, Mrs. Kirby | Cavada Humphrey | Understudy/Swing |
+| Penelope Sycamore, Mrs. Kirby, Olga, Gay Wellington | Anita Dangler | Understudy/Swing |
+| Rheba, Gay Wellington | Mira Waters | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -737,6 +880,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Jack O'Brien |
 | Director | Ellis Rabb |
+| Phoenix Theatre Publicity Director | Ben Kornzweig |
 | assistant director | Jack O'Brien |
 | director | Ellis Rabb |
 
@@ -745,8 +889,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | James Tilton |
@@ -755,12 +902,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | APA Phoenix Repertory Company |
+| Producer | APA Phoenix Repertory Company, The Phoenix Theatre |
 | producer | APA Phoenix Repertory Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Norman Kean |
+| Press Representative | Anne Woll, Reginald Denenholz |
+| Production Stage Manager | Robert Moss |
+| Stage Manager | Bruce A Hoover, Sean Gillespie |
 
 ## Orchestra
 
@@ -813,17 +965,14 @@ To break the tension, Penny suggests they play a free association game and instr
 
 - No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/you-cant-take-it-with-you-3266): opening-night credits, orchestra and understudies.
 - `variety-weekly` — Variety's weekly Broadway gross reports (Internet Archive scans, 1948-1961), merged with Playbill's later table.

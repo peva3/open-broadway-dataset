@@ -301,6 +301,14 @@ people:
       role: "Assistant Director"
       name: "Russell McCaig"
       person_id: "96979"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joan Suny"
+      person_id: "56032"
     - department: "design"
       role: "lighting designer"
       name: "John Harvey"
@@ -333,6 +341,22 @@ people:
       role: "Hair Design"
       name: "Michel Kazan"
       person_id: "79349"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Travis"
+      person_id: "79240"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michel Kazan"
+      person_id: "79349"
   producers:
     - role: "producer"
       name: "Al Goldin"
@@ -346,6 +370,9 @@ people:
     - role: "Producer"
       name: "Al Goldin"
       person_id: "1585"
+    - role: "Assistant to the Producer"
+      name: "George Platt"
+      person_id: "39251"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -389,6 +416,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Miss Baker's Wardrobe by"
+      name: "Oleg Cassini"
+      person_id: "85710"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,8 +561,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Russell McCaig |
+| Assistant to the Director | Joan Suny |
 | Choreographer | Chad Block |
 | Director | Garson Kanin |
+| Managing Director | Louis A Lotito |
 | assistant director | Russell McCaig |
 | assistant to the director | Joan Suny |
 | choreographer | Chad Block |
@@ -541,9 +576,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | Michael Travis |
 | Hair Design | Michel Kazan |
+| Hair Designer | Michel Kazan |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Michael Travis |
 | hair designer | Michel Kazan |
 | lighting designer | John Harvey |
@@ -553,6 +592,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | George Platt |
 | Producer | Al Goldin, Hillard Elkins |
 | assistant to the producer | George Platt |
 | producer | Al Goldin |
@@ -561,10 +601,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Warren Lyons |
 | General Press Representative | James D Proctor |
 | Miss Baker's Wardrobe | Oleg Cassini |
+| Miss Baker's Wardrobe by | Oleg Cassini |
 | Press Assistant | Louise Weiner |
 | Press Associate | Leo Stern, Walter Alford |
 | Stage Manager | Bill Weston |
@@ -617,3 +658,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-on-strong-2918): opening-night credits, orchestra and understudies.

@@ -125,6 +125,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Stool Pigeon, Elmore"
+      performer: "Mike Hodge"
+      person_id: "79600"
+      covers: null
+      start: null
+      end: null
+    - character: "Tonya"
+      performer: "Lisa Tharps"
+      person_id: "ibdbp-lisatharps"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +146,10 @@ people:
       person_id: "7678"
     - department: "writing"
       role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Writer"
       name: "August Wilson"
       person_id: "7678"
     - department: "direction"
@@ -168,6 +184,10 @@ people:
       role: "Director of Marketing"
       name: "Carla J Simpson"
       person_id: "14429"
+    - department: "direction"
+      role: "Waltz choreography by"
+      name: "Dianne McIntyre"
+      person_id: "23428"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -212,6 +232,22 @@ people:
       role: "Assistant Sound Design"
       name: "Ken Travis"
       person_id: "63239"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
   producers:
     - role: "associate producer"
       name: "Alice Chebba Walsh"
@@ -301,6 +337,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Interactive Marketing"
+      name: "Cyber-NY"
+      person_id: "ibdbp-cyberny"
+    - role: "Interactive Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Associate Casting"
+      name: "Matt Schreiber"
+      person_id: "76626"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -612,10 +663,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -670,7 +721,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elmore; Stool Pigeon | Ron Dortch | Understudy/Swing |
 | King; Mister | Keith Randolph Smith | Understudy/Swing |
 | Ruby | Lynda Gravátt | Understudy/Swing |
+| Stool Pigeon, Elmore | Mike Hodge | Understudy/Swing |
 | Tonya | Yvette Ganier | Understudy/Swing |
+| Tonya | Lisa Tharps | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -693,6 +746,7 @@ No music credits recorded.
 | Director of Marketing | Carla J Simpson |
 | Fight Director | David S Leong |
 | Waltz Choreographer | Dianne McIntyre |
+| Waltz choreography by | Dianne McIntyre |
 | director | Marion McClinton |
 | director of marketing | Carla J Simpson |
 | fight director | David S Leong |
@@ -705,9 +759,13 @@ No music credits recorded.
 | Assistant Sound Design | Ken Travis |
 | Associate Lighting Design | Michelle Habeck |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Rob Milburn |
+| Sound Designer | Rob Milburn |
 | costume designer | Toni Leslie James |
 | lighting designer | Donald Holder |
 | scenic designer | David Gallo |
@@ -727,12 +785,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Associate Casting | Matt Schreiber |
 | Casting | Barry Moss |
 | Company Manager | Chris Morey |
 | General Manager | Roger Alan Gindi |
 | General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Interactive Marketing | Cyber-NY, Damian Bazadona |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Cynthia Kocher |
 | advertising | Inc. Serino Coyne |
@@ -821,6 +881,7 @@ King Hedley II continues the stories of characters first introduced in Seven Gui
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Hedley II](https://en.wikipedia.org/wiki/King_Hedley_II) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-hedley-ii-12865): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

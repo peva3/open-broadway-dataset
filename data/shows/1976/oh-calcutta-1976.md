@@ -168,6 +168,14 @@ people:
       role: "Assistant Choreographer"
       name: "Cheryl Hartley"
       person_id: "pbp-cherylhartley"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Nancy Tribush"
+      person_id: "83604"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Pamela Pilkenton"
+      person_id: "86672"
     - department: "design"
       role: "lighting designer"
       name: "Harry Silverglat"
@@ -208,6 +216,26 @@ people:
       role: "Sound Design"
       name: "Sander Hacker"
       person_id: "98445"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Harry Silverglat"
+      person_id: "44403"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenneth M Yount"
+      person_id: "63396"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "Costume design supervised by"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "executive producer"
       name: "Maria Di Dia"
@@ -300,6 +328,12 @@ people:
     - role: "Assistant General Manager"
       name: "Tobias Beckwith"
       person_id: "105181"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1631,6 +1665,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Cheryl Hartley |
+| Assistant to the Director | Nancy Tribush |
+| Assistant. to the Choreographer | Pamela Pilkenton |
 | Choreographer | Margo Sappington |
 | Director | Jacques Levy |
 | assistant to the choreographer | Pamela Pilkenton |
@@ -1644,9 +1680,14 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Kenneth M Yount |
 | Costume Design Supervisor | James Tilton |
+| Costume Designer | Kenneth M Yount |
+| Costume design supervised by | James Tilton |
 | Lighting Design | Harry Silverglat |
+| Lighting Designer | Harry Silverglat |
 | Scenic Design | Harry Silverglat, James Tilton |
+| Scenic Designer | James Tilton |
 | Sound Design | Sander Hacker |
+| Sound Designer | Sander Hacker |
 | costume designer | Kenneth M Yount |
 | lighting designer | Harry Silverglat |
 | scenic designer | James Tilton |
@@ -1665,10 +1706,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | Tobias Beckwith |
 | Assistant Stage Manager | Maria Di Dia |
-| Casting | Feuer &amp; Ritzer |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | Company Manager | Doris J. Buberl, James Fiore |
 | General Manager | Doris J. Buberl, Norman Kean |
 | General Press Representative | Les Schecter Associates |
@@ -1761,4 +1802,5 @@ A number of sketches were cut before the show opened, by writers including Julia
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh! Calcutta!](https://en.wikipedia.org/wiki/Oh%21_Calcutta%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oh-calcutta-edison-theatre-vault-0000013076): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oh-calcutta-3859): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

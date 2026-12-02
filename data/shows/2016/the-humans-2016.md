@@ -124,6 +124,10 @@ people:
       role: "Playwright"
       name: "Stephen Karam"
       person_id: "101307"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Karam"
+      person_id: "101307"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -160,6 +164,10 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Perlow"
+      person_id: "ibdbp-davidperlow"
     - department: "design"
       role: "scenic designer"
       name: "David Zinn"
@@ -210,6 +218,34 @@ people:
       person_id: "98747"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Shannon Slaton"
       person_id: "99500"
   producers:
@@ -269,7 +305,7 @@ people:
       person_id: "pbp-scottmdelman"
     - role: "Producer"
       name: "Sonia Friedman"
-      person_id: "pbp-soniafriedman"
+      person_id: "ibdbp-soniafriedman"
     - role: "Producer"
       name: "Amanda Lipitz"
       person_id: "pbp-amandalipitz"
@@ -294,6 +330,9 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -343,6 +382,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Kendall Booher"
       person_id: "63254"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -986,10 +1040,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1073,7 +1127,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Roundabout Theatre Company | Todd Haimes |
-| Associate Director | David Nathan Perlow |
+| Associate Director | David Nathan Perlow, David Perlow |
 | Director | Joe Mantello |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Managing Director, Roundabout Theatre Company | Harold Wolpert |
@@ -1086,14 +1140,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Sarah Johnston |
 | Associate Lighting Designer | Sarah Johnston |
+| Associate Scenic Design | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
+| Associate Sound Design | Shannon Slaton |
 | Associate Sound Designer | Shannon Slaton |
 | Costume Design | Sarah Laux |
+| Costume Designer | Sarah Laux |
 | Hair & Wig Design | Luc Verschueren |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Scenic Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Sarah Laux |
 | hair and wig designer | Luc Verschueren |
 | lighting designer | Justin Townsend |
@@ -1105,7 +1166,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Amanda Lipitz, Barbara Whitman, Barry Diller, Broadway+Across+America, Daryl Roth, Eli Bush, Fox Theatricals, Jack Lane, James L Nederlander, Jay Alix &amp; Una Jackman, Jon B Platt, Lauren Stein, Peter May, Roundabout Theatre Company, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization |
+| Producer | Amanda Lipitz, Barbara Whitman, Barry Diller, Broadway+Across+America, Daryl Roth, Eli Bush, Fox Theatricals, Jack Lane, James L Nederlander, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Lauren Stein, Peter May, Roundabout Theatre Company, Roy Furman, Scott M. Delman, Scott Rudin, Sonia Friedman, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization |
 | executive producer | Sue Wagner |
 | producer | Barbara Whitman |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -1114,14 +1175,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kendall Booher |
 | Associate Company Manager | Holli Campbell |
-| Casting | Carrie Gardner |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A. |
 | Company Manager | Ashley Berman, Christopher Taggart |
+| General Manager | Joey+Parnes+Productions |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Andy Snyder, Matthew Troillett, Rick Miramontez |
+| Press Representative | Andy Snyder, DKC/O&M, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Lisa Dawn Cave, William Joseph Barnes |
 | Stage Manager | Devin Day |
@@ -1210,6 +1272,7 @@ After a sleepless night, Erik Blake has brought his family from Pennsylvania to 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Humans](https://en.wikipedia.org/wiki/The_Humans) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-humans-503915): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

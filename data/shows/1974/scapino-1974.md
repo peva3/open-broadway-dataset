@@ -135,7 +135,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Waiter"
+      performer: "Norman Abrams"
+      person_id: "85352"
+      covers: null
+      start: null
+      end: null
+    - character: "Giacinta, Zerbinetta"
+      performer: "Jenny Austen"
+      person_id: "54638"
+      covers: null
+      start: null
+      end: null
+    - character: "Ottavio, Leandro"
+      performer: "Alan Coates"
+      person_id: "1784"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvestro, Carlo, Headwaiter"
+      performer: "George Connolly"
+      person_id: "38537"
+      covers: null
+      start: null
+      end: null
+    - character: "Giacinta, Zerbinetta, Waitress"
+      performer: "Connie Forslund"
+      person_id: "19449"
+      covers: null
+      start: null
+      end: null
+    - character: "Argante, Geronte"
+      performer: "Hugh Hastings"
+      person_id: "47674"
+      covers: null
+      start: null
+      end: null
+    - character: "Scapino"
+      performer: "John Horn"
+      person_id: "57748"
+      covers: null
+      start: null
+      end: null
+    - character: "Ottavio, Leandro"
+      performer: "Phil Killian"
+      person_id: "89587"
+      covers: null
+      start: null
+      end: null
+    - character: "Giacinta, Zerbinetta"
+      performer: "Holly Villaire"
+      person_id: "47162"
+      covers: null
+      start: null
+      end: null
+    - character: "Ottavio, Leandro"
+      performer: "Glenn Walken"
+      person_id: "41005"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -145,6 +205,10 @@ people:
       person_id: "55467"
     - department: "music"
       role: "Incidental Music"
+      name: "Jim Dale"
+      person_id: "55467"
+    - department: "music"
+      role: "Incidental music by"
       name: "Jim Dale"
       person_id: "55467"
     - department: "writing"
@@ -177,6 +241,18 @@ people:
       person_id: "14402"
     - department: "design"
       role: "Lighting Design"
+      name: "David Watson"
+      person_id: "22406"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
       name: "David Watson"
       person_id: "22406"
   producers:
@@ -235,6 +311,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "George Connolly"
       person_id: "38537"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -365,10 +444,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -444,7 +521,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Argante, Geronte | Hugh Hastings | Understudy/Swing |
+| Giacinta, Zerbinetta | Holly Villaire | Understudy/Swing |
+| Giacinta, Zerbinetta | Jenny Austen | Understudy/Swing |
+| Giacinta, Zerbinetta, Waitress | Connie Forslund | Understudy/Swing |
+| Ottavio, Leandro | Alan Coates | Understudy/Swing |
+| Ottavio, Leandro | Glenn Walken | Understudy/Swing |
+| Ottavio, Leandro | Phil Killian | Understudy/Swing |
+| Scapino | John Horn | Understudy/Swing |
+| Sylvestro, Carlo, Headwaiter | George Connolly | Understudy/Swing |
+| Waiter | Norman Abrams | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -476,6 +564,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jim Dale |
+| Incidental music by | Jim Dale |
 | composer (incidental music) | Jim Dale |
 
 ## Direction and Choreography
@@ -490,8 +579,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carl Toms |
+| Costume Designer | Carl Toms |
 | Lighting Design | David Watson |
+| Lighting Designer | David Watson |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | costume designer | Carl Toms |
 | lighting designer | David Watson |
 
@@ -507,7 +599,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | George Connolly |
 | Circle in the Square General Press Representative | Merle Debuskey |
 | Company Manager | William Conn |
@@ -560,17 +652,17 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Scapino (play)](https://en.wikipedia.org/wiki/Scapino_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/scapino-3334): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

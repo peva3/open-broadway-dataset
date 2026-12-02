@@ -490,6 +490,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Archibald Craven"
+      performer: "Greg Zerkle"
+      person_id: "41925"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Romain Frugé"
+      person_id: "95568"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Priscilla Quinby"
+      person_id: "pbp-priscillaquinby"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Lennox"
+      performer: "Kimberly Mahon"
+      person_id: "63857"
+      covers: null
+      start: null
+      end: null
+    - character: "Colin"
+      performer: "Parker Conrad"
+      person_id: "pbp-parkerconrad"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha"
+      performer: "Amanda Naughton"
+      person_id: "4191"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily"
+      performer: "Laurie Gayle Stephenson"
+      person_id: "65187"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Albert Lennox"
+      performer: "Michael Brien Watson"
+      person_id: "pbp-michaelbrienwatson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -533,10 +581,34 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marsha Norman"
+      person_id: "74954"
+    - department: "music"
+      role: "Composer"
+      name: "Lucy Simon"
+      person_id: "70056"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William D Brohn"
+      person_id: "110457"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeanine Levenson"
+      person_id: "53917"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Frances Hodgson Burnett"
       person_id: "34670"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "choreographer"
       name: "Michael Lichtefeld"
@@ -617,6 +689,34 @@ people:
       role: "Assistant Sound Design"
       name: "Scott Sanders"
       person_id: "99053"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Joel Reynolds"
+      person_id: "56605"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -669,6 +769,15 @@ people:
     - role: "Original Producer"
       name: "Virginia Stage Company"
       person_id: "pbp-virginiastagecompany"
+    - role: "Producer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Associate Producer"
+      name: "Dorothy and Wendell Cherry"
+      person_id: "ibdbp-dorothyandwendellcherry"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -733,6 +842,18 @@ people:
     - role: "Stage Manager"
       name: "Elisabeth Farwell"
       person_id: "pbp-elisabethfarwell"
+    - role: "Company Manager"
+      name: "Sandy Carlson"
+      person_id: "98534"
+    - role: "Stage Manager"
+      name: "Francis Lombardi"
+      person_id: "ibdbp-francislombardi"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "Advertising Art and Graphics by"
+      name: "Doug Johnson"
+      person_id: "25588"
   orchestra:
     - instrument: "percussion"
       performer: "James Saporito"
@@ -865,6 +986,14 @@ people:
     - instrument: "Woodwinds"
       performer: "Don McGeen"
       person_id: "24038"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Jeanine Levenson"
+      person_id: "53917"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katharine Dennis"
+      person_id: "ibdbp-katharinedennis"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1484,7 +1613,7 @@ awards:
     result: "won"
     recipient: "Heidi Landesman"
     recipient_type: "person"
-    person_id: null
+    person_id: "44929"
     productions:
       - "The Secret Garden"
     production_ids:
@@ -1848,10 +1977,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1947,22 +2076,30 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alice; Claire; Martha; Rose | Betsy Friday | Understudy/Swing |
+| Archibald Craven | Greg Zerkle | Understudy/Swing |
 | Archibald Craven | Peter Samuel | Understudy/Swing |
 | Archibald Craven; Captain Albert Lennox | Gregory North | Understudy/Swing |
 | Archibald Craven; Dr. Neville Craven | Michael DeVries | Understudy/Swing |
 | Ayah; Mrs. Medlock; Mrs. Winthrop | Rebecca Judd | Understudy/Swing |
 | Ben | Drew Taylor | Understudy/Swing |
+| Captain Albert Lennox | Michael Brien Watson | Understudy/Swing |
 | Captain Albert Lennox; Dr. Neville Craven | Paul Jackel | Understudy/Swing |
 | Colin | Joel E Chaiken | Understudy/Swing |
+| Colin | Parker Conrad | Understudy/Swing |
 | Dickon; Fakir; Lieutenant Ian Shaw | Alec Timerman | Understudy/Swing |
 | Lieutenant Peter Wright; Major Holmes | Frank Di Pasquale | Understudy/Swing |
+| Lily | Laurie Gayle Stephenson | Understudy/Swing |
 | Lily | Nancy Johnston | Understudy/Swing |
 | Lily; Rose | Teresa De+Zarn | Understudy/Swing |
+| Martha | Amanda Naughton | Understudy/Swing |
+| Mary Lennox | Kimberly Mahon | Understudy/Swing |
 | Mary Lennox | Melody Kay | Understudy/Swing |
 | Swing; Alice; Ayah; Martha; Mrs. Winthrop | Jennifer Smith | Understudy/Swing |
 | Swing; Ben; Lieutenant Peter Wright; Major Holmes | Bill Nolte | Understudy/Swing |
 | Swing; Claire; Mrs. Medlock | Jane Seaman | Understudy/Swing |
 | Swing; Dickon; Fakir; Lieutenant Ian Shaw | Kevin Ligon | Understudy/Swing |
+| Understudy/Swing | Romain Frugé | Understudy/Swing |
+| Understudy/Swing | Priscilla Quinby | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1985,11 +2122,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Jeanine Tesori |
+| Associate Conductor | Jeanine Levenson, Jeanine Tesori |
+| Composer | Lucy Simon |
 | Conductor | Michael Kosarin |
+| Lyricist | Marsha Norman |
 | Music Orchestrator | William David Brohn |
 | Musical Director | Michael Kosarin |
+| Orchestrator | William D Brohn |
 | Vocal Arrangements | Michael Kosarin |
+| Vocal arrangements by | Michael Kosarin |
 | associate conductor | Jeanine Levenson |
 | composer | Lucy Simon |
 | lyricist | Marsha Norman |
@@ -2010,15 +2151,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Douglas Cox |
-| Assistant Scenic Design | Dennis Moyes, Judy Galin, Mark Fitzgibbons |
+| Assistant Scenic Design | Dennis Moyes, Joel Reynolds, Judy Galin, Mark Fitzgibbons |
 | Assistant Sound Design | Scott Sanders |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Robert DiNiro |
+| Hair Designer | Robert DiNiro |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Make-Up Design | Robert DiNiro |
+| Make-up Designer | Robert DiNiro |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Landesman |
 | Senior Assistant Scenic Designer | Joel Reynolds |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | make-up designer | Robert DiNiro |
@@ -2028,9 +2175,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | 126 Second Avenue Corporation, Dorothy Cherry, Margo Lion, Playhouse Square Center, Rhoda Mayerson, Wendell Cherry |
+| Associate Producer | 126 Second Avenue Corporation, Dorothy Cherry, Dorothy and Wendell Cherry, Margo Lion, Playhouse Square Center, Rhoda Mayerson, Wendell Cherry |
 | Original Producer | Virginia Stage Company |
-| Producer | Elizabeth Williams, Frederic H Mayerson, Heidi Ettinger, Jujamcyn Theaters, Rick Steiner, TV Asahi, The+Dodgers |
+| Producer | Dodger Productions, Elizabeth Williams, Frederic H Mayerson, Heidi Ettinger, Heidi Landesman, Jujamcyn Theaters, Rick Steiner, TV Asahi, The+Dodgers |
 | Senior Associate Producer | Greg C. Mosher |
 | associate producer | Rhoda Mayerson |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -2039,16 +2186,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Advertising Art and Graphics | Doug Johnson |
+| Advertising Art and Graphics by | Doug Johnson |
 | Casting | Wendy Ettinger |
-| Company Manager | Sandra Carlson |
+| Company Manager | Sandra Carlson, Sandy Carlson |
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
 | Press Representative | Adrian Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Perry Cline |
-| Stage Manager | Elisabeth Farwell, Frank Lombardi, Maximo Torres |
+| Stage Manager | Elisabeth Farwell, Francis Lombardi, Frank Lombardi, Maximo Torres |
 | advertising | Grey Entertainment & Media |
 | casting | Wendy Ettinger |
 | company manager | Sandy Carlson |
@@ -2065,10 +2213,10 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Jeffrey Carney |
 | Cello | Maria Kitsopoulous, Mark Shuman |
-| French Horn | Kaitilin Mahoney, Kate Dennis, Leise Anschuetz Paer |
+| French Horn | Kaitilin Mahoney, Kate Dennis, Katharine Dennis, Leise Anschuetz Paer |
 | Guitar | Kevin Kuhn |
 | Harp | Susan Jolles |
-| Keyboard | Jeanine Tesori |
+| Keyboard | Jeanine Levenson, Jeanine Tesori |
 | Percussion | James Saporito |
 | Trombone | Matt Finders |
 | Trumpet | Neil Balm |
@@ -2179,6 +2327,7 @@ This synopsis describes the original Broadway production; the reworked London pr
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Secret Garden (musical)](https://en.wikipedia.org/wiki/The_Secret_Garden_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-secret-garden-4640): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

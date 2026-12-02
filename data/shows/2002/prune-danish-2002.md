@@ -93,6 +93,22 @@ people:
       role: "Associate Sound Designer"
       name: "Douglas Graves"
       person_id: "25679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Traci Klainer"
+      person_id: "106052"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Patterson"
+      person_id: "79053"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Douglas Graves"
+      person_id: "25679"
   producers:
     - role: "producer"
       name: "Jon Stoll"
@@ -103,6 +119,9 @@ people:
     - role: "Producer"
       name: "Jon Stoll"
       person_id: "59067"
+    - role: "Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
   crew:
     - role: "production stage manager"
       name: "Don Myers"
@@ -134,6 +153,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,10 +312,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Michael Patterson |
 | Associate Lighting Designer | Michael Patterson |
+| Associate Sound Design | Douglas Graves |
 | Associate Sound Designer | Douglas Graves |
 | Lighting Design | Traci Klainer |
+| Lighting Designer | Traci Klainer |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | associate lighting designer | Michael Patterson |
 | associate sound designer | Douglas Graves |
 | lighting designer | Traci Klainer |
@@ -304,14 +330,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Jyll Rosenfeld |
-| Producer | Jon Stoll |
+| Producer | Jon Stoll, Jyll Rosenfeld |
 | producer | Jon Stoll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Laura Janik Cronin |
 | General Manager | Joseph Harris |
 | General Press Representative | Larry Weinberg |
@@ -379,4 +405,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/prune-danish-13420): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

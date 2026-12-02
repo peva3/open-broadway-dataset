@@ -203,6 +203,18 @@ people:
       role: "Lighting Design"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Hunt"
+      person_id: "89233"
   producers:
     - role: "producer"
       name: "Martin Lee"
@@ -229,6 +241,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,8 +377,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Peter Hunt |
+| Lighting Designer | Peter Hunt |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Ann Roth |
 | lighting designer | Peter Hunt |
 | scenic designer | Will Steven Armstrong |
@@ -379,7 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Kenneth Mays |
 | Stage Manager | Chet Leaming |
 | stage manager | Chet Leaming |
@@ -423,3 +441,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wayward-stork-3280): opening-night credits, orchestra and understudies.

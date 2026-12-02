@@ -169,6 +169,22 @@ people:
       role: "Miss Brooks' Hairstyle"
       name: "Kenneth"
       person_id: "pbp-kenneth"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Munn"
+      person_id: "105527"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Miss Brooks' hairstyle by"
+      name: "Kenneth (at Lilly Daché)"
+      person_id: "ibdbp-kennethatlillydache"
   producers:
     - role: "producer"
       name: "Mel Weiser"
@@ -216,6 +232,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "General Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,9 +382,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Miss Brooks' Hairstyle | Kenneth |
+| Miss Brooks' hairstyle by | Kenneth (at Lilly Daché) |
 | Scenic Design | Tom Munn |
+| Scenic Designer | Tom Munn |
 | costume designer | Noel Taylor |
 | lighting designer | John Gleason |
 | scenic designer | Tom Munn |
@@ -378,9 +404,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | General Manager | Richard Seader |
-| General Press Representative | Bill Doll &amp; Company, Inc. |
+| General Press Representative | Bill Doll & Company, Inc., Bill Doll &amp; Company, Inc. |
 | Press Representative | Midori Lederer |
 | Production Stage Manager | Harry Young |
 | Stage Manager | Andy M Rasbury |
@@ -435,4 +461,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brightower-3317): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

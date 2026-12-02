@@ -121,6 +121,14 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Don Herbert"
@@ -134,6 +142,9 @@ people:
     - role: "Producer"
       name: "Don Herbert"
       person_id: "23989"
+    - role: "Producer"
+      name: "Theatre Guild Productions, Inc."
+      person_id: "ibdbp-theatreguildproductionsinc"
   crew:
     - role: "press representative"
       name: "Joe Wolhandler"
@@ -150,6 +161,9 @@ people:
     - role: "Press Representative"
       name: "Marianne MacKay"
       person_id: "73284"
+    - role: "Stage Manager"
+      name: "Wally Englehardt"
+      person_id: "108874"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -270,7 +284,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julia Sze |
+| Costume Designer | Julia Sze |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | costume designer | Julia Sze |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | J Hutchinson Scott |
@@ -279,7 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Don Herbert, Peter Bridge, The Theatre Guild |
+| Producer | Don Herbert, Peter Bridge, The Theatre Guild, Theatre Guild Productions, Inc. |
 | producer | Don Herbert |
 
 ## Stage Crew
@@ -287,7 +303,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Joe Wolhandler, Marianne MacKay |
-| Stage Manager | Wallace Engelhardt |
+| Stage Manager | Wallace Engelhardt, Wally Englehardt |
 | press representative | Joe Wolhandler |
 | stage manager | Wallace Engelhardt |
 
@@ -329,3 +345,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/help-stamp-out-marriage-3289): opening-night credits, orchestra and understudies.

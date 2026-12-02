@@ -60,6 +60,10 @@ people:
       role: "Incidental Music"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "writing"
       role: "playwright"
       name: "Aleksei Arbuzov"
@@ -98,6 +102,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ken Billington"
       person_id: "63139"
   producers:
@@ -162,6 +178,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -267,6 +286,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Charles Gross |
+| Incidental music by | Charles Gross |
 | composer (incidental music) | Charles Gross |
 | lyricist | Ian Kellam |
 
@@ -282,8 +302,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ann Roth |
 | lighting designer | Ken Billington |
 | scenic designer | Oliver Smith |
@@ -306,7 +329,7 @@ No guest appearances recorded.
 | Company Manager | James Awe |
 | General Manager | Ralph Roseman |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Marc Schlackman, Stephen Nasuta |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
@@ -360,3 +383,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/do-you-turn-somersaults-4035): opening-night credits, orchestra and understudies.

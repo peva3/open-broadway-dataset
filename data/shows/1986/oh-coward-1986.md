@@ -133,6 +133,26 @@ people:
       role: "Hair Design"
       name: "Paul Warden"
       person_id: "88076"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Warden"
+      person_id: "88076"
   producers:
     - role: "producer"
       name: "Raymond J Greenwald"
@@ -183,10 +203,24 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Bass"
       performer: "Raymond Kilday"
       person_id: "91742"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "David Cox"
+      person_id: "ibdbp-davidcox"
       chair: null
   replacements: []
   guest_appearances: []
@@ -396,9 +430,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Hair Design | Paul Warden |
+| Hair Designer | Paul Warden |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | costume designer | David Toser |
 | hair designer | Paul Warden |
 | lighting designer | F Mitchell Dana |
@@ -417,10 +455,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Myers  Teschner |
 | General Manager | Sylrich Management |
-| General Press Representative | Jeffrey Richards |
+| General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Andrew Burgreen |
 | Stage Manager | Jim Woolley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -434,7 +472,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
+| Drums/Percussion | David Cox |
 
 ## Other Credits
 
@@ -496,5 +535,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh, Coward!](https://en.wikipedia.org/wiki/Oh%2C_Coward%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-coward-4431): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

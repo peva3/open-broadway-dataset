@@ -162,6 +162,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "assistant to the producer"
       name: "Malcolm Wells"
@@ -175,6 +187,9 @@ people:
     - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Assistant to the Producer"
+      name: "Malcolm Wells"
+      person_id: "71793"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -218,6 +233,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -333,10 +351,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -418,8 +436,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Boris Aronson |
+| Costume Designer | Boris Aronson |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | lighting designer | Paul Morrison |
 | scenic designer | Boris Aronson |
 
@@ -427,6 +448,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Malcolm Wells |
 | Producer | Robert Whitehead |
 | assistant to the producer | Malcolm Wells |
 | producer | Robert Whitehead |
@@ -436,7 +458,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Casting | Terry Fay |
 | General Manager | Oscar E Olesen |
 | General Press Representative | James D Proctor |
@@ -505,5 +527,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-price-morosco-theatre-vault-0000002405): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-price-3123): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

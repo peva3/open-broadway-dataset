@@ -180,6 +180,26 @@ people:
       role: "Miss Leigh's Make-Up"
       name: "Mr. Vincent"
       person_id: "pbp-mrvincent"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Miss Leigh's Hairstyle by"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
+    - department: "design"
+      role: "Miss Leigh's Makeup by"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
   producers:
     - role: "producer (in association with)"
       name: "Barnard S Straus"
@@ -233,6 +253,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -360,10 +389,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Miss Leigh's Hairstyle | Mr. Vincent |
+| Miss Leigh's Hairstyle by | Mr. Vincent |
 | Miss Leigh's Make-Up | Mr. Vincent |
+| Miss Leigh's Makeup by | Mr. Vincent |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Jennifer Tipton |
 | poster designer | David Edward Byrd |
@@ -383,11 +417,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Andrew Bloch |
 | Company Manager | James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Betty Lee Hunt |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Andrew Bloch |
 | company manager | James Mennen |
@@ -438,3 +472,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/murder-among-friends-3780): opening-night credits, orchestra and understudies.

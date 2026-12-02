@@ -385,6 +385,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Daisy Hilton"
+      performer: "Lauren Kennedy"
+      person_id: "65076"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -420,8 +426,20 @@ people:
       role: "Vocal Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bill Russell"
+      person_id: "11261"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "bookwriter"
+      name: "Bill Russell"
+      person_id: "11261"
+    - department: "writing"
+      role: "Book Writer"
       name: "Bill Russell"
       person_id: "11261"
     - department: "direction"
@@ -540,6 +558,30 @@ people:
       role: "Assistant Sound Design"
       name: "JR Conklin"
       person_id: "49976"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Maria Verel"
+      person_id: "73166"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tom Sarr"
+      person_id: "ibdbp-tomsarr"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -565,6 +607,9 @@ people:
     - role: "Associate Producer"
       name: "Ginger Montel"
       person_id: "40619"
+    - role: "Producer"
+      name: "Joseph Nederlander"
+      person_id: "59880"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -617,6 +662,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Production Props"
+      name: "Laura Koch"
+      person_id: "64949"
   orchestra:
     - instrument: "trumpet"
       performer: "Bob Millikan"
@@ -761,6 +815,26 @@ people:
     - instrument: "Bass"
       performer: "Douglas Romoff"
       person_id: "25739"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Lawrence Feldman"
+      person_id: "65291"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
       chair: null
   replacements: []
   guest_appearances: []
@@ -987,10 +1061,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1075,6 +1149,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Daisy Hilton | Lauren Kennedy | Understudy/Swing |
 | Daisy Hilton | Lauren Kennedy Brady | Understudy/Swing |
 | Jake | Todd Hunter | Understudy/Swing |
 | Swing | J Robert Spencer | Understudy/Swing |
@@ -1100,8 +1175,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Lawrence Yurman |
 | Composer | Henry Krieger |
+| Lyricist | Bill Russell |
 | Musical Director | David Chase |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | Vocal Arrangements | David Chase |
 | composer | Henry Krieger |
 | musical director | David Chase |
@@ -1123,14 +1200,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | James Vermeulen, Jeffrey Whitsett |
-| Assistant Scenic Design | Atkin Pace, Doug Houzti, Thomas Peter Sarr |
+| Assistant Scenic Design | Atkin Pace, Doug Houzti, Thomas Peter Sarr, Tom Sarr |
 | Assistant Sound Design | JR Conklin |
 | Associate Costume Design | Patrick Wiley, Scott Traugott |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-up Designer | Maria Verel |
 | Original Make-Up Design | Maria Verel |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Tom Clark |
+| Sound Designer | Tom Clark |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Thomas Peter Sarr |
 | assistant sound designer | JR Conklin |
@@ -1146,7 +1228,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ginger Montel |
-| Producer | Emanuel Azenberg, Herschel Waxman, Janice McKenna, Joseph Z. Nederlander, Scott Nederlander |
+| Producer | Emanuel Azenberg, Herschel Waxman, Janice McKenna, Joseph Nederlander, Joseph Z. Nederlander, Scott Nederlander |
 | associate producer | Ginger Montel |
 | producer | Herschel Waxman |
 
@@ -1154,12 +1236,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Tim Hudson |
 | Assistant Stage Manager | Rebecca C Monroe |
 | Casting | Johnson Liff Associates |
 | General Manager | Abbie M Strassler, John S Corker |
 | General Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Bill Evans +Associates |
+| Production Props | Laura Koch |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Maximo Torres |
 | advertising | Inc. Serino Coyne |
@@ -1184,8 +1268,9 @@ No guest appearances recorded.
 | Keyboards | Lawrence Yurman, Philip Fortenberry |
 | Percussion | Eric Kivnick |
 | Trombone | Jack Schatz, Larry Farrell |
-| Trumpet | Earl Gardner, Glenn Drewes, Robert Millikan |
+| Trumpet | Bob Millikan, Earl Gardner, Glenn Drewes, Robert Millikan |
 | Violin | Jonathan Kass, Mary Rowell, Nancy Reed, Paul Woodiel |
+| Woodwind | Dennis Anderson, Edward Salkin, Lawrence Feldman, Roger Rosenberg |
 | Woodwinds | Dennis Anderson, Edward Salkin, Lawrence Feldman, Roger Rosenberg |
 | bass | Robert Renino |
 | cello | Clay C Ruede |
@@ -1281,6 +1366,7 @@ The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a We
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side Show (musical)](https://en.wikipedia.org/wiki/Side_Show_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/side-show-4755): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

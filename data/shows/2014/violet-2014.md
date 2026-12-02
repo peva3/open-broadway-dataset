@@ -252,6 +252,30 @@ people:
       role: "Co-Orchestrations"
       name: "Buryl Red"
       person_id: "13588"
+    - department: "music"
+      role: "Composer"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Crawley"
+      person_id: "12825"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Rafter"
+      person_id: "79089"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Rick Bassett"
+      person_id: "93309"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Buryl Red"
+      person_id: "13588"
     - department: "writing"
       role: "bookwriter"
       name: "Brian Crawley"
@@ -260,6 +284,10 @@ people:
       role: "source material (based on short story)"
       name: "Doris Betts"
       person_id: "24622"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Brian Crawley"
+      person_id: "12825"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -332,6 +360,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeffrey Page"
+      person_id: "54334"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -396,6 +432,54 @@ people:
       role: "Assistant Set Designer"
       name: "Tim McMath"
       person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Abigail Hahn"
+      person_id: "ibdbp-abigailhahn"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Christopher Heilman"
+      person_id: "pbp-christopherheilman"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Andrew Mannion"
+      person_id: "pbp-andrewmannion"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Timothy McMath"
+      person_id: "ibdbp-timothymcmath"
   producers:
     - role: "producer (in association with)"
       name: "Barry Weissler"
@@ -467,6 +551,27 @@ people:
     - role: "Stage Manager"
       name: "Shelley Miles"
       person_id: "pbp-shelleymiles"
+    - role: "\"Violet\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
   orchestra:
     - instrument: "Bass"
       performer: "Leo Huppert"
@@ -491,6 +596,14 @@ people:
     - instrument: "Violin"
       performer: "Justin Smith"
       person_id: "61600"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Matt Hinkley"
+      person_id: "76587"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -851,10 +964,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -945,8 +1058,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Jason Michael Webb |
 | Co-Orchestrations | Buryl Red, Joseph Joubert, Rick Bassett |
+| Composer | Jeanine Tesori |
 | Conductor | Michael Rafter |
+| Lyricist | Brian Crawley |
 | Music Director | Michael Rafter |
+| Music orchestrated by | Buryl Red, Joseph Joubert, Rick Bassett |
+| Musical Director | Michael Rafter |
 | composer | Jeanine Tesori |
 | musical director | Michael Rafter |
 | orchestrator (original) | Buryl Red |
@@ -957,8 +1074,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Ilana Ransom Toeplitz |
 | Assistant to the Choreographer | Oneika Phillips |
-| Choreographer | Jeffrey L. Page |
+| Choreographer | Jeffrey L. Page, Jeffrey Page |
 | Director | Leigh Silverman |
+| Founding Director | Gene Feist |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Managing Director | Greg Backstrom |
@@ -978,15 +1096,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Andrew Mannion, Christopher Heilman, Timothy McMath |
 | Assistant Set Designer | Andrew Mannion, Christopher Heilman, Tim McMath |
+| Associate Costume Design | Abigail Hahn |
 | Associate Costume Designer | Abby Hahn |
+| Associate Lighting Design | Tess James |
 | Associate Lighting Designer | Tess James |
+| Associate Sound Design | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Design | Clint Ramos |
+| Costume Designer | Clint Ramos |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Mark Barton |
+| Lighting Designer | Mark Barton |
 | Make-up Design | Dave Bova |
+| Make-up Designer | Dave Bova |
+| Scenic Designer | David Zinn |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | costume designer | Clint Ramos |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Mark Barton |
@@ -1006,13 +1134,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "Violet" General Manager | Denise Cooper |
 | <i>Violet</i> General Manager | Denise Cooper |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Props | Julie Sandy |
 | Production Stage Manager | Kristen Harris, Robert Witherow |
 | Roundabout General Manager | Sydney Beers |
@@ -1027,6 +1157,7 @@ No guest appearances recorded.
 | Cello | Emily Brausa |
 | Drums | Sean McDaniel |
 | Guitar | Matt Hinkley, Sean Driscoll |
+| Guitars | Matt Hinkley, Sean Driscoll |
 | Violin | Justin Smith |
 
 ## Other Credits
@@ -1115,6 +1246,7 @@ The music hall singer, the landlady and the hooker cap the evening with a trio a
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Violet (musical)](https://en.wikipedia.org/wiki/Violet_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/violet-495831): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

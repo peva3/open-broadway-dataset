@@ -90,6 +90,18 @@ people:
       role: "Incidental Music"
       name: "Paul Epstein"
       person_id: "pbp-paulepstein"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bob Israel"
+      person_id: "12038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Epstein"
+      person_id: "pbp-paulepstein"
+    - department: "music"
+      role: "Incidental music orchestrated by"
+      name: "William D Brohn"
+      person_id: "110457"
     - department: "writing"
       role: "playwright"
       name: "Bernard Sabath"
@@ -132,6 +144,18 @@ people:
       person_id: "54620"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Nelson"
       person_id: "93005"
   producers:
@@ -178,6 +202,9 @@ people:
     - role: "Press Representative"
       name: "William Schelble"
       person_id: "111459"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -347,7 +374,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bob Israel, Paul Epstein |
+| Incidental music by | Bob Israel, Paul Epstein |
 | Incidental music orchestrated | William David Brohn |
+| Incidental music orchestrated by | William D Brohn |
 | composer (incidental music) | Bob Israel |
 
 ## Direction and Choreography
@@ -363,8 +392,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | R Michael Miller |
+| Scenic Designer | Michael Miller |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Richard Nelson |
 | scenic designer | "ii" Michael Miller |
@@ -384,7 +416,7 @@ No guest appearances recorded.
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
 | Press Representative | William Schelble |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Carol Klein |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square senior press agent | Merle Debuskey |
@@ -443,4 +475,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boys-in-autumn-4412): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

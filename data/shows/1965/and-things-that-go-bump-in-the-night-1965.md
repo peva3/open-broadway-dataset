@@ -168,6 +168,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Katzka Berne Productions"
@@ -331,8 +343,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | costume designer | Noel Taylor |
 | lighting designer | Jules Fisher |
 | scenic designer | Ed Wittstein |
@@ -393,3 +408,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [And Things That Go Bump in the Night](https://en.wikipedia.org/wiki/And_Things_That_Go_Bump_in_the_Night) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/and-things-that-go-bump-in-the-night-3237): opening-night credits, orchestra and understudies.

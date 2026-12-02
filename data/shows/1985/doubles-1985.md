@@ -241,7 +241,7 @@ people:
       person_id: "4423"
     - role: "General Manager"
       name: "Richard Horner Associates, Ltd."
-      person_id: "pbp-richardhornerassociatesltd"
+      person_id: "ibdbp-richardhornerassociatesltd"
     - role: "General Manager"
       name: "Richard Horner"
       person_id: "92828"

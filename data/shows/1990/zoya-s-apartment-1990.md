@@ -196,10 +196,18 @@ people:
       role: "Incidental Music"
       name: "Gregory Gobernik"
       person_id: "41972"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Gregory Gobernik"
+      person_id: "41972"
     - department: "writing"
       role: "Writer"
       name: "Mikhael Bulgakov"
       person_id: "79661"
+    - department: "writing"
+      role: "Writer"
+      name: "Mikhail Bulgakov"
+      person_id: "ibdbp-mikhailbulgakov"
     - department: "direction"
       role: "director"
       name: "Boris A Morozov"
@@ -252,6 +260,18 @@ people:
       role: "Hair and Wig Design"
       name: "Linda Rice"
       person_id: "67813"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Linda Rice"
+      person_id: "67813"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -302,6 +322,21 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Assistant Stage Manager"
+      name: "Zoya Wyeth"
+      person_id: "112642"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Casting Associate"
+      name: "Jessica Gilburne"
+      person_id: "ibdbp-jessicagilburne"
+    - role: "Casting Associate"
+      name: "Arnold Mungioli"
+      person_id: "ibdbp-arnoldmungioli"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,6 +503,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Gregory Gobernik |
+| Incidental music by | Gregory Gobernik |
 | composer (incidental music) | Gregory Gobernik |
 
 ## Direction and Choreography
@@ -486,9 +522,12 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design Based on Original Designs by | Tatiana Gleboya |
 | Hair and Wig Design | Linda Rice |
+| Hair and Wig Designer | Linda Rice |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Scenic Design | James Morgan |
 | Scenic Design Based on Original Designs by | Josef Sumbatsivily |
+| Scenic Designer | James Morgan |
 | hair and wig designer | Linda Rice |
 | lighting designer | Mary Jo Dondlinger |
 | scenic designer | James Morgan |
@@ -505,8 +544,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | The Golden Group |
-| Assistant Stage Manager | Zoya Kachadurian |
+| Assistant Stage Manager | Zoya Kachadurian, Zoya Wyeth |
 | Casting | Hughes / Moss Casting |
+| Casting Associate | Arnold Mungioli, Jessica Gilburne |
+| Circle in the Square Press Representative | Leo Stern |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Wm. Hare |
@@ -576,4 +618,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/zoyas-apartment-4326): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

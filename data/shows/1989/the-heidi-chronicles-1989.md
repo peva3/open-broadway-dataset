@@ -252,6 +252,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Heidi Holland"
+      performer: "Brooke Adams"
+      person_id: "13064"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill, Debbie, Lisa, Fran, Molly, Betsy, April, Becky, Clara, Denise"
+      performer: "Theresa McElwee"
+      person_id: "pbp-theresamcelwee"
+      covers: null
+      start: null
+      end: null
+    - character: "Heidi Holland, Susan Johnston"
+      performer: "Christine Mitges"
+      person_id: "ibdbp-christinemitges"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -331,6 +349,34 @@ people:
       role: "Lighting Design Associate"
       name: "Mimi Jordan Sherin"
       person_id: "80178"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall Harrington"
+      person_id: "109665"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -396,6 +442,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -684,10 +736,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -760,7 +812,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | April; Becky; Betsy; Clara; Debbie; Denise; Fran; Jill; Lisa; Molly | Amanda Carlin | Understudy/Swing |
 | Chris Boxer; Mark; Peter Patrone; Ray; Scoop Rosenbaum; TV Attendant; Waiter | Stephen Stout | Understudy/Swing |
+| Heidi Holland | Brooke Adams | Understudy/Swing |
+| Heidi Holland, Susan Johnston | Christine Mitges | Understudy/Swing |
 | Heidi Holland; Susan Johnston | Laura Hicks | Understudy/Swing |
+| Jill, Debbie, Lisa, Fran, Molly, Betsy, April, Becky, Clara, Denise | Theresa McElwee | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -791,12 +846,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
+| Hair Designer | Randy Houston Mercer |
 | Lighting Design | Pat Collins |
 | Lighting Design Associate | Mimi Jordan Sherin |
+| Lighting Designer | Pat Collins |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall Harrington |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Pat Collins |
 | projection designer | Wendall Harrington |
@@ -817,11 +879,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Daniel Swee |
 | Company Manager | Florie Seery |
 | General Manager | James Walsh |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Representative | Marc Thibodeau |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Mary Fran Loftus, Peter B Mumford |
@@ -907,5 +969,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heidi-chronicles-4538): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

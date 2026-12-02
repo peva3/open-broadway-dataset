@@ -189,6 +189,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "scenic designer"
       name: "Andrew Jackness"
@@ -223,6 +227,26 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Ms. Worth's and Ms. Murphy's wigs by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Designer"
       name: "Charles LoPresto"
       person_id: "16654"
   producers:
@@ -261,6 +285,9 @@ people:
       name: "William Conn"
       person_id: "110412"
     - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Circle in the Square Press Representative"
       name: "David Roggensack"
       person_id: "22206"
   orchestra: []
@@ -396,6 +423,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Austin Pendleton |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -407,10 +435,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Ms. Worth's and Ms. Murphy's Wigs | Paul Huntley |
+| Ms. Worth's and Ms. Murphy's wigs by | Paul Huntley |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Wig Design | Charles LoPresto |
+| Wig Designer | Charles LoPresto |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Paul Gallo |
 | scenic designer | Andrew Jackness |
@@ -428,6 +461,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Randall Brooks |
@@ -482,3 +516,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [John Gabriel Borkman](https://en.wikipedia.org/wiki/John_Gabriel_Borkman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/john-gabriel-borkman-4084): opening-night credits, orchestra and understudies.

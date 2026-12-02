@@ -194,6 +194,18 @@ people:
       role: "Lighting Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eileen Diss"
+      person_id: "28741"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
@@ -213,6 +225,9 @@ people:
     - role: "Producer"
       name: "Lester Osterman Productions"
       person_id: "66857"
+    - role: "Producer"
+      name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
+      person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -368,10 +383,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -452,8 +467,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Neil Peter Jampolis |
+| Costume Designer | Neil Peter Jampolis |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Eileen Diss |
+| Scenic Designer | Eileen Diss |
 | assistant costume designer | Michelle Matland |
 | assistant scenic designer | Kevin Judge |
 | assistant sound designer | David S Baker |
@@ -469,7 +487,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lester Osterman Productions |
+| Producer | Lester Osterman Productions, Lester Osterman Productions (Lester Osterman, Richard Horner) |
 | assistant producer | SD Wagner |
 | associate producer | Tommy DeMaio |
 | exexutive producer | Joey Parnes |
@@ -546,5 +564,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Butley (play)](https://en.wikipedia.org/wiki/Butley_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/butley-morosco-theatre-vault-0000002398): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/butley-3098): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

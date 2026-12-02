@@ -73,6 +73,14 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Julia Trevelyan Oman"
+      person_id: "61039"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "David Susskind"
@@ -90,6 +98,15 @@ people:
     - role: "Production Stage Manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Stage Manager"
+      name: "Lynn Montgomery"
+      person_id: "70459"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Schwartz"
+      person_id: "75354"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -216,7 +233,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Julia Trevelyan Oman |
+| Scenic Designer | Julia Trevelyan Oman |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Julia Trevelyan Oman |
 
@@ -231,7 +250,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman, Martin Schwartz |
 | Production Stage Manager | Porter Van Zandt |
+| Stage Manager | Lynn Montgomery |
 | production stage manager | Porter Van Zandt |
 
 ## Orchestra
@@ -277,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brief Lives (play)](https://en.wikipedia.org/wiki/Brief_Lives_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brief-lives-3105): opening-night credits, orchestra and understudies.

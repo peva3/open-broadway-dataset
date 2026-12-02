@@ -165,6 +165,18 @@ people:
       role: "Costume Design"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
   producers:
     - role: "producer (in association with)"
       name: "Arnold Moss"
@@ -206,6 +218,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -342,8 +357,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Marvin Reiss |
+| Lighting Designer | Marvin Reiss |
 | Scenic Design | Marvin Reiss |
+| Scenic Designer | Marvin Reiss |
 | costume designer | Patricia Zipprodt |
 | scenic designer | Marvin Reiss |
 | special effects designer | Otto Luening |
@@ -361,7 +379,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Paul Groll |
-| Press Representative | Bernard Simon, Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Bernard Simon, Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Marshall Young |
 | Stage Manager | M'el Dowd, William Ball |
 | press representative | Bernard Simon |
@@ -418,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Back to Methuselah](https://en.wikipedia.org/wiki/Back_to_Methuselah) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/back-to-methuselah-2682): opening-night credits, orchestra and understudies.

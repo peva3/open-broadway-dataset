@@ -105,6 +105,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Biggie, Fred Santora"
+      performer: "Nick La Padula"
+      person_id: "84682"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,6 +156,22 @@ people:
       person_id: "100687"
     - department: "design"
       role: "Hairstyles"
+      name: "Paul Matthews"
+      person_id: "pbp-paulmatthews"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - department: "design"
+      role: "Hairstyles by"
       name: "Paul Matthews"
       person_id: "pbp-paulmatthews"
   producers:
@@ -363,10 +385,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -412,6 +434,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Biggie, Fred Santora | Nick La Padula | Understudy/Swing |
 | Biggie; Fred Santora | Nicholas La Padula | Understudy/Swing |
 | Jobby Rosen; Tommy Bardino | George Poulos | Understudy/Swing |
 | Mac | Ron Ryan | Understudy/Swing |
@@ -440,9 +463,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Hairstyles | Paul Matthews |
+| Hairstyles by | Paul Matthews |
 | Lighting Design | Spencer Mosse |
+| Lighting Designer | Spencer Mosse |
 | Scenic Design | Robert U Taylor |
+| Scenic Designer | Robert U Taylor |
 | costume designer | Judy Dearing |
 | lighting designer | Spencer Mosse |
 | scenic designer | Robert U Taylor |
@@ -525,5 +552,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lamppost-reunion-3757): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

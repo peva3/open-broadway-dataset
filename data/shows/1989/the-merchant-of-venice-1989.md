@@ -366,6 +366,10 @@ people:
       role: "Incidental Music"
       name: "Robert Lockhart"
       person_id: "94436"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Lockhart"
+      person_id: "94436"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -416,6 +420,22 @@ people:
       person_id: "84161"
     - department: "design"
       role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Chris Dyer"
+      person_id: "17698"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Chris Dyer"
+      person_id: "17698"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Designer"
       name: "Paul Arditti"
       person_id: "87427"
   producers:
@@ -480,6 +500,18 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Casting Consultant"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "Advertising"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
   orchestra:
     - instrument: "Violin"
       performer: "Christina Sunnerstam"
@@ -714,10 +746,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -823,6 +855,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Robert Lockhart |
+| Incidental music by | Robert Lockhart |
 | composer (incidental music) | Robert Lockhart |
 
 ## Direction and Choreography
@@ -839,9 +872,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Chris Dyer |
+| Costume Designer | Chris Dyer |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Chris Dyer |
+| Scenic Designer | Chris Dyer |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | costume designer | Chris Dyer |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Paul Arditti |
@@ -862,10 +899,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
-| Casting Consultant | Johnson Liff Associates |
-| General Manager | Joseph P. Harris Associates |
+| Advertising | Lawrence Weiner And Associates, Weiner Associates |
+| Casting Consultant | Johnson Liff  Zerman, Johnson Liff Associates |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | The Joshua Ellis Office |
+| Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Charles Kindl |
 | advertising | Lawrence Weiner And Associates |
@@ -953,6 +991,7 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merchant-of-venice-4551): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

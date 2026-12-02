@@ -191,6 +191,15 @@ people:
     - role: "Marketing Direction"
       name: "Kristy Maple"
       person_id: "pbp-kristymaple"
+    - role: "General Manager"
+      name: "Alchemy Production Group"
+      person_id: "2346"
+    - role: "Casting"
+      name: "Kerry Barden, C.S.A"
+      person_id: "ibdbp-kerrybardencsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -355,12 +364,12 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | AKA |
-| Casting | Barden/Schnee Casting, Kerry Barden |
+| Casting | Barden/Schnee Casting, Kerry Barden, Kerry Barden, C.S.A |
 | Company Manager | Lauren Tucker |
-| General Manager | Alchemy Production Group LLC |
+| General Manager | Alchemy Production Group, Alchemy Production Group LLC |
 | General Press Representative | Aperture Public Relations |
 | Marketing Direction | Kristy Maple |
-| Press Representative | Adrian Bryan Brown, Lana Picciano |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Lana Picciano |
 | Production Stage Manager | Angelo Fraboni |
 | general manager | Alchemy Production Group |
 
@@ -425,4 +434,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Celebrity Autobiography: In Their Own Words](https://en.wikipedia.org/wiki/Celebrity_Autobiography%3A_In_Their_Own_Words) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/celebrity-autobiographymarquis-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/celebrity-autobiography-520492): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

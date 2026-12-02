@@ -180,6 +180,14 @@ people:
       role: "Musical Supervisor"
       name: "Milton Setzer"
       person_id: "80137"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Richard Bellis"
+      person_id: "92512"
+    - department: "music"
+      role: "Conductor"
+      name: "Milton Setzer"
+      person_id: "80137"
     - department: "writing"
       role: "source material (based on magic)"
       name: "Harry Blackstone"
@@ -200,6 +208,10 @@ people:
       role: "Choreographer"
       name: "Kevin Carlisle"
       person_id: "63606"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Betty Brawley"
+      person_id: "10500"
     - department: "design"
       role: "magic (production designer)"
       name: "Jack Hart"
@@ -228,6 +240,18 @@ people:
       role: "Magic Production Designer"
       name: "Jack Hart"
       person_id: "50311"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Inc. Columbia Artist Theatricals"
@@ -238,6 +262,9 @@ people:
     - role: "Producer"
       name: "Blackstone Magik Enterprises, inc."
       person_id: "pbp-blackstonemagikenterprisesinc"
+    - role: "Producer"
+      name: "Columbia Artist Theatricals, Inc."
+      person_id: "ibdbp-columbiaartisttheatricalsinc"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -272,6 +299,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Hans Hortig"
+      person_id: "43107"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -424,7 +457,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Milton Setzer |
 | Music Orchestrations | Richard Bellis |
+| Music orchestrated by | Richard Bellis |
 | Musical Supervisor | Milton Setzer |
 | composer (additional music) | Michael Valente |
 | conductor | Milton Setzer |
@@ -434,6 +469,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Betty Brawley |
 | Choreographer | Kevin Carlisle |
 | Director | Kevin Carlisle |
 | assistant to the director | Betty Brawley |
@@ -444,9 +480,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Winn Morton |
+| Costume Designer | Winn Morton |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Magic Production Designer | Jack Hart |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | costume designer | Winn Morton |
 | lighting designer | Martin Aronstein |
 | magic (production designer) | Jack Hart |
@@ -455,15 +494,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Blackstone Magik Enterprises, inc., The Columbia Concerts Corporation |
+| Producer | Blackstone Magik Enterprises, inc., Columbia Artist Theatricals, Inc., The Columbia Concerts Corporation |
 | producer | Inc. Columbia Artist Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Stephen Nimmer |
+| Company Manager | Hans Hortig |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Alpert  LeVine |
 | Production Stage Manager | Sam Clester |
@@ -532,4 +572,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blackstone-3955): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

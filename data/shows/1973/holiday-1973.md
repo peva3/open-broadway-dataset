@@ -159,6 +159,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nick Potter"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,6 +216,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "ibdbp-paulhuntleyproductionsinc"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -269,6 +291,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -383,6 +408,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Johnny Case | David Dukes | Understudy/Swing |
 | Ned Seton | Nicholas Hormann | Understudy/Swing |
 | Nick Potter | Val Mayer | Understudy/Swing |
+| Nick Potter | Valentine Mayer | Understudy/Swing |
 | Seton Cram | Peter Friedman | Understudy/Swing |
 
 ## Cast Replacements
@@ -409,9 +435,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley Productions, Inc. |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | costume designer | Donald Brooks |
 | hair and wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ken Billington |
@@ -428,7 +458,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant General Manager | John Wessel |
 | Assistant Press Representative | Bill Evans |
 | Assistant Stage Manager | Val Mayer |
@@ -494,3 +524,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holiday (play)](https://en.wikipedia.org/wiki/Holiday_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/holiday-ethel-barrymore-theatre-vault-0000004332): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/holiday-3667): opening-night credits, orchestra and understudies.

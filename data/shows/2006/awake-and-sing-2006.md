@@ -310,6 +310,46 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ben Krall"
       person_id: "9236"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter John Still"
+      person_id: "89254"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mikiko Suzuki"
+      person_id: "79668"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -369,6 +409,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -780,10 +826,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -880,15 +926,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell, Michael Zecker |
 | Assistant Costume Designer | David Newell, Michael Zecker |
+| Assistant Lighting Design | Ben Krall |
 | Assistant Lighting Designer | Ben Krall |
+| Assistant Scenic Design | Mikiko Suzuki |
 | Assistant Set Designer | Mikiko Suzuki MacAdams |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Make-Up Design | Angelina Avallone |
 | Ms. Wanamaker's Wig | Campbell Young Associates |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Marc Salzberg, Peter John Still |
+| Sound Designer | Marc Salzberg, Peter John Still |
 | Wig Design | Tom Watson |
+| Wig Designer | Tom Watson |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Ben Krall |
 | assistant scenic designer | Mikiko Suzuki |
@@ -911,9 +965,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Denise Yaney |
 | Company Manager | Matthew Markoff |
+| General Press Agent | Philip Rinaldi |
 | LCT Associate General Manager | Melanie Weinraub |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
@@ -1014,6 +1069,7 @@ It’s the 1930s, and the Bronx is a furnace. New ideas clash with the old amids
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/awake-and-sing-407155): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

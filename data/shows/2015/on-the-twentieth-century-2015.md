@@ -449,10 +449,50 @@ people:
       role: "Additional Orchestrations"
       name: "Jim Abbott"
       person_id: "55429"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kevin Stites"
+      person_id: "63724"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "James Abbott"
+      person_id: "51145"
     - department: "writing"
       role: "source material (based on play)"
       name: "Bruce Milholland"
       person_id: "13221"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -521,6 +561,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
     - department: "design"
       role: "make-up design"
       name: "Anne Ford Coates"
@@ -601,6 +645,66 @@ people:
       role: "Associate Sound Designer"
       name: "Josh Staines"
       person_id: "pbp-joshstaines"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard M. Jaris"
+      person_id: "ibdbp-richardmjaris"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jennifer Raskopf"
+      person_id: "pbp-jenniferraskopf"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -672,6 +776,27 @@ people:
     - role: "Assistant Stage Manager"
       name: "Samantha Fremer"
       person_id: "pbp-samanthafremer"
+    - role: "\"On The Twentieth Century\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "General Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "Keyboard I"
       performer: "Kevin Stites"
@@ -724,6 +849,22 @@ people:
     - instrument: "Drums/Percussion"
       performer: "Eric Borghi"
       person_id: "pbp-ericborghi"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jim Ercole"
+      person_id: "ibdbp-jimercole"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katie Dennis"
+      person_id: "62748"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Kevin Stites"
+      person_id: "63724"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Lawrence Goldberg"
+      person_id: "65298"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1285,10 +1426,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1399,11 +1540,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Bruce Coughlin, Jim Abbott |
+| Additional Orchestrations by | Bruce Coughlin, James Abbott |
 | Associate Conductor | Lawrence Goldberg |
+| Composer | Cy Coleman |
 | Conductor | Kevin Stites |
 | Dance Arrangements & Incidental Music | David Krane |
+| Incidental music by | David Krane |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Director | Kevin Stites |
+| Musical Director | Kevin Stites |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | composer | Cy Coleman |
 | dance and incidental music | David Krane |
 | lyricist | Adolph Green |
@@ -1416,6 +1563,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Choreographer | Angie Canuel |
 | Associate Director | Kasey RT Graham |
+| Associate Managing Director | Steve Dow |
 | Choreographer | Warren Carlyle |
 | Director | Scott Ellis |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
@@ -1436,19 +1584,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jennifer Raskopf |
 | Assistant Costume Designer | Jennifer Raskopf |
+| Assistant Lighting Design | Aaron Porter |
 | Assistant Lighting Designer | Aaron Porter |
+| Assistant Sound Design | Daniel Lundberg |
 | Assistant Sound Designer | Daniel Lundberg |
+| Associate Costume Design | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Design | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
+| Associate Scenic Design | Richard M. Jaris, TJ Greenway |
 | Associate Set Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld, Josh Staines |
+| Associate Wig Design | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Make-up Designer | Anne Ford Coates |
 | Makeup Design | Anne Ford Coates |
+| Scenic Designer | David Rockwell |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | costume design | William Ivey Long |
 | hair and wig design | Paul Huntley |
 | lighting design | Donald Holder |
@@ -1468,12 +1630,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "On The Twentieth Century" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Matthew Lacey, Samantha Fremer |
-| Casting | Jim Carnahan, Stephen Kopel |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
 | General Manager | Denise Cooper |
-| General Press Representative | Polk &amp; Co. |
+| General Press Representative | Polk  Co, Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
 | Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Peter Safarin |
 | Production Stage Manager | Scott Taylor Rollison |
 | Roundabout General Manager | Sydney Beers |
@@ -1490,10 +1656,12 @@ No guest appearances recorded.
 | Bass | Michael Blanco |
 | Cello | Sarah Seiver |
 | Drums/Percussion | Eric Borghi |
-| French Horn | Kate Dennis |
+| French Horn | Kate Dennis, Katie Dennis |
+| Keyboard 1 | Kevin Stites |
+| Keyboard 2 | Lawrence Goldberg |
 | Keyboard I | Kevin Stites |
 | Keyboard II | Lawrence Goldberg |
-| Reeds | David Young, James Ercole, Ronald Jannelli |
+| Reeds | David Young, James Ercole, Jim Ercole, Ronald Jannelli |
 | Trombone/Bass Trombone | Ben Herrington |
 | Trumpet/Flugel/Piccolo Trumpet | John Dent |
 | Viola | Maxine Roach |
@@ -1602,6 +1770,7 @@ Lily enters Drawing Room "B" in a sexy negligee, and as Bruce and she begin play
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Twentieth Century](https://en.wikipedia.org/wiki/On_the_Twentieth_Century) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/on-the-twentieth-century-american-airlines-theatre-vault-0000014063): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-twentieth-century-497108): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

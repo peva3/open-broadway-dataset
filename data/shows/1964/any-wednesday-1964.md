@@ -133,6 +133,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Cleves"
+      performer: "Charles Baxter"
+      person_id: "15961"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +190,22 @@ people:
       role: "Hair Design"
       name: "Kenneth"
       person_id: "pbp-kenneth"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Kenneth (at Lilly Daché)"
+      person_id: "ibdbp-kennethatlillydache"
   producers:
     - role: "producer"
       name: "Peter S Katz"
@@ -355,10 +377,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -417,6 +439,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dorothy Cleves | Lucy Prentis | Understudy/Swing |
 | Ellen Gordon | Cynthia Harris | Understudy/Swing |
+| John Cleves | Charles Baxter | Understudy/Swing |
 | John Cleves | John Dutra | Understudy/Swing |
 
 ## Cast Replacements
@@ -446,9 +469,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Kenneth |
+| Hair Designer | Kenneth (at Lilly Daché) |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
@@ -532,5 +559,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Any Wednesday (play)](https://en.wikipedia.org/wiki/Any_Wednesday_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/any-wednesday-2821): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -262,6 +262,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Susan Hollander"
+      performer: "Sharon Talbot"
+      person_id: "99552"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -297,6 +303,10 @@ people:
       role: "Casting Director"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - department: "direction"
+      role: "Associate Casting Director"
+      name: "Geoffrey Johnson"
+      person_id: "38203"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -333,6 +343,26 @@ people:
       role: "Sound Design"
       name: "Don Kurtis"
       person_id: "pbp-donkurtis"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lincoln J Stulick"
+      person_id: "67707"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Paul Trautvetter"
+      person_id: "88050"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -404,6 +434,9 @@ people:
     - role: "Company Manager"
       name: "Martin Cohen"
       person_id: "75233"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -544,6 +577,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kaznar; Kilroy | Jim Stevenson | Understudy/Swing |
 | Marion Hollander | Merle Albertson | Understudy/Swing |
 | Susan Hollander | Donna Mills | Understudy/Swing |
+| Susan Hollander | Sharon Talbot | Understudy/Swing |
 | Walter Hollander | Don Deleo | Understudy/Swing |
 
 ## Cast Replacements
@@ -566,6 +600,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Casting Director | Geoffrey Johnson |
 | Casting Director | Linda Otto, Mitchell Erickson |
 | Director | Stanley Prager |
 | Morosco Theatre Managing Director | Louis A Lotito |
@@ -576,10 +611,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Paul Trautvetter |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | Sound Design | Don Kurtis, Lincoln J Stulick |
+| Sound Designer | Lincoln J Stulick |
 | associate designer | Paul Trautvetter |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Jo Mielziner |
@@ -599,7 +639,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | John Hallow, Luke Andreas |
 | Company Manager | Martin Cohen, Richard Osorio |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
@@ -659,3 +699,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Drink the Water (play)](https://en.wikipedia.org/wiki/Don%27t_Drink_the_Water_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dont-drink-the-water-3347): opening-night credits, orchestra and understudies.

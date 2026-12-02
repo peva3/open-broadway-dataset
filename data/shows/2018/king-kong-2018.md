@@ -527,6 +527,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Captain Englehorn"
+      performer: "Jaquez Andre Sims"
+      person_id: "53057"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dustin Layton"
+      person_id: "25954"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Elyse Niederee"
+      person_id: "pbp-elyseniederee"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Clay Thomson"
+      person_id: "18916"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leigh Anne Vizer"
+      person_id: "65817"
+      covers: null
+      start: null
+      end: null
+    - character: "Lumpy, Barman"
+      performer: "Nick Rashad Burroughs"
+      person_id: "84702"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Darrow"
+      performer: "Lissa deGuzman"
+      person_id: "pbp-lissadeguzman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -574,8 +616,36 @@ people:
       role: "Associate Musical Arranger"
       name: "Eldad Guetta"
       person_id: "pbp-eldadguetta"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Eddie Perfect"
+      person_id: "26797"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Associate Music Arranger"
+      name: "Eldad Guetta"
+      person_id: "pbp-eldadguetta"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
     - department: "writing"
       role: "bookwriter"
+      name: "Jack Thorne"
+      person_id: "50705"
+    - department: "writing"
+      role: "Writer"
       name: "Jack Thorne"
       person_id: "50705"
     - department: "direction"
@@ -626,6 +696,22 @@ people:
       role: "Resident Choreographer"
       name: "Ashley Andrews"
       person_id: "7465"
+    - department: "direction"
+      role: "Director"
+      name: "Drew McOnie"
+      person_id: "25826"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Drew McOnie"
+      person_id: "25826"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Fred Gallo"
+      person_id: "pbp-fredgallo"
+    - department: "direction"
+      role: "Associate Aerial Kong/Aerial Movement Director"
+      name: "Leigh Anne Vizer"
+      person_id: "65817"
     - department: "design"
       role: "set designer"
       name: "Peter England"
@@ -730,6 +816,74 @@ people:
       role: "Associate Hair Designer"
       name: "Tommy Kurzman"
       person_id: "105742"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter England"
+      person_id: "89130"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter England"
+      person_id: "89130"
+    - department: "design"
+      role: "Video & Projection Imaging Content by"
+      name: "Artists in Motion"
+      person_id: "pbp-artistsinmotion"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Dana Radmacher"
+      person_id: "pbp-danaradmacher"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Victoria Brennan"
+      person_id: "pbp-victoriabrennan"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Daniel Miele"
+      person_id: "pbp-danielmiele"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Ruey Horng Sun"
+      person_id: "pbp-rueyhorngsun"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Adrienne Wasserman"
+      person_id: "pbp-adriennewasserman"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
   producers:
     - role: "producer"
       name: "Audrey Wilf"
@@ -848,6 +1002,24 @@ people:
     - role: "Executive Producer"
       name: "Barbara Darwall"
       person_id: "8195"
+    - role: "Producer"
+      name: "Bruce Robert Harris/Jack W. Batman"
+      person_id: "ibdbp-brucerobertharrisjackwbatman"
+    - role: "Producer"
+      name: "Lynne & Marvin Garelick"
+      person_id: "ibdbp-lynnemarvingarelick"
+    - role: "Producer"
+      name: "Sandy Robertson"
+      person_id: "ibdbp-sandyrobertson"
+    - role: "Producer"
+      name: "Darren DeVerna"
+      person_id: "ibdbp-darrendeverna"
+    - role: "Producer"
+      name: "Jere Harris"
+      person_id: "ibdbp-jereharris"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -915,6 +1087,12 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Jason DePinto"
       person_id: "53115"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (president, the nederlander organization)"
       performer: "James L Nederlander"
@@ -1027,6 +1205,14 @@ people:
     - instrument: "Violin/Viola"
       performer: "Carla Fabiani"
       person_id: "pbp-carlafabiani"
+      chair: null
+    - instrument: "Tenor Trombone/Trigger Trombone"
+      performer: "Nate Mayland"
+      person_id: "ibdbp-natemayland"
+      chair: null
+    - instrument: "Bass"
+      performer: "Pete Donovan"
+      person_id: "ibdbp-petedonovan"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1565,10 +1751,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1670,10 +1856,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ann Darrow | Jennifer Noble | Understudy/Swing |
 | Ann Darrow | Kayla Davion | Understudy/Swing |
+| Ann Darrow | Lissa deGuzman | Understudy/Swing |
 | Barman; Fake Carl | Marty Lawson | Understudy/Swing |
+| Captain Englehorn | Jaquez Andre Sims | Understudy/Swing |
 | Captain Englehorn | Jaquez | Understudy/Swing |
 | Carl Denham; Captain Englehorn | Harley Jay | Understudy/Swing |
 | Carl Denham; Lumpy | Rory Donovan | Understudy/Swing |
+| Lumpy, Barman | Nick Rashad Burroughs | Understudy/Swing |
 | Lumpy; Barman | James T Lane | Understudy/Swing |
 | Swing | Warren Yang | Understudy/Swing |
 | Swing | James Retter Duncan | Understudy/Swing |
@@ -1683,6 +1872,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Scott Weber | Understudy/Swing |
 | Swing | Christopher Hampton Grant | Understudy/Swing |
 | Swing; Fake Carl | Ashley Andrews | Understudy/Swing |
+| Understudy/Swing | Clay Thomson | Understudy/Swing |
+| Understudy/Swing | Dustin Layton | Understudy/Swing |
+| Understudy/Swing | Leigh Anne Vizer | Understudy/Swing |
+| Understudy/Swing | Elyse Niederee | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1706,11 +1899,16 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Isaac Hayward |
 | Associate Conductor | Andy Grobengieser |
+| Associate Music Arranger | Eldad Guetta |
 | Associate Musical Arranger | Eldad Guetta |
 | Conductor | Michael Gacetta |
 | Music Supervisor | David Caddick |
+| Musical Director | Michael Gacetta |
+| Musical Supervisor | David Caddick |
 | Orchestrations | Christopher Jahnke |
+| Orchestrator | Christopher Jahnke |
 | Vocal Arrangements | Eddie Perfect, Michael Gacetta |
+| Vocal arrangements by | Eddie Perfect, Michael Gacetta |
 | composer | Marius de Vries |
 | musical supervisor | David Caddick |
 | songwriter | Eddie Perfect |
@@ -1721,14 +1919,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Machel Ross |
 | Associate Aerial & Puppetry Movement Director | Leigh Anne Vizer |
+| Associate Aerial Kong/Aerial Movement Director | Leigh Anne Vizer |
 | Associate Choreographer | Ellenore Scott |
 | Associate Director | Johanna McKeon |
 | Casting Director | Tara Rubin |
+| Choreographer | Drew McOnie |
 | Directed and Choreographed by | Drew McOnie |
+| Director | Drew McOnie |
 | Kong/Aerial Movement Director | Gavin Robins |
 | Puppetry Director of Original Melbourne Production | Peter Wilson |
 | Resident Choreographer | Ashley Andrews |
-| Technical Director | Fred Gallo Jr. |
+| Technical Director | Fred Gallo, Fred Gallo Jr. |
 | aerial and king kong movement director | Gavin Robins |
 | director & choreographer | Drew McOnie |
 
@@ -1736,21 +1937,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Adrienne Wasserman, Michael Zecker |
 | Assistant Costume Designer | Adrienne Wasserman, Michael Zecker |
+| Assistant Lighting Design | Carolyn Wong, Jon Goldman, Kirk Fitzgerald |
 | Assistant Lighting Designer | Carolyn Wong, Jon Goldman, Kirk Fitzgerald |
+| Associate Costume Design | Dana Radmacher, Nancy Palmatier |
 | Associate Costume Designer | Dana Radmacher, Nancy Palmatier |
+| Associate Hair Design | Tommy Kurzman |
 | Associate Hair Designer | Tommy Kurzman |
+| Associate Lighting Design | Joel Shier, Victoria Brennan |
 | Associate Lighting Designer | Joel Shier, Victoria Brennan |
+| Associate Projection Design | Ruey Horng Sun |
 | Associate Projection Designer | Ruey Horng Sun |
+| Associate Scenic Design | Christine Peters, Mary Hamrick |
 | Associate Scenic Designer | Christine Peters, Mary Hamrick |
+| Associate Sound Design | Daniel Miele |
 | Associate Sound Designer | Daniel Miele |
 | Costume Designer | Roger Kirk |
 | Creature Designer | Sonny Tilders |
 | Hair Designer | Tom Watson |
 | Lighting Designer | Peter Mumford |
+| Projection Designer | Peter England |
 | Scenic & Projection Designer | Peter England |
+| Scenic Designer | Peter England |
 | Sound Designer | Peter Hylenski |
 | Video & Projection Imaging Content | Artists in Motion |
+| Video & Projection Imaging Content by | Artists in Motion |
 | costume designer | Roger Kirk |
 | creature designer | Sonny Tilders |
 | lighting designer | Peter Mumford |
@@ -1762,7 +1974,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Barbara Darwall |
-| Producer | 42nd.Club, Aleri Entertainment, Audrey Wilf, Benjamin Lowy, Bob Boyett, Bruce Robert Harris and Jack W. Batman, Carmen Pavlovic, Darren P. Deverna, Edward Walson, Fantaci/Carusi/Lachowicz, Gerry Ryan, Global Creatures, Harmonia Holdings, Hello Entertainment, Independent Presenters Network, Iris Smith, Jennifer Fischer, Jeremiah J Harris, John Gore Organization, Jujamcyn Theaters, Len Blavatnik, Liebowitz/Grossman/Shields Productions, Lynne &amp; Marvin Garelick, Peter Ivany, Peter May, Robert Appel, Roy Furman, Sanford Robertson, The Nederlander Organization, The Shubert Organization, Triptyk Studios |
+| Producer | 42nd.Club, Aleri Entertainment, Audrey Wilf, Benjamin Lowy, Bob Boyett, Bruce Robert Harris and Jack W. Batman, Bruce Robert Harris/Jack W. Batman, Carmen Pavlovic, Darren DeVerna, Darren P. Deverna, Edward Walson, Fantaci/Carusi/Lachowicz, Gerry Ryan, Global Creatures, Harmonia Holdings, Hello Entertainment, Independent Presenters Network, Iris Smith, Jennifer Fischer, Jere Harris, Jeremiah J Harris, John Gore Organization, Jujamcyn Theaters, Len Blavatnik, Liebowitz/Grossman/Shields Productions, Lynne & Marvin Garelick, Lynne &amp; Marvin Garelick, Peter Ivany, Peter May, Robert Appel, Roy Furman, Sandy Robertson, Sanford Robertson, The John Gore Organization, The Nederlander Organization, The Shubert Organization, Triptyk Studios |
 | executive producer | Barbara Darwall |
 | music producer | Marius de Vries |
 | producer | Audrey Wilf |
@@ -1776,13 +1988,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 2nd Assistant Stage Manager | Alice M. Pollitt, Jason DePinto |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Allison Dufford, Carrie Jablansky |
 | Assistant Stage Manager | Alice M. Pollitt, Matthew Leiner |
 | Company Manager | Cathy Kwon |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Melissa Cohen, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Melissa Cohen, Susanne Tighe |
 | Production Manager | Juniper Street Productions |
 | Production Props | Eric Reynolds, Mike Pilipski |
 | Production Stage Manager | Bonnie L Becker, Kathleen E Purvis |
@@ -1794,7 +2006,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | B. Trombone/Tuba | Jennifer Wharton |
-| Bass | Peter Donovan |
+| Bass | Pete Donovan, Peter Donovan |
 | Cello | Katherine Cherbas |
 | Drums | Warren Odze |
 | French Horn 1 | Steven Sherts |
@@ -1805,7 +2017,7 @@ No guest appearances recorded.
 | Keyboard 2 | Andy Grobengieser |
 | Keyboard and Synthesizer Programmer | Dana Haynes, Midiomatic LLC, Taylor Williams |
 | Percussion | Dave Roth |
-| Tenor Trombone/Trigger Trombone | Nathan Mayland |
+| Tenor Trombone/Trigger Trombone | Nate Mayland, Nathan Mayland |
 | Trumpet/Flugel 1 | John Chudoba |
 | Trumpet/Flugel 2 | Scott Wendholt |
 | Violin/Viola | Carla Fabiani, Orlando Wells, Tallie Brunfelt |
@@ -1905,6 +2117,7 @@ Ann Darrow, a girl from the countryside, comes to New York City to seek out her 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Kong (2013 musical)](https://en.wikipedia.org/wiki/King_Kong_%282013_musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-kongbroadway-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-kong-516830): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

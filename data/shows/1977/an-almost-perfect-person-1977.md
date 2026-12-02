@@ -127,6 +127,22 @@ people:
       role: "Associate Lighting Design"
       name: "Shirley Prendergast"
       person_id: "99946"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Hal Tiné"
+      person_id: "42943"
   producers:
     - role: "producer"
       name: "Joel Key Rice"
@@ -197,7 +213,7 @@ people:
       person_id: "pbp-jeffreyash"
     - role: "Advertising"
       name: "Richard Kagey"
-      person_id: "pbp-richardkagey"
+      person_id: "ibdbp-richardkagey"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,10 +333,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Lighting Design | Shirley Prendergast |
-| Associate Scenic Design | Harold Tine |
+| Associate Scenic Design | Hal Tiné, Harold Tine |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | associate lighting designer | Shirley Prendergast |
 | associate scenic designer | Hal Tiné |
 | costume designer | Jane Greenwood |
@@ -400,3 +419,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-almost-perfect-person-4021): opening-night credits, orchestra and understudies.

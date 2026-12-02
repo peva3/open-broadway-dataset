@@ -661,6 +661,90 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Angie L Schworer"
+      person_id: "5037"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patti D'Beck"
+      person_id: "87343"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dottie Earle"
+      person_id: "ibdbp-dottieearle"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Stetor"
+      person_id: "54609"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Allyson Tucker"
+      person_id: "3907"
+      covers: null
+      start: null
+      end: null
+    - character: "James Rogers, Freddy Rogers, Mary Rogers"
+      performer: "Ashley McCray"
+      person_id: "pbp-ashleymccray"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Rogers, James Rogers, Freddy Rogers"
+      performer: "Eden Riegel"
+      person_id: "pbp-edenriegel"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Blake"
+      performer: "Belle Calaway"
+      person_id: "pbp-bellecalaway"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Blake, Ziegfeld's Favorite"
+      performer: "Luba Gregus"
+      person_id: "69717"
+      covers: null
+      start: null
+      end: null
+    - character: "Ziegfeld's Favorite"
+      performer: "Kimberly Hester"
+      person_id: "63852"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Rogers"
+      performer: "David M Lutken"
+      person_id: "22016"
+      covers: null
+      start: null
+      end: null
+    - character: "Ziegfeld's Favorite"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Rogers, Jr."
+      performer: "Buddy Smith"
+      person_id: "13443"
+      covers: null
+      start: null
+      end: null
+    - character: "Ziegfeld's Favorite"
+      performer: "Leigh Zimmerman"
+      person_id: "65815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -704,6 +788,22 @@ people:
       role: "Music Orchestrator"
       name: "Bill Byers"
       person_id: "11063"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Billy Byers"
+      person_id: "11476"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Stone"
@@ -712,6 +812,10 @@ people:
       role: "source material (inspired by words)"
       name: "Will Rogers"
       person_id: "110040"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Stone"
+      person_id: "89439"
     - department: "direction"
       role: "associate choreographer"
       name: "Jeff Calhoun"
@@ -856,6 +960,38 @@ people:
       role: "Assistant to Sound Designer"
       name: "Dan Tramon"
       person_id: "20759"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Bo Erickson"
+      person_id: "11909"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Howard Leonard"
+      person_id: "47468"
+    - department: "design"
+      role: "Assistant to Sound Designer"
+      name: "Ned Moore"
+      person_id: "ibdbp-nedmoore"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -972,6 +1108,12 @@ people:
     - role: "Press Assistant"
       name: "Thomas V Naro"
       person_id: "104787"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "reeds"
       performer: "Chuck Wilson"
@@ -2284,10 +2426,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2413,14 +2555,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Betty Blake | Belle Calaway | Understudy/Swing |
+| Betty Blake, Ziegfeld's Favorite | Luba Gregus | Understudy/Swing |
 | Clem Rogers | Tom Flagg | Understudy/Swing |
 | Freddy Rogers; James Rogers; Mary Rogers | Erica Dutko | Understudy/Swing |
+| James Rogers, Freddy Rogers, Mary Rogers | Ashley McCray | Understudy/Swing |
+| Mary Rogers, James Rogers, Freddy Rogers | Eden Riegel | Understudy/Swing |
 | Swing | Jack Doyle | Understudy/Swing |
 | Swing | Angie Schworer | Understudy/Swing |
 | Swing | Mary Lee DeWitt | Understudy/Swing |
+| Understudy/Swing | Allyson Tucker | Understudy/Swing |
+| Understudy/Swing | Angie L Schworer | Understudy/Swing |
+| Understudy/Swing | Jennifer Stetor | Understudy/Swing |
+| Understudy/Swing | Patti D'Beck | Understudy/Swing |
+| Understudy/Swing | Dottie Earle | Understudy/Swing |
+| Will Rogers | David M Lutken | Understudy/Swing |
 | Will Rogers | Paul Ukena Jr. | Understudy/Swing |
+| Will Rogers, Jr. | Buddy Smith | Understudy/Swing |
 | Will Rogers, Jr. | Lance Robinson | Understudy/Swing |
+| Ziegfeld's Favorite | Stephanie Pope | Understudy/Swing |
 | Ziegfeld's Favorite | Dana Moore | Understudy/Swing |
+| Ziegfeld's Favorite | Kimberly Hester | Understudy/Swing |
+| Ziegfeld's Favorite | Leigh Zimmerman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2469,8 +2625,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Joe Passaro |
 | Associate Conductor | Karl Jurman |
+| Composer | Cy Coleman |
 | Conductor | Eric Stern |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrator | Bill Byers |
+| Music orchestrated by | Billy Byers |
 | Musical Director | Eric Stern |
 | composer | Cy Coleman |
 | lyricist | Adolph Green |
@@ -2496,17 +2655,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Frank Krenz, Mitchell Bloom |
-| Assistant to Sound Designer | Dan Tramon |
+| Assistant to Sound Designer | Dan Tramon, Ned Moore |
 | Associate Lighting Design | Peggy Eisenhauer |
-| Associate Projection Design | Bo G Eriksson |
+| Associate Projection Design | Bo Erickson, Bo G Eriksson |
 | Associate Scenic Design | Sharon Sprague, Stephan Olson |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Tony Walton |
 | Scenic Design Assistant | Ann Sheffield, Ann Waugh |
+| Scenic Designer | Tony Walton |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | Wig Design | Howard Leonard |
+| Wig Designer | Howard Leonard |
 | assistant costume designer | Frank Krenz |
 | assistant to sound designer | Dan Tramon |
 | associate lighting designer | Peggy Eisenhauer |
@@ -2533,13 +2698,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Elizabeth M Blitzer, Ken Silverman |
 | Assistant Stage Manager | Kimberly Russell, Michael J Passaro, Paul J Smith |
 | Associate General Manager | Nina Skriloff |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Nina Skriloff |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Judy Jacksina, Richard Kornberg &amp; Associates |
 | Press Assistant | Don Summa, Thomas V Naro |
 | Press Associate | Carol R Fineman |
@@ -2680,6 +2845,7 @@ Rogers is at the zenith of his popularity, the country's biggest and highest pai
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Will Rogers Follies](https://en.wikipedia.org/wiki/The_Will_Rogers_Follies) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-will-rogers-follies-4643): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

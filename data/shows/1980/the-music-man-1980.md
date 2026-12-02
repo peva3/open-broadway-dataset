@@ -431,6 +431,22 @@ people:
       role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
+    - department: "music"
+      role: "Composer"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Meredith Willson"
+      person_id: "78243"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -503,6 +519,34 @@ people:
       role: "Hair Design"
       name: "Dale Brownell"
       person_id: "20509"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Barry Rimler"
+      person_id: "8588"
+    - department: "design"
+      role: "Projection Producer"
+      name: "Wendall Harrington"
+      person_id: "109665"
+    - department: "design"
+      role: "Projections supervised by"
+      name: "Marcia Madeira"
+      person_id: "72173"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Dale Brownell"
+      person_id: "20509"
   producers:
     - role: "producer"
       name: "Fred Walker"
@@ -550,6 +594,15 @@ people:
     - role: "General Press Representative"
       name: "Solters / Roskin / Friedman, Inc."
       person_id: "pbp-soltersroskinfriedmaninc"
+    - role: "Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Press Representative"
+      name: "Kevin Patterson"
+      person_id: "pbp-kevinpatterson"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -734,9 +787,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Meredith Willson |
 | Conductor | Peter Wandel |
+| Lyricist | Meredith Willson |
 | Music Orchestrations | Don Walker |
 | Musical Supervisor | Earl Shendell |
+| Orchestrator | Don Walker |
 | composer | Meredith Willson |
 | musical director | Milton Rosenstock |
 | musical supervisor | Earl Shendell |
@@ -756,13 +812,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Hair Design | Dale Brownell |
+| Hair Designer | Dale Brownell |
 | Lighting Design | Marcia Madeira |
+| Lighting Designer | Marcia Madeira |
 | Projection Photographer | Peter Johansky |
-| Projection Producer | Wendall K Harrington |
+| Projection Producer | Wendall Harrington, Wendall K Harrington |
 | Projections Supervisor | Marcia Madeira |
+| Projections supervised by | Marcia Madeira |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | Sound Design | Barry Rimler |
+| Sound Designer | Barry Rimler |
 | costume designer | Stanley Simmons |
 | hair designer | Dale Brownell |
 | lighting designer | Marcia Madeira |
@@ -784,6 +846,7 @@ No guest appearances recorded.
 | Company Manager | David Hedges |
 | General Manager | Jack Schlissel, James Walsh |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
+| Press Representative | Anne Obert Weinberg, Kevin Patterson, Milly Schoenbaum |
 | Production Stage Manager | Conwell S. Worthington II |
 | Stage Manager | John M Galo |
 | company manager | David Hedges |
@@ -871,4 +934,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-music-man-city-center-vault-0000013122): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-music-man-13314): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

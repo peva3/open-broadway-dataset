@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Denise"
+      performer: "Christiani Pitts"
+      person_id: "17844"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Rosina"
       performer: "Michelle Aravena"
@@ -307,6 +314,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Fatica"
+      person_id: "78651"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Gardiner"
+      person_id: "pbp-johngardiner"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Joseph Grayson"
+      person_id: "pbp-alexjosephgrayson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Messina"
+      person_id: "pbp-christophermessina"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jhardon DiShon Milton"
+      person_id: "55354"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shannon Mullen"
+      person_id: "pbp-shannonmullen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brandi Porter"
+      person_id: "pbp-brandiporter"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hillary Porter"
+      person_id: "pbp-hillaryporter"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Darius Wright"
+      person_id: "21280"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Henry Young"
+      person_id: "pbp-christopherhenryyoung"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane"
+      performer: "Brianna-Marie Bell"
+      person_id: "pbp-briannamariebell"
+      covers: null
+      start: null
+      end: null
+    - character: "Calogero"
+      performer: "Sam Edgerly"
+      person_id: "pbp-samedgerly"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny"
+      performer: "Robert Neary"
+      person_id: "pbp-robertneary"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonny"
+      performer: "Brandon O'Neill"
+      person_id: "12665"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosina"
+      performer: "Dani Spieler"
+      person_id: "pbp-danispieler"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosina"
+      performer: "Kirstin Tucker"
+      person_id: "63950"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,6 +437,34 @@ people:
       role: "Orchestrations"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Lyricist"
+      name: "Glenn Slater"
+      person_id: "40998"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jonathan Smith"
+      person_id: "59201"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Conductor"
+      name: "Jonathan 'Smitti' Smith"
+      person_id: "ibdbp-jonathansmittismith"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Chazz Palminteri"
+      person_id: "17454"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -442,6 +573,58 @@ people:
       role: "Associate Hair & Wig Designer"
       name: "Giovanna Calabretta"
       person_id: "40659"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mariah Hale"
+      person_id: "73172"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
   producers:
     - role: "producer"
       name: "Cohen Private Ventures"
@@ -482,6 +665,12 @@ people:
     - role: "Executive Producer"
       name: "Dana Sherman"
       person_id: "20810"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
+    - role: "Producer"
+      name: "Cohen Private Ventures"
+      person_id: "19258"
   crew:
     - role: "casting"
       name: "Tara Rubin Casting"
@@ -537,6 +726,21 @@ people:
     - role: "Company Manager"
       name: "Kimberly Shaw"
       person_id: "63863"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Company Manager"
+      name: "Miguel A. Ortiz"
+      person_id: "ibdbp-miguelaortiz"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "Merri Sugarman, CSA"
+      person_id: "ibdbp-merrisugarmancsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Kristy Norter"
@@ -1349,6 +1553,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Denise | Christiani Pitts |
 | Calogero | Bobby Conte Thornton |
 | Ensemble | Ted Brunetti |
 | Ensemble | Trista Dollison |
@@ -1387,16 +1592,32 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Calogero | Rory Max Kaplan | Understudy/Swing |
+| Calogero | Sam Edgerly | Understudy/Swing |
 | Jane | Christiani Pitts | Understudy/Swing |
+| Jane | Brianna-Marie Bell | Understudy/Swing |
 | Lorenzo | Joey Sorge | Understudy/Swing |
 | Rosina | Kaleigh Cronin | Understudy/Swing |
+| Rosina | Kirstin Tucker | Understudy/Swing |
+| Rosina | Dani Spieler | Understudy/Swing |
+| Sonny | Brandon O'Neill | Understudy/Swing |
 | Sonny | Joe Barbara | Understudy/Swing |
+| Sonny | Robert Neary | Understudy/Swing |
 | Swing; Calogero | Joseph J Simeone | Understudy/Swing |
 | Swing; Jane | Wonu Ogunfowora | Understudy/Swing |
 | Swing; Rosina | Michelle Aravena | Understudy/Swing |
 | Swing; Sonny; Lorenzo | Charlie Marcus | Understudy/Swing |
 | Swing; Tyrone | Gerald Caesar | Understudy/Swing |
 | Tyrone | Gilbert L. Bailey II | Understudy/Swing |
+| Understudy/Swing | Darius Wright | Understudy/Swing |
+| Understudy/Swing | Jhardon DiShon Milton | Understudy/Swing |
+| Understudy/Swing | Michael Fatica | Understudy/Swing |
+| Understudy/Swing | Alex Joseph Grayson | Understudy/Swing |
+| Understudy/Swing | Brandi Porter | Understudy/Swing |
+| Understudy/Swing | Christopher Henry Young | Understudy/Swing |
+| Understudy/Swing | Christopher Messina | Understudy/Swing |
+| Understudy/Swing | Hillary Porter | Understudy/Swing |
+| Understudy/Swing | John Gardiner | Understudy/Swing |
+| Understudy/Swing | Shannon Mullen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1435,7 +1656,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | John Samorian |
-| Conductor | Jonathan Smith |
+| Composer | Alan Menken |
+| Conductor | Jonathan 'Smitti' Smith, Jonathan Smith |
+| Lyricist | Glenn Slater |
+| Music orchestrated by | Doug Besterman |
+| Musical Director | Jonathan Smith |
+| Musical Supervisor | Ron Melrose |
 | Orchestrations | Doug Besterman |
 | music supervisor and arranger | Ron Melrose |
 | musical director | Jonathan Smith |
@@ -1457,19 +1683,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tina McCartney |
 | Assistant Costume Designer | Tina McCartney |
+| Assistant Lighting Design | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
+| Associate Costume Design | Mariah Hale |
 | Associate Costume Designer | Mariah Hale |
 | Associate Hair & Wig Designer | Giovanna Calabretta |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Jared Rutherford |
 | Associate Scenic Designer | Jared Rutherford |
+| Associate Sound Design | Josh Liebert |
 | Associate Sound Designer | Josh Liebert |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
+| Make-up Designer | Anne Ford Coates |
 | Makeup Design | Anne Ford Coates |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Gareth Owen |
+| Sound Designer | Gareth Owen |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Howell Binkley |
@@ -1483,7 +1722,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Lauren Mitchell |
 | Executive Producer | Dana Sherman, Sally Campbell Morse |
-| Producer | Evamere Entertainment, Grant Johnson, Jeffrey A. Sine, Neighborhood Films, Steven A. &amp; Alexandra Cohen, The+Dodgers, Tommy Mottola, Tribeca Productions |
+| Producer | Cohen Private Ventures, Evamere Entertainment, Grant Johnson, Jeffrey A. Sine, Jeffrey Sine, Neighborhood Films, Steven A. &amp; Alexandra Cohen, The+Dodgers, Tommy Mottola, Tribeca Productions |
 | associate producer | Todd Schmidt |
 | producer | Cohen Private Ventures |
 
@@ -1495,10 +1734,11 @@ No guest appearances recorded.
 | Assistant Stage Manager | Andrea Cibelli, Joseph Heaton |
 | Associate Company Manager | Reeve Pierson |
 | Associate General Manager | Caitlyn Thomson |
-| Casting | Merri Sugarman, The TRC Company |
-| Company Manager | Kimberly Shaw, Miguel Ortiz |
+| Casting | Merri Sugarman, Merri Sugarman, CSA, Tara Rubin Casting, The TRC Company |
+| Company Manager | Kimberly Shaw, Miguel A. Ortiz, Miguel Ortiz |
+| General Manager | Dodger Management Group |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Beverly Jenkins, Michael Rico Cohen |
 | Stage Manager | Michael Rico Cohen, Paul J Smith |
 | casting | Tara Rubin Casting |
@@ -1628,5 +1868,6 @@ Based on the one-man show that inspired the now classic film, this streetwise mu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Bronx Tale (musical)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-bronx-tale-the-musical-508538): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -60,6 +60,10 @@ people:
       role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -98,6 +102,9 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -212,6 +219,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | production designer | Steven A Cohen |
 | sound designer | Peter Fitzgerald |
 
@@ -227,7 +235,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Fisher / LeDonne / Wilner |
-| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | James Pentecost |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -278,3 +286,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rodney-dangerfield-on-broadway-13092): opening-night credits, orchestra and understudies.

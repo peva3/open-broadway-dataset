@@ -122,6 +122,10 @@ people:
       role: "Playwright"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -198,6 +202,46 @@ people:
       role: "Associate Sound Designer"
       name: "Charles Coes"
       person_id: "16096"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Lieberman"
+      person_id: "4748"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Wojciech Dziedzic"
+      person_id: "112069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Adam Silverman"
+      person_id: "828"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Soule"
+      person_id: "pbp-danielsoule"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "A Ram Kim"
+      person_id: "98"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -274,6 +318,24 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Universal Stage Productions"
+      person_id: "106440"
+    - role: "Producer"
+      name: "JFL Theatricals"
+      person_id: "50026"
+    - role: "Producer"
+      name: "Benjamin Lowy & Adrian Salpeter"
+      person_id: "ibdbp-benjaminlowyadriansalpeter"
+    - role: "Producer"
+      name: "John Mara, Jr. & Benjamin Simpson"
+      person_id: "ibdbp-johnmarajrbenjaminsimpson"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "company manager"
       name: "Christopher Taggart"
@@ -317,6 +379,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -493,10 +564,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -578,15 +649,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | A Ram Kim, Daniel Soule |
 | Assistant Scenic Designer | A Ram Kim, Daniel Soule |
+| Associate Costume Design | Lisa Zinni |
 | Associate Costume Designer | Lisa Zinni |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Brett J Banakis |
 | Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Wojciech Dziedzic |
+| Costume Designer | Wojciech Dziedzic |
 | Lighting Design | Adam Silverman |
+| Lighting Designer | Adam Silverman |
 | Scenic Design | Andrew Lieberman |
+| Scenic Designer | Andrew Lieberman |
 | Sound Design | Bray Poor |
+| Sound Designer | Bray Poor |
 | costume designer | Woiceich Dziedzic |
 | lighting designer | Adam Silverman |
 | scenic designer | Andrew Lieberman |
@@ -597,7 +677,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Anita Waxman, Barbara Whitman, Benjamin Lowy &amp; Adrian Salpeter, Eli Bush, Eric Falkenstein, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Lincoln Center Theater, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott Rudin, Seth A. Goldstein, True Love Productions, Universal Theatrical Group, Wendy Federman |
+| Producer | Al Nocciolino, Anita Waxman, Barbara Whitman, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Eli Bush, Eric Falkenstein, JFL Theatricals, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. & Benjamin Simpson, John Mara, Jr. &amp; Benjamin Simpson, Just+For+Laughs+Theatricals, Len Blavatnik, Lincoln Center Theater, Meredith Lynsey Schade, Peter May, Ruth Hendel, Scott Rudin, Seth A. Goldstein, The John Gore Organization, True Love Productions, Universal Stage Productions, Universal Theatrical Group, Wendy Federman |
 | executive producer | Sue Wagner |
 | producer | Barbara Whitman |
 
@@ -605,11 +685,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Tyler Siems |
 | Casting | Caparelliotis Casting |
 | Company Manager | Christopher Taggart |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representive | DKC/O&amp;M |
+| Press Representative | DKC/O&M |
 | Press Representive | Andy Snyder, Brendan Charles, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Martha Donaldson |
@@ -682,6 +764,7 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-belasco-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-glass-menagerie-508222): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

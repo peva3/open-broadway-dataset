@@ -350,6 +350,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Shannon Hammons"
+      person_id: "99492"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "George Smyros"
+      person_id: "pbp-georgesmyros"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Amiee Turner"
+      person_id: "4310"
+      covers: null
+      start: null
+      end: null
+    - character: "Gymnasia"
+      performer: "Holly Cruikshank"
+      person_id: "47141"
+      covers: null
+      start: null
+      end: null
+    - character: "Domina"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      covers: null
+      start: null
+      end: null
+    - character: "Senex, Erronius"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      covers: null
+      start: null
+      end: null
+    - character: "Senex, Erronius"
+      performer: "David Rogers"
+      person_id: "22205"
+      covers: null
+      start: null
+      end: null
+    - character: "Lycus"
+      performer: "Don Stitt"
+      person_id: "24113"
+      covers: null
+      start: null
+      end: null
+    - character: "Philia"
+      performer: "Jessica Snow Wilson"
+      person_id: "55218"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -389,6 +443,18 @@ people:
       role: "Musical Supervisor"
       name: "Edward Strauss"
       person_id: "28320"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
       name: "Burt Shevelove"
@@ -397,6 +463,14 @@ people:
       role: "source material (based on plays)"
       name: "Plautus"
       person_id: "90243"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "assistant director"
       name: "BT McNicholl"
@@ -525,6 +599,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Julie Duro"
       person_id: "61166"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mike Fagin"
+      person_id: "79590"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -559,6 +657,12 @@ people:
     - role: "Associate Producer"
       name: "TV Asahi"
       person_id: "102914"
+    - role: "Producer"
+      name: "The Viertel-Baruch-Frankel Group"
+      person_id: "ibdbp-theviertelbaruchfrankelgroup"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -653,6 +757,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Stephen Pitalo"
+      person_id: "101370"
+    - role: "Press Associate"
+      name: "Stefanie Kastel"
+      person_id: "pbp-stefaniekastel"
   orchestra:
     - instrument: "violin"
       performer: "Alexander Vselensky"
@@ -785,6 +907,26 @@ people:
     - instrument: "Woodwind"
       performer: "Les Scott"
       person_id: "66611"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Seymour"
+      person_id: "81021"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Rick Kivnick"
+      person_id: "ibdbp-rickkivnick"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lou Bruno"
+      person_id: "68871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ronald Oakland"
+      person_id: "ibdbp-ronaldoakland"
+      chair: null
+    - instrument: "Violin"
+      performer: "Alexander Vselensky"
+      person_id: "2721"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1489,10 +1631,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1572,17 +1714,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Domina | Gina Ferrall | Understudy/Swing |
 | Domina | Ruth Gottschall | Understudy/Swing |
 | Erronius; Hysterium; Lycus | Patrick Garner | Understudy/Swing |
 | Erronius; Senex | MacIntyre Dixon | Understudy/Swing |
+| Gymnasia | Holly Cruikshank | Understudy/Swing |
 | Gymnasia | Leigh Zimmerman | Understudy/Swing |
 | Hero | Cory English | Understudy/Swing |
+| Lycus | Don Stitt | Understudy/Swing |
 | Lycus; Miles Gloriosus; Pseudolus; Senex | Kenneth Kantor | Understudy/Swing |
 | Philia | Jennifer Rosin | Understudy/Swing |
+| Philia | Jessica Snow Wilson | Understudy/Swing |
 | Prologus; Pseudolus; Hysterium; Lycus | Bob Amaral | Understudy/Swing |
+| Senex, Erronius | David Rogers | Understudy/Swing |
+| Senex, Erronius | Robert Fitch | Understudy/Swing |
 | Swing | Kristin Willits | Understudy/Swing |
 | Swing | Michael Arnold | Understudy/Swing |
 | Swing; Hero | Kevin Kraft | Understudy/Swing |
+| Understudy/Swing | Amiee Turner | Understudy/Swing |
+| Understudy/Swing | Shannon Hammons | Understudy/Swing |
+| Understudy/Swing | George Smyros | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1609,10 +1760,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Lawrence Yurman |
+| Composer | Stephen Sondheim |
 | Conductor | Edward Strauss |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
 | Musical Director | Edward Strauss |
 | Musical Supervisor | Edward Strauss |
+| Orchestrator | Jonathan Tunick |
 | composer | Stephen Sondheim |
 | conductor | Edward Strauss |
 | dance music arranger | David Chase |
@@ -1637,16 +1791,21 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Mirena Rada, Nan Young |
 | Assistant Lighting Design | Julie Duro |
-| Assistant Scenic Design | Michael Fagin |
+| Assistant Scenic Design | Michael Fagin, Mike Fagin |
 | Associate Costume Design | Sharon Sprague |
 | Associate Lighting Design | David Weiner |
 | Associate Scenic Design | Larry Gruber |
 | Associate Sound Design | Marie Renee Foucher |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant costume designer | Nan Young |
 | assistant lighting designer | Julie Duro |
 | assistant scenic designer | Mike Fagin |
@@ -1664,7 +1823,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marc Routh, Perseus Productions, TV Asahi |
-| Producer | David, Strong, Warner, Inc., Jujamcyn Theaters, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The RFBV Group |
+| Producer | David, Strong, Warner, Inc., Dodger Productions, Jujamcyn Theaters, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The RFBV Group, The Viertel-Baruch-Frankel Group |
 | associate producer | Marc Routh |
 | producer | Scott Rudin |
 
@@ -1672,15 +1831,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kimberly Kelley |
 | Assistant Stage Manager | John F Sullivan |
 | Associate General Manager | Joshua Rosenblum |
 | Casting | Johnson Liff Associates |
 | Company Manager | Marcia Goldberg |
-| General Manager | David, Strong, Warner, Inc. |
+| General Manager | David, Strong, Warner, Inc., Dodger Productions |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Jackie Green, Jim Sapp, Stefanie Kastel, Stephen Pitalo |
+| Press Associate | Amy Jacobs, Stefanie Kastel, Stephen Pitalo |
+| Press Representative | Amy Jacobs, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jackie Green, Jim Sapp, Stefanie Kastel, Stephen Pitalo |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Michael Pule |
@@ -1702,16 +1862,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Louis Bruno |
+| Bass | Lou Bruno, Louis Bruno |
 | Cello | Jeffrey Szabo, Scott Ballantyne |
 | French Horn | Paul Riggio |
 | Harp | Beth Robinson |
 | Keyboard | Lawrence Yurman |
-| Percussion | Eric Kivnick, Glenn Rhian |
+| Percussion | Eric Kivnick, Glenn Rhian, Rick Kivnick |
 | Trombone | Bruce Bonvissuto, Jack Schatz |
 | Trumpet | Kamau Adilifu, Larry Lunetta, Stu Satalof |
-| Violin | Katsuko Esaki, Maura Giannini, Melanie Baker, Ron Oakland, Sasha Vselensky |
-| Woodwind | Edward Zuhlke, John Winder, Les Scott, Seymour Red Press, Virgil Blackwell |
+| Violin | Alexander Vselensky, Katsuko Esaki, Maura Giannini, Melanie Baker, Ron Oakland, Ronald Oakland, Sasha Vselensky |
+| Woodwind | Edward Zuhlke, John Winder, Les Scott, Seymour, Seymour Red Press, Virgil Blackwell |
 | bass | Lou Bruno |
 | cello | Jeffrey Szabo |
 | french horn | Paul Riggio |
@@ -1798,6 +1958,7 @@ Domina also returns from her trip early, suspicious that Senex is "up to …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-funny-thing-happened-on-the-way-to-the-forum-4675): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -197,6 +197,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Trina"
+      performer: "Susan Goodman"
+      person_id: "102096"
+      covers: null
+      start: null
+      end: null
+    - character: "Whizzer, Marvin"
+      performer: "Sal Viviano"
+      person_id: "97838"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -248,8 +260,28 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Alison Fraser"
       person_id: "3592"
+    - department: "music"
+      role: "Composer"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "music"
+      role: "Additional vocal arrangements by"
+      name: "Alison Fraser"
+      person_id: "3592"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -316,6 +348,34 @@ people:
       role: "Make-Up Design"
       name: "Denise Spatarella"
       person_id: "22981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frances Aronson"
+      person_id: "34536"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Denise Spatarella"
+      person_id: "22981"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Palazzo"
+      person_id: "87894"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -335,6 +395,15 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
+    - role: "Assistant to the Producer"
+      name: "Nancy Wilson"
+      person_id: "83621"
+    - role: "Assistant to the Producer"
+      name: "Arianna Alberghini"
+      person_id: "ibdbp-ariannaalberghini"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -451,6 +520,10 @@ people:
     - instrument: "Percussion"
       performer: "Bruce Doctor"
       person_id: "13156"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Greg Landis"
+      person_id: "41892"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -985,10 +1058,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1054,7 +1127,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Marvin; Mendel | Philip Hoffman | Understudy/Swing |
+| Trina | Susan Goodman | Understudy/Swing |
 | Whizzer | John Ruess | Understudy/Swing |
+| Whizzer, Marvin | Sal Viviano | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1072,8 +1147,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Alison Fraser |
+| Additional vocal arrangements by | Alison Fraser |
 | Associate Conductor | Joshua Rosenblum, Ted Sperling |
+| Composer | William Finn |
 | Conductor | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
+| Lyricist | William Finn |
 | Musical Director | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
 | associate conductor | Ted Sperling |
 | lyricist | William Finn |
@@ -1092,12 +1170,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Paul Palazzo |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Frances Aronson |
+| Lighting Designer | Frances Aronson |
 | Make-Up Design | Denise Spatarella |
+| Make-up Designer | Denise Spatarella |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Ann Hould Ward |
 | hair designer | Phyllis Della |
 | lighting designer | Frances Aronson |
@@ -1109,8 +1194,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Arianna Alberghini, Nancy Wilson |
 | Associate Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
 | assistant to the producer | Nancy Wilson |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
@@ -1142,7 +1228,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Flute/Oboe/Clarinet/Alto Sax | Kenneth Dybisz, Rick Heckman |
-| Percussion | Bruce Doctor, Gregory Landes |
+| Percussion | Bruce Doctor, Greg Landis, Gregory Landes |
 | Piano | Joshua Rosenblum, Scott Frankel, Steve Margoshes |
 | flute/oboe/clarinet/alto sax | Rick Heckman |
 | percussion | Greg Landis |
@@ -1235,6 +1321,7 @@ It is 1981, two years later. Two new characters are introduced: Marvin's lesbian
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Falsettos](https://en.wikipedia.org/wiki/Falsettos) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/falsettos-john-golden-theatre-vault-0000008390): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/falsettos-4686): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

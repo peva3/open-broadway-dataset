@@ -181,6 +181,18 @@ people:
       role: "Music Orchestrations"
       name: "David Aldrich"
       person_id: "21486"
+    - department: "music"
+      role: "Composer"
+      name: "David Aldrich"
+      person_id: "21486"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Aldrich"
+      person_id: "21486"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Aldrich"
+      person_id: "21486"
     - department: "writing"
       role: "bookwriter"
       name: "Stephen Currens"
@@ -211,6 +223,10 @@ people:
       person_id: "95434"
     - department: "design"
       role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Roger Morgan"
       person_id: "95434"
   producers:
@@ -281,6 +297,15 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Press Representative"
+      name: "Terry M. Lilly"
+      person_id: "pbp-terrymlilly"
+    - role: "Advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -400,7 +425,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Jeffrey Waxman |
+| Composer | David Aldrich |
+| Lyricist | David Aldrich |
 | Music Orchestrations | David Aldrich |
+| Music orchestrated by | David Aldrich |
 | Musical Director | Martin Silvestri |
 | assistant conductor | Jeffrey Waxman |
 | composer | David Aldrich |
@@ -420,6 +448,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | lighting designer | Roger Morgan |
 | production designer | Edward Gorey |
 
@@ -434,12 +463,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Regis Albrecht, The Entertainment Group of J. W. Thompson |
+| Advertising | J Walter Thompson, Regis Albrecht, The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Beth Prevor |
 | Company Manager | Alan Wasser |
 | General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Henry Luhrman, Terry M. Lilly |
-| Press Representative | Anne Obert Weinberg |
+| General Press Representative | Henry Luhrman, Henry Luhrman Associates, Terry M. Lilly |
+| Press Representative | Anne Obert Weinberg, Terry M. Lilly |
 | Production Stage Manager | Franklin Keysar |
 | advertising | J Walter Thompson |
 | assistant stage manager | Beth Prevor |
@@ -499,3 +528,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gorey-stories-3794): opening-night credits, orchestra and understudies.

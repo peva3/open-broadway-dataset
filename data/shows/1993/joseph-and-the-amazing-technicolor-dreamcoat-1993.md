@@ -474,6 +474,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Zarley"
+      person_id: "76796"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -513,6 +519,18 @@ people:
       role: "Musical Supervisor"
       name: "Michael Reed"
       person_id: "79104"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "John Cameron"
+      person_id: "57064"
     - department: "writing"
       role: "bookwriter"
       name: "Tim Rice"
@@ -617,6 +635,22 @@ people:
       role: "Assistant Sound Design"
       name: "Ron Sinko"
       person_id: "95692"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
   producers:
     - role: "producer (co-producer)"
       name: "Rodger Hess"
@@ -634,6 +668,15 @@ people:
       name: "Rodger Hess"
       person_id: "95295"
     - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "The Really Useful Theatre Company Ltd."
+      person_id: "ibdbp-thereallyusefultheatrecompanyltd"
+    - role: "Producer"
+      name: "Rodger Hess"
+      person_id: "95295"
+    - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
@@ -703,6 +746,9 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Theresa Bailey"
       person_id: "104230"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "flute / clarinet / sax"
       performer: "Andrew Sterman"
@@ -799,6 +845,14 @@ people:
     - instrument: "Violin"
       performer: "Sylvia D'Avanzo"
       person_id: "102628"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "James Abbott"
+      person_id: "51145"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Robby Kirshoff"
+      person_id: "ibdbp-robbykirshoff"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1076,6 +1130,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Ron Kellum | Understudy/Swing |
 | Swing; Joseph | Matt Zarley | Understudy/Swing |
 | Swing; Narrator | Kelli Severson | Understudy/Swing |
+| Understudy/Swing | Matthew Zarley | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1100,8 +1155,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Robert Hirschhorn |
+| Composer | Andrew Lloyd+Webber |
 | Conductor | Patrick Vaccariello |
+| Lyricist | Tim Rice |
 | Music Orchestrator | John Cameron |
+| Music orchestrated by | John Cameron |
 | Musical Director | Patrick Vaccariello |
 | Musical Supervisor | Michael Reed |
 | composer | Andrew Lloyd+Webber |
@@ -1130,9 +1188,13 @@ No guest appearances recorded.
 | Associate Lighting Design | Alexandra Pontone, Hugh Vanstone, Ted Mather |
 | Associate Scenic Design | Nancy Thun |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Lighting Design | Andrew Bridge |
+| Lighting Designer | Andrew Bridge |
 | Scenic Design | Mark Thompson |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | assistant costume designer | Nancy Palmatier |
 | assistant sound designer | Ron Sinko |
 | associate costume designer | Janet Grant |
@@ -1146,7 +1208,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Rodger Hess, The Shubert Organization |
-| Producer | Andrew Lloyd+Webber, LW Entertainment |
+| Producer | Andrew Lloyd+Webber, LW Entertainment, Rodger Hess, The Really Useful Theatre Company Ltd., The Shubert Organization |
 | producer | The Shubert Organization |
 | producer (co-producer) | Rodger Hess |
 
@@ -1160,7 +1222,7 @@ No guest appearances recorded.
 | Casting | Johnson Liff Associates |
 | Company Manager | Mark Johnson |
 | General Manager | Nina Lannan, The Really Useful Management Company, Inc. |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | J P Elins |
@@ -1183,8 +1245,8 @@ No guest appearances recorded.
 | Drums | Gary Tillman |
 | Flute / Clarinet / Sax | Andrew Sterman |
 | French Horn | Steve Zimmerman |
-| Guitar | JJ McGeehan |
-| Keyboard | Grant Sturiale, Jim Abbott, Robert Hirschhorn |
+| Guitar | JJ McGeehan, Robby Kirshoff |
+| Keyboard | Grant Sturiale, James Abbott, Jim Abbott, Robert Hirschhorn |
 | Oboe / English Horn | Edward Zuhlke |
 | Percussion | Bill Hayes |
 | Viola | Richard Brice |
@@ -1269,4 +1331,5 @@ In Egypt, the brothers beg for food from Joseph, not recognizing him, and Joseph
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joseph and the Amazing Technicolor Dreamcoat](https://en.wikipedia.org/wiki/Joseph_and_the_Amazing_Technicolor_Dreamcoat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/joseph-and-the-amazing-technicolor-dreamcoat-minskoff-theatre-vault-0000002335): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joseph-and-the-amazing-technicolor-dreamcoat-4581): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

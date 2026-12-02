@@ -247,10 +247,30 @@ people:
       role: "Vocal Arrangements"
       name: "Norman L Berman"
       person_id: "85429"
+    - department: "music"
+      role: "Composer"
+      name: "Judd Woldin"
+      person_id: "60647"
+    - department: "music"
+      role: "Lyricist"
+      name: "Judd Woldin"
+      person_id: "60647"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Norman L Berman"
+      person_id: "85429"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert M Freedman"
+      person_id: "94468"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Israel Zangwill"
       person_id: "49065"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Judd Woldin"
+      person_id: "60647"
     - department: "direction"
       role: "director"
       name: "Grover Dale"
@@ -281,6 +301,18 @@ people:
       person_id: "86912"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Nelson"
       person_id: "93005"
   producers:
@@ -490,10 +522,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Judd Woldin |
 | Conductor | Robert Billig |
+| Lyricist | Judd Woldin |
 | Music Orchestrations | Robert M Freedman |
+| Music orchestrated by | Robert M Freedman |
 | Musical Director | Robert Billig |
 | Vocal Arrangements | Norman L Berman |
+| Vocal arrangements by | Norman L Berman |
 | composer | Judd Woldin |
 | conductor | Robert Billig |
 | lyricist (additional) | Amy Seidman |
@@ -513,8 +549,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Adshead |
+| Costume Designer | Patricia Adshead |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | costume designer | Patricia Adshead |
 | scenic designer | Ed Wittstein |
 
@@ -600,3 +639,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-of-schnorrers-3822): opening-night credits, orchestra and understudies.

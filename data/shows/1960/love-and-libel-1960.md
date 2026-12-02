@@ -217,6 +217,18 @@ people:
       role: "Costume Design"
       name: "Marie Day"
       person_id: "73410"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marie Day"
+      person_id: "73410"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -243,6 +255,9 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,8 +394,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marie Day |
+| Costume Designer | Marie Day |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Marie Day |
 | lighting designer | David Hays |
 
@@ -397,7 +415,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Jack Hutt |
 | press representative | Nat Dorfman |
 | stage manager | Jack Hutt |
@@ -445,3 +463,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/love-and-libel-2277): opening-night credits, orchestra and understudies.

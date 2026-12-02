@@ -665,6 +665,180 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Frank Butler, Col. Wm. F. Cody"
+      performer: "Christopher Coucill"
+      person_id: "ibdbp-christophercoucill"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Keith Fortner"
+      person_id: "pbp-keithfortner"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Oakley, Dolly Tate"
+      performer: "Michelle Blakely"
+      person_id: "79411"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Butler, Col. Wm. F. Cody, Foster Wilson, Major Gordon Lillie"
+      performer: "David Hess"
+      person_id: "21842"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Oakley, Dolly Tate"
+      performer: "Karyn Quackenbush"
+      person_id: "61964"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie Davenport"
+      performer: "Matt Allen"
+      person_id: "76544"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Jake, Jessie, Nellie"
+      performer: "Jenny Rose Baker"
+      person_id: "54670"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Dana Lynn Caruso"
+      person_id: "ibdbp-danalynncaruso"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "Craig D'Amico"
+      person_id: "pbp-craigdamico"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "Randy Donaldson"
+      person_id: "91360"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Tate"
+      performer: "Deanna Dys"
+      person_id: "22616"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "Timothy Ellis"
+      person_id: "ibdbp-timothyellis"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolly Tate"
+      performer: "Julia Fowler"
+      person_id: "60945"
+      covers: null
+      start: null
+      end: null
+    - character: "Chief Sitting Bull"
+      performer: "Jaymes Hodges"
+      person_id: "pbp-jaymeshodges"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Hollie Howard"
+      person_id: "47129"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Kate Levering"
+      person_id: "62070"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Kimberly Dawn Neumann"
+      person_id: "63843"
+      covers: null
+      start: null
+      end: null
+    - character: "Foster Wilson, Major Gordon Lillie"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Carolyn Ockert Haythe"
+      person_id: "15052"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Oakley"
+      performer: "Kerry O'Malley"
+      person_id: "63566"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Jake"
+      performer: "Ashley Rose Orr"
+      person_id: "7488"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Jake"
+      performer: "Blaire Restaneo"
+      person_id: "pbp-blairerestaneo"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie, Nellie"
+      performer: "Jewel Restaneo"
+      person_id: "pbp-jewelrestaneo"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Alice Rietveld"
+      person_id: "3443"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Tate"
+      performer: "Emily Rozek"
+      person_id: "pbp-emilyrozek"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Keeler"
+      performer: "Rommy Sandhu"
+      person_id: "95588"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank Butler, Col. Wm. F. Cody, Chief Sitting Bull"
+      performer: "Tom Schmid"
+      person_id: "pbp-tomschmid"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie, Nellie, Little Jake"
+      performer: "Gracie Winchester"
+      person_id: "ibdbp-graciewinchester"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -712,10 +886,34 @@ people:
       role: "Vocal Arrangements"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John McDaniel"
+      person_id: "58107"
     - department: "writing"
       role: "bookwriter"
       name: "Herbert Fields"
       person_id: "46592"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Herbert Fields"
+      person_id: "46593"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dorothy Fields"
+      person_id: "25071"
     - department: "direction"
       role: "director"
       name: "Graciela Daniele"
@@ -848,6 +1046,38 @@ people:
       role: "Assistant Sound Design"
       name: "JR Conklin"
       person_id: "49976"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "G Thomas Clark"
+      person_id: "37379"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela M Kahler"
+      person_id: "4966"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kristain Kraai"
+      person_id: "ibdbp-kristainkraai"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -885,6 +1115,9 @@ people:
     - role: "Associate Producer"
       name: "Judith Ann Abrams"
       person_id: "pbp-judithannabrams"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -942,7 +1175,7 @@ people:
       person_id: "pbp-migueltuason"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Glenna Freedman"
       person_id: "41009"
@@ -982,6 +1215,27 @@ people:
     - role: "Assistant Company Manager"
       name: "Maggie Edelman"
       person_id: "71623"
+    - role: "General Manager"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Stage Manager"
+      name: "Henry Kolenko"
+      person_id: "pbp-henrykolenko"
+    - role: "Casting"
+      name: "Betsy D. Bernstein"
+      person_id: "ibdbp-betsydbernstein"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra:
     - instrument: "percussion"
       performer: "Beth Ravin"
@@ -1154,6 +1408,22 @@ people:
     - instrument: "Woodwinds V"
       performer: "John Campo"
       person_id: "57068"
+      chair: null
+    - instrument: "Trumpet I"
+      performer: "Christian Jaudes"
+      person_id: "17826"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Ellison"
+      person_id: "110568"
+      chair: null
+    - instrument: "Woodwinds III"
+      performer: "Ken Dybisz"
+      person_id: "63153"
+      chair: null
+    - instrument: "Cello I"
+      performer: "Clay Reude"
+      person_id: "18910"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2173,10 +2443,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2297,21 +2567,50 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | "The Girl That I Marry" Dancer; Winnie Tate | Keri Lee | Understudy/Swing |
 | Annie Oakley | Valerie Wright | Understudy/Swing |
+| Annie Oakley | Kerry O'Malley | Understudy/Swing |
+| Annie Oakley, Dolly Tate | Karyn Quackenbush | Understudy/Swing |
+| Annie Oakley, Dolly Tate | Michelle Blakely | Understudy/Swing |
 | Buffalo Bill (Col. William F. Cody); Frank Butler | Christopher Councill | Understudy/Swing |
 | Charlie Davenport | Brad Bradley | Understudy/Swing |
+| Charlie Davenport | Matt Allen | Understudy/Swing |
 | Charlie Davenport; Chief Sitting Bull; Foster Wilson; Pawnee Bill (Major Gordon Lillie) | Patrick Wetzel | Understudy/Swing |
+| Chief Sitting Bull | Jaymes Hodges | Understudy/Swing |
 | Chief Sitting Bull; Foster Wilson; Frank Butler; Pawnee Bill (Major Gordon Lillie) | Kevin Bailey | Understudy/Swing |
+| Dolly Tate | Deanna Dys | Understudy/Swing |
 | Dolly Tate | Jenny Lynn Suckling | Understudy/Swing |
+| Dolly Tate | Julia Fowler | Understudy/Swing |
+| Foster Wilson, Major Gordon Lillie | Brian O'Brien | Understudy/Swing |
+| Frank Butler, Col. Wm. F. Cody | Christopher Coucill | Understudy/Swing |
+| Frank Butler, Col. Wm. F. Cody, Chief Sitting Bull | Tom Schmid | Understudy/Swing |
+| Frank Butler, Col. Wm. F. Cody, Foster Wilson, Major Gordon Lillie | David Hess | Understudy/Swing |
 | Hoop Dancer | David Villella | Understudy/Swing |
 | Jessie Oakley; Nellie Oakley | Blair Goldberg | Understudy/Swing |
+| Jessie, Nellie | Jewel Restaneo | Understudy/Swing |
+| Jessie, Nellie, Little Jake | Gracie Winchester | Understudy/Swing |
+| Little Jake | Ashley Rose Orr | Understudy/Swing |
 | Little Jake | Mia Walker | Understudy/Swing |
+| Little Jake | Blaire Restaneo | Understudy/Swing |
+| Little Jake, Jessie, Nellie | Jenny Rose Baker | Understudy/Swing |
 | Swing | Cleve Asbury | Understudy/Swing |
 | Swing | Patti D'Beck | Understudy/Swing |
 | Swing | Rick Spaans | Understudy/Swing |
 | Swing; "The Girl That I Marry" Dancer; Hoop Dancer | Leason Beth Almquist | Understudy/Swing |
 | Tommy Keeler | Carlos Lopez | Understudy/Swing |
+| Tommy Keeler | Randy Donaldson | Understudy/Swing |
+| Tommy Keeler | Rommy Sandhu | Understudy/Swing |
 | Tommy Keeler | Shaun Amyot | Understudy/Swing |
+| Tommy Keeler | Timothy Ellis | Understudy/Swing |
+| Tommy Keeler | Craig D'Amico | Understudy/Swing |
+| Understudy/Swing | Brian Shepard | Understudy/Swing |
+| Understudy/Swing | Keith Fortner | Understudy/Swing |
+| Winnie Tate | Carolyn Ockert Haythe | Understudy/Swing |
+| Winnie Tate | Alice Rietveld | Understudy/Swing |
+| Winnie Tate | Hollie Howard | Understudy/Swing |
+| Winnie Tate | Kate Levering | Understudy/Swing |
+| Winnie Tate | Kimberly Dawn Neumann | Understudy/Swing |
 | Winnie Tate | Kisha Howard | Understudy/Swing |
+| Winnie Tate | Dana Lynn Caruso | Understudy/Swing |
+| Winnie Tate | Emily Rozek | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2354,12 +2653,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Nicholas Archer |
+| Composer | Irving Berlin |
 | Conductor | Marvin Laird |
 | Incidental Music Arrangements | John McDaniel |
+| Lyricist | Irving Berlin |
 | Music Orchestrator | Bruce Coughlin |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Marvin Laird |
 | Supervising Musical Director | John McDaniel |
 | Vocal Arrangements | John McDaniel |
+| Vocal arrangements by | John McDaniel |
 | associate conductor | Nicholas Archer |
 | lyricist | Irving Berlin |
 | musical director | Marvin Laird |
@@ -2379,18 +2682,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Angela Kahler, Kristian Kraai |
+| Assistant Costume Design | Angela Kahler, Angela M Kahler, Kristain Kraai, Kristian Kraai |
 | Assistant Lighting Design | Kevin Lawson |
-| Assistant Scenic Design | Daniel Kuchar, Klara Zieglerova |
+| Assistant Scenic Design | Dan Kuchar, Daniel Kuchar, Klara Zieglerova |
 | Assistant Sound Design | JR Conklin |
 | Associate Costume Design | Scott Traugott |
 | Associate Lighting Design | Stan Pressner |
 | Associate Scenic Design | Larry Gruber |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tom Clark |
+| Sound Designer | G Thomas Clark |
 | assistant costume designer | Kristain Kraal |
 | assistant lighting designer | Kevin Lawson |
 | assistant scenic designer | Klara Zieglerova |
@@ -2410,7 +2718,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker, Judith Ann Abrams |
-| Producer | Barry &amp; Fran Weissler, Hal Luftig, Irving Welzer, Kardana Productions, Michael Watt |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Hal Luftig, Irving Welzer, Kardana Productions, Michael Watt |
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
@@ -2423,14 +2731,15 @@ No guest appearances recorded.
 | Advertising | SpotCo |
 | Assistant Company Manager | Maggie Edelman |
 | Associate Company Manager | Henry Kolenko |
-| Casting | Amy Schecter, Betsy Dollinger, Howard Meltzer, Howie Cherpakov, Stuart Howard |
+| Casting | Amy Schecter, Betsy D. Bernstein, Betsy Dollinger, Howard Meltzer, Howie Cherpakov, Stuart Howard |
 | Company Manager | J Anthony Magner, Michael Gill, Richard Biederman |
-| General Manager | Nina Lannan Associates |
+| General Manager | Nina Lannan, Nina Lannan Associates |
 | National Press Representative | The Pete Sanders Group |
-| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
-| Production Manager | Arthur P Siccardi |
+| Press Associate | Bill Coyle, Glenna Freedman |
+| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders, The Pete Sanders Group |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Kristen Harris, Richard Hester |
-| Stage Manager | Jim Woolley, Lora K. Powell, Michelle Bosch, Richard Hester, Rick Steiger |
+| Stage Manager | Henry Kolenko, Jim Woolley, Lora K. Powell, Michelle Bosch, Richard Hester, Rick Steiger |
 | casting | Amy Schecter |
 | company manager | Michael Gill |
 | general manager | Nina Lannan |
@@ -2443,9 +2752,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Bill Ellison |
+| Bass | Bill Ellison, William Ellison |
 | Bass Trombone/Tuba | Morris Kianuma |
-| Cello I | Clay C Ruede |
+| Cello I | Clay C Ruede, Clay Reude |
 | Cello II | Marisol Espada |
 | Concertmaster I/Stage Solo | Todd Reynolds |
 | Drums | Cubby O'Brien |
@@ -2453,6 +2762,7 @@ No guest appearances recorded.
 | Guitar/Banjo | Ed Hamilton |
 | Percussion | Beth Ravin |
 | Tenor Trombone | Dale Kirkland |
+| Trumpet I | Christian Jaudes |
 | Trumpet I (House Contractor) | Christian Jaudes |
 | Trumpet II | Joe Mosello |
 | Trumpet III | Larry Lunetta |
@@ -2462,7 +2772,7 @@ No guest appearances recorded.
 | Violin/Viola | Richard Clark |
 | Woodwinds I | Les Scott |
 | Woodwinds II | Mort Silver |
-| Woodwinds III | Kenneth Dybisz |
+| Woodwinds III | Ken Dybisz, Kenneth Dybisz |
 | Woodwinds IV | Terrence Cook |
 | Woodwinds V | John Campo |
 | bass | William Ellison |
@@ -2586,6 +2896,7 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie Get Your Gun (musical)](https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/annie-get-your-gun-6287): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

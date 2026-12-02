@@ -153,6 +153,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Levee, Sylvester"
+      performer: "Brent Jennings"
+      person_id: "12757"
+      covers: null
+      start: null
+      end: null
+    - character: "Cutler"
+      performer: "Thomas Martell Brimm"
+      person_id: "104631"
+      covers: null
+      start: null
+      end: null
+    - character: "Levee, Sylvester"
+      performer: "Damien Leake"
+      person_id: "20584"
+      covers: null
+      start: null
+      end: null
+    - character: "Sturdyvant, Irvin, Policeman"
+      performer: "Jack R Marks"
+      person_id: "50578"
+      covers: null
+      start: null
+      end: null
+    - character: "Toledo, Slow Drag"
+      performer: "Lou Myers"
+      person_id: "68917"
+      covers: null
+      start: null
+      end: null
+    - character: "Sturdyvant, Irvin, Policeman"
+      performer: "Victor Raider Wexler"
+      person_id: "107223"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,6 +200,10 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight Andrews"
+      person_id: "25966"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
@@ -172,6 +212,10 @@ people:
       role: "Writer"
       name: "August Wilson"
       person_id: "7678"
+    - department: "writing"
+      role: "Initially presented at the 1982 National Playwrights' Conference by"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -212,6 +256,22 @@ people:
       role: "Sound Design"
       name: "Jan Nebozenko"
       person_id: "52422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Henry McClennahan"
+      person_id: "16467"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Daphne Pascucci"
+      person_id: "21240"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Maradudin"
+      person_id: "89313"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Frederick M Zollo"
@@ -246,6 +306,12 @@ people:
     - role: "Original Producer"
       name: "Yale Repertory Theatre"
       person_id: "112215"
+    - role: "Producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
+    - role: "Producer"
+      name: "Nicholas Paleologos"
+      person_id: "pbp-nicholaspaleologos"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -289,6 +355,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Kingwill & Goossen, Inc."
+      person_id: "ibdbp-kingwillgoosseninc"
+    - role: "Assistant to the General Managers"
+      name: "Susan Sampliner"
+      person_id: "102179"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -449,10 +527,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -509,10 +587,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Cutler | Thomas Martell Brimm | Understudy/Swing |
 | Cutler | Bill Cobbs | Understudy/Swing |
 | Dussie Mae; Ma Rainey | Ebony Jo Ann | Understudy/Swing |
 | Irvin; Policeman; Sturdyvant | Peter Boyden | Understudy/Swing |
+| Levee, Sylvester | Brent Jennings | Understudy/Swing |
+| Levee, Sylvester | Damien Leake | Understudy/Swing |
 | Slow Drag; Toledo | Arthur French | Understudy/Swing |
+| Sturdyvant, Irvin, Policeman | Victor Raider Wexler | Understudy/Swing |
+| Sturdyvant, Irvin, Policeman | Jack R Marks | Understudy/Swing |
+| Toledo, Slow Drag | Lou Myers | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -526,7 +610,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Dwight D Andrews |
+| Musical Director | Dwight Andrews, Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
@@ -541,9 +625,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Daphne Pascucci |
+| Costume Designer | Daphne Pascucci |
 | Lighting Design | Peter Maradudin |
+| Lighting Designer | Peter Maradudin |
 | Scenic Design | Charles Henry McClennahan |
+| Scenic Designer | Charles Henry McClennahan |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | costume designer | Daphne Pascucci |
 | lighting designer | Peter Maradudin |
 | scenic designer | Charles Henry McClennahan |
@@ -555,7 +643,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Bart Berman, Hart Productions, William P Suter |
 | Original Producer | Yale Repertory Theatre |
-| Producer | Frederick Zollo, Ivan Bloch, Robert Cole |
+| Producer | Frederick M Zollo, Frederick Zollo, Ivan Bloch, Nicholas Paleologos, Robert Cole |
 | Producer (Uncredited) | Nicholas Paleologos |
 | associate producer | William P Suter |
 | producer | Frederick M Zollo |
@@ -565,11 +653,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant to the General Managers | Susan Sampliner |
 | Casting | Fran Kumin, Meg Simon |
-| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
 | Press Representative | Jeffrey Richards Associates |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | K White |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general managers | Susan Sampliner |
@@ -641,5 +730,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ma Rainey's Black Bottom](https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ma-raineys-black-bottom-4346): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

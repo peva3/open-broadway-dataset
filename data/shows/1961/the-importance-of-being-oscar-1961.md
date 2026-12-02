@@ -65,6 +65,10 @@ people:
       role: "Scenic Design"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer (in association with)"
       name: "Fred Sadoff"
@@ -219,6 +223,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Lee Watson |
+| Scenic Designer | Lee Watson |
 | scenic designer | Lee Watson |
 
 ## Producing and Management
@@ -282,3 +287,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Oscar](https://en.wikipedia.org/wiki/The_Importance_of_Being_Oscar) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-importance-of-being-oscar-2298): opening-night credits, orchestra and understudies.

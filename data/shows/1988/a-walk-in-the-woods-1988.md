@@ -82,6 +82,10 @@ people:
       role: "Incidental Music"
       name: "Michael S Roth"
       person_id: "79140"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael S Roth"
+      person_id: "79140"
     - department: "writing"
       role: "playwright"
       name: "Lee Blessing"
@@ -94,6 +98,10 @@ people:
       role: "First presented as a staged reading during the 1986 National Playwrights Conference"
       name: "The Eugene O'Neill Memorial Theatre Center"
       person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+    - department: "writing"
+      role: "First presented as a staged reading during the 1986 National Playwrights Conference at the"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
     - department: "direction"
       role: "assistant director"
       name: "Beverly Smith Dawson"
@@ -150,6 +158,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bill Clarke"
+      person_id: "11078"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ellen V McCartney"
+      person_id: "30020"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Riddell"
+      person_id: "93084"
+    - department: "design"
+      role: "Sound Designer"
+      name: "G Thomas Clark"
+      person_id: "37379"
+    - department: "design"
+      role: "Men's Hairstyles by"
+      name: "Gerry Leddy"
+      person_id: "40115"
   producers:
     - role: "producer"
       name: "Lucille Lortel"
@@ -209,6 +237,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -420,10 +454,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -485,6 +519,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michael S Roth |
+| Incidental music by | Michael S Roth |
 | composer (incidental music) | Michael S Roth |
 
 ## Direction and Choreography
@@ -502,9 +537,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Ellen V McCartney |
+| Costume Designer | Ellen V McCartney |
 | Lighting Design | Richard Riddell |
+| Lighting Designer | Richard Riddell |
+| Men's Hairstyles by | Gerry Leddy |
 | Scenic Design | Bill Clarke |
+| Scenic Designer | Bill Clarke |
 | Sound Design | Tom Clark |
+| Sound Designer | G Thomas Clark |
 | assistant lighting designer | Susan A White |
 | costume designer | Ellen V McCartney |
 | lighting designer | Richard Riddell |
@@ -524,10 +564,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Fran Kumin, Meg Simon |
 | General Manager | Leonard Soloway |
-| General Press Representative | Jeffrey Richards |
+| General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Jim Woolley |
 | West Coast Casting | Richard Pagano, Sharon Bialy |
@@ -606,6 +646,7 @@ Note: the play is suggested by a real-life incident, which occurred in 1982. "Ne
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Walk in the Woods (play)](https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-walk-in-the-woods-4495): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

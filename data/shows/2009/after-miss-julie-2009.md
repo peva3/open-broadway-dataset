@@ -128,6 +128,10 @@ people:
       role: "Playwright"
       name: "Patrick Marber"
       person_id: "87223"
+    - department: "writing"
+      role: "Writer"
+      name: "Patrick Marber"
+      person_id: "87223"
     - department: "direction"
       role: "assistant director"
       name: "Alec Strum"
@@ -276,6 +280,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Sam Doerr"
       person_id: "98071"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sam Doerr"
+      person_id: "98071"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -353,6 +401,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -560,16 +626,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Sam Doerr |
 | Assistant Sound Designer | Sam Doerr |
+| Associate Costume Design | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Design | Driscoll Otto |
 | Associate Lighting Designer | Driscoll Otto |
+| Associate Scenic Design | Warren Karp |
 | Associate Scenic Designer | Warren Karp |
+| Associate Sound Design | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Mark McCullough |
+| Lighting Designer | Mark McCullough |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Allen Moyer |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
+| Wig Designer | Paul Huntley |
 | assistant sound designer | Sam Doerr |
 | associate costume designer | Tracy Christensen |
 | associate lighting designer | Driscoll Otto |
@@ -595,13 +672,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan C.S.A. |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Emily Meagher, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | James FitzSimmons |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Bryce McDonald |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
@@ -674,4 +754,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After Miss Julie](https://en.wikipedia.org/wiki/After_Miss_Julie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/after-miss-julie-483133): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -275,7 +275,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Simonne Evrard"
+      performer: "Maroussia Frank"
+      person_id: "74918"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Corday"
+      performer: "Sheila Grant"
+      person_id: "99630"
+      covers: null
+      start: null
+      end: null
+    - character: "M. Coulmier"
+      performer: "John Hussey"
+      person_id: "57774"
+      covers: null
+      start: null
+      end: null
+    - character: "Duperret"
+      performer: "Mark Jones"
+      person_id: "74679"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean-Paul Marat"
+      performer: "Robert Lloyd"
+      person_id: "94433"
+      covers: null
+      start: null
+      end: null
+    - character: "Marquis de Sade"
+      performer: "Morgan Sheppard"
+      person_id: "81809"
+      covers: null
+      start: null
+      end: null
+    - character: "Herald"
+      performer: "John Steiner"
+      person_id: "58605"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -291,6 +333,26 @@ people:
       role: "composer"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Weiss"
+      person_id: "89470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Gowers"
+      person_id: "87186"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Weiss"
+      person_id: "89470"
+    - department: "writing"
+      role: "Verse adaptation by"
+      name: "Adrian Mitchell"
+      person_id: "ibdbp-adrianmitchell"
     - department: "direction"
       role: "assistant to the director"
       name: "Ian Richardson"
@@ -303,6 +365,22 @@ people:
       role: "director"
       name: "Peter Brook"
       person_id: "89048"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Brook"
+      person_id: "89048"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Malcolm Goddard"
+      person_id: "71762"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ian Richardson"
+      person_id: "47953"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ian Richardson"
+      person_id: "47953"
     - department: "design"
       role: "costume designer"
       name: "Gunilla Palmstierna Weiss"
@@ -315,6 +393,22 @@ people:
       role: "scenic designer"
       name: "Sally Jacobs"
       person_id: "97939"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gunilla Palmstierna Weiss"
+      person_id: "42163"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Wig Maker"
+      name: "Alan Boyle"
+      person_id: "ibdbp-alanboyle"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,6 +416,9 @@ people:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
   crew:
     - role: "production stage manager"
       name: "Christine Staley"
@@ -344,6 +441,36 @@ people:
     - role: "assistant stage manager"
       name: "Lynne Holmes"
       person_id: "70501"
+    - role: "General Manager"
+      name: "Jack Schlissel"
+      person_id: "50635"
+    - role: "Company Manager"
+      name: "David Payne"
+      person_id: "22129"
+    - role: "Company Manager"
+      name: "Hal Rogers"
+      person_id: "42931"
+    - role: "Production Stage Manager"
+      name: "Christine Staley"
+      person_id: "17977"
+    - role: "Deputy Stage Manager"
+      name: "Diana Seaney"
+      person_id: "ibdbp-dianaseaney"
+    - role: "Assistant Stage Manager"
+      name: "Lynne Holmes"
+      person_id: "70501"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra:
     - instrument: "trumpet"
       performer: "Michael Gould"
@@ -360,6 +487,26 @@ people:
     - instrument: "percussion"
       performer: "Richard Callinan"
       person_id: "92572"
+      chair: null
+    - instrument: "Harmonium / Tuba"
+      performer: "Patrick Gowers"
+      person_id: "87186"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Richard Callinan"
+      person_id: "92572"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Michael Gould"
+      person_id: "78719"
+      chair: null
+    - instrument: "Guitar / Harmonium"
+      performer: "Nicholas Moes"
+      person_id: "84593"
+      chair: null
+    - instrument: "Flute / Piccolo / Alto Flute"
+      performer: "Rainer Schuelein"
+      person_id: "90975"
       chair: null
   replacements: []
   guest_appearances: []
@@ -396,12 +543,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -483,7 +628,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte Corday | Sheila Grant | Understudy/Swing |
+| Duperret | Mark Jones | Understudy/Swing |
+| Herald | John Steiner | Understudy/Swing |
+| Jean-Paul Marat | Robert Lloyd | Understudy/Swing |
+| M. Coulmier | John Hussey | Understudy/Swing |
+| Marquis de Sade | Morgan Sheppard | Understudy/Swing |
+| Simonne Evrard | Maroussia Frank | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -497,6 +650,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Peaslee |
+| Lyricist | Peter Weiss |
+| Musical Director | Patrick Gowers |
 | composer | Richard Peaslee |
 | lyricist | Peter Weiss |
 | musical director | Patrick Gowers |
@@ -505,6 +661,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ian Richardson |
+| Assistant to the Director | Ian Richardson |
+| Choreographer | Malcolm Goddard |
+| Director | Peter Brook |
 | assistant to the director | Ian Richardson |
 | choreographer | Malcolm Goddard |
 | director | Peter Brook |
@@ -513,6 +673,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Gunilla Palmstierna Weiss |
+| Lighting Designer | Lloyd Burlingame |
+| Scenic Designer | Sally Jacobs |
+| Wig Maker | Alan Boyle |
 | costume designer | Gunilla Palmstierna Weiss |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Sally Jacobs |
@@ -521,6 +685,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | David Merrick Arts Foundation |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -528,6 +693,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Assistant Stage Manager | Lynne Holmes |
+| Company Manager | David Payne, Hal Rogers |
+| Deputy Stage Manager | Diana Seaney |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Production Stage Manager | Christine Staley |
 | advertising | Fred Golden |
 | assistant stage manager | Lynne Holmes |
 | company manager | Hal Rogers |
@@ -540,6 +713,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Flute / Piccolo / Alto Flute | Rainer Schuelein |
+| Guitar / Harmonium | Nicholas Moes |
+| Harmonium / Tuba | Patrick Gowers |
+| Percussion | Richard Callinan |
+| Trumpet | Michael Gould |
 | flute / piccolo / alto flute | Rainer Schuelein |
 | guitar / harmonium | Nicholas Moes |
 | percussion | Richard Callinan |
@@ -571,15 +749,15 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-persecution-and-assassination-of-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-3276): opening-night credits, orchestra and understudies.

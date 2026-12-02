@@ -220,6 +220,14 @@ people:
       role: "Music Director"
       name: "Karl Mansfield"
       person_id: "61917"
+    - department: "music"
+      role: "Musical Director"
+      name: "Karl Mansfield"
+      person_id: "61917"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mauro Refosco"
+      person_id: "77271"
     - department: "direction"
       role: "choreography/musical staging"
       name: "Annie B Parson"
@@ -234,6 +242,14 @@ people:
       person_id: "29540"
     - department: "direction"
       role: "Additional Choreography"
+      name: "Chris Giarmo"
+      person_id: "17710"
+    - department: "direction"
+      role: "Choreography and Musical Staging by"
+      name: "Annie B Parson"
+      person_id: "6101"
+    - department: "direction"
+      role: "Additional Choreography by"
       name: "Chris Giarmo"
       person_id: "17710"
     - department: "design"
@@ -252,6 +268,18 @@ people:
       role: "Original Lighting Design Associate"
       name: "Douglas Green"
       person_id: "pbp-douglasgreen"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rob Sinclair"
+      person_id: "93626"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Pete Keppler"
+      person_id: "88975"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Brian Spett"
+      person_id: "pbp-brianspett"
   producers:
     - role: "Producer"
       name: "Kristin Caskey"
@@ -310,6 +338,45 @@ people:
     - role: "Associate Producer"
       name: "Bee Carrozzini"
       person_id: "pbp-beecarrozzini"
+    - role: "Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Producer"
+      name: "Shira Friedman"
+      person_id: "pbp-shirafriedman"
+    - role: "Producer"
+      name: "Annapurna Theatre"
+      person_id: "pbp-annapurnatheatre"
+    - role: "Producer"
+      name: "Elizabeth Armstrong"
+      person_id: "pbp-elizabetharmstrong"
+    - role: "Producer"
+      name: "Thomas Laub"
+      person_id: "pbp-thomaslaub"
+    - role: "Producer"
+      name: "Steve Rosenthal"
+      person_id: "ibdbp-steverosenthal"
+    - role: "Producer"
+      name: "Erica Lynn Schwartz & Matt Picheny"
+      person_id: "ibdbp-ericalynnschwartzmattpicheny"
+    - role: "Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Nonesuch Records"
+      person_id: "pbp-nonesuchrecords"
+    - role: "Producer"
+      name: "Warner/Chappell Music"
+      person_id: "ibdbp-warnerchappellmusic"
+    - role: "Producer"
+      name: "Ambassador Theatre Group Productions"
+      person_id: "ibdbp-ambassadortheatregroupproductions"
   crew:
     - role: "Production Stage Manager"
       name: "Gregory T. Livoti"
@@ -341,6 +408,18 @@ people:
     - role: "Company Manager"
       name: "Todd Piskin"
       person_id: "pbp-toddpiskin"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "Hudson Theatre General Manager"
+      name: "Eric Paris"
+      person_id: "pbp-ericparis"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -507,6 +586,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Director | Karl Mansfield, Mauro Refosco |
+| Musical Director | Karl Mansfield, Mauro Refosco |
 | musical director | Karl Mansfield |
 
 ## Direction and Choreography
@@ -514,18 +594,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Chris Giarmo |
+| Additional Choreography by | Chris Giarmo |
 | Associate Choreographer | Elizabeth Dement |
 | Choreography and Musical Staging | Annie B Parson |
+| Choreography and Musical Staging by | Annie B Parson |
 | choreography/musical staging | Annie B Parson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Brian Spett |
 | Associate Lighting Designer | Brian Spett |
 | Lighting Design | Rob Sinclair |
+| Lighting Designer | Rob Sinclair |
 | Original Lighting Design Associate | Douglas Green |
 | Sound Design | Pete Keppler |
+| Sound Designer | Pete Keppler |
 
 ## Producing and Management
 
@@ -534,17 +619,20 @@ No guest appearances recorded.
 | Associate Producer | Bee Carrozzini |
 | Co-Producer | ATG Entertainment, Annapurna Theatre, Elizabeth Armstrong, Erica Lynn Schwartz &amp; Matt Picheny, Hal Luftig, Jonathan Reinis, Len Blavatnik, Nonesuch Records, Shira Friedman, Steve Traxler, Steven Rosenthal, Thomas Laub, Warner / Chappell Music, Inc. |
 | Executive Producer | Allan Williams |
-| Producer | Kristin Caskey, Mike Isaacson, Patrick Catullo, Todomundo |
+| Producer | Ambassador Theatre Group Productions, Annapurna Theatre, Elizabeth Armstrong, Erica Lynn Schwartz & Matt Picheny, Hal Luftig, Jonathan Reinis, Kristin Caskey, Len Blavatnik, Mike Isaacson, Nonesuch Records, Patrick Catullo, Shira Friedman, Steve Rosenthal, Steve Traxler, Thomas Laub, Todomundo, Warner/Chappell Music |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Digital Marketing | SpotCo |
 | Assistant Company Manager | Julia Sattler |
 | Company Manager | Cathy Kwon, Todd Piskin |
+| General Manager | Foresight Theatrical |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Michelle Farabaugh, Susanne Tighe |
+| Hudson Theatre General Manager | Eric Paris |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Michelle Farabaugh, Susanne Tighe |
 | Production Stage Manager | Gregory T. Livoti |
 | Stage Manager | Julie DeVore |
 
@@ -607,4 +695,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Utopia](https://en.wikipedia.org/wiki/American_Utopia) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/david-byrnes-american-utopiahudson-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/american-utopia-522679): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

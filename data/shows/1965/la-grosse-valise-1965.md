@@ -349,6 +349,18 @@ people:
       role: "Music Orchestrations"
       name: "Gerard Calvi"
       person_id: "40027"
+    - department: "music"
+      role: "Composer"
+      name: "Gerard Calvi"
+      person_id: "40027"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gerard Calvi"
+      person_id: "40027"
     - department: "writing"
       role: "bookwriter"
       name: "Robert Dhéry"
@@ -395,6 +407,18 @@ people:
       person_id: "51018"
     - department: "design"
       role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jacques Dupont"
+      person_id: "51018"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jacques Dupont"
+      person_id: "51018"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -579,7 +603,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Karen Gustafson |
+| Composer | Gerard Calvi |
+| Lyricist | Harold J Rome |
 | Music Orchestrations | Gerard Calvi |
+| Music orchestrated by | Gerard Calvi |
 | Musical Director | Lehman Engel |
 | associate conductor | Karen Gustafson |
 | composer | Gerard Calvi |
@@ -602,8 +629,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jacques Dupont |
+| Costume Designer | Jacques Dupont |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Jacques Dupont |
+| Scenic Designer | Jacques Dupont |
 | lighting designer | John Gleason |
 | scenic designer | Jacques Dupont |
 
@@ -670,3 +700,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-grosse-valise-3274): opening-night credits, orchestra and understudies.

@@ -491,8 +491,24 @@ people:
       role: "Musical Director"
       name: "Leon Rosebrook"
       person_id: "66262"
+    - department: "music"
+      role: "Composer"
+      name: "Emil Gerstenberger"
+      person_id: "30584"
+    - department: "music"
+      role: "Composer"
+      name: "Carl Carlton"
+      person_id: "14239"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Johnson"
+      person_id: "47445"
     - department: "writing"
       role: "bookwriter"
+      name: "Stewart St Clair"
+      person_id: "101763"
+    - department: "writing"
+      role: "Book Writer"
       name: "Stewart St Clair"
       person_id: "101763"
     - department: "direction"
@@ -507,6 +523,10 @@ people:
       role: "Choreographer"
       name: "Johnny Hughes"
       person_id: "58940"
+    - department: "direction"
+      role: "Choreographer"
+      name: "J. J. Hughes"
+      person_id: "ibdbp-jjhughes"
     - department: "design"
       role: "scenic designer"
       name: "Carl Carlton"
@@ -521,6 +541,14 @@ people:
       person_id: "14239"
     - department: "design"
       role: "Costume Design"
+      name: "Raymond Tomlinson"
+      person_id: "91812"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Carlton"
+      person_id: "14239"
+    - department: "design"
+      role: "Costume Designer"
       name: "Raymond Tomlinson"
       person_id: "91812"
   producers:
@@ -695,6 +723,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Carl Carlton, Emil Gerstenberger |
+| Lyricist | Howard Johnson |
 | Musical Director | Leon Rosebrook |
 | composer | Emil Gerstenberger |
 | lyricist | Howard Johnson |
@@ -704,7 +734,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Johnny Hughes |
+| Choreographer | J. J. Hughes, Johnny Hughes |
 | Director | Carl Carlton |
 | choreographer | Johnny Hughes |
 
@@ -713,7 +743,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raymond Tomlinson |
+| Costume Designer | Raymond Tomlinson |
 | Scenic Design | Carl Carlton |
+| Scenic Designer | Carl Carlton |
 | costume designer | Raymond Tomlinson |
 | scenic designer | Carl Carlton |
 
@@ -772,3 +804,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lace-petticoat-10198): opening-night credits, orchestra and understudies.

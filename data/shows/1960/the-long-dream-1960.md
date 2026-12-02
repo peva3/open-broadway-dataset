@@ -247,6 +247,10 @@ people:
       role: "Incidental Music"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "writing"
       role: "playwright"
       name: "Ketti Frings"
@@ -287,6 +291,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zvi Geyra"
+      person_id: "112654"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
@@ -300,6 +316,9 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
   crew:
     - role: "press representative"
       name: "Arthur Cantor"
@@ -481,6 +500,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Pembroke Davenport |
+| Incidental music by | Pembroke Davenport |
 | composer (incidental music) | Pembroke Davenport |
 
 ## Direction and Choreography
@@ -495,8 +515,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Zvi Geyra |
+| Scenic Designer | Zvi Geyra |
 | costume designer | Ruth Morley |
 | lighting designer | Tharon Musser |
 | scenic designer | Zvi Geyra |
@@ -505,7 +528,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cheryl Crawford, Joel Schenker |
+| Producer | Cheryl Crawford, Joel Schenker, Joel W Schenker |
 | producer | Joel W Schenker |
 | producer (in association with) | Inc. October Productions |
 
@@ -568,4 +591,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-long-dream-2095): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -141,6 +141,18 @@ people:
       role: "Musical Director"
       name: "Karen Gustafson"
       person_id: "61786"
+    - department: "music"
+      role: "Composer"
+      name: "John Phillips"
+      person_id: "58342"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Phillips"
+      person_id: "58342"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Phillips"
+      person_id: "58342"
     - department: "direction"
       role: "director"
       name: "Paul Morrissey"
@@ -181,6 +193,22 @@ people:
       role: "Sound Design"
       name: "Gary Harris"
       person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John J. Moore"
+      person_id: "pbp-johnjmoore"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marsia Trender"
+      person_id: "75012"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Andy Warhol"
@@ -198,6 +226,12 @@ people:
     - role: "Production Stage Manager"
       name: "Michael Maurer"
       person_id: "78948"
+    - role: "Press Representative"
+      name: "Michael Sean O'Shea"
+      person_id: "79157"
+    - role: "Press Representative"
+      name: "Robert M. Zarem"
+      person_id: "ibdbp-robertmzarem"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,6 +356,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Phillips |
+| Lyricist | John Phillips |
 | Musical Director | Karen Gustafson |
 | lyricist | John Phillips |
 | music arranger | Jim Tyler |
@@ -339,9 +375,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marsia Trender |
+| Costume Designer | Marsia Trender |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | John J. Moore |
+| Scenic Designer | John J. Moore |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Marsia Trender |
 | lighting designer | Jules Fisher |
 | scenic designer | John Jay Moore |
@@ -359,6 +399,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Michael Sean O'Shea, Robert M. Zarem |
 | Production Stage Manager | Michael Maurer |
 | production stage manager | Michael Maurer |
 
@@ -407,3 +448,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man on the Moon (musical)](https://en.wikipedia.org/wiki/Man_on_the_Moon_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/man-on-the-moon-3723): opening-night credits, orchestra and understudies.

@@ -49,6 +49,10 @@ people:
       role: "Writer"
       name: "Bill Maher"
       person_id: "11199"
+    - department: "direction"
+      role: "Poster Art Director"
+      name: "Stephen Edelman"
+      person_id: "ibdbp-stephenedelman"
     - department: "design"
       role: "poster designer"
       name: "Bill Maher"
@@ -89,6 +93,22 @@ people:
       role: "Assistant Sound Design"
       name: "John Petrafesa"
       person_id: "58335"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Matthews"
+      person_id: "78945"
   producers:
     - role: "producer"
       name: "Anne Strickland Squadron"
@@ -116,10 +136,10 @@ people:
       person_id: "79261"
     - role: "Associate Producer"
       name: "David Friedson"
-      person_id: "pbp-davidfriedson"
+      person_id: "ibdbp-davidfriedson"
     - role: "Associate Producer"
       name: "Adam Friedson"
-      person_id: "pbp-adamfriedson"
+      person_id: "ibdbp-adamfriedson"
     - role: "Associate Producer"
       name: "Allen Spivak"
       person_id: "3817"
@@ -132,6 +152,9 @@ people:
     - role: "Executive Producer"
       name: "Sheila Griffiths"
       person_id: "99631"
+    - role: "Producer"
+      name: "CTM Productions (David Jiranek, David Weil, Cricket Hooper)"
+      person_id: "ibdbp-ctmproductionsdavidjiranekdavidweilcrickethooper"
   crew:
     - role: "general press representative"
       name: "Bill Evans +Associates"
@@ -163,6 +186,15 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "General Manager"
+      name: "Eric Krebs Theatrical Management, Inc."
+      person_id: "pbp-erickrebstheatricalmanagementinc"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,17 +316,23 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Poster Art Director | Stephen Edelman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Michael Matthews |
+| Assistant Scenic Design | Michael Matthews |
 | Assistant Sound Design | John Petrafesa |
 | Lighting Design | Peter R Feuchtwanger |
+| Lighting Designer | Peter R Feuchtwanger |
 | Scenic Design | Peter R Feuchtwanger |
+| Scenic Designer | Peter R Feuchtwanger |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | assistant scenic designer | Michael Matthews |
 | assistant sound designer | John Petrafesa |
 | lighting designer | Peter R Feuchtwanger |
@@ -307,7 +345,7 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Associate Producer | Adam Friedson, Allen Spivak, David Friedson, Larry Magid, M. Kilburg Reedy, Michael Viner |
 | Executive Producer | Sheila Griffiths |
-| Producer | Anne Strickland Squadron, CTM Productions, Eric Krebs, Jonathan Reinis |
+| Producer | Anne Strickland Squadron, CTM Productions, CTM Productions (David Jiranek, David Weil, Cricket Hooper), Eric Krebs, Jonathan Reinis |
 | executive producer | Sheila Griffiths |
 | producer | Anne Strickland Squadron |
 | producer (in association with) | Michael Viner |
@@ -316,11 +354,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Assistant Company Manager | Orin Wolf |
 | Company Manager | Jonathan Shulman |
-| General Manager | Eric Krebs, Jonathan Shulman |
-| General Press Representative | Bill Evans |
+| General Manager | Eric Krebs, Eric Krebs Theatrical Management, Inc., Jonathan Shulman |
+| General Press Representative | Bill Evans, Bill Evans +Associates |
 | Press Representative | Jim Randolph |
 | assistant company manager | Orin Wolf |
 | general manager | Jonathan Shulman |
@@ -387,4 +425,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bill-maher-victory-begins-at-home-13456): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

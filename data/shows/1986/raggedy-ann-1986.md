@@ -307,6 +307,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "General D."
+      performer: "Gordon Weiss"
+      person_id: "41367"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -354,6 +360,26 @@ people:
       role: "Musical Supervisor"
       name: "Louis St Louis"
       person_id: "69275"
+    - department: "music"
+      role: "Composer"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Raposo"
+      person_id: "56476"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Stan Applebaum"
+      person_id: "100781"
+    - department: "music"
+      role: "Musical Director"
+      name: "Roy Rogosin"
+      person_id: "96620"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "assistant choreographer"
       name: "Helena Andreyko"
@@ -382,6 +408,14 @@ people:
       role: "Technical Director"
       name: "Jeremiah Harris Associates"
       person_id: "54703"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Helena Andreyko"
+      person_id: "45718"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -446,6 +480,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gerry Hariton"
+      person_id: "40111"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vicki Baral"
+      person_id: "pbp-vickibaral"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Hiram Ortiz"
+      person_id: "47086"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Hiram Ortiz"
+      person_id: "47086"
   producers:
     - role: "producer"
       name: "Donald K Donald"
@@ -462,6 +524,9 @@ people:
     - role: "Producer"
       name: "Donald K Donald"
       person_id: "24288"
+    - role: "Producer"
+      name: "Empire State Institute for the Performing Arts (Patricia B. Snyder, Producing Director)"
+      person_id: "ibdbp-empirestateinstitutefortheperformingartspatriciabsnyderprodu"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -514,6 +579,24 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Associate"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra:
     - instrument: "Piano"
       performer: "Lawrence Yurman"
@@ -663,6 +746,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Camel with the Wrinkled Knees | Richard Ryder | Understudy/Swing |
 | Doctor | Steve Owsley | Understudy/Swing |
 | General D. | Gordon Joseph Weiss | Understudy/Swing |
+| General D. | Gordon Weiss | Understudy/Swing |
 | Marcella | Sara Carbone | Understudy/Swing |
 | Mommy | Anny De Gange | Understudy/Swing |
 | Poppa | Dick Decareau | Understudy/Swing |
@@ -684,9 +768,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Lawrence Yurman |
+| Composer | Joe Raposo |
 | Conductor | Ross Allen |
+| Lyricist | Joe Raposo |
 | Music Orchestrations | Stanley Applebaum |
-| Musical Director | Ross Allen, Roy M Rogosin |
+| Music orchestrated by | Stan Applebaum |
+| Musical Director | Ross Allen, Roy M Rogosin, Roy Rogosin |
 | Musical Supervisor | Louis St Louis |
 | assistant conductor | Lawrence Yurman |
 | composer | Joe Raposo |
@@ -699,9 +786,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Helena Andreyko |
+| Assistant to the Director | Helena Andreyko |
 | Choreographer | Patricia Birch |
 | Director | Patricia Birch |
-| Technical Director | Jeremiah Harris Associates |
+| Technical Director | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | assistant choreographer | Helena Andreyko |
 | director | Patricia Birch |
 | technical director | Jeremiah Harris Associates |
@@ -712,11 +800,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Hair Design | Hiram Ortiz |
+| Hair Designer | Hiram Ortiz |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Make-Up Design | Hiram Ortiz |
+| Make-up Designer | Hiram Ortiz |
 | Scenic Design | Gerry Hariton, Vicki Baral |
+| Scenic Designer | Gerry Hariton, Vicki Baral |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | assistant lighting designer | Susan A White |
 | costume designer | Carrie Robbins |
 | lighting designer | Marc B Weiss |
@@ -730,18 +824,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Donald K Donald, Empire State Institute for the Performing Arts, Jon Silverman Associates, Ltd., The John F. Kennedy Center for the Performing Arts |
+| Producer | Donald K Donald, Empire State Institute for the Performing Arts, Empire State Institute for the Performing Arts (Patricia B. Snyder, Producing Director), Jon Silverman Associates, Ltd., The John F. Kennedy Center for the Performing Arts |
 | producer | Donald K Donald |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Albert Tavares, Johnson Liff Associates |
 | Company Manager | Marion Finkler |
 | General Manager | Ralph Roseman |
-| General Press Representative | Shirley Herz |
+| General Press Representative | Shirley Herz, Shirley+Herz+Associates |
+| Press Associate | David Roggensack, Glenna Freedman, Pete Sanders, Peter Cromarty |
 | Production Stage Manager | Peggy Peterson |
 | Stage Manager | Amy Pell, Franklin Keysar |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -815,4 +910,5 @@ The story, in the Broadway production, was as follows:
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Raggedy Ann (musical)](https://en.wikipedia.org/wiki/Raggedy_Ann_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/raggedy-ann-4425): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -261,6 +261,10 @@ people:
       role: "Playwright"
       name: "Jez Butterworth"
       person_id: "55353"
+    - department: "writing"
+      role: "Writer"
+      name: "Jez Butterworth"
+      person_id: "55353"
     - department: "direction"
       role: "director"
       name: "Ian Rickson"
@@ -341,6 +345,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Gordon Olson"
       person_id: "41332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ultz"
+      person_id: "106404"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ultz"
+      person_id: "106404"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mimi Jordan Sherin"
+      person_id: "80178"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ryan Trupp"
+      person_id: "pbp-ryantrupp"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "UK Associate Lighting Designer"
+      name: "Steve Andrews"
+      person_id: "101467"
+    - department: "design"
+      role: "US Associate Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "US Associate Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "US Assistant Lighting Design"
+      name: "Gordon Olson"
+      person_id: "41332"
   producers:
     - role: "producer (2009 original presenter)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -405,6 +457,24 @@ people:
     - role: "Producer"
       name: "Adam Blanshay"
       person_id: "pbp-adamblanshay"
+    - role: "Producer"
+      name: "Royal Court Theatre Productions"
+      person_id: "ibdbp-royalcourttheatreproductions"
+    - role: "Producer"
+      name: "Beverly Bartner/Alice Tulchin"
+      person_id: "ibdbp-beverlybartneralicetulchin"
+    - role: "Producer"
+      name: "Dede Harris/Rupert Gavin"
+      person_id: "ibdbp-dedeharrisrupertgavin"
+    - role: "Producer"
+      name: "1001 Nights/Stephanie P. McClelland"
+      person_id: "ibdbp-1001nightsstephaniepmcclelland"
+    - role: "Producer"
+      name: "Carole L. Haber/Richard Willis"
+      person_id: "ibdbp-carolelhaberrichardwillis"
+    - role: "Producer"
+      name: "Jacki Florin/Adam Blanshay"
+      person_id: "ibdbp-jackiflorinadamblanshay"
   crew:
     - role: "casting (uk)"
       name: "Amy Ball"
@@ -472,6 +542,30 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -787,10 +881,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -894,13 +988,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Designer | Gordon Olson |
+| Associate Costume Design | Katie Irish |
 | Associate Costume Designer | Katie Irish |
 | Associate Lighting Designer | D M Wood |
+| Associate Scenic Design | Josh Zangen, Ryan Trupp |
 | Associate Scenic Designer | Josh Zangen, Ryan Trupp |
 | Associate Sound Designer | Joanna Lynne Staub |
 | Costume Design | Ultz |
+| Costume Designer | Ultz |
 | Lighting Design | Mimi Jordan Sherin |
+| Lighting Designer | Mimi Jordan Sherin |
+| Scenic Designer | Ultz |
 | Sound Design | Autograph, Ian Dickinson |
+| Sound Designer | Autograph, Ian Dickinson |
+| UK Associate Lighting Designer | Steve Andrews |
+| US Assistant Lighting Design | Gordon Olson |
+| US Associate Lighting Design | D M Wood |
+| US Associate Sound Design | Joanna Lynne Staub |
 | assistant lighting designer (us) | Gordon Olson |
 | associate costume designer | Katie Irish |
 | associate lighting designer (uk) | Steve Andrews |
@@ -915,7 +1019,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Royal Court Theatre |
-| Producer | 1001 Nights Productions, Adam Blanshay, Alice Tulchin, Broadway+Across+America, Carole L. Haber, Dede Harris, Incidental Colman Tod, Jacki Barlia Florin, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
+| Producer | 1001 Nights Productions, 1001 Nights/Stephanie P. McClelland, Adam Blanshay, Alice Tulchin, Beverly Bartner/Alice Tulchin, Broadway+Across+America, Carole L. Haber, Carole L. Haber/Richard Willis, Dede Harris, Dede Harris/Rupert Gavin, Incidental Colman Tod, Jacki Barlia Florin, Jacki Florin/Adam Blanshay, Jon B Platt, M. Beverly Bartner, Richard Willis, Roger Berlind, Royal Court Theatre Productions, Rupert Gavin, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Royal Court Theatre |
 | producer | Stuart Thompson |
 | producer (2009 original presenter) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -924,13 +1028,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | AKA |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Christopher D'Angelo |
 | Digital & Interactive Marketing | AKA |
-| General Manager | David Turner |
-| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Jim Byk |
+| General Manager | David Turner, Stuart Thompson Productions |
+| Marketing | AKA |
+| Press Associate | Christine Olver, Jim Byk |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Jim Byk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
-| Stage Manager | Kenneth J McGee |
+| Stage Manager | Kenneth J McGee, Kenneth McGee |
 | UK Casting | Amy Ball |
 | casting | Jim Carnahan C.S.A. |
 | casting (uk) | Amy Ball |
@@ -1017,6 +1124,7 @@ On St George's Day, morning of the local county fair in Wiltshire, Johnny "Roost
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jerusalem (play)](https://en.wikipedia.org/wiki/Jerusalem_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jerusalem-489533): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -29,11 +29,183 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Chorus of Theban Elders"
+      performer: "Kostas Apostolidid"
+      person_id: "ibdbp-kostasapostolidid"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Leader"
+      performer: "Christos Biros"
+      person_id: "ibdbp-christosbiros"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tiresias"
+      performer: "G. Danis"
+      person_id: "ibdbp-gdanis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Leader"
+      performer: "Christos Domertzis"
+      person_id: "ibdbp-christosdomertzis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Prokopis Dourvas"
+      person_id: "ibdbp-prokopisdourvas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jocasta"
+      performer: "Katerina Helmi"
+      person_id: "ibdbp-katerinahelmi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Creon"
+      performer: "Nikos Kavvadas"
+      person_id: "ibdbp-nikoskavvadas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Vassilis Kouris"
+      person_id: "ibdbp-vassiliskouris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oedipus Rex"
+      performer: "Nikos Kourkoulos"
+      person_id: "84880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Antonis Koutselinis"
+      person_id: "ibdbp-antoniskoutselinis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Servant of Laius"
+      performer: "Andreas Lazaris"
+      person_id: "ibdbp-andreaslazaris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Daughter of Oedipus"
+      performer: "Lambrini Liva"
+      person_id: "ibdbp-lambriniliva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Messenger"
+      performer: "Spyros Mavidis"
+      person_id: "ibdbp-spyrosmavidis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger from Corinth"
+      performer: "Theodore Mordid"
+      person_id: "ibdbp-theodoremordid"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Pavlos Orkopoulos"
+      person_id: "ibdbp-pavlosorkopoulos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Constantine Papalexis"
+      person_id: "ibdbp-constantinepapalexis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Kostas Petroulakis"
+      person_id: "ibdbp-kostaspetroulakis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Priest"
+      performer: "Stathis Samartzis"
+      person_id: "ibdbp-stathissamartzis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Tasos Samartzis"
+      person_id: "ibdbp-tasossamartzis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus of Theban Elders"
+      performer: "Christos Savvas"
+      person_id: "ibdbp-christossavvas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus Leader"
+      performer: "Yannis Siopis"
+      person_id: "ibdbp-yannissiopis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Messenger from Corinth"
+      performer: "Kostas Tsapekos"
+      person_id: "ibdbp-kostastsapekos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Messenger"
+      performer: "Andreas Vaios"
+      person_id: "ibdbp-andreasvaios"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Daughter of Oedipus"
+      performer: "Paya Veaki"
+      person_id: "ibdbp-payaveaki"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Theodore Antoniou"
+      person_id: "104111"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -50,6 +222,14 @@ people:
       role: "Director"
       name: "Minos Volanakis"
       person_id: "80347"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Vassilis Kyritsis"
+      person_id: "ibdbp-vassiliskyritsis"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Goerge Vouros"
+      person_id: "ibdbp-goergevouros"
     - department: "design"
       role: "costume designer"
       name: "Dionysis Fotopoulos"
@@ -64,6 +244,14 @@ people:
       person_id: "93952"
     - department: "design"
       role: "Costume Design"
+      name: "Dionysis Fotopoulos"
+      person_id: "23636"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert D Mitchell"
+      person_id: "93952"
+    - department: "design"
+      role: "Costume Designer"
       name: "Dionysis Fotopoulos"
       person_id: "23636"
   producers:
@@ -122,12 +310,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -180,7 +366,34 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| A Daughter of Oedipus | Lambrini Liva |
+| A Daughter of Oedipus | Paya Veaki |
+| A Priest | Stathis Samartzis |
+| An Old Servant of Laius | Andreas Lazaris |
+| Chorus Leader | Christos Biros |
+| Chorus Leader | Christos Domertzis |
+| Chorus Leader | Yannis Siopis |
+| Chorus of Theban Elders | Antonis Koutselinis |
+| Chorus of Theban Elders | Christos Savvas |
+| Chorus of Theban Elders | Constantine Papalexis |
+| Chorus of Theban Elders | Kostas Apostolidid |
+| Chorus of Theban Elders | Kostas Petroulakis |
+| Chorus of Theban Elders | Pavlos Orkopoulos |
+| Chorus of Theban Elders | Prokopis Dourvas |
+| Chorus of Theban Elders | Tasos Samartzis |
+| Chorus of Theban Elders | Vassilis Kouris |
+| Creon | Nikos Kavvadas |
+| First Messenger | Spyros Mavidis |
+| Jocasta | Katerina Helmi |
+| Messenger from Corinth | Kostas Tsapekos |
+| Messenger from Corinth | Theodore Mordid |
+| Oedipus Rex | Nikos Kourkoulos |
+| Second Messenger | Andreas Vaios |
+| Tiresias | G. Danis |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -196,12 +409,15 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Theodore Antoniou |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Goerge Vouros, Vassilis Kyritsis |
 | Director | Minos Volanakis |
 | director | Minos Volanakis |
 
@@ -210,7 +426,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dionysis Fotopoulos |
+| Costume Designer | Dionysis Fotopoulos |
 | Scenic Design | Robert D Mitchell |
+| Scenic Designer | Robert D Mitchell |
 | costume designer | Dionysis Fotopoulos |
 | scenic designer | Robert D Mitchell |
 
@@ -266,7 +484,6 @@ When the shepherd …
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -275,9 +492,10 @@ When the shepherd …
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oedipus Rex](https://en.wikipedia.org/wiki/Oedipus_Rex) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oedipus-rex-4341): opening-night credits, orchestra and understudies.

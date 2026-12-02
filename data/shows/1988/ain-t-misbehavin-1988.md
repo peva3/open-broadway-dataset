@@ -125,6 +125,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "Kecia Lewis-Evans"
+      person_id: "ibdbp-kecialewisevans"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Jackie Lowe"
+      person_id: "50818"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -176,6 +188,22 @@ people:
       role: "Vocal Arrangements"
       name: "William Elliott"
       person_id: "110566"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "William Elliott"
+      person_id: "110566"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jeffrey Gutcheon"
+      person_id: "54296"
+    - department: "music"
+      role: "Conductor and Pianist"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Leonard Oxley"
+      person_id: "66430"
     - department: "direction"
       role: "choreographer"
       name: "Arthur Faria"
@@ -204,6 +232,10 @@ people:
       role: "Managing Director"
       name: "Barry Grove"
       person_id: "8536"
+    - department: "direction"
+      role: "Musical staging and choreography by"
+      name: "Arthur Faria"
+      person_id: "6989"
     - department: "design"
       role: "scenic designer"
       name: "John Lee Beatty"
@@ -232,6 +264,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -303,6 +351,18 @@ people:
     - role: "Stage Manager"
       name: "Tracy Crum"
       person_id: "106066"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Sandy Manley"
+      person_id: "98551"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -543,6 +603,8 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Performer | Jackie Lowe | Understudy/Swing |
+| Performer | Kecia Lewis-Evans | Understudy/Swing |
 | Standby | Eric Riley | Understudy/Swing |
 | Standby | Jacqueline Lowe | Understudy/Swing |
 | Standby | Kecia Lewis | Understudy/Swing |
@@ -560,10 +622,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | J Leonard Oxley, William Foster McDaniel |
+| Associate Conductor | J Leonard Oxley, Leonard Oxley, William Foster McDaniel |
 | Conductor | Luther Henderson |
+| Conductor and Pianist | Luther Henderson |
 | Music Supervisor | Luther Henderson |
 | Vocal Arrangements | Jeffrey Gutcheon, William Elliott |
+| Vocal arrangements by | Jeffrey Gutcheon, William Elliott |
 | associate conductor | Leonard Oxley |
 | composer | "Fats" Thomas Waller |
 | composer (additional) | Roy Turk |
@@ -580,6 +644,7 @@ No guest appearances recorded.
 | Director | Richard Maltby Jr. |
 | Managing Director | Barry Grove |
 | Musical Staging and Choreography | Arthur Faria |
+| Musical staging and choreography by | Arthur Faria |
 | choreographer | Arthur Faria |
 | director | Richard Maltby Jr. |
 
@@ -588,9 +653,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Randy Barcelo |
 | scenic designer | John Lee Beatty |
 | sound designer | Tom Morse |
@@ -608,11 +677,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | General Manager | Berg  Birkenhead |
-| General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph, Sandra Manley |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Press Representative | Jim Randolph, Sandra Manley, Sandy Manley |
 | Production Stage Manager | Scott Glenn |
 | Stage Manager | Linnea Sundsten, Peter Lawrence, Tracy Crum |
 | advertising | Inc. Serino Coyne |
@@ -695,5 +764,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Misbehavin' (musical)](https://en.wikipedia.org/wiki/Ain%27t_Misbehavin%27_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/aint-misbehavin-12583): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -125,6 +125,18 @@ people:
       role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "associate producer"
       name: "Fred Walker"
@@ -202,6 +214,24 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Assistant to the General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Stage Manager"
+      name: "Conwell Worthington II"
+      person_id: "19661"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,8 +360,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Sara Brook |
 | lighting designer | Richard Nelson |
 | scenic designer | Karl Eigsti |
@@ -349,13 +382,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant to the General Manager | Charlotte Wilcox |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Stephen H Arnold |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Joshua Ellis, Rima Corben, Solters &amp; Roskin, Inc. |
-| Production Stage Manager | Mortimer V Halpern |
-| Stage Manager | Conwell S. Worthington II |
+| General Press Representative | Joshua Ellis, Rima Corben, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
+| Press Representative | Joshua Ellis |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
+| Stage Manager | Conwell S. Worthington II, Conwell Worthington II |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant to the general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
@@ -410,3 +445,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Murder at the Howard Johnson's](https://en.wikipedia.org/wiki/Murder_at_the_Howard_Johnson%27s) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/murder-at-the-howard-johnsons-3946): opening-night credits, orchestra and understudies.

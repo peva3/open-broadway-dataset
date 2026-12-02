@@ -189,6 +189,10 @@ people:
       role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bob James"
+      person_id: "12039"
     - department: "writing"
       role: "playwright"
       name: "Michel De Ghelderode"
@@ -359,6 +363,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bob James |
+| Incidental music by | Bob James |
 | composer (incidental music) | Bob James |
 
 ## Direction and Choreography
@@ -431,3 +436,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pantagleize-3406): opening-night credits, orchestra and understudies.

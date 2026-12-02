@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miss Julie"
+      performer: "Inga Tidblad"
+      person_id: "ibdbp-ingatidblad"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -59,10 +66,26 @@ people:
       role: "playwright"
       name: "August Strindberg"
       person_id: "7676"
+    - department: "writing"
+      role: "Writer"
+      name: "August Strindberg"
+      person_id: "7676"
+    - department: "direction"
+      role: "Director"
+      name: "Alf Sjoberg"
+      person_id: "ibdbp-alfsjoberg"
     - department: "design"
       role: "scenic designer"
       name: "Sven Fahlstedt"
       person_id: "102422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Yngve Larson"
+      person_id: "ibdbp-yngvelarson"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gunnar Gelbort"
+      person_id: "42165"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -70,7 +93,16 @@ people:
     - role: "producer (by arrangement with)"
       name: "Roger L Stevens"
       person_id: "95407"
-  crew: []
+    - role: "Producer"
+      name: "Royal Dramatic Theatre of Sweden"
+      person_id: "pbp-royaldramatictheatreofsweden"
+    - role: "Producer"
+      name: "Seattle World's Fair Performing Arts Division"
+      person_id: "pbp-seattleworldsfairperformingartsdivision"
+  crew:
+    - role: "General Press Representative"
+      name: "Samuel Lurie"
+      person_id: "98384"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -113,7 +145,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -166,6 +197,7 @@ No pre-Broadway engagement recorded.
 | Jean | Ulf Palme |
 | Kristin | Irma Christenson |
 | Miss Julie | Inge Tidblad |
+| Miss Julie | Inga Tidblad |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -187,24 +219,31 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Alf Sjoberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Gunnar Gelbort |
+| Scenic Designer | Yngve Larson |
 | scenic designer | Sven Fahlstedt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Royal Dramatic Theatre of Sweden, Seattle World's Fair Performing Arts Division |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Roger L Stevens |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Samuel Lurie |
 
 ## Orchestra
 
@@ -239,7 +278,6 @@ In the midst of this confusion, Christine comes …
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -251,3 +289,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Julie](https://en.wikipedia.org/wiki/Miss_Julie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-julie-2782): opening-night credits, orchestra and understudies.

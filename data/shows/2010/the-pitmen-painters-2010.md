@@ -148,6 +148,10 @@ people:
       role: "Playwright"
       name: "Lee Hall"
       person_id: "65624"
+    - department: "writing"
+      role: "Writer"
+      name: "Lee Hall"
+      person_id: "65624"
     - department: "direction"
       role: "assistant director"
       name: "David F Chapman"
@@ -264,6 +268,34 @@ people:
       role: "Assistant Sound Designer"
       name: "Asa Wember"
       person_id: "7450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gary McCann"
+      person_id: "37737"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gary McCann"
+      person_id: "37737"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Douglas Kuhrt"
+      person_id: "25702"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Hodgson"
+      person_id: "75276"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Zach Murphy"
+      person_id: "112462"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Gabriella Ingram"
+      person_id: "37452"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Asa Wember"
+      person_id: "7450"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -292,6 +324,15 @@ people:
     - role: "Original Co-Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Live Theatre"
+      person_id: "ibdbp-livetheatre"
+    - role: "Producer"
+      name: "Newcastle Theatre"
+      person_id: "84490"
+    - role: "Producer"
+      name: "The National Theatre of Great Britain"
+      person_id: "ibdbp-thenationaltheatreofgreatbritain"
   crew:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
@@ -350,6 +391,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -564,13 +617,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Gabriella Ingram |
 | Assistant Costume Designer | Gabriella Ingram |
+| Assistant Sound Design | Asa Wember |
 | Assistant Sound Designer | Asa Wember |
+| Associate Lighting Design | Zach Murphy |
 | Associate Lighting Designer | Zach Murphy |
 | Costume Design | Gary McCann |
+| Costume Designer | Gary McCann |
 | Lighting Design | Douglas Kuhrt |
+| Lighting Designer | Douglas Kuhrt |
 | Scenic Design | Gary McCann |
+| Scenic Designer | Gary McCann |
 | Sound Design | Martin Hodgson |
+| Sound Designer | Martin Hodgson |
 | assistant costume designer | Gabriella Ingram |
 | assistant sound designer | Asa Wember |
 | associate lighting designer | Zach Murphy |
@@ -585,7 +645,7 @@ No music credits recorded.
 | MTC Artistic Line Producer | Lisa McNulty |
 | MTC Executive Producer | Barry Grove |
 | Original Co-Producer | Live Theatre, Newcastle, National Theatre |
-| Producer | Manhattan+Theatre+Club |
+| Producer | Live Theatre, Manhattan+Theatre+Club, Newcastle Theatre, The National Theatre of Great Britain |
 | mtc artistic line producer | Lisa McNulty |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Bob Boyett |
@@ -595,13 +655,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
+| Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Kurt Gardner |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
 | advertising | Inc. Spotco |
@@ -673,4 +735,5 @@ The Pitmen Painters tells the story of a group of Ashington coal miners who, in 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pitmen Painters (play)](https://en.wikipedia.org/wiki/The_Pitmen_Painters_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-pitmen-paintersbroadway-samuel-j-friedman-theatre-2010): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pitmen-painters-488091): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -258,6 +258,22 @@ people:
       role: "Women's hairstyles & makeup"
       name: "Joey Patton"
       person_id: "pbp-joeypatton"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boyd Dumrose"
+      person_id: "12538"
+    - department: "design"
+      role: "Costume Designer"
+      name: "A Christina Giannini"
+      person_id: "150"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Allison"
+      person_id: "36286"
+    - department: "design"
+      role: "Women's hairstyles & makeup by"
+      name: "Joey Patton"
+      person_id: "pbp-joeypatton"
   producers:
     - role: "producer (in association with)"
       name: "Henry R Stern"
@@ -455,9 +471,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | A Christina Giannini |
+| Costume Designer | A Christina Giannini |
 | Lighting Design | Fred Allison |
+| Lighting Designer | Fred Allison |
 | Scenic Design | Boyd Dumrose |
+| Scenic Designer | Boyd Dumrose |
 | Women's hairstyles & makeup | Joey Patton |
+| Women's hairstyles & makeup by | Joey Patton |
 | costume designer | A Christina Giannini |
 | lighting designer | Fred Allison |
 | scenic designer | Boyd Dumrose |
@@ -527,3 +547,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Men on a Horse](https://en.wikipedia.org/wiki/Three_Men_on_a_Horse) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-men-on-a-horse-3297): opening-night credits, orchestra and understudies.

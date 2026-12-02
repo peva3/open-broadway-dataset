@@ -66,6 +66,12 @@ people:
     - role: "Producer"
       name: "Home Box Office, Inc."
       person_id: "pbp-homeboxofficeinc"
+    - role: "Producer"
+      name: "Contemporary Productions, Inc."
+      person_id: "ibdbp-contemporaryproductionsinc"
+    - role: "Producer"
+      name: "HBO"
+      person_id: "ibdbp-hbo"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -94,6 +100,9 @@ people:
     - role: "Advertising"
       name: "Kelrom Agency Inc."
       person_id: "pbp-kelromagencyinc"
+    - role: "Advertising"
+      name: "Kelrom Agency"
+      person_id: "63118"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -216,14 +225,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Contemporary Productions, Inc., an SFX Entertainment company, Home Box Office, Inc. |
+| Producer | Contemporary Productions, Inc., Contemporary Productions, Inc., an SFX Entertainment company, HBO, Home Box Office, Inc. |
 | producer | Inc. Contemporary Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Kelrom Agency Inc. |
+| Advertising | Kelrom Agency, Kelrom Agency Inc. |
 | Company Manager | Bob Reilly |
 | General Manager | Paul Morer Productions, Ltd. |
 | General Press Representative | Merle Frimark Associates |
@@ -290,4 +299,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/jerry-seinfeld-live-on-broadway-broadhurst-theatre-vault-0000002195): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jerry-seinfeld-live-on-broadway-4734): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

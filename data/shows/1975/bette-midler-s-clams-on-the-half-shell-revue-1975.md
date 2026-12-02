@@ -180,10 +180,26 @@ people:
       role: "Music Orchestrations"
       name: "Jimmie Haskell"
       person_id: "55615"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jimmie Haskell"
+      person_id: "55615"
     - department: "writing"
       role: "bookwriter"
       name: "Bruce Vilanch"
       person_id: "13256"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bruce Vilanch"
+      person_id: "13256"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bill Hennessy"
+      person_id: "pbp-billhennessy"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerry Blatt"
+      person_id: "54889"
     - department: "direction"
       role: "director"
       name: "Joe Layton"
@@ -236,6 +252,22 @@ people:
       role: "Assistant Scenic Design"
       name: "John Kasarda"
       person_id: "57861"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Stan Miller"
+      person_id: "100799"
   producers:
     - role: "producer"
       name: "Aaron Russo"
@@ -253,6 +285,9 @@ people:
     - role: "Press Representative"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "Stage Manager"
+      name: "George Boyd"
+      person_id: "38409"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -392,6 +427,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Jimmie Haskell |
+| Music orchestrated by | Jimmie Haskell |
 | Musical Director | Donald York |
 | lyricist (additional) | Bette Midler |
 | musical director | Donald York |
@@ -412,9 +448,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | John Kasarda |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Stan Miller |
+| Sound Designer | Stan Miller |
 | assistant scenic designer | John Kasarda |
 | costume designer | Tony Walton |
 | lighting designer | Beverly Emmons |
@@ -433,6 +473,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Howard Atlee |
+| Stage Manager | George Boyd |
 | press representative | Howard Atlee |
 
 ## Orchestra
@@ -489,4 +530,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bette-midlers-clams-on-the-half-shell-revue-3744): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

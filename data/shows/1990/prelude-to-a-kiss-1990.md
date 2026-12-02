@@ -273,6 +273,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Taylor"
+      performer: "Craig Bockhorn"
+      person_id: "19954"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom, Jamaican Waiter, Minister"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter, Taylor"
+      performer: "Nick Gregory"
+      person_id: "ibdbp-nickgregory"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Boyle, Minister, Uncle Fred, Old Man"
+      performer: "Theodore Sorel"
+      person_id: "104196"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Tom Verica"
+      person_id: "pbp-tomverica"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -352,6 +382,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walker Hicklin"
+      person_id: "108796"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Debra J Kletter"
+      person_id: "22733"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -380,6 +430,9 @@ people:
     - role: "Original Producer"
       name: "The Circle Repertory Company"
       person_id: "pbp-thecirclerepertorycompany"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
   crew:
     - role: "casting consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -423,6 +476,15 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Press Consultant"
+      name: "Gary Murphy"
+      person_id: "37750"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -865,10 +927,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -941,13 +1003,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aunt Dorothy; Leah; Mrs. Boyle | Cynthia Darlow | Understudy/Swing |
 | Aunt Dorothy; Leah; Rita | Susan Gabriel | Understudy/Swing |
 | Dr. Boyle | Michael Warren Powell | Understudy/Swing |
+| Dr. Boyle, Minister, Uncle Fred, Old Man | Theodore Sorel | Understudy/Swing |
 | Dr. Boyle; Minister; Old Man; Uncle Fred | Ron Parady | Understudy/Swing |
 | Jamaican Waiter; Minister; Tom | Monté Russell | Understudy/Swing |
 | Minister; Old Man; Uncle Fred | Wyman Pendleton | Understudy/Swing |
 | Mrs. Boyle | Joyce Reehling | Understudy/Swing |
 | Peter | John Dossett | Understudy/Swing |
+| Peter | Tom Verica | Understudy/Swing |
+| Peter, Taylor | Nick Gregory | Understudy/Swing |
 | Peter; Taylor | Brian Cousins | Understudy/Swing |
 | Rita | Kimberly Dudwitt | Understudy/Swing |
+| Taylor | Craig Bockhorn | Understudy/Swing |
+| Tom, Jamaican Waiter, Minister | Leon Addison Brown | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -974,10 +1041,15 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Walker Hicklin |
+| Costume Designer | Walker Hicklin |
 | Hair Design | Bobby H Grayson |
+| Hair and Wig Designer | Bobby H Grayson |
 | Lighting Design | Debra J Kletter |
+| Lighting Designer | Debra J Kletter |
 | Scenic Design | Loy Arcenas |
+| Scenic Designer | Loy Arcenas |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | Bobby H Grayson |
 | assistant lighting designer | Susan A White |
 | costume designer | Walker Hicklin |
@@ -993,7 +1065,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Lawrence J Wilker |
 | Original Producer | The Circle Repertory Company |
-| Producer | Christopher Gould, Suzanne Golden, The+Dodgers |
+| Producer | Christopher Gould, Dodger Productions, Suzanne Golden, The+Dodgers |
 | associate producer | Lawrence J Wilker |
 | original producer | South Coast Repertory |
 | producer | Dodger Theatricals |
@@ -1003,11 +1075,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Casting Consultant | LaPadura- Hart |
 | Company Manager | Douglas C Baker |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | The Joshua Ellis Office |
+| Press Consultant | Gary Murphy |
+| Press Representative | Adrian Bryan Brown |
 | Production Stage Manager | James Harker |
 | Stage Manager | M A Howard |
 | advertising | LeDonne  Wilner |
@@ -1084,6 +1158,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prelude to a Kiss (play)](https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/prelude-to-a-kiss-4564): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

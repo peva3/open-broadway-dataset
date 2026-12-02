@@ -140,6 +140,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "James"
+      performer: "David Wilson Barnes"
+      person_id: "22425"
+      covers: null
+      start: null
+      end: null
+    - character: "Brendan"
+      performer: "Jordan Bridges"
+      person_id: "pbp-jordanbridges"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -151,12 +163,20 @@ people:
       role: "composer (original music)"
       name: "Matt McKenzie"
       person_id: "76609"
+    - department: "music"
+      role: "Composer"
+      name: "Matt McKenzie"
+      person_id: "76609"
     - department: "writing"
       role: "playwright"
       name: "Martin McDonagh"
       person_id: "75316"
     - department: "writing"
       role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Writer"
       name: "Martin McDonagh"
       person_id: "75316"
     - department: "direction"
@@ -239,6 +259,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Ryan Powers"
       person_id: "97555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theresa Squire"
+      person_id: "104267"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Chybowski"
+      person_id: "78536"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Renee Mariotti"
+      person_id: "92211"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ryan Powers"
+      person_id: "97555"
   producers:
     - role: "associate producer"
       name: "Braun McFarlane Productions"
@@ -279,6 +335,9 @@ people:
     - role: "Associate Producer"
       name: "Braun McFarlane Productions"
       person_id: "12691"
+    - role: "Producer"
+      name: "Mort Swinsky"
+      person_id: "ibdbp-mortswinsky"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -337,6 +396,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Freda Farrell"
+      person_id: "36726"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -621,10 +695,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -679,7 +753,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Brendan | Jordan Bridges | Understudy/Swing |
 | Donny; Christy | John Ahlin | Understudy/Swing |
+| James | David Wilson Barnes | Understudy/Swing |
 | Mairead | Cristin Milioti | Understudy/Swing |
 | Padraic; Joey; Davey; James; Christy | Brian Avers | Understudy/Swing |
 
@@ -698,6 +774,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Matt McKenzie |
 | composer (original music) | Matt McKenzie |
 | music arranger | Andrew Ranken |
 
@@ -714,13 +791,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Renee Mariotti |
 | Assistant Costume Designer | Renee Mariotti |
+| Assistant Lighting Design | Dale Knoth |
 | Assistant Lighting Designer | Dale Knoth |
+| Assistant Scenic Design | Lauren Alvarez, Nancy Thun |
 | Assistant Set Designer | Lauren Alvarez, Nancy Thun |
+| Assistant Sound Design | Ryan Powers |
 | Assistant Sound Designer | Ryan Powers |
 | Costume Design | Theresa Squire |
+| Costume Designer | Theresa Squire |
 | Lighting Design | Michael Chybowski |
+| Lighting Designer | Michael Chybowski |
+| Scenic Designer | Scott Pask |
 | Sound Design | Obadiah Eaves |
+| Sound Designer | Obadiah Eaves |
 | assistant costume designer | Renee Mariotti |
 | assistant lighting designer | Dale Knoth |
 | assistant scenic designer | Nancy Thun |
@@ -735,7 +820,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Braun McFarlane Productions |
-| Producer | Atlantic Theater Company, David Lehrer, Dede Harris, Harriet Newman Leve, Morton Swinsky, Randall L Wreghitt, Redfern Goldman Productions, Ron Nicynski, Ruth Hendel, Zavelson Meyrelles Greiner Group |
+| Producer | Atlantic Theater Company, David Lehrer, Dede Harris, Harriet Newman Leve, Mort Swinsky, Morton Swinsky, Randall L Wreghitt, Redfern Goldman Productions, Ron Nicynski, Ruth Hendel, Zavelson Meyrelles Greiner Group |
 | associate producer | Braun McFarlane Productions |
 | producer | Randall L Wreghitt |
 
@@ -743,15 +828,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Freda Farrell |
 | Casting | Pat McCorkle |
 | Company Manager | Thom Clay |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Chris Boneau, Heath Schwartz, Susanne Tighe |
+| Press Associate | Heath Schwartz |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Susanne Tighe |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | James Harker |
+| Stage Manager | Freda Farrell |
 | advertising | Inc. Spotco |
 | casting | Pat McCorkle |
 | company manager | Thom Clay |
@@ -835,6 +923,7 @@ In Ireland in 1993, the Northern Ireland peace process is taking its faltering f
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lieutenant of Inishmore](https://en.wikipedia.org/wiki/The_Lieutenant_of_Inishmore) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lieutenant-of-inishmore-414902): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

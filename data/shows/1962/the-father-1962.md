@@ -128,6 +128,10 @@ people:
       role: "Scenic Design"
       name: "Sven Fahlstedt"
       person_id: "102422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sven Fahlstedt"
+      person_id: "102422"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -267,6 +271,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Sven Fahlstedt |
+| Scenic Designer | Sven Fahlstedt |
 | scenic designer | Sven Fahlstedt |
 
 ## Producing and Management
@@ -326,3 +331,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-cort-theatre-vault-0000003531): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-2780): opening-night credits, orchestra and understudies.

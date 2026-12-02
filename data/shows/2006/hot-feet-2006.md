@@ -317,7 +317,91 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Marvel J Allen"
+      person_id: "75448"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jessica Hope Cohen"
+      person_id: "55168"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dana Marie Ingraham"
+      person_id: "20801"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John A James"
+      person_id: "56721"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Terace Jones"
+      person_id: "103412"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Warner Keirenan"
+      person_id: "76791"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Danita Salamida"
+      person_id: "21135"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma"
+      performer: "Sarah Livingston"
+      person_id: "98760"
+      covers: null
+      start: null
+      end: null
+    - character: "Mom"
+      performer: "Sandra Reaves Phillips"
+      person_id: "98508"
+      covers: null
+      start: null
+      end: null
+    - character: "Kalimba"
+      performer: "Dionne Figgins"
+      person_id: "23634"
+      covers: null
+      start: null
+      end: null
+    - character: "Naomi"
+      performer: "Nakia Henry"
+      person_id: "83335"
+      covers: null
+      start: null
+      end: null
+    - character: "Louie"
+      performer: "Caesar Samayoa"
+      person_id: "13961"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony"
+      performer: "Daryl Spiers"
+      person_id: "21368"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -341,8 +425,60 @@ people:
       role: "orchestrator (additional orchestrations)"
       name: "Michael Rubino"
       person_id: "79132"
+    - department: "music"
+      role: "Composer"
+      name: "Maurice White"
+      person_id: "77250"
+    - department: "music"
+      role: "Lyricist"
+      name: "Maurice White"
+      person_id: "77250"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Meyers"
+      person_id: "11212"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Ray Brown"
+      person_id: "91478"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Michael Rubino"
+      person_id: "79132"
+    - department: "music"
+      role: "New vocal arrangements by"
+      name: "Cat Gray"
+      person_id: "ibdbp-catgray"
+    - department: "music"
+      role: "New vocal arrangements by"
+      name: "Brett Laurence"
+      person_id: "ibdbp-brettlaurence"
+    - department: "music"
+      role: "New vocal arrangements by"
+      name: "Maurice White"
+      person_id: "77250"
+    - department: "music"
+      role: "New vocal arrangements by"
+      name: "Bill Meyers"
+      person_id: "11212"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andy Ezrin"
+      person_id: "4863"
     - department: "writing"
       role: "bookwriter"
+      name: "Heru Ptah"
+      person_id: "46907"
+    - department: "writing"
+      role: "Book Writer"
       name: "Heru Ptah"
       person_id: "46907"
     - department: "direction"
@@ -357,6 +493,26 @@ people:
       role: "assistant director"
       name: "Ricardo Khan"
       person_id: "92419"
+    - department: "direction"
+      role: "Director"
+      name: "Maurice Hines"
+      person_id: "77164"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Maurice Hines"
+      person_id: "77164"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ricardo Khan"
+      person_id: "92419"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Duane Lee Holland"
+      person_id: "25863"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Danita Salamida"
+      person_id: "21135"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -401,6 +557,58 @@ people:
       role: "hair designer"
       name: "Qodi Armstrong"
       person_id: "90560"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clifton Taylor"
+      person_id: "19137"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Qodi Armstrong"
+      person_id: "90560"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jon Savage"
+      person_id: "59063"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stacey Galloway"
+      person_id: "100740"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael McAleer"
+      person_id: "78950"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Greg Guarnaccia"
+      person_id: "41884"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer (in association with)"
       name: "Godley Morris Group"
@@ -409,6 +617,12 @@ people:
       name: "Inc. Kalimba Entertainment"
       person_id: "61718"
     - role: "producer"
+      name: "Rudy Durand"
+      person_id: "96818"
+    - role: "Producer"
+      name: "Transamerica"
+      person_id: "ibdbp-transamerica"
+    - role: "Producer"
       name: "Rudy Durand"
       person_id: "96818"
   crew:
@@ -433,6 +647,51 @@ people:
     - role: "general manager"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Company Manager"
+      name: "Alexandra Gushin"
+      person_id: "2748"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Production Stage Manager"
+      name: "Michael E. Harrod"
+      person_id: "ibdbp-michaeleharrod"
+    - role: "Stage Manager"
+      name: "Dan Shaheen"
+      person_id: "20746"
+    - role: "Assistant Stage Manager"
+      name: "Frances W Falcone"
+      person_id: "34862"
+    - role: "Casting"
+      name: "Stuart Howard"
+      person_id: "101838"
+    - role: "Casting"
+      name: "Amy Schecter"
+      person_id: "4431"
+    - role: "Casting"
+      name: "Paul Hardt"
+      person_id: "pbp-paulhardt"
+    - role: "Marketing"
+      name: "HHC Marketing"
+      person_id: "pbp-hhcmarketing"
+    - role: "Marketing"
+      name: "Marketing On Demand"
+      person_id: "ibdbp-marketingondemand"
+    - role: "Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
+    - role: "Press Representative"
+      name: "Joe Trentacosta"
+      person_id: "56527"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "electric bass/bass synthesizer"
       performer: "Artie C. Reynolds III"
@@ -461,6 +720,42 @@ people:
     - instrument: "saxophones"
       performer: "Scott Kreitzer"
       person_id: "99008"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Keith Robinson"
+      person_id: "pbp-keithrobinson"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bernd Schoenhart"
+      person_id: "9718"
+      chair: null
+    - instrument: "Electric Bass/Bass Synthesizer"
+      performer: "Artie C. Reynolds III"
+      person_id: "7418"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Dunne"
+      person_id: "12844"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Errol Crusher Bennett"
+      person_id: "31678"
+      chair: null
+    - instrument: "Saxophones"
+      performer: "Scott Kreitzer"
+      person_id: "99008"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Trigg"
+      person_id: "22358"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
       chair: null
   replacements: []
   guest_appearances: []
@@ -566,11 +861,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -669,7 +962,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony | Daryl Spiers | Understudy/Swing |
+| Emma | Sarah Livingston | Understudy/Swing |
+| Kalimba | Dionne Figgins | Understudy/Swing |
+| Louie | Caesar Samayoa | Understudy/Swing |
+| Mom | Sandra Reaves Phillips | Understudy/Swing |
+| Naomi | Nakia Henry | Understudy/Swing |
+| Understudy/Swing | Terace Jones | Understudy/Swing |
+| Understudy/Swing | Dana Marie Ingraham | Understudy/Swing |
+| Understudy/Swing | Danita Salamida | Understudy/Swing |
+| Understudy/Swing | Jessica Hope Cohen | Understudy/Swing |
+| Understudy/Swing | John A James | Understudy/Swing |
+| Understudy/Swing | Marvel J Allen | Understudy/Swing |
+| Understudy/Swing | Matthew Warner Keirenan | Understudy/Swing |
+| Victor | Adrian Bailey | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -683,6 +991,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Michael Rubino, Ray Brown |
+| Associate Conductor | Andy Ezrin |
+| Composer | Maurice White |
+| Conductor | Jeffrey Klitz |
+| Lyricist | Maurice White |
+| Musical Director | Jeffrey Klitz |
+| New vocal arrangements by | Bill Meyers, Brett Laurence, Cat Gray, Maurice White |
+| Orchestrator | Bill Meyers |
 | associate conductor | Andy Ezrin |
 | composer/lyricist (additional) | Allee Willis |
 | lyricist | Maurice White |
@@ -693,6 +1009,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Danita Salamida, Duane Lee Holland |
+| Assistant Director | Ricardo Khan |
+| Choreographer | Maurice Hines |
+| Director | Maurice Hines |
 | assistant choreographer | Danita Salamida |
 | assistant director | Ricardo Khan |
 | director | Maurice Hines |
@@ -701,6 +1021,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael McAleer, Stacey Galloway |
+| Assistant Lighting Design | Greg Guarnaccia |
+| Assistant Scenic Design | Jon Savage |
+| Assistant Sound Design | Michael Creason |
+| Associate Costume Design | Dennis Ballard |
+| Associate Lighting Design | Ed McCarthy |
+| Costume Designer | Paul Tazewell |
+| Hair Designer | Qodi Armstrong |
+| Lighting Designer | Clifton Taylor |
+| Scenic Designer | James Noone |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant costume designer | Michael McAleer |
 | assistant lighting designer | Greg Guarnaccia |
 | assistant scenic designer | Jon Savage |
@@ -717,6 +1048,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Rudy Durand, Transamerica |
 | producer | Rudy Durand |
 | producer (in association with) | Godley Morris Group, Inc. Kalimba Entertainment |
 
@@ -724,6 +1056,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Eliran Murphy Group, Ltd. |
+| Assistant Stage Manager | Frances W Falcone |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Alexandra Gushin |
+| General Manager | Leonard Soloway, Steven M Levy |
+| Marketing | HHC Marketing, Marketing On Demand |
+| Press Representative | Joe Trentacosta, Springer Associates, Inc. |
+| Production Manager | Arthur Siccardi |
+| Production Stage Manager | Michael E. Harrod |
+| Stage Manager | Dan Shaheen |
 | assistant stage manager | Frances W Falcone |
 | casting | Amy Schecter |
 | company manager | Alexandra Gushin |
@@ -736,6 +1078,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Drums | Brian Dunne |
+| Electric Bass/Bass Synthesizer | Artie C. Reynolds III |
+| Guitar | Bernd Schoenhart, Keith Robinson |
+| Percussion | Errol Crusher Bennett |
+| Saxophones | Scott Kreitzer |
+| Trombone | Keith O'Quinn |
+| Trumpet | David Trigg, Don Downs |
 | drums | Brian Dunne |
 | electric bass/bass synthesizer | Artie C. Reynolds III |
 | guitar | Bernd Schoenhart |
@@ -788,16 +1137,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
-
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hot Feet](https://en.wikipedia.org/wiki/Hot_Feet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hot-feet-413678): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

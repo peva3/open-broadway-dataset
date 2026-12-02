@@ -163,7 +163,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lucy Lockit, Jenny Diver"
+      performer: "Nita Angeletti"
+      person_id: "85024"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Peachum, Mrs. Trapes"
+      performer: "Gisela Caldwell"
+      person_id: "40674"
+      covers: null
+      start: null
+      end: null
+    - character: "Macheath"
+      performer: "Joel Colodner"
+      person_id: "56567"
+      covers: null
+      start: null
+      end: null
+    - character: "Beggar"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly Peachum"
+      performer: "Mary Joan Negro"
+      person_id: "76362"
+      covers: null
+      start: null
+      end: null
+    - character: "Peachum"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      covers: null
+      start: null
+      end: null
+    - character: "Filch"
+      performer: "Jared Sakren"
+      person_id: "53071"
+      covers: null
+      start: null
+      end: null
+    - character: "Lockit"
+      performer: "David Schramm"
+      person_id: "22256"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +231,18 @@ people:
       role: "Musical Director"
       name: "Roland Gagnon"
       person_id: "95495"
+    - department: "music"
+      role: "Composer"
+      name: "John Gay"
+      person_id: "57539"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Gay"
+      person_id: "57539"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Gay"
+      person_id: "57539"
     - department: "direction"
       role: "director"
       name: "Gene Lesser"
@@ -223,10 +283,31 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Yodice"
+      person_id: "95025"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "John Houseman"
       person_id: "57753"
+    - role: "Producer"
+      name: "City Center Acting Company"
+      person_id: "pbp-citycenteractingcompany"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Margot Harley"
+      person_id: "72877"
   crew:
     - role: "production stage manager"
       name: "Peter B Mumford"
@@ -243,7 +324,23 @@ people:
     - role: "Press Representative"
       name: "Lewis Harmon"
       person_id: "67025"
-  orchestra: []
+  orchestra:
+    - instrument: "Organ"
+      performer: "Gerald Shaw"
+      person_id: "39941"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Benjamin Hendrickson"
+      person_id: "9404"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jared Sakren"
+      person_id: "53071"
+      chair: null
+    - instrument: "Reed & Percussion"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -294,12 +391,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -377,7 +471,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beggar | Peter Dvorsky | Understudy/Swing |
+| Filch | Jared Sakren | Understudy/Swing |
+| Lockit | David Schramm | Understudy/Swing |
+| Lucy Lockit, Jenny Diver | Nita Angeletti | Understudy/Swing |
+| Macheath | Joel Colodner | Understudy/Swing |
+| Mrs. Peachum, Mrs. Trapes | Gisela Caldwell | Understudy/Swing |
+| Peachum | Richard Ooms | Understudy/Swing |
+| Polly Peachum | Mary Joan Negro | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -391,6 +494,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Gay |
+| Lyricist | John Gay |
 | Musical Director | Roland Gagnon |
 | dance music arranger | Elizabeth Keen |
 | lyricist | John Gay |
@@ -409,8 +514,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Robert Yodice |
+| Scenic Designer | Robert Yodice |
 | costume designer | Carrie F Robbins |
 | lighting designer | Martin Aronstein |
 | scenic designer | Robert Yodice |
@@ -419,6 +527,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | City Center Acting Company, John Houseman, Margot Harley |
 | producer | John Houseman |
 
 ## Stage Crew
@@ -432,7 +541,11 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitar | Benjamin Hendrickson, Jared Sakren |
+| Organ | Gerald Shaw |
+| Reed & Percussion | Peter Dvorsky |
 
 ## Other Credits
 
@@ -474,16 +587,15 @@ Meanwhile, Polly visits Lucy to try to reach an agreement, but Lucy tries to poi
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beggar's Opera](https://en.wikipedia.org/wiki/The_Beggar%27s_Opera) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-beggars-opera-3666): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -497,6 +497,26 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "music"
+      role: "Composer"
+      name: "James Van+Heusen"
+      person_id: "52243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Dance music arranged by"
+      name: "Edward Scott"
+      person_id: "28279"
     - department: "writing"
       role: "source material (based on play)"
       name: "Harold Brighouse"
@@ -505,6 +525,14 @@ people:
       role: "bookwriter"
       name: "Roger O Hirson"
       person_id: "95437"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Roger O Hirson"
+      person_id: "95437"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ketti Frings"
+      person_id: "63574"
     - department: "direction"
       role: "director"
       name: "Cy Feuer"
@@ -537,6 +565,18 @@ people:
       role: "Costume Design"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Ernest H Martin"
@@ -550,6 +590,9 @@ people:
     - role: "Producer"
       name: "Ernest H Martin"
       person_id: "31506"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "stage manager"
       name: "Jack Leigh"
@@ -839,9 +882,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Van+Heusen |
+| Dance music arranged by | Edward Scott |
+| Lyricist | Sammy Cahn |
 | Music Orchestrations | Larry Wilcox |
+| Music orchestrated by | Larry Wilcox |
 | Musical Director | Herbert Grossman, Julian Stein |
 | Vocal Arrangements | Herbert Grossman |
+| Vocal arrangements by | Herbert Grossman |
 | composer | James Van+Heusen |
 | lyricist | Sammy Cahn |
 | orchestrator | Larry Wilcox |
@@ -861,15 +909,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Robert Fletcher |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Cy Feuer, Ernest H Martin |
+| Producer | Cy Feuer, Ernest H Martin, Feuer  Martin |
 | producer | Ernest H Martin |
 | producer (by arrangement with) | Lester Linsk |
 
@@ -939,4 +990,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Walking Happy](https://en.wikipedia.org/wiki/Walking_Happy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/walking-happy-3353): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

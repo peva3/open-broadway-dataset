@@ -476,12 +476,32 @@ people:
       role: "Vocal Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Composer"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "Lyricist"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Carlyle Hall"
+      person_id: "14588"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Esther Forbes"
       person_id: "31845"
     - department: "writing"
       role: "bookwriter"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "writing"
+      role: "Book Writer"
       name: "Will Holt"
       person_id: "109980"
     - department: "direction"
@@ -496,6 +516,10 @@ people:
       role: "Director"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Vernon Lusby"
+      person_id: "107011"
     - department: "design"
       role: "costume designer"
       name: "Stanley Simmons"
@@ -516,6 +540,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -526,6 +562,9 @@ people:
     - role: "Producer"
       name: "Hal James"
       person_id: "42905"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "stage manager"
       name: "Frank Hamilton"
@@ -742,15 +781,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Baker |
+| Lyricist | Will Holt |
 | Music Orchestrations | Carlyle Hall |
+| Music orchestrated by | Carlyle Hall |
 | Musical Director | Milton Rosenstock |
 | Vocal Arrangements | Trude Rittman |
+| Vocal arrangements by | Trude Rittman |
 | vocal music arranger | Trude Rittman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Vernon Lusby |
 | Director | Agnes de+Mille |
 | assistant to the choreographer | Vernon Lusby |
 | director | Agnes De Mille |
@@ -760,8 +804,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Stanley Simmons |
 | lighting designer | Thomas Skelton |
 
@@ -769,7 +816,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden, Hal James |
+| Producer | Albert Selden, Albert W Selden, Hal James |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -833,4 +880,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Summer](https://en.wikipedia.org/wiki/Come_Summer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-summer-2860): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

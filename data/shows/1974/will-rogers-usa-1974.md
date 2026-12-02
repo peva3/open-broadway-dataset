@@ -65,6 +65,10 @@ people:
       role: "Scenic Design"
       name: "Eldon Elder"
       person_id: "28962"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -91,6 +95,9 @@ people:
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -216,6 +223,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | scenic designer | Eldon Elder |
 
 ## Producing and Management
@@ -230,7 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Bernard Pollack |
 | press representative | Seymour Krawitz |
 | production stage manager | Bernard Pollack |
@@ -278,3 +286,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Will Rogers' USA](https://en.wikipedia.org/wiki/Will_Rogers%27_USA) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/will-rogers-usa-3332): opening-night credits, orchestra and understudies.

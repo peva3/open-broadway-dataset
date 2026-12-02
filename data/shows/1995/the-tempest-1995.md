@@ -300,12 +300,24 @@ people:
       role: "composer (incidental music)"
       name: "Carlos Valdez"
       person_id: "14535"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Carlos Valdez"
+      person_id: "14535"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -412,6 +424,18 @@ people:
       role: "Assistant Sound Design"
       name: "JR Conklin"
       person_id: "49976"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -446,6 +470,9 @@ people:
     - role: "NYSF Associate Producer"
       name: "Wiley Hausam"
       person_id: "109858"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer)"
+      person_id: "ibdbp-thejosephpapppublictheaternewyorkshakespearefestivalgeorgecw"
   crew:
     - role: "production stage manager"
       name: "Bonnie Panson"
@@ -501,6 +528,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "NYSF Press Assistant"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra:
     - instrument: "viola da gamba / recorder"
       performer: "Curtis Woodside"
@@ -799,6 +835,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Carlos Valdez, Dan Moses Schreier |
 | composer (incidental music) | Carlos Valdez |
 
 ## Direction and Choreography
@@ -826,9 +863,12 @@ No guest appearances recorded.
 | Associate Costume Design | Markas Henry, Veronica Worts |
 | Associate Lighting Design | David Weiner |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Riccardo Hernandez |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Toni Leslie James |
 | lighting designer | Paul Gallo |
 | mask designer | Barbara Pollitt |
@@ -843,7 +883,7 @@ No guest appearances recorded.
 | NYSF Associate Producer | Kevin Kline, Morgan Jenness, Wiley Hausam |
 | NYSF Executive Producer | Joey Parnes |
 | NYSF Producer | George C Wolfe |
-| Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Producer | The Joseph Papp Public Theater / New York Shakespeare Festival, The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer) |
 | nysf artistic producer | Rosemarie Tichler |
 | nysf associate producer | Kevin Kline |
 | nysf executive producer | Joey Parnes |
@@ -853,12 +893,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Michael Hurst |
 | Company Manager | Jeffrey M Wilson |
 | NYSF Associate Production Manager | Bonnie Metzgar |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Press Representative | Carol R Fineman |
+| NYSF Press Assistant | Bill Coyle |
 | NYSF Production Manager | Rik Kaye |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Buzz Cohen, Lisa Buxbaum |
@@ -967,5 +1008,6 @@ In an epilogue, Prospero requests that the audience set him free – with their 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tempest](https://en.wikipedia.org/wiki/The_Tempest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-tempest-4312): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

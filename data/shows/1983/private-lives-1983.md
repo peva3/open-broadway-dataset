@@ -122,6 +122,10 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "Noel Coward"
@@ -176,6 +180,26 @@ people:
       person_id: "50460"
     - department: "design"
       role: "Hair Design"
+      name: "Michael Kriston"
+      person_id: "78864"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michael Kriston"
       person_id: "78864"
   producers:
@@ -237,6 +261,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Press Representative to Elizabeth Theatre Group"
+      name: "Chen Sam & Associates"
+      person_id: "ibdbp-chensamassociates"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,6 +389,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
@@ -373,10 +404,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Michael Kriston |
+| Hair Designer | Michael Kriston |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Theoni V Aldredge |
 | hair designer | Michael Kriston |
 | lighting designer | Tharon Musser |
@@ -398,9 +434,9 @@ No guest appearances recorded.
 | Casting | Shirley Rich |
 | Company Manager | Michael Lonergan |
 | General Manager | Alexander Morr |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
-| Press Representative to Elizabeth Theatre Group | Chen Sam &amp; Associates |
+| Press Representative to Elizabeth Theatre Group | Chen Sam & Associates, Chen Sam &amp; Associates |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
 | advertising | Ash  LeDonne |
@@ -467,3 +503,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-lunt-fontanne-theatre-vault-0000005039): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/private-lives-4225): opening-night credits, orchestra and understudies.

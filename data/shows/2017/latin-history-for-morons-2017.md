@@ -204,7 +204,7 @@ people:
       person_id: "11722"
     - role: "Publicity"
       name: "Creative Link"
-      person_id: "pbp-creativelink"
+      person_id: "ibdbp-creativelink"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"

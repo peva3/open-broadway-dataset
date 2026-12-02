@@ -151,6 +151,10 @@ people:
       role: "Director"
       name: "Daniel Mann"
       person_id: "20996"
+    - department: "direction"
+      role: "Managing Director for the Eugene O'Neill Theatre"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "lighting designer"
       name: "Abe Feder"
@@ -179,6 +183,18 @@ people:
       role: "Assistant Designer to Lucinda Ballard"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Abe Feder"
+      person_id: "99410"
   producers:
     - role: "producer"
       name: "Arnold Saint Subber"
@@ -189,6 +205,9 @@ people:
     - role: "Producer"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "press representative"
       name: "Bud Westman"
@@ -329,10 +348,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -403,6 +422,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Daniel Mann |
+| Managing Director for the Eugene O'Neill Theatre | Lester Osterman |
 | director | Daniel Mann |
 
 ## Design
@@ -411,8 +431,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Designer to Lucinda Ballard | Florence Klotz |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Feder |
+| Lighting Designer | Abe Feder |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Lucinda Ballard |
 | lighting designer | Abe Feder |
 | scenic designer | Boris Aronson |
@@ -421,7 +444,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber, Lester Osterman Jr. |
+| Producer | Arnold Saint Subber, Lester Osterman, Lester Osterman Jr. |
 | producer | Arnold Saint Subber |
 
 ## Stage Crew
@@ -494,5 +517,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-loss-of-roses-2800): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

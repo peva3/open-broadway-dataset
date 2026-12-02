@@ -191,6 +191,10 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight Andrews"
+      person_id: "25966"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
@@ -203,6 +207,10 @@ people:
       role: "Originally presented as a staged reading at the 1984 National Playwrights Conference"
       name: "The Eugene O'Neill Memorial Theatre Center"
       person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+    - department: "writing"
+      role: "Originally presented as a staged reading at the 1984 National Playwrights Conference at"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -237,6 +245,18 @@ people:
       person_id: "86671"
     - department: "design"
       role: "Lighting Design"
+      name: "Michael Giannitti"
+      person_id: "78694"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Bradley"
+      person_id: "98937"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pamela Peterson"
+      person_id: "86671"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Michael Giannitti"
       person_id: "78694"
   producers:
@@ -310,6 +330,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -575,10 +604,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -655,7 +684,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Dwight D Andrews |
+| Musical Director | Dwight Andrews, Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
@@ -671,8 +700,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pamela Peterson |
+| Costume Designer | Pamela Peterson |
 | Lighting Design | Michael Giannitti |
+| Lighting Designer | Michael Giannitti |
 | Scenic Design | Scott Bradley |
+| Scenic Designer | Scott Bradley |
 | costume designer | Pamela Peterson |
 | lighting designer | Michael Giannitti |
 | scenic designer | Scott Bradley |
@@ -691,11 +723,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Mitchell Brower |
 | General Manager | Joseph P. Harris Associates |
-| General Press Representative | Jeffrey Richards |
+| General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Karen L Carpenter |
 | Stage Manager | Elliott Woodruff |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -768,5 +800,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/joe-turners-come-and-gone-4499): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

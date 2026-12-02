@@ -97,6 +97,18 @@ people:
       role: "Playwright"
       name: "Gordon Farrell"
       person_id: "pbp-gordonfarrell"
+    - department: "writing"
+      role: "Writer"
+      name: "Jeremy Kareken"
+      person_id: "pbp-jeremykareken"
+    - department: "writing"
+      role: "Writer"
+      name: "David Murrell"
+      person_id: "22091"
+    - department: "writing"
+      role: "Writer"
+      name: "Gordon Farrell"
+      person_id: "pbp-gordonfarrell"
     - department: "direction"
       role: "director"
       name: "Leigh Silverman"
@@ -181,6 +193,58 @@ people:
       role: "Associate Hair & Wig Designer"
       name: "Rachael Geier"
       person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mimi Lien"
+      person_id: "80182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Palmer Hefferan"
+      person_id: "86579"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brittany Vasta"
+      person_id: "pbp-brittanyvasta"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Alice Tavener"
+      person_id: "pbp-alicetavener"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Catherine Clark"
+      person_id: "15341"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "ien DeNio"
+      person_id: "pbp-iendenio"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Katherine Freer"
+      person_id: "pbp-katherinefreer"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ben Truppin-Brown"
+      person_id: "pbp-bentruppinbrown"
   producers:
     - role: "associate producer"
       name: "Jacob S Porter"
@@ -251,6 +315,18 @@ people:
     - role: "Associate Producer"
       name: "Jacob Soroken Porter"
       person_id: "50904"
+    - role: "Producer"
+      name: "Norman & Deanna Twain"
+      person_id: "ibdbp-normandeannatwain"
+    - role: "Producer"
+      name: "Barbara H. Freitag"
+      person_id: "ibdbp-barbarahfreitag"
+    - role: "Producer"
+      name: "Carl Moellenberg/Wendy Federman"
+      person_id: "ibdbp-carlmoellenbergwendyfederman"
+    - role: "Producer"
+      name: "Eric Falkenstein/Brian Moreland"
+      person_id: "ibdbp-ericfalkensteinbrianmoreland"
   crew:
     - role: "general manager"
       name: "Alan Williams"
@@ -291,6 +367,24 @@ people:
     - role: "Press Representative"
       name: "Alex Seeley"
       person_id: "pbp-alexseeley"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Additional casting by"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "AKA NYC"
+      person_id: "447"
+    - role: "Digital & Marketing"
+      name: "AKA NYC"
+      person_id: "447"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -543,19 +637,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Ben Truppin-Brown |
 | Assistant Sound Designer | Ben Truppin-Brown |
+| Associate Costume Design | Alice Tavener |
 | Associate Costume Designer | Alice Tavener |
 | Associate Hair & Wig Designer | Rachael Geier |
+| Associate Hair and Wig Design | Rachael Geier |
+| Associate Lighting Design | Catherine Clark |
 | Associate Lighting Designer | Catherine Clark |
+| Associate Projection Design | Katherine Freer |
 | Associate Projection Designer | Katherine Freer |
+| Associate Scenic Design | Brittany Vasta |
 | Associate Scenic Designer | Brittany Vasta |
+| Associate Sound Design | ien DeNio |
 | Associate Sound Designer | ien DeNio |
 | Costume Design | Linda Cho |
+| Costume Designer | Linda Cho |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Jen Schriever |
+| Lighting Designer | Jen Schriever |
 | Original Music & Sound Design | Palmer Hefferan |
 | Projection Design | Lucy Mackinnon |
+| Projection Designer | Lucy Mackinnon |
 | Scenic Design | Mimi Lien |
+| Scenic Designer | Mimi Lien |
+| Sound Designer | Palmer Hefferan |
 | costume designer | Linda Cho |
 | lighting designer | Jen Schriever |
 | projection designer | Lucy Mackinnon |
@@ -567,7 +674,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jacob Soroken Porter |
-| Producer | Barbara Freitag, Barbara Manocherian, Caiola Productions, Dominick LaRuffa, Jr., Eric Falkenstein/Moreland Mott, Federman-Moellenberg, Gold-Ross Productions, Jamie deRoy, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian, Ken Greiner, ManGol Productions, Marc David Levine, Norman &amp; Deanna Twain, Remmel T. Dickinson, Suzanne Grant, Van Kaplan, Will Trice, Witzend Productions |
+| Producer | Barbara Freitag, Barbara H. Freitag, Barbara Manocherian, Caiola Productions, Carl Moellenberg/Wendy Federman, Dominick LaRuffa, Jr., Eric Falkenstein/Brian Moreland, Eric Falkenstein/Moreland Mott, Federman-Moellenberg, Gold-Ross Productions, Jamie deRoy, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian, Ken Greiner, ManGol Productions, Marc David Levine, Norman & Deanna Twain, Norman &amp; Deanna Twain, Remmel T. Dickinson, Suzanne Grant, Van Kaplan, Will Trice, Witzend Productions |
 | associate producer | Jacob S Porter |
 | producer | Norman Twain |
 
@@ -576,10 +683,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting by | Stephen Kopel |
-| Advertising | AKA |
+| Additional casting by | Stephen Kopel C.S.A. |
+| Advertising | AKA, AKA NYC |
 | Company Manager | Jason Haft |
+| Digital & Marketing | AKA NYC |
+| General Manager | Allan Williams, Foresight Theatrical |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Stage Manager | Cynthia Cahill, Martha Donaldson |
 | Stage Manager | Brian Rardin |
 | general manager | Alan Williams |
@@ -649,5 +759,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lifespan-of-a-fact-518712): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

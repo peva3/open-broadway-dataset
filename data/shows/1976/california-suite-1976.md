@@ -195,6 +195,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marvin Michaels, Mort Hollender"
+      performer: "Joseph Leon"
+      person_id: "59762"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Warren, Bunny"
+      performer: "Susan Tabor"
+      person_id: "102204"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -242,6 +254,18 @@ people:
       role: "Hair Stylist"
       name: "Henry Chevrier"
       person_id: "pbp-henrychevrier"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Robert Fryer"
@@ -295,6 +319,12 @@ people:
     - role: "Advertising"
       name: "Regis Albrecht"
       person_id: "pbp-regisalbrecht"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -420,6 +450,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Beth Hollender; Diana Nichols; Gert Franklyn; Millie Michaels | Joan Bassie | Understudy/Swing |
 | Bunny | Lani Sundsten | Understudy/Swing |
+| Hannah Warren, Bunny | Susan Tabor | Understudy/Swing |
+| Marvin Michaels, Mort Hollender | Joseph Leon | Understudy/Swing |
 | Marvin Michaels; Mort Hollender | Michael Vale | Understudy/Swing |
 | Sidney Nichols; Stu Franklyn; William Warren | John Cunningham | Understudy/Swing |
 
@@ -450,9 +482,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Stylist | Henry Chevrier |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Jane Greenwood |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -468,7 +503,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, Matthew Serino, Regis Albrecht, The Blaine Thompson Agency |
 | Casting | Geri Windsor |
 | Company Manager | Jose Véga |
 | Press Representative | Bill Evans |
@@ -529,3 +564,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [California Suite](https://en.wikipedia.org/wiki/California_Suite) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/california-suite-3845): opening-night credits, orchestra and understudies.

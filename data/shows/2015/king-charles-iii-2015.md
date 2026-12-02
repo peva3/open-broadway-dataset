@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Stevens"
+      performer: "Anthony Calf"
+      person_id: "ibdbp-anthonycalf"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spencer"
+      performer: "Nyasha Hatendi"
+      person_id: "ibdbp-nyashahatendi"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mr. Stevens; Mr. Evans; James Reiss; Attendant"
       performer: "Peter Bradbury"
@@ -264,6 +278,38 @@ people:
       role: "U.S. Associate Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jon Clark"
+      person_id: "59016"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Arsenault"
+      person_id: "ibdbp-davidarsenault"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "U.K. Associate Sound Designer"
+      name: "Chris Reid"
+      person_id: "ibdbp-chrisreid"
+    - department: "design"
+      role: "U.S. Associate Sound Designer"
+      name: "Tony Smolenski"
+      person_id: "ibdbp-tonysmolenski"
   producers:
     - role: "producer"
       name: "Richard Winkler"
@@ -286,6 +332,45 @@ people:
     - role: "Associate Producer"
       name: "Rupert Gavin"
       person_id: "96874"
+    - role: "Producer"
+      name: "The Almeida Theatre Company"
+      person_id: "ibdbp-thealmeidatheatrecompany"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Lee Dean & Charles Diamond"
+      person_id: "ibdbp-leedeancharlesdiamond"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "1001 Nights"
+      person_id: "ibdbp-1001nights"
   crew:
     - role: "Production Stage Manager"
       name: "Barclay Stiff"
@@ -326,6 +411,21 @@ people:
     - role: "Press Representative"
       name: "Michael Jorgensen"
       person_id: "pbp-michaeljorgensen"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "U.S. Casting"
+      name: "Jim Carnahan Casting"
+      person_id: "ibdbp-jimcarnahancasting"
+    - role: "U.K. Casting"
+      name: "Joyce Nettles"
+      person_id: "pbp-joycenettles"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -334,6 +434,10 @@ people:
     - instrument: "producer (president, the shubert organization)"
       performer: "Robert E Wankel"
       person_id: "94036"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Christa Robinson"
+      person_id: "pbp-christarobinson"
       chair: null
   replacements: []
   guest_appearances: []
@@ -654,10 +758,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -703,6 +807,7 @@ No pre-Broadway engagement recorded.
 | Kate | Lydia Wilson |
 | King Charles III | Tim Pigott Smith |
 | Mr. Evans | Adam James |
+| Mr. Stevens | Anthony Calf |
 | Protester | Gordana Rashovich |
 | Protester | Harry Smith |
 | Protester | Peter Bradbury |
@@ -710,6 +815,7 @@ No pre-Broadway engagement recorded.
 | Protester; Attendant | Rachel Spencer Hewitt |
 | Sarah | Sally Scott |
 | Sarah; Ghost; TV Producer | Sally Scott |
+| Spencer | Nyasha Hatendi |
 | William | Oliver Chris |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -751,15 +857,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Scenic Design | David Arsenault |
 | Associate Scenic Designer | David L. Arsenault |
+| Costume Designer | Tom Scutt |
 | Lighting Design | Jon Clark |
+| Lighting Designer | Jon Clark |
+| Scenic Designer | Tom Scutt |
 | Scenic and Costume Design | Tom Scutt |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | U.K. Associate Lighting Designer | Rob Casey |
-| U.K. Associate Sound Designer | Christopher Reid |
+| U.K. Associate Sound Designer | Chris Reid, Christopher Reid |
 | U.S. Associate Lighting Designer | Gina Scherr |
-| U.S. Associate Sound Designer | Tony Smolenski IV |
+| U.S. Associate Sound Designer | Tony Smolenski, Tony Smolenski IV |
 | lighting designer | Jon Clark |
 | set and costume designer | Tom Scutt |
 | sound designer | Paul Arditti |
@@ -768,8 +880,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | 1001 Nights Productions, Kevin Emrick, Rupert Gavin |
-| Producer | Sonia Friedman Productions, Stuart Thompson |
+| Associate Producer | 1001 Nights, 1001 Nights Productions, Kevin Emrick, Rupert Gavin |
+| Producer | Jon B Platt, Lee Dean & Charles Diamond, Norman Tulchin, Richard Winkler, Robert G Bartner, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, Stuart Thompson, The Almeida Theatre Company, The Shubert Organization, Zeilinger Productions |
 | associate producer | Rupert Gavin |
 | producer | Richard Winkler |
 
@@ -777,19 +889,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Stephen Ravet |
 | Company Manager | Megan Curren |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, Rick Miramontez, Sarah Babin, Shelly Massachi |
+| Press Representative | Jaron Caldwell, Lily Robinson, Michael Jorgensen, O+M Co, Rick Miramontez, Sarah Babin, Shelly Massachi |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
-| U.S. Casting | Jim Carnahan |
+| U.K. Casting | Joyce Nettles |
+| U.S. Casting | Jim Carnahan, Jim Carnahan Casting |
 | UK Casting | Joyce Nettles |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Oboe | Christa Robinson |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -867,6 +982,7 @@ Protests begin across the country and especially in London. Charles increases th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Charles III (play)](https://en.wikipedia.org/wiki/King_Charles_III_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-charles-iii-500333): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

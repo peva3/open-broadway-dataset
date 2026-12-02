@@ -109,7 +109,7 @@ people:
       note: null
     - character: "Paco"
       performer: "Robert Fields"
-      person_id: "pbp-robertfields"
+      person_id: "ibdbp-robertfields"
       billing: null
       start: null
       end: null
@@ -246,6 +246,22 @@ people:
       role: "Sound Design"
       name: "Val Peters"
       person_id: "pbp-valpeters"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Val Peters"
+      person_id: "pbp-valpeters"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -256,6 +272,9 @@ people:
     - role: "Associate Producer"
       name: "Samuel Bronstein"
       person_id: "98308"
+    - role: "Producer"
+      name: "Ivor David Balding & Associates, Ltd."
+      person_id: "ibdbp-ivordavidbaldingassociatesltd"
   crew:
     - role: "press representative"
       name: "Michael Alpert"
@@ -411,9 +430,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Quinn Stuart |
+| Costume Designer | Patricia Quinn Stuart |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Val Peters |
+| Sound Designer | Val Peters |
 | costume designer | Patricia Quinn Stuart |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -423,7 +446,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Samuel Bronstein |
-| Producer | Ivor David Balding &amp; Associates, Ltd. |
+| Producer | Ivor David Balding & Associates, Ltd., Ivor David Balding &amp; Associates, Ltd. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -480,3 +503,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cuban-thing-3410): opening-night credits, orchestra and understudies.

@@ -237,6 +237,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Hannah Elless"
+      person_id: "43066"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Amina Robinson"
+      person_id: "pbp-aminarobinson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -274,6 +286,18 @@ people:
       person_id: "78771"
     - department: "music"
       role: "Vocal Arrangements"
+      name: "Michael Holland"
+      person_id: "78771"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Vocal arrangements by"
       name: "Michael Holland"
       person_id: "78771"
     - department: "writing"
@@ -316,6 +340,10 @@ people:
       role: "Artistic Director, Circle in the Square"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bethany Pettigrew"
+      person_id: "10362"
     - department: "design"
       role: "sound designer"
       name: "Andrew Keister"
@@ -400,6 +428,58 @@ people:
       role: "Assistant Special Effects Designer"
       name: "Don Foley"
       person_id: "pbp-donfoley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miranda Hoffman"
+      person_id: "80361"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Michael Bogden"
+      person_id: "78478"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rebecca Lasky"
+      person_id: "91878"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rob Ross"
+      person_id: "93623"
   producers:
     - role: "associate producer"
       name: "Cedric Yau"
@@ -449,6 +529,21 @@ people:
     - role: "Associate Producer"
       name: "Cedric Yau"
       person_id: "15690"
+    - role: "Producer"
+      name: "Luigi Caiola"
+      person_id: "ibdbp-luigicaiola"
+    - role: "Producer"
+      name: "Rose Caiola"
+      person_id: "ibdbp-rosecaiola"
+    - role: "Producer"
+      name: "Michael McClernon"
+      person_id: "78957"
+    - role: "Producer"
+      name: "Guillermo Wiechers & Juan Torres"
+      person_id: "ibdbp-guillermowiechersjuantorres"
+    - role: "Associate Producer"
+      name: "Dennis Grimaldi Productions"
+      person_id: "ibdbp-dennisgrimaldiproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -519,6 +614,9 @@ people:
     - role: "Marketing"
       name: "The Influence Group"
       person_id: "pbp-theinfluencegroup"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
   orchestra:
     - instrument: "guitar/keyboard"
       performer: "Matt Hinkley"
@@ -563,6 +661,14 @@ people:
     - instrument: "Guitar"
       performer: "Sean Driscoll"
       person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Thad DeBrock"
+      person_id: "103631"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -883,6 +989,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Eric Michael Krop | Understudy/Swing |
 | Understudy | Joaquina Kalukango | Understudy/Swing |
 | Understudy | Julia Mattison | Understudy/Swing |
+| Understudy/Swing | Hannah Elless | Understudy/Swing |
+| Understudy/Swing | Amina Robinson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -900,10 +1008,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Matt Hinkley |
+| Composer | Stephen Schwartz |
 | Conductor | Charlie Alterman |
 | Music Director | Charlie Alterman |
+| Musical Director | Charlie Alterman |
 | Orchestrator | Michael Holland |
 | Vocal Arrangements | Michael Holland |
+| Vocal arrangements by | Michael Holland |
 | composer (additional) | Peggy Gordon |
 | conductor | Charlie Alterman |
 | lyricist (additional) | Stephen Schwartz |
@@ -914,7 +1025,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director, Circle in the Square | Theodore Mann |
-| Associate Choreographer | Bethany Samuelson Pettigrew |
+| Associate Choreographer | Bethany Pettigrew, Bethany Samuelson Pettigrew |
 | Associate Director | Kate Pines |
 | Choreographer | Christopher Gattelli |
 | Director | Daniel Goldstein |
@@ -927,19 +1038,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rebecca Lasky, Sara Jean Tosetti, Sarah Cubbage |
 | Assistant Costume Designer | Becky Lasky, Sara Jean Tosetti, Sarah Cubbage |
+| Assistant Lighting Design | Rob Ross |
 | Assistant Lighting Designer | Rob Ross |
 | Assistant Special Effects Designer | Don Foley |
+| Associate Costume Design | Katie Irish |
 | Associate Costume Designer | Katie Irish |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design | Amanda Stephens |
 | Associate Scenic Designer | Amanda Stephens |
+| Associate Sound Design | Michael Bogden |
 | Associate Sound Designer | Michael Bogden |
 | Associate Special Effects Designer | Aaron Waitz |
 | Costume Design | Miranda Hoffman |
+| Costume Designer | Miranda Hoffman |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Make-Up Design | Ashley Ryan |
+| Projection Designer | Daniel Brodie |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Andrew Keister |
+| Sound Designer | Andrew Keister |
 | costume designer | Miranda Hoffman |
 | lighting designer | David Weiner |
 | projection designer | Daniel Brodie |
@@ -951,8 +1073,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Cedric Yau, Chris Welch, Dennis Grimaldi, Pivot Entertainment Group, Todd Miller |
-| Producer | Broadway+Across+America, Caiola Productions, Edgar Lansbury, Guillermo Wiechers &amp; Juan Torres, Hunter Arnold, Ken Davenport, Mike McClernon, The People of Godspell, The Tolchin Family |
+| Associate Producer | Cedric Yau, Chris Welch, Dennis Grimaldi, Dennis Grimaldi Productions, Pivot Entertainment Group, Todd Miller |
+| Producer | Broadway+Across+America, Caiola Productions, Edgar Lansbury, Guillermo Wiechers & Juan Torres, Guillermo Wiechers &amp; Juan Torres, Hunter Arnold, Ken Davenport, Luigi Caiola, Michael McClernon, Mike McClernon, Rose Caiola, The People of Godspell, The Tolchin Family |
 | associate producer | Cedric Yau |
 | producer | Michael McClernon |
 
@@ -967,7 +1089,7 @@ No guest appearances recorded.
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Publicity Office |
 | Marketing | Davenport Theatrical Enterprises, The Influence Group |
-| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Beverly Jenkins, David O'Brien |
 | Stage Manager | Stephen R Gruse |
 | advertising | Inc. Serino Coyne |
@@ -986,6 +1108,7 @@ No guest appearances recorded.
 | Drums | Shannon Ford |
 | Guitar | Michael Aarons, Sean Driscoll, Thad C. DeBrock |
 | Guitar/Keyboard | Matt Hinkley |
+| Guitars | Michael Aarons, Thad DeBrock |
 | Piano/Keyboard | Charlie Alterman |
 | bass | Steve Millhouse |
 | drums | Shannon Ford |
@@ -1065,4 +1188,5 @@ In an antiphonic chorus, the cast recites the Beatitudes. Judas directs the fina
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Godspell](https://en.wikipedia.org/wiki/Godspell) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/godspell-circle-in-the-square-theatre-vault-0000013743): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/godspell-490436): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

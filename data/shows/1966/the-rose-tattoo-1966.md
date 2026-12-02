@@ -256,6 +256,14 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -279,6 +287,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Solomon"
       person_id: "7311"
+    - role: "Press Representative"
+      name: "Artie Solomon"
+      person_id: "7427"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -444,7 +455,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | David R. "Tex" Ballou |
 | costume designer | Frank Thompson |
 | lighting designer | Peggy Clark |
@@ -461,7 +474,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Arthur Cantor, Arthur Solomon |
+| Press Representative | Arthur Cantor, Arthur Solomon, Artie Solomon |
 | Stage Manager | Ray Laine |
 | press representative | Artie Solomon |
 | stage manager | Ray Laine |
@@ -513,4 +526,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rose-tattoo-billy-rose-theatre-vault-0000002766): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rose-tattoo-3337): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

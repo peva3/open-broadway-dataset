@@ -330,6 +330,26 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert M Freedman"
+      person_id: "94468"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William F Brown"
+      person_id: "110576"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "George Bunt"
@@ -338,6 +358,18 @@ people:
       role: "Co-Choreographer"
       name: "George Bunt"
       person_id: "38434"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Bunt"
+      person_id: "38434"
+    - department: "direction"
+      role: "Dance Assistant to the Director"
+      name: "Calvin McRae"
+      person_id: "14022"
+    - department: "direction"
+      role: "Book Assistant to the Director"
+      name: "Barry Moss"
+      person_id: "8577"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -382,6 +414,30 @@ people:
       role: "Associate Scenic Design"
       name: "Harold Tine"
       person_id: "43454"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John De Santis"
+      person_id: "57247"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Styles by"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Hal Tiné"
+      person_id: "42943"
   producers:
     - role: "associate producer"
       name: "Maria Di Dia"
@@ -398,6 +454,9 @@ people:
     - role: "Associate Producer"
       name: "Maria Di Dia"
       person_id: "73078"
+    - role: "Producer"
+      name: "Garth H Drabinsky"
+      person_id: "37663"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -447,6 +506,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "David Rubinstein"
+      person_id: "22225"
+    - role: "Stage Manager"
+      name: "Judy Binus"
+      person_id: "60762"
   orchestra:
     - instrument: "Assistant Conductor & Keyboards"
       performer: "Tim Stella"
@@ -603,10 +668,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Strouse |
 | Conductor | Kevin Farrell |
+| Lyricist | Lee Adams |
 | Music Orchestrations | Robert M Freedman |
+| Music orchestrated by | Robert M Freedman |
 | Musical Supervisor | Donald Pippin |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | dance music arranger | Donald Johnston |
 | musical director | Kevin Farrell |
 | orchestrator | Robert M Freedman |
@@ -616,19 +685,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Assistant to the Director | Barry Moss |
+| Choreographer | George Bunt |
 | Co-Choreographer | George Bunt |
+| Dance Assistant to the Director | Calvin McRae |
 | choreographer (co-choreographer) | George Bunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
-| Associate Scenic Design | Harold Tine |
+| Associate Scenic Design | Hal Tiné, Harold Tine |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Hair Styles | Ronald Demann |
+| Hair Styles by | Ronald Demann |
 | Lighting Design | John De Santis |
+| Lighting Designer | John De Santis |
 | Scenic Design | Peter Wexler |
+| Scenic Designer | Peter Wexler |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | associate scenic designer | Hal Tiné |
 | costume designer | Randy Barcelo |
 | lighting designer | John De Santis |
@@ -640,7 +717,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Maria Di Dia |
-| Producer | Garth Drabinsky, Norman Kean |
+| Producer | Garth Drabinsky, Garth H Drabinsky, Norman Kean |
 | associate producer | Maria Di Dia |
 | producer | Norman Kean |
 
@@ -653,8 +730,8 @@ No guest appearances recorded.
 | Casting | Barry Moss, Julie Hughes |
 | General Manager | Weiler / Miller Associates |
 | General Press Representative | Jeffrey Richards Associates, Warren Knowlton |
-| Production Stage Manager | David Rubenstein |
-| Stage Manager | Judith Binus |
+| Production Stage Manager | David Rubenstein, David Rubinstein |
+| Stage Manager | Judith Binus, Judy Binus |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Sherry Cohen |
 | casting | Barry Moss |
@@ -747,3 +824,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Broadway Musical](https://en.wikipedia.org/wiki/A_Broadway_Musical) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-broadway-musical-3910): opening-night credits, orchestra and understudies.

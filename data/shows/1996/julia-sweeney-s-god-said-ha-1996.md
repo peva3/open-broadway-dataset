@@ -97,6 +97,22 @@ people:
       role: "Assistant Lighting Designer"
       name: "Rob Cangemi"
       person_id: "pbp-robcangemi"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael McGarty"
+      person_id: "78965"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Russell H Champa"
+      person_id: "96954"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Connie Martin"
+      person_id: "19462"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
   producers:
     - role: "producer (co-producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -129,6 +145,12 @@ people:
       name: "Pachyderm Entertainment"
       person_id: "pbp-pachydermentertainment"
     - role: "Co-Producer"
+      name: "On The Fly Entertainment"
+      person_id: "pbp-ontheflyentertainment"
+    - role: "Producer"
+      name: "Pachyderm Entertainment (Kenneth Feld, James B. Freydberg)"
+      person_id: "ibdbp-pachydermentertainmentkennethfeldjamesbfreydberg"
+    - role: "Producer"
       name: "On The Fly Entertainment"
       person_id: "pbp-ontheflyentertainment"
   crew:
@@ -165,6 +187,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Marketing"
+      name: "Michelle Leslie"
+      person_id: "79427"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,9 +359,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Designer | Rob Cangemi |
 | Costume Design | Connie Martin |
+| Costume Designer | Connie Martin |
 | Lighting Design | Russell H Champa |
+| Lighting Designer | Russell H Champa |
 | Scenic Design | Michael McGarty |
+| Scenic Designer | Michael McGarty |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | costume designer | Connie Martin |
 | lighting designer | Russell H Champa |
 | scenic designer | Michael McGarty |
@@ -338,7 +376,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | On The Fly Entertainment, Pachyderm Entertainment |
-| Producer | Caralyn Fuld, F. O. J. Productions, Gavin Polone, Georgia Frontiere, James B Freydberg, Jon Steingart, Lifetime Television |
+| Producer | Caralyn Fuld, F. O. J. Productions, Gavin Polone, Georgia Frontiere, James B Freydberg, Jon Steingart, Lifetime Television, On The Fly Entertainment, Pachyderm Entertainment (Kenneth Feld, James B. Freydberg) |
 | producer | Lifetime Television |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -346,10 +384,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Doug MacArthur |
-| General Manager | Fremont Associates, Steven Chaikelson |
+| General Manager | Fremont Associates, Fremont Associates, Inc., Steven Chaikelson |
 | General Press Representative | Aperture Public Relations |
+| Marketing | Michelle Leslie |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Franklin Keysar |
 | advertising | Inc. Serino Coyne |
 | general manager | Inc. Fremont Associates |
@@ -419,5 +459,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/julia-sweeneys-god-said-ha-4806): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

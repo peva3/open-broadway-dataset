@@ -238,6 +238,18 @@ people:
       role: "Lighting Design"
       name: "Kathryn M Pinner"
       person_id: "62653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joseph F. Miklojcik Jr."
+      person_id: "pbp-josephfmiklojcikjr"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vicki Rita McLaughlin"
+      person_id: "107108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kathryn M Pinner"
+      person_id: "62653"
   producers:
     - role: "producer"
       name: "Frank Gero"
@@ -408,8 +420,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Vicki Rita McLaughlin |
+| Costume Designer | Vicki Rita McLaughlin |
 | Lighting Design | Kathryn M Pinner |
+| Lighting Designer | Kathryn M Pinner |
 | Scenic Design | Joseph F. Miklojcik Jr. |
+| Scenic Designer | Joseph F. Miklojcik Jr. |
 | costume designer | Vicki Rita McLaughlin |
 | lighting designer | Kathryn M Pinner |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -475,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/are-you-now-or-have-you-ever-been-century-theatre-vault-0000013404): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/are-you-now-or-have-you-ever-been-3918): opening-night credits, orchestra and understudies.

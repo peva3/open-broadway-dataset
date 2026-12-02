@@ -143,6 +143,10 @@ people:
       role: "Playwright"
       name: "Neil Simon"
       person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "assistant director"
       name: "Marie Masters"
@@ -219,6 +223,38 @@ people:
       role: "Assistant Costume Designer"
       name: "Courtney Logan"
       person_id: "19908"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Isaac Mizrahi"
+      person_id: "48860"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Courtney Logan"
+      person_id: "19908"
   producers:
     - role: "producer"
       name: "Geoff Rich"
@@ -265,6 +301,18 @@ people:
     - role: "Associate Producer"
       name: "Stephen Kocis"
       person_id: "101314"
+    - role: "Co-Associate Producer"
+      name: "C J Entertainment"
+      person_id: "ibdbp-cjentertainment"
+    - role: "Co-Associate Producer"
+      name: "URL Productions"
+      person_id: "106379"
+    - role: "Associate Producer"
+      name: "Leah Frankel"
+      person_id: "ibdbp-leahfrankel"
+    - role: "Associate Producer"
+      name: "Ed Frankel"
+      person_id: "ibdbp-edfrankel"
   crew:
     - role: "company manager"
       name: "Cheryl Dennis"
@@ -335,6 +383,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Props Coordinator"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -557,13 +614,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Courtney Logan |
 | Assistant Costume Designer | Courtney Logan |
+| Associate Lighting Design | Rachel Eichorn |
 | Associate Lighting Designer | Rachel Eichorn |
+| Associate Scenic Design | Todd Potter |
 | Associate Set Designer | Todd Potter |
+| Associate Sound Design | Shannon Slaton |
 | Associate Sound Designer | Shannon Slaton |
 | Costume Design | Isaac Mizrahi |
+| Costume Designer | Isaac Mizrahi |
 | Lighting Design | Jason Lyons |
+| Lighting Designer | Jason Lyons |
+| Scenic Designer | Derek McLane |
 | Sound Design | Ken Travis |
+| Sound Designer | Ken Travis |
 | assistant costume designer | Courtney Logan |
 | associate lighting designer | Rachel Eichorn |
 | associate scenic designer | Todd Potter |
@@ -577,7 +642,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | CJ Entertainment/ URL Productions, Leah and Ed Frankel, Oliver Dow, Stephen Kocis |
+| Associate Producer | CJ Entertainment/ URL Productions, Ed Frankel, Leah Frankel, Leah and Ed Frankel, Oliver Dow, Stephen Kocis |
+| Co-Associate Producer | C J Entertainment, URL Productions |
 | Producer | Danzansky Partners, Ergo Entertainment, Geoff Rich, Robyn Goodman, Roy Gabay, Ruth Hendel, Walter Grossman |
 | associate producer | Stephen Kocis |
 | associate producer (co-associate producer) | URL Productions |
@@ -588,16 +654,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Judy Henderson |
 | Company Manager | Cheryl Dennis |
 | General Manager | Roy Gabay |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Margery Singer |
-| Press Representative | Carrie Friedman, Don Summa, Laura Kaplow-Goldman, Tom D'Ambrosio |
+| Press Representative | Carrie Friedman, Don Summa, Laura Kaplow-Goldman, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Valerie A Peterson |
 | Properties Coordinator | Kathy FabianPropstar |
+| Props Coordinator | Kathy Fabian |
 | Stage Manager | Neil Krasnow |
 | advertising | Inc. Spotco |
 | casting | Judy Henderson |
@@ -665,4 +732,5 @@ Corie and Paul Bratter are a newlywed couple. For their first home, they live in
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barefoot in the Park](https://en.wikipedia.org/wiki/Barefoot_in_the_Park) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/barefoot-in-the-park-cort-theatre-vault-0000003469): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/barefoot-in-the-park-398479): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

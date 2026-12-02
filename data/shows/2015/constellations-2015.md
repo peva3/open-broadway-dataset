@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "Nick Payne"
       person_id: "84696"
+    - department: "writing"
+      role: "Writer"
+      name: "Nick Payne"
+      person_id: "84696"
     - department: "direction"
       role: "movement director"
       name: "Lucy Cullingford"
@@ -142,6 +146,26 @@ people:
       role: "Director of Artistic Operations"
       name: "Amy Gilkes Loe"
       person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Assistant Director of Marketing"
+      name: "Andrew Darcey"
+      person_id: "ibdbp-andrewdarcey"
     - department: "design"
       role: "sound design"
       name: "David McSeveney"
@@ -178,6 +202,38 @@ people:
       role: "Assistant Sound Designer"
       name: "Joanna Lynne Staub"
       person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Curran"
+      person_id: "65591"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David McSeveney"
+      person_id: "22054"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Arsenault"
+      person_id: "ibdbp-davidarsenault"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,6 +260,9 @@ people:
       name: "Lucy Davies"
       person_id: "70012"
     - role: "Artistic Line Producer"
+      name: "Barclay Stiff"
+      person_id: "8440"
+    - role: "MTC Artistic Line Producer"
       name: "Barclay Stiff"
       person_id: "8440"
   crew:
@@ -255,6 +314,21 @@ people:
     - role: "Press Representative"
       name: "Michelle Farabaugh"
       person_id: "pbp-michellefarabaugh"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "MTC Marketing Manager"
+      name: "Tony Lance"
+      person_id: "105916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -451,10 +525,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -527,6 +601,11 @@ No music credits recorded.
 | Director of Play Development | Elizabeth Rothman |
 | Fight Director | Thomas Schall |
 | MTC Artistic Director | Lynne Meadow |
+| MTC Assistant Director of Marketing | Andrew Darcey |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
 | Movement Director | Lucy Cullingford |
 | Royal Court Theatre Artistic Director | Vicky Featherstone |
 | director | Michael Longhurst |
@@ -539,12 +618,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Aaron Porter |
 | Assistant Lighting Designer | Aaron Porter |
+| Assistant Scenic Design | David Arsenault |
 | Assistant Scenic Designer | David L. Arsenault |
+| Assistant Sound Design | Joanna Lynne Staub |
 | Assistant Sound Designer | Joanna Lynne Staub |
+| Associate Costume Design | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Costume Designer | Tom Scutt |
 | Lighting Design | Lee Curran |
+| Lighting Designer | Lee Curran |
+| Scenic Designer | Tom Scutt |
 | Sound Design | David McSeveney |
+| Sound Designer | David McSeveney |
 | lighting design | Lee Curran |
 | scenis and costume design | Tom Scutt |
 | sound design | David McSeveney |
@@ -554,6 +641,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Line Producer | Barclay Stiff |
+| MTC Artistic Line Producer | Barclay Stiff |
 | MTC Executive Producer | Barry Grove |
 | Producer | Manhattan+Theatre+Club, The Royal Court Theatre |
 | Royal Court Theatre Executive Producer | Lucy Davies |
@@ -566,6 +654,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Assistant Production Manager | Steven Dalton |
 | Assistant Properties Supervisor | Lily Fairbanks |
 | Associate Production Manager | Bethany Weinstein Stewert |
@@ -573,7 +662,10 @@ No music credits recorded.
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC General Manager | Florie Seery |
+| MTC Marketing Manager | Tony Lance |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Peter Wolf |
 | Properties Supervisor | Scott Laule |
@@ -646,6 +738,7 @@ Roland and Marianne meet at a barbecue and become romantically involved. After t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Constellations (play)](https://en.wikipedia.org/wiki/Constellations_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/constellations-samuel-j-friedman-theatre-vault-0000014069): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/constellations-497494): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

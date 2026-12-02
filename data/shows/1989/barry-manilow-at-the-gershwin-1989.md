@@ -57,6 +57,22 @@ people:
       role: "bookwriter"
       name: "Mitzi Welch"
       person_id: "81241"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ken Welch"
+      person_id: "63247"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mitzi Welch"
+      person_id: "81241"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Roberta Kent"
+      person_id: "95063"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Barry Manilow"
+      person_id: "8566"
     - department: "direction"
       role: "director"
       name: "Kevin Carlisle"
@@ -87,6 +103,18 @@ people:
       person_id: "pbp-homerampassociates"
     - department: "design"
       role: "Slide Projection"
+      name: "Daniel Berkowitz"
+      person_id: "pbp-danielberkowitz"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "JT McDonald"
+      person_id: "49999"
+    - department: "design"
+      role: "Film Projection by"
+      name: "Homer & Associates"
+      person_id: "ibdbp-homerassociates"
+    - department: "design"
+      role: "Slide Projection by"
       name: "Daniel Berkowitz"
       person_id: "pbp-danielberkowitz"
   producers:
@@ -130,6 +158,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "drums"
       performer: "Bud Harner"
@@ -186,6 +217,10 @@ people:
     - instrument: "Woodwinds, Vocals"
       performer: "Dana Robbins"
       person_id: "20809"
+      chair: null
+    - instrument: "Keyboards, Vocals"
+      performer: "Joe Melotti"
+      person_id: "56428"
       chair: null
   replacements: []
   guest_appearances: []
@@ -304,8 +339,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Film Projection | Homer &amp; Associates |
+| Film Projection by | Homer & Associates |
 | Lighting Design | JT McDonald |
+| Lighting Designer | JT McDonald |
 | Slide Projection | Daniel Berkowitz |
+| Slide Projection by | Daniel Berkowitz |
 | lighting designer | JT McDonald |
 | production designer | Jeremy Railton |
 | video designer | Inc. Transformedia |
@@ -321,7 +359,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
 | Production Manager | Gary Speakman |
 | Stage Manager | Jed DeFillipis |
@@ -338,7 +376,7 @@ No guest appearances recorded.
 | Drums | Bud Harner |
 | Guitar, Vocals | John Pondel |
 | Keyboards | Ron Pedley |
-| Keyboards, Vocals | Billy Kidd, Joey Melotti |
+| Keyboards, Vocals | Billy Kidd, Joe Melotti, Joey Melotti |
 | Percussion, Vocals | Vanessa Brown |
 | Woodwinds, Vocals | Dana Robbins |
 | bass guitar, cello, vocals | Marc Levine |
@@ -396,3 +434,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/barry-manilow-at-the-gershwin-4541): opening-night credits, orchestra and understudies.

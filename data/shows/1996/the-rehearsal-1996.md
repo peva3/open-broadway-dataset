@@ -170,6 +170,10 @@ people:
       role: "Playwright"
       name: "Jean Anouilh"
       person_id: "53414"
+    - department: "writing"
+      role: "Writer"
+      name: "Jean Anouilh"
+      person_id: "53414"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -250,6 +254,26 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -257,6 +281,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -318,6 +345,15 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Roundabout Artistic Associate / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -569,10 +605,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | costume designer | Michael Krass |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Kenneth Posner |
@@ -583,7 +624,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -594,9 +635,11 @@ No music credits recorded.
 | Assistant Business Manager | Bill Sheldon |
 | Casting Consultant | Pat McCorkle |
 | Company Manager | Denys Baker |
+| General Manager | Ellen Richard |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Paula Mallino |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Paula Mallino |
 | Production Stage Manager | Jay Adler |
+| Roundabout Artistic Associate / Casting | Jim Carnahan |
 | Roundabout Business Manager | Amy McPherson |
 | Roundabout Casting | Jim Carnahan |
 | Roundabout General Manager | Ellen Richard |
@@ -672,5 +715,6 @@ A countess persuades her husband's best friend to join her in her disapproval of
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rehearsal (play)](https://en.wikipedia.org/wiki/The_Rehearsal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rehearsal-criterion-center-stage-right-vault-0000003809): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-rehearsal-4807): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

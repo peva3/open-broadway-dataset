@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Moving Man"
+      performer: "Douglas Turner"
+      person_id: "ibdbp-douglasturner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Beneatha Younger; Ruth Younger"
       performer: "Frances Foster"
@@ -207,6 +214,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Walter Lee Younger, Bobo"
+      performer: "Douglas Turner"
+      person_id: "ibdbp-douglasturner"
+      covers: null
+      start: null
+      end: null
+    - character: "Beneatha Younger"
+      performer: "Billie Allen"
+      person_id: "11336"
+      covers: null
+      start: null
+      end: null
+    - character: "Travis Younger"
+      performer: "Tyrone Cooper"
+      person_id: "pbp-tyronecooper"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Asagai, George Murchison"
+      performer: "Lincoln Kilpatrick"
+      person_id: "67709"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Lee Younger"
+      performer: "Elwood Smith"
+      person_id: "30506"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -234,6 +271,14 @@ people:
       role: "Sound Design"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "assistant to the producer"
       name: "Kenneth Schwartz"
@@ -247,6 +292,12 @@ people:
     - role: "Producer"
       name: "David J Cogan"
       person_id: "21877"
+    - role: "Assistant to the Producer"
+      name: "Kenneth Schwartz"
+      person_id: "63447"
+    - role: "Assistant to the Producer"
+      name: "Mel Howard"
+      person_id: "78011"
   crew:
     - role: "advertising"
       name: "Fred Golden"
@@ -287,6 +338,9 @@ people:
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -448,10 +502,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -497,6 +551,7 @@ No pre-Broadway engagement recorded.
 | Lena Younger | Claudia McNeil |
 | Lena Younger | Beah Richards |
 | Moving Man | Douglas Turner Ward |
+| Moving Man | Douglas Turner |
 | Moving Man | Ed Hall |
 | Ruth Younger | Ruby Dee |
 | Travis Younger | Charles Richardson |
@@ -513,12 +568,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Beneatha Younger | Billie Allen | Understudy/Swing |
 | Beneatha Younger; Ruth Younger | Frances Foster | Understudy/Swing |
 | Bobo | Douglas Turner Ward | Understudy/Swing |
 | George Murchison; Joseph Asagai | Ed Hall | Understudy/Swing |
+| Joseph Asagai, George Murchison | Lincoln Kilpatrick | Understudy/Swing |
 | Karl Lindner | Mervyn Williams | Understudy/Swing |
 | Lena Younger | Beah Richards | Understudy/Swing |
 | Travis Younger | Charles Richardson | Understudy/Swing |
+| Travis Younger | Tyrone Cooper | Understudy/Swing |
+| Walter Lee Younger | Elwood Smith | Understudy/Swing |
+| Walter Lee Younger, Bobo | Douglas Turner | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -548,13 +608,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Designer | Ralph Alswang |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Kenneth Schwartz, Mel Howard |
 | Producer | David J Cogan, Philip Rose |
 | assistant to the producer | Kenneth Schwartz |
 | producer | Philip Rose |
@@ -563,7 +626,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Walter Fried |
 | Press Representative | James D Proctor, Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach, Peter Lawrence |
@@ -633,5 +696,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000004376): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-raisin-in-the-sun-2083): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

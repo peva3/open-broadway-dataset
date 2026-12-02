@@ -112,6 +112,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Adam"
+      performer: "Leon Addison Brown"
+      person_id: "66163"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward"
+      performer: "Robert Emmet"
+      person_id: "pbp-robertemmet"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +169,22 @@ people:
       person_id: "83878"
     - department: "design"
       role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Don"
+      person_id: "95129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robin Don"
+      person_id: "95129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
   producers:
@@ -215,6 +243,21 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Company Manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "General Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Casting Consultant"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,10 +555,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -567,7 +610,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Adam | Chuck Cooper | Understudy/Swing |
+| Adam | Leon Addison Brown | Understudy/Swing |
 | Edward | Tom Tammi | Understudy/Swing |
+| Edward | Robert Emmet | Understudy/Swing |
 | Michael | Denis Holmes | Understudy/Swing |
 
 ## Cast Replacements
@@ -594,9 +639,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robin Don |
+| Costume Designer | Robin Don |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Robin Don |
+| Scenic Designer | Robin Don |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Robin Don |
 | lighting designer | Natasha Katz |
 | sound designer | T Richard Fitzgerald |
@@ -614,10 +663,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
-| Company Manager | Tom Santopietro |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
+| Casting Consultant | Hughes / Moss Casting |
+| Company Manager | Thomas P Santopietro, Tom Santopietro |
 | General Manager | Joseph Harris |
-| General Press Representative | Shirley Herz |
+| General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Sally Jacobs |
 | Stage Manager | Dan Hild |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -694,6 +744,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Someone Who'll Watch Over Me](https://en.wikipedia.org/wiki/Someone_Who%27ll_Watch_Over_Me) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/someone-wholl-watch-over-me-4696): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

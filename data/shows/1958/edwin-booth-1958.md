@@ -162,6 +162,10 @@ people:
       role: "Incidental Music"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "writing"
       role: "playwright"
       name: "Milton Geiger"
@@ -178,6 +182,10 @@ people:
       role: "Press Representative for The Playwrights' Company"
       name: "William Fields"
       person_id: "110608"
+    - department: "writing"
+      role: "Business Manager for the Playwrights' Company"
+      name: "Victor Samrock"
+      person_id: "107230"
     - department: "direction"
       role: "director"
       name: "José Ferrer"
@@ -214,6 +222,18 @@ people:
       role: "Associate Costume Design"
       name: "Leah Rhodes"
       person_id: "65511"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zvi Geyra"
+      person_id: "112654"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Head"
+      person_id: "27092"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Zvi Geyra"
+      person_id: "112654"
   producers:
     - role: "Producer"
       name: "José Ferrer"
@@ -255,6 +275,9 @@ people:
     - role: "Press Assistant"
       name: "Mae Lyons"
       person_id: "71551"
+    - role: "Assistant Stage Manager"
+      name: "Dale Duffy"
+      person_id: "20513"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,6 +407,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Bowles |
+| Incidental music by | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
@@ -399,8 +423,11 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Costume Design | Leah Rhodes |
 | Costume Design | Edith Head |
+| Costume Designer | Edith Head |
 | Lighting Design | Zvi Geyra |
+| Lighting Designer | Zvi Geyra |
 | Scenic Design | Zvi Geyra |
+| Scenic Designer | Zvi Geyra |
 | associate costume designer | Leah Rhodes |
 | costume designer | Edith Head |
 | scenic designer | Zvi Geyra |
@@ -415,6 +442,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dale Duffy |
 | General Manager for Mr. Ferrer | Milton Baron |
 | Press Assistant | Mae Lyons |
 | Press Associate | Reginald Denenholz, Walter Alford |
@@ -468,3 +496,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Edwin Booth](https://en.wikipedia.org/wiki/Edwin_Booth) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/edwin-booth-2717): opening-night credits, orchestra and understudies.

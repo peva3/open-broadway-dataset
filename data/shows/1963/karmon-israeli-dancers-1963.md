@@ -57,12 +57,20 @@ people:
       role: "General Director"
       name: "Gil Shiva"
       person_id: "pbp-gilshiva"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Karmon"
+      person_id: "59153"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -201,6 +209,7 @@ No music credits recorded.
 | --- | --- |
 | Artistic Director | Jonathan Karmon |
 | Choreographer | Jonathan Karmon |
+| Director | Jonathan Karmon |
 | General Director | Gil Shiva |
 | director | Jonathan Karmon |
 
@@ -209,6 +218,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -271,3 +281,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/karmon-israeli-dancers-3009): opening-night credits, orchestra and understudies.

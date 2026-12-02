@@ -180,6 +180,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Waiter"
+      performer: "John MacKay"
+      person_id: "58036"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Crampton, Mr. M'Comas"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Crampton, Mr. M'Comas"
+      performer: "Gavin Reed"
+      person_id: "37815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -235,6 +253,22 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -288,6 +322,9 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -469,10 +506,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -533,9 +570,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Dolly Clandon; Gloria Clandon | Tracy Sallows | Understudy/Swing |
 | Dr. Valentine; Mr. Bohun; Second Waiter | John Hutton | Understudy/Swing |
+| Mr. Crampton, Mr. M'Comas | Gavin Reed | Understudy/Swing |
+| Mr. Crampton, Mr. M'Comas | John Newton | Understudy/Swing |
 | Mr. Crampton; Mr. M'Comas; Waiter | Tom Brennan | Understudy/Swing |
 | Mrs. Clandon; Parlormaid | Glynis Bell | Understudy/Swing |
 | Philip Clandon | Eric Swanson | Understudy/Swing |
+| Waiter | John MacKay | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -562,9 +602,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Richard Nelson |
 | scenic designer | Thomas Lynch |
@@ -586,7 +630,7 @@ No music credits recorded.
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Carol Klein |
 | advertising | Don Josephson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -654,6 +698,7 @@ The play continues with a comedy of errors and confused identities, with the fri
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Never Can Tell (play)](https://en.wikipedia.org/wiki/You_Never_Can_Tell_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/you-never-can-tell-4422): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

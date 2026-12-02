@@ -144,6 +144,10 @@ people:
       role: "Staging"
       name: "Arthur Faria"
       person_id: "6989"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Faria"
+      person_id: "6989"
     - department: "design"
       role: "sound designer"
       name: "Bob Maybaum"
@@ -184,6 +188,26 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bob Maybaum"
+      person_id: "12086"
   producers:
     - role: "producer"
       name: "Fred Walker"
@@ -243,6 +267,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "General Press Representative"
+      name: "Louise Ment"
+      person_id: "69553"
   orchestra:
     - instrument: "bass - lena's trio"
       performer: "Bob Cranshaw"
@@ -271,6 +301,18 @@ people:
     - instrument: "Miss Horne's appearance by arrangement with"
       performer: "Ralph Harris"
       person_id: "91078"
+      chair: null
+    - instrument: "Miss Horne's Wardrobe by"
+      performer: "Georgio Sant'Angelo"
+      person_id: "pbp-georgiosantangelo"
+      chair: null
+    - instrument: "Piano by"
+      performer: "Baldwin"
+      person_id: "80500"
+      chair: null
+    - instrument: "Miss Horne's Furs by"
+      performer: "Ben Kahn Furs"
+      person_id: "9226"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -476,6 +518,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Faria |
 | Staging | Arthur Faria |
 | director (staging) | Arthur Faria |
 
@@ -484,10 +527,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
 | Sound Design | Robert Maybaum |
+| Sound Designer | Bob Maybaum |
 | costume designer | Stanley Simmons |
 | hair designer | Phyllis Della |
 | lighting designer | Thomas Skelton |
@@ -506,10 +554,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Sheila R Phillips |
 | General Manager | James Walsh |
-| General Press Representative | Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| General Press Representative | Joshua Ellis, Louise Ment, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -526,8 +574,11 @@ No guest appearances recorded.
 | Bass - Lena's Trio | Bob Cranshaw |
 | Drums - Lena's Trio | Grady Tate |
 | Guitar - Lena's Trio | Steve Bargonetti |
+| Miss Horne's Furs by | Ben Kahn Furs |
 | Miss Horne's Wardrobe | Georgio Sant'Angelo |
+| Miss Horne's Wardrobe by | Georgio Sant'Angelo |
 | Miss Horne's appearance by arrangement with | Ralph Harris, Sherman Sneed |
+| Piano by | Baldwin |
 | bass - lena's trio | Bob Cranshaw |
 
 ## Other Credits
@@ -583,4 +634,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lena-horne-the-lady-and-her-music-4120): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

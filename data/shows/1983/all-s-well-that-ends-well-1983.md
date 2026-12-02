@@ -378,6 +378,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Guy Woolfenden"
       person_id: "42390"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Guy Woolfenden"
+      person_id: "42390"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Guy Woolfenden"
+      person_id: "42390"
     - department: "writing"
       role: "Writer"
       name: "William Shakespeare"
@@ -412,6 +420,18 @@ people:
       person_id: "67744"
     - department: "design"
       role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Beverly Emmons"
       person_id: "10931"
   producers:
@@ -454,6 +474,18 @@ people:
     - role: "Original Producer"
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
+    - role: "Producer"
+      name: "Roger S. Berlind"
+      person_id: "ibdbp-rogersberlind"
+    - role: "Producer"
+      name: "Jujamcyn Theaters (under the direction of Richard G. Wolff, President)"
+      person_id: "ibdbp-jujamcyntheatersunderthedirectionofrichardgwolffpresident"
+    - role: "Producer"
+      name: "MGM / UA Home Entertainment Group, Inc."
+      person_id: "ibdbp-mgmuahomeentertainmentgroupinc"
+    - role: "Producer"
+      name: "Mutual Benefit Productions"
+      person_id: "ibdbp-mutualbenefitproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -506,6 +538,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -726,10 +764,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -835,6 +873,8 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Guy Woolfenden |
 | Incidental Music Arrangements | Guy Woolfenden |
+| Incidental music arranged by | Guy Woolfenden |
+| Incidental music by | Guy Woolfenden |
 | Musical Director | Donald Johnston |
 | composer (incidental music) | Guy Woolfenden |
 | musical director | Donald Johnston |
@@ -851,8 +891,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Linda Fisher |
+| Costume Designer | Linda Fisher |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | John Gunter |
+| Scenic Designer | John Gunter |
 | costume designer | Linda Fisher |
 | lighting designer | Beverly Emmons |
 | scenic designer | John Gunter |
@@ -862,7 +905,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Royal Shakespeare Company |
-| Producer | ABC Video Enterprises, Inc., Elizabeth I McCann, Jujamcyn Theaters, MGM/United Artists Home Entertainment Group, Inc., Nelle Nugent, Rhoda R. Herrick, Roger Berlind, The Mutual Benefit Companies, The Shubert Organization |
+| Producer | ABC Video Enterprises, Inc., Elizabeth I McCann, Jujamcyn Theaters, Jujamcyn Theaters (under the direction of Richard G. Wolff, President), MGM / UA Home Entertainment Group, Inc., MGM/United Artists Home Entertainment Group, Inc., Mutual Benefit Productions, Nelle Nugent, Rhoda R. Herrick, Roger Berlind, Roger S. Berlind, The Mutual Benefit Companies, The Shubert Organization |
 | producer | Nelle Nugent |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -871,11 +914,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Simon Dodson |
 | Company Manager | Jane Tamlyn, Steven Suskin |
 | Deputy Stage Manager | Vikki Heywood |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Marketing Assistant | James C. Ezzes |
 | Production Stage Manager | Janet Beroza |
@@ -960,5 +1003,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All's Well That Ends Well](https://en.wikipedia.org/wiki/All%27s_Well_That_Ends_Well) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/alls-well-that-ends-well-4217): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -177,6 +177,18 @@ people:
       role: "Costume Design"
       name: "Domingo A Rodriguez"
       person_id: "23864"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert O'Hearn"
+      person_id: "94613"
   producers:
     - role: "producer"
       name: "Helen Jacobson"
@@ -342,8 +354,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Domingo A Rodriguez |
+| Costume Designer | Domingo Rodriguez |
 | Lighting Design | Robert O'Hearn |
+| Lighting Designer | Robert O'Hearn |
 | Scenic Design | Robert O'Hearn |
+| Scenic Designer | Robert O'Hearn |
 | costume designer | Domingo Rodriguez |
 | scenic designer | Robert O'Hearn |
 
@@ -405,3 +420,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/abraham-cochrane-2820): opening-night credits, orchestra and understudies.

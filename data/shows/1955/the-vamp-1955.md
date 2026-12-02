@@ -537,6 +537,34 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Rosenstock"
       person_id: "80129"
+    - department: "music"
+      role: "Composer"
+      name: "James Mundy"
+      person_id: "pbp-jamesmundy"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "James Mundy"
+      person_id: "pbp-jamesmundy"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jack Pfeiffer"
+      person_id: "50558"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Latouche"
+      person_id: "57953"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Locke"
+      person_id: "98148"
     - department: "direction"
       role: "choreographer"
       name: "\"i\" Robert Alton"
@@ -598,6 +626,12 @@ people:
     - role: "Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
+    - role: "Company Manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "Production Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -832,10 +866,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Mundy |
 | Incidental Music | Jack Pfeiffer |
+| Incidental music by | Jack Pfeiffer |
+| Lyricist | John Latouche |
+| Music orchestrated by | James Mundy |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | James Mundy |
 | Vocal Arrangements | Milton Rosenstock |
+| Vocal arrangements by | Milton Rosenstock |
 | lyricist | John La Touche |
 
 ## Direction and Choreography
@@ -865,8 +904,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Emmett Callahan |
 | Press Representative | Frank Goodman |
-| Production Manager | Neil C Hartley |
+| Production Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Charles Millang, Clarke Gordon |
 | company manager | Emmett Callahan |
 | press representative | Frank Goodman |
@@ -927,4 +967,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Vamp](https://en.wikipedia.org/wiki/The_Vamp) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-vamp-2554): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

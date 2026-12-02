@@ -349,6 +349,22 @@ people:
       role: "Hair Design"
       name: "S A Moore"
       person_id: "97580"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Designer"
+      name: "S A Moore"
+      person_id: "97580"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -396,6 +412,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -558,9 +577,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Hair Design | S A Moore |
+| Hair Designer | S A Moore |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Nancy Potts |
 | hair designer | S A Moore |
 | lighting designer | David F Segal |
@@ -577,7 +600,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Jo Mayer |
 | Company Manager | Manny Kladitis |
 | General Press Representative | Gifford / Wallace, Inc. |
@@ -632,3 +655,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Time of Your Life](https://en.wikipedia.org/wiki/The_Time_of_Your_Life) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-time-of-your-life-3764): opening-night credits, orchestra and understudies.

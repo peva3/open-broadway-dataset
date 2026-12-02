@@ -362,12 +362,36 @@ people:
       role: "Musical Supervisor"
       name: "Caroline Humphris"
       person_id: "14922"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Caroline Humphris"
+      person_id: "14922"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Thomas Murray"
+      person_id: "104674"
     - department: "writing"
       role: "source material (suggested by painting)"
       name: "Georges Seurat"
       person_id: "39667"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -462,6 +486,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -554,6 +582,42 @@ people:
       role: "Assistant to the Scenic/Costume Designer, UK"
       name: "Machiko Weston"
       person_id: "pbp-machikoweston"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sebastian Frost"
+      person_id: "99189"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Timothy Bird"
+      person_id: "105034"
+    - department: "design"
+      role: "Projection Designer"
+      name: "The Knifedge Creative Network"
+      person_id: "pbp-theknifedgecreativenetwork"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Production Projection Engineer, Media Programmer and Previsualization & Projection Strategy"
+      name: "Sam Hopkins"
+      person_id: "98111"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -646,6 +710,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Interactive Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Interactive Marketing"
+      name: "John Lanasa"
+      person_id: "ibdbp-johnlanasa"
+    - role: "Interactive Marketing"
+      name: "Ryan Klink"
+      person_id: "ibdbp-ryanklink"
+    - role: "Interactive Marketing"
+      name: "Joey Oliva"
+      person_id: "56664"
   orchestra:
     - instrument: "cello"
       performer: "Mairi Dorman Phaneuf"
@@ -690,6 +775,14 @@ people:
     - instrument: "Keyboard"
       performer: "Shawn Gough"
       person_id: "99588"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Thomas Murray"
+      person_id: "104674"
+      chair: null
+    - instrument: "Flute/Clarinet/Bass Clarinet/Alto saxophone"
+      performer: "Todd Groves"
+      person_id: "105229"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1236,10 +1329,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1337,9 +1430,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Shawn Gough, Tom Murray |
+| Associate Conductor | Shawn Gough, Thomas Murray, Tom Murray |
+| Composer | Stephen Sondheim |
 | Conductor | Caroline Humphris, Tom Murray |
+| Lyricist | Stephen Sondheim |
 | Music Director | Caroline Humphris |
+| Music orchestrated by | Jason Carr |
+| Musical Director | Caroline Humphris |
 | Musical Supervisor | Caroline Humphris |
 | Orchestrations | Jason Carr |
 | lyricist | Stephen Sondheim |
@@ -1359,6 +1456,7 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
@@ -1383,11 +1481,19 @@ No guest appearances recorded.
 | Associate Lighting Design | Paul Toben |
 | Associate Sound Design | Nick Borisjuk |
 | Costume Design | David Farley |
+| Costume Designer | David Farley |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Production Projection Engineer, Media Programmer and Previsualization & Projection Strategy | Sam Hopkins |
 | Projection Design | Timothy Bird |
+| Projection Designer | The Knifedge Creative Network, Timothy Bird |
+| Scenic Designer | David Farley |
 | Sound Design | Sebastian Frost |
+| Sound Designer | Sebastian Frost |
 | Wig Design | Tom Watson |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Paul Toben |
@@ -1416,13 +1522,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Rachel Zack |
 | Company Manager | Denise Cooper |
 | Company Manager Assistant | Brent McCreary |
 | General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Damian Bazadona, Joey Oliva, John Lanasa, Ryan Klink, Situation Interactive, Situation Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -1442,7 +1548,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cello | Mairi Dorman Phaneuf |
-| Keyboard | Shawn Gough, Tom Murray |
+| Flute/Clarinet/Bass Clarinet/Alto saxophone | Todd Groves |
+| Keyboard | Shawn Gough, Thomas Murray, Tom Murray |
 | Piano | Caroline Humphris, Tom Murray |
 | Violin | Matthew Lehmann |
 | Woodwinds | Todd Groves |
@@ -1559,6 +1666,7 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunday in the Park with George](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/sunday-in-the-park-with-george-studio-54-vault-0000004918): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sunday-in-the-park-with-george-457137): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

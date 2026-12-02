@@ -312,6 +312,14 @@ people:
       role: "Costume Design"
       name: "Osbert Lancaster"
       person_id: "86191"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Osbert Lancaster"
+      person_id: "86191"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Osbert Lancaster"
+      person_id: "86191"
   producers:
     - role: "producer (by arrangement with)"
       name: "Hardy Smith"
@@ -340,6 +348,9 @@ people:
     - role: "Associate Producer"
       name: "Will Lester Productions"
       person_id: "109997"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "general manager"
       name: "Charles Mooney"
@@ -565,7 +576,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Osbert Lancaster |
+| Costume Designer | Osbert Lancaster |
 | Scenic Design | Osbert Lancaster |
+| Scenic Designer | Osbert Lancaster |
 | costume designer | Osbert Lancaster |
 
 ## Producing and Management
@@ -573,7 +586,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Will Lester Productions |
-| Producer | Charles Bowden, H. Ridgely Bullock, Julius Fleischmann, Richard Barr, Richard Meyers |
+| Producer | Charles Bowden, H. Ridgely Bullock, Julius Fleischmann, Richard Barr, Richard Meyers, Richard Myers |
 | associate producer | Will Lester Productions |
 | producer | Richard Meyers |
 | producer (by arrangement with) | Hardy Smith |
@@ -646,4 +659,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hotel Paradiso](https://en.wikipedia.org/wiki/Hotel_Paradiso) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hotel-paradiso-2627): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -306,6 +306,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "June, Maggie, Donna, Wilma"
+      performer: "Chris Callan"
+      person_id: "ibdbp-chriscallan"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucky, Make-out"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam"
+      performer: "Paul Reid Roman"
+      person_id: "87934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -345,8 +363,40 @@ people:
       role: "Vocal Arrangements"
       name: "Louis St Louis"
       person_id: "69275"
+    - department: "music"
+      role: "Composer"
+      name: "Richard M Sherman"
+      person_id: "92939"
+    - department: "music"
+      role: "Composer"
+      name: "Robert B Sherman"
+      person_id: "93720"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard M Sherman"
+      person_id: "92939"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert B Sherman"
+      person_id: "93720"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Louis St Louis"
+      person_id: "69275"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jim Tyler"
+      person_id: "55579"
     - department: "writing"
       role: "bookwriter"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "writing"
+      role: "Book Writer"
       name: "Will Holt"
       person_id: "109980"
     - department: "direction"
@@ -401,6 +451,22 @@ people:
       role: "Hair Styles by"
       name: "Randy Coronato"
       person_id: "91356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
       name: "Kenneth Waissman"
@@ -420,6 +486,9 @@ people:
     - role: "Associate Producer"
       name: "Lou Kramer"
       person_id: "68900"
+    - role: "Assistant to the Producer"
+      name: "Linda Scoullar"
+      person_id: "67820"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -478,6 +547,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Scoullar"
       person_id: "58524"
+    - role: "Press Representative"
+      name: "Maria Pucci"
+      person_id: "73141"
+    - role: "Casting"
+      name: "Otto  Windsor"
+      person_id: "86337"
   orchestra:
     - instrument: "guitar / banjo"
       performer: "Carmen Mastren"
@@ -602,6 +677,34 @@ people:
     - instrument: "Trumpet"
       performer: "Jay Brower"
       person_id: "53253"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Jimmy Sedlar"
+      person_id: "55701"
+      chair: null
+    - instrument: "Lead Saxophone"
+      performer: "Bernie Berger"
+      person_id: "9780"
+      chair: null
+    - instrument: "Lead Trombone"
+      performer: "Harry Di Vito"
+      person_id: "43909"
+      chair: null
+    - instrument: "Drums"
+      performer: "Teddy Sommer"
+      person_id: "103355"
+      chair: null
+    - instrument: "Piano / Accordion"
+      performer: "Clay Fullum"
+      person_id: "18899"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Merv Gold"
+      person_id: "78309"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -797,7 +900,7 @@ awards:
     result: "won"
     recipient: "John Driver"
     recipient_type: "person"
-    person_id: "57314"
+    person_id: "57315"
     productions:
       - "Over Here!"
     production_ids:
@@ -845,10 +948,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -929,8 +1032,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bill; Lucky; Make-out; Misfit; Utah | John Fennessy | Understudy/Swing |
 | Donna; June; Maggie; Wilma | Christopher Callen | Understudy/Swing |
 | Father; Norwin Spokesman; Rankin; Sarge | Jack Naughton | Understudy/Swing |
+| June, Maggie, Donna, Wilma | Chris Callan | Understudy/Swing |
+| Lucky, Make-out | Steven Boockvor | Understudy/Swing |
 | Mitzi; Mother; Paulette de Paul; Pauline de Paul | Chevi Colton | Understudy/Swing |
 | Sam | Edmond Wesley | Understudy/Swing |
+| Sam | Paul Reid Roman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -947,9 +1053,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard M Sherman, Robert B Sherman |
+| Lyricist | Richard M Sherman, Robert B Sherman |
 | Music Orchestrations | Jim Tyler, Michael Gibson |
+| Music orchestrated by | Jim Tyler, Michael Gibson |
 | Musical Director | Joseph Klein |
 | Vocal Arrangements | Louis St Louis |
+| Vocal arrangements by | Louis St Louis |
 | composer/lyricist | Robert B Sherman |
 | dance music arranger | Louis St Louis |
 | lyricist | Richard M Sherman |
@@ -970,10 +1080,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Hair Styles by | Randy Coronato |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Carrie F Robbins |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -983,6 +1097,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Linda Scoullar |
 | Associate Producer | Lou Kramer |
 | Producer | Kenneth Waissman, Maxine Fox |
 | assistant to the producer | Linda Scoullar |
@@ -994,11 +1109,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | John Fennessy, John Scoullar, Richard Maxon |
-| Casting | Otto &amp; Windsor |
+| Casting | Otto  Windsor, Otto &amp; Windsor |
 | Company Manager | Leo K Cohen |
 | General Manager | Edward H Davis |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
-| Press Representative | Harriett Trachtenberg |
+| Press Representative | Harriett Trachtenberg, Maria Pucci |
 | Production Stage Manager | T Schuyler Smith |
 | Stage Manager | Martha Knight, Stacy McAdams |
 | assistant stage manager | Richard Maxon |
@@ -1016,17 +1131,19 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Doc Solomon |
 | Cello | Ruben Rivera |
-| Drums | Ted Sommer |
+| Drums | Ted Sommer, Teddy Sommer |
 | Guitar / Banjo | Carmen Mastren |
 | Lead Clarinet | Mike Cavin |
-| Lead Saxophone | Bernard Berger |
-| Lead Trumpet | James Sedlar |
+| Lead Saxophone | Bernard Berger, Bernie Berger |
+| Lead Trombone | Harry Di Vito |
+| Lead Trumpet | James Sedlar, Jimmy Sedlar |
 | Percussion | Warren Hard |
 | Piano | Hal Schaefer |
 | Piano / Accordian | Clay Fullum |
+| Piano / Accordion | Clay Fullum |
 | Saxophone | Harvey Estrin, Michael Schuster, Sol Schlinger |
-| Trombone | Jack Gale, Mervin Gold, Vincent Forchetti |
-| Trumpet | Charles Sullivan, Jay Brower, Robert Millikan |
+| Trombone | Jack Gale, Merv Gold, Mervin Gold, Vincent Forchetti |
+| Trumpet | Bob Millikan, Charles Sullivan, Jay Brower, Robert Millikan |
 | bass | Doc Solomon |
 | cello | Ruben Rivera |
 | drums | Teddy Sommer |
@@ -1112,5 +1229,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Over Here!](https://en.wikipedia.org/wiki/Over_Here%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/over-here-shubert-theatre-vault-0000010472): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/over-here-3706): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

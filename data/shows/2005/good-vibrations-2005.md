@@ -408,8 +408,36 @@ people:
       role: "Musical Supervisor"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "music"
+      role: "Composer"
+      name: "Brian Wilson"
+      person_id: "12970"
+    - department: "music"
+      role: "Composer"
+      name: "The Beach Boys"
+      person_id: "pbp-thebeachboys"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Wilson"
+      person_id: "12970"
+    - department: "music"
+      role: "Lyricist"
+      name: "The Beach Boys"
+      person_id: "pbp-thebeachboys"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Conductor"
+      name: "Susan Draus"
+      person_id: "102073"
     - department: "writing"
       role: "bookwriter"
+      name: "Richard Dresser"
+      person_id: "92674"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard Dresser"
       person_id: "92674"
     - department: "direction"
@@ -616,6 +644,42 @@ people:
       role: "Assistant Projection Design"
       name: "Gareth Smith"
       person_id: "37600"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Ettinger"
+      person_id: "44926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine McCarthy"
+      person_id: "28909"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Matthew Myhrom"
+      person_id: "ibdbp-matthewmyhrom"
   producers:
     - role: "consulting producer"
       name: "Lauren Mitchell"
@@ -689,6 +753,9 @@ people:
     - role: "Consulting Producer"
       name: "Lauren Mitchell"
       person_id: "65083"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
   crew:
     - role: "assistant company manager"
       name: "Alissa Zulvergold"
@@ -762,6 +829,18 @@ people:
     - role: "Company Manager"
       name: "Alissa Zulvergold"
       person_id: "3618"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -822,6 +901,10 @@ people:
     - instrument: "Reeds"
       performer: "Matt Hong"
       person_id: "76588"
+      chair: null
+    - instrument: "Keyboards and Accordion"
+      performer: "Henry Aronson"
+      person_id: "45987"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1072,7 +1155,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Henry Aronson |
+| Composer | Brian Wilson, The Beach Boys |
+| Conductor | Susan Draus |
+| Lyricist | Brian Wilson, The Beach Boys |
 | Music Orchestrations | Steve Margoshes |
+| Music orchestrated by | Steve Margoshes |
 | Musical Director | Susan Draus |
 | Musical Supervisor | David Holcenberg |
 | associate conductor | Henry Aronson |
@@ -1099,8 +1186,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | China Lee, Elizabeth Flauto |
-| Assistant Lighting Design | Anne McMills, Jen Schriever |
-| Assistant Projection Design | Bennett Beckenstein, Gareth Smith, Matthew Myhrum |
+| Assistant Lighting Design | Anne McMills, Jen Schriever, Jennifer Schriever |
+| Assistant Projection Design | Bennett Beckenstein, Gareth Smith, Matthew Myhrom, Matthew Myhrum |
 | Assistant Scenic Design | Daniela Salgado Galli, Edward Pisoni, Gaetane Bertol, Heesoo Kim, Rachel Short Janocko, Thomas Peter Sarr |
 | Assistant Sound Design | Susan Ash |
 | Associate Costume Design | Alejo Vietti |
@@ -1108,11 +1195,17 @@ No guest appearances recorded.
 | Associate Projection Design | Jacob Daniel Pinholster |
 | Associate Scenic Design | Larry Gruber |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Brian MacDevitt, Jason Lyons |
+| Lighting Designer | Brian MacDevitt, Jason Lyons |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine McCarthy |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Ettinger |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | Wig Design | Charles G LaPointe |
 | assistant costume designer | China Lee |
 | assistant lighting designer | Jennifer Schriever |
@@ -1136,7 +1229,7 @@ No guest appearances recorded.
 | Associate Producer | Silverman Partners, William J. Kenney |
 | Consulting Producer | Lauren Mitchell |
 | Executive Producer | Dodger Management Group, Jennifer F Vaughan, Mimi Intagliata, Sally Campbell Morse, Staci Levine, Steven H David |
-| Producer | Joop Van+Den+Ende, Michael Watt, NCJ Productions, Shamrock Partners, Sports and Entertainment Limited, Stage Holding, The Gordon/Frost Organization, The+Dodgers, TheatreDreams, Inc. |
+| Producer | Dodger Theatricals, Joop Van+Den+Ende, Michael Watt, NCJ Productions, Shamrock Partners, Sports and Entertainment Limited, Stage Holding, The Gordon/Frost Organization, The+Dodgers, TheatreDreams, Inc. |
 | associate producer | Silverman Partners |
 | consulting producer | Lauren Mitchell |
 | executive producer | Sally Campbell Morse |
@@ -1147,15 +1240,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Tim Hurley |
 | Assistant Stage Manager | Brian Bogin |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Alissa Zulvergold, Doug Rodgers, Sandra Carlson |
 | General Manager | Steven H David |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Heath Schwartz, Susanne Tighe |
+| Press Associate | Heath Schwartz |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Karen Moore |
 | advertising | Inc. Serino Coyne |
@@ -1176,6 +1270,7 @@ No guest appearances recorded.
 | Drums | Frank Pagano |
 | Guitar | Chris Biesterfeldt, Larry Saltzman |
 | Keyboards | Henry Aronson, Susan Draus |
+| Keyboards and Accordion | Henry Aronson |
 | Percussion | Bill Hayes |
 | Reeds | Matt Hong |
 | bass | John Arbo |
@@ -1253,4 +1348,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Good Vibrations (musical)](https://en.wikipedia.org/wiki/Good_Vibrations_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-vibrations-388139): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -311,6 +311,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Bennett"
+      person_id: "76661"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Soroka"
+      person_id: "58577"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Susan Tilson"
+      person_id: "102208"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Douglas Weston"
+      person_id: "25764"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator, Sammy"
+      performer: "Nick Cokas"
+      person_id: "84654"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey"
+      performer: "Timothy Gulan"
+      person_id: "105060"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Brian d'Arcy James"
+      person_id: "12974"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda"
+      performer: "Jodi Jinks"
+      person_id: "pbp-jodijinks"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lyons, Linda"
+      performer: "Karyn Quackenbush"
+      person_id: "61964"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator, Sammy"
+      performer: "Gregory Watt"
+      person_id: "pbp-gregorywatt"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -334,8 +394,20 @@ people:
       role: "Musical Director"
       name: "Joseph Baker"
       person_id: "59403"
+    - department: "music"
+      role: "Composer"
+      name: "Willy Russell"
+      person_id: "111829"
+    - department: "music"
+      role: "Lyricist"
+      name: "Willy Russell"
+      person_id: "111829"
     - department: "writing"
       role: "bookwriter"
+      name: "Willy Russell"
+      person_id: "111829"
+    - department: "writing"
+      role: "Book Writer"
       name: "Willy Russell"
       person_id: "111829"
     - department: "direction"
@@ -394,6 +466,22 @@ people:
       role: "Assistant Costume Design"
       name: "Elizabeth Hope Clancy"
       person_id: "29609"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andy Walmsley"
+      person_id: "4915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andy Walmsley"
+      person_id: "4915"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Joe Atkins"
+      person_id: "56219"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Astbury"
+      person_id: "87435"
   producers:
     - role: "producer"
       name: "Bill Kenwright"
@@ -486,6 +574,9 @@ people:
     - role: "Press Associate"
       name: "Dennis Crowley"
       person_id: "23021"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "percussion"
       performer: "Barry Centanni"
@@ -541,7 +632,7 @@ people:
       chair: null
     - instrument: "Reeds"
       performer: "Billy Kerr"
-      person_id: "pbp-billykerr"
+      person_id: "ibdbp-billykerr"
       chair: null
     - instrument: "Trumpet and Flugelhorn"
       performer: "Neil Balm"
@@ -550,6 +641,14 @@ people:
     - instrument: "Bass"
       performer: "Raymond Kilday"
       person_id: "91742"
+      chair: null
+    - instrument: "Acoustic and Electric Bass"
+      performer: "Bob Renino"
+      person_id: "12127"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mike Migliore"
+      person_id: "79617"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1073,10 +1172,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1154,12 +1253,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Donna Marie | Kerry Butler | Understudy/Swing |
+| Eddie | Brian d'Arcy James | Understudy/Swing |
 | Eddie | Sam Samuelson | Understudy/Swing |
 | Linda | Anne Torsiglieri | Understudy/Swing |
+| Linda | Jodi Jinks | Understudy/Swing |
+| Mickey | Timothy Gulan | Understudy/Swing |
 | Mickey | Philip Lehl | Understudy/Swing |
 | Mr. Lyons | Robin Haynes | Understudy/Swing |
 | Mrs. Johnstone; Mrs. Lyons | Regina O'Malley | Understudy/Swing |
+| Mrs. Lyons, Linda | Karyn Quackenbush | Understudy/Swing |
+| Narrator, Sammy | Nick Cokas | Understudy/Swing |
+| Narrator, Sammy | Gregory Watt | Understudy/Swing |
 | Narrator; Sammy | John Schiappa | Understudy/Swing |
+| Understudy/Swing | Susan Tilson | Understudy/Swing |
+| Understudy/Swing | Douglas Weston | Understudy/Swing |
+| Understudy/Swing | John Soroka | Understudy/Swing |
+| Understudy/Swing | Matthew Bennett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1187,6 +1296,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Mark Berman |
+| Composer | Willy Russell |
+| Lyricist | Willy Russell |
 | Musical Director | Joseph Baker, Rick Fox |
 | music arranger | Del Newman |
 | musical director | Rick Fox |
@@ -1205,10 +1316,14 @@ No guest appearances recorded.
 | Assistant Costume Design | Elizabeth Hope Clancy |
 | Assistant Scenic Design | Leigh Rand |
 | Costume Design | Andy Walmsley |
+| Costume Designer | Andy Walmsley |
 | Hair Stylist | Robert Charles Vallance |
 | Lighting Design | Joe Atkins |
+| Lighting Designer | Joe Atkins |
 | Scenic Design | Andy Walmsley |
+| Scenic Designer | Andy Walmsley |
 | Sound Design | Paul Astbury |
+| Sound Designer | Paul Astbury |
 | assistant costume designer | Elizabeth Hope Clancy |
 | assistant scenic designer | Leigh Rand |
 | lighting designer | Joe Atkins |
@@ -1227,7 +1342,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Nick Kaledin |
 | Assistant Stage Manager | Douglas Weston, Karyn Quackenbush |
 | Casting | Pat McCorkle |
@@ -1254,13 +1369,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Acoustic and Electric Bass | Robert Renino |
+| Acoustic and Electric Bass | Bob Renino, Robert Renino |
 | Acoustic and Electric Guitar | Robert Kirshoff |
 | Bass | Raymond Kilday |
 | Drums | Raymond Grappone |
 | Keyboards | Mark Berman |
 | Percussion | Barry Centanni |
-| Reeds | Billy Kerr, Michael Migliore |
+| Reeds | Billy Kerr, Michael Migliore, Mike Migliore |
 | Trumpet and Flugelhorn | Neil Balm |
 | acoustic and electric bass | Bob Renino |
 | acoustic and electric guitar | Robert Kirshoff |
@@ -1354,6 +1469,7 @@ Act Two rejoins the twins when they are 14 years old, some time in the early-to-
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blood Brothers (musical)](https://en.wikipedia.org/wiki/Blood_Brothers_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blood-brothers-4716): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Policeman"
+      performer: "Loyd Sannes"
+      person_id: "ibdbp-loydsannes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Card Game Dealer; Pinho; Senhor Baldez"
       performer: "John Brigleb"
@@ -343,6 +350,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Flor"
+      performer: "Christine Andreas"
+      person_id: "17886"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -382,10 +395,30 @@ people:
       role: "Vocal Arrangements"
       name: "David Friedman"
       person_id: "21746"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Friedman"
+      person_id: "21746"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Daniel Troob"
+      person_id: "21081"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Jorge Amado"
       person_id: "59278"
+    - department: "writing"
+      role: "Book Writer"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "assistant choreographer"
       name: "Joseph Pugliese"
@@ -404,6 +437,10 @@ people:
       person_id: "93308"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Joseph Pugliese"
+      person_id: "59930"
+    - department: "direction"
+      role: "Assistant Choreographed by"
       name: "Joseph Pugliese"
       person_id: "59930"
     - department: "design"
@@ -440,6 +477,26 @@ people:
       person_id: "94346"
     - department: "design"
       role: "Hair Design"
+      name: "Vincent Tucker"
+      person_id: "107479"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
+    - department: "design"
+      role: "Hair Designer"
       name: "Vincent Tucker"
       person_id: "107479"
   producers:
@@ -501,6 +558,9 @@ people:
     - role: "Advertising"
       name: "Bill Hofstetter"
       person_id: "11158"
+    - role: "Advertising"
+      name: "William Hofstetter, Inc."
+      person_id: "ibdbp-williamhofstetterinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -640,6 +700,7 @@ No pre-Broadway engagement recorded.
 | Ensemble; Pinho | David Kottke |
 | Flor | Tovah Feldshuh |
 | Policeman | Lloyd Sannes |
+| Policeman | Loyd Sannes |
 | Rosalia | Randy Graff |
 | Senhor Baldez | John Brigleb |
 | Teo | Michael Ingram |
@@ -657,6 +718,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Card Game Dealer; Pinho; Senhor Baldez | John Brigleb | Understudy/Swing |
 | Dionisia | Freida Ann Williams | Understudy/Swing |
 | Dona Paiva | Jane Judge | Understudy/Swing |
+| Flor | Christine Andreas | Understudy/Swing |
 | Flor; Rosalia | Donna Cyrus | Understudy/Swing |
 | Manuel; Policeman | Frank Cruz | Understudy/Swing |
 | Priest | John Leslie Wolfe | Understudy/Swing |
@@ -678,9 +740,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Peter Larson |
+| Composer | Mitch Leigh |
+| Lyricist | N Richard Nash |
 | Music Orchestrations | Danny Troob |
+| Music orchestrated by | Daniel Troob |
 | Musical Director | David Friedman |
 | Vocal Arrangements | David Friedman |
+| Vocal arrangements by | David Friedman |
 | assistant conductor | Peter Larson |
 | bookwriter/lyricist | N Richard Nash |
 | composer | Mitch Leigh |
@@ -691,6 +757,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographed by | Joseph Pugliese |
 | Assistant Choreographer | Joseph Pugliese |
 | Choreographer | Rick Atwell |
 | Director | Rick Atwell |
@@ -702,10 +769,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Vincent Tucker |
+| Hair Designer | Vincent Tucker |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Robert Kerzman |
+| Sound Designer | Robert Kerzman |
 | hair designer | Vincent Tucker |
 | lighting designer | David F Segal |
 | scenic designer | Santo Loquasto |
@@ -724,7 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Bill Hofstetter |
+| Advertising | Bill Hofstetter, William Hofstetter, Inc. |
 | Assistant Stage Manager | John Brigleb |
 | Casting | Mary Jo Slater |
 | General Manager | GRQ Productions, Ltd., Manny Kladitis |
@@ -794,4 +866,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sarava-3922): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

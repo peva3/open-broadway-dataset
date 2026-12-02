@@ -142,6 +142,9 @@ people:
     - role: "Associate Producer"
       name: "Terrence Shank"
       person_id: "103497"
+    - role: "Associate Producer"
+      name: "Robert Waters"
+      person_id: "94967"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -158,6 +161,9 @@ people:
     - role: "Press Representative"
       name: "Stanley F. Kaminsky"
       person_id: "pbp-stanleyfkaminsky"
+    - role: "Production Stage Manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -287,7 +293,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Terrence Shank |
+| Associate Producer | Robert Waters, Terrence Shank |
 | Producer | Elmer and Jalmia, Jon Voight, Susan Bloom |
 | associate producer | Terrence Shank |
 | producer | Jon Voight |
@@ -297,6 +303,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Betty Lee Hunt Associates, Inc., Stanley F. Kaminsky |
+| Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Robert Vandergriff |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Robert Vandergriff |
@@ -344,3 +351,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-hashish-club-3715): opening-night credits, orchestra and understudies.

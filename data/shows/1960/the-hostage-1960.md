@@ -203,6 +203,18 @@ people:
       role: "Costume Design"
       name: "Margaret Bury"
       person_id: "72323"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Margaret Bury"
+      person_id: "72323"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "Caroline Burke Swann"
@@ -411,8 +423,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Margaret Bury |
+| Costume Designer | Margaret Bury |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Margaret Bury |
 | scenic designer | Frederick Fox |
 
@@ -487,4 +502,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Hostage (play)](https://en.wikipedia.org/wiki/The_Hostage_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-hostage-2251): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

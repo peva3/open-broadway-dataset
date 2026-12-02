@@ -77,6 +77,10 @@ people:
       role: "Sound Design"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -292,6 +296,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | sound designer | Tony Meola |
 
 ## Producing and Management
@@ -375,4 +380,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/its-a-slippery-slope-4803): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

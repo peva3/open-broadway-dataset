@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sister Moore"
+      performer: "Isabell Sanford"
+      person_id: "ibdbp-isabellsanford"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Sister Boxer; Sister Moore"
       performer: "Brunetta Barnett"
@@ -238,6 +245,9 @@ people:
     - role: "Press Representative"
       name: "Dorothy Ross"
       person_id: "25361"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -324,10 +334,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -378,6 +388,7 @@ No pre-Broadway engagement recorded.
 | Sister Margaret | Beah Richards |
 | Sister Moore | Brunetta Barnett |
 | Sister Moore | Isabel Sanford |
+| Sister Moore | Isabell Sanford |
 | Sister Rice | Toby Russ |
 | Sister Sally | Cynthia Belgrave |
 
@@ -433,7 +444,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Dorothy Ross |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Ed Cambridge |
 | press representative | Dorothy Ross |
 | production stage manager | James Gelb |
@@ -487,5 +498,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Amen Corner](https://en.wikipedia.org/wiki/The_Amen_Corner) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-amen-cornerbroadway-ethel-barrymore-theatre-1965): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-amen-corner-3235): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

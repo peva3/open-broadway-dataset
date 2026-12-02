@@ -95,6 +95,18 @@ people:
       role: "Lighting Design"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert Lundell"
+      person_id: "63571"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John J Whitmore"
+      person_id: "57824"
   producers:
     - role: "producer"
       name: "Jeff Britton"
@@ -102,7 +114,16 @@ people:
     - role: "Producer"
       name: "Jeff Britton"
       person_id: "54147"
-  crew: []
+    - role: "Associate Producer"
+      name: "Sidney Annis"
+      person_id: "100057"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Gail Hubbard"
+      person_id: "ibdbp-gailhubbard"
+    - role: "Press Representative"
+      name: "David Powers"
+      person_id: "22154"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -145,7 +166,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -230,8 +250,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John J Whitmore |
+| Costume Designer | John J Whitmore |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert Lundell |
 | costume designer | John J Whitmore |
 | lighting designer | Roger Morgan |
 | scenic designer | Kert Lundell |
@@ -240,12 +263,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Sidney Annis |
 | Producer | Jeff Britton |
 | producer | Jeff Britton |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | David Powers |
+| Production Stage Manager | Gail Hubbard |
 
 ## Orchestra
 
@@ -276,7 +303,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -289,3 +315,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Castro Complex](https://en.wikipedia.org/wiki/The_Castro_Complex) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-castro-complex-13031): opening-night credits, orchestra and understudies.

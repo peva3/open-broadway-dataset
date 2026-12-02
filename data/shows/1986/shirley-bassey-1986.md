@@ -64,6 +64,10 @@ people:
       role: "Lighting Design"
       name: "Rob Hellyer"
       person_id: "93600"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rob Hellyer"
+      person_id: "93600"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -90,6 +94,9 @@ people:
     - role: "General Press Representative"
       name: "Jeffrey Richards"
       person_id: "54338"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -207,6 +214,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Rob Hellyer |
+| Lighting Designer | Rob Hellyer |
 | lighting designer | Rob Hellyer |
 
 ## Producing and Management
@@ -220,7 +228,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Jeffrey Richards |
+| General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Stage Manager | Mark Jordan, Paul Adams |
 | general press representative | Jeffrey Richards Associates |
 | stage manager | Mark Jordan |
@@ -269,3 +277,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shirley-bassey-4416): opening-night credits, orchestra and understudies.

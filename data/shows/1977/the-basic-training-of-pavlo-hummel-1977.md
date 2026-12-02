@@ -265,6 +265,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Corporal Jackson"
+      performer: "Ron Hunter"
+      person_id: "95633"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,6 +316,18 @@ people:
       person_id: "23864"
     - department: "design"
       role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "robert mitchell"
+      person_id: "112671"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - department: "design"
+      role: "Lighting Designer"
       name: "David F Segal"
       person_id: "21718"
   producers:
@@ -371,6 +389,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,10 +508,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -558,6 +579,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ardell; Burns | Damien Leake | Understudy/Swing |
+| Corporal Jackson | Ron Hunter | Understudy/Swing |
 | Corporal Jackson; Hendrix | Ronald Hunter | Understudy/Swing |
 | First Sergeant Tower | Don Blakely | Understudy/Swing |
 | First Viet Cong; Sorrentino | Tisa Chang | Understudy/Swing |
@@ -592,9 +614,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Costume Designer | Domingo A Rodriguez |
+| Costume Designer | Domingo A Rodriguez, Domingo Rodriguez |
 | Lighting Design | David F Segal |
-| Scenic Designer | Robert D Mitchell |
+| Lighting Designer | David F Segal |
+| Scenic Designer | Robert D Mitchell, robert mitchell |
 | costume designer | Domingo Rodriguez |
 | lighting designer | David F Segal |
 | poster designer | Gilbert Lesser |
@@ -613,7 +636,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Laurel Ann Wilson |
 | General Press Representative | Max Eisen |
 | Press Representative | Barbara Glenn, Judy Jacksina |
@@ -680,5 +703,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Basic Training of Pavlo Hummel](https://en.wikipedia.org/wiki/The_Basic_Training_of_Pavlo_Hummel) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-basic-training-of-pavlo-hummel-3997): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

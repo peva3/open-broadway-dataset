@@ -374,6 +374,18 @@ people:
       role: "Orchestrations"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "writing"
       role: "bookwriter (new book)"
       name: "Richard Greenberg"
@@ -434,6 +446,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Solomon"
+      person_id: "22299"
     - department: "design"
       role: "lighting designer"
       name: "Jules Fisher"
@@ -518,6 +534,70 @@ people:
       role: "Assistant Lighting Designer"
       name: "Joel Silver"
       person_id: "56617"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sarah Jakubasz"
+      person_id: "pbp-sarahjakubasz"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Zach Williamson"
+      person_id: "112465"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
   producers:
     - role: "producer (in association with)"
       name: "Marc Platt"
@@ -577,6 +657,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Bantay"
       person_id: "56834"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "keyboard"
       performer: "Matt Gallagher"
@@ -645,6 +734,22 @@ people:
     - instrument: "Keyboards"
       performer: "Matt Gallagher"
       person_id: "76580"
+      chair: null
+    - instrument: "Concert Master/Violin"
+      performer: "Sylvia D'Avanzo"
+      person_id: "102628"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bob Suttmann"
+      person_id: "12163"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ron Sell"
+      person_id: "95686"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
       chair: null
   replacements: []
   guest_appearances: []
@@ -930,10 +1035,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1036,7 +1141,10 @@ No guest appearances recorded.
 | Assistant Conductor | Larry Lelli |
 | Associate Conductor | Annbritt duChateau, Larry Lelli |
 | Associate Music Director | Annbritt duChateau |
+| Composer | Richard Rodgers |
 | Conductor | Paul Gemignani |
+| Lyricist | Lorenz Hart |
+| Music orchestrated by | Don Sebesky |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Don Sebesky |
 | dance music arranger | Eric Stern |
@@ -1048,7 +1156,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Choreographer | Madeleine Kelly |
-| Associate Director | Dave Solomon |
+| Associate Director | Dave Solomon, David Solomon |
 | Choreographer | Graciela Daniele |
 | Director | Joe Mantello |
 | Roundabout Artistic Director | Todd Haimes |
@@ -1066,20 +1174,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Joel Silver, Sarah Jakubasz |
 | Assistant Lighting Designer | Joel Silver, Sarah Jakubasz |
+| Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant Set Designer | Jeffrey Hinchee, Lauren Alvarez |
 | Assistant to the Costume Designer | Donald Sanders |
+| Associate Costume Design | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
+| Associate Scenic Design | Frank McCullough, Orit Carroll |
 | Associate Set Designer | Frank McCullough, Orit Jacoby Carroll |
+| Associate Sound Design | Zach Williamson |
 | Associate Sound Designer | Zach Williamson |
 | Associate Wig and Hair Designer | Giovanna Calabretta |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | William Ivey Long |
 | lighting designer | Jules Fisher |
 | scenic designer | Scott Pask |
@@ -1100,10 +1221,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Assistant Stage Manager | John Bantay |
-| Casting | Telsey + Company |
+| Casting | Bernard Telsey Casting, Inc., Jim Carnahan C.S.A., Telsey + Company |
 | Company Manager | Denise Cooper |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Tripp Phillips |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -1116,10 +1237,12 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | John Beal |
 | Cello | Roger Shell |
+| Concert Master/Violin | Sylvia D'Avanzo |
 | Drums/Percussion | Larry Lelli |
-| French Horn | Ronald Sell |
+| French Horn | Ron Sell, Ronald Sell |
+| Keyboard | Annbritt duChateau |
 | Keyboards | Annbritt duChateau, Matt Gallagher |
-| Trombone | Robert Suttmann |
+| Trombone | Bob Suttmann, Robert Suttmann |
 | Trumpet | Dominic Derasse, Mike Ponella |
 | Viola | Richard Brice |
 | Violin | Matthew Lehmann, Sylvia D'Avanzo |
@@ -1208,6 +1331,7 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pal Joey (musical)](https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pal-joey-studio-54-vault-0000004917): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pal-joey-477922): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

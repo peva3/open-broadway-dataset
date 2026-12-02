@@ -245,6 +245,18 @@ people:
       role: "Lighting Design"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -268,6 +280,24 @@ people:
     - role: "Press Representative"
       name: "Bob Pasoli"
       person_id: "12113"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Assistant Stage Manager"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Associate Press Representative"
+      name: "Fred Weterick"
+      person_id: "36711"
+    - role: "Assistant Press Representative"
+      name: "Robert Pasoli"
+      person_id: "94641"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -424,8 +454,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Florence Klotz |
 | lighting designer | John Harvey |
 | scenic designer | Eldon Elder |
@@ -441,6 +474,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Press Representative | Robert Pasoli |
+| Assistant Stage Manager | Nelle Nugent |
+| Associate Press Representative | Fred Weterick |
+| Company Manager | Helen Richards |
+| General Manager | C Edwin Knill |
 | Press Representative | Bob Pasoli, Fred Weterick, Mary Bryant |
 | Production Stage Manager | Wally Peterson |
 | production stage manager | Wally Peterson |
@@ -490,4 +529,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mating-dance-3261): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

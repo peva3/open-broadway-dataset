@@ -264,12 +264,28 @@ people:
       role: "Music Orchestrator"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "writing"
       role: "source material (suggested by painting)"
       name: "Georges Seurat"
       person_id: "39667"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -296,6 +312,14 @@ people:
       role: "Projection Design"
       name: "Wendall K Harrington"
       person_id: "109666"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lucas Rico Corrubia"
+      person_id: "69745"
   producers:
     - role: "producer"
       name: "BT McNicholl"
@@ -446,7 +470,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrator | Michael Starobin |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -464,7 +491,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Sound Design | Lucas Rico Corrubia |
+| Sound Designer | Lucas Rico Corrubia |
 | projection designer | Wendall K Harrington |
 | sound designer | Lucas Rico Corrubia |
 
@@ -535,3 +564,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunday in the Park with George](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sunday-in-the-park-with-george-st-james-theatre-vault-0000004176): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sunday-in-the-park-with-george-13367): opening-night credits, orchestra and understudies.

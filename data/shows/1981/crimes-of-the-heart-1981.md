@@ -161,6 +161,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Doc Porter, Barnette Lloyd"
+      performer: "Richard Cottrell"
+      person_id: "92621"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -212,6 +218,22 @@ people:
       role: "Sound Design"
       name: "Louis Shapiro"
       person_id: "69262"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lou Shapiro"
+      person_id: "68935"
   producers:
     - role: "associate producer"
       name: "Ethel Watt"
@@ -237,6 +259,9 @@ people:
     - role: "Producer of the New York Premiere in 1980"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc./Claire Nichtern"
+      person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -292,6 +317,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -427,7 +458,7 @@ awards:
     result: "nominated"
     recipient: "Mary Beth Hurt"
     recipient_type: "person"
-    person_id: "75596"
+    person_id: "76384"
     productions:
       - "Crimes of the Heart"
     production_ids:
@@ -535,10 +566,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -598,6 +629,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Babe Botrelle; Chick Boyle | Susan Greenhill | Understudy/Swing |
 | Barnette Lloyd; Doc Porter | Harley Venton | Understudy/Swing |
+| Doc Porter, Barnette Lloyd | Richard Cottrell | Understudy/Swing |
 | Lenny MaGrath; Meg MaGrath | Caryn West | Understudy/Swing |
 
 ## Cast Replacements
@@ -627,9 +659,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia McGourty |
+| Costume Designer | Patricia McGourty |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Louis Shapiro |
+| Sound Designer | Lou Shapiro |
 | costume designer | Patricia McGourty |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -641,7 +677,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ethel Watt |
-| Producer | Francine LeFrak, Martin Richards, Mary Lea Johnson, Warner Theatre Productions, Inc. |
+| Producer | Francine LeFrak, Martin Richards, Mary Lea Johnson, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc./Claire Nichtern |
 | Producer of the New York Premiere in 1980 | Manhattan+Theatre+Club |
 | associate producer | Ethel Watt |
 | producer | Martin Richards |
@@ -650,12 +686,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Mary Kelley |
 | Assistant Stage Manager | David Caine |
 | Casting | Shirley Rich |
 | Company Manager | Sam Pagliaro |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
 | MTC Casting | Deborah Brown |
 | Production Stage Manager | James Pentecost |
@@ -732,5 +768,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crimes of the Heart](https://en.wikipedia.org/wiki/Crimes_of_the_Heart) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/crimes-of-the-heart-4138): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

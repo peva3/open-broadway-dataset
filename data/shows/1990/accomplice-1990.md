@@ -58,7 +58,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Margot Dionne"
+      person_id: "ibdbp-margotdionne"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Hickok"
+      person_id: "57719"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mary Kane"
+      person_id: "75941"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Samuel Maupin"
+      person_id: "ibdbp-samuelmaupin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +92,10 @@ people:
       person_id: "96883"
     - department: "music"
       role: "Incidental Music"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Incidental music by"
       name: "Rupert Holmes"
       person_id: "96883"
     - department: "writing"
@@ -128,6 +156,26 @@ people:
       person_id: "89144"
     - department: "design"
       role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Joe Cranzano"
       person_id: "56281"
   producers:
@@ -192,6 +240,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,10 +347,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -352,7 +404,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | John Hickok | Understudy/Swing |
+| Understudy/Swing | Mary Kane | Understudy/Swing |
+| Understudy/Swing | Margot Dionne | Understudy/Swing |
+| Understudy/Swing | Samuel Maupin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -367,6 +424,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Rupert Holmes |
+| Incidental music by | Rupert Holmes |
 | composer (incidental music) | Rupert Holmes |
 
 ## Direction and Choreography
@@ -381,10 +439,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Make-Up Design | Joe Cranzano |
+| Make-up Designer | Joe Cranzano |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | costume designer | Alvin Colt |
 | lighting designer | Martin Aronstein |
 | make-up designer | Joe Cranzano |
@@ -403,11 +466,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Casting | Pat McCorkle |
 | Company Manager | Gerri Higgins |
 | General Manager | Joseph Harris, Peter T Kulok |
-| General Press Representative | Springer Associates PR |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | Thomas A Kelly |
 | Stage Manager | Glen Gardali |
 | advertising | Grey Entertainment & Media |
@@ -474,16 +537,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/accomplice-4562): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

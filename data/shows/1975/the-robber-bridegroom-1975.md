@@ -248,10 +248,22 @@ people:
       role: "composer"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "source material (based on novella)"
       name: "Eudora Welty"
       person_id: "32300"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -308,6 +320,22 @@ people:
       role: "Hair Design"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer"
       name: "The Acting Company"
@@ -355,6 +383,12 @@ people:
     - role: "Advertising"
       name: "Michael DeLuise"
       person_id: "78596"
+    - role: "Production Stage Manager"
+      name: "Howard Crampton Smith"
+      person_id: "47384"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "fiddle and mandolin"
       performer: "Alan Kaufman"
@@ -587,6 +621,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Waldman |
+| Lyricist | Alfred Uhry |
 | bookwriter/lyricist | Alfred Uhry |
 | composer | Robert Waldman |
 
@@ -606,9 +642,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Hair Design | Steve Atha |
+| Hair Designer | Steve Atha |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Jeanne Button |
 | hair designer | Steve Atha |
 | lighting designer | David F Segal |
@@ -625,10 +665,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Jo Mayer |
 | Company Manager | Manny Kladitis |
 | General Press Representative | Gifford / Wallace, Inc. |
+| Production Stage Manager | Howard Crampton Smith |
 | Stage Manager | Howard Crampton Smith, Sam Clester |
 | advertising | Michael DeLuise |
 | assistant stage manager | Jo Mayer |
@@ -710,4 +751,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Robber Bridegroom (musical)](https://en.wikipedia.org/wiki/The_Robber_Bridegroom_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-robber-bridegroom-harkness-theatre-vault-0000011911): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-robber-bridegroom-3755): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

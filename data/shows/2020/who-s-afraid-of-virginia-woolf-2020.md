@@ -97,6 +97,10 @@ people:
       role: "playwright"
       name: "Edward Albee"
       person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -161,6 +165,22 @@ people:
       role: "Associate Sound Designer"
       name: "Sam Schloegel-Peck"
       person_id: "pbp-samschloegelpeck"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Miriam Buether"
+      person_id: "80375"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
   producers:
     - role: "Producer"
       name: "Scott Rudin"
@@ -372,9 +392,12 @@ No music credits recorded.
 | Associate Scenic Designer | Stephen Davan |
 | Associate Sound Designer | Sam Schloegel-Peck |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair & Wig Design | Robert Pickens |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Miriam Buether |
 | Sound Design | Tom Gibbons |
 | lighting designer | Jules Fisher |
 | set designer | Miriam Buether |
@@ -461,4 +484,5 @@ In …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whos-afraid-of-virginia-woolf-broadway-booth-theatre-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whos-afraid-of-virginia-woolf-524177): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

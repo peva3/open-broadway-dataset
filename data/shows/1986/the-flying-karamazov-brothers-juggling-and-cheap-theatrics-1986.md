@@ -116,6 +116,18 @@ people:
       role: "Lighting Design"
       name: "Eben Sprinsock"
       person_id: "26507"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Seiza de Tarr"
+      person_id: "99212"
+    - department: "design"
+      role: "Costume Designer"
+      name: "A Devora"
+      person_id: "162"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eben Sprinsock"
+      person_id: "26507"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -172,6 +184,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Properties"
+      name: "Doug Nelson"
+      person_id: "ibdbp-dougnelson"
+    - role: "Press Representative"
+      name: "Stephen Adler"
+      person_id: "101186"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -293,8 +311,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | A Devora |
+| Costume Designer | A Devora |
 | Lighting Design | Eben Sprinsock |
+| Lighting Designer | Eben Sprinsock |
 | Scenic Design | Seiza de Tarr |
+| Scenic Designer | Seiza de Tarr |
 | costume designer | A Devora |
 | lighting designer | Eben Sprinsock |
 | poster designer | James McMullan |
@@ -318,7 +339,9 @@ No music credits recorded.
 | LCT General Press Representative | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Marketing | Ziff Marketing |
+| Press Representative | Stephen Adler |
 | Press Representative (FKB Staff) | Stephen R Adler |
+| Properties | Doug Nelson |
 | advertising | Russek Advertising |
 | casting | Billy Hopkins |
 | company manager | Bridget Jennings |
@@ -369,3 +392,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flying-karamazov-brothers-juggling-and-cheap-theatrics-4403): opening-night credits, orchestra and understudies.

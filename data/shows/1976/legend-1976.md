@@ -240,6 +240,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Judah Lymburner"
+      performer: "Donald Kehr"
+      person_id: "24289"
+      covers: null
+      start: null
+      end: null
+    - character: "Quince, Tumbleweed, Muley, Lacy Underwood, McNally, Clarence"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -253,6 +265,10 @@ people:
       person_id: "pbp-roneeblakely"
     - department: "music"
       role: "Incidental Music"
+      name: "Dan Goggin"
+      person_id: "20651"
+    - department: "music"
+      role: "Incidental music by"
       name: "Dan Goggin"
       person_id: "20651"
     - department: "writing"
@@ -303,6 +319,22 @@ people:
       role: "Hair Design"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -316,6 +348,9 @@ people:
     - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Gladys Rackmil"
+      person_id: "40857"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -353,6 +388,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Stage Manager"
+      name: "Valentine Mayer"
+      person_id: "106562"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -497,7 +538,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Betsey-No-Name | Tricia O'Neil | Understudy/Swing |
 | Clarence; Lacy Underwood; McNally; Muley; Quince; Tumbleweed | Val Mayer | Understudy/Swing |
 | Jesse Lymburner | Robert Anthony | Understudy/Swing |
+| Judah Lymburner | Donald Kehr | Understudy/Swing |
 | Judah Lymburner | Donnie Kehr | Understudy/Swing |
+| Quince, Tumbleweed, Muley, Lacy Underwood, McNally, Clarence | Valentine Mayer | Understudy/Swing |
 | Virgil Biggers | James Carrington | Understudy/Swing |
 | William F. P. Morgan | Ben Slack | Understudy/Swing |
 
@@ -515,6 +558,7 @@ No guest appearances recorded.
 | --- | --- |
 | Composer of Title Song | Ronee Blakely |
 | Incidental Music | Dan Goggin |
+| Incidental music by | Dan Goggin |
 | composer (incidental music) | Dan Goggin |
 
 ## Direction and Choreography
@@ -529,9 +573,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Florence Klotz |
 | hair designer | Lyn Quiyou |
 | lighting designer | Thomas Skelton |
@@ -541,7 +589,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Gladys Nederlander, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
+| Producer | Gladys Nederlander, Gladys Rackmil, Roger L Stevens, The John F. Kennedy Center for the Performing Arts |
 | producer | Roger L Stevens |
 
 ## Stage Crew
@@ -551,9 +599,9 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates |
 | Assistant Stage Manager | John Stewart |
 | Casting | Terry Fay |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
-| Stage Manager | Val Mayer |
+| Stage Manager | Val Mayer, Valentine Mayer |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | John Stewart |
 | casting | Terry Fay |
@@ -611,4 +659,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Legend (play)](https://en.wikipedia.org/wiki/Legend_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/legend-3840): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

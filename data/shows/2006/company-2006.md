@@ -318,6 +318,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Harry, Larry, Paul"
+      performer: "David Garry"
+      person_id: "ibdbp-davidgarry"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy, Jenny, Susan"
+      performer: "Jessica Wright"
+      person_id: "55216"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Bradley Dean"
+      person_id: "12611"
+      covers: null
+      start: null
+      end: null
+    - character: "Amy, Jenny, Susan"
+      performer: "Jane Pfitsch"
+      person_id: "52718"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -345,8 +369,24 @@ people:
       role: "Resident Music Supervisor"
       name: "Lynne Shankel"
       person_id: "70517"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
     - department: "writing"
       role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Furth"
       person_id: "38761"
     - department: "direction"
@@ -465,6 +505,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Michael Bogden"
       person_id: "78478"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas C Hase"
+      person_id: "104378"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Josh Zangen"
+      person_id: "60336"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sidney Shannon"
+      person_id: "100167"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Bradley Clements"
+      person_id: "12609"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Michael Bogden"
+      person_id: "78478"
   producers:
     - role: "producer"
       name: "Thomas Viertel"
@@ -494,6 +582,15 @@ people:
       name: "Darren Bagert"
       person_id: "pbp-darrenbagert"
     - role: "Original Producer"
+      name: "Cincinnati Playhouse in the Park"
+      person_id: "pbp-cincinnatiplayhouseinthepark"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
       name: "Cincinnati Playhouse in the Park"
       person_id: "pbp-cincinnatiplayhouseinthepark"
   crew:
@@ -572,6 +669,12 @@ people:
     - role: "Production Manager"
       name: "Hillary Blanken"
       person_id: "47063"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -987,10 +1090,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1068,11 +1171,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alto Sax, Flute, Oboe, Tuba, Trumpet; April; Kathy; Marta | Katrina Yaukey | Understudy/Swing |
+| Amy, Jenny, Susan | Jane Pfitsch | Understudy/Swing |
+| Amy, Jenny, Susan | Jessica Wright | Understudy/Swing |
 | Amy; Flute, Violin; Jenny; Susan | Jessica Tyler Wright | Understudy/Swing |
 | Cello, Drums, Double Bass, Guitar; David; Paul | Brandon J Ellis | Understudy/Swing |
 | Flute, Alto Sax, Tenor Sax, Orchestra Bells, Percussion; Joanne; Sarah | Renee Bang Allen | Understudy/Swing |
+| Harry, Larry, Paul | David Garry | Understudy/Swing |
 | Harry; Larry; Paul; Trumpet, Trombone, Clarinet, Drums, Alto Sax, Tenor Sax | David Michael Garry | Understudy/Swing |
 | Peter; Piano/Keyboards, Double Bass | Jason Ostrowski | Understudy/Swing |
+| Robert | Bradley Dean | Understudy/Swing |
 | Robert | Fred Rose | Understudy/Swing |
 
 ## Cast Replacements
@@ -1090,6 +1197,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
+| Music orchestrated by | Mary Mitchell Campbell |
 | Musical Supervisor | Mary Mitchell Campbell |
 | Orchestrations | Mary Mitchell Campbell |
 | Resident Music Supervisor | Lynne Shankel |
@@ -1111,18 +1221,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Bradley Clements |
 | Assistant Lighting Designer | Bradley Clements |
+| Assistant Scenic Design | Josh Zangen |
 | Assistant Scenic Designer | Josh Zangen |
+| Assistant Sound Design | Michael Bogden |
 | Assistant Sound Designer | Michael Bogden |
+| Associate Costume Design | Sidney Shannon |
 | Associate Costume Designer | Sidney Shannon |
+| Associate Lighting Design | Paul Miller |
 | Associate Lighting Designer | Paul Miller |
+| Associate Scenic Design | Mary Hamrick |
 | Associate Scenic Designer | Mary Hamrick |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair and Wig Design | David H Lawrence |
+| Hair and Wig Design by | David H Lawrence |
 | Lighting Design | Thomas C Hase |
+| Lighting Designer | Thomas C Hase |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Andrew Keister |
+| Sound Designer | Andrew Keister |
 | assistant lighting designer | Bradley Clements |
 | assistant scenic designer | Josh Zangen |
 | assistant sound designer | Michael Bogden |
@@ -1141,21 +1263,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Cincinnati Playhouse in the Park |
-| Producer | ATG Entertainment, Darren Bagert, Howard Panter, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel, TulchinBartner Productions |
+| Producer | ATG Entertainment, Ambassador Theatre Group, Cincinnati Playhouse in the Park, Darren Bagert, Howard Panter, Marc Routh, Richard Frankel, Steven Baruch, Thomas Viertel, Tom Viertel, TulchinBartner Productions |
 | producer | Thomas Viertel |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Claudia Lynch |
 | Associate Company Manager | Jason Pelusio |
 | Casting | Telsey + Company |
 | Company Manager | Sammy Ledbetter |
 | General Manager | Jo Porter, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Leslie Papa, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | Hillary Blanken, Juniper Street Productions |
 | Production Stage Manager | Gary Mickelson |
 | Stage Manager | Newton Cole |
@@ -1247,6 +1369,7 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/company-423555): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

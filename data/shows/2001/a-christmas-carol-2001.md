@@ -57,6 +57,10 @@ people:
       role: "Staging"
       name: "Patrick Stewart"
       person_id: "100354"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Stewart"
+      person_id: "100354"
     - department: "design"
       role: "lighting designer"
       name: "Fred Allen"
@@ -81,6 +85,14 @@ people:
       role: "Associate Lighting Design"
       name: "Steven L Shelley"
       person_id: "101670"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
   producers:
     - role: "executive producer"
       name: "Kate Elliott"
@@ -122,6 +134,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -235,6 +250,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Stewart |
 | Staging | Patrick Stewart |
 | director (staging) | Patrick Stewart |
 
@@ -244,7 +260,9 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Design | Steven L Shelley |
 | Lighting Design | Fred Allen |
+| Lighting Designer | Fred Allen |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | associate lighting designer | Steven L Shelley |
 | lighting designer | Fred Allen |
 | sound designer | Jon Weston |
@@ -261,7 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | General Manager | Nina Lannan Associates |
 | General Press Representative | The Publicity Office |
 | Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
@@ -329,4 +347,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carol-marquis-theatre-vault-0000008184): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-christmas-carol-13301): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

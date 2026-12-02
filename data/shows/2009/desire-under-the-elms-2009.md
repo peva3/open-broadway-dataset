@@ -133,6 +133,10 @@ people:
       role: "Playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene O'Neill"
+      person_id: "32404"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -225,6 +229,30 @@ people:
       role: "Assistant Sound Design"
       name: "Nathaniel Hare"
       person_id: "83967"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ana Kuzmanic"
+      person_id: "4465"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Philippi"
+      person_id: "79066"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Bartok"
+      person_id: "ibdbp-annbartok"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -298,6 +326,21 @@ people:
     - role: "Associate Producer"
       name: "Broadway+Across+America"
       person_id: "13039"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "Scott Delman/Alan D. Marks"
+      person_id: "ibdbp-scottdelmanalandmarks"
+    - role: "Producer"
+      name: "Mort Swinsky/Michael Fuchs/Cindy & Jay Gutterman"
+      person_id: "ibdbp-mortswinskymichaelfuchscindyjaygutterman"
+    - role: "Producer"
+      name: "Mark Johannes & Amy Danis/Jack Thomas"
+      person_id: "ibdbp-markjohannesamydanisjackthomas"
+    - role: "Producer"
+      name: "Morris Berchard/Eric Falkenstein"
+      person_id: "ibdbp-morrisberchardericfalkenstein"
   crew:
     - role: "general press representative"
       name: "Jeffrey Richards Associates"
@@ -368,6 +411,9 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -615,13 +661,18 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Amelia Dombrowski |
 | Assistant Lighting Design | Paul Hackenmueller |
-| Assistant Scenic Design | Ann Bartek, Jisun Kim |
+| Assistant Scenic Design | Ann Bartek, Ann Bartok, Jisun Kim |
 | Assistant Sound Design | Erich Bechtel, Nathaniel Hare |
 | Costume Design | Ana Kuzmanic |
+| Costume Designer | Ana Kuzmanic |
 | Lighting Design | Michael S Philippi |
+| Lighting Designer | Michael Philippi |
+| Original Music and Sound Design by | Richard Woodbury |
 | Scenic Design | Walt Spangler |
+| Scenic Designer | Walt Spangler |
 | Sound Design | Richard Woodbury |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles G LaPointe |
 | assistant costume designer | Amelia Dombrowski |
 | assistant lighting designer | Paul Hackenmueller |
 | assistant scenic designer | Jisun Kim |
@@ -636,7 +687,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Broadway+Across+America |
-| Producer | Alan D. Marks, Amy Danis, Bat-Barry Productions, Daryl Roth, Eric Falkenstein, Jack Thomas, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Judith Resnick, Mark Johannes, Michael Fuchs, Morris Berchard, Morton Swinsky, Norton Herrick, Ronald Frankel, Scott M. Delman, Steve Traxler, Weinstein Live Entertainment |
+| Producer | Alan D. Marks, Amy Danis, Bat-Barry Productions, Daryl Roth, Eric Falkenstein, Jack Thomas, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Judith Resnick, Mark Johannes, Mark Johannes & Amy Danis/Jack Thomas, Michael Fuchs, Morris Berchard, Morris Berchard/Eric Falkenstein, Mort Swinsky/Michael Fuchs/Cindy & Jay Gutterman, Morton Swinsky, Norton Herrick, Ronald Frankel, Scott Delman/Alan D. Marks, Scott M. Delman, Steve Traxler, The Weinstein Company, Weinstein Live Entertainment |
 | associate producer | Broadway+Across+America |
 | producer | Steve Traxler |
 | producer (in association with) | JAM Theatricals |
@@ -646,7 +697,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | John E Gendron |
 | Casting | Telsey + Company |
 | Company Manager | Jolie Gabler |
@@ -752,5 +803,6 @@ Abbie bids Eben goodbye as he …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Desire Under the Elms](https://en.wikipedia.org/wiki/Desire_Under_the_Elms) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/desire-under-the-elms-483543): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

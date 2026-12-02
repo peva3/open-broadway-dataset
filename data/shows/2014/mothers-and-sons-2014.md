@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Terrence McNally"
       person_id: "103493"
+    - department: "writing"
+      role: "Writer"
+      name: "Terrence McNally"
+      person_id: "103493"
     - department: "direction"
       role: "producer (producing director, bucks county playhouse)"
       name: "Jed Bernstein"
@@ -181,6 +185,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Palmer Hefferan"
       person_id: "86579"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rob Ross"
+      person_id: "93623"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Palmer Hefferan"
+      person_id: "86579"
   producers:
     - role: "producer"
       name: "Paula Wagner"
@@ -242,6 +282,27 @@ people:
     - role: "Producer"
       name: "Susan Dietz"
       person_id: "pbp-susandietz"
+    - role: "Producer"
+      name: "Paula Wagner & Debbie Bisno"
+      person_id: "ibdbp-paulawagnerdebbiebisno"
+    - role: "Producer"
+      name: "Barbara Freitag & Loraine Alterman Boyle"
+      person_id: "ibdbp-barbarafreitaglorainealtermanboyle"
+    - role: "Producer"
+      name: "LAMS Productions"
+      person_id: "ibdbp-lamsproductions"
+    - role: "Producer"
+      name: "Mark Lee & Ed Filipowski"
+      person_id: "ibdbp-markleeedfilipowski"
+    - role: "Producer"
+      name: "Roberta Pereira/Brunish-Trinchero"
+      person_id: "ibdbp-robertapereirabrunishtrinchero"
+    - role: "Producer"
+      name: "Tom Smedes and Peter Stern"
+      person_id: "ibdbp-tomsmedesandpeterstern"
+    - role: "Producer"
+      name: "Jack Thomas/Susan Dietz"
+      person_id: "ibdbp-jackthomassusandietz"
   crew:
     - role: "press representative"
       name: "OM Co"
@@ -288,6 +349,24 @@ people:
     - role: "Marketing"
       name: "DTE Agency"
       person_id: "pbp-dteagency"
+    - role: "Company Manager"
+      name: "Edward Nelson"
+      person_id: "28171"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,10 +588,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -591,15 +670,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Palmer Hefferan |
 | Assistant Sound Designer | Palmer Hefferan |
+| Associate Costume Design | China Lee |
 | Associate Costume Designer | China Lee |
+| Associate Lighting Design | Rob Ross |
 | Associate Lighting Designer | Rob Ross |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | costume design | Jess Goldstein |
 | lighting design | Jeff Croiter |
 | scenic design | John Lee Beatty |
@@ -609,20 +697,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Freitag, Brisa Trinchero, Corey Brunish, Debbie Bisno, Hunter Arnold, Jack Thomas, Ken Davenport, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee &amp; Ed Filipowski, Paul Boskind, Paula Wagner, Peter Stern, Roberta Pereira, Roy Furman, Sanford Robertson, Susan Dietz, Tom Kirdahy, Tom Smedes |
+| Producer | Barbara Freitag, Barbara Freitag & Loraine Alterman Boyle, Brisa Trinchero, Corey Brunish, Debbie Bisno, Hunter Arnold, Jack Thomas, Jack Thomas/Susan Dietz, Ken Davenport, LAMS Productions, LAMS Productions, Inc., Loraine Alterman Boyle, Mark Lee & Ed Filipowski, Mark Lee &amp; Ed Filipowski, Paul Boskind, Paula Wagner, Paula Wagner & Debbie Bisno, Peter Stern, Roberta Pereira, Roberta Pereira/Brunish-Trinchero, Roy Furman, Sanford Robertson, Susan Dietz, Tom Kirdahy, Tom Smedes, Tom Smedes and Peter Stern |
 | producer | Paula Wagner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising/Marketing | SpotCo |
-| Casting | The TRC Company |
-| Company Manager | Edward J Nelson |
+| Casting | Tara Rubin Casting, The TRC Company |
+| Company Manager | Edward J Nelson, Edward Nelson |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | DKC/O&amp;M |
-| Marketing | DTE Agency |
-| Press Representative | Andy Snyder, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Interactive Marketing | SPOTCo, Inc. |
+| Marketing | DTE Agency, SPOTCo, Inc. |
+| Press Representative | Andy Snyder, Michael Jorgensen, O+M Co, Rick Miramontez, Scott Braun |
 | Production Stage Manager | James Harker |
 | Stage Manager | Bethany Russell |
 | general manager | RichardsCliman Inc |
@@ -692,6 +782,7 @@ The play takes place 20 years after the events in McNally's 1990 television play
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mothers and Sons (play)](https://en.wikipedia.org/wiki/Mothers_and_Sons_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mothers-and-sons-495880): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

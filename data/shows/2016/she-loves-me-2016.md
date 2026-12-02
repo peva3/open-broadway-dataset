@@ -379,6 +379,22 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "bookwriter"
       name: "Joe Masteroff"
@@ -387,6 +403,10 @@ people:
       role: "source material (based on play)"
       name: "Miklos Laszlo"
       person_id: "79675"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -455,6 +475,30 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jason Sparks"
+      person_id: "53191"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
     - department: "design"
       role: "lighting design"
       name: "Don Holder"
@@ -515,6 +559,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Christian McCulloch"
+      person_id: "pbp-christianmcculloch"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mike Riggs"
+      person_id: "pbp-mikeriggs"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jennifer Jacob"
+      person_id: "ibdbp-jenniferjacob"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Coby Chasman-Beck"
+      person_id: "ibdbp-cobychasmanbeck"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -568,6 +664,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alexandra Hall"
       person_id: "2750"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Keyboard/Accordion"
       performer: "Mark Mitchell"
@@ -636,6 +747,10 @@ people:
     - instrument: "Assistant Keyboard Programmer"
       performer: "Jeremy King"
       person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Lee"
+      person_id: "ibdbp-judylee"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1386,10 +1501,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1494,8 +1609,12 @@ No guest appearances recorded.
 | 1st Assistant Conductor | Paul Pizzuti |
 | Additional Orchestrations | Larry Hochman |
 | Associate Conductor | Mark Mitchell |
+| Composer | Jerry Bock |
 | Conductor | Paul Gemignani |
 | Dance Arrangements and Incidental Music | David Krane |
+| Incidental music by | David Krane |
+| Lyricist | Sheldon Harnick |
+| Music orchestrated by | Larry Hochman |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Larry Hochman |
 | composer | Jerry Bock |
@@ -1509,7 +1628,7 @@ No guest appearances recorded.
 | --- | --- |
 | Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
 | Artistic Director, Roundabout Theatre Company | Todd Haimes |
-| Assistant Choreographer | Jason A. Sparks |
+| Assistant Choreographer | Jason A. Sparks, Jason Sparks |
 | Associate Director | Stephen Nachamie |
 | Associate Managing Director | Steve Dow |
 | Choreographer | Warren Carlyle |
@@ -1519,6 +1638,11 @@ No guest appearances recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
 | Managing Director, Roundabout Theatre Company | Harold Wolpert |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Associate Managing Director | Steve Dow |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
+| Roundabout Founding Director | Gene Feist |
 | choreographer | Warren Carlyle |
 | director | Scott Ellis |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
@@ -1529,17 +1653,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jennifer Jacob |
 | Assistant Costume Designer | Jennifer A. Jacob |
+| Assistant Lighting Design | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Sound Design | Josh Millican |
 | Assistant Sound Designer | Josh Millican |
+| Associate Lighting Design | Mike Riggs |
 | Associate Lighting Designer | Mike Riggs |
+| Associate Scenic Design | Dick Jaris, TJ Greenway |
 | Associate Set Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Jeff Mahshie |
+| Costume Designer | Jeff Mahshie |
 | Hair and Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-up Design | Christian McCulloch |
+| Make-up Designer | Christian McCulloch |
+| Scenic Designer | David Rockwell |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | costume design | Jeff Mahshie |
 | lighting design | Don Holder |
 | sound designer | Jon Weston |
@@ -1557,12 +1693,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Alexandra Hall |
-| Casting | Jim Carnahan, Stephen Kopel |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Roseanna Sharrow |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
 | Production Props | Denise J. Grillo |
 | Production Stage Manager | Scott Taylor Rollison |
 | Stage Manager | Zac Chandler |
@@ -1579,7 +1717,7 @@ No guest appearances recorded.
 | Clarinet/Flute/Piccolo | Eric Weidman |
 | Drums/Percussion | Paul Pizzuti |
 | Flute/Alto Flute/Piccolo | Kathleen Nester |
-| French Horn | Judy Yin-Chi Lee |
+| French Horn | Judy Lee, Judy Yin-Chi Lee |
 | Harp/Small Keyboard | Jennifer Hoult |
 | Keyboard Programmer | Randy Cohen |
 | Keyboard/Accordion | Mark Mitchell |
@@ -1693,6 +1831,7 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/she-loves-me-studio-54-vault-0000014138): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/she-loves-me-501744): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

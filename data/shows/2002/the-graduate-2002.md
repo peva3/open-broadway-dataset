@@ -221,6 +221,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elaine Robinson"
+      performer: "Andrea Anders"
+      person_id: "pbp-andreaanders"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Braddock"
+      performer: "Ben Feldman"
+      person_id: "pbp-benfeldman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -320,6 +332,38 @@ people:
       role: "Associate Lighting Designer (US)"
       name: "Philip S Rosenberg"
       person_id: "89837"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kate Jones"
+      person_id: "62059"
   producers:
     - role: "associate producer"
       name: "Clear Channel Entertainment"
@@ -384,13 +428,31 @@ people:
       person_id: "78752"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Marketing Consultant (UK)"
       name: "McCabes"
       person_id: "77902"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "EGS"
+      person_id: "ibdbp-egs"
+    - role: "General Manager"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
+    - role: "Press Assistant"
+      name: "Joe Perrotta"
+      person_id: "56464"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -774,6 +836,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Benjamin Braddock | Judson Pearce Morgan | Understudy/Swing |
+| Benjamin Braddock | Ben Feldman | Understudy/Swing |
+| Elaine Robinson | Andrea Anders | Understudy/Swing |
 | Elaine Robinson; The Stripper | Kelly Overton | Understudy/Swing |
 | Mr. Braddock | John Hillner | Understudy/Swing |
 | Mr. Braddock; The Bartender, the Priest, the Motel Manager; The Bellhop, the Man in Bar; The Hotel Clerk, The Bar Patron, The Psychiatrist | Larry Cahn | Understudy/Swing |
@@ -811,17 +875,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kate Jones |
 | Associate Costume Designer (UK) | Lynette Mauro |
 | Associate Costume Designer (US) | Scott Traugott |
 | Associate Lighting Designer (UK) | David Holmes |
 | Associate Lighting Designer (US) | Philip S Rosenberg |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
 | Costume Design | Rob Howell |
+| Costume Designer | Rob Howell |
 | Hair Design | Naomi Donne |
+| Hair Designer | Naomi Donne |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Naomi Donne |
+| Make-up Designer | Naomi Donne |
 | Scenic Design | Rob Howell |
+| Scenic Designer | Rob Howell |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | assistant costume designer | Kate Jones |
 | lighting designer | Hugh Vanstone |
 | make-up designer | Naomi Donne |
@@ -841,13 +913,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Amy Merlino |
 | Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
 | Company Manager | Susan Sampliner |
+| General Manager | David Stone, EGS |
 | General Press Representative | Barlow Hartman |
 | Marketing Consultant (UK) | McCabes |
-| Press Representative | Bill Coyle, John Barlow, Michael Hartman |
+| Press Assistant | Joe Perrotta |
+| Press Associate | Bill Coyle |
+| Press Representative | Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman |
 | Stage Manager | Karen Moore |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
@@ -921,4 +996,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-graduate-13279): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

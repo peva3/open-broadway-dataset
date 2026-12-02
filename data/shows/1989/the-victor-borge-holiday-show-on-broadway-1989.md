@@ -45,6 +45,10 @@ people:
       role: "bookwriter"
       name: "Victor Borge"
       person_id: "107135"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Victor Borge"
+      person_id: "107135"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
@@ -61,6 +65,14 @@ people:
       role: "Sound Design"
       name: "Robert Mengel"
       person_id: "94535"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Mengel"
+      person_id: "94535"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -71,6 +83,9 @@ people:
     - role: "Producer"
       name: "Music Fair Productions, Inc."
       person_id: "pbp-musicfairproductionsinc"
+    - role: "Assistant to the Producer"
+      name: "Barbara Dubbs"
+      person_id: "8201"
   crew:
     - role: "company manager"
       name: "Dana FX Amendola"
@@ -102,6 +117,9 @@ people:
     - role: "Advertising"
       name: "Tract Advertising"
       person_id: "106059"
+    - role: "Press Associate"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,7 +232,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Sound Design | Robert Mengel |
+| Sound Designer | Robert Mengel |
 | lighting designer | Marc B Weiss |
 | sound designer | Robert Mengel |
 
@@ -222,6 +242,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Barbara Dubbs |
 | Producer | Music Fair Productions, Inc. |
 | assistant to the producer | Barbara Dubbs |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -233,6 +254,7 @@ No direction and choreography credits recorded.
 | Advertising | Tract Advertising |
 | Company Manager | Dana FX Amendola |
 | General Press Representative | Daniel JP Kellachan |
+| Press Associate | Kevin P McAnarney |
 | Production Stage Manager | Kevin Hickson, Ronald Borge |
 | advertising | Tract Advertising |
 | company manager | Dana FX Amendola |
@@ -288,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-victor-borge-holiday-show-on-broadway-brooks-atkinson-theatre-vault-0000008013): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-victor-borge-holiday-show-on-broadway-4259): opening-night credits, orchestra and understudies.

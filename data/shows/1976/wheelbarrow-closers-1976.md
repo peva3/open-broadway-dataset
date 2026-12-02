@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chet Grant"
+      performer: "James Allan Bartz"
+      person_id: "ibdbp-jamesallanbartz"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -130,6 +137,18 @@ people:
       role: "Lighting Design"
       name: "Leon DiLeone"
       person_id: "66194"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Carmello Jr."
+      person_id: "16056"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leon DiLeone"
+      person_id: "66194"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jan Wallace"
+      person_id: "52438"
   producers:
     - role: "producer (in association with)"
       name: "George Tunick"
@@ -201,6 +220,9 @@ people:
     - role: "Advertising"
       name: "Wesson and Warhaftig"
       person_id: "109765"
+    - role: "Mr. Aiello's wardrobe designed exclusively by"
+      name: "Jacques Bellini"
+      person_id: "pbp-jacquesbellini"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,6 +316,7 @@ No pre-Broadway engagement recorded.
 | Beatrice Grant | Frances Helm |
 | Chester Grant | Danny Aiello |
 | Chet Grant | James Allen Bartz |
+| Chet Grant | James Allan Bartz |
 | John Mogan | Ray Serra |
 | John Mogan | Raymond Serra |
 | Larry Freede | Harvey Siegel |
@@ -330,8 +353,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jan Wallace |
+| Costume Designer | Jan Wallace |
 | Lighting Design | Leon DiLeone |
+| Lighting Designer | Leon DiLeone |
 | Scenic Design | Charles Carmello Jr. |
+| Scenic Designer | Charles Carmello Jr. |
 | costume designer | Jan Wallace |
 | lighting designer | Leon DiLeone |
 | scenic designer | Charles Carmello Jr. |
@@ -355,6 +381,7 @@ No music credits recorded.
 | Company Manager | Jerry Arrow |
 | General Press Representative | Max Eisen |
 | Mr. Aiello's wardrobe designed exclusively | Jacques Bellini |
+| Mr. Aiello's wardrobe designed exclusively by | Jacques Bellini |
 | Press Assistant | Judy Jacksina |
 | Press Representative | Barbara Glenn, Irene Gandy |
 | Production Stage Manager | Gary Stein |
@@ -415,3 +442,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wheelbarrow Closers](https://en.wikipedia.org/wiki/Wheelbarrow_Closers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wheelbarrow-closers-3866): opening-night credits, orchestra and understudies.

@@ -389,6 +389,18 @@ people:
       role: "Music Supervisor"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Additional Orchestrations & Arrangements by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Additional Orchestrations & Arrangements by"
+      name: "Dave Pierce"
+      person_id: "pbp-davepierce"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
     - department: "direction"
       role: "resident director"
       name: "Kim Craven"
@@ -497,6 +509,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Daniel Fiandaca"
       person_id: "20915"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Katherine Roth"
+      person_id: "62376"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter McBoyle"
+      person_id: "89330"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Daniel Fiandaca"
+      person_id: "20915"
+    - department: "design"
+      role: "Costume Design Assistant"
+      name: "Mike Floyd"
+      person_id: "79594"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -579,6 +635,12 @@ people:
     - role: "Producer"
       name: "Barry &amp; Fran Weissler"
       person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Patrick Catullo/Jon B. Platt"
+      person_id: "ibdbp-patrickcatullojonbplatt"
+    - role: "Producer"
+      name: "Ronald & Marc Frankel"
+      person_id: "ibdbp-ronaldmarcfrankel"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -658,6 +720,12 @@ people:
     - role: "Stage Manager"
       name: "Kevin Bertolacci"
       person_id: "63593"
+    - role: "General Press Representative"
+      name: "Ellen Jacobs Associates"
+      person_id: "ibdbp-ellenjacobsassociates"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "trombone 3"
       performer: "Clarence Banks"
@@ -766,6 +834,42 @@ people:
     - instrument: "Trumpet IV"
       performer: "Richie Vitale"
       person_id: "93300"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Dave Stahl"
+      person_id: "21450"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trumpet 3"
+      performer: "Larry Moses"
+      person_id: "64759"
+      chair: null
+    - instrument: "Trumpet 4"
+      performer: "Richie Vitale"
+      person_id: "93300"
+      chair: null
+    - instrument: "Trombone 1"
+      performer: "John Mosca"
+      person_id: "58203"
+      chair: null
+    - instrument: "Trombone 2"
+      performer: "Mark Miller"
+      person_id: "74732"
+      chair: null
+    - instrument: "Trombone 3"
+      performer: "Clarence Banks"
+      person_id: "18595"
+      chair: null
+    - instrument: "Trombone 4"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Rosena M. Hill"
+      person_id: "96316"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1140,10 +1244,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1249,8 +1353,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations & Arrangements | Dave Pierce, Don Sebesky |
+| Additional Orchestrations & Arrangements by | Dave Pierce, Don Sebesky |
 | Conductor | Russell Kassoff |
 | Music Supervisor | Patrick Vaccariello |
+| Musical Supervisor | Patrick Vaccariello |
 | Original Music Supervisor | Sam Lutfiyya |
 | composer | James Van+Heusen |
 | lyricist | Gilles Thibault |
@@ -1272,15 +1378,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Caitlin Hunt, Mike Floyd |
+| Assistant Lighting Design | Caroline Chao |
+| Assistant Sound Design | Daniel Fiandaca |
 | Assistant Sound Designer | Daniel Fiandaca |
+| Associate Costume Design | Amy Clark |
 | Associate Costume Designer | Amy Clark |
+| Associate Lighting Design | Jeanne Koenig |
 | Associate Lighting Designer | Caroline Chao, Jeanne Koenig |
+| Associate Scenic Design | Jerome Martin |
 | Associate Set Designer | Jerome Martin |
+| Associate Sound Design | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Katherine Roth |
+| Costume Design Assistant | Mike Floyd |
+| Costume Designer | Katherine Roth |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | James Youmans |
+| Scenic Designer | James Youmans |
 | Sound Design | Peter McBoyle |
+| Sound Designer | Peter McBoyle |
 | assistant lighting designer | Caroline Chao |
 | assistant sound designer | Daniel Fiandaca |
 | associate costume designer | Amy Clark |
@@ -1296,7 +1413,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Allan S. Gordon, Barry &amp; Fran Weissler, Bonnie Comley, Daryl Roth, Elan McAllister, GSFD, Hal Luftig, JAM Theatricals, James L Nederlander, Jerry Frankel, Jon B Platt, Marc Frankel, Margo Lion, Nicholas Howey, Patrick Catullo, Pittsburgh CLO, Ronald Frankel, Roy Furman, Spark Productions, Stewart F Lane, Terry Allen Kramer, W.A.T., Ltd., Weinstein Live Entertainment, Yasuhiro Kawana |
+| Producer | Allan S. Gordon, Barry &amp; Fran Weissler, Bonnie Comley, Daryl Roth, Elan McAllister, GSFD, Hal Luftig, JAM Theatricals, James L Nederlander, Jerry Frankel, Jon B Platt, Marc Frankel, Margo Lion, Nicholas Howey, Patrick Catullo, Patrick Catullo/Jon B. Platt, Pittsburgh CLO, Ronald & Marc Frankel, Ronald Frankel, Roy Furman, Spark Productions, Stewart F Lane, Terry Allen Kramer, W.A.T., Ltd., Weinstein Live Entertainment, Yasuhiro Kawana |
 | producer | JAM Theatricals |
 | producer (by special arrangement with) | Frank Sinatra Enterprises |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1305,14 +1422,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Michael Bolgar |
 | Assistant Production Manager | Rose Palombo |
 | Assistant Stage Manager | Kevin Bertolacci |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Heidi Neven |
 | General Manager | The Charlotte Wilcox Company |
-| General Press Representative | Ellen Jacobs, The Hartman Group |
+| General Press Representative | Ellen Jacobs, Ellen Jacobs Associates, The Hartman Group |
 | Marketing | Scott A Moore |
 | Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Stage Manager | Rick Steiger |
@@ -1333,12 +1450,20 @@ No guest appearances recorded.
 | Bass | Jay Anderson |
 | Drums | Warren Odze |
 | Guitar | James Chirillo |
-| Percussion | Hilary Gardner, Rosena M Hill+Jackson |
+| Percussion | Hilary Gardner, Rosena M Hill+Jackson, Rosena M. Hill |
 | Piano | Russell Kassoff |
+| Trombone 1 | John Mosca |
+| Trombone 2 | Mark Miller |
+| Trombone 3 | Clarence Banks |
+| Trombone 4 | Jeff Nelson |
 | Trombone I | John Mosca |
 | Trombone II | Mark Miller |
 | Trombone III | Clarence Banks |
 | Trombone IV | Jeffrey Nelson |
+| Trumpet 1 | Dave Stahl |
+| Trumpet 2 | Earl Gardner |
+| Trumpet 3 | Larry Moses |
+| Trumpet 4 | Richie Vitale |
 | Trumpet I | David Stahl |
 | Trumpet II | Earl Gardner |
 | Trumpet III | Larry Moses |
@@ -1454,6 +1579,7 @@ In a dance revue conceived and choreographed by Twyla Tharp, four couples fall i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Fly Away](https://en.wikipedia.org/wiki/Come_Fly_Away) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/come-fly-away-485560): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

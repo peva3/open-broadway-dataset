@@ -58,6 +58,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "David Mamet"
@@ -118,6 +122,34 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Ken Wills"
       person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Patrizia von+Brandenstein"
+      person_id: "87287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patrizia von+Brandenstein"
+      person_id: "87287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Fredda Slavin"
+      person_id: "36744"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Aileen Abercrombie"
+      person_id: "1445"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer"
       name: "Will Trice"
@@ -176,6 +208,21 @@ people:
     - role: "Assistant Producer"
       name: "PJ Miller"
       person_id: "86525"
+    - role: "Producer"
+      name: "Howard & Janet Kagan"
+      person_id: "ibdbp-howardjanetkagan"
+    - role: "Producer"
+      name: "Luigi & Rose Caiola"
+      person_id: "ibdbp-luigirosecaiola"
+    - role: "Producer"
+      name: "Gutterman Chernoff MXKC"
+      person_id: "ibdbp-guttermanchernoffmxkc"
+    - role: "Producer"
+      name: "Amy & Phil Mickelson"
+      person_id: "ibdbp-amyphilmickelson"
+    - role: "Producer"
+      name: "Carlos Arana/Bard Theatricals"
+      person_id: "ibdbp-carlosaranabardtheatricals"
   crew:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
@@ -221,7 +268,7 @@ people:
       person_id: "pbp-thomasraynor"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Laura Kaplow-Goldman"
       person_id: "pbp-laurakaplowgoldman"
@@ -231,6 +278,33 @@ people:
     - role: "Interactive Marketing Service"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Casting"
+      name: "Will Cantler, CSA"
+      person_id: "ibdbp-willcantlercsa"
+    - role: "Casting"
+      name: "Sharon Bialy & Sherry Thomas, C.S.A."
+      person_id: "ibdbp-sharonbialysherrythomascsa"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "Interactive Marketing"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
+    - role: "Press Associate"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Press Associate"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Press Associate"
+      name: "Laura Kaplow-Goldman"
+      person_id: "pbp-laurakaplowgoldman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,14 +454,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Aileen Abercrombie |
 | Assistant Costume Designer | Aileen Abercrombie |
+| Assistant Lighting Design | Wilburn Bonnell |
+| Assistant Scenic Design | Fredda Slavin |
 | Assistant Scenic Designer | Fredda Slavin |
 | Assistant to the Lighting Designer | Ken Wills |
 | Associate Lighting Designer | Wilburn Bonnell |
 | Costume Design | Patrizia von+Brandenstein |
+| Costume Designer | Patrizia von+Brandenstein |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Patrizia von+Brandenstein |
+| Scenic Designer | Patrizia von+Brandenstein |
 | costume designer | Patrizia von+Brandenstein |
 | lighting designer | Jeff Croiter |
 | make-up designer | Angelina Avallone |
@@ -397,19 +478,23 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Michael Crea, PJ Miller |
-| Producer | Amy &amp; Phil Mickelson, Bard Theatricals, Broadway+Across+America, Caiola Productions, Carlos Arana, Catherine Schreiber, Cathy Chernoff, Howard &amp; Janet Kagan, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kit Seidel, Max's Kansas City Co., Will Trice |
+| Producer | Amy & Phil Mickelson, Amy &amp; Phil Mickelson, Bard Theatricals, Broadway+Across+America, Caiola Productions, Carlos Arana, Carlos Arana/Bard Theatricals, Catherine Schreiber, Cathy Chernoff, Gutterman Chernoff MXKC, Howard & Janet Kagan, Howard &amp; Janet Kagan, JAM Theatricals, James Fuld Jr., Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Kit Seidel, Luigi & Rose Caiola, Max's Kansas City Co., Will Trice |
 | producer | Will Trice |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
-| Casting | Sharon Bialy, Sherry Thomas, Telsey + Company, William Cantler |
+| Casting | Sharon Bialy, Sharon Bialy & Sherry Thomas, C.S.A., Sherry Thomas, Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Jennifer Hindman Kemp |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows |
 | Interactive Marketing Service | Broadway's+Best+Shows |
+| Marketing | AKA |
+| Press Associate | Christopher Pineda, Laura Kaplow-Goldman, Thomas Raynor |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Laura Kaplow-Goldman, Thomas Raynor |
 | Production Stage Manager | William Joseph Barnes |
 | Props Coordinator | Kathy FabianPropstar |
@@ -467,4 +552,5 @@ The play is set in the office of a prison parole review officer who is seen ques
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Anarchist (play)](https://en.wikipedia.org/wiki/The_Anarchist_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-anarchist-493248): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -449,6 +449,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Pauline"
+      performer: "Ruth Donnelly"
+      person_id: "97128"
+      covers: null
+      start: null
+      end: null
+    - character: "Flora Latham"
+      performer: "Cindi Bulak"
+      person_id: "18259"
+      covers: null
+      start: null
+      end: null
+    - character: "Winnie Winslow"
+      performer: "Sayra Hummel"
+      person_id: "98900"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Trainor"
+      performer: "Mike Mitchell"
+      person_id: "pbp-mikemitchell"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Early"
+      performer: "Denny Shearer"
+      person_id: "23098"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -492,6 +522,30 @@ people:
       role: "Vocal Arrangements by"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Vincent Youmans"
+      person_id: "107487"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Caesar"
+      person_id: "48728"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles Coleman"
+      person_id: "16100"
     - department: "writing"
       role: "adaptation"
       name: "Burt Shevelove"
@@ -504,6 +558,14 @@ people:
       role: "Book Adaptation"
       name: "Burt Shevelove"
       person_id: "13562"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Mandel"
+      person_id: "35716"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Donald Saddler"
@@ -528,6 +590,14 @@ people:
       role: "Asst. to the Choreographer"
       name: "Mary Ann Niles"
       person_id: "75546"
+    - department: "direction"
+      role: "Managing Director for the 46th Street Theatre"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mary Ann Niles"
+      person_id: "75546"
     - department: "design"
       role: "sound designer"
       name: "Jack Shearing"
@@ -548,11 +618,25 @@ people:
       role: "Sound Design"
       name: "Jack Shearing"
       person_id: "50650"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
       name: "Ltd. Pyxidium"
       person_id: "90558"
     - role: "assistant to the producer"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Producer"
+      name: "Pyxidium, Ltd."
+      person_id: "pbp-pyxidiumltd"
+    - role: "Assistant to the Producer"
       name: "Steve Beckler"
       person_id: "101480"
   crew:
@@ -619,6 +703,15 @@ people:
     - role: "Stage Manager"
       name: "John H. Lowe III"
       person_id: "pbp-johnhloweiii"
+    - role: "General Manager for the 46th Street Theatre"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "At the Twin Pianos"
       performer: "Colston and Clements"
@@ -924,10 +1017,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1023,15 +1116,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Betty Brown | Linda Rose | Understudy/Swing |
+| Billy Early | Denny Shearer | Understudy/Swing |
 | Billy Early | Roger Braun | Understudy/Swing |
+| Flora Latham | Cindi Bulak | Understudy/Swing |
 | Flora Latham | Dottie Lester | Understudy/Swing |
 | Jimmy Smith | Ted Tiller | Understudy/Swing |
 | Lucille Early | Pat Lysinger | Understudy/Swing |
 | Nanette | Kathy Conry | Understudy/Swing |
 | Pauline | Dorothy Claire | Understudy/Swing |
+| Pauline | Ruth Donnelly | Understudy/Swing |
 | Sue Smith | Betty Wragge | Understudy/Swing |
 | Tom Trainor | Kenneth Carr | Understudy/Swing |
+| Tom Trainor | Mike Mitchell | Understudy/Swing |
 | Winnie Winslow | Gwen Hillier | Understudy/Swing |
+| Winnie Winslow | Sayra Hummel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1059,9 +1157,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Charles H Coleman, Woody Kessler |
+| Assistant Conductor | Charles Coleman, Charles H Coleman, Woody Kessler |
+| Composer | Vincent Youmans |
 | Incidental Music | Luther Henderson |
+| Incidental music by | Luther Henderson |
+| Lyricist | Irving Caesar, Otto Harbach |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Buster Davis |
 | Vocal Arrangements by | Buster Davis |
 | assistant conductor | Woody Kessler |
@@ -1073,9 +1175,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Mary Ann Niles |
 | Asst. to the Choreographer | Mary Ann Niles |
 | Choreographer | Donald Saddler |
 | Director | Burt Shevelove |
+| Managing Director for the 46th Street Theatre | Lester Osterman |
 | Musical Staging | Donald Saddler |
 | assistant to the choreographer | Mary Ann Niles |
 | choreographer (musical staging) | Donald Saddler |
@@ -1085,7 +1189,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | lighting designer | Jules Fisher |
 | production designer | Raoul Pène+Du+Bois |
 | sound designer | Jack Shearing |
@@ -1094,6 +1200,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Steve Beckler |
+| Producer | Pyxidium, Ltd. |
 | assistant to the producer | Steve Beckler |
 | producer | Ltd. Pyxidium |
 
@@ -1101,11 +1209,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Company Manager | James Mennen |
 | Assistant Stage Manager | John H. Lowe III |
 | Casting | Buster Davis |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Manager for the 46th Street Theatre | Richard Horner |
 | General Press Representative | Merle Debuskey |
 | Press Associate | Faith Geer |
 | Press Representative | MJ Boyer |
@@ -1217,5 +1326,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No, No, Nanette](https://en.wikipedia.org/wiki/No%2C_No%2C_Nanette) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-no-nanette-3580): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

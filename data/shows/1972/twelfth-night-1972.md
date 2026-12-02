@@ -261,6 +261,14 @@ people:
       role: "Vocal Arrangements"
       name: "Roland Gagnon"
       person_id: "95495"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Cathy MacDonald"
+      person_id: "15523"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Roland Gagnon"
+      person_id: "95495"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -301,6 +309,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -308,6 +328,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -473,7 +496,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Cathy MacDonald |
+| Incidental music by | Cathy MacDonald |
 | Vocal Arrangements | Roland Gagnon |
+| Vocal arrangements by | Roland Gagnon |
 | composer (incidental music) | Cathy MacDonald |
 | vocal music arranger | Roland Gagnon |
 
@@ -489,8 +514,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Ann Roth |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -499,7 +527,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -559,3 +587,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000013067): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/twelfth-night-3645): opening-night credits, orchestra and understudies.

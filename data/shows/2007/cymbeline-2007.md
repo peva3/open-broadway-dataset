@@ -352,6 +352,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Cloten"
+      performer: "Jeffery M Bender"
+      person_id: "54261"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -539,6 +545,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jen Schriever"
       person_id: "54397"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mikiko Suzuki"
+      person_id: "79668"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Matthew Hemesath"
+      person_id: "76704"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -604,6 +662,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Associate General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -789,6 +853,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arviragus; Gentleman; The Ghost of Posthumus' Brother | Adam Greer | Understudy/Swing |
 | Belarius | Daniel Oreskes | Understudy/Swing |
 | Caius Lucius; Jupiter; Philario | Anthony Cochrane | Understudy/Swing |
+| Cloten | Jeffery M Bender | Understudy/Swing |
 | Cornelius; Gentleman; Philarmonus; The Ghost of Posthumus' Father | Jeff Woodman | Understudy/Swing |
 | Cymbeline | Herb Foster | Understudy/Swing |
 | Guiderius | Jordan Dean | Understudy/Swing |
@@ -840,17 +905,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Matthew Hemesath |
 | Assistant Costume Designer | Matthew Hemesath |
+| Assistant Lighting Design | Jennifer Schriever |
 | Assistant Lighting Designer | Jen Schriever |
+| Assistant Scenic Design | Mikiko Suzuki, Timothy R Mackabee |
 | Assistant Set Designer | Mikiko Suzuki MacAdams, Timothy R Mackabee |
+| Associate Costume Design | China Lee |
 | Associate Costume Designer | China Lee |
+| Associate Lighting Design | Michael O'Connor |
 | Associate Lighting Designer | Michael O'Connor |
 | Associate Sound Design | Drew Levy |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Charles G LaPointe |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Tony Smolenski IV, Walter Trarbach |
+| Sound Designer | Tony Smolenski IV, Walter Trarbach |
 | Wig Design | Charles G LaPointe |
 | assistant costume designer | Matthew Hemesath |
 | assistant lighting designer | Jennifer Schriever |
@@ -877,9 +953,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Elizabeth Miller |
+| Associate General Manager | Jessica Niebanck |
 | Company Manager | Matthew Markoff |
 | LCT Associate General Manager | Jessica Niebanck |
 | LCT General Manager | Adam Siegel |
@@ -958,4 +1035,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cymbeline](https://en.wikipedia.org/wiki/Cymbeline) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cymbeline-461775): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

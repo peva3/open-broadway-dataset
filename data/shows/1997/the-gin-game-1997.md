@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "DL Coburn"
       person_id: "20397"
+    - department: "writing"
+      role: "Writer"
+      name: "DL Coburn"
+      person_id: "20397"
     - department: "direction"
       role: "director"
       name: "Charles Nelson Reilly"
@@ -146,6 +150,22 @@ people:
       role: "Assistant to Lighting Designer"
       name: "Judith Daitsman"
       person_id: "pbp-judithdaitsman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -214,6 +234,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Press Representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,10 +509,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -561,9 +590,13 @@ No music credits recorded.
 | Assistant to Lighting Designer | Judith Daitsman |
 | Assistant to Set Designer | Paul Melia, Vicki Davis |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Kirk Bookman |
+| Lighting Designer | Kirk Bookman |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Noel Taylor |
 | lighting designer | Kirk Bookman |
 | scenic designer | James Noone |
@@ -582,10 +615,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Rick Shulman |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representation | SpringerChicoine Public Relations |
+| General Press Representative | SpringerChicoine Public Relations |
 | Press Representative | Ann Guzzi, Candi Adams, Charles J. Siedenburg, Gary Springer, Susan Chicoine, Tiina Piirsoo |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Anita Ross |
@@ -662,6 +696,7 @@ While playing their games of gin, they engage in lengthy conversations about the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gin-game-4745): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

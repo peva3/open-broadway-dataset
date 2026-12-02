@@ -45,6 +45,10 @@ people:
       role: "Music Director"
       name: "Gerard D'Angelo"
       person_id: "40033"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gerard D'Angelo"
+      person_id: "40033"
     - department: "direction"
       role: "director"
       name: "Charles Randolph Wright"
@@ -73,6 +77,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
+    - department: "direction"
+      role: "LCT Associate Director of Development"
+      name: "Rachel Norton"
+      person_id: "90861"
     - department: "design"
       role: "poster designer"
       name: "James McMullan"
@@ -145,6 +157,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "LCT Associate General Manager"
+      name: "Melanie Weinraub"
+      person_id: "78052"
+    - role: "LCT Associate Production Manager"
+      name: "Chris Akins"
+      person_id: "17668"
+    - role: "LCT Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "bass"
       performer: "Bob Cranshaw"
@@ -315,12 +339,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Director | Gerard D'Angelo |
+| Musical Director | Gerard D'Angelo |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Charles Randolph Wright |
 | LCT Artistic Director | Andre Bishop |
+| LCT Associate Director of Development | Rachel Norton |
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Linda Mason Ross |
 | director | Charles Randolph Wright |
@@ -348,11 +375,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Josh Lowenthal |
 | Company Manager | Matthew Markoff |
+| LCT Associate General Manager | Melanie Weinraub |
+| LCT Associate Production Manager | Chris Akins |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Lisa Iacucci |
 | advertising | Inc. Serino Coyne |
@@ -433,4 +463,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-life-393642): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

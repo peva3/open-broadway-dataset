@@ -358,6 +358,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hildy Johnson"
+      performer: "Ed Riley"
+      person_id: "26624"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -401,6 +407,14 @@ people:
       role: "Lighting Design"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -423,6 +437,9 @@ people:
     - role: "Associate Producer"
       name: "Fred Menowitz"
       person_id: "36556"
+    - role: "Producer"
+      name: "Theater 1969 (Edward Albee, Richard Barr, Charles Woodward)"
+      person_id: "ibdbp-theater1969edwardalbeerichardbarrcharleswoodward"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -481,6 +498,9 @@ people:
     - role: "Press Representative"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -653,6 +673,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Hildy Johnson | Ed Riley | Understudy/Swing |
 | Kruger | Patrick Desmond | Understudy/Swing |
 | Walter Burns | Will Gregory | Understudy/Swing |
 
@@ -689,8 +710,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Sara Brook |
 | scenic designer | Will Steven Armstrong |
 
@@ -699,14 +722,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bruce Diamond, Fred Menowitz |
-| Producer | Albert Zuckerman, Jay H Fuchs, Jerry Schlossberg, Theater 1969 |
+| Producer | Albert Zuckerman, Jay H Fuchs, Jerry Schlossberg, Theater 1969, Theater 1969 (Edward Albee, Richard Barr, Charles Woodward) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bruce Blaine |
 | Company Manager | Oliver W Nicoll |
 | General Manager | George Thorn, Leonard A Mulhern, Michael Goldreyer, Michael Kasdan |
@@ -761,3 +784,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-front-page-ethel-barrymore-theatre-vault-0000004347): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-front-page-2869): opening-night credits, orchestra and understudies.

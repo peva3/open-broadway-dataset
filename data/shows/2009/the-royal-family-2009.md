@@ -405,6 +405,62 @@ people:
       role: "Assistant Sound Designer"
       name: "Matthew Hubbs"
       person_id: "76708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Rosemary Harris's wig"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian C. Hemesath"
+      person_id: "pbp-brianchemesath"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nikki Moody"
+      person_id: "pbp-nikkimoody"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Alex Fogel"
+      person_id: "2486"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Matthew Hubbs"
+      person_id: "76708"
   producers:
     - role: "Producer"
       name: "Manhattan+Theatre+Club"
@@ -470,6 +526,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -790,10 +858,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -905,18 +973,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian C. Hemesath, David Newell, Nikki Moody |
 | Assistant Costume Designer | Brian C. Hemesath, David Newell, Nikki Moody |
+| Assistant Lighting Design | Alex Fogel |
 | Assistant Lighting Designer | Alex Fogel |
+| Assistant Scenic Design | Yoshinori Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Design | Matthew Hubbs |
 | Assistant Sound Designer | Matthew Hubbs |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Designer | Tom Watson |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Rosemary Harris' Wig | Paul Huntley |
+| Rosemary Harris's wig | Paul Huntley |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Alex Fogel |
 | assistant scenic designer | Yoshinori Tanokura |
@@ -941,13 +1021,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
+| Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Chris Boneau, Christine Olver |
+| Production Manager | Kurt Gardner |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Elizabeth Moloney |
 | advertising | Inc. Spotco |
@@ -1032,6 +1114,7 @@ The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-royal-family-483660): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

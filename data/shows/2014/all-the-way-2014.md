@@ -346,12 +346,20 @@ people:
       role: "Composer/Sound Design"
       name: "Paul James Prendergast"
       person_id: "87721"
+    - department: "music"
+      role: "Composer"
+      name: "Paul James Prendergast"
+      person_id: "87721"
     - department: "writing"
       role: "playwright"
       name: "Robert Schenkkan"
       person_id: "94784"
     - department: "writing"
       role: "Playwright"
+      name: "Robert Schenkkan"
+      person_id: "94784"
+    - department: "writing"
+      role: "Writer"
       name: "Robert Schenkkan"
       person_id: "94784"
     - department: "direction"
@@ -434,6 +442,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Kevin Heard"
       person_id: "pbp-kevinheard"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Acebo"
+      person_id: "18000"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Deborah M Dryden"
+      person_id: "22698"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul James Prendergast"
+      person_id: "87721"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Shawn Sagady"
+      person_id: "99594"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Steven C Kemp"
+      person_id: "101634"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Smith"
+      person_id: "98801"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Porsche McGovern"
+      person_id: "pbp-porschemcgovern"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kevin Heard"
+      person_id: "pbp-kevinheard"
+    - department: "design"
+      role: "Watchout Projection Programming"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Cheryl Wiesenfeld"
@@ -479,7 +535,7 @@ people:
       person_id: "pbp-williamberlind"
     - role: "Producer"
       name: "Luigi Caiola"
-      person_id: "pbp-luigicaiola"
+      person_id: "ibdbp-luigicaiola"
     - role: "Producer"
       name: "Jay and Cindy Gutterman"
       person_id: "pbp-jayandcindygutterman"
@@ -510,6 +566,21 @@ people:
     - role: "Associate Producer"
       name: "PJ Miller"
       person_id: "86525"
+    - role: "Producer"
+      name: "Louise Gund"
+      person_id: "ibdbp-louisegund"
+    - role: "Producer"
+      name: "Gene Korf"
+      person_id: "ibdbp-genekorf"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Gutterman Chernoff"
+      person_id: "ibdbp-guttermanchernoff"
+    - role: "Associate Producer"
+      name: "Rob Hinderliter & Dominick LaRuffa, Jr."
+      person_id: "ibdbp-robhinderliterdominicklaruffajr"
   crew:
     - role: "press representative"
       name: "Jeffrey Richards Associates"
@@ -549,7 +620,7 @@ people:
       person_id: "1973"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
@@ -562,6 +633,24 @@ people:
     - role: "Interactive Marketing Service"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Casting"
+      name: "Will Cantler, CSA"
+      person_id: "ibdbp-willcantlercsa"
+    - role: "Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "Interactive Marketing"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
+    - role: "Press Associate"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Website/Design/Online Marketing Strategy"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -928,10 +1017,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1032,6 +1121,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul James Prendergast |
 | Composer/Sound Design | Paul James Prendergast |
 
 ## Direction and Choreography
@@ -1046,17 +1136,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Kevin Heard |
 | Assistant Sound Designer | Kevin Heard |
+| Associate Costume Design | Sarah Smith |
 | Associate Costume Designer | Sarah Smith |
+| Associate Lighting Design | Porsche McGovern |
 | Associate Lighting Designer | Porsche McGovern |
+| Associate Projection Design | Michael Clark |
 | Associate Projection Designer | Michael Clark |
+| Associate Scenic Design | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
 | Costume Design | Deborah M Dryden |
+| Costume Designer | Deborah M Dryden |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
 | Projection Consultant | Wendall K Harrington |
 | Projection Design | Shawn Sagady |
+| Projection Designer | Shawn Sagady |
 | Scenic Design | Christopher Acebo |
+| Scenic Designer | Christopher Acebo |
+| Sound Designer | Paul James Prendergast |
+| Watchout Projection Programming | Paul Vershbow |
 | costume designer | Deborah M Dryden |
 | lighting designer | Jane Cox |
 | projection designer | Wendall K Harrington |
@@ -1068,8 +1170,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Dominick LaRuffa, Jr., Michael Crea, PJ Miller, Rob Hinderliter |
-| Producer | Barbara Freitag, Cathy Chernoff, Cheryl Wiesenfeld, Double Gemini Productions, Gabrielle Palitz, Gene R. Korf, Harvey Weinstein, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Louise L. Gund, Luigi Caiola, Rebecca Gold, Scott M. Delman, Stephanie P McClelland, Will Trice, William Berlind |
+| Associate Producer | Dominick LaRuffa, Jr., Michael Crea, PJ Miller, Rob Hinderliter, Rob Hinderliter & Dominick LaRuffa, Jr. |
+| Producer | Barbara Freitag, Caiola Productions, Cathy Chernoff, Cheryl Wiesenfeld, Double Gemini Productions, Gabrielle Palitz, Gene Korf, Gene R. Korf, Gutterman Chernoff, Harvey Weinstein, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Louise Gund, Louise L. Gund, Luigi Caiola, Rebecca Gold, Scott M. Delman, Stephanie P McClelland, Will Trice, William Berlind |
 | associate producer | PJ Miller |
 | producer | Cheryl Wiesenfeld |
 | producer (original) | Oregon+Shakespeare+Festival |
@@ -1080,13 +1182,17 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Kendall Booher |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Alexandra Agosta |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows |
 | Interactive Marketing Service | Broadway's+Best+Shows |
+| Press Associate | Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Steven Strauss, Thomas Raynor |
 | Production Stage Manager | Matthew Farrell |
 | Stage Manager | James Latus |
+| Website/Design/Online Marketing Strategy | AKA |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 | press representative | Jeffrey Richards Associates |
@@ -1173,6 +1279,7 @@ In the second act, the action shifts to Atlantic City, New Jersey, where a battl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All the Way (play)](https://en.wikipedia.org/wiki/All_the_Way_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/all-the-way-495850): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

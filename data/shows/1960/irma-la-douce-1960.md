@@ -352,6 +352,34 @@ people:
       role: "Vocal Arrangements"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Composer"
+      name: "Marguerite Monnot"
+      person_id: "72989"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andre Popp"
+      person_id: "4549"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Dance music by"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bert Waller"
+      person_id: "9929"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Don Pippin"
+      person_id: "24069"
     - department: "writing"
       role: "bookwriter (original french version)"
       name: "Alexandre Breffort"
@@ -380,6 +408,14 @@ people:
       role: "Choreographer"
       name: "Onna White"
       person_id: "86080"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Frank Stevens"
+      person_id: "35984"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
     - department: "design"
       role: "lighting designer"
       name: "Joe Davis"
@@ -398,6 +434,18 @@ people:
       person_id: "95537"
     - department: "design"
       role: "Lighting Design"
+      name: "Joe Davis"
+      person_id: "56287"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rolf Gerard"
+      person_id: "95537"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Joe Davis"
       person_id: "56287"
   producers:
@@ -477,6 +525,9 @@ people:
     - role: "Stage Manager"
       name: "Harold Stone"
       person_id: "43444"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -739,11 +790,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Robert Ginzler |
-| Assistant Conductor | Donald Pippin |
+| Additional orchestrations by | Robert Ginzler |
+| Assistant Conductor | Don Pippin, Donald Pippin |
+| Composer | Marguerite Monnot |
 | Dance Music | John Kander |
+| Dance music by | John Kander |
+| Music orchestrated by | Andre Popp |
 | Musical Director | Stanley Lebowsky |
 | Orchestrations | Andre Popp |
 | Vocal Arrangements | Bert Waller, Stanley Lebowsky |
+| Vocal arrangements by | Bert Waller, Stanley Lebowsky |
 | assistant conductor | Don Pippin |
 | composer | Marguerite Monnot |
 | dance music | John Kander |
@@ -756,6 +812,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Frank Stevens |
+| Assistant. to the Choreographer | Tom Panko |
 | Choreographer | Onna White |
 | Director | Peter Brook |
 | assistant to the choreographer | Tom Panko |
@@ -768,8 +826,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rolf Gerard |
+| Costume Designer | Rolf Gerard |
 | Lighting Design | Joe Davis |
+| Lighting Designer | Joe Davis |
 | Scenic Design | Rolf Gerard |
+| Scenic Designer | Rolf Gerard |
 | lighting designer | Joe Davis |
 | scenic designer | Rolf Gerard |
 
@@ -786,7 +847,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Angelo Mango, John Ray |
 | Casting | Michael Shurtleff |
 | Casting Assistant | Robert Schear |
@@ -868,4 +929,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irma La Douce (musical)](https://en.wikipedia.org/wiki/Irma_La_Douce_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/irma-la-douce-plymouth-theatre-vault-0000009610): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/irma-la-douce-2254): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

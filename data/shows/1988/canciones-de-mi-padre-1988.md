@@ -146,6 +146,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Peggy Eisenhauer"
       person_id: "88542"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Arturo Ceballos"
+      person_id: "7434"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Revolutionary / Album Cover Scene costume design by"
+      name: "Dona Granata"
+      person_id: "24149"
+    - department: "design"
+      role: "Linda & Danny's Mariachi costume design by"
+      name: "Manuel"
+      person_id: "ibdbp-manuel"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -153,6 +173,9 @@ people:
     - role: "Producer"
       name: "Asher / Krost Management"
       person_id: "pbp-asherkrostmanagement"
+    - role: "Producer"
+      name: "Asher / Krost Management (Ira Koslow)"
+      person_id: "ibdbp-asherkrostmanagementirakoslow"
   crew:
     - role: "production manager"
       name: "Lonnie McKenzie"
@@ -353,9 +376,14 @@ No music credits recorded.
 | Assistant Lighting Design | Peggy Eisenhauer |
 | Assistant Scenic Design | Charlie Beal |
 | Costume Design | Arturo Ceballos |
+| Costume Designer | Arturo Ceballos |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
+| Linda & Danny's Mariachi costume design by | Manuel |
 | Revolutionary / Album Cover Scene Costume Design | Dona Granata |
+| Revolutionary / Album Cover Scene costume design by | Dona Granata |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | assistant lighting designer | Peggy Eisenhauer |
 | assistant scenic designer | Charlie Beal |
 | costume designer | Arturo Ceballos |
@@ -366,7 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Asher / Krost Management |
+| Producer | Asher / Krost Management, Asher / Krost Management (Ira Koslow) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -445,4 +473,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/canciones-de-mi-padre-4514): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

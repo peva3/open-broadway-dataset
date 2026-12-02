@@ -303,6 +303,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Maria, Lady Teazle's Maid"
+      performer: "Heather Harlan"
+      person_id: "44862"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -314,12 +320,20 @@ people:
       role: "Composer"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "playwright"
       name: "Richard Brinsley Sheridan"
       person_id: "92556"
     - department: "writing"
       role: "Playwright"
+      name: "Richard Brinsley Sheridan"
+      person_id: "92556"
+    - department: "writing"
+      role: "Writer"
       name: "Richard Brinsley Sheridan"
       person_id: "92556"
     - department: "direction"
@@ -390,6 +404,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Liz Shapiro"
       person_id: "pbp-lizshapiro"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -455,6 +485,15 @@ people:
     - role: "Press Representative"
       name: "Ann Guzzi"
       person_id: "pbp-annguzzi"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Company Manager"
+      name: "David Richards"
+      person_id: "ibdbp-davidrichards"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -630,6 +669,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charles' Friend; Moses; Rowley | Derek Meader | Understudy/Swing |
 | Lady Teazle's Maid; Maria | Heather Randall | Understudy/Swing |
 | Lady Teazle; Mrs. Candour | Leslie Geraci | Understudy/Swing |
+| Maria, Lady Teazle's Maid | Heather Harlan | Understudy/Swing |
 | Mr. Crabtree | Allen Gilmore | Understudy/Swing |
 | Sir Benjamin Backbite; Snake | Richard Topol | Understudy/Swing |
 | Sir Harry Bumper; Trip | Matt Bradford Sullivan | Understudy/Swing |
@@ -647,6 +687,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Robert Waldman |
+| Incidental music by | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
@@ -668,9 +709,13 @@ No guest appearances recorded.
 | Assistant Lighting Design | Liz Shapiro |
 | Assistant to the Costume Designer | Michael Sharpe |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Mary Jo Dondlinger |
 | scenic designer | Douglas W Schmidt |
@@ -693,9 +738,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | David R Richards |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| Company Manager | David R Richards, David Richards |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Press Representative | Ann Guzzi, Candi Adams, John Springer |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | Richard Costabile |
@@ -775,5 +820,6 @@ Scene II: Sir Oliver (as Mr. Premium) arrives with Moses at Charles' house. Whil
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Scandal](https://en.wikipedia.org/wiki/The_School_for_Scandal) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-school-for-scandal-lyceum-theatre-vault-0000007102): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-school-for-scandal-4316): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

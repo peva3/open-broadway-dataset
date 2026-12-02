@@ -223,12 +223,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music, lyrics and sounds by"
+      name: "David Amram"
+      person_id: "21492"
     - department: "writing"
       role: "playwright"
       name: "Colin Higgins"
       person_id: "19320"
     - department: "writing"
       role: "Playwright"
+      name: "Colin Higgins"
+      person_id: "19320"
+    - department: "writing"
+      role: "Writer"
       name: "Colin Higgins"
       person_id: "19320"
     - department: "direction"
@@ -243,6 +251,10 @@ people:
       role: "Director"
       name: "Robert Lewis"
       person_id: "94419"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - department: "design"
       role: "special effects designer"
       name: "Chic Silber"
@@ -277,6 +289,22 @@ people:
       person_id: "84161"
     - department: "design"
       role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Designer"
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
@@ -350,6 +378,27 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Richard Horner Associates, Ltd."
+      person_id: "ibdbp-richardhornerassociatesltd"
+    - role: "Company Manager"
+      name: "Malcolm Allen"
+      person_id: "71743"
+    - role: "Stage Manager"
+      name: "Valentine Mayer"
+      person_id: "106562"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "General Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,13 +526,16 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music, lyrics and sounds by | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Director | Robert Lewis |
+| Technical Director | Arthur Siccardi |
 | director | Robert Lewis |
 | technical director | Arthur Siccardi |
 
@@ -492,9 +544,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Florence Klotz |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Tony Straiges |
@@ -514,15 +570,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Doug Bergman |
-| General Manager | Richard Horner |
-| General Press Representative | Joshua Ellis, Solters &amp; Roskin, Inc. |
+| Company Manager | Malcolm Allen |
+| General Manager | Richard Horner, Richard Horner Associates, Ltd. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc., Tom Trenkle |
 | Press Assistant | Cindy Valk |
 | Press Associate | David LeShay |
 | Press Representative | Tom Trenkle |
 | Production Stage Manager | Ben Strobach |
-| Stage Manager | Val Mayer |
+| Stage Manager | Val Mayer, Valentine Mayer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Doug Bergman |
 | company manager | Malcolm Allen |
@@ -579,3 +636,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/harold-and-maude-3682): opening-night credits, orchestra and understudies.

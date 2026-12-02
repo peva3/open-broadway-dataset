@@ -355,6 +355,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Billy Budd"
+      performer: "Robert Berdeen"
+      person_id: "93764"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -390,10 +396,38 @@ people:
       role: "Incidental Music"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Composer"
+      name: "Ron Dante"
+      person_id: "95611"
+    - department: "music"
+      role: "Composer"
+      name: "Gene Allan"
+      person_id: "pbp-geneallan"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ron Dante"
+      person_id: "95611"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gene Allan"
+      person_id: "pbp-geneallan"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ronald Frangipane"
+      person_id: "95755"
     - department: "writing"
       role: "source material (suggested by story)"
       name: "Herman Melville"
       person_id: "46822"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Stephen Glassman"
+      person_id: "101276"
     - department: "direction"
       role: "director"
       name: "Arthur A Seidelman"
@@ -418,6 +452,14 @@ people:
       role: "Musical Staging"
       name: "Grover Dale"
       person_id: "42124"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "David Fallon"
+      person_id: "21722"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Steven Boockvor"
+      person_id: "101628"
     - department: "design"
       role: "sound designer"
       name: "Ltd. Admins"
@@ -456,6 +498,26 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Sound Design"
+      name: "Admins, Ltd."
+      person_id: "pbp-adminsltd"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Leigh Rand"
+      person_id: "65811"
+    - department: "design"
+      role: "Sound Designer"
       name: "Admins, Ltd."
       person_id: "pbp-adminsltd"
   producers:
@@ -506,8 +568,8 @@ people:
       name: "Pascual Vaquer"
       person_id: "86756"
     - role: "General Manager"
-      name: "Allentuck Azenberg, and Wolsk"
-      person_id: "pbp-allentuckazenbergandwolsk"
+      name: "Allentuck, Azenberg, and Wolsk"
+      person_id: "ibdbp-allentuckazenbergandwolsk"
     - role: "Company Manager"
       name: "Peter Neufeld"
       person_id: "89354"
@@ -523,6 +585,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -639,10 +704,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -720,6 +785,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Billy Budd | Robert Berdeen | Understudy/Swing |
 | Billy Budd | Robert Aberdeen | Understudy/Swing |
 | Boscombe | Howard Girven | Understudy/Swing |
 | Boyer; Campbell | Peter DeMaio | Understudy/Swing |
@@ -746,8 +812,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Wally Harper |
+| Composer | Gene Allan, Ron Dante |
 | Incidental Music | Wally Harper |
+| Incidental music by | Wally Harper |
+| Lyricist | Gene Allan, Ron Dante |
 | Music Orchestrations | Ronald Frangipane |
+| Music orchestrated by | Ronald Frangipane |
 | Musical Director | Jack Lee |
 | bookwriter/lyricist | Stephen Glassman |
 | dance music arranger | Coleridge Perkinson |
@@ -758,6 +828,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | David Fallon |
+| Assistant. to the Choreographer | Steven Boockvor |
 | Director | Arthur A Seidelman |
 | Musical Staging | Grover Dale |
 | assistant to the choreographer | Steven Boockvor |
@@ -769,10 +841,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Leigh Rand |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | Sound Design | Admins, Ltd. |
+| Sound Designer | Admins, Ltd. |
 | associate designer | Leigh Rand |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
@@ -792,10 +869,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Pascual Vaquer, Simm Landres |
 | Company Manager | Peter Neufeld |
-| General Manager | Allentuck Azenberg, and Wolsk |
+| General Manager | Allentuck, Azenberg, and Wolsk |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | David Powers |
 | Production Stage Manager | Frank Rembach |
@@ -870,5 +947,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy (musical)](https://en.wikipedia.org/wiki/Billy_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/billy-2861): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

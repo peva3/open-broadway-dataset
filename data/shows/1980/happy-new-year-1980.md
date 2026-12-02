@@ -288,6 +288,26 @@ people:
       role: "Additional Orchestrations"
       name: "Danny Troob"
       person_id: "21214"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Daniel Troob"
+      person_id: "21081"
     - department: "writing"
       role: "bookwriter (adaptation)"
       name: "Burt Shevelove"
@@ -370,6 +390,26 @@ people:
       person_id: "40115"
     - department: "design"
       role: "Make-Up Design"
+      name: "John Richardson"
+      person_id: "58433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pierre Balmain"
+      person_id: "90152"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Hair Designed for Misses Denniston and Farr by"
+      name: "Alexandre de Paris"
+      person_id: "pbp-alexandredeparis"
+    - department: "design"
+      role: "Make-up Designer"
       name: "John Richardson"
       person_id: "58433"
   producers:
@@ -547,10 +587,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -637,11 +677,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Danny Troob |
+| Additional orchestrations by | Daniel Troob |
 | Associate Conductor | Charles H Coleman |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Music Orchestrations | Luther Henderson |
+| Music orchestrated by | Luther Henderson |
 | Musical Director | Buster Davis |
 | Musical Supervisor | Luther Henderson |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | associate conductor | Charles H Coleman |
 | composer | Cole Porter |
 | dance music arranger | Charles Coleman |
@@ -665,11 +710,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pierre Balmain |
+| Costume Designer | Pierre Balmain |
 | Hair Designed for Misses Denniston and Far | Alexandre de Paris |
+| Hair Designed for Misses Denniston and Farr by | Alexandre de Paris |
 | Hair Stylist | Gerry Leddy |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | John Richardson |
+| Make-up Designer | John Richardson |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Pierre Balmain |
 | lighting designer | Ken Billington |
 | make-up designer | John Richardson |
@@ -774,5 +824,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy New Year (musical)](https://en.wikipedia.org/wiki/Happy_New_Year_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/happy-new-year-3830): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

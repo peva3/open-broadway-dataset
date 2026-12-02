@@ -157,6 +157,22 @@ people:
       role: "Make-Up"
       name: "Il Makiage"
       person_id: "pbp-ilmakiage"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence King"
+      person_id: "65331"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Irwin Meyer"
@@ -220,6 +236,9 @@ people:
       name: "Shirley Herz"
       person_id: "99918"
     - role: "Press"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Representative"
       name: "Louise Weiner Ment"
       person_id: "69656"
   orchestra: []
@@ -362,10 +381,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Make-Up | Il Makiage |
 | Scenic Design | Lawrence S King |
+| Scenic Designer | Lawrence King |
 | costume designer | Jane Greenwood |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -390,6 +413,7 @@ No music credits recorded.
 | General Manager | David Lawlor, Helen L Nickerson |
 | General Press Representative | Shirley Herz |
 | Press | Louise Weiner Ment |
+| Press Representative | Louise Weiner Ment |
 | Production Stage Manager | Suzanne Egan |
 | Stage Manager | Richard Humphrey |
 | company manager | David Lawlor |
@@ -454,4 +478,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-night-of-the-tribades-4018): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

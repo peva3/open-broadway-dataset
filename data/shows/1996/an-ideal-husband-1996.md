@@ -205,6 +205,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Cheveley"
+      performer: "Anna Carteret"
+      person_id: "ibdbp-annacarteret"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mason; Vicomte de Nanjac"
       performer: "J Paul Boehmer"
@@ -251,6 +258,18 @@ people:
     - character: "Lady Basildon; Lady Markby"
       performer: "Angela Thornton"
       person_id: "4992"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Mabel Chiltern, Mrs. Marchmont"
+      performer: "Holly Cate"
+      person_id: "pbp-hollycate"
+      covers: null
+      start: null
+      end: null
+    - character: "Vicomte de Nanjac, Mason"
+      performer: "Rufus Collins"
+      person_id: "96842"
       covers: null
       start: null
       end: null
@@ -303,6 +322,22 @@ people:
       person_id: "56219"
     - department: "design"
       role: "Associate Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Joe Atkins"
+      person_id: "56219"
+    - department: "design"
+      role: "Lighting Design in association with"
       name: "Mike Baldassari"
       person_id: "79566"
   producers:
@@ -370,6 +405,9 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "Stage Manager"
+      name: "Greg Schanuel"
+      person_id: "41908"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -739,10 +777,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -790,6 +828,7 @@ No pre-Broadway engagement recorded.
 | Mr. Montford | Denis Holmes |
 | Mr. Montford; Phipps | Denis Holmes |
 | Mrs. Cheveley | Anna Cateret |
+| Mrs. Cheveley | Anna Carteret |
 | Mrs. Marchmont | Allison Daugherty |
 | Sir Robert Chiltern | David Yelland |
 | The Earl of Caversham | Michael Denison |
@@ -813,10 +852,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lady Chiltern | Allison Daugherty | Understudy/Swing |
 | Lord Goring | Dominic Hawksley | Understudy/Swing |
 | Mason; Vicomte de Nanjac | J Paul Boehmer | Understudy/Swing |
+| Miss Mabel Chiltern, Mrs. Marchmont | Holly Cate | Understudy/Swing |
 | Miss Mabel Chiltern; Mrs. Marchmont | Cheryl Gaysunas | Understudy/Swing |
 | Mr. Montford; Phipps; Sir Robert Chiltern | Edmund C Davys | Understudy/Swing |
 | Mrs. Cheveley | Valerie Leonard | Understudy/Swing |
 | The Earl of Caversham | Denis Holmes | Understudy/Swing |
+| Vicomte de Nanjac, Mason | Rufus Collins | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -848,8 +889,12 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Designer | Mike Baldassari |
 | Costume Design | Carl Toms |
+| Costume Designer | Carl Toms |
 | Lighting Design | Joe Atkins |
+| Lighting Design in association with | Mike Baldassari |
+| Lighting Designer | Joe Atkins |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | lighting designer | Joe Atkins |
 | scenic designer | Carl Toms |
 
@@ -872,7 +917,7 @@ No music credits recorded.
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Eugenie Hero, Philip Rinaldi |
 | Production Stage Manager | David Hyslop |
-| Stage Manager | Gregory Schanuel |
+| Stage Manager | Greg Schanuel, Gregory Schanuel |
 | U.K. Casting | Gillian Diamond |
 | U.S. Casting | Pat McCorkle |
 | advertising | Grey Entertainment & Media |
@@ -960,6 +1005,7 @@ When Mrs Cheveley and Lord Goring confront each other, she makes a proposal. Cla
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Ideal Husband](https://en.wikipedia.org/wiki/An_Ideal_Husband) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-ideal-husband-4793): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

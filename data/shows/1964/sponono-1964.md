@@ -298,6 +298,10 @@ people:
       role: "Writer"
       name: "Krishna Sha"
       person_id: "64122"
+    - department: "writing"
+      role: "Writer"
+      name: "Krishna Shah"
+      person_id: "ibdbp-krishnashah"
     - department: "direction"
       role: "director"
       name: "Krishna Sha"
@@ -306,6 +310,10 @@ people:
       role: "Director"
       name: "Krishna Sha"
       person_id: "64122"
+    - department: "direction"
+      role: "Director"
+      name: "Krishna Shah"
+      person_id: "ibdbp-krishnashah"
     - department: "design"
       role: "scenic designer"
       name: "Pamela Lewis"
@@ -328,6 +336,18 @@ people:
       person_id: "97427"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pamela Lewis"
+      person_id: "86659"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth St Moritz"
+      person_id: "97427"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Morrison"
       person_id: "87854"
   producers:
@@ -495,7 +515,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Krishna Sha |
+| Director | Krishna Sha, Krishna Shah |
 | director | Krishna Sha |
 
 ## Design
@@ -503,8 +523,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth St Moritz |
+| Costume Designer | Ruth St Moritz |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Pamela Lewis |
+| Scenic Designer | Pamela Lewis |
 | costume designer | Ruth St Moritz |
 | lighting designer | Paul Morrison |
 | scenic designer | Pamela Lewis |
@@ -569,3 +592,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sponono-3057): opening-night credits, orchestra and understudies.

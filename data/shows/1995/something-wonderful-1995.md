@@ -190,6 +190,10 @@ people:
       role: "Musical Director"
       name: "Catherine Matejka"
       person_id: "15420"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   producers:
     - role: "producer"
       name: "Bert Fink"
@@ -206,6 +210,9 @@ people:
     - role: "Producer"
       name: "Bert Fink"
       person_id: "9850"
+    - role: "Producer"
+      name: "The Rodgers and Hammerstein Organization"
+      person_id: "ibdbp-therodgersandhammersteinorganization"
   crew: []
   orchestra: []
   replacements: []
@@ -346,6 +353,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Catherine Matejka, Eric Stern |
 | composer | Richard Rodgers |
 | musical director | Eric Stern |
@@ -362,7 +370,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bert Fink, The Rodgers and Hammerstein Theatre Library |
+| Producer | Bert Fink, The Rodgers and Hammerstein Organization, The Rodgers and Hammerstein Theatre Library |
 | producer | Bert Fink |
 | producer (in association with) | "U.S." Livent Inc., Inc. Livent |
 
@@ -417,3 +425,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something Wonderful](https://en.wikipedia.org/wiki/Something_Wonderful) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-wonderful-13497): opening-night credits, orchestra and understudies.

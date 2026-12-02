@@ -461,12 +461,28 @@ people:
       role: "Music Orchestrations"
       name: "Fred Werner"
       person_id: "36710"
+    - department: "music"
+      role: "Composer"
+      name: "James Van+Heusen"
+      person_id: "52243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Fred Werner"
+      person_id: "36710"
     - department: "writing"
       role: "source material (based on play)"
       name: "Elmer Rice"
       person_id: "30168"
     - department: "writing"
       role: "bookwriter"
+      name: "Peter Stone"
+      person_id: "89439"
+    - department: "writing"
+      role: "Book Writer"
       name: "Peter Stone"
       person_id: "89439"
     - department: "direction"
@@ -485,6 +501,10 @@ people:
       role: "Choreographer"
       name: "Michael Kidd"
       person_id: "78848"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Suzanne France"
+      person_id: "102334"
     - department: "design"
       role: "assistant to the costume designer"
       name: "Bill Hargate"
@@ -521,6 +541,30 @@ people:
       role: "Hair Design"
       name: "D Rusty Bonaccorso"
       person_id: "20367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Hair Designer"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Assistant to the Scenic and Lighting Designer"
+      name: "Richard Casler"
+      person_id: "92584"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Bill Hargate"
+      person_id: "11143"
   producers:
     - role: "producer"
       name: "Ernest H Martin"
@@ -528,6 +572,9 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "business manager"
       name: "Donald Loze"
@@ -577,6 +624,9 @@ people:
     - role: "Press Representative"
       name: "Lawrence Belling"
       person_id: "pbp-lawrencebelling"
+    - role: "Company Manager"
+      name: "Milton M Pollack"
+      person_id: "80107"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -834,7 +884,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Fred Manzella |
+| Composer | James Van+Heusen |
+| Lyricist | Sammy Cahn |
 | Music Orchestrations | Fred Werner |
+| Music orchestrated by | Fred Werner |
 | Musical Director | John Lesko |
 | associate conductor | Fred Manzella |
 | composer | James Van+Heusen |
@@ -847,6 +900,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Suzanne France |
 | Choreographer | Michael Kidd |
 | Director | Cy Feuer |
 | assistant to the choreographer | Suzanne France |
@@ -856,10 +910,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Bill Hargate |
+| Assistant to the Scenic and Lighting Designer | Richard Casler |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | D Rusty Bonaccorso |
+| Hair Designer | D Rusty Bonaccorso |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | assistant to the costume designer | Bill Hargate |
 | assistant to the scenic and lighting designer | Richard Casler |
 | costume designer | Theoni V Aldredge |
@@ -870,7 +930,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | producer | Ernest H Martin |
 
 ## Stage Crew
@@ -879,7 +939,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Gene Gavin, Merritt Thompson |
 | Business Manager | Donald Loze |
-| Company Manager | Milton Pollack |
+| Company Manager | Milton M Pollack, Milton Pollack |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Lawrence Belling, Violet Welles |
 | Production Stage Manager | Phil Friedman |
@@ -952,4 +1012,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Skyscraper (musical)](https://en.wikipedia.org/wiki/Skyscraper_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/skyscraper-3264): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

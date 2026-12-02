@@ -236,6 +236,10 @@ people:
       role: "Costume Design"
       name: "Rex Huntington"
       person_id: "92324"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rex Huntington"
+      person_id: "92324"
   producers:
     - role: "associate producer"
       name: "Glenn Myles"
@@ -255,6 +259,9 @@ people:
     - role: "Associate Producer"
       name: "Glenn Myles"
       person_id: "40984"
+    - role: "Producer"
+      name: "Jeff Satkin, Inc."
+      person_id: "pbp-jeffsatkininc"
   crew:
     - role: "assistant stage manager"
       name: "Cathy Lynn Sonneborn"
@@ -434,6 +441,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rex Huntington |
+| Costume Designer | Rex Huntington |
 | costume designer | Rex Huntington |
 
 ## Producing and Management
@@ -442,7 +450,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Glenn Myles |
 | Co-Producer | Jeff Satkin, Inc. |
-| Producer | MPI Productions, Ltd. |
+| Producer | Jeff Satkin, Inc., MPI Productions, Ltd. |
 | associate producer | Glenn Myles |
 | co-producer | Inc. Jeff Satkin |
 | producer | Ltd. Mpi Productions |
@@ -506,3 +514,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/this-was-burlesque-4125): opening-night credits, orchestra and understudies.

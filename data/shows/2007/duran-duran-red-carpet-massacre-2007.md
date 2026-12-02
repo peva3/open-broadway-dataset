@@ -80,6 +80,14 @@ people:
       role: "composer"
       name: "Duran Duran"
       person_id: "25947"
+    - department: "music"
+      role: "Composer"
+      name: "Duran Duran"
+      person_id: "25947"
+    - department: "music"
+      role: "Lyricist"
+      name: "Duran Duran"
+      person_id: "25947"
     - department: "direction"
       role: "lighting director"
       name: "Vince Foster"
@@ -126,6 +134,34 @@ people:
       person_id: "pbp-michelelauritawickman"
     - department: "design"
       role: "Projections Creator"
+      name: "Peter Wells Thorpe"
+      person_id: "89472"
+    - department: "design"
+      role: "Projections created by"
+      name: "Nick Rhodes"
+      person_id: "pbp-nickrhodes"
+    - department: "design"
+      role: "Projections created by"
+      name: "Gavin Elder"
+      person_id: "pbp-gavinelder"
+    - department: "design"
+      role: "Projections created by"
+      name: "Nick Egan"
+      person_id: "pbp-nickegan"
+    - department: "design"
+      role: "Projections created by"
+      name: "Gary Oldknow"
+      person_id: "pbp-garyoldknow"
+    - department: "design"
+      role: "Projections created by"
+      name: "Nick Militello"
+      person_id: "pbp-nickmilitello"
+    - department: "design"
+      role: "Projections created by"
+      name: "Michele Laurita-Wickman"
+      person_id: "pbp-michelelauritawickman"
+    - department: "design"
+      role: "Projections created by"
       name: "Peter Wells Thorpe"
       person_id: "89472"
   producers: []
@@ -275,6 +311,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Duran Duran |
+| Lyricist | Duran Duran |
 | composer | Duran Duran |
 
 ## Direction and Choreography
@@ -290,6 +328,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Projections Creator | Gary Oldknow, Gavin Elder, Michele Laurita-Wickman, Nick Egan, Nick Militello, Nick Rhodes, Peter Wells Thorpe |
+| Projections created by | Gary Oldknow, Gavin Elder, Michele Laurita-Wickman, Nick Egan, Nick Militello, Nick Rhodes, Peter Wells Thorpe |
 | projection designer | Peter Wells Thorpe |
 | wardrobe designer | Jeffrey Bryant |
 
@@ -363,3 +402,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/duran-duran-red-carpet-massacre-ethel-barrymore-theatre-vault-0000004291): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/duran-duran-red-carpet-massacre-470383): opening-night credits, orchestra and understudies.

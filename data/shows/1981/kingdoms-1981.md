@@ -286,6 +286,30 @@ people:
       role: "Make-Up Design"
       name: "Joe Blitz"
       person_id: "56241"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Joe Blitz"
+      person_id: "56241"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Blitz"
+      person_id: "56241"
   producers:
     - role: "associate producer"
       name: "Dana Matthow"
@@ -336,6 +360,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -477,11 +504,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-Up Design | Joe Blitz |
+| Make-up Designer | Joe Blitz |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | Sound Design | Chuck London |
+| Sound Designer | Chuck London |
 | Wig Design | Joe Blitz |
+| Wig Designer | Joe Blitz |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Paul Gallo |
 | make-up designer | Joe Blitz |
@@ -502,7 +535,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Marjorie Martin |
 | General Manager | Joseph P. Harris Associates |
 | General Press Representative | Jeffrey Richards Associates |
@@ -560,3 +593,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kingdoms-4150): opening-night credits, orchestra and understudies.

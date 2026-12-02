@@ -201,6 +201,30 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Henry Dunn"
+      person_id: "46101"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -208,6 +232,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -248,6 +275,12 @@ people:
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "General Manager"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -440,10 +473,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
 | Scenic Design | Ben Edwards, Henry Dunn |
+| Scenic Designer | Ben Edwards, Henry Dunn |
 | Sound Design | Richard Dunning |
+| Sound Designer | Richard Dunning |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Rui Rita |
 | sound designer | Richard Dunning |
@@ -452,7 +490,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
@@ -462,7 +500,8 @@ No music credits recorded.
 | Advertising | Nappi / Eliran / Murphy, Ltd. |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
-| Press Representative | Aperture Public Relations |
+| General Manager | Ellen Richard |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Charles Kindl |
@@ -527,4 +566,5 @@ A nonconformist television writer's custody of his young nephew is threatened wh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Thousand Clowns (play)](https://en.wikipedia.org/wiki/A_Thousand_Clowns_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-thousand-clowns-criterion-center-stage-right-vault-0000003811): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/a-thousand-clowns-4795): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

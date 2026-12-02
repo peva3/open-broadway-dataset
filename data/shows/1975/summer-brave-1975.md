@@ -238,6 +238,18 @@ people:
       role: "Lighting Designer"
       name: "David F Segal"
       person_id: "21718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Segal"
+      person_id: "22259"
   producers:
     - role: "producer (original producer)"
       name: "American Bicentennial Theatre"
@@ -318,6 +330,12 @@ people:
     - role: "Advertising"
       name: "Michael DeLuise"
       person_id: "78596"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Production Stage Manager"
+      name: "Dyanne Hochman"
+      person_id: "25996"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -464,8 +482,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
-| Lighting Designer | David F Segal |
+| Costume Designer | Donald Brooks |
+| Lighting Designer | David F Segal, David Segal |
 | Scenic Design | Stuart Wurtzel |
+| Scenic Designer | Stuart Wurtzel |
 | costume designer | Donald Brooks |
 | lighting designer | David Segal |
 | scenic designer | Stuart Wurtzel |
@@ -488,8 +508,9 @@ No music credits recorded.
 | Assistant Stage Manager | Bill Barrett |
 | Casting | Terry Fay |
 | Company Manager | David Wyler |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Press Representative | Shirley Herz |
+| Production Stage Manager | Dyanne Hochman |
 | Stage Manager | Dyanne Hochman, Jason La Padura |
 | advertising | Matthew Serino |
 | assistant stage manager | Bill Barrett |
@@ -546,3 +567,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Summer Brave](https://en.wikipedia.org/wiki/Summer_Brave) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/summer-brave-3763): opening-night credits, orchestra and understudies.

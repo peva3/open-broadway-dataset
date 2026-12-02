@@ -233,6 +233,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Law Terrell Dunford"
+      person_id: "pbp-lawterrelldunford"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Marlowe"
+      performer: "David Pittu"
+      person_id: "22143"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Elizabeth Laine; Mrs. Burke; Soloists"
       performer: "Jennifer Blood"
@@ -327,8 +341,28 @@ people:
       role: "Associate Music Director"
       name: "Wiley DeWeese"
       person_id: "pbp-wileydeweese"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Dylan"
+      person_id: "11977"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Dylan"
+      person_id: "11977"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Simon Hale"
+      person_id: "100284"
     - department: "writing"
       role: "bookwriter"
+      name: "Conor McPherson"
+      person_id: "19490"
+    - department: "writing"
+      role: "Book Writer"
       name: "Conor McPherson"
       person_id: "19490"
     - department: "direction"
@@ -435,6 +469,22 @@ people:
       role: "Associate Sound Designer"
       name: "Charles Coes"
       person_id: "16096"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
   producers:
     - role: "Executive Producer"
       name: "Aaron Lustbader"
@@ -508,6 +558,12 @@ people:
     - role: "Producer"
       name: "The Public Theater"
       person_id: "103884"
+    - role: "Producer"
+      name: "Sony Music Entertainment/Sony ATV"
+      person_id: "ibdbp-sonymusicentertainmentsonyatv"
+    - role: "Producer"
+      name: "Sonia Friedman"
+      person_id: "ibdbp-soniafriedman"
   crew:
     - role: "production stage manager"
       name: "Jeff Brancato"
@@ -916,6 +972,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Matthew Frederick Harris |
 | Ensemble | Rachel Stern |
 | Ensemble | Ben Mayne |
+| Ensemble | Law Terrell Dunford |
 | Gene Laine | Colton Ryan |
 | Joe Scott | Austin Scott |
 | Kate Draper | Caitlin Houlahan |
@@ -926,6 +983,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Neilson | Jeannette Bayardelle |
 | Mrs. Nielsen | Jeannette Bayardelle |
 | Nick Laine | Jay O Sanders |
+| Reverend Marlowe | David Pittu |
 | Reverend Marlowe | Matt McGrath |
 | Soloist/Ensemble | Chelsea Lee Williams |
 | Soloist/Ensemble | John Schiappa |
@@ -974,9 +1032,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Andy Stack |
 | Associate Music Director | Wiley DeWeese |
+| Composer | Bob Dylan |
 | Conductor | Marco Paguia |
+| Lyricist | Bob Dylan |
 | Music Director | Marco Paguia |
 | Music Supervisor | Simon Hale |
+| Music orchestrated by | Simon Hale |
+| Musical Supervisor | Simon Hale |
 | Orchestrations and Arrangements | Simon Hale |
 | composer | Bob Dylan |
 | music director | Marco Paguia |
@@ -1009,9 +1071,13 @@ No guest appearances recorded.
 | Associate Scenic Designer | Frank McCullough |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Rae Smith |
+| Costume Designer | Rae Smith |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | Rae Smith |
+| Scenic Designer | Rae Smith |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
 | Wig & Hair Design | Campbell Young Associates |
 | lighting designer | Mark Henderson |
 | scenic and costume designer | Rae Smith |
@@ -1023,7 +1089,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Aaron Lustbader |
-| Producer | Barbara Freitag, Charlie Parsons, David Mirvish, Diana DiMenna, Dianne Roberts, Eric and Marsi Gardiner, Independent Presenters Network, John Gore Organization, Len Blavatnik, MaryBeth O'Connor, Nederlander Presentations Inc, Patrick Catullo, Rod Kaats, Runaway Entertainment, Sony Music Entertainment, SonyATV+Music+Publishing, Steven Lappin, The Old Vic Theatre, The Public Theater, The+Dodgers, Tommy Mottola, Tristan Baker |
+| Producer | Barbara Freitag, Charlie Parsons, David Mirvish, Diana DiMenna, Dianne Roberts, Eric and Marsi Gardiner, Independent Presenters Network, John Gore Organization, Len Blavatnik, MaryBeth O'Connor, Nederlander Presentations Inc, Patrick Catullo, Rod Kaats, Runaway Entertainment, Sonia Friedman, Sony Music Entertainment, Sony Music Entertainment/Sony ATV, SonyATV+Music+Publishing, Steven Lappin, The Old Vic Theatre, The Public Theater, The+Dodgers, Tommy Mottola, Tristan Baker |
 | Producer, The Old Vic | Georgia Gatti |
 
 ## Stage Crew
@@ -1131,5 +1197,6 @@ Late at night, during a storm, a self-styled clergyman Bible salesman, Marlowe, 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Girl from the North Country (musical)](https://en.wikipedia.org/wiki/Girl_from_the_North_Country_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/girl-from-the-north-countrybelasco-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/girl-from-the-north-country-522972): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

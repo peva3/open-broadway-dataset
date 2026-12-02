@@ -160,6 +160,10 @@ people:
       role: "Playwright"
       name: "Clifford Odets"
       person_id: "19101"
+    - department: "writing"
+      role: "Writer"
+      name: "Clifford Odets"
+      person_id: "19101"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -280,6 +284,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Aaron Porter"
       person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -330,6 +378,24 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "\"The Big Knife\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -486,10 +552,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -588,16 +654,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Aaron Porter |
 | Assistant Lighting Designer | Aaron Porter |
+| Associate Costume Design | Ryan Park |
 | Associate Costume Designer | Ryan Park |
+| Associate Lighting Design | Peter West |
 | Associate Lighting Designer | Peter West |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | brandon wolcott |
 | Associate Sound Designer | brandon wolcott |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Original Music & Sound Design | David Van+Tieghem |
+| Scenic Designer | John Lee Beatty |
+| Sound Designer | David Van+Tieghem |
 | costumes designer | Catherine Schreiber |
 | lighting designer | James F Ingalls |
 | sets designer | John Lee Beatty |
@@ -613,13 +690,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Big Knife" General Manager | Denise Cooper |
 | <i>The Big Knife</i> General Manager | Denise Cooper |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Polk  Co, Steven Pipps |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Winnie Y Lok |
 | Properties Supervisor | Matthew Hodges |
 | Roundabout General Manager | Sydney Beers |
@@ -686,6 +765,7 @@ Garfield played major movie star Charlie Castle, whose idealistic wife Marion ha
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Big Knife (play)](https://en.wikipedia.org/wiki/The_Big_Knife_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-big-knife-american-airlines-theatre-vault-0000013951): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-big-knife-492798): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

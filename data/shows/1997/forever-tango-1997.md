@@ -295,6 +295,26 @@ people:
       role: "Make-Up Design"
       name: "Jean Luc Don Vito"
       person_id: "53833"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Argemira Affonso"
+      person_id: "6507"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Craft"
+      person_id: "105340"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "associate producer"
       name: "Joe Watson"
@@ -323,6 +343,9 @@ people:
     - role: "Associate Producer"
       name: "Joe Watson"
       person_id: "56537"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -384,6 +407,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "cello"
       performer: "Dino Quarleri"
@@ -436,6 +465,14 @@ people:
     - instrument: "Violin"
       performer: "Humberto Ridolfi"
       person_id: "47792"
+      chair: null
+    - instrument: "Cello"
+      performer: "Dino Quarleri"
+      person_id: "23617"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mario Araolaza"
+      person_id: "73914"
       chair: null
   replacements: []
   guest_appearances: []
@@ -849,10 +886,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -939,10 +976,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miro Affonso |
+| Costume Designer | Argemira Affonso |
 | Hair Design | Jean Luc Don Vito |
+| Hair Designer | Jean Luc Don Vito |
 | Lighting Design | Luis Bravo |
+| Lighting Designer | Luis Bravo |
 | Make-Up Design | Jean Luc Don Vito |
+| Make-up Designer | Jean Luc Don Vito |
 | Sound Design | Tom Craft |
+| Sound Designer | Tom Craft |
 | costume designer | Argemira Affonso |
 | hair designer | Jean Luc Don Vito |
 | lighting designer | Luis Bravo |
@@ -953,7 +995,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Joe Watson |
-| Producer | Interamerica, Inc., Jujamcyn Theaters, Marc Routh, Richard Frankel, Steven Baruch, Tom Viertel |
+| Producer | Interamerica, Inc., Jujamcyn Theaters, Marc Routh, Richard Frankel, Steven Baruch, Thomas Viertel, Tom Viertel |
 | associate producer | Joe Watson |
 | producer | Thomas Viertel |
 
@@ -961,13 +1003,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Miguel Barreiro |
 | General Manager | Richard Frankel Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Leanne Schanzer Promotions |
 | New York Company Manager | Richard Biederman |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, Jackie Green, John Wimbs, Stephen Pitalo |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, Jackie Green, John Wimbs, Stephen Pitalo |
 | Production Manager | Mark Gilmore |
 | Stage Manager | Jorge González |
 | advertising | Inc. Serino Coyne |
@@ -983,8 +1025,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Silvio Acosta |
-| Cello | Dino Carlos Quarleri |
+| Cello | Dino Carlos Quarleri, Dino Quarleri |
 | Keyboard | Mario Araolaza |
+| Keyboards | Mario Araolaza |
 | Piano | Fernando Marzan |
 | Viola | Oscar Hasbun |
 | Violin | Humberto Ridolfi, Rodion Boshoer |
@@ -1065,6 +1108,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forever-tango-4753): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

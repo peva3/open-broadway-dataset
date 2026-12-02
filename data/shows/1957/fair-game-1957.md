@@ -155,6 +155,10 @@ people:
       role: "Director"
       name: "Paul Robert"
       person_id: "87945"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Roberts"
+      person_id: "87946"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
@@ -169,6 +173,14 @@ people:
       person_id: "36919"
     - department: "design"
       role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
       name: "Robert Mackintosh"
       person_id: "pbp-robertmackintosh"
   producers:
@@ -203,6 +215,12 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Assistant Stage Manager"
+      name: "Paul Marin"
+      person_id: "87811"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,7 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Paul Robert |
+| Director | Paul Robert, Paul Roberts |
 | director | Paul Robert |
 
 ## Design
@@ -333,7 +351,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | "ii" Robert Mackintosh |
 | scenic designer | Frederick Fox |
 
@@ -348,8 +368,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Marin |
 | General Manager | Al Goldin |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Sterling Mace |
 | Stage Manager | Martha Handley, Paul Marin |
 | press representative | Irvin Dorfman |
@@ -395,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fair-game-2654): opening-night credits, orchestra and understudies.

@@ -356,6 +356,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Private Johnny Perkins"
+      performer: "Harry Fawcett"
+      person_id: "43953"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -395,6 +401,14 @@ people:
       role: "Music Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Brohn"
+      person_id: "11056"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Philippe De Broca"
@@ -403,6 +417,10 @@ people:
       role: "bookwriter"
       name: "Steve Tesich"
       person_id: "101603"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "assistant to the director"
       name: "John Calvert"
@@ -423,6 +441,14 @@ people:
       role: "Choreographer"
       name: "Ron Field"
       person_id: "95623"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John Calvert"
+      person_id: "57062"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Marianne Selbert"
+      person_id: "73290"
     - department: "design"
       role: "sound designer"
       name: "Jack Shearing"
@@ -461,6 +487,30 @@ people:
       person_id: "87283"
     - department: "design"
       role: "Make-Up Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Patrik D Moreton"
       person_id: "87283"
   producers:
@@ -549,6 +599,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -664,10 +717,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -756,6 +809,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Madeleine | Gerrianne Raphael | Understudy/Swing |
 | Marie-Claire | Marilyn D'Honau | Understudy/Swing |
 | Private Johnny Perkins | Allen Fawcett | Understudy/Swing |
+| Private Johnny Perkins | Harry Fawcett | Understudy/Swing |
 | Raoul | Rex David Hays | Understudy/Swing |
 
 ## Cast Replacements
@@ -770,8 +824,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Peter Link |
 | Lyricist | Jacob Brackman |
 | Music Orchestrations | William David Brohn |
+| Music orchestrated by | Bill Brohn |
 | Musical Director | Karen Gustafson |
 | composer | Peter Link |
 | conductor | Robert Billings |
@@ -784,6 +840,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John Calvert |
+| Assistant. to the Choreographer | Marianne Selbert |
 | Choreographer | Ron Field |
 | Director | Ron Field |
 | assistant to the choreographer | Marianne Selbert |
@@ -795,11 +853,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Patrik D Moreton |
+| Make-up Designer | Patrik D Moreton |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Patricia Zipprodt |
 | make-up designer | Patrik D Moreton |
 | scenic designer | Santo Loquasto |
@@ -819,7 +883,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Associate General Manager | Gary Gunas |
 | Casting | Peter Cereghetti |
 | Company Manager | Bob Skerry |
@@ -900,5 +964,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King of Hearts (musical)](https://en.wikipedia.org/wiki/King_of_Hearts_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-of-hearts-minskoff-theatre-vault-0000002358): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-of-hearts-3792): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

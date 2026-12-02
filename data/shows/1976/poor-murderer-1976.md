@@ -232,6 +232,10 @@ people:
       role: "Director"
       name: "Herbert Berghof"
       person_id: "46528"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Marlene Mancini"
+      person_id: "74878"
     - department: "design"
       role: "assistant costume designer"
       name: "Hilary Rosenfeld"
@@ -268,6 +272,22 @@ people:
       role: "Assistant Costume Design"
       name: "Hilary Rosenfeld"
       person_id: "46965"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik Moreton"
+      person_id: "87284"
   producers:
     - role: "producer (in association with)"
       name: "Don Mark Enterprises"
@@ -287,6 +307,9 @@ people:
     - role: "Producer"
       name: "Ken Marsolais"
       person_id: "63194"
+    - role: "Assistant to the Producer"
+      name: "Noel Gilmore"
+      person_id: "85094"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -345,6 +368,12 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "Production Stage Manager"
+      name: "Frederick A. De Wilde"
+      person_id: "ibdbp-frederickadewilde"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -485,6 +514,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Marlene Mancini |
 | Director | Herbert Berghof |
 | assistant to the director | Marlene Mancini |
 | director | Herbert Berghof |
@@ -495,9 +525,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Hilary Rosenfeld |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik Moreton |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | assistant costume designer | Hilary Rosenfeld |
 | costume designer | Patricia Zipprodt |
 | hair designer | Patrik Moreton |
@@ -507,6 +541,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Noel Gilmore |
 | Producer | John Bloomgarden, Ken Marsolais, Kermit Bloomgarden |
 | assistant to the producer | Noel Gilmore |
 | producer | Ken Marsolais |
@@ -521,9 +556,10 @@ No guest appearances recorded.
 | Casting | Johnson Liff Associates |
 | Company Manager | Milton Moss |
 | General Manager | Max Allentuck |
+| General Press Representative | John Springer Associates |
 | Press | John Springer |
 | Press Representative | Louis Sica |
-| Production Stage Manager | Frederic de Wilde |
+| Production Stage Manager | Frederic de Wilde, Frederick A. De Wilde |
 | Stage Manager | Harry Young |
 | advertising | Matthew Serino |
 | assistant stage manager | Timothy Farmer |
@@ -586,3 +622,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Poor Murderer](https://en.wikipedia.org/wiki/Poor_Murderer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/poor-murderer-3868): opening-night credits, orchestra and understudies.

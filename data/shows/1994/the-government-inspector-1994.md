@@ -417,6 +417,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Luka Khlopov, Artemy Zemlyanika"
+      performer: "Richard Holmes"
+      person_id: "92826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -428,6 +434,10 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "Nikolai Vassilievitch Gogol"
@@ -436,6 +446,10 @@ people:
       role: "Writer"
       name: "Nikolai Vassilievitch Gogol"
       person_id: "84872"
+    - department: "writing"
+      role: "Writer"
+      name: "Nikolai Gogol"
+      person_id: "ibdbp-nikolaigogol"
     - department: "direction"
       role: "assistant director"
       name: "Mark Vietor"
@@ -464,6 +478,10 @@ people:
       role: "Managing Director"
       name: "Fred Walker"
       person_id: "36696"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mark Vietor"
+      person_id: "74832"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -494,6 +512,22 @@ people:
       person_id: "93005"
     - department: "design"
       role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lewis Brown"
+      person_id: "67000"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
       name: "Dan Moses Schreier"
       person_id: "20711"
   producers:
@@ -552,6 +586,12 @@ people:
     - role: "General Press Representative"
       name: "Springer Associates PR"
       person_id: "pbp-springerassociatespr"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -701,6 +741,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chernyayev; Dobchinsky | Mark Niebuhr | Understudy/Swing |
 | Ivan Khlestakov | Michael Stuhlbarg | Understudy/Swing |
 | Ivan Shpekin; Pugovitizin; Svistunov | Kevin Shinick | Understudy/Swing |
+| Luka Khlopov, Artemy Zemlyanika | Richard Holmes | Understudy/Swing |
 | Lyulyukov; Mishka; Osip; The Police Inspector | Blake Robison | Understudy/Swing |
 | Marya | Andi Davis | Understudy/Swing |
 | Nastinka; The Locksmith's Wife; The Sergeant's Widow | Elizabeth Heflin | Understudy/Swing |
@@ -719,13 +760,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Marc Vietor |
+| Assistant Director | Marc Vietor, Mark Vietor |
 | Director | Michael Langham |
 | Managing Director | Fred Walker |
 | Technical Director | T Kevin Fisher |
@@ -738,9 +780,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lewis Brown |
+| Costume Designer | Lewis Brown |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Lewis Brown |
 | lighting designer | Richard Nelson |
 | scenic designer | Douglas Stein |
@@ -761,8 +807,8 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Elizabeth R Woodman |
 | Company Manager | Brig Berney |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Manager | John H. Paull, III, Rhys Williams, Technical Theater Services, Ltd. |
 | Production Stage Manager | Michael Ritchie |
 | casting | Elizabeth R Woodman |
@@ -825,3 +871,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Government Inspector](https://en.wikipedia.org/wiki/The_Government_Inspector) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-government-inspector-4593): opening-night credits, orchestra and understudies.

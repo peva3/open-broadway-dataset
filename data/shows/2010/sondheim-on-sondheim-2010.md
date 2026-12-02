@@ -127,6 +127,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lewis Cleale"
+      person_id: "67007"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dee Hoty"
+      person_id: "22768"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -170,6 +182,26 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Conductor"
+      name: "Andrew Einhorn"
+      person_id: "ibdbp-andreweinhorn"
     - department: "direction"
       role: "assistant choreographer (musical staging)"
       name: "DJ Gray"
@@ -238,6 +270,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Musical Staging"
+      name: "DJ Gray"
+      person_id: "20404"
     - department: "design"
       role: "associate video designer"
       name: "Austin Switser"
@@ -354,6 +390,62 @@ people:
       role: "Assistant Video Designer"
       name: "Daniel Brodie"
       person_id: "20870"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Video & Projection Design by"
+      name: "Peter Flaherty"
+      person_id: "89145"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Barrett"
+      person_id: "56848"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Maiko Chii"
+      person_id: "pbp-maikochii"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -425,6 +517,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "bass"
       performer: "Bill Ellison"
@@ -477,6 +578,14 @@ people:
     - instrument: "Woodwinds"
       performer: "Alden Banta"
       person_id: "2356"
+      chair: null
+    - instrument: "Piano"
+      performer: "Andrew Einhorn"
+      person_id: "ibdbp-andreweinhorn"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alden C. Banta"
+      person_id: "ibdbp-aldencbanta"
       chair: null
   replacements: []
   guest_appearances: []
@@ -743,10 +852,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -802,6 +911,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Understudy | Kyle Harris | Understudy/Swing |
 | Understudy | N'Kenge | Understudy/Swing |
+| Understudy/Swing | Dee Hoty | Understudy/Swing |
+| Understudy/Swing | Lewis Cleale | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -817,9 +928,13 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | David Dabbon |
 | Assistant Conductor | Mark Hartman |
-| Conductor | Andy Einhorn |
+| Composer | Stephen Sondheim |
+| Conductor | Andrew Einhorn, Andy Einhorn |
+| Lyricist | Stephen Sondheim |
 | Music Director | David Loud |
+| Musical Director | David Loud |
 | Orchestrations | Michael Starobin |
+| Orchestrator | Michael Starobin |
 | Vocal Arrangements | David Loud |
 | composer | Stephen Sondheim |
 | conductor | Andy Einhorn |
@@ -831,6 +946,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Sarna Lapine |
+| Assistant Musical Staging | DJ Gray |
 | Director | James Lapine |
 | Musical Staging | Dan Knechtges |
 | Roundabout Artistic Director | Todd Haimes |
@@ -852,20 +968,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jeremy Cunningham |
 | Assistant Lighting Designer | Jeremy Cunningham |
+| Assistant Scenic Design | Jason Lajka, Maiko Chii |
 | Assistant Set Designer | Jason Lajka, Maiko Chii |
 | Assistant Video Designer | Daniel Brodie |
+| Associate Costume Design | Tricia Barsamian |
 | Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Scenic Design | Jo Winiarski |
 | Associate Set Designer | Jo Winiarski |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Associate Video Designer/Programmer | Austin Switser |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair Design | John Barrett |
+| Hair Designer | John Barrett |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Video & Projection Design | Peter Flaherty |
+| Video & Projection Design by | Peter Flaherty |
 | Wig Design | Tom Watson |
+| Wig Designer | Tom Watson |
 | assistant lighting designer | Jeremy Cunningham |
 | assistant video designer | Daniel Brodie |
 | associate costume designer | Tricia Barsamian |
@@ -894,10 +1023,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Stephen Kopel |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
@@ -919,9 +1048,9 @@ No guest appearances recorded.
 | Cello | Sarah Seiver |
 | French Horn | RJ Kelley |
 | Keyboard | Mark Hartman |
-| Piano | Andy Einhorn |
+| Piano | Andrew Einhorn, Andy Einhorn |
 | Violin | Christian Hebel |
-| Woodwinds | Alden Banta, Rick Heckman |
+| Woodwinds | Alden Banta, Alden C. Banta, Rick Heckman |
 | bass | Bill Ellison |
 | cello | Sarah J Seiver |
 | french horn | RJ Kelley |
@@ -1006,6 +1135,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sondheim on Sondheim](https://en.wikipedia.org/wiki/Sondheim_on_Sondheim) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sondheim-on-sondheim-485091): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

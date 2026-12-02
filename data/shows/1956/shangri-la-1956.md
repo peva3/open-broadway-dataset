@@ -365,12 +365,44 @@ people:
       role: "Choral Arrangements and Musical Continuity"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Warren"
+      person_id: "44499"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Hilton"
+      person_id: "51651"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "music"
+      role: "Choral arrangements and musical continuity by"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "writing"
       role: "source material (based on novel)"
       name: "James Hilton"
       person_id: "51651"
     - department: "writing"
       role: "bookwriter"
+      name: "Robert E Lee"
+      person_id: "94027"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Hilton"
+      person_id: "51651"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert E Lee"
       person_id: "94027"
     - department: "direction"
@@ -385,6 +417,10 @@ people:
       role: "Choreographer"
       name: "Donald Saddler"
       person_id: "24365"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "scenic designer"
       name: "Peter Larkin"
@@ -401,6 +437,18 @@ people:
       role: "Costume Design"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
   producers:
     - role: "Producer"
       name: "Robert Fryer"
@@ -618,6 +666,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements and Musical Continuity | Lehman Engel |
+| Choral arrangements and musical continuity by | Lehman Engel |
+| Composer | Harry Warren |
+| Lyricist | James Hilton, Jerome Lawrence, Robert E Lee |
 | Musical Director | Lehman Engel |
 | dance music (ballet) | Genevieve Pitot |
 | vocal/incidental music | Lehman Engel |
@@ -627,6 +678,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Donald Saddler |
+| Director | Albert Marre |
 | Staging | Albert Marre |
 | director (staging) | Albert Marre |
 
@@ -635,8 +687,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Peter Larkin |
+| Lighting Designer | Peter Larkin |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | scenic designer | Peter Larkin |
 
 ## Producing and Management
@@ -713,4 +768,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shangri-La (musical)](https://en.wikipedia.org/wiki/Shangri-La_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/shangri-la-2417): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

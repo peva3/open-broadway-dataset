@@ -204,6 +204,10 @@ people:
       role: "Incidental Music"
       name: "Joseph Garvey"
       person_id: "59611"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Joseph Garvey"
+      person_id: "59611"
     - department: "writing"
       role: "playwright"
       name: "David Rayfiel"
@@ -240,6 +244,18 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -275,6 +291,9 @@ people:
     - role: "Press Representative"
       name: "Lawrence Belling"
       person_id: "pbp-lawrencebelling"
+    - role: "Press Representative"
+      name: "Larry Belling"
+      person_id: "ibdbp-larrybelling"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,6 +420,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Joseph Garvey |
+| Incidental music by | Joseph Garvey |
 | composer (incidental music) | Joseph Garvey |
 
 ## Direction and Choreography
@@ -415,8 +435,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | scenic designer | Ben Edwards |
 
@@ -431,7 +454,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lawrence Belling, Mae S. Hong, Merle Debuskey, Violet Welles |
+| Press Representative | Larry Belling, Lawrence Belling, Mae S. Hong, Merle Debuskey, Violet Welles |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Norman Shelly |
 | production stage manager | Leonard Auerbach |
@@ -476,3 +499,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nathan-weinstein-mystic-connecticut-2318): opening-night credits, orchestra and understudies.

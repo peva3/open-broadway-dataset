@@ -110,11 +110,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nell McNally"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "Playwright"
+      name: "Donald Margulies"
+      person_id: "24317"
+    - department: "writing"
+      role: "Writer"
       name: "Donald Margulies"
       person_id: "24317"
     - department: "direction"
@@ -229,6 +239,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Kevin Heard"
       person_id: "pbp-kevinheard"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Geffen Sound Design by"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sara Ryder"
+      person_id: "pbp-sararyder"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Andrew Scharwath"
+      person_id: "pbp-andrewscharwath"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kevin Heard"
+      person_id: "pbp-kevinheard"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -306,6 +352,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,6 +513,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Anna Patterson | Delphi Harrington | Understudy/Swing |
 | Elliot Cooper; Michael Astor | J Anthony Crane | Understudy/Swing |
+| Nell McNally | Roxanna Hope | Understudy/Swing |
 | Nell McNally | Roxanna Hope Radja | Understudy/Swing |
 | Susie Keegan | Madeline Rhodes | Understudy/Swing |
 | Walter Keegan | Tom Tammi | Understudy/Swing |
@@ -497,15 +553,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sara Ryder |
 | Assistant Costume Designer | Sara Ryder |
+| Assistant Lighting Design | Andrew Scharwath |
 | Assistant Lighting Designer | Andrew Scharwath |
+| Assistant Sound Design | Kevin Heard |
 | Assistant Sound Designer | Kevin Heard |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Costume Design | Rita Ryack |
+| Costume Designer | Rita Ryack |
 | Geffen Sound Design | Jon Gottlieb |
+| Geffen Sound Design by | Jon Gottlieb |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Obadiah Eaves |
+| Sound Designer | Obadiah Eaves |
 | costume designer | Rita Ryack |
 | geffen sound design | Jon Gottlieb |
 | lighting designer | Peter Kaczorowski |
@@ -527,7 +592,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Steven Dalton |
 | Casting | Caparelliotis Casting, Kelly Gillespie, Phyllis Schuringa |
 | Company Manager | Erin Moeller |
@@ -535,7 +600,8 @@ No music credits recorded.
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Michelle Farabaugh |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Danny Maly |
 | casting | Phyllis Schuringa |
@@ -601,4 +667,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-country-house-samuel-j-friedman-theatre-vault-0000014068): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-country-house-496692): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

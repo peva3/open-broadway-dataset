@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maid"
+      performer: "Anna Minot"
+      person_id: "5648"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Anna Petrovna; Marfusha Babakina"
       performer: "Esther Benson"
@@ -246,6 +253,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Young Girl, Marfusha Babakina"
+      performer: "Anna Minot"
+      person_id: "5648"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -289,6 +302,18 @@ people:
       role: "Hair Stylist"
       name: "Phil Leto"
       person_id: "89595"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -345,6 +370,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant Stage Manager"
+      name: "Anna Minot"
+      person_id: "5648"
+    - role: "Press Representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,6 +481,7 @@ No pre-Broadway engagement recorded.
 | Butler | Guy Spaull |
 | Count Matvyei Shabyelski | Edward Atienza |
 | Kosykh | Dillon Evans |
+| Maid | Anna Minot |
 | Maid | Anna Minot Warren |
 | Maid; Maid | Anna Minot Warren |
 | Marfusha Babakina | Helen Christie |
@@ -481,6 +513,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nikolai Ivanov | Tom Klunis | Understudy/Swing |
 | Sasha | Linda Geiser | Understudy/Swing |
 | Yevgeni Lvov | Miller Lide | Understudy/Swing |
+| Young Girl, Marfusha Babakina | Anna Minot | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -506,9 +539,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
 | Hair Stylist | Phil Leto |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -524,11 +560,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
-| Assistant Stage Manager | Anna Minot Warren |
+| Assistant Stage Manager | Anna Minot, Anna Minot Warren |
 | Company Manager | Seymour Herscher |
 | General Manager | Roy A Somlyo |
 | General Press Representative | James D Proctor |
-| Press Representative | Robert Larkin |
+| Press Representative | Robert Larkin, Robert W Larkin |
 | Production Manager | Jean Barrere |
 | Production Stage Manager | Harry Young |
 | advertising | Ingram Ash |
@@ -589,4 +625,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/ivanov-shubert-theatre-vault-0000010482): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ivanov-3140): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

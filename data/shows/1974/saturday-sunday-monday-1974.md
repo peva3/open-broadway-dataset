@@ -149,7 +149,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Elena, Virginia, Maria"
+      performer: "Saax Bradbury"
+      person_id: "ibdbp-saaxbradbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Attilio, Rocco, Roberto, Frederico"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosa, Aunt Meme"
+      performer: "Nina Dova"
+      person_id: "84918"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio, Catiello, Peppino"
+      performer: "Sam Gray"
+      person_id: "98091"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Cefercola, Michele, Luigi Ianniello, Raffaele"
+      performer: "John Grigas"
+      person_id: "57594"
+      covers: null
+      start: null
+      end: null
+    - character: "Giulianella"
+      performer: "Susan Merson"
+      person_id: "102147"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +197,14 @@ people:
       role: "Writer"
       name: "Eduardo De Filippo"
       person_id: "27620"
+    - department: "writing"
+      role: "English adaptation by"
+      name: "Keith Waterhouse"
+      person_id: "63034"
+    - department: "writing"
+      role: "English adaptation by"
+      name: "Willis Hall"
+      person_id: "pbp-willishall"
     - department: "direction"
       role: "director"
       name: "Franco Zeffirelli"
@@ -187,6 +231,18 @@ people:
       person_id: "90969"
     - department: "design"
       role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Franco Zeffirelli"
+      person_id: "35136"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Raimonda Gaetani"
+      person_id: "90969"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Roger Morgan"
       person_id: "95434"
   producers:
@@ -233,6 +289,9 @@ people:
     - role: "Press Representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,11 +373,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -385,7 +442,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio, Catiello, Peppino | Sam Gray | Understudy/Swing |
+| Attilio, Rocco, Roberto, Frederico | Richard DeFabees | Understudy/Swing |
+| Dr. Cefercola, Michele, Luigi Ianniello, Raffaele | John Grigas | Understudy/Swing |
+| Elena, Virginia, Maria | Saax Bradbury | Understudy/Swing |
+| Giulianella | Susan Merson | Understudy/Swing |
+| Rosa, Aunt Meme | Nina Dova | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -411,8 +475,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Raimonda Gaetani |
+| Costume Designer | Raimonda Gaetani |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Franco Zeffirelli |
+| Scenic Designer | Franco Zeffirelli |
 | costume designer | Raimonda Gaetani |
 | lighting designer | Roger Morgan |
 
@@ -430,6 +497,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | David Wyler |
 | Press Representative | Cheryl Sue Dolby, The Merlin Group, Ltd. |
+| Production Stage Manager | William Dodds |
 | Stage Manager | John Grigas, William Dodds |
 | company manager | David Wyler |
 | press representative | Cheryl Sue Dolby |
@@ -472,16 +540,16 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/saturday-sunday-monday-3495): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -106,6 +106,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Ballantine"
+      performer: "Arthur Norton"
+      person_id: "7207"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +133,10 @@ people:
       person_id: "38939"
     - department: "design"
       role: "Costume Design"
+      name: "Oleg Cassini"
+      person_id: "85710"
+    - department: "design"
+      role: "Costume Designer"
       name: "Oleg Cassini"
       person_id: "85710"
   producers:
@@ -182,6 +192,9 @@ people:
     - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
+    - role: "Production Stage Manager"
+      name: "David Pardoll"
+      person_id: "22121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -291,6 +304,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dion Kapakos | Fred Baker | Understudy/Swing |
+| John Ballantine | Arthur Norton | Understudy/Swing |
 | John Ballantine | Arthur Norden | Understudy/Swing |
 
 ## Cast Replacements
@@ -316,6 +330,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Oleg Cassini |
+| Costume Designer | Oleg Cassini |
 | production designer | George Jenkins |
 
 ## Producing and Management
@@ -334,7 +349,7 @@ No music credits recorded.
 | Advertising | Monroe Greenthal Co |
 | General Manager | Al Goldin |
 | Press Representative | Ben Washer, Diane Judge, Frank Goodman, Leo Stern |
-| Production Stage Manager | David M Pardoll |
+| Production Stage Manager | David M Pardoll, David Pardoll |
 | Stage Manager | Fred Baker |
 | advertising | Monroe Greenthal Co |
 | general manager | Al Goldin |
@@ -396,3 +411,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Critic's Choice (play)](https://en.wikipedia.org/wiki/Critic%27s_Choice_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/critics-choice-2279): opening-night credits, orchestra and understudies.

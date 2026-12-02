@@ -500,10 +500,42 @@ people:
       role: "Additional Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Composer"
+      name: "George Kleinsinger"
+      person_id: "pbp-georgekleinsinger"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Darion"
+      person_id: "56286"
+    - department: "music"
+      role: "Music and Choral Direction by"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "George Kleinsinger"
+      person_id: "pbp-georgekleinsinger"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Frederick Vogelgesang"
+      person_id: "37079"
     - department: "writing"
       role: "source material (based on stories)"
       name: "Don Marquis"
       person_id: "24030"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Darion"
+      person_id: "56286"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mel Brooks"
+      person_id: "78002"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Arthur Mitchell"
@@ -518,6 +550,10 @@ people:
       person_id: "95248"
     - department: "direction"
       role: "Asst. to the Choreographer"
+      name: "Arthur Mitchell"
+      person_id: "7192"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Arthur Mitchell"
       person_id: "7192"
     - department: "design"
@@ -542,6 +578,18 @@ people:
       person_id: "103653"
     - department: "design"
       role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
   producers:
@@ -591,6 +639,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Stage Manager"
+      name: "Morty Halpern"
+      person_id: "81961"
+    - role: "Press Associate"
+      name: "Madi Blitzstein"
+      person_id: "71472"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -791,8 +845,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Irwin Kostal |
+| Additional orchestrations by | Irwin Kostal |
+| Assistant Conductor | Frederick Vogelgesang |
+| Composer | George Kleinsinger |
+| Lyricist | Joe Darion |
 | Music Orchestrations | George Kleinsinger |
 | Music and Choral Direction | Maurice Levine |
+| Music and Choral Direction by | Maurice Levine |
+| Music orchestrated by | George Kleinsinger |
 | assistant conductor | Frederick Vogelgesang |
 | musical director | Maurice Levine |
 
@@ -800,6 +860,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Arthur Mitchell |
 | Asst. to the Choreographer | Arthur Mitchell |
 | Choreographer | Joe Alexander, Rod Alexander |
 | assistant to the choreographer | Arthur Mitchell |
@@ -809,8 +870,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
 | production designer | Eldon Elder |
@@ -828,9 +892,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | General Manager | Elias Goldin |
-| Press Associate | Madelin Blitzstein |
+| Press Associate | Madelin Blitzstein, Madi Blitzstein |
 | Press Representative | George Ross |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer V Halpern, Morty Halpern |
 | Stage Manager | Gilbert Cates, Julian Barry |
 | advertising | Ingram Ash |
 | general manager | Elias Goldin |
@@ -903,4 +967,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shinbone Alley](https://en.wikipedia.org/wiki/Shinbone_Alley) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/shinbone-alley-2622): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

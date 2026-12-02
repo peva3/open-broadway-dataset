@@ -177,6 +177,10 @@ people:
       role: "Scenic Design"
       name: "Yossel Bergner"
       person_id: "112318"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Yossel Bergner"
+      person_id: "112318"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -332,6 +336,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Yossel Bergner |
+| Scenic Designer | Yossel Bergner |
 | scenic designer | Yossel Bergner |
 
 ## Producing and Management
@@ -390,3 +395,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/each-had-six-wings-13052): opening-night credits, orchestra and understudies.

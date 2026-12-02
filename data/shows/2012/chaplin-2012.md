@@ -353,8 +353,32 @@ people:
       role: "Vocal Arrangements"
       name: "Bryan Perri"
       person_id: "pbp-bryanperri"
+    - department: "music"
+      role: "Composer"
+      name: "Christopher Curtis"
+      person_id: "18052"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Curtis"
+      person_id: "18052"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bryan Perri"
+      person_id: "pbp-bryanperri"
     - department: "writing"
       role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Christopher Curtis"
+      person_id: "18052"
+    - department: "writing"
+      role: "Book Writer"
       name: "Thomas Meehan"
       person_id: "104650"
     - department: "direction"
@@ -385,6 +409,10 @@ people:
       role: "Assistant Director"
       name: "Andy Madson"
       person_id: "4886"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Andrew Madson"
+      person_id: "ibdbp-andrewmadson"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -501,6 +529,94 @@ people:
       role: "Assistant Lighting Designer"
       name: "James Milkey"
       person_id: "51919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Video and Projection Design by"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Wig Design by"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Gemma Carrington"
+      person_id: "pbp-gemmacarrington"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Beth Goldenberg"
+      person_id: "ibdbp-bethgoldenberg"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Chris Herman"
+      person_id: "17716"
   producers:
     - role: "associate producer"
       name: "Emily Smucker"
@@ -534,13 +650,25 @@ people:
       person_id: "18242"
     - role: "Producer"
       name: "Waxman-Dokton"
-      person_id: "pbp-waxmandokton"
+      person_id: "ibdbp-waxmandokton"
     - role: "Associate Producer"
       name: "Richard &amp; Emily Smucker"
       person_id: "pbp-richardampemilysmucker"
     - role: "Associate Producer"
       name: "Jon Luther"
       person_id: "pbp-jonluther"
+    - role: "Producer"
+      name: "John & Claire Caudwell"
+      person_id: "ibdbp-johnclairecaudwell"
+    - role: "Producer"
+      name: "Viertel Routh Frankel Baruch Group"
+      person_id: "ibdbp-viertelrouthfrankelbaruchgroup"
+    - role: "Producer"
+      name: "Chunsoo Shin/Waxman-Dokton"
+      person_id: "ibdbp-chunsooshinwaxmandokton"
+    - role: "Associate Producer"
+      name: "Richard & Emily Smucker"
+      person_id: "ibdbp-richardemilysmucker"
   crew:
     - role: "production stage manager"
       name: "Kim Vernace"
@@ -605,6 +733,18 @@ people:
     - role: "Marketing Consultant"
       name: "Jeffrey Solis"
       person_id: "54353"
+    - role: "General Manager"
+      name: "Roy Gabay Productions"
+      person_id: "96534"
+    - role: "Stage Manager"
+      name: "Megan J. Schneid"
+      person_id: "ibdbp-meganjschneid"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Patrick Goodwin C.S.A."
+      person_id: "87185"
   orchestra:
     - instrument: "Piano"
       performer: "Bryan Perri"
@@ -645,6 +785,14 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"
       person_id: "91355"
+      chair: null
+    - instrument: "Keyboard, Violin"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dan Urness"
+      person_id: "20761"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1007,7 +1155,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:
@@ -1022,7 +1170,7 @@ awards:
     result: "nominated"
     recipient: "Christopher Curtis"
     recipient_type: "person"
-    person_id: "18052"
+    person_id: "18051"
     productions:
       - "Chaplin"
     production_ids:
@@ -1126,10 +1274,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1224,7 +1372,11 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Jonathan Tunick, Michael Starobin |
 | Associate Conductor | David Gardos |
+| Composer | Christopher Curtis |
+| Lyricist | Christopher Curtis |
 | Music Director | Bryan Perri |
+| Music orchestrated by | Larry Hochman |
+| Musical Director | Bryan Perri |
 | Orchestrations | Larry Hochman |
 | Vocal Arrangements | Bryan Perri |
 | associate musical director | David Gardos |
@@ -1235,7 +1387,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Andy Madson |
+| Assistant Director | Andrew Madson, Andy Madson |
 | Associate Choreographer | Tanya Birl |
 | Choreographer | Warren Carlyle |
 | Director | Warren Carlyle |
@@ -1247,22 +1399,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Beth Goldenberg, Heather Lockard |
 | Assistant Costume Designer | Beth Goldenburg, Heather Lockard |
+| Assistant Lighting Design | James Milkey |
 | Assistant Lighting Designer | James Milkey |
+| Assistant Projection Design | Chris Herman |
 | Assistant to the Costume Designer | Valerie Marcus Ramshur |
+| Associate Costume Design | Amanda Seymour |
 | Associate Costume Designer | Amanda Seymour |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Projection Design | Gemma Carrington, Michael Clark |
 | Associate Projection Designer | Gemma Carrington, Michael Clark |
+| Associate Scenic Design | Edward Pierce, Nick Francone |
 | Associate Scenic Designer | Edward Pierce, Nick Francone |
+| Associate Sound Design | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Associate Wig & Hair Designer | Giovanna Calabretta |
 | Associate Wig Design & Supervisor | Edward J Wilson |
+| Associate Wig Design by | Edward J Wilson |
 | Costume Design | Amy Clark, Martin Pakledinaz |
+| Costume Designer | Amy Clark, Martin Pakledinaz |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Drew Levy, Scott Lehrer |
+| Sound Designer | Drew Levy, Scott Lehrer |
+| Video and Projection Design by | Jon Driscoll |
 | Video/Projection Design | Jon Driscoll |
 | costume designer | Martin Pakledinaz |
 | hair & wig designer | Paul Huntley |
@@ -1276,8 +1445,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jon Luther, Richard &amp; Emily Smucker |
-| Producer | Broadway+Across+America, Chunsoo Shin, John &amp; Claire Caudwell, Rich Entertainment Group, Roy Gabay, The RFBV Group, Waxman-Dokton |
+| Associate Producer | Jon Luther, Richard & Emily Smucker, Richard &amp; Emily Smucker |
+| Producer | Broadway+Across+America, Chunsoo Shin, Chunsoo Shin/Waxman-Dokton, John & Claire Caudwell, John &amp; Claire Caudwell, Rich Entertainment Group, Roy Gabay, The RFBV Group, Viertel Routh Frankel Baruch Group, Waxman-Dokton |
 | associate producer | Emily Smucker |
 | producer | Tom Viertel |
 | producer (bob & mindy rich) | Rich Entertainment Group |
@@ -1290,16 +1459,16 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Mandy Tate |
 | Assistant Stage Manager | Michael Rico Cohen |
-| Casting | Patrick Goodwin, Telsey + Company |
+| Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Bruce Kagel |
-| General Manager | Roy Gabay |
+| General Manager | Roy Gabay, Roy Gabay Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
 | Marketing Consultant | Jeffrey Solis |
-| Press Representative | Chris Boneau, Michael Strassheim, Susanne Tighe |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Michael Strassheim, Susanne Tighe |
 | Production Stage Manager | Kim Vernace |
 | Properties Coordinator | Kathy FabianPropstar |
-| Stage Manager | Megan Schneid |
+| Stage Manager | Megan J. Schneid, Megan Schneid |
 | assistant stage manager | Michael Cohen |
 | casting | Telsey + Company |
 | general manager | Roy Gabay Productions |
@@ -1316,8 +1485,9 @@ No guest appearances recorded.
 | Horn | David Peel |
 | Keyboard | David Gardos |
 | Keyboard Programmer | Randy Cohen |
+| Keyboard, Violin | David Gardos |
 | Piano | Bryan Perri |
-| Trumpet | Daniel Urness |
+| Trumpet | Dan Urness, Daniel Urness |
 | Violin | David Gardos, Erin Benim |
 
 ## Other Credits
@@ -1417,6 +1587,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chaplin-492870): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

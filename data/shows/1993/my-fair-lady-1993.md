@@ -511,10 +511,22 @@ people:
       role: "musical director"
       name: "Jack Lee"
       person_id: "50412"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -587,6 +599,34 @@ people:
       role: "Wig Design"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Design based on Original Designs by"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -606,6 +646,9 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -667,6 +710,15 @@ people:
     - role: "Stage Manager"
       name: "David Hyslop"
       person_id: "21874"
+    - role: "Production Properties Coordinator"
+      name: "Carol Silverman"
+      person_id: "ibdbp-carolsilverman"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1018,6 +1070,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | composer | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 | musical director | Jack Lee |
@@ -1038,11 +1092,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Michael Baldassari |
+| Assistant Sound Design | Jan Nebozenko |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair and Wig Design by | Patrik D Moreton |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design Based on Original Designs | Ralph Koltai |
+| Scenic Design based on Original Designs by | Ralph Koltai |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | Wig Design | Patrik D Moreton |
 | costume designer | Patricia Zipprodt |
 | hair and wig designer | Patrik D Moreton |
@@ -1055,7 +1116,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
 | producer (in association with) | Martin Rabbett |
@@ -1064,13 +1125,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | James Bernardi |
 | Associate Company Manager | Hilary Kieserman |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Frank Lott |
 | General Manager | Charlotte W Wilcox |
-| Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
+| Production Properties Coordinator | Carol Silverman |
 | Production Stage Manager | Maureen F Gibson |
 | Stage Manager | David Hyslop, Peter Wolf |
 | advertising | Inc. Serino Coyne |
@@ -1167,5 +1229,6 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/my-fair-lady-virginia-theatre-vault-0000005237): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-fair-lady-4590): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -147,6 +147,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Joanna Lyppiatt, Liz Essendine, Monica Reed, Lady Saltburn"
+      performer: "Elizabeth Perry"
+      person_id: "29716"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +188,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -212,6 +222,22 @@ people:
       person_id: "93005"
     - department: "design"
       role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Hair Designer"
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
@@ -252,8 +278,15 @@ people:
     - role: "Press Representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "Circle in the Square Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra:
     - instrument: "Entr'acte music performed on the piano"
+      performer: "Don Josephson"
+      person_id: "24001"
+      chair: null
+    - instrument: "Entr'acte music performed on the piano by"
       performer: "Don Josephson"
       person_id: "24001"
       chair: null
@@ -446,6 +479,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Daphne Stillington; Miss Erikson | Linda Noble | Understudy/Swing |
 | Fred; Roland Maule | Jerry Mettner | Understudy/Swing |
 | Garry Essendine | Mart Hulswit | Understudy/Swing |
+| Joanna Lyppiatt, Liz Essendine, Monica Reed, Lady Saltburn | Elizabeth Perry | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -464,6 +498,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | George C Scott |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -475,9 +510,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Ann Roth |
 | hair designer | Lyn Quiyou |
 | lighting designer | Richard Nelson |
@@ -495,6 +534,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Michael Ritchie |
@@ -510,6 +550,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Entr'acte music performed on the piano | Don Josephson |
+| Entr'acte music performed on the piano by | Don Josephson |
 
 ## Other Credits
 
@@ -555,4 +596,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/present-laughter-4180): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

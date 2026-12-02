@@ -132,6 +132,22 @@ people:
       performer: "Pat McInerney"
       person_id: "86833"
       chair: null
+    - instrument: "Guitar, Mando, Vocals"
+      performer: "Lee Satterfield"
+      person_id: "65723"
+      chair: null
+    - instrument: "Keyboards, Vocals"
+      performer: "James Hooker"
+      person_id: "51660"
+      chair: null
+    - instrument: "Bass, Cello, Vocals"
+      performer: "Ron de la Vega"
+      person_id: "pbp-rondelavega"
+      chair: null
+    - instrument: "Guitar, Vocals"
+      performer: "Nanci Griffith"
+      person_id: "83401"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -262,11 +278,15 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Ron de la Vega |
+| Bass, Cello, Vocals | Ron de la Vega |
 | Cello | Ron de la Vega |
 | Drums | Fran Breen |
 | Electric Guitar | Doug Lancio |
 | Guitar | Lee Satterfield, Nanci Griffith |
+| Guitar, Mando, Vocals | Lee Satterfield |
+| Guitar, Vocals | Nanci Griffith |
 | Keyboard | James Hooker |
+| Keyboards, Vocals | James Hooker |
 | Percussion | Pat McInerney |
 | bass, cello, vocals | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | drums | Fran Breen |
@@ -315,3 +335,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nanci-griffith-on-broadway-4565): opening-night credits, orchestra and understudies.

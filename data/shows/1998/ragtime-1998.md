@@ -870,6 +870,90 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Albert Christmas"
+      person_id: "pbp-albertchristmas"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sherry Boone"
+      person_id: "99812"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Susan Burk"
+      person_id: "pbp-susanburk"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Demby Cain"
+      person_id: "79314"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Barry Fleming"
+      person_id: "93746"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jacquelyn Hodges"
+      person_id: "pbp-jacquelynhodges"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Janice Lorraine"
+      person_id: "ibdbp-janicelorraine"
+      covers: null
+      start: null
+      end: null
+    - character: "Evelyn Nesbit"
+      performer: "Amy Bodnar"
+      person_id: "4340"
+      covers: null
+      start: null
+      end: null
+    - character: "Pas de Deux"
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Roberta Duchak"
+      person_id: "pbp-robertaduchak"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "Lovena Fox"
+      person_id: "pbp-lovenafox"
+      covers: null
+      start: null
+      end: null
+    - character: "J. P. Morgan, Judge"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      covers: null
+      start: null
+      end: null
+    - character: "Pas de Deux"
+      performer: "Allyson Tucker"
+      person_id: "3907"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother"
+      performer: "Ann Van Cleave"
+      person_id: "5450"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -929,12 +1013,36 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Dance music arranged by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stephen Flaherty"
+      person_id: "101263"
     - department: "writing"
       role: "source material (based on novel)"
       name: "E L Doctorow"
       person_id: "26148"
     - department: "writing"
       role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -991,6 +1099,10 @@ people:
       person_id: "56244"
     - department: "direction"
       role: "Additional Fight Staging"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Additional fight staging by"
       name: "BH Barry"
       person_id: "7994"
     - department: "design"
@@ -1097,6 +1209,30 @@ people:
       role: "Assistant Costume Design"
       name: "Nancy Granfield"
       person_id: "pbp-nancygranfield"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "\"U.S.\" Livent Inc."
@@ -1104,6 +1240,9 @@ people:
     - role: "Producer"
       name: "Livent, Inc."
       person_id: "pbp-liventinc"
+    - role: "Producer"
+      name: "Livent (U.S.) Inc."
+      person_id: "ibdbp-liventusinc"
   crew:
     - role: "casting"
       name: "Beth Russell"
@@ -1174,6 +1313,12 @@ people:
     - role: "Assistant Production Manager"
       name: "Corin Gutteridge"
       person_id: "19760"
+    - role: "General Manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "Casting"
+      name: "Arnold Mungioli"
+      person_id: "ibdbp-arnoldmungioli"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Bill Meredith"
@@ -1318,6 +1463,18 @@ people:
     - instrument: "Violin"
       performer: "Ella Rutkovsky"
       person_id: "29871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Chris Cardona"
+      person_id: "ibdbp-chriscardona"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bob Renino"
+      person_id: "12127"
+      chair: null
+    - instrument: "Drums"
+      performer: "Marty Morell"
+      person_id: "ibdbp-martymorell"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2812,10 +2969,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2958,17 +3115,24 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charles S. Whitman; Harry Houdini | Colton Green | Understudy/Swing |
 | Emma Goldman | Anne L Nathan | Understudy/Swing |
 | Evelyn Nesbit | Elisa Heinsohn | Understudy/Swing |
+| Evelyn Nesbit | Amy Bodnar | Understudy/Swing |
 | Evelyn Nesbit | Jamie Chandler Torns | Understudy/Swing |
 | Father; Foreman; Trolley Conductor | Rod Campbell | Understudy/Swing |
 | Harry Houdini; Mother's Younger Brother | Jeffrey Kuhn | Understudy/Swing |
 | Harry Houdini; Mother's Younger Brother | Joe Langworth | Understudy/Swing |
 | Henry Ford; Tateh; Willie Conklin | Bruce Winant | Understudy/Swing |
+| J. P. Morgan, Judge | Gordon Stanley | Understudy/Swing |
+| Mother | Ann Van Cleave | Understudy/Swing |
 | Mother | Anne Kanengeiser | Understudy/Swing |
 | Mother | Patty Goble | Understudy/Swing |
+| Mother | Roberta Duchak | Understudy/Swing |
 | Mother's Younger Brother | Joe Locarro | Understudy/Swing |
+| Pas de Deux | Allyson Tucker | Understudy/Swing |
+| Pas de Deux | Bernard Dotson | Understudy/Swing |
 | Sarah | Angela Teek | Understudy/Swing |
 | Sarah | Monica L Richards | Understudy/Swing |
 | Sarah | Orgena Rose | Understudy/Swing |
+| Sarah | Lovena Fox | Understudy/Swing |
 | Sarah's Friend | Sondra M Bonitto | Understudy/Swing |
 | Sarah's Friend | Darlene Bel Grayson | Understudy/Swing |
 | Swing | Dioni Michelle Collins | Understudy/Swing |
@@ -2982,6 +3146,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Tateh | Jim Corti | Understudy/Swing |
 | The Little Boy | Pierce Cravens | Understudy/Swing |
 | The Little Girl | Nicole Dos Santos | Understudy/Swing |
+| Understudy/Swing | Michael Demby Cain | Understudy/Swing |
+| Understudy/Swing | Robert Barry Fleming | Understudy/Swing |
+| Understudy/Swing | Sherry Boone | Understudy/Swing |
+| Understudy/Swing | Janice Lorraine | Understudy/Swing |
+| Understudy/Swing | Albert Christmas | Understudy/Swing |
+| Understudy/Swing | Jacquelyn Hodges | Understudy/Swing |
+| Understudy/Swing | Susan Burk | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3049,12 +3220,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | James Moore |
+| Composer | Stephen Flaherty |
 | Conductor | David Loud |
 | Dance Music Arrangements | David Krane |
+| Dance music arranged by | David Krane |
+| Lyricist | Lynn Ahrens |
 | Music Orchestrator | William David Brohn |
+| Music orchestrated by | William David Brohn |
 | Musical Director | David Loud |
 | Musical Supervisor | Jeffrey Huard |
 | Vocal Arrangements | Stephen Flaherty |
+| Vocal arrangements by | Stephen Flaherty |
 | associate conductor | "i" James Moore |
 | composer | Stephen Flaherty |
 | conductor | David Loud |
@@ -3068,6 +3244,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Fight Staging | BH Barry |
+| Additional fight staging by | BH Barry |
 | Associate Choreographer | Willie Rosario |
 | Associate Resident Director | Stafford Arima, Tara Young |
 | Director | Frank Galati |
@@ -3092,9 +3269,14 @@ No guest appearances recorded.
 | Associate Scenic Design | Randi Savoy |
 | Associate Sound Design | Christopher Jordan, Peter Hylenski |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projection Programmer | Paul Vershbow |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | assistant costume designer | Hyun Joo Kim |
 | assistant lighting designer | Edward Pierce |
 | associate costume designer | Janet Grant |
@@ -3110,7 +3292,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Livent, Inc. |
+| Producer | Livent (U.S.) Inc., Livent, Inc. |
 | producer | "U.S." Livent Inc. |
 
 ## Stage Crew
@@ -3120,9 +3302,9 @@ No guest appearances recorded.
 | Assistant Production Manager | Corin Gutteridge |
 | Assistant Stage Manager | Bernita Robinson, Robbie Young |
 | Associate Company Manager | Ken Davenport |
-| Casting | Arnold J. Mungioli, Beth Russell |
+| Casting | Arnold J. Mungioli, Arnold Mungioli, Beth Russell |
 | Company Manager | Jim Brandeberry |
-| General Manager | Frank Scardino |
+| General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Ian Rand |
 | New York Press Representative | Mary Bryant, Wayne Wolfe |
 | Production Manager | Peter W Lamb |
@@ -3141,10 +3323,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Robert Renino |
+| Bass | Bob Renino, Robert Renino |
 | Cello | Jenny Langham, Vivian Israel |
 | Clarinet/E. Flat Clarinet | Owen Kotler |
-| Drums | Marty Morrell |
+| Drums | Marty Morell, Marty Morrell |
 | Flute/Alto Sax/Soprano Sax/ Bass Clarinet | Vincent DellaRocca |
 | Flute/Piccolo | Brian Miller |
 | French Horns | Lisa Pike, Paul Riggio |
@@ -3155,7 +3337,7 @@ No guest appearances recorded.
 | Trumpet | Christian Jaudes, Jeffrey Kievit |
 | Tuba/Baritone Horn | Earl McIntyre |
 | Viola | Richard Clark, Susan Follari |
-| Violin | Blair Lawhead, Cecelia Hobbs Gardner, Christopher Cardona, Ella Rutkovsky, Lesa Terry |
+| Violin | Blair Lawhead, Cecelia Hobbs Gardner, Chris Cardona, Christopher Cardona, Ella Rutkovsky, Lesa Terry |
 | bass | Bob Renino |
 | cello | Jenny Langham |
 | clarinet/e. flat clarinet | Owen Kotler |
@@ -3299,6 +3481,7 @@ At a worker's hall, Younger Brother hears Emma speak passionately about a textil
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ragtime (musical)](https://en.wikipedia.org/wiki/Ragtime_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ragtime-4843): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

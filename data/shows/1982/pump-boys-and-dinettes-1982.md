@@ -152,10 +152,22 @@ people:
       role: "composer/lyricist (additional)"
       name: "John Schimmel"
       person_id: "58516"
+    - department: "music"
+      role: "Composer"
+      name: "Pump Boys and Dinettes"
+      person_id: "pbp-pumpboysanddinettes"
+    - department: "music"
+      role: "Lyricist"
+      name: "Pump Boys and Dinettes"
+      person_id: "pbp-pumpboysanddinettes"
     - department: "writing"
       role: "bookwriter"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Pump Boys and Dinettes"
+      person_id: "pbp-pumpboysanddinettes"
     - department: "design"
       role: "sound designer"
       name: "Bill Dreisbach"
@@ -192,6 +204,26 @@ people:
       role: "Sound Design"
       name: "Bill Dreisbach"
       person_id: "11107"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Doug Johnson"
+      person_id: "25588"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Nowak"
+      person_id: "18128"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Buchholz"
+      person_id: "36328"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bill Dreisbach"
+      person_id: "11107"
   producers:
     - role: "producer"
       name: "Max Weitzenhoffer"
@@ -214,6 +246,9 @@ people:
     - role: "Producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -245,6 +280,9 @@ people:
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
+    - role: "General Manager"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,10 +414,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -450,6 +488,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Pump Boys and Dinettes |
+| Lyricist | Pump Boys and Dinettes |
 | composer/lyricist | Jim Wann |
 | composer/lyricist (additional) | John Schimmel |
 
@@ -462,9 +502,13 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia McGourty |
+| Costume Designer | Patricia McGourty |
 | Lighting Design | Fred Buchholz |
+| Lighting Designer | Fred Buchholz |
 | Scenic Design | Christopher Nowak, Doug Johnson |
+| Scenic Designer | Christopher Nowak, Doug Johnson |
 | Sound Design | Bill Dreisbach |
+| Sound Designer | Bill Dreisbach |
 | costume designer | Patricia McGourty |
 | lighting designer | Fred Buchholz |
 | scenic designer | Christopher Nowak |
@@ -474,7 +518,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Kate Studley, Louis Busch Hager, Marilyn Strauss, Max Weitzenhoffer, The+Dodgers, Warner Theatre Productions, Inc. |
+| Producer | Dodger Productions, Kate Studley, Louis Busch Hager, Marilyn Strauss, Max Weitzenhoffer, The+Dodgers, Warner Theatre Productions, Inc. |
 | producer | Max Weitzenhoffer |
 
 ## Stage Crew
@@ -483,7 +527,7 @@ No direction and choreography credits recorded.
 | --- | --- |
 | Advertising | Interart |
 | Assistant Stage Manager | Lucia Schliessmann |
-| General Manager | David, Strong, Warner, Inc. |
+| General Manager | David, Strong, Warner, Inc., Dodger Productions |
 | General Press Representative | Hunt / Pucci Associates |
 | Stage Manager | Mo Donley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -554,5 +598,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pump Boys and Dinettes](https://en.wikipedia.org/wiki/Pump_Boys_and_Dinettes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pump-boys-and-dinettes-4161): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

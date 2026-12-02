@@ -182,6 +182,18 @@ people:
       role: "Musical Supervisor"
       name: "Larry White"
       person_id: "64824"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ron Thronson"
+      person_id: "95699"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Alf Clausen"
+      person_id: "2827"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ron Thronson"
+      person_id: "95699"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Lynne Morris"
@@ -196,6 +208,10 @@ people:
       person_id: "91521"
     - department: "direction"
       role: "Choreographer"
+      name: "Lynne Morris"
+      person_id: "70509"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Lynne Morris"
       person_id: "70509"
     - department: "design"
@@ -220,6 +236,18 @@ people:
       person_id: "76093"
     - department: "design"
       role: "Lighting Design"
+      name: "Paul Sullivan"
+      person_id: "88034"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Kimmel"
+      person_id: "1858"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Paul Sullivan"
       person_id: "88034"
   producers:
@@ -254,6 +282,9 @@ people:
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "Production Stage Manager"
+      name: "Donald W Christy"
+      person_id: "24394"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,6 +421,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Toni Shearer |
+| Lyricist | Ron Thronson |
+| Music orchestrated by | Alf Clausen |
 | Musical Director | Larry White |
 | Musical Supervisor | Larry White |
 | Orchestrator | Alf Clausen |
@@ -405,6 +438,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Lynne Morris |
 | Director | Ray Golden |
+| Musical Staging | Lynne Morris |
 | choreographer (musical staging) | Lynne Morris |
 | director | Ray Golden |
 
@@ -413,8 +447,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary McKinley |
+| Costume Designer | Mary McKinley |
 | Lighting Design | Paul Sullivan |
+| Lighting Designer | Paul Sullivan |
 | Scenic Design | Alan Kimmel |
+| Scenic Designer | Alan Kimmel |
 | costume designer | Mary McKinley |
 | lighting designer | Paul Sullivan |
 | scenic designer | Alan Kimmel |
@@ -433,7 +470,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Max Eisen, Milly Schoenbaum |
-| Production Stage Manager | Donald Christy |
+| Production Stage Manager | Donald Christy, Donald W Christy |
 | press representative | Milly Schoenbaum |
 | production stage manager | Donald W Christy |
 
@@ -488,4 +525,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mother-earth-2966): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

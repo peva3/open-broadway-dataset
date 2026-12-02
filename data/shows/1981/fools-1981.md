@@ -151,6 +151,10 @@ people:
       role: "Incidental Music"
       name: "John Rubinstein"
       person_id: "58464"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Rubinstein"
+      person_id: "58464"
     - department: "writing"
       role: "playwright"
       name: "Neil Simon"
@@ -197,6 +201,22 @@ people:
       person_id: "103653"
     - department: "design"
       role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
       name: "John D Quaglia"
       person_id: "57215"
   producers:
@@ -255,6 +275,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,6 +423,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Rubinstein |
+| Incidental music by | John Rubinstein |
 | composer (incidental music) | John Rubinstein |
 
 ## Direction and Choreography
@@ -411,9 +438,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | John D Quaglia |
+| Hair Designer | John D Quaglia |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | costume designer | Patricia Zipprodt |
 | hair designer | John D Quaglia |
 | lighting designer | Tharon Musser |
@@ -430,12 +461,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Jeff Abbott |
 | Associate General Manager | Bruce Birkenhead |
 | Casting | TNI Casting |
 | General Manager | Jose Véga |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Martin Herzer |
 | Stage Manager | Cathy B Blaser |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -505,4 +536,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fools (play)](https://en.wikipedia.org/wiki/Fools_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fools-4107): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

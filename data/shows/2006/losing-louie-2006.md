@@ -130,6 +130,10 @@ people:
       role: "Playwright"
       name: "Simon Mendes da Costa"
       person_id: "pbp-simonmendesdacosta"
+    - department: "writing"
+      role: "Writer"
+      name: "Simon Mendes da Costa"
+      person_id: "pbp-simonmendesdacosta"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -194,6 +198,22 @@ people:
       role: "Director of Artistic Operations"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -248,6 +268,38 @@ people:
       person_id: "112317"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshi Tanokura"
+      person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jennifer Robin Arnold"
+      person_id: "54592"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Ryan Rumery"
       person_id: "97556"
   producers:
@@ -330,6 +382,33 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,6 +588,10 @@ No music credits recorded.
 | Director of Development | Jill Turner Lloyd |
 | Director of Marketing | Debra Waxman Pilla |
 | Hampstead Theatre Production Director | Robin Lefèvre |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra A Waxman |
 | assistant director | Michael Goldfried |
 | director | Jerry Zaks |
 | mtc director of artistic development | Paige Evans |
@@ -520,14 +603,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Design | Ryan Rumery |
 | Assistant Sound Designer | Ryan Rumery |
+| Associate Costume Design | Jennifer Robin Arnold |
 | Associate Costume Designer | Jennifer Arnold |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant sound designer | Ryan Rumery |
 | associate costume designer | Jennifer Robin Arnold |
 | associate lighting designer | John Viesta |
@@ -549,11 +640,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Lindsey Sag |
+| Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
 | General Manager | Florie Seery |
-| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Heath Schwartz, Jim Byk |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Jim Byk |
+| MTC General Manager | Florie Seery |
+| MTC Production Manager | Ryan McMahon |
+| Press Associate | Aaron Meier, Heath Schwartz, Jim Byk |
 | Production Manager | Ryan McMahon |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | David H Lurie |
@@ -625,4 +720,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/losing-louie-432540): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

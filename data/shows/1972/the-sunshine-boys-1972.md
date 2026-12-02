@@ -139,6 +139,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ben Silverman"
+      performer: "John Batiste"
+      person_id: "56862"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie Clark"
+      performer: "Arny Freeman"
+      person_id: "6764"
+      covers: null
+      start: null
+      end: null
+    - character: "Registered Nurse"
+      performer: "Rosetta LeNoire"
+      person_id: "96322"
+      covers: null
+      start: null
+      end: null
+    - character: "Sketch Nurse"
+      performer: "Sandra O'Neil"
+      person_id: "pbp-sandraoneil"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Silverman"
+      performer: "Jeremy Stevens"
+      person_id: "54756"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -162,6 +192,10 @@ people:
       role: "Director"
       name: "Alan Arkin"
       person_id: "1751"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ted Chapin"
+      person_id: "pbp-tedchapin"
     - department: "design"
       role: "costume designer"
       name: "Albert Wolsky"
@@ -194,6 +228,18 @@ people:
       role: "Hair Design"
       name: "John D Quaglia"
       person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert Lundell"
+      person_id: "63571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -231,7 +277,7 @@ people:
       person_id: "59334"
     - role: "Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
@@ -256,6 +302,15 @@ people:
     - role: "Casting"
       name: "Otto &amp; Windsor"
       person_id: "pbp-ottoampwindsor"
+    - role: "Casting"
+      name: "Otto  Windsor"
+      person_id: "86337"
+    - role: "Advertising"
+      name: "Matthew Serino"
+      person_id: "76770"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -407,10 +462,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -465,9 +520,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Al Lewis | Clement Fowler | Understudy/Swing |
+| Ben Silverman | Jeremy Stevens | Understudy/Swing |
+| Ben Silverman | John Batiste | Understudy/Swing |
 | Eddie; Patient | George Rando | Understudy/Swing |
 | Registered Nurse | Cynthia Belgrave | Understudy/Swing |
+| Registered Nurse | Rosetta LeNoire | Understudy/Swing |
 | Sketch Nurse | Darlene Parks | Understudy/Swing |
+| Sketch Nurse | Sandra O'Neil | Understudy/Swing |
+| Willie Clark | Arny Freeman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -495,6 +555,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ted Chapin |
 | Director | Alan Arkin |
 | assistant to the director | Theodore S Chapin |
 | director | Alan Arkin |
@@ -504,9 +565,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Hair Design | John D Quaglia |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert Lundell |
 | costume designer | Albert Wolsky |
 | hair designer | John Quaglia |
 | lighting designer | Tharon Musser |
@@ -524,9 +588,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Advertising | Ingram Ash, Matthew Serino, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | James Bernardi |
-| Casting | Otto &amp; Windsor |
+| Casting | Otto  Windsor, Otto &amp; Windsor |
 | General Manager | Jose Véga |
 | Press Representative | Cheryl Sue Dolby, Harvey B Sabinson, Solters / Sabinson / Roskin Inc. |
 | Stage Manager | James Bernardi, Joe Calvan, Tom Porter |
@@ -597,5 +661,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sunshine Boys](https://en.wikipedia.org/wiki/The_Sunshine_Boys) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sunshine-boys-broadhurst-theatre-vault-0000002030): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-sunshine-boys-3160): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

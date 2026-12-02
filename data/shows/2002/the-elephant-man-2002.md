@@ -194,6 +194,10 @@ people:
       role: "composer (incidental music)"
       name: "Philip Glass"
       person_id: "89724"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Philip Glass"
+      person_id: "89724"
     - department: "writing"
       role: "playwright"
       name: "Bernard Pomerance"
@@ -286,6 +290,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Duncan Edwards"
       person_id: "25927"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Shapiro"
+      person_id: "22269"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ADI Group"
+      person_id: "pbp-adigroup"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Swayze"
+      person_id: "pbp-davidswayze"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Cherie Trotter"
+      person_id: "17478"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "associate producer"
       name: "Alexander Fraser"
@@ -323,6 +367,9 @@ people:
     - role: "Associate Producer"
       name: "Alexander Fraser"
       person_id: "2620"
+    - role: "Associate Producer"
+      name: "Ken Denison"
+      person_id: "pbp-kendenison"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -393,6 +440,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -574,10 +630,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -656,6 +712,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Philip Glass |
 | composer (incidental music) | Philip Glass |
 
 ## Direction and Choreography
@@ -672,14 +729,23 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Designer | Penny Jacobus |
 | Assistant Sound Designer | Duncan Edwards |
+| Associate Costume Design | Cherie Trotter |
 | Associate Costume Designer | Cherie Trotter |
+| Associate Scenic Design | David Swayze |
 | Associate Scenic Designer | David Swayze |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair and Wig Design | Robert Charles Vallance |
+| Hair and Wig Design by | Robert Charles Vallance |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Projection Design | Michael Clark |
+| Projection Designer | Michael Clark |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | ADI Group, David F Shapiro |
+| Sound Designer | ADI Group, David Shapiro |
 | associate costume designer | Cherie Trotter |
 | associate scenic designer | George Cardin |
 | costume designer | Santo Loquasto |
@@ -692,7 +758,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alexander Fraser |
+| Associate Producer | Alexander Fraser, Ken Denison |
 | MTC Executive Producer | Barry Grove |
 | Producer | ACT Productions, Bob Boyett, David Aukin, Joan Stein, Manhattan+Theatre+Club, Steve Martin, Waxman Williams Entertainment |
 | associate producer | Alexander Fraser |
@@ -703,15 +769,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Stuart Levy |
 | Associate Company Manager | Heidi Neven |
 | Associate General Manager | David Auster |
-| Casting | Ilene Starger |
+| Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Elie Landau |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
 | advertising | Inc. Serino Coyne |
@@ -803,6 +869,7 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would �
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-elephant-man-royale-theatre-vault-0000010184): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-elephant-man-13289): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

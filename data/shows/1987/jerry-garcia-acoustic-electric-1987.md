@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Lighting Director"
+      name: "Candace Brightman"
+      person_id: "14114"
     - department: "design"
       role: "lighting designer"
       name: "Candace Brightman"
@@ -49,7 +53,13 @@ people:
     - role: "producer"
       name: "Bill Graham"
       person_id: "11137"
-  crew: []
+    - role: "Producer"
+      name: "Bill Graham"
+      person_id: "11137"
+  crew:
+    - role: "Production Manager"
+      name: "Peter Barsotti"
+      person_id: "ibdbp-peterbarsotti"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -93,7 +103,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -157,7 +166,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Lighting Director | Candace Brightman |
 
 ## Design
 
@@ -169,11 +180,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Bill Graham |
 | producer | Bill Graham |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Peter Barsotti |
 
 ## Orchestra
 
@@ -204,7 +218,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -216,3 +229,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jerry-garcia-acoustic-and-electric-4481): opening-night credits, orchestra and understudies.

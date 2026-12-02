@@ -353,6 +353,10 @@ people:
       role: "Playwright"
       name: "Gore Vidal"
       person_id: "41374"
+    - department: "writing"
+      role: "Writer"
+      name: "Gore Vidal"
+      person_id: "41374"
     - department: "direction"
       role: "director"
       name: "Michael Wilson"
@@ -441,6 +445,62 @@ people:
       role: "Assistant Projection Designer"
       name: "Dan Scully"
       person_id: "20743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Dan Scully"
+      person_id: "20743"
   producers:
     - role: "associate producer"
       name: "Stephanie Rosenberg"
@@ -526,6 +586,24 @@ people:
     - role: "Assistant Producer"
       name: "Michael Crea"
       person_id: "78554"
+    - role: "Producer"
+      name: "Universal Pictures Stage Productions"
+      person_id: "ibdbp-universalpicturesstageproductions"
+    - role: "Producer"
+      name: "Barbara Manocherian/Michael Palitz"
+      person_id: "ibdbp-barbaramanocherianmichaelpalitz"
+    - role: "Producer"
+      name: "Ken Mahoney/The Broadway Consortium"
+      person_id: "ibdbp-kenmahoneythebroadwayconsortium"
+    - role: "Producer"
+      name: "Larry Hirschhorn/Bennu Productions"
+      person_id: "ibdbp-larryhirschhornbennuproductions"
+    - role: "Producer"
+      name: "Paul Boskind and Martian Entertainment"
+      person_id: "ibdbp-paulboskindandmartianentertainment"
+    - role: "Producer"
+      name: "Mark S. Golub & David S. Golub"
+      person_id: "ibdbp-marksgolubdavidsgolub"
   crew:
     - role: "general manager richards / climan, inc."
       name: "Tamar Climan"
@@ -568,10 +646,28 @@ people:
       person_id: "53109"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Website Design and Online Marketing Strategy"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "Interactive Marketing"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Interactive Marketing"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -766,10 +862,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -881,20 +977,34 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design | Dan Scully |
 | Assistant Projection Designer | Dan Scully |
+| Assistant Scenic Design | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Projection Design | C. Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
+| Associate Scenic Design | Aimee B Dombo |
 | Associate Scenic Designer | Aimee B Dombo |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music/Sound Design | John Gromada |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
+| Sound Designer | John Gromada |
 | associate scenic designer | Aimee B Dombo |
 | costume designer | Ann Roth |
 | lighting designer | Kenneth Posner |
@@ -907,7 +1017,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Stephanie Rosenberg |
-| Producer | Andy Sandberg, Barbara Manocherian, Bennu Productions, Carl Moellenberg, Cricket Hooper Jiranek, Fifty Church Street Productions, Harold Thau, INFINITY Stages, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Mahoney, Larry Hirschhorn, Mark S. Golub &amp; David S. Golub, Martian Entertainment, Michael Palitz, Patty Baker, Paul Boskind, Rick Costello, Stewart F. Lane/Bonnie Comley, The Broadway Consortium, Universal Theatrical Group, Wendy Federman, Will Trice |
+| Producer | Andy Sandberg, Barbara Manocherian, Barbara Manocherian/Michael Palitz, Bennu Productions, Carl Moellenberg, Cricket Hooper Jiranek, Fifty Church Street Productions, Harold Thau, INFINITY Stages, Jeffrey Richards, Jerry Frankel, Kathleen K Johnson, Ken Mahoney, Ken Mahoney/The Broadway Consortium, Larry Hirschhorn, Larry Hirschhorn/Bennu Productions, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Martian Entertainment, Michael Palitz, Patty Baker, Paul Boskind, Paul Boskind and Martian Entertainment, Rick Costello, Stewart F. Lane/Bonnie Comley, The Broadway Consortium, Universal Pictures Stage Productions, Universal Theatrical Group, Wendy Federman, Will Trice |
 | associate producer | Stephanie Rosenberg |
 | producer | Will Trice |
 
@@ -918,10 +1028,13 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Casting | Telsey + Company, William Cantler |
 | Company Manager | Brig Berney |
+| General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Ryan Hallett, Thomas Raynor |
+| Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows, Christopher Pineda |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Jeffrey Richards Associates, Ryan Hallett, Thomas Raynor |
 | Production Stage Manager | Matthew Farrell |
 | Stage Manager | Jason Brouillard, Kenneth J McGee |
+| Website Design and Online Marketing Strategy | Situation Interactive |
 | Website Design/Online Marketing Strategy | Serino Coyne |
 | general manager richards / climan, inc. | Tamar Climan |
 
@@ -983,5 +1096,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gore-vidals-the-best-man-491515): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

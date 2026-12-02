@@ -57,6 +57,10 @@ people:
       role: "Director"
       name: "David Bar Katz"
       person_id: "pbp-davidbarkatz"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ken Roberson"
+      person_id: "63223"
     - department: "design"
       role: "scenic designer"
       name: "Douglas Stein"
@@ -97,6 +101,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Joe Saint"
       person_id: "pbp-joesaint"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jan Kroeze"
+      person_id: "52404"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Elaine McCarthy"
+      person_id: "28909"
   producers:
     - role: "producer"
       name: "Gregory Mosher"
@@ -165,6 +189,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Advertising Illustration by"
+      name: "Ward Sutton"
+      person_id: "ibdbp-wardsutton"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,10 +432,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -458,6 +491,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | David Bar Katz |
+| Musical Staging | Ken Roberson |
 | choreographer (musical staging) | Ken Roberson |
 
 ## Design
@@ -466,9 +500,14 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Joe Saint |
 | Associate Projection Design | Elaine J McCarthy |
+| Associate Projection Designer | Elaine McCarthy |
 | Lighting Design | Jan Kroeze |
+| Lighting Designer | Jan Kroeze |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Scenic Designer | Douglas Stein |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | associate projection designer | Elaine McCarthy |
 | lighting designer | Jan Kroeze |
 | projection designer | Wendall K Harrington |
@@ -486,13 +525,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Advertising Illustration by | Ward Sutton |
 | Assistant Stage Manager | Maximo Torres |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Cole |
 | Marketing | FourFront, Inc. |
 | Personal Publicity for Mr. Leguizamo | Ina Treciokas, Kelly Bush |
-| Press Representative | Bill Evans &amp; Associates, Jim Randolph, Jonathan Schwartz |
+| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Jim Randolph, Jonathan Schwartz |
 | Production Stage Manager | Pat Sosnow |
 | advertising | Inc. Spotco |
 | assistant stage manager | Maximo Torres |
@@ -572,6 +612,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/freak-cort-theatre-vault-0000003481): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/freak-4846): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -280,6 +280,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Pura Vicario"
+      performer: "René M Ceballos"
+      person_id: "92264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -303,6 +309,10 @@ people:
       role: "Conductor"
       name: "Steve Sandberg"
       person_id: "101586"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Telson"
+      person_id: "12165"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Gabriel García Márquez"
@@ -415,6 +425,42 @@ people:
       role: "Assistant Sound Design"
       name: "Jason P Krueger"
       person_id: "53169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Barreca"
+      person_id: "ibdbp-christopherbarreca"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kis Knekt"
+      person_id: "pbp-kisknekt"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Trui Malten"
+      person_id: "pbp-truimalten"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason Kruegar"
+      person_id: "53146"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -488,7 +534,7 @@ people:
       chair: null
     - instrument: "Drums"
       performer: "Leroy Clouden"
-      person_id: "pbp-leroyclouden"
+      person_id: "ibdbp-leroyclouden"
       chair: null
     - instrument: "Electric/ Acoustic Bass"
       performer: "Gary Haase"
@@ -509,6 +555,18 @@ people:
     - instrument: "Trombone"
       performer: "Dan Reagan"
       person_id: "pbp-danreagan"
+      chair: null
+    - instrument: "Piano/Synthesizer"
+      performer: "Steve Sandberg"
+      person_id: "101586"
+      chair: null
+    - instrument: "Bass"
+      performer: "Gary Haase"
+      person_id: "37709"
+      chair: null
+    - instrument: "Piano by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -775,10 +833,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -856,6 +914,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Divina; Flora; Margot | Marianne Filali | Understudy/Swing |
 | Father Amador | Nelson Roberto Landrieu | Understudy/Swing |
 | Pura Vicario | René Ceballos | Understudy/Swing |
+| Pura Vicario | René M Ceballos | Understudy/Swing |
 | Santiago Nasar | Julio Monge | Understudy/Swing |
 
 ## Cast Replacements
@@ -870,6 +929,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bob Telson |
 | Conductor | Steve Sandberg |
 | Musical Director | Steve Sandberg |
 | composer | Bob Telson |
@@ -899,12 +959,18 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Veronica Worts |
 | Assistant Lighting Design | David Lander |
-| Assistant Sound Design | Jason P Krueger |
+| Assistant Scenic Design | Kis Knekt, Trui Malten |
+| Assistant Sound Design | Jason Kruegar, Jason P Krueger |
+| Associate Scenic Design | Zhanna Gurvich |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair Design | Linda Rice |
 | Lighting Design | Beverly Emmons, Jules Fisher |
+| Lighting Designer | Beverly Emmons, Jules Fisher |
 | Scenic Design | Christopher Barecca |
+| Scenic Designer | Christopher Barreca |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | Toni Leslie James |
 | lighting designer | Jules Fisher |
 | scenic designer | Christopher Barecca |
@@ -944,11 +1010,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Accordion | Yury Lemeshev |
+| Bass | Gary Haase |
 | Drums | Leroy Clouden |
 | Electric/ Acoustic Bass | Gary Haase |
 | Guitar | Dominic Kanza |
 | Percussion | Cyro Baptista, Roger Squitero |
+| Piano by | Steinway & Sons |
 | Piano/ Synthesizer | Steve Sandberg |
+| Piano/Synthesizer | Steve Sandberg |
 | Trombone | Dan Reagan |
 
 ## Other Credits
@@ -1031,6 +1100,7 @@ In a small town in South America, Bayardo San Roman, a newly married man rejects
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chronicle of a Death Foretold (musical)](https://en.wikipedia.org/wiki/Chronicle_of_a_Death_Foretold_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chronicle-of-a-death-foretold-4302): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

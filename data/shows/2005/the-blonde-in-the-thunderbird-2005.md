@@ -61,6 +61,14 @@ people:
       role: "Orchestrations"
       name: "Doug Walter"
       person_id: "25622"
+    - department: "music"
+      role: "Musical Director"
+      name: "Doug Walter"
+      person_id: "25622"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Walter"
+      person_id: "25622"
     - department: "writing"
       role: "source material (based on books)"
       name: "Suzanne Somers"
@@ -113,6 +121,22 @@ people:
       role: "Assistant Lighting Designer/Programmer"
       name: "Bennett Horowitz"
       person_id: "pbp-bennetthorowitz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Ball"
+      person_id: "95348"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Ball"
+      person_id: "95348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Ludwig"
+      person_id: "94459"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Mooney"
+      person_id: "pbp-mooney"
   producers:
     - role: "producer"
       name: "Alan Hamel"
@@ -160,6 +184,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "The Sprecher Organization"
+      person_id: "103921"
+    - role: "General Manager"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -279,7 +315,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Doug Walter |
 | Orchestrations | Doug Walter |
+| Orchestrator | Doug Walter |
 | composer | Ken Welch |
 | composer/lyricist (original) | Mitzie Welch |
 | lyricist | Ken Welch |
@@ -298,9 +336,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Designer/Programmer | Bennett Horowitz |
 | Hair Design | Mooney |
+| Hair Designer | Mooney |
 | Lighting Design | Roger Ball |
+| Lighting Designer | Roger Ball |
 | Scenic Design | Roger Ball |
+| Scenic Designer | Roger Ball |
 | Sound Design | Robert Ludwig |
+| Sound Designer | Robert Ludwig |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | sound designer | Robert Ludwig |
 
@@ -315,11 +357,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Apprentice Company Manager | David Van+Zyll+de+Jong |
-| General Manager | Peter Bogyo |
+| General Manager | Ben Sprecher, Peter Bogyo, The Sprecher Organization |
 | General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Robert Bennett |
 | advertising | Inc. Serino Coyne |
 | general manager | The Sprecher Organization |
@@ -393,4 +435,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-blonde-in-the-thunderbird-394734): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

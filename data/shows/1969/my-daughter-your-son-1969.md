@@ -133,6 +133,10 @@ people:
       role: "Director"
       name: "Larry Arrick"
       person_id: "64638"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jane Becker"
+      person_id: "52476"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -155,6 +159,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Harvey"
       person_id: "57667"
   producers:
@@ -201,6 +217,15 @@ people:
     - role: "Advertising"
       name: "Streisand Zuch &amp; Freedman, Inc."
       person_id: "pbp-streisandzuchampfreedmaninc"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
+    - role: "Associate Press Representative"
+      name: "Marcia Katz"
+      person_id: "72164"
+    - role: "Advertising"
+      name: "Streisand, Zuch & Freedman, Inc."
+      person_id: "ibdbp-streisandzuchfreedmaninc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -318,6 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jane Becker |
 | Director | Larry Arrick |
 | assistant to the director | Jane Becker |
 | director | Larry Arrick |
@@ -327,8 +353,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | Ann Roth |
 | lighting designer | John Harvey |
 | scenic designer | Robin Wagner |
@@ -344,9 +373,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Streisand Zuch &amp; Freedman, Inc. |
+| Advertising | Streisand Zuch &amp; Freedman, Inc., Streisand, Zuch & Freedman, Inc. |
+| Associate Press Representative | Marcia Katz |
 | General Manager | Elias Goldin |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | William C Poore |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -398,3 +428,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-daughter-your-son-2871): opening-night credits, orchestra and understudies.

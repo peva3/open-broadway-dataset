@@ -435,6 +435,10 @@ people:
       role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Morris"
+      person_id: "58197"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -495,6 +499,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Lee Rand Jenkins"
       person_id: "65709"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Frederick Nihda"
+      person_id: "37005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -502,6 +522,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "stage manager"
       name: "Barbara Mae Phillips"
@@ -697,6 +720,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Morris |
+| Incidental music by | John Morris |
 | composer (incidental music) | John Morris |
 
 ## Direction and Choreography
@@ -714,8 +738,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | Lee Rand Jenkins |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
+| Make-Up Consultant | Frederick Nihda |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | assistant scenic designer | Lee Rand Jenkins |
 | costume designer | Theoni V Aldredge |
 | lighting designer | John Gleason |
@@ -726,7 +754,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -791,3 +819,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Lear](https://en.wikipedia.org/wiki/King_Lear) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-lear-vivian-beaumont-theatre-vault-0000013081): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-lear-3432): opening-night credits, orchestra and understudies.

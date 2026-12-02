@@ -170,8 +170,20 @@ people:
       role: "Musical Director"
       name: "D'Vaughn Pershing"
       person_id: "20300"
+    - department: "music"
+      role: "Composer"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard O'Brien"
+      person_id: "93015"
     - department: "writing"
       role: "bookwriter"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard O'Brien"
       person_id: "93015"
     - department: "direction"
@@ -222,6 +234,22 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Brian Thomson"
+      person_id: "12963"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sue Blane"
+      person_id: "101909"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chipmonck"
+      person_id: "pbp-chipmonck"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "associate producer"
       name: "John Beug"
@@ -259,7 +287,7 @@ people:
       person_id: "21805"
     - role: "Casting"
       name: "Geri Windsor and Associates"
-      person_id: "pbp-geriwindsorandassociates"
+      person_id: "ibdbp-geriwindsorandassociates"
     - role: "Press Representative"
       name: "Michael Alpert Public Relations"
       person_id: "pbp-michaelalpertpublicrelations"
@@ -275,6 +303,9 @@ people:
     - role: "Press Representative"
       name: "Warren Knowlton"
       person_id: "109521"
+    - role: "General Manager"
+      name: "Avnet  Krauss"
+      person_id: "7848"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -394,10 +425,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -473,6 +504,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard O'Brien |
+| Lyricist | Richard O'Brien |
 | Musical Director | D'Vaughn Pershing |
 | music arranger | Richard Hartley |
 | musical director | D'Vaughn Pershing |
@@ -491,9 +524,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sue Blane |
+| Costume Designer | Sue Blane |
 | Lighting Design | Chipmonck |
+| Lighting Designer | Chipmonck |
 | Scenic Design | Brian Thomson |
+| Scenic Designer | Brian Thomson |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Sue Blane |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Brian Thomson |
@@ -515,6 +552,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Geri Windsor and Associates |
+| General Manager | Avnet  Krauss |
 | Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Production Stage Manager | David H Banks |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -583,5 +621,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rocky Horror Show](https://en.wikipedia.org/wiki/The_Rocky_Horror_Show) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rocky-horror-show-belasco-theatre-vault-0000010788): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rocky-horror-show-3732): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

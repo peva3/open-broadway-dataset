@@ -120,6 +120,10 @@ people:
       role: "Director"
       name: "Guy Edward Thomajan"
       person_id: "pbp-guyedwardthomajan"
+    - department: "direction"
+      role: "Director"
+      name: "Guy Thomajan"
+      person_id: "42386"
     - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
@@ -134,6 +138,14 @@ people:
       person_id: "88952"
     - department: "design"
       role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -168,6 +180,9 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Production Stage Manager"
+      name: "Daniel S Broun"
+      person_id: "21054"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -285,7 +300,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Guy Edward Thomajan |
+| Director | Guy Edward Thomajan, Guy Thomajan |
 | director | Guy Thomajan |
 
 ## Design
@@ -293,7 +308,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Perry Watkins |
+| Scenic Designer | Perry Watkins |
 | lighting designer | Lee Watson |
 | scenic designer | Perry Watkins |
 
@@ -310,7 +327,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Clifford Hayman |
 | Press Representative | David Lipsky, Jay Russell |
-| Production Stage Manager | Daniel Broun |
+| Production Stage Manager | Daniel Broun, Daniel S Broun |
 | Stage Manager | Brooks Clift |
 | press representative | Jay Russell |
 | production stage manager | Daniel S Broun |
@@ -358,3 +375,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/harbor-lights-2565): opening-night credits, orchestra and understudies.

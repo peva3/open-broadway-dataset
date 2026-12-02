@@ -287,6 +287,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Luther Dixon, Jocko, Chuck Jackson, Ronald Isley, Bass Man, Gene Chandler, Doo-Wopper, Drifter"
+      performer: "Jahi A Kearse"
+      person_id: "51066"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jane Greenberg, Lesley Gore"
+      performer: "Jessica Hershberg"
+      person_id: "ibdbp-jessicahershberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Murray Schwartz, Stanley Greenberg, Kingsman"
+      performer: "David Perlman"
+      person_id: "pbp-davidperlman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -326,6 +344,26 @@ people:
       role: "Music Supervisor"
       name: "Rahn Coleman"
       person_id: "90966"
+    - department: "music"
+      role: "Musical Director"
+      name: "Shelton Becton"
+      person_id: "99739"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rahn Coleman"
+      person_id: "90966"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Floyd Mutrux"
+      person_id: "34392"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Colin Escott"
+      person_id: "pbp-colinescott"
     - department: "direction"
       role: "choreographer"
       name: "Birgitte Mutrux"
@@ -370,6 +408,22 @@ people:
       role: "Pasadena Playhouse Executive Director"
       name: "Stephen Eich"
       person_id: "101253"
+    - department: "direction"
+      role: "Director"
+      name: "Floyd Mutrux"
+      person_id: "34392"
+    - department: "direction"
+      role: "Director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tyrone A Jackson"
+      person_id: "106364"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Brian Lynch"
+      person_id: "12898"
     - department: "design"
       role: "assistant costume designer"
       name: "Amanda Bujak"
@@ -502,6 +556,70 @@ people:
       role: "Assistant Hair Designer"
       name: "Linda Rice"
       person_id: "67813"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lizz Wolf"
+      person_id: "68170"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jason H Thompson"
+      person_id: "53126"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Aimee B Dombo"
+      person_id: "1486"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Bujak"
+      person_id: "4169"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Wallace Flories"
+      person_id: "108825"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Robert Hanlon"
+      person_id: "ibdbp-roberthanlon"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Oslyn Holder"
+      person_id: "86286"
   producers:
     - role: "producer"
       name: "American Pop Anthology"
@@ -539,6 +657,9 @@ people:
     - role: "Consulting Producer"
       name: "Richard Perry"
       person_id: "93039"
+    - role: "Producer"
+      name: "Warner Bros. Theatre Ventures Inc."
+      person_id: "109457"
   crew:
     - role: "general manager"
       name: "Alan Williams"
@@ -618,6 +739,21 @@ people:
     - role: "Website Design & Internet Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Mathew Sherr"
+      person_id: "76519"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing Direction"
+      name: "Anne Rippey"
+      person_id: "5904"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -909,10 +1045,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -991,6 +1127,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Florence Greenberg | Alison Cimmet | Understudy/Swing |
 | Kingsman; Murray Schwartz; Stanley Greenberg | Zachary Prince | Understudy/Swing |
 | Lesley Gore; Mary Jane Greenberg | Chelsea Morgan Stock | Understudy/Swing |
+| Luther Dixon, Jocko, Chuck Jackson, Ronald Isley, Bass Man, Gene Chandler, Doo-Wopper, Drifter | Jahi A Kearse | Understudy/Swing |
+| Mary Jane Greenberg, Lesley Gore | Jessica Hershberg | Understudy/Swing |
+| Murray Schwartz, Stanley Greenberg, Kingsman | David Perlman | Understudy/Swing |
 | Shirley | Erica Ash | Understudy/Swing |
 
 ## Cast Replacements
@@ -1012,6 +1151,9 @@ No guest appearances recorded.
 | Conductor | Shelton Becton |
 | Music Director | Shelton Becton |
 | Music Supervisor | Rahn Coleman |
+| Music orchestrated by | Don Sebesky |
+| Musical Director | Shelton Becton |
+| Musical Supervisor | Rahn Coleman |
 | Orchestrations | Don Sebesky |
 | associate conductor | Joel Scott |
 | conductor | Shelton Becton |
@@ -1022,11 +1164,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Tyrone Jackson |
+| Assistant Choreographer | Tyrone A Jackson, Tyrone Jackson |
 | Choreographer | Birgitte Mutrux |
 | Co-Director | Floyd Mutrux, Sheldon Epps |
+| Director | Floyd Mutrux, Sheldon Epps |
 | Pasadena Playhouse Artistic Director | Sheldon Epps |
 | Pasadena Playhouse Executive Director | Stephen Eich |
+| Technical Director | Brian Lynch |
 | assistant choreographer | Tyrone A Jackson |
 | choreographer | Birgitte Mutrux |
 | director | Floyd Mutrux |
@@ -1037,22 +1181,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Bujak |
 | Assistant Costume Designer | Amanda Bujak |
+| Assistant Hair Design | Linda Rice |
 | Assistant Hair Designer | Linda Rice |
+| Assistant Make-Up Design | Oslyn Holder |
 | Assistant Projection Designer | Jeff Teeter, Resa Deverich |
 | Assistant Scenic Designer | Melissa Shakun |
+| Assistant Sound Design | Josh Liebert, Robert Hanlon |
 | Assistant Sound Designer | Bob Hanlon, Josh Liebert |
+| Associate Costume Design | Sarah Sophia Lidz |
 | Associate Costume Designer | Sarah Sophia Lidz |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
 | Associate Make-Up Designer | Oslyn Holder |
+| Associate Scenic Design | Aimee B Dombo, Jeremy W Foil |
 | Associate Scenic Designer | Aimee B Dombo, Jeremy W Foil |
+| Associate Sound Design | Wallace Flories |
 | Associate Sound Designer | Wallace Flores |
 | Costume Design | Lizz Wolf |
+| Costume Designer | Lizz Wolf |
 | Hair & Wig Design | David H Lawrence |
+| Hair and Wig Design by | David H Lawrence |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Projection Design | Jason Thompson |
+| Projection Designer | Jason H Thompson |
 | Scenic Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Carl Casella |
+| Sound Designer | Carl Casella |
 | assistant costume designer | Amanda Bujak |
 | assistant hair designer | Linda Rice |
 | assistant make-up designer | Oslyn Holder |
@@ -1075,7 +1233,7 @@ No guest appearances recorded.
 | Associate Producer | Pasadena Playhouse, Universal Music Group |
 | Consulting Producer | Richard Perry |
 | Original Producer | Pasadena Playhouse |
-| Producer | American Pop Anthology, Warner Brothers Theatre Ventures |
+| Producer | American Pop Anthology, Warner Bros. Theatre Ventures Inc., Warner Brothers Theatre Ventures |
 | Producer for American Pop Anthology | Jonathan Sanger |
 | consulting producer | Richard Perry |
 | producer | American Pop Anthology |
@@ -1086,15 +1244,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Maia Sutton |
 | Assistant Stage Manager | Jason Brouillard |
 | Casting | Telsey + Company |
-| Company Manager | Matthew Sherr |
+| Company Manager | Mathew Sherr, Matthew Sherr |
 | General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Michael Hartman, Nicole Capatasto, Wayne Wolfe |
+| Marketing Direction | Anne Rippey, Type A Marketing |
+| Press Representative | Michael Hartman, Nicole Capatasto, The Hartman Group, Wayne Wolfe |
 | Production Stage Manager | Joshua Halperin |
 | Stage Manager | Matthew Aaron Stern |
 | Website Design & Internet Marketing | SpotCo |
@@ -1199,6 +1358,7 @@ Florence Greenberg is an average New Jersey housewife. A talent show is held at 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Baby It's You!](https://en.wikipedia.org/wiki/Baby_It%27s_You%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/baby-its-you-489611): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

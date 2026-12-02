@@ -485,6 +485,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Blake Brown"
+      person_id: "ibdbp-blakebrown"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Student of the St. Pierre Boys' School"
+      performer: "Jon Simonson"
+      person_id: "ibdbp-jonsimonson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Grandpere Bonnard; Louis Bonnard"
       performer: "Ben Kapen"
@@ -507,6 +521,12 @@ people:
     - character: "Laurie Mannon"
       performer: "Vicki Powers"
       person_id: "107105"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacques Bonnard, Philippe Bonnard"
+      performer: "John Gabriel"
+      person_id: "57510"
       covers: null
       start: null
       end: null
@@ -549,6 +569,26 @@ people:
       role: "Vocal Arrangements"
       name: "Oscar Kosarin"
       person_id: "86235"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Dance and incidental music arrangements by"
+      name: "Marvin Laird"
+      person_id: "75475"
     - department: "writing"
       role: "bookwriter"
       name: "N Richard Nash"
@@ -561,6 +601,10 @@ people:
       role: "source material (based on play)"
       name: "Samuel Taylor"
       person_id: "98426"
+    - department: "writing"
+      role: "Book Writer"
+      name: "N Richard Nash"
+      person_id: "83265"
     - department: "direction"
       role: "director/choreographer"
       name: "Gower Champion"
@@ -601,6 +645,22 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "William H Batchelder"
+      person_id: "110724"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -675,6 +735,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Stage Manager"
+      name: "Bob Bernard"
+      person_id: "11934"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -915,10 +981,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -976,6 +1042,8 @@ No pre-Broadway engagement recorded.
 | Dancing Student of the St. Pierre Boys' School | Quinn Baird |
 | Dancing Student of the St. Pierre Boys' School | Ron Abshire |
 | Dancing Student of the St. Pierre Boys' School | Ron Crofoot |
+| Dancing Student of the St. Pierre Boys' School | Blake Brown |
+| Dancing Student of the St. Pierre Boys' School | Jon Simonson |
 | Dancing Student of the St. Pierre Boys' School | Andy Bew |
 | Dorine | Mary Gail Laverenz |
 | Dorine [The Six Angels] | Mary Gail Laverenz |
@@ -1029,6 +1097,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bibi Bonnard | Leonard Crofoot | Understudy/Swing |
 | Felice Bonnard; Suzanne Bonnard | Iva Withers | Understudy/Swing |
 | Grandpere Bonnard; Louis Bonnard | Ben Kapen | Understudy/Swing |
+| Jacques Bonnard, Philippe Bonnard | John Gabriel | Understudy/Swing |
 | Laurie Mannon | Vicki Powers | Understudy/Swing |
 
 ## Cast Replacements
@@ -1045,10 +1114,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Kander |
 | Dance and incidental music arrangements | Marvin Laird |
+| Dance and incidental music arrangements by | Marvin Laird |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Oscar Kosarin |
 | Vocal Arrangements | Oscar Kosarin |
+| Vocal arrangements by | Oscar Kosarin |
 | composer | John Kander |
 | dance/incidental music | Marvin Laird |
 | lyricist | Fred Ebb |
@@ -1068,9 +1142,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | William H Batchelder |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Peter Wexler |
+| Scenic Designer | Peter Wexler |
 | costume designer | Freddy Wittop |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Peter Wexler |
@@ -1088,14 +1166,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Casting | Michael Shurtleff |
 | Company Manager | Fred Cuneo |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | David Powers |
 | Production Manager | Michael Thoma |
-| Production Stage Manager | Bob D Bernard |
+| Production Stage Manager | Bob Bernard, Bob D Bernard |
 | Stage Manager | Jeff Chambers |
 | advertising | Fred Golden |
 | casting | Michael Shurtleff |
@@ -1180,5 +1258,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happy Time (musical)](https://en.wikipedia.org/wiki/The_Happy_Time_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-happy-time-3115): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

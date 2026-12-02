@@ -78,6 +78,10 @@ people:
       role: "Staging"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -96,6 +100,10 @@ people:
       person_id: "pbp-atelierdutheatredorsay"
     - department: "design"
       role: "Lighting Design"
+      name: "Geneviève Soubirou"
+      person_id: "38145"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Geneviève Soubirou"
       person_id: "38145"
   producers:
@@ -136,6 +144,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Stage Manager"
+      name: "Dominique Ehlinger"
+      person_id: "ibdbp-dominiqueehlinger"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -247,6 +264,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Louis Barrault |
 | Staging | Jean Louis Barrault |
 | director (staging) | Jean Louis Barrault |
 
@@ -256,6 +274,7 @@ No music credits recorded.
 | --- | --- |
 | Costume Designer | Atelier du Theatre d'Orsay |
 | Lighting Design | Geneviève Soubirou |
+| Lighting Designer | Geneviève Soubirou |
 | Scenic Designer | Atelier du Theatre d'Orsay |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Geneviève Soubirou |
@@ -274,9 +293,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
+| Stage Manager | Dominique Ehlinger |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Marilynn LeVine |
@@ -334,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/des-journees-entieres-dans-le-arbres-3839): opening-night credits, orchestra and understudies.

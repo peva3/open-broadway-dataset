@@ -96,6 +96,10 @@ people:
       role: "Playwright"
       name: "Lyle Kessler"
       person_id: "70341"
+    - department: "writing"
+      role: "Writer"
+      name: "Lyle Kessler"
+      person_id: "70341"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -164,6 +168,38 @@ people:
       role: "Assistant Sound Designer"
       name: "Kate Foretek"
       person_id: "pbp-kateforetek"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Stephen T Sorenson"
+      person_id: "101412"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kate Foretek"
+      person_id: "pbp-kateforetek"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
@@ -230,6 +266,21 @@ people:
       name: "Emily Meagher"
       person_id: "pbp-emilymeagher"
     - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Lisa M Poyer"
+      person_id: "68022"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra:
@@ -407,10 +458,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -484,14 +535,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Stephen T Sorenson |
+| Assistant Scenic Design | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Design | Kate Foretek |
 | Assistant Sound Designer | Kate Foretek |
+| Associate Costume Design | China Lee |
 | Associate Costume Designer | China Lee |
 | Associate Lighting Designer | Michael Gottlieb, Stephen T Sorenson |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Jess Goldstein |
 | lighting designer | Pat Collins |
 | scenic designer | John Lee Beatty |
@@ -508,11 +567,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Casting | Caparelliotis Casting |
 | Company Manager | Bruce Klinger |
+| General Manager | Lisa M Poyer |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Emily Meagher, Jackie Green |
+| Marketing | Serino Coyne |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Jackie Green |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Trisha Henson |
 | casting | Caparelliotis Casting |
@@ -590,6 +653,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/orphans-493860): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

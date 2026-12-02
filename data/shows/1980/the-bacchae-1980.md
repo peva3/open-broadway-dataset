@@ -206,6 +206,10 @@ people:
       role: "Incidental Music"
       name: "Theodore Antoniou"
       person_id: "104111"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Theodore Antoniou"
+      person_id: "104111"
     - department: "writing"
       role: "playwright"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -238,6 +242,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "costume designer"
       name: "John Conklin"
@@ -256,6 +264,18 @@ people:
       person_id: "57153"
     - department: "design"
       role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Pat Collins"
       person_id: "86779"
   producers:
@@ -288,6 +308,9 @@ people:
       name: "William Conn"
       person_id: "110412"
     - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Circle in the Square Press Representative"
       name: "David Roggensack"
       person_id: "22206"
   orchestra: []
@@ -425,6 +448,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Theodore Antoniou |
+| Incidental music by | Theodore Antoniou |
 | composer (incidental music) | Theodore Antoniou |
 
 ## Direction and Choreography
@@ -432,6 +456,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Michael Cacoyannis |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -443,8 +468,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Conklin |
+| Costume Designer | John Conklin |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | John Conklin |
 | lighting designer | Pat Collins |
 
@@ -460,6 +488,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Randall Brooks |
@@ -517,3 +546,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Bacchae](https://en.wikipedia.org/wiki/The_Bacchae) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bacchae-3967): opening-night credits, orchestra and understudies.

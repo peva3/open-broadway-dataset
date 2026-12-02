@@ -244,6 +244,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "David Bedella"
+      person_id: "pbp-davidbedella"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Michael Demby Cain"
+      person_id: "79314"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Felicia Finley"
+      person_id: "33581"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Stacy Francis"
+      person_id: "100762"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Cee Cee Harshaw"
+      person_id: "15693"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "D'Atra Hicks"
+      person_id: "pbp-datrahicks"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Cat Hollingsworth"
+      person_id: "ibdbp-cathollingsworth"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Ramona Keller"
+      person_id: "91258"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Destan Owens"
+      person_id: "pbp-destanowens"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Paige Price"
+      person_id: "86570"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Natasha Rennalls"
+      person_id: "pbp-natasharennalls"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Devin Richards"
+      person_id: "23204"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Carla Renata Williams"
+      person_id: "14436"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Virginia Ann Woodruff"
+      person_id: "107782"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -269,6 +365,26 @@ people:
       person_id: "21916"
     - department: "music"
       role: "Music Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Leiber"
+      person_id: "pbp-jerryleiber"
+    - department: "music"
+      role: "Composer"
+      name: "Mike Stoller"
+      person_id: "79646"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Leiber"
+      person_id: "pbp-jerryleiber"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mike Stoller"
+      person_id: "79646"
+    - department: "music"
+      role: "Music orchestrated by"
       name: "Steve Margoshes"
       person_id: "101546"
     - department: "direction"
@@ -311,6 +427,10 @@ people:
       role: "Artistic Director"
       name: "Gordon Davidson"
       person_id: "41263"
+    - department: "direction"
+      role: "Additional musical staging by"
+      name: "Otis Sallid"
+      person_id: "86320"
     - department: "design"
       role: "associate sound designer"
       name: "Brian Ronan"
@@ -407,6 +527,38 @@ people:
       role: "Assistant Sound Design"
       name: "Jason Kruegar"
       person_id: "53146"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Kandra Jahoda"
+      person_id: "61734"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Timothy Hunter"
+      person_id: "105066"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Olivier Ilisca"
+      person_id: "pbp-olivierilisca"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -444,6 +596,12 @@ people:
     - role: "Associate Producer"
       name: "Thomas Glaser"
       person_id: "pbp-thomasglaser"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+    - role: "Producer"
+      name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
+      person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
   crew:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -517,6 +675,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Marisha Ploski"
       person_id: "74269"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Peter Wise & Associates"
+      person_id: "ibdbp-peterwiseassociates"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -561,6 +728,10 @@ people:
     - instrument: "Saxophones"
       performer: "Chris Eminizer"
       person_id: "17700"
+      chair: null
+    - instrument: "Piano by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2080,10 +2251,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2152,6 +2323,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | For Brenda Braxton and DeLee Lively | April Nixon | Understudy/Swing |
 | For Ken Ard, Adrian Bailey, and Frederick B. Owens | Kevyn Morrow | Understudy/Swing |
 | For Victor Trent Cook and Michael Park | Bobby Daye | Understudy/Swing |
+| Performer | Stacy Francis | Understudy/Swing |
+| Performer | Virginia Ann Woodruff | Understudy/Swing |
+| Performer | Carla Renata Williams | Understudy/Swing |
+| Performer | Cee Cee Harshaw | Understudy/Swing |
+| Performer | Devin Richards | Understudy/Swing |
+| Performer | Felicia Finley | Understudy/Swing |
+| Performer | JC Montgomery | Understudy/Swing |
+| Performer | Michael Demby Cain | Understudy/Swing |
+| Performer | Paige Price | Understudy/Swing |
+| Performer | Ramona Keller | Understudy/Swing |
+| Performer | Cat Hollingsworth | Understudy/Swing |
+| Performer | D'Atra Hicks | Understudy/Swing |
+| Performer | David Bedella | Understudy/Swing |
+| Performer | Destan Owens | Understudy/Swing |
+| Performer | Natasha Rennalls | Understudy/Swing |
+| Performer | Peggy Taphorn | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2181,8 +2368,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | David Keyes |
+| Composer | Jerry Leiber, Mike Stoller |
 | Conductor | Louis St Louis |
+| Lyricist | Jerry Leiber, Mike Stoller |
 | Music Orchestrator | Steve Margoshes |
+| Music orchestrated by | Steve Margoshes |
 | conductor | Louis St Louis |
 | lyricist | Mike Stoller |
 | orchestrator | Steve Margoshes |
@@ -2192,6 +2382,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Musical Staging | Otis Sallid |
+| Additional musical staging by | Otis Sallid |
 | Artistic Director | Gordon Davidson |
 | Assistant Choreographer | Lori Werner |
 | Assistant Director | Lori Steinberg |
@@ -2206,18 +2397,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Laura Manteuffel |
+| Assistant Lighting Design | Laura Manteuffel, Olivier Ilisca |
 | Assistant Lighting Design / Moving Lights | Olivier Ilisca |
 | Assistant Scenic Design | David C Paulin, Joel Reynolds |
 | Assistant Sound Design | Jason Kruegar |
+| Assistant to the Designer | Kandra Jahoda |
 | Associate Scenic Design | Mariah Hale |
 | Associate Sound Design | Brian Ronan |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Randy Houston Mercer |
+| Hair Designer | Randy Houston Mercer |
 | Lighting Design | Timothy Hunter |
+| Lighting Designer | Timothy Hunter |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Landesman |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant lighting designer | Laura Manteuffel |
 | assistant scenic designer | Joel Reynolds |
 | assistant sound designer | Jason Kruegar |
@@ -2235,7 +2433,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Marc Routh, Rhoda Mayerson, Thomas Glaser |
-| Producer | Center Theatre Group, Frederic H Mayerson, Jujamcyn Theaters, Richard Frankel, Rick Steiner, Steven Baruch, Tom Viertel |
+| Producer | Center Theatre Group, Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director), Frederic H Mayerson, Jujamcyn Theaters, Richard Frankel, Rick Steiner, Steven Baruch, Thomas Viertel, Tom Viertel |
 | associate producer | Marc Routh |
 | producer | Thomas Viertel |
 
@@ -2243,14 +2441,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Marisha Ploski, Mary Macleod |
 | Associate Company Manager | Nina Essman |
-| Casting | Peter Wise |
+| Casting | Peter Wise, Peter Wise & Associates |
 | Company Manager | Laura Green |
 | General Manager | Richard Frankel Productions |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Kenneth Hanson |
 | Stage Manager | Lisa Dawn Cave, Maximo Torres |
@@ -2275,6 +2473,7 @@ No guest appearances recorded.
 | Guitars | Drew Zingg |
 | Percussion | Frank Pagano |
 | Piano | Louis St Louis |
+| Piano by | Steinway & Sons |
 | Saxophones | Chris Eminizer |
 | bass | Frank Canino |
 | drums | Brian Brake |
@@ -2370,6 +2569,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/smokey-joes-cafe-4286): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -232,6 +232,10 @@ people:
       role: "Incidental Music"
       name: "William Bolcom"
       person_id: "110271"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Bolcom"
+      person_id: "110271"
     - department: "writing"
       role: "playwright"
       name: "Molière"
@@ -272,6 +276,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -279,6 +295,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "stage manager"
       name: "Barnett Epstein"
@@ -449,6 +468,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | William Bolcom |
+| Incidental music by | William Bolcom |
 | composer (incidental music) | William Bolcom |
 
 ## Direction and Choreography
@@ -463,8 +483,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Hart Stearns |
+| Costume Designer | James Hart Stearns |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | James Hart Stearns |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -473,7 +496,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -537,4 +560,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miser](https://en.wikipedia.org/wiki/The_Miser) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-miser-vivian-beaumont-theatre-vault-0000011296): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-miser-2868): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

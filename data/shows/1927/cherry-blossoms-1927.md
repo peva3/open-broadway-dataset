@@ -632,6 +632,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kiku San"
+      performer: "Marion Keeler"
+      person_id: "74104"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -652,6 +659,26 @@ people:
       role: "Musical Director"
       name: "Al Goodman"
       person_id: "1586"
+    - department: "music"
+      role: "Composer"
+      name: "Sigmund Romberg"
+      person_id: "100216"
+    - department: "music"
+      role: "Composer"
+      name: "Will Ortman"
+      person_id: "110022"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry B Smith"
+      person_id: "43738"
+    - department: "music"
+      role: "Lyricist"
+      name: "J Keirn Brennan"
+      person_id: "49571"
+    - department: "music"
+      role: "Musical Director"
+      name: "Alfred Goodman"
+      person_id: "2946"
     - department: "writing"
       role: "Source Material (from the play \"The Willow Tree\")"
       name: "J. Harry Benrimo"
@@ -660,6 +687,10 @@ people:
       role: "Source Material (from the play \"The Willow Tree\")"
       name: "Harrison Rhodes"
       person_id: "43688"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry B Smith"
+      person_id: "43738"
     - department: "direction"
       role: "director (staging)"
       name: "Lew Morton"
@@ -700,6 +731,14 @@ people:
       role: "Costume Design"
       name: "Ernest Schrapps"
       person_id: "31577"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ernest Schrapps"
+      person_id: "31577"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -710,6 +749,9 @@ people:
     - role: "Producer"
       name: "JJ Shubert"
       person_id: "49938"
+    - role: "Producer"
+      name: "Messrs. Shubert (Lee and J. J.)"
+      person_id: "ibdbp-messrsshubertleeandjj"
   crew: []
   orchestra: []
   replacements: []
@@ -865,6 +907,7 @@ No pre-Broadway engagement recorded.
 | Jeffrey Fuller | James Marshall |
 | Kamaru | Fred Harper |
 | Kiku San | Mario Keeler |
+| Kiku San | Marion Keeler |
 | Larry Fuller | Walter Tenney |
 | Mary Temple | Gladys Baxter |
 | Mrs. Goto; Ensemble | Sylvia Peterson |
@@ -901,7 +944,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Al Goodman |
+| Composer | Sigmund Romberg, Will Ortman |
+| Lyricist | Harry B Smith, J Keirn Brennan |
+| Musical Director | Al Goodman, Alfred Goodman |
 | composer | Sigmund Romberg |
 | lyricist | Harry B Smith |
 | musical director | Alfred Goodman |
@@ -921,7 +966,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ernest Schrapps |
+| Costume Designer | Ernest Schrapps |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -929,7 +976,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | JJ Shubert, Lee Shubert |
+| Producer | JJ Shubert, Lee Shubert, Messrs. Shubert (Lee and J. J.) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -981,3 +1028,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cherry-blossoms-10265): opening-night credits, orchestra and understudies.

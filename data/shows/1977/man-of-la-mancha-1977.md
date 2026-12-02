@@ -288,6 +288,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Aldonza (Dulcinea"
+      performer: "Joan Susswein"
+      person_id: "56033"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -303,6 +309,14 @@ people:
       role: "Musical Director"
       name: "Robert Brandzel"
       person_id: "93792"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Darion"
+      person_id: "56286"
     - department: "writing"
       role: "source material (suggested by life and works)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -323,6 +337,10 @@ people:
       role: "Musical Staging"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gregory Allen Hirsch"
+      person_id: "41946"
     - department: "design"
       role: "costume designer"
       name: "Patton Campbell"
@@ -343,6 +361,22 @@ people:
       role: "Costume Design"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -387,6 +421,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Company Manager"
+      name: "Chuck Eisler"
+      person_id: "18213"
+    - role: "National Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "guitarist"
       performer: "Robin Polseno"
@@ -538,6 +578,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Aldonza (Dulcinea | Joan Susswein | Understudy/Swing |
 | Aldonza (Dulcinea); Antonia | Joan Susswein Barber | Understudy/Swing |
 | Anselmo; The Padre | Mark Holliday | Understudy/Swing |
 | Captain of the Inquisition | Michael St Paul | Understudy/Swing |
@@ -560,6 +601,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mitch Leigh |
+| Lyricist | Joe Darion |
 | Musical Director | Robert Brandzel |
 | music arranger | Inc. Music Makers |
 | musical director | Robert Brandzel |
@@ -568,6 +611,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Gregory Allen Hirsch |
 | Director | Albert Marre |
 | Musical Staging | Albert Marre |
 | director/choreographer | Albert Marre |
@@ -577,8 +621,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Howard Bay, Patton Campbell |
+| Costume Designer | Howard Bay, Patton Campbell |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Patton Campbell |
 
 ## Producing and Management
@@ -595,7 +642,8 @@ No guest appearances recorded.
 | Advertising | The Blaine Thompson Agency |
 | Assistant Stage Manager | Kay Vance |
 | Casting Assistant | Kay Vance |
-| Company Manager | Charles Eisler |
+| Company Manager | Charles Eisler, Chuck Eisler |
+| National Advertising | The Blaine Thompson Company |
 | National Press Representative | John A Prescott |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Gregory Allen Hirsch |
@@ -668,4 +716,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man of La Mancha](https://en.wikipedia.org/wiki/Man_of_La_Mancha) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/man-of-la-mancha-palace-theatre-vault-0000009157): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/man-of-la-mancha-4010): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -308,6 +308,22 @@ people:
       role: "Mr. Kiley\\'s make-up created"
       name: "Bob Laden"
       person_id: "12061"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Mr. Kiley's make-up created by"
+      name: "Bob Laden"
+      person_id: "12061"
   producers:
     - role: "associate producer"
       name: "Donald Sheff"
@@ -530,9 +546,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
+| Mr. Kiley's make-up created by | Bob Laden |
 | Mr. Kiley\'s make-up created | Bob Laden |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | David Mitchell |
@@ -609,3 +629,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Incomparable Max](https://en.wikipedia.org/wiki/The_Incomparable_Max) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-incomparable-max-3615): opening-night credits, orchestra and understudies.

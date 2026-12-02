@@ -172,6 +172,18 @@ people:
       role: "Assistant Scenic Design"
       name: "Ming Cho Lee"
       person_id: "80250"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Subber"
@@ -182,6 +194,9 @@ people:
     - role: "Producer"
       name: "Figaro Inc."
       person_id: "pbp-figaroinc"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -379,8 +394,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Ming Cho Lee |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | costume designer | Noel Taylor |
 | scenic designer | Jo Mielziner |
@@ -389,7 +407,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber, Figaro Inc. |
+| Producer | Arnold Saint Subber, Figaro Inc., Saint Subber |
 | producer | Subber |
 
 ## Stage Crew
@@ -460,4 +478,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-square-root-of-wonderful-2652): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

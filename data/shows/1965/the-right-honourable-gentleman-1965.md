@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Donald Crawford (Nia)"
+      performer: "Sarah Badel"
+      person_id: "ibdbp-sarahbadel"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Sir Charles Dilke"
       performer: "Francis Bethencourt"
@@ -176,6 +183,12 @@ people:
     - character: "Captain Forster; Mr. Bodley; Mr. Donald Crawford; Sir James Russell"
       performer: "Frederick Young"
       person_id: "37102"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Rossiter (Lila"
+      performer: "Eve Collyer"
+      person_id: "32760"
       covers: null
       start: null
       end: null
@@ -216,6 +229,18 @@ people:
       person_id: "68960"
     - department: "design"
       role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Loudon Sainthill"
+      person_id: "68960"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
   producers:
@@ -380,6 +405,7 @@ No pre-Broadway engagement recorded.
 | Mr. Joseph Chamberlain | William Roerick |
 | Mrs. Ashton Dilke (Maye) | Frances Sternhagen |
 | Mrs. Donald Crawford (Nia) | Alan Badel |
+| Mrs. Donald Crawford (Nia) | Sarah Badel |
 | Mrs. Emilia Pattison | M'el Dowd |
 | Mrs. Emilia Pattison (later Lady Dilke) | M'el Dowd |
 | Mrs. Garland (Helen) | Marie Wallace |
@@ -400,6 +426,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Captain Forster; Mr. Bodley; Mr. Donald Crawford; Sir James Russell | Frederick Young | Understudy/Swing |
 | Mr. Joseph Chamberlain | Henderson Forsythe | Understudy/Swing |
 | Mrs. Ashton Dilke (Maye); Mrs. Donald Crawford (Nia); Mrs. Garland (Helen) | Nancy Reardon | Understudy/Swing |
+| Mrs. Rossiter (Lila | Eve Collyer | Understudy/Swing |
 | Mrs. Rossiter (Lila) | Gubi Mann | Understudy/Swing |
 | Sir Charles Dilke | Francis Bethencourt | Understudy/Swing |
 
@@ -427,8 +454,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Loudon Sainthill |
+| Costume Designer | Loudon Sainthill |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Loudon Sainthill |
+| Scenic Designer | Loudon Sainthill |
 | costume designer | Loudon Sainthill |
 | lighting designer | Lloyd Burlingame |
 
@@ -495,4 +525,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Right Honourable Gentleman](https://en.wikipedia.org/wiki/The_Right_Honourable_Gentleman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-right-honourable-gentleman-3256): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

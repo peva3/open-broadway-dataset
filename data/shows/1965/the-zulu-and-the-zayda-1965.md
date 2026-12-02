@@ -245,6 +245,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Johannes"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulus"
+      performer: "Yaphet Kotto"
+      person_id: "112234"
+      covers: null
+      start: null
+      end: null
+    - character: "Zayda, Harry Grossman"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -268,6 +286,22 @@ people:
       role: "Musical Supervisor"
       name: "Meyer Kupferman"
       person_id: "78365"
+    - department: "music"
+      role: "Composer"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold J Rome"
+      person_id: "43326"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Meyer Kupferman"
+      person_id: "78365"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Spivakowsky"
+      person_id: "79194"
     - department: "writing"
       role: "source material (based on story)"
       name: "Dan Jacobson"
@@ -276,6 +310,14 @@ people:
       role: "bookwriter"
       name: "Howard Da Silva"
       person_id: "47388"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Da Silva"
+      person_id: "47388"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Felix Leon"
+      person_id: "pbp-felixleon"
     - department: "direction"
       role: "director"
       name: "Dore Schary"
@@ -300,6 +342,18 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -474,7 +528,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Helen Grossman | Sandra Kent | Understudy/Swing |
 | Joan | Ella Thompson | Understudy/Swing |
+| Johannes | Ed Hall | Understudy/Swing |
+| Paulus | Yaphet Kotto | Understudy/Swing |
 | Peter; William | Charles Moore | Understudy/Swing |
+| Zayda, Harry Grossman | Salem Ludwig | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -492,7 +549,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold J Rome |
+| Conductor | Michael Spivakowsky |
+| Lyricist | Harold J Rome |
 | Music Orchestrations | Meyer Kupferman |
+| Music orchestrated by | Meyer Kupferman |
 | Musical Supervisor | Meyer Kupferman |
 | lyricist | Harold J Rome |
 | musical director | Meyer Kupferman |
@@ -510,8 +571,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -579,3 +643,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Zulu and the Zayda](https://en.wikipedia.org/wiki/The_Zulu_and_the_Zayda) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-zulu-and-the-zayda-3263): opening-night credits, orchestra and understudies.

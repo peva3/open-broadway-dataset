@@ -112,6 +112,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Deeny, Jolly"
+      performer: "Kelly Maurer"
+      person_id: "pbp-kellymaurer"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -121,6 +127,10 @@ people:
       person_id: "22027"
     - department: "writing"
       role: "Playwright"
+      name: "David Mamet"
+      person_id: "22027"
+    - department: "writing"
+      role: "Writer"
       name: "David Mamet"
       person_id: "22027"
     - department: "direction"
@@ -175,6 +185,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Peter West"
       person_id: "89473"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Harriet Voyt"
+      person_id: "43601"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Ambrosone"
+      person_id: "56770"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -243,6 +265,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -501,6 +529,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bobby | Jordan Lage | Understudy/Swing |
 | Carl; Joey | Jim Frangione | Understudy/Swing |
+| Deeny, Jolly | Kelly Maurer | Understudy/Swing |
 | Deeny; Jolly | Mary McCann | Understudy/Swing |
 
 ## Cast Replacements
@@ -534,8 +563,11 @@ No music credits recorded.
 | Assistant Costume Design | Linda Ross |
 | Assistant Lighting Design | Peter West |
 | Costume Design | Harriet Voyt |
+| Costume Designer | Harriet Voyt |
 | Lighting Design | John Ambrosone |
+| Lighting Designer | John Ambrosone |
 | Scenic Design | Kevin Rigdon |
+| Scenic Designer | Kevin Rigdon |
 | costume designer | Harriet Voyt |
 | lighting designer | John Ambrosone |
 | scenic designer | Kevin Rigdon |
@@ -553,14 +585,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Tara M. Galvin |
 | Casting | Laura Richin |
 | Company Manager | Alan R Markinson |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Marketing | FourFront, Inc. |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Richard Hester |
 | advertising | Inc. Spotco |
 | casting | Laura Richin |
@@ -632,5 +664,6 @@ David Mamet's collection of three autobiographical one-acts follows a middle-age
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Old Neighborhood (play)](https://en.wikipedia.org/wiki/The_Old_Neighborhood_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-old-neighborhood-booth-theatre-vault-0000001672): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-old-neighborhood-4844): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

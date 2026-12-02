@@ -290,6 +290,22 @@ people:
       role: "Assistant Lighting Designer"
       name: "Hilary Manners"
       person_id: "46961"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
   producers:
     - role: "producer"
       name: "Mark Schwartz"
@@ -375,7 +391,7 @@ people:
       person_id: "88982"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Glenna Freedman"
       person_id: "41009"
@@ -388,6 +404,15 @@ people:
     - role: "Advertising"
       name: "Berenter Greenhouse &amp; Webster"
       person_id: "pbp-berentergreenhouseampwebster"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Marketing"
+      name: "Pro-Marketing"
+      person_id: "pbp-promarketing"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -618,9 +643,13 @@ No music credits recorded.
 | Associate Scenic Designer | Dawn Robyn Petrilk |
 | Associate Sound Designer | Ken Travis |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | costume designer | William Ivey Long |
 | lighting designer | Paul Gallo |
 | scenic designer | David Gallo |
@@ -647,7 +676,9 @@ No music credits recorded.
 | Company Manager | Ellen Rusconi |
 | General Manager | Brent Peek Productions |
 | General Press Representative | The Pete Sanders Group |
-| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders |
+| Marketing | Pro-Marketing |
+| Press Associate | Glenna Freedman |
+| Press Representative | Bill Coyle, Glenna Freedman, Miguel Tuason, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Rick Steiger |
 | Promotions and Marketing | Pro-Marketing |
 | Stage Manager | Lisa Iacucci |
@@ -717,4 +748,5 @@ Louise tries to escape with Benny, only to be kidnapped by Phil. Benny and Phil 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Epic Proportions](https://en.wikipedia.org/wiki/Epic_Proportions) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/epic-proportions-helen-hayes-theatre-vault-0000006709): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/epic-proportions-9682): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

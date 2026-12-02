@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tommie Sincere"
+      performer: "Annie Abbott"
+      person_id: "ibdbp-annieabbott"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -110,6 +117,10 @@ people:
       person_id: "41874"
     - department: "music"
       role: "Incidental Music"
+      name: "Greg Antonacci"
+      person_id: "41874"
+    - department: "music"
+      role: "Incidental music by"
       name: "Greg Antonacci"
       person_id: "41874"
     - department: "writing"
@@ -152,6 +163,26 @@ people:
       role: "Costume Design"
       name: "Susan Hum Buck"
       person_id: "102111"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Johnson"
+      person_id: "99003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hum Buck"
+      person_id: "102111"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Scott Johnson"
+      person_id: "99003"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Theatre Technology"
+      person_id: "ibdbp-theatretechnology"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan Zwerman"
+      person_id: "ibdbp-susanzwerman"
   producers:
     - role: "producer"
       name: "Steve Rubinstein"
@@ -162,7 +193,25 @@ people:
     - role: "Producer"
       name: "Steve Rubinstein"
       person_id: "101583"
-  crew: []
+    - role: "Producer"
+      name: "Ted Ravinett"
+      person_id: "ibdbp-tedravinett"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert H. Keil Jr."
+      person_id: "ibdbp-roberthkeiljr"
+    - role: "Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
+      name: "MJ Boyer"
+      person_id: "70875"
+    - role: "Press Representative"
+      name: "Judy Jacksina"
+      person_id: "60793"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -284,7 +333,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -296,10 +344,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -339,6 +387,7 @@ No pre-Broadway engagement recorded.
 | Smitner Tuskey | Stuart Silver |
 | Thumbs Bumpin | Peter Frumkin |
 | Tommie Sincere | Ann Abbott |
+| Tommie Sincere | Annie Abbott |
 | Wendell Crunchall | Scott Robert Redman |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -362,6 +411,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Greg Antonacci |
+| Incidental music by | Greg Antonacci |
 | composer (incidental music) | Greg Antonacci |
 
 ## Direction and Choreography
@@ -376,9 +426,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan Zwerman |
 | Costume Design | Susan Hum Buck |
+| Costume Designer | Susan Hum Buck |
 | Lighting Design | Scott Johnson |
+| Lighting Designer | Scott Johnson |
 | Scenic Design | Scott Johnson |
+| Scenic Designer | Scott Johnson |
+| Sound Designer | Theatre Technology |
 | costume designer | Susan Hum Buck |
 | lighting designer | Scott Johnson |
 
@@ -386,12 +441,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Steve Rubinstein, Theodore Ravinett |
+| Producer | Steve Rubinstein, Ted Ravinett, Theodore Ravinett |
 | producer | Steve Rubinstein |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Blaine Thompson |
+| Press Representative | Judy Jacksina, MJ Boyer, Max Eisen |
+| Production Stage Manager | Robert H. Keil Jr. |
 
 ## Orchestra
 
@@ -433,7 +492,6 @@ The La Mama Plexus Company performs an experimental comedy with music, in which 
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -444,5 +502,6 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/dance-with-mebroadway-century-theatre-1975): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-with-me-3721): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

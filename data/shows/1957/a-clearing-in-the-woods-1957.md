@@ -112,6 +112,10 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
     - department: "writing"
       role: "playwright"
       name: "Arthur Laurents"
@@ -148,6 +152,18 @@ people:
       role: "Lighting Design"
       name: "Feder"
       person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "A H Feder"
+      person_id: "202"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -350,6 +366,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Laurence Rosenthal |
+| Incidental music by | Laurence Rosenthal |
 | composer | Laurence Rosenthal |
 
 ## Direction and Choreography
@@ -364,8 +381,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Lighting Design | Feder |
+| Lighting Designer | A H Feder |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Lucinda Ballard |
 | lighting designer | A H Feder |
 
@@ -434,4 +454,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-clearing-in-the-woods-2602): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

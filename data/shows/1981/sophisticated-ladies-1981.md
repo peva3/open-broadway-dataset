@@ -300,6 +300,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer, Sophisticated Gentleman"
+      performer: "Faruma S Williams"
+      person_id: "33483"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer, Sophisticated Gentleman"
+      performer: "Lloyd Culbreath"
+      person_id: "68225"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophisticated Lady, Performer"
+      performer: "Denise DiRenzo"
+      person_id: "22959"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Mercedes Ellington"
+      person_id: "78205"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Calvin McRae"
+      person_id: "14022"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Richard Pessagno"
+      person_id: "ibdbp-richardpessagno"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Christina Saffran"
+      person_id: "17876"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophisticated Gentleman"
+      performer: "Jeff Veazey"
+      person_id: "54237"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -343,6 +397,22 @@ people:
       role: "Vocal Arrangements"
       name: "Malcolm Dodds"
       person_id: "pbp-malcolmdodds"
+    - department: "music"
+      role: "Composer"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Al Cohn"
+      person_id: "1552"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lloyd Mayers"
+      person_id: "68248"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Malcolm Dodds"
+      person_id: "pbp-malcolmdodds"
     - department: "direction"
       role: "associate choreographer"
       name: "Bruce Heath"
@@ -383,6 +453,18 @@ people:
       role: "Assistant Choreographer"
       name: "Mercedes Ellington"
       person_id: "78205"
+    - department: "direction"
+      role: "Musical Staging and Choreography by"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "direction"
+      role: "Musical Staging and Choreography by"
+      name: "Michael Smuin"
+      person_id: "79189"
+    - department: "direction"
+      role: "Co-Choreography and Tap Choreography by"
+      name: "Henry LeTang"
+      person_id: "46233"
     - department: "design"
       role: "hair designer"
       name: "Danny Wintrode"
@@ -423,6 +505,26 @@ people:
       role: "Hair Design"
       name: "Danny Wintrode"
       person_id: "21217"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Danny Wintrode"
+      person_id: "21217"
   producers:
     - role: "producer"
       name: "Louise Westergaard"
@@ -445,6 +547,12 @@ people:
     - role: "Producer"
       name: "Louise Westergaard"
       person_id: "69657"
+    - role: "Producer"
+      name: "Roger S. Berlind"
+      person_id: "ibdbp-rogersberlind"
+    - role: "Producer"
+      name: "Manheim Fox"
+      person_id: "ibdbp-manheimfox"
   crew:
     - role: "casting"
       name: "Barry Moss"
@@ -515,6 +623,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "General Manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
   orchestra:
     - instrument: "trumpet"
       performer: "John Longo"
@@ -539,6 +650,10 @@ people:
     - instrument: "Trumpet"
       performer: "Barry Lee Hall"
       person_id: "pbp-barryleehall"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Longo"
+      person_id: "ibdbp-jonlongo"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -850,10 +965,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -935,6 +1050,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | For Mr. Burge | Michael Scott Gregory | Understudy/Swing |
 | For Mr. Hines | Gregg Burge | Understudy/Swing |
 | For Mr. Hines | Hinton Battle | Understudy/Swing |
+| Performer | Adrian Bailey | Understudy/Swing |
+| Performer | Calvin McRae | Understudy/Swing |
+| Performer | Christina Saffran | Understudy/Swing |
+| Performer | Mercedes Ellington | Understudy/Swing |
+| Performer | Richard Pessagno | Understudy/Swing |
+| Performer, Sophisticated Gentleman | Faruma S Williams | Understudy/Swing |
+| Performer, Sophisticated Gentleman | Lloyd Culbreath | Understudy/Swing |
+| Sophisticated Gentleman | Jeff Veazey | Understudy/Swing |
+| Sophisticated Lady, Performer | Denise DiRenzo | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -965,9 +1089,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Lloyd Mayers |
+| Composer | Duke Ellington |
+| Music orchestrated by | Al Cohn |
 | Musical Director | Mercer Ellington |
 | Orchestrator | Al Cohn |
 | Vocal Arrangements | Lloyd Mayers, Malcolm Dodds |
+| Vocal arrangements by | Lloyd Mayers, Malcolm Dodds |
 | composer | Ellington |
 | lyricist | Gerald Wilson |
 | music arranger (additional arrangements) | Paul Chihara |
@@ -982,7 +1109,9 @@ No guest appearances recorded.
 | Associate Choreographer | Bruce Heath |
 | Choreographer | Donald McKayle, Michael Smuin |
 | Co-Choreography and Tap Choreography | Henry LeTang |
+| Co-Choreography and Tap Choreography by | Henry LeTang |
 | Director | Michael Smuin |
+| Musical Staging and Choreography by | Donald McKayle, Michael Smuin |
 | assistant choreographer | Mercedes Ellington |
 | associate choreographer | Bruce Heath |
 | choreographer (tap choreography) | Henry LeTang |
@@ -993,10 +1122,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Hair Design | Danny Wintrode |
+| Hair Designer | Danny Wintrode |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Willa Kim |
 | hair designer | Danny Wintrode |
 | lighting designer | Jennifer Tipton |
@@ -1007,7 +1141,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Burton L. Litwin, Louise Westergaard, Manny Fox, Roger Berlind, Sondra Gilman |
+| Producer | Burton L. Litwin, Louise Westergaard, Manheim Fox, Manny Fox, Roger Berlind, Roger S. Berlind, Sondra Gilman |
 | producer | Louise Westergaard |
 | producer (in association with) | Inc Norzar Production |
 
@@ -1019,7 +1153,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Kenneth Hanson |
 | Associate General Manager | Steven E Goldstein |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
-| General Manager | Ira Bernstein, Joseph Harris |
+| General Manager | Ira Bernstein, Joseph Harris, Joseph P Harris |
 | General Press Representative | Fred Nathan |
 | Press Representative | Eileen McMahon |
 | Production Stage Manager | Martin Gold |
@@ -1040,7 +1174,7 @@ No guest appearances recorded.
 | --- | --- |
 | Drums | Richard Pratt |
 | Piano | Lloyd Mayers |
-| Trumpet | Barry Lee Hall, John Longo |
+| Trumpet | Barry Lee Hall, John Longo, Jon Longo |
 | drums | Richard Pratt |
 | trumpet | John Longo |
 
@@ -1126,5 +1260,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sophisticated Ladies](https://en.wikipedia.org/wiki/Sophisticated_Ladies) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sophisticated-ladies-4098): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

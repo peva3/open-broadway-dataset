@@ -140,6 +140,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Curt Ostermann"
       person_id: "20118"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Ashton Springer"
@@ -353,10 +373,15 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Curt Ostermann |
 | Costume Design | Karl Eigsti |
+| Costume Designer | Karl Eigsti |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | William Mintzer |
+| Lighting Designer | William Mintzer |
 | Make-Up Design | Patrik D Moreton |
+| Make-up Designer | Patrik D Moreton |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | assistant lighting designer | Curt Ostermann |
 | hair designer | Patrik D Moreton |
 | lighting designer | William Mintzer |
@@ -437,4 +462,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cold-storage-4034): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

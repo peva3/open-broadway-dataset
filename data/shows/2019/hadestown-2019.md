@@ -631,6 +631,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Orpheus, Hermes"
+      performer: "Anthony Chatmon II"
+      person_id: "6145"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adam Hyndman"
+      person_id: "pbp-adamhyndman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -678,6 +690,22 @@ people:
       role: "Associate Musical Director"
       name: "Sean Mayes"
       person_id: "pbp-seanmayes"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Chorney"
+      person_id: "pbp-michaelchorney"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Todd Sickafoose"
+      person_id: "105253"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Liam Robinson"
+      person_id: "67114"
+    - department: "music"
+      role: "Musical Director"
+      name: "Liam Robinson"
+      person_id: "67114"
     - department: "direction"
       role: "choreography"
       name: "David Neumann"
@@ -726,6 +754,10 @@ people:
       role: "Associate Director"
       name: "Chika V. Ike"
       person_id: "pbp-chikavike"
+    - department: "direction"
+      role: "Director"
+      name: "Rachel Chavkin"
+      person_id: "90832"
     - department: "design"
       role: "lighting designer"
       name: "Bradley King"
@@ -826,6 +858,70 @@ people:
       role: "Associate Costume Designer"
       name: "Justin Hall"
       person_id: "61571"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Bradley King"
+      person_id: "12615"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Meredith B. Ries"
+      person_id: "pbp-meredithbries"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Swann"
+      person_id: "pbp-alexswann"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jessica Bonaventure"
+      person_id: "pbp-jessicabonaventure"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Susannah Hyde"
+      person_id: "pbp-susannahhyde"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ryan Howell"
+      person_id: "pbp-ryanhowell"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lawrence E. Moten III"
+      person_id: "pbp-lawrenceemoteniii"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brooke Henderson"
+      person_id: "pbp-brookehenderson"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Alex Mannix"
+      person_id: "pbp-alexmannix"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Connor Wang"
+      person_id: "pbp-connorwang"
   producers:
     - role: "producer"
       name: "Kenneth Willman"
@@ -968,6 +1064,39 @@ people:
     - role: "Producer"
       name: "JAS Theatricals Limited"
       person_id: "pbp-jastheatricalslimited"
+    - role: "Producer"
+      name: "Willette & Manny Klausner"
+      person_id: "ibdbp-willettemannyklausner"
+    - role: "Producer"
+      name: "No Guarantees"
+      person_id: "ibdbp-noguarantees"
+    - role: "Producer"
+      name: "Benjamin Lowy & Adrian Salpeter"
+      person_id: "ibdbp-benjaminlowyadriansalpeter"
+    - role: "Producer"
+      name: "Marguerite Hoffman"
+      person_id: "ibdbp-margueritehoffman"
+    - role: "Producer"
+      name: "Phil & Claire Kenny"
+      person_id: "ibdbp-philclairekenny"
+    - role: "Producer"
+      name: "Tom Neff"
+      person_id: "ibdbp-tomneff"
+    - role: "Producer"
+      name: "MWM Live"
+      person_id: "ibdbp-mwmlive"
+    - role: "Producer"
+      name: "Patti Sanford Roberts & Michael Roberts"
+      person_id: "ibdbp-pattisanfordrobertsmichaelroberts"
+    - role: "Producer"
+      name: "Seriff Productions"
+      person_id: "ibdbp-seriffproductions"
+    - role: "Producer"
+      name: "Kenneth & Rosemary Willman"
+      person_id: "ibdbp-kennethrosemarywillman"
+    - role: "Producer"
+      name: "The National Theatre"
+      person_id: "ibdbp-thenationaltheatre"
   crew:
     - role: "casting"
       name: "StewartWhitley"
@@ -1080,6 +1209,15 @@ people:
     - role: "Press Representative"
       name: "Briana Sanchez"
       person_id: "pbp-brianasanchez"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising/Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano/Accordian"
       performer: "Liam Robinson"
@@ -1116,6 +1254,10 @@ people:
     - instrument: "Double Bass"
       performer: "Chris Tordini"
       person_id: "pbp-christordini"
+      chair: null
+    - instrument: "Piano/Accordion"
+      performer: "Liam Robinson"
+      person_id: "67114"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3570,10 +3712,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -3697,6 +3839,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Hades | Timothy Hughes | Understudy/Swing |
 | Orpheus | John Krause | Understudy/Swing |
+| Orpheus, Hermes | Anthony Chatmon II | Understudy/Swing |
 | Orpheus; Hermes | Ahmad Simmons | Understudy/Swing |
 | Persephone | Afra Hines | Understudy/Swing |
 | Persephone; Fates | Kimberly Marable | Understudy/Swing |
@@ -3704,6 +3847,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Eurydice; Fates | Jessie Shelton | Understudy/Swing |
 | Swing; Eurydice; Fates | Khaila Wilcoxon | Understudy/Swing |
 | Swing; Hades; Hermes | T+Oliver Reid | Understudy/Swing |
+| Understudy/Swing | Adam Hyndman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3761,7 +3905,10 @@ No guest appearances recorded.
 | Conductor | Liam Robinson |
 | Music Director | Liam Robinson |
 | Music Supervisor | Liam Robinson |
+| Music orchestrated by | Michael Chorney, Todd Sickafoose |
+| Musical Director | Liam Robinson |
 | Vocal Arrangements | Liam Robinson |
+| Vocal arrangements by | Liam Robinson |
 | arrangements and orchestrations | Todd Sickafoose |
 | musical director and vocal arrangements | Liam Robinson |
 
@@ -3773,6 +3920,7 @@ No guest appearances recorded.
 | Associate Choreographer | Katie Rose McLaughlin, T+Oliver Reid |
 | Associate Director | Chika V. Ike, Emilio Ramos, Keenan Tyler Oliphant, Tamilla Woodard, Tiffani Swalley, abigail jean-baptiste |
 | Choreographer | David Neumann |
+| Director | Rachel Chavkin |
 | choreography | David Neumann |
 | director | Rachel Chavkin |
 
@@ -3780,19 +3928,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brooke Henderson |
 | Assistant Costume Designer | Brooke Henderson, Siena Zoë Allen |
+| Assistant Lighting Design | Alex Mannix |
 | Assistant Lighting Designer | Alex Mannix |
+| Assistant Scenic Design | Jessica Bonaventure, Lawrence E. Moten III, Ryan Howell, Susannah Hyde |
 | Assistant Scenic Designer | Jessica Bonaventure, Lawrence E. Moten III, Ryan Howell, Susannah Hyde |
+| Assistant Sound Design | Connor Wang |
 | Assistant Sound Designer | Connor Wang |
+| Associate Costume Design | Heather Lockard |
 | Associate Costume Designer | Heather Lockard, Justin Hall, Orla Long, Siena Zoë Allen |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design | Meredith B. Ries |
 | Associate Scenic Designer | Meredith B. Ries |
+| Associate Sound Design | Alex Swann |
 | Associate Sound Designer | Alex Swann |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair & Wig Design | Jennifer Mullins |
 | Lighting Design | Bradley King |
+| Lighting Designer | Bradley King |
 | Scenic Design | Rachel Hauck |
+| Scenic Designer | Rachel Hauck |
 | Sound Design | Jessica Paz, Nevin Steinberg |
+| Sound Designer | Jessica Paz, Nevin Steinberg |
 | costume designer | Michael Krass |
 | lighting designer | Bradley King |
 | set designer | Rachel Hauck |
@@ -3802,7 +3962,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | 42nd.Club, Benjamin Lowy &amp; Adrian Salpeter, Broadway Strategic Return Fund, Carl Daikeler, Concord Theatricals, Craig Balsam, Dale Franzen, Deborah Green, Demar Moritz Gang, Five Fates, Getter Entertainment, Harris Rubin Productions, Hornos • Moellenberg, Hunter Arnold, Independent Presenters Network, JAM Theatricals, JAS Theatricals Limited, Jujamcyn Theaters, Kalin Levine Dohr Productions, Kaylavlex Theatricals, Kenneth &amp; Rosemary Willman, Kilimanjaro Theatricals, LD Entertainment, Lady Capital, Laurie David, Madison Wells Live, Mara Isaacs, Marguerite Steed Hoffman, Meredith Lynsey Schade, Mike Karns, National Theatre, New York Theatre Workshop, No Guarantees Productions, Patti Sanford Roberts &amp; Michael Roberts, Phil &amp; Claire Kenny, Sally Cade Holmes, Sandi Moran, Schroeder Shapiro Productions, Seriff Productions LLC, Sing Out, Louise! Productions, Stage Entertainment, Stone Arch Theatricals, Thomas M. Neff, Tom Kirdahy, Tyler Mount, Willette &amp; Manny Klausner |
+| Producer | 42nd.Club, Benjamin Lowy & Adrian Salpeter, Benjamin Lowy &amp; Adrian Salpeter, Broadway Strategic Return Fund, Carl Daikeler, Concord Theatricals, Craig Balsam, Dale Franzen, Deborah Green, Demar Moritz Gang, Five Fates, Getter Entertainment, Harris Rubin Productions, Hornos • Moellenberg, Hunter Arnold, Independent Presenters Network, JAM Theatricals, JAS Theatricals Limited, Jujamcyn Theaters, Kalin Levine Dohr Productions, Kaylavlex Theatricals, Kenneth & Rosemary Willman, Kenneth &amp; Rosemary Willman, Kilimanjaro Theatricals, LD Entertainment, Lady Capital, Laurie David, MWM Live, Madison Wells Live, Mara Isaacs, Marguerite Hoffman, Marguerite Steed Hoffman, Meredith Lynsey Schade, Mike Karns, National Theatre, New York Theatre Workshop, No Guarantees, No Guarantees Productions, Patti Sanford Roberts & Michael Roberts, Patti Sanford Roberts &amp; Michael Roberts, Phil & Claire Kenny, Phil &amp; Claire Kenny, Sally Cade Holmes, Sandi Moran, Schroeder Shapiro Productions, Seriff Productions, Seriff Productions LLC, Sing Out, Louise! Productions, Stage Entertainment, Stone Arch Theatricals, The National Theatre, Thomas M. Neff, Tom Kirdahy, Tom Neff, Tyler Mount, Willette & Manny Klausner, Willette &amp; Manny Klausner |
 | producer | Kenneth Willman |
 
 ## Stage Crew
@@ -3810,6 +3970,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising, Digital, & Marketing | SpotCo |
+| Advertising/Marketing | SPOTCo, Inc. |
 | Assistant Company Manager | Andrew Hartman |
 | Assistant General Manager | Justin Black |
 | Assistant Stage Manager | Aldora Neal, Cherie B. Tay, Christopher Kee Anaya-Gorman, Edmond O'Neal, Kamra A. Jacobs, Stacey Zaloga |
@@ -3817,8 +3978,9 @@ No guest appearances recorded.
 | Associate General Manager | Justin Black |
 | Casting | Benton Whitley, Duncan Stewart, StewartWhitley, Whitley Theatrical |
 | Company Manager | Andrew Hartman, J Anthony Magner, Kimberly Kelley |
+| General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
+| Press Representative | Aaron Meier, Bailey Everett, Briana Sanchez, DKC/O&M, Ellie Detweiler, Kendall Edwards, Marie Bshara, Michael Jorgensen, Morgan Zysman, Rick Miramontez, Sammy Wolfin, Timmy Boyko |
 | Production Stage Manager | Beverly Jenkins, Kevin Bertolacci, Paul J Smith |
 | Stage Manager | Paul J Smith, Stacey Zaloga |
 | casting | StewartWhitley |
@@ -3832,6 +3994,7 @@ No guest appearances recorded.
 | Drums/Percussion | Ben Perowsky |
 | Guitar | Ilusha Tsinadze, Michael Chorney |
 | Piano/Accordian | Liam Robinson |
+| Piano/Accordion | Liam Robinson |
 | Trombone/Glockenspiel | Brian Drye |
 | Violin | Dana Lyn |
 
@@ -3950,6 +4113,7 @@ Persephone is inspired by Orpheus's determination and pleads with Hades to let E
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hadestown](https://en.wikipedia.org/wiki/Hadestown) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hadestown-520711): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

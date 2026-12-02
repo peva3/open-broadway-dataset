@@ -574,6 +574,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "David"
+      performer: "Ronald Holgate"
+      person_id: "95768"
+      covers: null
+      start: null
+      end: null
+    - character: "Zipporah"
+      performer: "Ceil Delli"
+      person_id: "15694"
+      covers: null
+      start: null
+      end: null
+    - character: "David, Adi"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbara"
+      performer: "Nancy Haywood"
+      person_id: "83497"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil"
+      performer: "Bruce MacKay"
+      person_id: "13213"
+      covers: null
+      start: null
+      end: null
+    - character: "David, Adi"
+      performer: "John Smolko"
+      person_id: "58572"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Perlman, Mrs. Weinstein"
+      performer: "Patti Winston"
+      person_id: "87371"
+      covers: null
+      start: null
+      end: null
+    - character: "Adi"
+      performer: "George Zima"
+      person_id: "39638"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -625,8 +673,32 @@ people:
       role: "Choral Music Arrangements"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "Choral music arranged by"
+      name: "Robert DeCormier"
+      person_id: "93973"
     - department: "writing"
       role: "bookwriter"
+      name: "Don Appell"
+      person_id: "23902"
+    - department: "writing"
+      role: "Book Writer"
       name: "Don Appell"
       person_id: "23902"
     - department: "direction"
@@ -645,6 +717,10 @@ people:
       role: "Choreographer"
       name: "Donald Saddler"
       person_id: "24365"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -673,6 +749,26 @@ people:
       role: "Hair Design"
       name: "Samye Van"
       person_id: "98434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Samye Van"
+      person_id: "98434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
       name: "Gerard Oestreicher"
@@ -680,6 +776,9 @@ people:
     - role: "Producer"
       name: "Gerald Oestreicher"
       person_id: "39923"
+    - role: "Producer"
+      name: "Gerard Oestreicher"
+      person_id: "40044"
   crew:
     - role: "advertising"
       name: "Brownstone Associates"
@@ -729,6 +828,9 @@ people:
     - role: "General Press Representative"
       name: "Reuben Rabinovitch"
       person_id: "92292"
+    - role: "Company Manager"
+      name: "SM Handelsman"
+      person_id: "97709"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1067,16 +1169,24 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Adi | Eddie Roll | Understudy/Swing |
+| Adi | George Zima | Understudy/Swing |
+| Barbara | Nancy Haywood | Understudy/Swing |
 | Barbara | Sandra Stahl | Understudy/Swing |
 | David | Ron Holgate | Understudy/Swing |
+| David | Ronald Holgate | Understudy/Swing |
+| David, Adi | Ted Forlow | Understudy/Swing |
+| David, Adi | John Smolko | Understudy/Swing |
 | Mr. Horowitz | David London | Understudy/Swing |
 | Mrs. Breslin; Mrs. Kessler | Terry Marone | Understudy/Swing |
+| Mrs. Perlman, Mrs. Weinstein | Patti Winston | Understudy/Swing |
 | Mrs. Perlman; Mrs. Weinstein | Marceline Decker | Understudy/Swing |
 | Mrs. Segal; Mrs. Strauss | Marilyn Stark | Understudy/Swing |
 | Mrs. Weiss | Diane Goldberg | Understudy/Swing |
+| Phil | Bruce MacKay | Understudy/Swing |
 | Phil | Robert Rue | Understudy/Swing |
 | Ruth | Rose Ingraham | Understudy/Swing |
 | Shepherd Boy; Zipporah | Penny Ann Green | Understudy/Swing |
+| Zipporah | Ceil Delli | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1117,6 +1227,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Theodore Saidenberg |
 | Choral Music Arrangements | Robert DeCormier |
+| Choral music arranged by | Robert DeCormier |
+| Composer | Jerry Herman |
+| Lyricist | Jerry Herman |
+| Music orchestrated by | Eddie Sauter, Hershy Kay |
 | Musical Director | Max Goberman, Theodore Saidenberg |
 | Orchestrator | Eddie Sauter, Hershy Kay |
 | assistant conductor | Theodore Saidenberg |
@@ -1131,6 +1245,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Donald Saddler |
+| Director | Albert Marre |
 | Staging | Albert Marre |
 | choreographer | Donald Saddler |
 | director (staging) | Albert Marre |
@@ -1140,10 +1255,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Hair Design | Samye Van |
+| Hair Designer | Samye Van |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Miles White |
 | hair designer | Samye Van |
 
@@ -1151,7 +1271,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Gerald Oestreicher |
+| Producer | Gerald Oestreicher, Gerard Oestreicher |
 | producer | Gerard Oestreicher |
 
 ## Stage Crew
@@ -1161,7 +1281,7 @@ No guest appearances recorded.
 | Advertising | Brownstone Associates |
 | Assistant Stage Manager | John Ford, Marnel Sumner |
 | Casting | Louis Criss |
-| Company Manager | Sam Handelsman |
+| Company Manager | SM Handelsman, Sam Handelsman |
 | General Manager | Philip Adler |
 | General Press Representative | Dick Weaver, Reuben Rabinovitch |
 | Production Stage Manager | James S Gelb |
@@ -1248,4 +1368,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Milk and Honey (musical)](https://en.wikipedia.org/wiki/Milk_and_Honey_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/milk-and-honey-martin-beck-theatre-vault-0000008253): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/milk-and-honey-2882): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

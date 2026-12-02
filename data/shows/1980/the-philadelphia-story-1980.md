@@ -214,6 +214,10 @@ people:
       role: "Incidental Music played by"
       name: "The Roslyn Artists String Quartet"
       person_id: "pbp-theroslynartistsstringquartet"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Claibe Richardson"
+      person_id: "18307"
     - department: "writing"
       role: "playwright"
       name: "Philip Barry"
@@ -266,6 +270,22 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -282,6 +302,12 @@ people:
     - role: "Executive Producer"
       name: "McCann &amp; Nugent Productions, Inc."
       person_id: "pbp-mccannampnugentproductionsinc"
+    - role: "Producer"
+      name: "Lincoln Center Theater Company (Produced by Richmond Crinkley)"
+      person_id: "ibdbp-lincolncentertheatercompanyproducedbyrichmondcrinkley"
+    - role: "Executive Producer"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -313,6 +339,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,6 +495,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Claibe Richardson |
 | Incidental Music played by | The Roslyn Artists String Quartet |
+| Incidental music by | Claibe Richardson |
 | composer (incidental music) | Claibe Richardson |
 
 ## Direction and Choreography
@@ -480,9 +510,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Nancy Potts |
 | lighting designer | John Gleason |
 | poster designer | Gilbert Lesser |
@@ -493,8 +527,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | McCann &amp; Nugent Productions, Inc. |
-| Producer | Lincoln Center Theater, Richmond Crinkley |
+| Executive Producer | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Producer | Lincoln Center Theater, Lincoln Center Theater Company (Produced by Richmond Crinkley), Richmond Crinkley |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -502,7 +536,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Mario De Maria |
 | Press Representative | Hunt / Pucci Associates |
@@ -564,4 +598,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Philadelphia Story (play)](https://en.wikipedia.org/wiki/The_Philadelphia_Story_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-philadelphia-story-4077): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

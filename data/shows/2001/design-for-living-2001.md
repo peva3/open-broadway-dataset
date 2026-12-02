@@ -133,6 +133,10 @@ people:
       role: "composer (incidental music)"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
     - department: "writing"
       role: "playwright"
       name: "Noel Coward"
@@ -209,6 +213,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "assistant lighting designer"
       name: "Ben Kato"
@@ -277,6 +285,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bruce Pask"
+      person_id: "13230"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Vermeulen"
+      person_id: "52245"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Ms. Ehle's wig designed by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jimmy Paul"
+      person_id: "55690"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bobby Pearce"
+      person_id: "12318"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Kato"
+      person_id: "9229"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -284,6 +328,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -326,10 +373,19 @@ people:
       person_id: "76618"
     - role: "Press Representative"
       name: "Kel Christofferson"
-      person_id: "pbp-kelchristofferson"
+      person_id: "ibdbp-kelchristofferson"
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -519,6 +575,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Douglas J Cuomo |
 | composer (incidental music) | Douglas J Cuomo |
 
 ## Direction and Choreography
@@ -532,6 +589,7 @@ No guest appearances recorded.
 | Roundabout Casting Director | Amy Christopher |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Suzanne M. Turner |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
@@ -547,16 +605,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Kato |
 | Assistant Lighting Designer | Ben Kato |
 | Assistant Set Designer | Adam Stockhausen |
+| Assistant Sound Design | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
+| Associate Costume Design | Bobby Pearce |
 | Associate Costume Designer | Bobby Pearce |
 | Costume Design | Bruce Pask |
+| Costume Designer | Bruce Pask |
 | Hair Design | Jimmy Paul |
+| Hair Designer | Jimmy Paul |
 | Lighting Design | James Vermeulen |
+| Lighting Designer | James Vermeulen |
 | Ms. Ehle's Wig Design | Paul Huntley |
+| Ms. Ehle's wig designed by | Paul Huntley |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
 | assistant lighting designer | Ben Kato |
 | assistant sound designer | Tony Smolenski IV |
 | associate costume designer | Bobby Pearce |
@@ -569,19 +636,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Jean Haring |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Kel Christofferson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Kel Christofferson, Matt Polk |
 | Production Stage Manager | Andrea J Testani |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Bradley McCormick |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
@@ -662,4 +729,5 @@ Ernest returns the next morning to find Otto and Leo in his apartment, wearing h
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Design for Living](https://en.wikipedia.org/wiki/Design_for_Living) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/design-for-living-12823): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

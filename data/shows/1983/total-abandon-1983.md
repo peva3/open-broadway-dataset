@@ -85,6 +85,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Walter Bellmon, Ben Hammerstein"
+      performer: "Thomas A Carlin"
+      person_id: "104321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +100,10 @@ people:
       person_id: "78581"
     - department: "music"
       role: "Incidental Music"
+      name: "Michael Dansicker"
+      person_id: "78581"
+    - department: "music"
+      role: "Incidental music by"
       name: "Michael Dansicker"
       person_id: "78581"
     - department: "writing"
@@ -152,6 +162,22 @@ people:
       role: "Sound Design"
       name: "Louis Shapiro"
       person_id: "69262"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julie Weiss"
+      person_id: "61252"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Louis Shapiro"
+      person_id: "69262"
   producers:
     - role: "producer"
       name: "John Roach"
@@ -186,6 +212,9 @@ people:
     - role: "Associate Producer"
       name: "Tommy DeMaio"
       person_id: "105720"
+    - role: "Associate Producer"
+      name: "Marc E Platt"
+      person_id: "71998"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -235,6 +264,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,6 +366,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ben Hammerstein; Walter Bellmon | Thomas Carlin | Understudy/Swing |
 | Lenny Keller | Jon Polito | Understudy/Swing |
+| Walter Bellmon, Ben Hammerstein | Thomas A Carlin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -345,6 +381,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michael Dansicker |
+| Incidental music by | Michael Dansicker |
 | composer (incidental music) | Michael Dansicker |
 
 ## Direction and Choreography
@@ -360,9 +397,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Julie Weiss |
+| Costume Designer | Julie Weiss |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Louis Shapiro |
+| Sound Designer | Louis Shapiro |
 | costume designer | Julie Weiss |
 | lighting designer | Beverly Emmons |
 | poster designer | Frank Verlizzo |
@@ -373,7 +414,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Marc Platt, Sander Jacobs, Tommy DeMaio |
+| Associate Producer | Marc E Platt, Marc Platt, Sander Jacobs, Tommy DeMaio |
 | Producer | Elizabeth I McCann, John Roach, Nelle Nugent, Patrick S. Brigham, Ray Larsen, William J. Meloche |
 | associate producer | Marc E Platt |
 | producer | John Roach |
@@ -382,10 +423,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Ruth E Rinklin |
 | Stage Manager | Mark Schorr |
@@ -445,3 +486,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/total-abandon-4220): opening-night credits, orchestra and understudies.

@@ -57,12 +57,20 @@ people:
       role: "Staging"
       name: "Patrick Stewart"
       person_id: "100354"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Stewart"
+      person_id: "100354"
     - department: "design"
       role: "lighting designer"
       name: "Fred Allen"
       person_id: "36285"
     - department: "design"
       role: "Lighting Design"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Fred Allen"
       person_id: "36285"
   producers:
@@ -81,6 +89,9 @@ people:
     - role: "Executive Producer"
       name: "Kate Elliott"
       person_id: "62027"
+    - role: "Producer"
+      name: "Terri Childs"
+      person_id: "ibdbp-terrichilds"
   crew:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
@@ -106,6 +117,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Stewart |
 | Staging | Patrick Stewart |
 | director (staging) | Patrick Stewart |
 
@@ -298,6 +319,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Fred Allen |
+| Lighting Designer | Fred Allen |
 | lighting designer | Fred Allen |
 
 ## Producing and Management
@@ -305,7 +327,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Kate Elliott |
-| Producer | Terri B. Childs, Timothy Childs |
+| Producer | Terri B. Childs, Terri Childs, Timothy Childs |
 | executive producer | Kate Elliott |
 | producer | Terri+and+Timothy Childs |
 
@@ -313,10 +335,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mitzi C Harder |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Company Manager | Mitzi C Harder, Mitzi Harder |
 | General Manager | Childs Management Corporation |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | advertising | Inc. Serino Coyne |
 | company manager | Mitzi Harder |
 | general manager | Childs Management Corporation |
@@ -386,5 +408,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-christmas-carol-4282): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

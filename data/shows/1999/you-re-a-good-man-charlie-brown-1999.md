@@ -156,12 +156,28 @@ people:
       role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "Clark Gesner"
+      person_id: "18710"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clark Gesner"
+      person_id: "18710"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
     - department: "writing"
       role: "source material (based on characters)"
       name: "Charles M Schulz"
       person_id: "16665"
     - department: "writing"
       role: "bookwriter (1999 broadway revival)"
+      name: "Clark Gesner"
+      person_id: "18710"
+    - department: "writing"
+      role: "Book Writer"
       name: "Clark Gesner"
       person_id: "18710"
     - department: "direction"
@@ -256,6 +272,34 @@ people:
       role: "Assistant Sound Design"
       name: "Nathan Powell"
       person_id: "83942"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rob Bissinger"
+      person_id: "93588"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Daniel Ordower"
+      person_id: "21028"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
   producers:
     - role: "producer"
       name: "Arthur Whitelaw"
@@ -278,6 +322,12 @@ people:
     - role: "Producer"
       name: "Gene Persson"
       person_id: "38016"
+    - role: "Associate Producer"
+      name: "Kristin Caskey"
+      person_id: "64151"
+    - role: "Associate Producer"
+      name: "Mike Isaacson"
+      person_id: "79602"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,6 +398,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Amy Beth Jacobs"
+      person_id: "4337"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Marketing"
+      name: "The Richards Group"
+      person_id: "103895"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Don Summa"
+      person_id: "24116"
+    - role: "Press Associate"
+      name: "Rick Miramontez"
+      person_id: "93343"
   orchestra:
     - instrument: "reeds"
       performer: "Christine MacDonnell"
@@ -759,10 +833,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -830,7 +904,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Lynne Shankel |
+| Composer | Clark Gesner |
 | Conductor | Kimberly Grigsby |
+| Lyricist | Clark Gesner |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | Kimberly Grigsby |
 | Musical Supervisor | Andrew Lippa |
 | Orchestrator | Michael Gibson |
@@ -856,13 +933,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Sound Design | Nathan Powell |
+| Assistant to the Lighting Designer | Daniel Ordower, Philip Rosenberg |
 | Associate Costume Design | Marion Williams |
 | Associate Lighting Design | Alexandra Pontone |
-| Associate Scenic Design | Robert Bissinger |
+| Associate Scenic Design | Rob Bissinger, Robert Bissinger |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant sound designer | Nathan Powell |
 | assistant to the lighting designer | Philip S Rosenberg |
 | associate costume designer | Marion Williams |
@@ -877,6 +959,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Kristin Caskey, Mike Isaacson |
 | Producer | Arthur Whitelaw, Fox Theatricals, Gene Persson, Jerry Frankel, Michael Leavitt |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Larry Payton |
@@ -888,12 +971,13 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Doan MacKenzie |
 | Casting | Jay Binder |
-| Company Manager | Amy Jacobs |
-| General Manager | Nina Lannan |
+| Company Manager | Amy Beth Jacobs, Amy Jacobs |
+| General Manager | Nina Lannan, Nina Lannan Associates |
 | General Press Representative | Richard Kornberg &amp; Associates |
-| Marketing | The Nancy Richards Group |
-| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Rick Miramontez |
-| Production Manager | Arthur P Siccardi |
+| Marketing | The Nancy Richards Group, The Richards Group |
+| Press Associate | Don Summa, Jim Byk, Rick Miramontez |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg, Richard Kornberg +Associates, Rick Miramontez |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | James Harker |
 | Stage Manager | Allison Sommers |
 | assistant production manager | Christopher C Smith |
@@ -1011,6 +1095,7 @@ The friends for Schroeder's Glee Club and sing "Home on the Range". Unfortunatel
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You're a Good Man, Charlie Brown](https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/youre-a-good-man-charlie-brown-5211): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

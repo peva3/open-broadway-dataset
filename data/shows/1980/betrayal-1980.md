@@ -92,6 +92,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Emma"
+      performer: "Caroline Lagerfelt"
+      person_id: "14927"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -133,6 +139,22 @@ people:
       person_id: "57003"
     - department: "design"
       role: "Sound Design"
+      name: "David Murdock"
+      person_id: "22087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Sound Designer"
       name: "David Murdock"
       person_id: "22087"
   producers:
@@ -197,6 +219,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Assistant"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -316,10 +341,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -369,6 +394,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Emma | Caroline Lagerfelt | Understudy/Swing |
 | Jerry; Robert | James Hurdle | Understudy/Swing |
 | Waiter | Ian Thomson | Understudy/Swing |
 
@@ -398,9 +424,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Bury |
+| Costume Designer | John Bury |
 | Lighting Design | John Bury |
+| Lighting Designer | John Bury |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | Sound Design | David Murdock |
+| Sound Designer | David Murdock |
 | scenic designer | John Bury |
 | sound designer | David Murdock |
 
@@ -419,7 +449,7 @@ No music credits recorded.
 | Casting | Terry Fay |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
-| Press Assistant | Scott H. Mauro |
+| Press Assistant | Scott H. Mauro, Scott Mauro |
 | Press Representative | Patricia Krawitz |
 | Production Stage Manager | Marnel Sumner |
 | Stage Manager | Ian Thomson |
@@ -507,5 +537,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/betrayal-trafalgar-theatre-vault-0000002725): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/betrayal-3679): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

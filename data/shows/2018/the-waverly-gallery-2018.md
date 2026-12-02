@@ -99,6 +99,10 @@ people:
       role: "Playwright"
       name: "Kenneth Lonergan"
       person_id: "63392"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Lonergan"
+      person_id: "63392"
     - department: "direction"
       role: "director"
       name: "Lila Neugebaur"
@@ -183,6 +187,58 @@ people:
       role: "Associate Sound Designer"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Tal Yarden"
+      person_id: "102950"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Meredith Ries"
+      person_id: "ibdbp-meredithries"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
   producers:
     - role: "producer"
       name: "Columbia Live Stage"
@@ -280,6 +336,12 @@ people:
     - role: "Associate Producer"
       name: "Adam Rodner"
       person_id: "pbp-adamrodner"
+    - role: "Producer"
+      name: "Barbara H. Freitag"
+      person_id: "ibdbp-barbarahfreitag"
+    - role: "Producer"
+      name: "Roxanne Seeman & Jamie deRoy"
+      person_id: "ibdbp-roxanneseemanjamiederoy"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -326,6 +388,15 @@ people:
     - role: "Stage Manager"
       name: "Brian Bogin"
       person_id: "12805"
+    - role: "Press Representative"
+      name: "The Press Room"
+      person_id: "pbp-thepressroom"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -622,10 +693,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -702,17 +773,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Tim McMath |
 | Assistant Scenic Designer | Tim McMath |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Nick Solyom |
 | Associate Lighting Designer | Nick Solyom |
+| Associate Scenic Design | Meredith Ries |
 | Associate Scenic Designer | Meredith B. Ries |
+| Associate Sound Design | Chris Cronin, Josh Millican |
 | Associate Sound Designer | Christopher Cronin, Josh Millican |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair & Makeup Design | Campbell Young Associates, Luc Verschueren |
+| Hair Designer | Campbell Young Associates |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-up Designer | Campbell Young Associates |
 | Projection Design | Tal Yarden |
+| Projection Designer | Tal Yarden |
 | Scenic Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | costume designer | Ann Roth |
 | hair & makeup designer | Campbell Young Associates |
 | lighting designer | Brian MacDevitt |
@@ -725,7 +808,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Adam Rodner, Jillian Robbins |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Barbara Freitag, Benjamin Lowy, Bob Boyett, Columbia Live Stage, David Mirvish, Eli Bush, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
+| Producer | Al Nocciolino, Barbara Freitag, Barbara H. Freitag, Benjamin Lowy, Bob Boyett, Columbia Live Stage, David Mirvish, Eli Bush, Eric Falkenstein, Heni Koenigsberg, James L Nederlander, Jason Blum, John Gore Organization, Len Blavatnik, Patty Baker, Peter May, Roxanne Seeman & Jamie deRoy, Roxanne Seeman &amp; Jamie deRoy, Scott Rudin, Stephanie P McClelland, Suzanne Grant, The Shubert Organization, True Love Productions, TulchinBartner Productions, Universal Theatrical Group, Wendy Federman |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Columbia Live Stage |
@@ -734,13 +817,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Celina Lam |
 | Casting | Caparelliotis Casting |
 | Company Manager | Lizbeth Cone |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | The Press Room |
-| Press Representative | Jim Byk, Kelly Guiod |
+| Press Representative | Jim Byk, Kelly Guiod, The Press Room |
 | Production Manager | Aurora Productions |
 | Production Properties Supervisor | Ray Wetmore |
 | Production Stage Manager | Charles Means |
@@ -816,6 +899,7 @@ A feisty Greenwich Village art dealer must give up her beloved gallery due to he
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waverly Gallery](https://en.wikipedia.org/wiki/The_Waverly_Gallery) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-waverly-galleryjohn-golden-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-waverly-gallery-518410): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

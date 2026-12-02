@@ -72,12 +72,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lover / Abe"
+      performer: "Philip Hoffman"
+      person_id: "89746"
+      covers: null
+      start: null
+      end: null
+    - character: "Abby"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Seth"
+      performer: "Fisher Neal"
+      person_id: "ibdbp-fisherneal"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "Playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
+    - department: "writing"
+      role: "Writer"
       name: "Richard Greenberg"
       person_id: "92776"
     - department: "direction"
@@ -112,6 +140,14 @@ people:
       role: "MTC Director of Development"
       name: "Lynne Randall"
       person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - department: "design"
       role: "sound designer"
       name: "Fitz Patton"
@@ -160,6 +196,38 @@ people:
       role: "Assistant Lighting Designer"
       name: "Robert Sambrato"
       person_id: "pbp-robertsambrato"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Broecker"
+      person_id: "105310"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michael Growler"
+      person_id: "78735"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Robert Sambrato"
+      person_id: "pbp-robertsambrato"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -225,6 +293,24 @@ people:
     - role: "Stage Manager"
       name: "Garrett Rollins"
       person_id: "pbp-garrettrollins"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Production Manager"
+      name: "Bethany Weinstein"
+      person_id: "10364"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing Manager, Sales and Promotions"
+      name: "Tony Lance"
+      person_id: "105916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,10 +397,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -369,7 +453,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abby | Roxanna Hope | Understudy/Swing |
+| Anna | Charlotte Maier | Understudy/Swing |
+| Lover / Abe | Philip Hoffman | Understudy/Swing |
+| Seth | Fisher Neal | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -391,23 +480,33 @@ No music credits recorded.
 | Director | Lynne Meadow |
 | MTC Artistic Director | Lynne Meadow |
 | MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Lynne Randall |
 | MTC Director of Marketing | Debra Waxman Pilla |
 | MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | director | Lynne Meadow |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Robert Sambrato |
 | Assistant Lighting Designer | Robert Sambrato |
+| Assistant Sound Design | Patrick LaChance |
+| Associate Costume Design | Michael Growler |
 | Associate Costume Designer | Michael Growler |
+| Associate Scenic Design | Jisun Kim |
 | Associate Scenic Designer | Jisun Kim |
 | Costume Design | Tom Broecker |
+| Costume Designer | Tom Broecker |
 | Hair Consultant | Antonio Soddu |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Tom Broecker |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Santo Loquasto |
@@ -428,13 +527,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Sadie Alisa |
 | Casting | Caparelliotis Casting |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
-| Press Representative | Chris Boneau, Melissa Cohen |
-| Production Manager | Bethany Weinstein Stewert |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC General Manager | Florie Seery |
+| Marketing Manager, Sales and Promotions | Tony Lance |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Melissa Cohen |
+| Production Manager | Bethany Weinstein, Bethany Weinstein Stewert |
 | Production Stage Manager | Diane DiVita, Jenna Woods |
 | Stage Manager | Garrett Rollins, Jenna Woods |
 | casting | Caparelliotis Casting |
@@ -487,16 +589,16 @@ On the verge of death for the umpteenth time, Anna makes a shocking confession t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/our-mothers-brief-affair-samuel-j-friedman-theatre-vault-0000014112): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/our-mothers-brief-affair-500158): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

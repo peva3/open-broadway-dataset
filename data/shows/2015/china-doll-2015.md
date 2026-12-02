@@ -69,6 +69,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Pam MacKinnon"
@@ -121,6 +125,30 @@ people:
       role: "Assistant Lighting Designer"
       name: "Justin Partier"
       person_id: "61588"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Russell H Champa"
+      person_id: "96954"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Justin Partier"
+      person_id: "61588"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "China Lee"
+      person_id: "17620"
   producers:
     - role: "associate producer"
       name: "Deborah Taylor"
@@ -194,6 +222,18 @@ people:
     - role: "Associate Producer"
       name: "Deborah Barrera"
       person_id: "pbp-deborahbarrera"
+    - role: "Producer"
+      name: "Gutterman  Winkler"
+      person_id: "42301"
+    - role: "Producer"
+      name: "Barbara Freitag & Company/Catherine Schreiber & Company"
+      person_id: "ibdbp-barbarafreitagcompanycatherineschreibercompany"
+    - role: "Producer"
+      name: "RD Theatricals"
+      person_id: "90612"
+    - role: "Associate Producer"
+      name: "Deborah Taylor"
+      person_id: "22715"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -245,7 +285,7 @@ people:
       person_id: "pbp-danfortune"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Hayley Hall"
       person_id: "pbp-hayleyhall"
@@ -255,6 +295,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Will Cantler, CSA"
+      person_id: "ibdbp-willcantlercsa"
+    - role: "Casting"
+      name: "Bialy/Thomas & Associates"
+      person_id: "ibdbp-bialythomasassociates"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -456,12 +508,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | China Lee |
 | Assistant Costume Designer | China Lee |
 | Assistant Lighting Designer | Justin Partier |
+| Associate Lighting Design | Justin Partier |
+| Associate Scenic Design | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Russell H Champa |
+| Lighting Designer | Russell H Champa |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | costume design | Jess Goldstein |
 | lighting design | Russell H Champa |
 | scenic design | Derek McLane |
@@ -470,8 +528,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Deborah Barrera, James Forbes Sheehan |
-| Producer | Barbara Freitag &amp; Company/Catherine Schreiber &amp; Company, Caiola Productions, Dominion Pictures, Gabrielle Palitz, Greenleaf Productions, Gutterman &amp; Winkler, JAM Theatricals, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kathleen K Johnson, Larry Magid, Meg Herman, Patty Baker, R&amp;D Theatricals, Rebecca Gold, Ronald Frankel, Stewart F. Lane/Bonnie Comley, Will Trice |
+| Associate Producer | Deborah Barrera, Deborah Taylor, James Forbes Sheehan |
+| Producer | Barbara Freitag & Company/Catherine Schreiber & Company, Barbara Freitag &amp; Company/Catherine Schreiber &amp; Company, Caiola Productions, Dominion Pictures, Gabrielle Palitz, Greenleaf Productions, Gutterman  Winkler, Gutterman &amp; Winkler, JAM Theatricals, Jamie deRoy, Jeffrey Richards, Jerry Frankel, Jessica Genick, Kathleen K Johnson, Larry Magid, Meg Herman, Patty Baker, R&amp;D Theatricals, RD Theatricals, Rebecca Gold, Ronald Frankel, Stewart F. Lane/Bonnie Comley, Will Trice |
 | associate producer | Deborah Taylor |
 | producer | Gutterman  Winkler |
 
@@ -481,12 +539,13 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Aaron Simms |
-| Casting | Bialy/Thomas &amp; Associates, Telsey + Company, William Cantler |
+| Casting | Bialy/Thomas & Associates, Bialy/Thomas &amp; Associates, Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing and Promotions | Jeffrey Richards Associates |
-| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Rachael Singer |
+| Press Associate | Bill Coyle |
+| Press Representative | Alana Karpoff, Bill Coyle, Dan Fortune, Hayley Hall, Irene Gandy, Jeffrey Richards Associates, Rachael Singer |
 | Production Stage Manager | Matthew Farrell |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Kenneth J McGee |
@@ -548,4 +607,5 @@ By the next morning, Mickey realizes that he may have overplayed his hand in las
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [China Doll (play)](https://en.wikipedia.org/wiki/China_Doll_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/china-doll-gerald-schoenfeld-theatre-vault-0000014114): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/china-doll-500236): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

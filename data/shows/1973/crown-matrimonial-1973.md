@@ -180,6 +180,22 @@ people:
       role: "Hair Design"
       name: "Ray Iagnocco"
       person_id: "91545"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -190,6 +206,9 @@ people:
     - role: "Producer"
       name: "Lester Osterman Productions"
       person_id: "66857"
+    - role: "Producer"
+      name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
+      person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
@@ -218,6 +237,9 @@ people:
     - role: "Press Representative"
       name: "Patricia Krawitz"
       person_id: "87030"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,9 +397,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Finlay James |
+| Costume Designer | Finlay James |
 | Hair Design | Ray Iagnocco |
+| Hair Designer | Ray Iagnocco |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Finlay James |
+| Scenic Designer | Finlay James |
 | hair designer | Ray Iagnocco |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Finlay James |
@@ -386,7 +412,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lester Osterman Productions |
+| Producer | Lester Osterman Productions, Lester Osterman Productions (Lester Osterman, Richard Horner) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Michael Codron |
 
@@ -395,7 +421,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Leonard Soloway |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Richard Sterne |
 | general manager | Leonard Soloway |
@@ -451,4 +477,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crown Matrimonial (play)](https://en.wikipedia.org/wiki/Crown_Matrimonial_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/crown-matrimonial-3561): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

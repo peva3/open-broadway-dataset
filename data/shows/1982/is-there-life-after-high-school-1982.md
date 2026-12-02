@@ -162,6 +162,18 @@ people:
       role: "Music Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Craig Carnelia"
+      person_id: "19958"
+    - department: "music"
+      role: "Lyricist"
+      name: "Craig Carnelia"
+      person_id: "19958"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "writing"
       role: "bookwriter"
       name: "Jeffrey Kindley"
@@ -170,6 +182,10 @@ people:
       role: "source material (based on book)"
       name: "Ralph Keyes"
       person_id: "91098"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jeffrey Kindley"
+      person_id: "54312"
     - department: "direction"
       role: "assistant choreographer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -192,6 +208,14 @@ people:
       person_id: "pbp-geraldrteijelojr"
     - department: "direction"
       role: "Assistant Choreographer"
+      name: "Gerald R. Teijelo, Jr."
+      person_id: "pbp-geraldrteijelojr"
+    - department: "direction"
+      role: "Drum Major Choreography by"
+      name: "Harry Groener"
+      person_id: "44009"
+    - department: "direction"
+      role: "Drum Major Choreography by"
       name: "Gerald R. Teijelo, Jr."
       person_id: "pbp-geraldrteijelojr"
     - department: "design"
@@ -226,6 +250,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carol Oditz"
+      person_id: "14791"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer"
       name: "Francois de Menil"
@@ -248,6 +288,9 @@ people:
     - role: "Associate Producer"
       name: "Robert Feiden"
       person_id: "94091"
+    - role: "Producer"
+      name: "Twentieth Century-Fox Theatre Productions, Inc."
+      person_id: "ibdbp-twentiethcenturyfoxtheatreproductionsinc"
   crew:
     - role: "assistant stage manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -297,7 +340,39 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-  orchestra: []
+  orchestra:
+    - instrument: "Drums"
+      performer: "James Ogden"
+      person_id: "ibdbp-jamesogden"
+      chair: null
+    - instrument: "Electric keyboards"
+      performer: "Edward Strauss"
+      person_id: "28320"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
+    - instrument: "Cello"
+      performer: "Lawrence Lenske"
+      person_id: "ibdbp-lawrencelenske"
+      chair: null
+    - instrument: "Cello"
+      performer: "Eugene Moye"
+      person_id: "ibdbp-eugenemoye"
+      chair: null
+    - instrument: "Bass"
+      performer: "Harry Max"
+      person_id: "ibdbp-harrymax"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Cohen"
+      person_id: "ibdbp-ericcohen"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -350,7 +425,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -444,7 +518,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Craig Carnelia |
+| Lyricist | Craig Carnelia |
 | Music Orchestrations | Bruce Coughlin |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Bruce Coughlin |
 | composer | Craig Carnelia |
 
@@ -454,6 +531,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Gerald R. Teijelo, Jr. |
 | Drum Major Choreography | Gerald R. Teijelo, Jr., Harry Groener |
+| Drum Major Choreography by | Gerald R. Teijelo, Jr., Harry Groener |
 | Staging for Entire Production | Robert Nigro |
 | assistant choreographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | Robert Nigro |
@@ -463,9 +541,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carol Oditz |
+| Costume Designer | Carol Oditz |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Carol Oditz |
 | lighting designer | Beverly Emmons |
 | scenic designer | John Lee Beatty |
@@ -476,7 +558,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Robert Feiden |
-| Producer | 20th Century Fox, Clive Davis, Francois de Menil, Harris Maslansky |
+| Producer | 20th Century Fox, Clive Davis, Francois de Menil, Harris Maslansky, Twentieth Century-Fox Theatre Productions, Inc. |
 | associate producer | Robert Feiden |
 | producer | Francois de Menil |
 
@@ -503,7 +585,14 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Harry Max |
+| Cello | Eugene Moye, Lawrence Lenske |
+| Drums | James Ogden |
+| Electric keyboards | Edward Strauss |
+| Guitar | Brian Koonin, Scott Kuney |
+| Percussion | Eric Cohen |
 
 ## Other Credits
 
@@ -545,7 +634,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -557,4 +645,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Is There Life After High School?](https://en.wikipedia.org/wiki/Is_There_Life_After_High_School%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/is-there-life-after-high-school-4171): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

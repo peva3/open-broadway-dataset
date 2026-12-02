@@ -94,6 +94,18 @@ people:
       role: "Costume Design"
       name: "Marjorie Slaiman"
       person_id: "74494"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Portales Productions"
@@ -123,6 +135,12 @@ people:
     - role: "Stage Manager"
       name: "Robert O'Herron"
       person_id: "94614"
+    - role: "Press Representative"
+      name: "David Lipsky"
+      person_id: "21997"
+    - role: "Press Representative"
+      name: "Joel Dein"
+      person_id: "56572"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -241,8 +259,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marjorie Slaiman |
+| Costume Designer | Marjorie Slaiman |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | costume designer | Marjorie Slaiman |
 
 ## Producing and Management
@@ -257,6 +278,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Lipsky, Joel Dein |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Robert O'Herron |
 | production stage manager | William Dodds |
@@ -304,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-of-death-3602): opening-night credits, orchestra and understudies.

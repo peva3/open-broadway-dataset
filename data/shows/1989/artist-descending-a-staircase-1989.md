@@ -116,8 +116,16 @@ people:
       role: "Incidental Music"
       name: "Kevin Malpass"
       person_id: "63668"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kevin Malpass"
+      person_id: "63668"
     - department: "writing"
       role: "playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
       name: "Tom Stoppard"
       person_id: "105628"
     - department: "direction"
@@ -176,6 +184,30 @@ people:
       role: "Associate Set Designer"
       name: "Richard Jaris"
       person_id: "92854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Projections by"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brown"
+      person_id: "21566"
   producers:
     - role: "producer"
       name: "Dennis Grimaldi"
@@ -207,6 +239,9 @@ people:
     - role: "Associate Producer"
       name: "Michael Brandman"
       person_id: "78487"
+    - role: "Producer"
+      name: "The Staircase Company"
+      person_id: "ibdbp-thestaircasecompany"
   crew:
     - role: "company manager"
       name: "Abby Evans"
@@ -253,6 +288,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Abby Evans"
+      person_id: "534"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Becky Flora"
+      person_id: "8977"
+    - role: "Press Representative"
+      name: "Jim Randolph"
+      person_id: "55541"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -436,6 +486,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Kevin Malpass |
+| Incidental music by | Kevin Malpass |
 | composer (incidental music) | Kevin Malpass |
 
 ## Direction and Choreography
@@ -451,11 +502,17 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Set Designer | Richard Jaris |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brown |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Projections | Brian Lynch |
+| Projections by | Brian Lynch |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Joseph G Aulisi |
 | hair designer | David Brown |
 | lighting designer | Tharon Musser |
@@ -467,7 +524,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Brandman |
-| Producer | Dennis Grimaldi, Dick Button, Emanuel Azenberg, Kathy Levin, Robert Whitehead, Roger Berlind, Roger L Stevens |
+| Producer | Dennis Grimaldi, Dick Button, Emanuel Azenberg, Kathy Levin, Robert Whitehead, Roger Berlind, Roger L Stevens, The Staircase Company |
 | associate producer | Michael Brandman |
 | producer | Dennis Grimaldi |
 
@@ -475,10 +532,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Fran Kumin, Meg Simon |
+| Company Manager | Abby Evans |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Press Representative | Becky Flora, Jim Randolph |
 | Production Manager | Peter Lawrence |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Don Judge |
@@ -555,5 +614,6 @@ The play opens with the sound of the artist, Donner, falling down the stairs. Th
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Artist Descending a Staircase](https://en.wikipedia.org/wiki/Artist_Descending_a_Staircase) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/artist-descending-a-staircase-4258): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

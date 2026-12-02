@@ -366,8 +366,24 @@ people:
       role: "Vocal Arrangements"
       name: "Ronald Winans"
       person_id: "95824"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Winans"
+      person_id: "75495"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marvin Winans"
+      person_id: "75495"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ronald Winans"
+      person_id: "95824"
     - department: "writing"
       role: "bookwriter"
+      name: "Ron Milner"
+      person_id: "95655"
+    - department: "writing"
+      role: "Book Writer"
       name: "Ron Milner"
       person_id: "95655"
     - department: "direction"
@@ -384,6 +400,10 @@ people:
       person_id: "95655"
     - department: "direction"
       role: "Additional Staging"
+      name: "Conni Marie Brazelton"
+      person_id: "19430"
+    - department: "direction"
+      role: "Additional Staging by"
       name: "Conni Marie Brazelton"
       person_id: "19430"
     - department: "design"
@@ -424,6 +444,26 @@ people:
       person_id: "99020"
     - department: "design"
       role: "Hair Design"
+      name: "Michael Robinson"
+      person_id: "79118"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Llewellen Harrison"
+      person_id: "68205"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Victoria Shaffer"
+      person_id: "107315"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Marcellus"
+      person_id: "99020"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michael Robinson"
       person_id: "79118"
   producers:
@@ -494,6 +534,12 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Casting"
+      name: "Reuben Cannon & Associates"
+      person_id: "ibdbp-reubencannonassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -646,8 +692,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Anthony Walker |
+| Composer | Marvin Winans |
+| Lyricist | Marvin Winans |
 | Musical Director | Steven Ford |
 | Vocal Arrangements | Ronald Winans |
+| Vocal arrangements by | Ronald Winans |
 | assistant conductor | Anthony Walker |
 | composer | Marvin Winans |
 | musical director | Steven Ford |
@@ -658,6 +707,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Staging | Conni Marie Brazelton |
+| Additional Staging by | Conni Marie Brazelton |
 | Director | Ron Milner |
 | director | Ron Milner |
 | director (additional staging) | Conni Marie Brazelton |
@@ -667,10 +717,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Victoria Shaffer |
+| Costume Designer | Victoria Shaffer |
 | Hair Design | Michael Robinson |
+| Hair Designer | Michael Robinson |
 | Lighting Design | Shirley Prendergast |
+| Lighting Designer | Shirley Prendergast |
 | Scenic Design | Llewellen Harrison |
+| Scenic Designer | Llewellen Harrison |
 | Sound Design | Scott Marcellus |
+| Sound Designer | Scott Marcellus |
 | costume designer | Victoria Shaffer |
 | hair designer | Michael Robinson |
 | lighting designer | Shirley Prendergast |
@@ -692,9 +747,9 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Louis Mellini |
-| Casting | Reuben Cannon |
+| Casting | Reuben Cannon, Reuben Cannon & Associates |
 | Company Manager | Kathryn Frawley |
-| General Manager | Gary Gunas, Joey Parnes, Marvin A Krauss |
+| General Manager | Gary Gunas, Joey Parnes, Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Keeth Wallace |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -766,4 +821,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dont-get-god-started-4485): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -599,6 +599,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Timothy W Bish"
+      person_id: "105109"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mindy Franzese Wild"
+      person_id: "pbp-mindyfranzesewild"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeremy Potts"
+      performer: "Antonio D'Amato"
+      person_id: "6359"
+      covers: null
+      start: null
+      end: null
+    - character: "Goran"
+      performer: "Tim Federle"
+      person_id: "104943"
+      covers: null
+      start: null
+      end: null
+    - character: "Jemima Potts"
+      performer: "Gabriella Malek"
+      person_id: "pbp-gabriellamalek"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -634,6 +664,30 @@ people:
       role: "Production Musical Supervisor"
       name: "Robert Scott"
       person_id: "94790"
+    - department: "music"
+      role: "Composer"
+      name: "Richard M Sherman"
+      person_id: "92939"
+    - department: "music"
+      role: "Composer"
+      name: "Robert B Sherman"
+      person_id: "93720"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard M Sherman"
+      person_id: "92939"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert B Sherman"
+      person_id: "93720"
+    - department: "music"
+      role: "Orchestrations and Dance Arrangements"
+      name: "Chris Walker"
+      person_id: "17780"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kristen Blodgette"
+      person_id: "64130"
     - department: "writing"
       role: "bookwriter"
       name: "Jeremy Sams"
@@ -686,6 +740,30 @@ people:
       role: "Fight Director"
       name: "BH Barry"
       person_id: "7994"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gillian Lynne"
+      person_id: "40560"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Johanne Davies"
+      person_id: "pbp-johannedavies"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "direction"
+      role: "Assistant to Fight Director"
+      name: "Brad Lemons"
+      person_id: "ibdbp-bradlemons"
+    - department: "direction"
+      role: "Assistant to Fight Director"
+      name: "Dan Renkin"
+      person_id: "20732"
     - department: "design"
       role: "sound designer"
       name: "Andrew Bruce"
@@ -782,6 +860,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Kristina Kloss"
       person_id: "64173"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Raul Abrego"
+      person_id: "91442"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rick Kelly"
+      person_id: "93334"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Mark Menard"
+      person_id: "74729"
   producers:
     - role: "associate producer"
       name: "Frank Gero"
@@ -822,6 +956,12 @@ people:
     - role: "Associate Producer"
       name: "Frank Gero"
       person_id: "35480"
+    - role: "Producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
   crew:
     - role: "associate company manager"
       name: "Adam Miller"
@@ -904,6 +1044,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack McLeod"
       person_id: "pbp-jackmcleod"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "Dewynters, Limited"
+      person_id: "pbp-dewynterslimited"
   orchestra:
     - instrument: "trombone"
       performer: "Charles Gordon"
@@ -1020,6 +1169,34 @@ people:
     - instrument: "Violin/Viola"
       performer: "Gary Kosloski"
       person_id: "37726"
+      chair: null
+    - instrument: "Violins"
+      performer: "Victor Costanzi"
+      person_id: "107149"
+      chair: null
+    - instrument: "Violins"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Joe Burgstaller"
+      person_id: "pbp-joeburgstaller"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jeff Nelsen"
+      person_id: "54209"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Marc Donatelle"
+      person_id: "71996"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Charles Gordon"
+      person_id: "16364"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1602,10 +1779,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1717,20 +1894,25 @@ Roles are alphabetical; the source does not preserve billing order.
 | Boris; Caractacus Potts | Dirk Lumbard | Understudy/Swing |
 | Caractacus Potts | Matt Loehr | Understudy/Swing |
 | Childcatcher; Toymaker | William Ryall | Understudy/Swing |
+| Goran | Tim Federle | Understudy/Swing |
 | Goran | Rick Faugno | Understudy/Swing |
 | Goran | Robert Creighton | Understudy/Swing |
 | Grandpa Potts; Toymaker | JB Adams | Understudy/Swing |
 | Jemima Potts | Emma Wahl | Understudy/Swing |
 | Jemima Potts | Jaclyn Neidenthal | Understudy/Swing |
 | Jemima Potts | Janelle Viscomi | Understudy/Swing |
+| Jemima Potts | Gabriella Malek | Understudy/Swing |
 | Jeremy Potts | Struan Erlenborn | Understudy/Swing |
 | Jeremy Potts | Tolan Aman | Understudy/Swing |
+| Jeremy Potts | Antonio D'Amato | Understudy/Swing |
 | Swing | Jeff Siebert | Understudy/Swing |
 | Swing | Joanne Manning | Understudy/Swing |
 | Swing | Phillip Attmore | Understudy/Swing |
 | Swing; Caractacus Potts; Grandpa Potts | Rick Hilsabeck | Understudy/Swing |
 | Swing; Truly Scrumptious | Julie Tolivar | Understudy/Swing |
 | Truly Scrumptious | Julie Barnes | Understudy/Swing |
+| Understudy/Swing | Timothy W Bish | Understudy/Swing |
+| Understudy/Swing | Mindy Franzese Wild | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1755,8 +1937,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Stan Tucker |
-| Musical Director | Kristen Allen Blodgette, Stan Tucker |
+| Composer | Richard M Sherman, Robert B Sherman |
+| Lyricist | Richard M Sherman, Robert B Sherman |
+| Musical Director | Kristen Allen Blodgette, Kristen Blodgette, Stan Tucker |
 | Orchestrations | Chris Walker |
+| Orchestrations and Dance Arrangements | Chris Walker |
 | Production Musical Supervisor | Robert Scott |
 | lyricist | Robert B Sherman |
 | orchestrator | Chris Walker |
@@ -1766,12 +1951,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Tara Young |
+| Assistant to Fight Director | Brad Lemons, Dan Renkin |
+| Associate Choreographer | Frank Thompson, Tara Young |
 | Associate Choreographer (UK) | Frank Thompson |
-| Associate Director | Peter von+Mayrhauser |
+| Associate Director | Johanne Davies, Peter von+Mayrhauser |
 | Associate Director (UK) | Johanne Davies |
+| Choreographer | Gillian Lynne |
 | Director | Adrian Noble |
 | Fight Director | BH Barry |
+| Musical Staging | Gillian Lynne |
 | Musical Staging & Choreography | Gillian Lynne |
 | assistant to fight director | Dan Renkin |
 | associate choreographer | Tara Young |
@@ -1782,20 +1970,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rick Kelly |
 | Assistant Costume Designer | Rick Kelly |
+| Assistant Lighting Design | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
+| Assistant Scenic Design | Raul Abrego |
 | Assistant Scenic Designer | Raul Abrego |
+| Associate Costume Designer | Christine Rowland, Mitchell Bloom, Patrick Chevillot |
 | Associate Costume Designer (UK) | Christine Rowland |
 | Associate Costume Designer (US) | Mitchell Bloom, Patrick Chevillot |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
+| Associate Sound Designer | Mark Menard, Simon Baker |
 | Associate Sound Designer (UK) | Simon Baker |
 | Associate Sound Designer (US) | Mark Menard |
 | Costume Design | Anthony Ward |
+| Costume Designer | Anthony Ward |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Make-Up & Prosthetics Design | Angelina Avallone |
 | Scenic Design | Anthony Ward |
+| Scenic Designer | Anthony Ward |
 | Sound Design | Andrew Bruce |
+| Sound Designer | Andrew Bruce |
 | assistant costume designer | Rick Kelly |
 | assistant lighting designer | Kristina Kloss |
 | assistant scenic designer | Raul Abrego |
@@ -1811,7 +2010,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Frank Gero |
-| Producer | Barbara Broccoli, Dana Broccoli, East of Doheny, Frederick Zollo, Harvey Weinstein, Jeffrey A. Sine, Michael G. Wilson, Michael Rose Limited, Nicholas Paleologos |
+| Producer | Barbara Broccoli, Dana Broccoli, East of Doheny, Frederick M Zollo, Frederick Zollo, Harvey Weinstein, Jeffrey A. Sine, Jeffrey Sine, Michael G. Wilson, Michael Rose Limited, Nicholas Paleologos |
 | associate producer | Frank Gero |
 | producer | Frederick M Zollo |
 | producer (by special arrangement with) | MGM On Stage |
@@ -1820,6 +2019,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Dewynters, Limited, Serino Coyne, Inc. |
 | Advertising (UK) | Dewynters, Limited |
 | Advertising (US) | Serino Coyne |
 | Assistant Stage Manager | Charles Underhill, Jack McLeod, Seth Sklar Heyn |
@@ -1828,7 +2028,7 @@ No guest appearances recorded.
 | Company Manager | Thomas Schlenk |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | David Benken, Jake Bell |
 | Production Stage Manager | Michael J Passaro, Peter von+Mayrhauser |
 | Stage Manager | Charles Underhill, Michael J Passaro |
@@ -1846,16 +2046,19 @@ No guest appearances recorded.
 | --- | --- |
 | Bass/Tuba | Patrick Glynn |
 | Cello | Mairi Dorman Phaneuf |
-| French Horn | Jeffrey Nelson |
+| French Horn | Jeff Nelsen, Jeffrey Nelson |
 | Guitar/Banjo/Mandolin | Justin Quinn |
 | Keyboard I | Milton Granger |
 | Keyboard II | Stan Tucker |
 | Percussion | Dave Roth |
 | Reeds | Robert DeBellis, Salvatore Spicola, Steven Kenyon |
 | Trombone | Charles Gordon, Marc Donatelle |
+| Trombones | Charles Gordon, Marc Donatelle |
 | Trumpet | Joe Burgstaller, Stu Satalof |
+| Trumpets | Joe Burgstaller, Stu Satalof |
 | Violin | Suzy Perelman |
 | Violin/Viola | Gary Kosloski |
+| Violins | Suzy Perelman, Victor Costanzi |
 | bass/tuba | Patrick Glynn |
 | cello | Mairi Dorman Phaneuf |
 | french horn | Jeff Nelsen |
@@ -1973,6 +2176,7 @@ During the picnic, the children confess their love to Truly ("Truly Scrumptious"
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chitty Chitty Bang Bang (musical)](https://en.wikipedia.org/wiki/Chitty_Chitty_Bang_Bang_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chitty-chitty-bang-bang-382080): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

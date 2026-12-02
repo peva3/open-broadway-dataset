@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Folk Singer"
+      performer: "Mary Allin Travers"
+      person_id: "ibdbp-maryallintravers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,6 +150,14 @@ people:
       person_id: "65761"
     - department: "design"
       role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -266,6 +281,7 @@ No pre-Broadway engagement recorded.
 | Folk Singer | Erik Darling |
 | Folk Singer | Mary Travers |
 | Folk Singer | Robin Howard |
+| Folk Singer | Mary Allin Travers |
 | Performer | Annaliese Widman |
 | Performer | Mort Sahl |
 | The Jimmy Giuffre 3 | Bob Brookmeyer |
@@ -302,7 +318,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Lee Watson |
+| Scenic Designer | Lee Watson |
 | scenic designer | Lee Watson |
 
 ## Producing and Management
@@ -362,3 +380,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-next-president-2686): opening-night credits, orchestra and understudies.

@@ -541,6 +541,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gertie"
+      performer: "Lee Becker"
+      person_id: "ibdbp-leebecker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Tommy"
       performer: "Gordon Cook"
@@ -620,6 +627,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Frye"
+      performer: "Bob Fitch"
+      person_id: "11987"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin"
+      performer: "Stokeley Gray"
+      person_id: "101779"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -659,6 +678,22 @@ people:
       role: "Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "writing"
       role: "bookwriter"
       name: "Jerome Weidman"
@@ -667,6 +702,14 @@ people:
       role: "source material (based on novel)"
       name: "Samuel Hopkins Adams"
       person_id: "98350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Weidman"
+      person_id: "54860"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -687,6 +730,10 @@ people:
       role: "Choreographer"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "46th Street Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "hair designer"
       name: "Ronald De Mann"
@@ -703,6 +750,18 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -713,6 +772,9 @@ people:
     - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "general manager"
       name: "Carl Fisher"
@@ -768,6 +830,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jack Warren Konzal"
       person_id: "pbp-jackwarrenkonzal"
+    - role: "46th Street Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -916,10 +981,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -997,6 +1062,7 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Sandy Leeds |
 | Frye | Eddie Phillips |
 | Gertie | Lee Theodore |
+| Gertie | Lee Becker |
 | Girl; Singer | Patsy Peterson |
 | Jessica | Irene Kane |
 | Joe | Rex Everhart |
@@ -1036,12 +1102,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Deacon; Joe | Jordon Howard | Understudy/Swing |
 | Ellington | David Evans | Understudy/Swing |
+| Frye | Bob Fitch | Understudy/Swing |
 | Frye | Robert Fitch | Understudy/Swing |
 | Gertie | Erin Martin | Understudy/Swing |
 | Jessica | Margery Gray | Understudy/Swing |
 | Laura | Gail Johnston | Understudy/Swing |
 | Liz | Marguerite Shaw | Understudy/Swing |
 | Lt. Schmidt | Michael Roberts | Understudy/Swing |
+| Martin | Stokeley Gray | Understudy/Swing |
 | Martin | Stokey Gray | Understudy/Swing |
 | Nellie | Claire Richard | Understudy/Swing |
 | Nita | Nancy Emes | Understudy/Swing |
@@ -1070,7 +1138,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | David Ornstein |
-| Musical Director | Harold Hastings |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
+| Music orchestrated by | Irwin Kostal |
+| Musical Director | Hal Hastings, Harold Hastings |
 | Orchestrator | Irwin Kostal |
 | assistant conductor | David Ornstein |
 | composer | Jerry Bock |
@@ -1083,6 +1154,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre Managing Director | Lester Osterman |
 | 46th street theatre managing director | Lester Osterman |
 | Choreographer | Joe Layton |
 | Director | George Abbott |
@@ -1094,21 +1166,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Scenic Design | Cecil Beaton |
+| Scenic Designer | Cecil Beaton |
 | hair designer | Ronald De Mann |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Harold Prince, Robert E Griffith |
+| Producer | Harold Prince, Harold S Prince, Robert E Griffith |
 | producer | Harold S Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| 46th Street Theatre General Manager | Richard Horner |
 | Advertising | Ingram Ash |
 | Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Jack Leigh, Jack Warren Konzal |
@@ -1190,5 +1266,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tenderloin (musical)](https://en.wikipedia.org/wiki/Tenderloin_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tenderloin-46th-street-theatre-vault-0000003110): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tenderloin-2261): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

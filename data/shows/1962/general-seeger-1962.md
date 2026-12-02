@@ -249,6 +249,18 @@ people:
       role: "Lighting Design"
       name: "Ralph Holmes"
       person_id: "91084"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gerald Parker"
+      person_id: "39925"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Holmes"
+      person_id: "91084"
   producers:
     - role: "producer"
       name: "Theodore Mann"
@@ -417,8 +429,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Ralph Holmes |
+| Lighting Designer | Ralph Holmes |
 | Scenic Design | Gerald Parker |
+| Scenic Designer | Gerald Parker |
 | costume designer | Noel Taylor |
 | lighting designer | Ralph Holmes |
 | scenic designer | Gerald Parker |
@@ -480,3 +495,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/general-seeger-2768): opening-night credits, orchestra and understudies.

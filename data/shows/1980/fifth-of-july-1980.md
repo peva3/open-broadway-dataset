@@ -188,6 +188,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sally Friedman"
+      performer: "Edith Larkin"
+      person_id: "27117"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -237,6 +243,22 @@ people:
       person_id: "23065"
     - department: "design"
       role: "Sound Design"
+      name: "Chuck London"
+      person_id: "18221"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Crow"
+      person_id: "64883"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
       name: "Chuck London"
       person_id: "18221"
   producers:
@@ -298,6 +320,9 @@ people:
     - role: "Advertising"
       name: "Great Scott Advertising"
       person_id: "41864"
+    - role: "Press Representative"
+      name: "Francine L Trevens"
+      person_id: "34945"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -561,10 +586,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -629,6 +654,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Gwen Landis; June Talley | Tanya Berezin | Understudy/Swing |
 | Jed Jenkins; Kenneth Talley, Jr. | Timothy Shelton | Understudy/Swing |
 | John Landis; Weston Hurley | Lindsey Ginter | Understudy/Swing |
+| Sally Friedman | Edith Larkin | Understudy/Swing |
 | Shirley Talley | Jane Fleiss | Understudy/Swing |
 
 ## Cast Replacements
@@ -663,9 +689,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Laura Crow |
+| Costume Designer | Laura Crow |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Chuck London |
+| Sound Designer | Chuck London |
 | costume designer | Laura Crow |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -688,6 +718,7 @@ No music credits recorded.
 | General Manager | Belbrook Management |
 | General Press Representative | Barbara Glenn, Max Eisen |
 | Press Associate | Lenny Traube |
+| Press Representative | Francine L Trevens |
 | Production Stage Manager | Fred Reinglas |
 | advertising | Great Scott Advertising |
 | assistant stage manager | Jody Boese |
@@ -766,5 +797,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fifth of July (play)](https://en.wikipedia.org/wiki/Fifth_of_July_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fifth-of-july-4072): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

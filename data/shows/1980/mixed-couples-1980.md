@@ -111,6 +111,10 @@ people:
       role: "Director"
       name: "George Schaeffer"
       person_id: "39375"
+    - department: "direction"
+      role: "Director"
+      name: "George Schaefer"
+      person_id: "39374"
     - department: "design"
       role: "lighting designer"
       name: "Martin Aronstein"
@@ -135,6 +139,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,6 +164,9 @@ people:
     - role: "Producer"
       name: "Frederick Brisson"
       person_id: "36879"
+    - role: "Assistant to the Producer"
+      name: "Dwight Frye"
+      person_id: "25977"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -185,6 +204,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Press Representative"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Representative"
+      name: "Ben Morse"
+      person_id: "9261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,7 +324,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | George Schaeffer |
+| Director | George Schaefer, George Schaeffer |
 | director | George Schaeffer |
 
 ## Design
@@ -307,8 +332,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Noel Taylor |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -317,6 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Dwight Frye |
 | Producer | Frederick Brisson |
 | assistant to the producer | Dwight Frye |
 | producer | Frederick Brisson |
@@ -329,6 +358,7 @@ No music credits recorded.
 | Advertising | Ash  LeDonne |
 | General Manager | Victor Samrock |
 | General Press Representative | Helen Stern, Jeffrey Richards Associates, Robert Ganshaw |
+| Press Representative | Ben Morse, C George Willard |
 | Production Stage Manager | Robert Townsend |
 | Stage Manager | Charles Kindl |
 | advertising | Ash  LeDonne |
@@ -381,3 +411,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mixed-couples-4085): opening-night credits, orchestra and understudies.

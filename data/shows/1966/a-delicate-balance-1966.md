@@ -109,6 +109,10 @@ people:
       role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joy Small"
+      person_id: "60469"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -133,6 +137,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -140,6 +156,9 @@ people:
     - role: "Producer"
       name: "Theater 1967"
       person_id: "pbp-theater1967"
+    - role: "Producer"
+      name: "Theater 1967 (Richard Barr, Clinton Wilder)"
+      person_id: "ibdbp-theater1967richardbarrclintonwilder"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -183,6 +202,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,10 +365,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -414,6 +436,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Joy Small |
 | Director | Alan Schneider |
 | assistant to the director | Joy Small |
 | director | Alan Schneider |
@@ -423,8 +446,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -433,14 +459,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Theater 1967 |
+| Producer | Theater 1967, Theater 1967 (Richard Barr, Clinton Wilder) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Business Manager | Michael Kasdan |
 | General Manager | Michael Goldreyer |
 | General Press Representative | Howard Atlee |
@@ -512,5 +538,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-delicate-balance-martin-beck-theatre-vault-0000008242): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-delicate-balance-3285): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -57,6 +57,10 @@ people:
       role: "Staging"
       name: "Christopher Chadman"
       person_id: "18039"
+    - department: "direction"
+      role: "Director"
+      name: "Christopher Chadman"
+      person_id: "18039"
     - department: "design"
       role: "sound designer"
       name: "Daryl Bornstein"
@@ -71,6 +75,14 @@ people:
       person_id: "21480"
     - department: "design"
       role: "Sound Design"
+      name: "Daryl Bornstein"
+      person_id: "21359"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Agress"
+      person_id: "21480"
+    - department: "design"
+      role: "Sound Designer"
       name: "Daryl Bornstein"
       person_id: "21359"
   producers:
@@ -111,6 +123,12 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "guitar"
       performer: "Bruce Uchitel"
@@ -266,6 +284,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Chadman |
 | Staging | Christopher Chadman |
 | director (staging) | Christopher Chadman |
 
@@ -274,7 +293,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | David Agress |
+| Lighting Designer | David Agress |
 | Sound Design | Daryl Bornstein |
+| Sound Designer | Daryl Bornstein |
 | lighting designer | David Agress |
 | sound designer | Daryl Bornstein |
 
@@ -289,9 +310,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | General Manager | David, Strong, Warner, Inc. |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Manager | Sam Ellis |
 | Production Stage Manager | Peter Glazer |
 | advertising | LeDonne  Wilner |
@@ -364,4 +385,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/michael-feinstein-in-concert-piano-and-voice-4612): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

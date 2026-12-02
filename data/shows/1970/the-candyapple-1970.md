@@ -133,6 +133,10 @@ people:
       role: "Costume Design"
       name: "Sara Brook"
       person_id: "98610"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sara Brook"
+      person_id: "98610"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -147,6 +151,15 @@ people:
     - role: "General Press Representative"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Assistant Stage Manager"
+      name: "Maribeth Gilbert"
+      person_id: "73300"
+    - role: "Advertising"
+      name: "Willson / Frissora, Inc."
+      person_id: "ibdbp-willsonfrissorainc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -271,6 +284,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sara Brook |
+| Costume Designer | Sara Brook |
 | Lighting Design | David R. "Tex" Ballou |
 | Scenic Design | David R. "Tex" Ballou |
 | costume designer | Sara Brook |
@@ -287,6 +301,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Willson / Frissora, Inc. |
+| Assistant Stage Manager | Maribeth Gilbert |
+| General Manager | Gatchell & Neufeld, Ltd. |
 | General Press Representative | Bill Doll |
 | Production Stage Manager | Robert Burgos |
 
@@ -330,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-candyapple-3566): opening-night credits, orchestra and understudies.

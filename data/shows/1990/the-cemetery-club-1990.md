@@ -122,6 +122,10 @@ people:
       role: "Incidental Music"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Dennis"
+      person_id: "93980"
     - department: "writing"
       role: "playwright"
       name: "Ivan Menchell"
@@ -168,6 +172,22 @@ people:
       person_id: "83878"
     - department: "design"
       role: "Sound Design"
+      name: "Scott T Anderson"
+      person_id: "99069"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lindsay W Davis"
+      person_id: "67865"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
       name: "Scott T Anderson"
       person_id: "99069"
   producers:
@@ -235,7 +255,20 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
-  orchestra: []
+    - role: "General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
+    - role: "Press Representative"
+      name: "Jackie Green"
+      person_id: "50800"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+  orchestra:
+    - instrument: "Piano by"
+      performer: "Baldwin"
+      person_id: "80500"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -293,7 +326,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -370,6 +402,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Robert Dennis |
+| Incidental music by | Robert Dennis |
 | composer (incidental music) | Robert Dennis |
 
 ## Direction and Choreography
@@ -384,9 +417,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lindsay W Davis |
+| Costume Designer | Lindsay W Davis |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott T Anderson |
+| Sound Designer | Scott T Anderson |
 | costume designer | Lindsay W Davis |
 | lighting designer | Natasha Katz |
 | scenic designer | John Lee Beatty |
@@ -406,10 +443,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Robb Lady |
-| General Manager | Charlotte W Wilcox |
-| Press Representative | The Joshua Ellis Office |
+| General Manager | Charlotte W Wilcox, Charlotte Wilcox |
+| Press Representative | Jackie Green, The Joshua Ellis Office |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Charles Kindl |
 | advertising | Inc. Serino Coyne |
@@ -421,7 +458,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano by | Baldwin |
 
 ## Other Credits
 
@@ -467,7 +506,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -478,4 +516,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cemetery-club-4327): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

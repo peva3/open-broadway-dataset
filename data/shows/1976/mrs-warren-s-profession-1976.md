@@ -136,6 +136,10 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "Bernard Shaw"
+      person_id: "ibdbp-bernardshaw"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -148,6 +152,10 @@ people:
       role: "Director"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John Seidman"
+      person_id: "58529"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -180,6 +188,22 @@ people:
       role: "Hair Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -193,6 +217,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -330,10 +357,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -406,6 +433,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John Seidman |
 | Director | Gerald Freedman |
 | assistant to the director | John Seidman |
 | director | Gerald Freedman |
@@ -415,9 +443,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | hair designer | J Roy Helland |
 | lighting designer | Martin Aronstein |
@@ -428,7 +460,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -497,5 +529,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mrs. Warren's Profession](https://en.wikipedia.org/wiki/Mrs._Warren%27s_Profession) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mrs-warrens-profession-vivian-beaumont-theatre-vault-0000011267): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mrs-warrens-profession-3975): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

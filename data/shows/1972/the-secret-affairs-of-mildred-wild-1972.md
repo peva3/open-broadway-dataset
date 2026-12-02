@@ -156,6 +156,10 @@ people:
       role: "Special choreography"
       name: "Edward Roll"
       person_id: "28256"
+    - department: "direction"
+      role: "Special choreography by"
+      name: "Edward Roll"
+      person_id: "28256"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -184,6 +188,22 @@ people:
       role: "Hair styles"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair styles by"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "James B McKenzie"
@@ -197,6 +217,12 @@ people:
     - role: "Producer"
       name: "Spofford J. Beadle"
       person_id: "pbp-spoffordjbeadle"
+    - role: "Assistant to the Producer"
+      name: "Linda Ford"
+      person_id: "67745"
+    - role: "The producers wish to express their thanks to"
+      name: "Samuel Bronstein"
+      person_id: "98308"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -227,7 +253,7 @@ people:
       person_id: "91170"
     - role: "General Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press Representative"
       name: "Sandra Manley"
       person_id: "98497"
@@ -237,6 +263,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -359,6 +388,7 @@ No music credits recorded.
 | --- | --- |
 | Director | Jeff Bleckner |
 | Special choreography | Edward Roll |
+| Special choreography by | Edward Roll |
 | director | Jeff Bleckner |
 
 ## Design
@@ -366,9 +396,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Hair styles | Ernest Adler |
+| Hair styles by | Ernest Adler |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Carrie F Robbins |
 | lighting designer | Thomas Skelton |
 | scenic designer | Santo Loquasto |
@@ -377,7 +411,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Linda Ford |
 | Producer | James B McKenzie, Spofford J. Beadle |
+| The producers wish to express their thanks to | Samuel Bronstein |
 | assistant to the producer | Linda Ford |
 | producer | James B McKenzie |
 
@@ -385,7 +421,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Bill McIntyre |
 | General Manager | Ralph Roseman |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
@@ -444,3 +480,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-secret-affairs-of-mildred-wild-3102): opening-night credits, orchestra and understudies.

@@ -261,6 +261,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Nat Gales"
+      person_id: "ibdbp-natgales"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Darrell Notara"
+      person_id: "21317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Reid Roman"
+      person_id: "87934"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Georgina"
       performer: "Norma Donaldson"
@@ -271,6 +292,60 @@ people:
     - character: "Harvey"
       performer: "Justin McDonough"
       person_id: "61584"
+      covers: null
+      start: null
+      end: null
+    - character: "Momma"
+      performer: "Alma Hubbard"
+      person_id: "3937"
+      covers: null
+      start: null
+      end: null
+    - character: "Clem"
+      performer: "Nat Gales"
+      person_id: "ibdbp-natgales"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary"
+      performer: "Suzanne Rogers"
+      person_id: "102379"
+      covers: null
+      start: null
+      end: null
+    - character: "Clem"
+      performer: "Lincoln Kilpatrick"
+      person_id: "67709"
+      covers: null
+      start: null
+      end: null
+    - character: "Momma"
+      performer: "Lu Parks"
+      person_id: "pbp-luparks"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgina"
+      performer: "Freda Payne"
+      person_id: "pbp-fredapayne"
+      covers: null
+      start: null
+      end: null
+    - character: "Harvey"
+      performer: "Michael Beirne"
+      person_id: "pbp-michaelbeirne"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel"
+      performer: "Carol Flemming"
+      person_id: "14717"
+      covers: null
+      start: null
+      end: null
+    - character: "Tip, Tap"
+      performer: "Louis Johnson"
+      person_id: "69140"
       covers: null
       start: null
       end: null
@@ -305,8 +380,32 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Peter Matz"
+      person_id: "89326"
     - department: "writing"
       role: "bookwriter"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "writing"
+      role: "Book Writer"
       name: "Arthur Laurents"
       person_id: "7134"
     - department: "direction"
@@ -353,6 +452,22 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -369,6 +484,9 @@ people:
     - role: "Producer"
       name: "Harry Rigby"
       person_id: "44342"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "stage manager"
       name: "Ernest Austin"
@@ -406,6 +524,9 @@ people:
     - role: "Press Representative"
       name: "Faith Geer"
       person_id: "33381"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -707,10 +828,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -757,6 +878,9 @@ No pre-Broadway engagement recorded.
 | Director | Alan Peterson |
 | Dorothy; Ethel; Mistress; Mrs. Charles | Marilyn Cooper |
 | Ensemble | Bud Vest |
+| Ensemble | Darrell Notara |
+| Ensemble | Paul Reid Roman |
+| Ensemble | Nat Gales |
 | Ensemble/Other Roles | Garrett Morris |
 | Ensemble/Other Roles | Hope Clarke |
 | Ensemble/Other Roles | Michele Murray |
@@ -786,8 +910,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Clem | Lincoln Kilpatrick | Understudy/Swing |
+| Clem | Nat Gales | Understudy/Swing |
+| Ethel | Carol Flemming | Understudy/Swing |
 | Georgina | Norma Donaldson | Understudy/Swing |
+| Georgina | Freda Payne | Understudy/Swing |
 | Harvey | Justin McDonough | Understudy/Swing |
+| Harvey | Michael Beirne | Understudy/Swing |
+| Mary | Suzanne Rogers | Understudy/Swing |
+| Momma | Alma Hubbard | Understudy/Swing |
+| Momma | Lu Parks | Understudy/Swing |
+| Tip, Tap | Louis Johnson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -822,9 +955,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Peter Matz |
+| Music orchestrated by | Peter Matz |
 | Musical Director | Buster Davis |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | composer | Jule Styne |
 | lyricist | Adolph Green |
 | orchestrator | Peter Matz |
@@ -844,9 +981,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | hair designer | Ronald De Mann |
 | lighting designer | Tharon Musser |
 | scenic designer | William Eckart |
@@ -855,7 +996,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden, Hal James, Harry Rigby, Jane C Nussbaum |
+| Producer | Albert Selden, Albert W Selden, Hal James, Harry Rigby, Jane C Nussbaum |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -865,7 +1006,7 @@ No guest appearances recorded.
 | Company Manager | James Awe |
 | General Manager | Walter Fried |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Ernest Austin |
 | company manager | James Awe |
 | general manager | Walter Fried |
@@ -944,5 +1085,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hallelujah, Baby!](https://en.wikipedia.org/wiki/Hallelujah%2C_Baby%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hallelujah-baby-2940): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

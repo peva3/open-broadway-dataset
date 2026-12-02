@@ -163,6 +163,26 @@ people:
       role: "Hair Design"
       name: "Eddie Senz"
       person_id: "26816"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Julia Sze"
+      person_id: "61037"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Eddie Senz"
+      person_id: "26816"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -331,10 +351,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designer | Klaus Holm |
 | Costume Design | Julia Sze |
+| Costume Designer | Julia Sze |
 | Hair Design | Eddie Senz |
+| Hair Designer | Eddie Senz |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | assistant to the designer | Klaus Holm |
 | costume designer | Julia Sze |
 | hair designer | Eddie Senz |
@@ -404,3 +429,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-in-e-flat-3065): opening-night credits, orchestra and understudies.

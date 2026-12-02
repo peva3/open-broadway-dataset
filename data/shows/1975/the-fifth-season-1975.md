@@ -137,6 +137,14 @@ people:
       role: "Musical Director"
       name: "Renee Solomon"
       person_id: "92231"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dick Manning"
+      person_id: "23499"
+    - department: "music"
+      role: "Composer"
+      name: "Dick Manning"
+      person_id: "23499"
     - department: "writing"
       role: "Writer of Musical Version of the Play"
       name: "Sylvia Regan"
@@ -175,6 +183,18 @@ people:
       person_id: "54272"
     - department: "design"
       role: "Lighting Design"
+      name: "Bob McCarthy"
+      person_id: "12087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Bob McCarthy"
       person_id: "12087"
   producers:
@@ -319,6 +339,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dick Manning |
+| Lyricist | Dick Manning |
 | Musical Director | Renee Solomon |
 | composer | Dick Manning |
 | musical director | Renee Solomon |
@@ -337,8 +359,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeffrey B Moss |
+| Costume Designer | Jeffrey B Moss |
 | Lighting Design | Bob McCarthy |
+| Lighting Designer | Bob McCarthy |
 | Scenic Design | Jeffrey B Moss |
+| Scenic Designer | Jeffrey B Moss |
 | costume designer | Jeffrey B Moss |
 | lighting designer | Bob McCarthy |
 
@@ -403,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-fifth-season-394896): opening-night credits, orchestra and understudies.

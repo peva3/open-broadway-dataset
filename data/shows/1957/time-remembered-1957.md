@@ -198,7 +198,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "The Duchess of Pont-Au-Bronc"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      covers: null
+      start: null
+      end: null
+    - character: "The Taxi Driver"
+      performer: "Stanley Grover"
+      person_id: "100885"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda"
+      performer: "Ellen Madison"
+      person_id: "29964"
+      covers: null
+      start: null
+      end: null
+    - character: "Ferdinand"
+      performer: "Reuben Singer"
+      person_id: "92294"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -212,6 +236,10 @@ people:
       person_id: "106998"
     - department: "music"
       role: "Incidental Music"
+      name: "Vernon Duke"
+      person_id: "106998"
+    - department: "music"
+      role: "Incidental music by"
       name: "Vernon Duke"
       person_id: "106998"
     - department: "writing"
@@ -234,6 +262,14 @@ people:
       role: "Staging"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Todd Bolender"
+      person_id: "105216"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
@@ -252,6 +288,18 @@ people:
       person_id: "79944"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -322,6 +370,9 @@ people:
     - role: "Company Manager"
       name: "Morton Gottlieb"
       person_id: "81933"
+    - role: "Master Electrician"
+      name: "Harry Romar"
+      person_id: "ibdbp-harryromar"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -479,7 +530,7 @@ awards:
     result: "won"
     recipient: "Harry Romar"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-harryromar"
     productions:
       - "Time Remembered"
     production_ids:
@@ -493,12 +544,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -572,7 +621,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda | Ellen Madison | Understudy/Swing |
+| Ferdinand | Reuben Singer | Understudy/Swing |
+| The Duchess of Pont-Au-Bronc | Cavada Humphrey | Understudy/Swing |
+| The Taxi Driver | Stanley Grover | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -592,6 +646,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Vernon Duke |
+| Incidental music by | Vernon Duke |
 | Lyrics and Orchestrations by | Vernon Duke |
 | composer (incidental music) | Vernon Duke |
 
@@ -599,6 +654,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Todd Bolender |
+| Director | Albert Marre |
 | Staging | Albert Marre |
 | assistant to the director | Todd Bolender |
 | director (staging) | Albert Marre |
@@ -608,8 +665,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Miles White |
 | scenic designer | Oliver Smith |
 
@@ -628,6 +688,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | E W Swackhamer |
 | Company Manager | Ben Rosenberg, Morton Gottlieb |
 | General Manager | Victor Samrock |
+| Master Electrician | Harry Romar |
 | Press Assistant | Mae Lyons |
 | Press Associate | Reginald Denenholz, Walter Alford |
 | Press Representative | William Fields |
@@ -692,16 +753,16 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/time-remembered-2656): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

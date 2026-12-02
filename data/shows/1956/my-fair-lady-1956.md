@@ -811,6 +811,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Colonel Pickering"
+      performer: "Rod McLennan"
+      person_id: "95266"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Higgins"
+      performer: "Tom Helmore"
+      person_id: "105438"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Hopkins"
+      performer: "Helen Ahola"
+      person_id: "44964"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Higgins, Colonel Pickering"
+      performer: "Leo Britt"
+      person_id: "66041"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Higgins"
+      performer: "Robin Craven"
+      person_id: "95127"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Lola Fisher"
+      person_id: "68416"
+      covers: null
+      start: null
+      end: null
+    - character: "Jamie"
+      performer: "Lawrence Keith"
+      person_id: "65329"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Margot Moser"
+      person_id: "72887"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Rosemary Rainer"
+      person_id: "pbp-rosemaryrainer"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Karen Shepard"
+      person_id: "61834"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Higgins"
+      performer: "Regina Wallace"
+      person_id: "92012"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -858,10 +924,30 @@ people:
       role: "Choral Arrangements"
       name: "Gino Smart"
       person_id: "pbp-ginosmart"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Gino Smart"
+      person_id: "pbp-ginosmart"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Harris Danziger"
+      person_id: "43644"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "David Nillo"
@@ -920,6 +1006,22 @@ people:
       person_id: "31438"
     - department: "design"
       role: "Wig Design"
+      name: "Ira Senz"
+      person_id: "48371"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Wig Designer"
       name: "Ira Senz"
       person_id: "48371"
   producers:
@@ -990,6 +1092,9 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Press Assistant"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1607,10 +1712,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1755,15 +1860,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alfred P. Doolittle | Gordon Dilworth | Understudy/Swing |
+| Colonel Pickering | Rod McLennan | Understudy/Swing |
 | Colonel Pickering | Rodney McLennan | Understudy/Swing |
 | Eliza Doolittle | Constance Brigham | Understudy/Swing |
+| Eliza Doolittle | Karen Shepard | Understudy/Swing |
+| Eliza Doolittle | Lola Fisher | Understudy/Swing |
+| Eliza Doolittle | Margot Moser | Understudy/Swing |
+| Eliza Doolittle | Rosemary Rainer | Understudy/Swing |
 | Freddy Eynsford-Hill | Reid Shelton | Understudy/Swing |
 | Freddy Eynsford-Hill | John H. Jones | Understudy/Swing |
 | Harry | Glenn Kezer | Understudy/Swing |
+| Henry Higgins | Tom Helmore | Understudy/Swing |
 | Henry Higgins | Christopher Hewett | Understudy/Swing |
+| Henry Higgins | Robin Craven | Understudy/Swing |
+| Henry Higgins, Colonel Pickering | Leo Britt | Understudy/Swing |
+| Jamie | Lawrence Keith | Understudy/Swing |
 | Jamie | Paul Brown | Understudy/Swing |
 | Mrs. Eynsford-Hill; Mrs. Pearce | Olive Reeves Smith | Understudy/Swing |
 | Mrs. Higgins | Viola Roache | Understudy/Swing |
+| Mrs. Higgins | Regina Wallace | Understudy/Swing |
+| Mrs. Hopkins | Helen Ahola | Understudy/Swing |
 | Mrs. Hopkins | Maribel Hammer | Understudy/Swing |
 | Zoltan Karpathy | David Thomas | Understudy/Swing |
 
@@ -1846,7 +1962,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Harris Danziger |
 | Choral Arrangements | Gino Smart |
+| Choral arrangements by | Gino Smart |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | Arthur Norris, Charles Jaffe, Franz Allers |
 | assistant conductor | Harris Danziger |
 | composer | Frederick Loewe |
@@ -1872,9 +1992,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Wig Design | Ira Senz |
+| Wig Designer | Ira Senz |
 | assistant to the designer | Robert O'Hearn |
 | costume designer | Cecil Beaton |
 | hair designer | Ernest Adler |
@@ -1896,6 +2020,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner |
 | Company Manager | Al Jones |
 | General Manager | Philip Adler |
+| Press Assistant | Lila Glaser |
 | Press Representative | Martin Shwartz, Peggy Phillips, Richard Maney, Robert Hector |
 | Production Stage Manager | Jerry Adler, Samuel Liff |
 | Stage Manager | Bernard Hart, Jerry Adler, Rex Partington |
@@ -1997,5 +2122,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fair-lady-2407): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

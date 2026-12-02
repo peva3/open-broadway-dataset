@@ -301,6 +301,12 @@ people:
     - role: "Associate Producer"
       name: "Elliot Martin"
       person_id: "30057"
+    - role: "Producer"
+      name: "Theatre Guild Productions, Inc."
+      person_id: "ibdbp-theatreguildproductionsinc"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
   crew:
     - role: "Production Stage Manager"
       name: "Karl Nielsen"
@@ -320,6 +326,9 @@ people:
     - role: "General Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,7 +493,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Elliot Martin |
-| Producer | Joel Schenker, Michael Kanin, The Theatre Guild |
+| Producer | Joel Schenker, Joel W Schenker, Michael Kanin, The Theatre Guild, Theatre Guild Productions, Inc. |
 | producer | Joel W Schenker |
 
 ## Stage Crew
@@ -493,7 +502,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Alfred Leberfeld |
 | Company Manager | Robert Alex Baron |
-| General Press Representative | Irvin Dorfman, Nat N Dorfman |
+| General Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Karl Nielsen |
 | Stage Manager | Loy Nilson |
 
@@ -540,3 +549,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seidman and Son](https://en.wikipedia.org/wiki/Seidman_and_Son) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seidman-and-son-2920): opening-night credits, orchestra and understudies.

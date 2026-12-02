@@ -229,6 +229,10 @@ people:
       role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Vicki May"
+      person_id: "107100"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -253,6 +257,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Subber"
@@ -269,6 +285,12 @@ people:
     - role: "Associate Producer"
       name: "Simon L Saltzman"
       person_id: "100287"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "stage manager"
       name: "Bernard Pollock"
@@ -309,6 +331,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Production Stage Manager"
+      name: "William Ross"
+      person_id: "111418"
+    - role: "Press Secretary"
+      name: "Edie Kean"
+      person_id: "ibdbp-ediekean"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -465,6 +493,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Vicki May |
 | Director | Joseph Anthony |
 | assistant to the director | Vicki May |
 | director | Joseph Anthony |
@@ -474,8 +503,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -485,7 +517,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Simon L Saltzman |
-| Producer | Arnold Saint Subber, Lester Osterman Jr. |
+| Producer | Arnold Saint Subber, Lester Osterman, Lester Osterman Jr., Saint Subber |
 | associate producer | Simon L Saltzman |
 | producer | Subber |
 
@@ -497,7 +529,8 @@ No music credits recorded.
 | Company Manager | Helen Richards |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
-| Production Stage Manager | Bill Ross |
+| Press Secretary | Edie Kean |
+| Production Stage Manager | Bill Ross, William Ross |
 | Stage Manager | Bernard Pollock |
 | advertising | Ingram Ash |
 | company manager | Helen Richards |
@@ -552,4 +585,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Weekend (play)](https://en.wikipedia.org/wiki/Weekend_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/weekend-3149): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

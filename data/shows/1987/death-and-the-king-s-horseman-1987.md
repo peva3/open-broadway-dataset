@@ -310,6 +310,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Elesin"
       performer: "Arthur French"
@@ -338,6 +345,12 @@ people:
     - character: "Olohun-iyo; Olunde"
       performer: "Byron Utley"
       person_id: "13659"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon Pilkings"
+      performer: "Roderick McLachlan"
+      person_id: "95288"
       covers: null
       start: null
       end: null
@@ -392,6 +405,10 @@ people:
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara M Groves"
+      person_id: "8301"
     - department: "design"
       role: "scenic designer"
       name: "David Gropman"
@@ -438,6 +455,26 @@ people:
       person_id: "67813"
     - department: "design"
       role: "Make-Up Design"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Linda Rice"
       person_id: "67813"
   producers:
@@ -635,6 +672,7 @@ No pre-Broadway engagement recorded.
 | Elesin | Arthur French |
 | Ensemble | Sylvia Best |
 | Ensemble | Vanessa Williams |
+| Ensemble | Vanessa Williams |
 | Ensemble | Wilhelmena T Taylor |
 | Ensemble | Byron Utley |
 | Ensemble | Gregory Ince |
@@ -673,6 +711,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jane Pilkings | Erika Petersen | Understudy/Swing |
 | Olohun-iyo; Olunde | Byron Utley | Understudy/Swing |
 | Simon Pilkings | Rod McLachlan | Understudy/Swing |
+| Simon Pilkings | Roderick McLachlan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -693,7 +732,7 @@ No music credits recorded.
 | Director | Wole Soyinka |
 | LCT Artistic Director | Gregory Mosher |
 | LCT Casting Director | Billy Hopkins, Risa Bramon |
-| LCT Director of Development | Barbara Groves |
+| LCT Director of Development | Barbara Groves, Barbara M Groves |
 | LCT Director of Marketing | Thomas Cott |
 | director | Wole Soyinka |
 | lct casting director | Billy Hopkins |
@@ -705,10 +744,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Linda Rice |
+| Make-up Designer | Linda Rice |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
 | Sound Design | John Kilgore |
+| Sound Designer | John Kilgore |
 | Wig Stylist | Linda Rice |
 | costume designer | Judy Dearing |
 | lighting designer | Pat Collins |
@@ -799,4 +843,5 @@ Another Nigerian playwright, Duro Ladipo, had already written a play in the Yoru
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death and the King's Horseman](https://en.wikipedia.org/wiki/Death_and_the_King%27s_Horseman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-and-the-kings-horseman-4441): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

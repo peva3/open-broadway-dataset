@@ -187,6 +187,30 @@ people:
       role: "Assistant Sound Design"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bruce Ryan"
+      person_id: "13241"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Elton P Halley"
+      person_id: "30469"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gage Williams"
+      person_id: "37499"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Valerie Marcus"
+      person_id: "106615"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -212,6 +236,21 @@ people:
     - role: "Executive Producer"
       name: "Roy Gabay"
       person_id: "96533"
+    - role: "Producer"
+      name: "Jonathan Reinis"
+      person_id: "59181"
+    - role: "Assistant to the Producer"
+      name: "Simone Reyes"
+      person_id: "100322"
+    - role: "Assistant to the Producer"
+      name: "Christina Paljusaj"
+      person_id: "ibdbp-christinapaljusaj"
+    - role: "Assistant to the Producer"
+      name: "Naimah Holmes"
+      person_id: "ibdbp-naimahholmes"
+    - role: "The producers wish to thank"
+      name: "Home Box Office, Inc."
+      person_id: "pbp-homeboxofficeinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -273,6 +312,30 @@ people:
     - role: "Stage Manager"
       name: "Darcy Stephens"
       person_id: "21258"
+    - role: "General Manager"
+      name: "Roy Gabay+Theatrical Management"
+      person_id: "96535"
+    - role: "Production Stage Manager"
+      name: "Alise Elliott Smith"
+      person_id: "3578"
+    - role: "Production Manager"
+      name: "Theatersmith, Inc."
+      person_id: "ibdbp-theatersmithinc"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Marketing"
+      name: "Tracey Mendelsohn"
+      person_id: "106049"
+    - role: "Marketing"
+      name: "Monique Martin"
+      person_id: "81677"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -551,12 +614,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Steve Brady |
+| Assistant Scenic Design | Gage Williams |
 | Assistant Sound Design | Christopher Cronin |
-| Associate Costume Design | Valerie Marcus Ramshur |
+| Associate Costume Design | Valerie Marcus, Valerie Marcus Ramshur |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Lighting Design | Yael Lubetzky |
+| Lighting Designer | Yael Lubetzky |
 | Scenic Design | Bruce Ryan |
+| Scenic Designer | Bruce Ryan |
 | Sound Design | Elton P Halley |
+| Sound Designer | Elton P Halley |
 | assistant costume designer | Valerie Marcus |
 | assistant lighting designer | Steve Brady |
 | assistant scenic designer | Gage Williams |
@@ -571,8 +639,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Christina Paljusaj, Naimah Holmes, Simone Reyes |
 | Executive Producer | Roy Gabay |
-| Producer | Russell Simmons, Stan Lathan |
+| Producer | Jonathan Reinis, Russell Simmons, Stan Lathan |
+| The producers wish to thank | Home Box Office, Inc. |
 | assistant to the producer | Simone Reyes |
 | executive producer | Roy Gabay |
 | producer | Russell Simmons |
@@ -583,14 +653,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
+| General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | General Press Representative | The Pete Sanders Group |
+| Marketing | Monique Martin, Tracey Mendelsohn |
 | Marketing & Promotions | Monique Martin, Tracey Mendelsohn |
-| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
-| Production Manager | Full Stage Productions, LLC |
-| Production Stage Manager | Alice Elliott Smith |
+| Press Associate | Glenna Freedman |
+| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble, The Pete Sanders Group |
+| Production Manager | Full Stage Productions, LLC, Theatersmith, Inc. |
+| Production Stage Manager | Alice Elliott Smith, Alise Elliott Smith |
 | Stage Manager | Darcy Stephens, Steven Lukens |
 | company manager | Cheryl Dennis |
 | general manager | Roy Gabay+Theatrical Management |
@@ -670,5 +742,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/russell-simmons-def-poetry-jam-13436): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

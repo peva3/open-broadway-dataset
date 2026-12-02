@@ -317,6 +317,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Melissa Bell"
+      person_id: "78088"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -364,10 +370,38 @@ people:
       role: "Dance Music"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Douglas Besterman"
+      person_id: "25634"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Dance music by"
+      name: "Gordon Harrell"
+      person_id: "ibdbp-gordonharrell"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Anita Loos"
       person_id: "5134"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anita Loos"
+      person_id: "5134"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "direction"
       role: "director"
       name: "Charles Repole"
@@ -426,6 +460,26 @@ people:
       person_id: "102831"
     - department: "design"
       role: "Hair Design"
+      name: "Steven W Bryant"
+      person_id: "101727"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Eduardo Sicangco"
+      person_id: "27628"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
       name: "Steven W Bryant"
       person_id: "101727"
   producers:
@@ -499,6 +553,12 @@ people:
     - role: "Press Representative"
       name: "Springer Associates PR"
       person_id: "pbp-springerassociatespr"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "National Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -654,6 +714,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mime | Ken Nagy | Understudy/Swing |
 | Swing | Marty McDonough | Understudy/Swing |
 | Swing | Melissa Bell Chait | Understudy/Swing |
+| Understudy/Swing | Melissa Bell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -667,11 +728,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
 | Dance Music | Gordon Lowry Harrell |
+| Dance music by | Gordon Harrell |
+| Lyricist | Leo Robin |
 | Music Orchestrations | Doug Besterman |
+| Music orchestrated by | Douglas Besterman |
 | Musical Director | Andrew Wilder |
 | Musical Supervisor | Michael O'Flaherty |
 | Vocal Arrangements | Michael O'Flaherty |
+| Vocal arrangements by | Michael O'Flaherty |
 | composer | Jule Styne |
 | dance music | Gordon Lowry Harrell |
 | lyricist | Leo Robin |
@@ -695,10 +761,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Eduardo Sicangco |
+| Costume Designer | Eduardo Sicangco |
 | Hair Design | Steven W Bryant |
+| Hair Designer | Steven W Bryant |
 | Lighting Design | Kirk Bookman |
+| Lighting Designer | Kirk Bookman |
 | Scenic Design | Eduardo Sicangco |
+| Scenic Designer | Eduardo Sicangco |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Eduardo Sicangco |
 | hair designer | Steven W Bryant |
 | lighting designer | Kirk Bookman |
@@ -721,7 +792,8 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Warren Pincus |
 | Company Manager | Erich Hamner |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| National Press Representative | Springer Associates, Inc. |
 | Press Representative | Springer Associates PR |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Donna Cooper Hilton |
@@ -797,4 +869,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gentlemen Prefer Blondes (musical)](https://en.wikipedia.org/wiki/Gentlemen_Prefer_Blondes_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gentlemen-prefer-blondes-4294): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -305,6 +305,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Belize"
+      performer: "Lance Reddick"
+      person_id: "pbp-lancereddick"
+      covers: null
+      start: null
+      end: null
+    - character: "Harper Pitt"
+      performer: "Tracy Sallows"
+      person_id: "106087"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -388,6 +400,30 @@ people:
       role: "Assistant Scenic Design"
       name: "Thomas Peter Sarr"
       person_id: "104702"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jeffrey Frank"
+      person_id: "54294"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -446,6 +482,12 @@ people:
     - role: "Executive Producer"
       name: "Robert Cole"
       person_id: "pbp-robertcole"
+    - role: "Producer"
+      name: "Center Theatre Group / Mark Taper Forum"
+      person_id: "ibdbp-centertheatregroupmarktaperforum"
+    - role: "Producer"
+      name: "The Baruch-Frankel-Viertel Group"
+      person_id: "ibdbp-thebaruchfrankelviertelgroup"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -504,6 +546,12 @@ people:
     - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -788,10 +836,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -866,6 +914,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Angel; Hannah Pitt | Beth McDonald | Understudy/Swing |
 | Angel; Harper Pitt | Susan Bruce | Understudy/Swing |
 | Belize | Darnell Williams | Understudy/Swing |
+| Belize | Lance Reddick | Understudy/Swing |
+| Harper Pitt | Tracy Sallows | Understudy/Swing |
 | Joe Pitt; Prior Walter | Daniel Zelman | Understudy/Swing |
 | Louis Ironson; Roy Cohn | Matthew Sussman | Understudy/Swing |
 | Roy Cohn | Larry Pine | Understudy/Swing |
@@ -900,11 +950,17 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Thomas Peter Sarr |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair Design | Jeffrey Frank |
+| Hair Designer | Jeffrey Frank |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Make-Up Design | Jeffrey Frank |
+| Make-up Designer | Jeffrey Frank |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant scenic designer | Thomas Peter Sarr |
 | costume designer | Toni Leslie James |
 | lighting designer | Jules Fisher |
@@ -919,7 +975,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | 126 Second Avenue Corporation, Dennis Grimaldi, Marilyn Hall, Ron Kastner, Suki Sandler |
 | Executive Producer | Benjamin Mordecai, Robert Cole |
-| Producer | Center Theatre Group, Frederick Zollo, Jon B Platt, Jujamcyn Theaters, Margo Lion, Nicholas Paleologos, Susan Quint Gallin, The RFBV Group |
+| Producer | Center Theatre Group, Center Theatre Group / Mark Taper Forum, Frederick Zollo, Jon B Platt, Jujamcyn Theaters, Margo Lion, Nicholas Paleologos, Susan Quint Gallin, The Baruch-Frankel-Viertel Group, The RFBV Group |
 | associate producer | Suki Sandler |
 | executive producer | Benjamin Mordecai |
 | producer | Frederick Zollo |
@@ -929,12 +985,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Meg Simon, Stanley Soble |
 | Company Manager | Lisa M Poyer |
 | General Manager | Mordecai / Cole Productions |
 | Marketing Manager | Phillip K. Matthews |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Mary K Klinger |
 | Stage Manager | Eric S Osbun, Maximo Torres, Michael J Passaro, Ruth E Rinklin |
 | advertising | Inc. Serino Coyne |
@@ -1012,5 +1068,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/angels-in-america-perestroika-4587): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -239,6 +239,14 @@ people:
       role: "Incidental Music"
       name: "Hamza el Din"
       person_id: "pbp-hamzaeldin"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hamza el Din"
+      person_id: "pbp-hamzaeldin"
     - department: "writing"
       role: "playwright"
       name: "Oscar Wilde"
@@ -305,6 +313,22 @@ people:
       person_id: "6499"
     - department: "design"
       role: "Sound Design"
+      name: "Fox and Perla"
+      person_id: "34477"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Designer"
       name: "Fox and Perla"
       person_id: "34477"
   producers:
@@ -492,6 +516,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Hamza el Din, Richard Peaslee |
+| Incidental music by | Hamza el Din, Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
@@ -512,9 +537,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Zack Brown |
+| Costume Designer | Zack Brown |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | Sound Design | Fox and Perla |
+| Sound Designer | Fox and Perla |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Zack Brown |
 | sound designer | Fox and Perla |
@@ -588,3 +617,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Salome (play)](https://en.wikipedia.org/wiki/Salome_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/salome-circle-in-the-square-theatre-vault-0000003242): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/salome-4690): opening-night credits, orchestra and understudies.

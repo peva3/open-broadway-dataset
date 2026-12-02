@@ -298,6 +298,22 @@ people:
       role: "Hair Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence Miller"
+      person_id: "65356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,7 +364,14 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+  orchestra:
+    - instrument: "Improvisation on Solo Piano"
+      performer: "John Bayless"
+      person_id: "ibdbp-johnbayless"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -402,7 +425,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -512,9 +534,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Morgan |
+| Costume Designer | Robert Morgan |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | Lawrence Miller |
+| Scenic Designer | Lawrence Miller |
 | costume designer | Robert Morgan |
 | hair designer | Paul Huntley |
 | lighting designer | Richard Winkler |
@@ -536,7 +562,7 @@ No music credits recorded.
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Ted William Sowa |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -548,7 +574,9 @@ No music credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Improvisation on Solo Piano | John Bayless |
 
 ## Other Credits
 
@@ -581,7 +609,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -592,4 +619,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-loves-of-anatol-4363): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

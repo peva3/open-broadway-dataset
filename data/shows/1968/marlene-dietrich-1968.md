@@ -61,6 +61,10 @@ people:
       role: "Lighting Design"
       name: "Joe Davis"
       person_id: "56287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Joe Davis"
+      person_id: "56287"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -111,6 +115,15 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Mark Hellinger Theatre General Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Press Representative"
+      name: "Louise Weiner"
+      person_id: "69655"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -228,6 +241,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Joe Davis |
+| Lighting Designer | Joe Davis |
 | lighting designer | Joe Davis |
 
 ## Producing and Management
@@ -246,7 +260,10 @@ No direction and choreography credits recorded.
 | Advertising | Ingram Ash |
 | Company Manager | Clayton Coots |
 | General Manager | Roy A Somlyo |
+| General Press Representative | John Springer Associates |
+| Mark Hellinger Theatre General Manager | Arthur Rubin |
 | Press | John Springer Associates, Louise Weiner |
+| Press Representative | Louise Weiner |
 | Production Stage Manager | Bennett Thomson |
 | advertising | Ingram Ash |
 | company manager | Clayton Coots |
@@ -305,3 +322,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marlene-dietrich-3416): opening-night credits, orchestra and understudies.

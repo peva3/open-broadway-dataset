@@ -275,6 +275,18 @@ people:
       role: "Lyricist"
       name: "Schuyler Green"
       person_id: "98913"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Schuyler Greene"
+      person_id: "ibdbp-schuylergreene"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
     - department: "direction"
       role: "director"
       name: "Bill Gile"
@@ -315,6 +327,22 @@ people:
       role: "Hair Design"
       name: "Karol Coeyman"
       person_id: "61951"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Karol Coeyman"
+      person_id: "61951"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -337,6 +365,9 @@ people:
     - role: "Original Producer"
       name: "The Goodspeed Opera House"
       person_id: "pbp-thegoodspeedoperahouse"
+    - role: "Producer"
+      name: "Max Brown"
+      person_id: "77305"
   crew:
     - role: "production stage manager"
       name: "Don Judge"
@@ -386,6 +417,9 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -580,10 +614,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -674,7 +708,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Lyricist | Schuyler Green |
+| Composer | Jerome Kern |
+| Lyricist | Schuyler Green, Schuyler Greene |
 | Musical Director | Russell Warner |
 | composer | Jerome Kern |
 | conductor | Larry Blank |
@@ -693,9 +728,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Hair Design | Karol Coeyman |
+| Hair Designer | Karol Coeyman |
 | Lighting Design | Fred Voelpel |
+| Lighting Designer | Fred Voelpel |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 | costume designer | David Toser |
 | hair designer | Karol Coeyman |
 | lighting designer | Fred Voelpel |
@@ -705,7 +744,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Goodspeed Opera House |
-| Producer | Byron Goldman, David Merrick, Max J. Brown |
+| Producer | Byron Goldman, David Merrick, Max Brown, Max J. Brown |
 | producer | David Merrick |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -714,7 +753,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | G Warren McClane |
 | General Manager | Helen L Nickerson |
 | General Press Representative | Max Eisen |
@@ -803,5 +842,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Very Good Eddie](https://en.wikipedia.org/wiki/Very_Good_Eddie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/very-good-eddie-3778): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

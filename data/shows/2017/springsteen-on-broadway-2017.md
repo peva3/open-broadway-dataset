@@ -37,10 +37,21 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut"
+      performer: "Patti Scialfa"
+      person_id: "ibdbp-pattiscialfa"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Bruce Springsteen"
+      person_id: "13248"
     - department: "direction"
       role: "Director"
       name: "Bruce Springsteen"
@@ -81,6 +92,34 @@ people:
       role: "Associate Sound Designer"
       name: "Mike Tracey"
       person_id: "pbp-miketracey"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heather Wolensky"
+      person_id: "44892"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jacob Climer"
+      person_id: "ibdbp-jacobclimer"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dan Walker"
+      person_id: "20766"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Mike Tracey"
+      person_id: "pbp-miketracey"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Katherine DeNeve"
+      person_id: "ibdbp-katherinedeneve"
   producers:
     - role: "associate producer"
       name: "Barbara Carr"
@@ -116,6 +155,15 @@ people:
     - role: "Publicity/Media Relations"
       name: "Shore Fire Media"
       person_id: "pbp-shorefiremedia"
+    - role: "General Manager"
+      name: "Thrill Hill Productions"
+      person_id: "pbp-thrillhillproductions"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,6 +516,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut | Patti Scialfa |
 | Performer | Bruce Springsteen |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -498,12 +547,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Katherine DeNeve |
+| Associate Lighting Design | Dan Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design | Jacob Climer |
 | Associate Scenic Designer | Jacob A Climer |
+| Associate Sound Design | Mike Tracey |
 | Associate Sound Designer | Mike Tracey |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Heather Wolensky |
+| Scenic Designer | Heather Wolensky |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | lighting design | Natasha Katz |
 | scenic design | Heather Wolensky |
 | sound design | Brian Ronan |
@@ -521,9 +577,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| General Manager | Benjamin Travis |
+| General Manager | Benjamin Travis, Thrill Hill Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Rick Miramontez |
+| Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
+| Production Manager | Aurora Productions |
 | Publicity/Media Relations | Shore Fire Media |
 | general manager | Benjamin Travis |
 
@@ -589,4 +646,5 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Springsteen on Broadway](https://en.wikipedia.org/wiki/Springsteen_on_Broadway) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/springsteen-on-broadwaywalter-kerr-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/springsteen-on-broadway-515480): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -87,6 +87,18 @@ people:
       role: "Lighting Design"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wulp"
+      person_id: "58865"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "John Wulp"
@@ -140,6 +152,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group"
       person_id: "103752"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -282,8 +297,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | John Wulp |
+| Scenic Designer | John Wulp |
 | costume designer | Willa Kim |
 | lighting designer | Jennifer Tipton |
 
@@ -303,6 +321,7 @@ No music credits recorded.
 | General Manager | Max Allentuck |
 | General Press Representative | Merle Debuskey |
 | Press | Leo Stern |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Zane Weiner |
 | Stage Manager | Peter von+Mayrhauser |
 | advertising | The Entertainment Group |
@@ -364,4 +383,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bosoms and Neglect](https://en.wikipedia.org/wiki/Bosoms_and_Neglect) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bosoms-and-neglect-3942): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

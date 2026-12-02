@@ -170,7 +170,61 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Brian"
+      performer: "Timothy Crowe"
+      person_id: "pbp-timothycrowe"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark"
+      performer: "Victor Garber"
+      person_id: "107161"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian"
+      performer: "Stephen Keep"
+      person_id: "pbp-stephenkeep"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe, The Interviewer"
+      performer: "Richard Kuss"
+      person_id: "92893"
+      covers: null
+      start: null
+      end: null
+    - character: "Beverly, Agnes"
+      performer: "Pamela Lincoln"
+      person_id: "pbp-pamelalincoln"
+      covers: null
+      start: null
+      end: null
+    - character: "Felicity, Maggie"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie"
+      performer: "Georgia Southcotte"
+      person_id: "pbp-georgiasouthcotte"
+      covers: null
+      start: null
+      end: null
+    - character: "Steve"
+      performer: "Dai Stockton"
+      person_id: "pbp-daistockton"
+      covers: null
+      start: null
+      end: null
+    - character: "Beverly, Agnes"
+      performer: "Claudette Sutherland"
+      person_id: "18822"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -218,6 +272,22 @@ people:
       role: "Miss Elliott's Hair Styled"
       name: "Patrick D. Morton"
       person_id: "pbp-patrickdmorton"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Miss Elliott's Hair Styled by"
+      name: "Patrick D. Morton"
+      person_id: "pbp-patrickdmorton"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -252,6 +322,12 @@ people:
     - role: "Original Producer"
       name: "The Long Wharf Theatre"
       person_id: "pbp-thelongwharftheatre"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - role: "Associate Producer"
+      name: "Philip Getter"
+      person_id: "ibdbp-philipgetter"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -283,6 +359,12 @@ people:
     - role: "Stage Manager"
       name: "Bethe Ward"
       person_id: "10365"
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -546,10 +628,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -567,10 +647,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -630,7 +710,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beverly, Agnes | Claudette Sutherland | Understudy/Swing |
+| Beverly, Agnes | Pamela Lincoln | Understudy/Swing |
+| Brian | Stephen Keep | Understudy/Swing |
+| Brian | Timothy Crowe | Understudy/Swing |
+| Felicity, Maggie | Sloane Shelton | Understudy/Swing |
+| Joe, The Interviewer | Richard Kuss | Understudy/Swing |
+| Maggie | Georgia Southcotte | Understudy/Swing |
+| Mark | Victor Garber | Understudy/Swing |
+| Steve | Dai Stockton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -665,9 +755,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Miss Elliott's Hair Styled | Patrick D. Morton |
+| Miss Elliott's Hair Styled by | Patrick D. Morton |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Ming Cho Lee |
@@ -676,9 +770,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bernard Stuchin, Philip M Getter |
+| Associate Producer | Bernard Stuchin, Philip Getter, Philip M Getter |
 | Original Producer | Center Theatre Group, The Long Wharf Theatre |
-| Producer | Allan Francis, Ken Marsolais, Leonard Soloway, Lester Osterman Jr. |
+| Producer | Allan Francis, Ken Marsolais, Leonard Soloway, Lester Osterman, Lester Osterman Jr. |
 | associate producer | Bernard Stuchin |
 | producer | Leonard Soloway |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -687,8 +781,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Rob Wallner |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Company Manager | Rob Wallner, Robert H Wallner |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Bethe Ward |
@@ -752,17 +846,17 @@ It is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shadow Box](https://en.wikipedia.org/wiki/The_Shadow_Box) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-shadow-box-3990): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

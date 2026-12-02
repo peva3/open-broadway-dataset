@@ -281,6 +281,10 @@ people:
       role: "composer (incidental music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
     - department: "writing"
       role: "playwright"
       name: "Gore Vidal"
@@ -377,6 +381,46 @@ people:
       role: "Assistant Lighting Designer"
       name: "Burke J Wilmore"
       person_id: "13496"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Burke J Wilmore"
+      person_id: "13496"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill DuBoff"
+      person_id: "55379"
   producers:
     - role: "associate producer"
       name: "Louise Levathes"
@@ -472,6 +516,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -699,10 +752,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -789,6 +842,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | David Van+Tieghem |
 | composer (incidental music) | David Van+Tieghem |
 
 ## Direction and Choreography
@@ -803,16 +857,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Burke J Wilmore |
 | Assistant Lighting Designer | Burke J Wilmore |
+| Associate Costume Design | Wallace G. Lane, Jr. |
 | Associate Costume Designer | Wallace G. Lane, Jr. |
+| Associate Lighting Design | Chad McArver |
 | Associate Lighting Designer | Chad McArver |
+| Associate Scenic Design | Jesse Poleshuck |
 | Associate Scenic Designer | Jesse Poleshuck |
+| Associate Sound Design | Jill DuBoff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair and Wig Design | Bobby H Grayson |
+| Hair and Wig Design by | Bobby H Grayson |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | assistant lighting designer | Burke J Wilmore |
 | associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate lighting designer | Chad McArver |
@@ -836,15 +900,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Carol Halstead |
 | Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
 | Company Manager | Rick Shulman |
 | General Manager | Albert Poland |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Irene Gandy, John Michael Moreno |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates, John Michael Moreno |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Matthew Farrell |
 | advertising | Inc. Serino Coyne |
 | casting | Amy Schecter |
@@ -926,6 +990,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gore-vidals-the-best-man-12551): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

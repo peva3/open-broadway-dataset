@@ -49,6 +49,10 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Nine O'Clock Theatre"
@@ -75,7 +79,29 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
-  orchestra: []
+    - role: "Company Manager"
+      name: "G Warren McClane"
+      person_id: "37392"
+    - role: "Production Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "General Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
+    - role: "Press Representative"
+      name: "Midori Tsuji"
+      person_id: "79523"
+    - role: "Press Representative"
+      name: "Richard Spittel"
+      person_id: "pbp-richardspittel"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Fred Stamer"
+      person_id: "36646"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -117,7 +143,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -188,6 +213,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | lighting designer | Jean Rosenthal |
 
 ## Producing and Management
@@ -201,14 +227,20 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Company Manager | G Warren McClane |
 | General Manager | Roy A Somlyo |
-| Press Representative | Bill Doll, Robert Ganshaw |
+| General Press Representative | Bill Doll & Company, Inc. |
+| Press Representative | Bill Doll, Midori Tsuji, Richard Spittel, Robert Ganshaw |
+| Production Manager | Ruth Mitchell |
 | general manager | Roy A Somlyo |
 | press representative | Robert Ganshaw |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano | Fred Stamer |
 
 ## Other Credits
 
@@ -234,7 +266,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -246,3 +277,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/maurice-chevalier-at-77-3234): opening-night credits, orchestra and understudies.

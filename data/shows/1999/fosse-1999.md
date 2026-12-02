@@ -340,6 +340,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "JP Christensen"
+      person_id: "49967"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Francesca Harper"
+      person_id: "34908"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Suzanne Harrer"
+      person_id: "pbp-suzanneharrer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robin Lewis"
+      person_id: "pbp-robinlewis"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marc Oka"
+      person_id: "72035"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark C. Reis"
+      person_id: "pbp-markcreis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tracy Terstriep"
+      person_id: "106089"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Windom"
+      person_id: "18178"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -391,6 +439,22 @@ people:
       role: "Orchestrations"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Douglas Besterman"
+      person_id: "25634"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick S Brady"
+      person_id: "87255"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick S Brady"
+      person_id: "87255"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Ann Reinking"
@@ -453,6 +517,26 @@ people:
       person_id: "pbp-guykwan"
     - department: "direction"
       role: "Livent (U.S.) Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Original Choreography by"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Director"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Choreography recreated by"
+      name: "Chet Walker"
+      person_id: "17577"
+    - department: "direction"
+      role: "Livent Artistic Director"
       name: "Todd Haimes"
       person_id: "105230"
     - department: "design"
@@ -539,6 +623,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Eric Chenault"
       person_id: "pbp-ericchenault"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
   producers:
     - role: "executive producer"
       name: "Beth Williams"
@@ -555,6 +655,9 @@ people:
     - role: "Producer"
       name: "Clear Channel Entertainment"
       person_id: "18943"
+    - role: "Producer"
+      name: "Livent (U.S.) Inc."
+      person_id: "ibdbp-liventusinc"
   crew:
     - role: "casting"
       name: "Amy Schecter"
@@ -637,6 +740,18 @@ people:
     - role: "Assistant to General Manager"
       name: "Bill Klemm"
       person_id: "11179"
+    - role: "General Manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "Assistant Stage Manager"
+      name: "Lori Lundquist"
+      person_id: "68646"
+    - role: "Assistant Stage Manager"
+      name: "Mary Harwell"
+      person_id: "pbp-maryharwell"
+    - role: "Casting"
+      name: "Arnold Mungioli"
+      person_id: "ibdbp-arnoldmungioli"
   orchestra:
     - instrument: "Bass"
       performer: "Mike Hall"
@@ -713,6 +828,14 @@ people:
     - instrument: "Featured Songs with Lyrics (\"I Love a Piano\")"
       performer: "Irving Berlin"
       person_id: "48723"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jim Saporito"
+      person_id: "55551"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1951,10 +2074,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2040,7 +2163,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Deborah Leamy | Understudy/Swing |
 | Swing | J Kathleen Watkins | Understudy/Swing |
 | Swing | Josh Rhodes | Understudy/Swing |
+| Swing | Marc Oka | Understudy/Swing |
 | Swing | Sean Palmer | Understudy/Swing |
+| Understudy/Swing | Tracy Terstriep | Understudy/Swing |
+| Understudy/Swing | Christopher Windom | Understudy/Swing |
+| Understudy/Swing | Francesca Harper | Understudy/Swing |
+| Understudy/Swing | JP Christensen | Understudy/Swing |
+| Understudy/Swing | Mark C. Reis | Understudy/Swing |
+| Understudy/Swing | Robin Lewis | Understudy/Swing |
+| Understudy/Swing | Suzanne Harrer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2090,8 +2221,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Ethyl Will |
-| Conductor | Patrick Brady |
-| Musical Director | Patrick Brady |
+| Conductor | Patrick Brady, Patrick S Brady |
+| Music orchestrated by | Douglas Besterman, Ralph Burns |
+| Musical Director | Patrick Brady, Patrick S Brady |
 | Musical Supervisor | Gordon Lowry Harrell |
 | Orchestrations | Doug Besterman, Ralph Burns |
 | associate conductor | Ethyl Will |
@@ -2108,12 +2240,16 @@ No guest appearances recorded.
 | Assistant Choreographer | Debra McWaters |
 | Assistant to the Director | Kurt Stamm |
 | Associate Technical Director | Guy Kwan |
+| Choreographer | Ann Reinking |
 | Choreography Re-creations | Chet Walker |
+| Choreography recreated by | Chet Walker |
 | Co-Choreographer | Ann Reinking |
 | Co-Director | Ann Reinking |
-| Director | Richard Maltby Jr. |
+| Director | Ann Reinking, Richard Maltby Jr. |
 | Livent (U.S.) Artistic Director | Todd Haimes |
+| Livent Artistic Director | Todd Haimes |
 | Original Choreographer | Bob Fosse |
+| Original Choreography by | Bob Fosse |
 | Technical Director | James Milburn |
 | assistant choreographer | Debra McWaters |
 | assistant to the director | Kurt Stamm |
@@ -2134,10 +2270,14 @@ No guest appearances recorded.
 | Associate Scenic Design | Peter Eastman |
 | Associate Sound Design | Peter Hylenski |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Andrew Bridge |
+| Lighting Designer | Andrew Bridge |
 | Livent Assoc. Costume Designer / Production Costume Coordinator | Janet Grant |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Peter Eastman |
@@ -2151,7 +2291,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Beth Williams |
-| Producer | Clear Channel Entertainment, Livent, Inc. |
+| Producer | Clear Channel Entertainment, Livent (U.S.) Inc., Livent, Inc. |
 | executive producer | Beth Williams |
 | producer | "U.S." Livent Inc. |
 
@@ -2162,11 +2302,11 @@ No guest appearances recorded.
 | 1st Assistant Stage Manager | Bryan Landrine |
 | 1st assistant stage manager | Bryan Landrine |
 | Assistant Company Manager | Suzanne Prueter |
-| Assistant Stage Manager | Andrew Neal, Chris Jamros |
+| Assistant Stage Manager | Andrew Neal, Chris Jamros, Lori Lundquist, Mary Harwell |
 | Assistant to General Manager | Bill Klemm |
-| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Casting | Amy Schecter, Arnold Mungioli, Howard Meltzer, Stuart Howard |
 | Company Manager | Steve Quinn |
-| General Manager | Frank Scardino |
+| General Manager | Frank P Scardino, Frank Scardino |
 | Marketing | FourFront, Inc. |
 | Press Representative | Mary Bryant, Wayne Wolfe |
 | Production Stage Manager | Mary Porter Hall, Marybeth Abel |
@@ -2191,9 +2331,9 @@ No guest appearances recorded.
 | Featured Songs ("I Love a Piano") | Irving Berlin |
 | Featured Songs with Lyrics ("I Love a Piano") | Irving Berlin |
 | Guitar | David Spinozza |
-| Percussion | James Saporito |
+| Percussion | James Saporito, Jim Saporito |
 | Trombone | Jim Pugh, Keith O'Quinn |
-| Trombone/Tuba | Jeffrey Nelson |
+| Trombone/Tuba | Jeff Nelson, Jeffrey Nelson |
 | Trumpet | Craig Johnson, Don Downs, Glenn Drewes, Scott Wendholt |
 | Woodwinds | Allen Won, Bill Easley, Dale Kleps, Edward Joffe, Walt Weiskopf |
 
@@ -2326,6 +2466,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fosse (musical)](https://en.wikipedia.org/wiki/Fosse_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fosse-5798): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

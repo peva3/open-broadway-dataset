@@ -401,6 +401,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Zakiya Young Mizen"
+      person_id: "ibdbp-zakiyayoungmizen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "James Brown III"
@@ -504,6 +511,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Prince Eric, Flotsam"
+      performer: "Bret Shuford"
+      person_id: "12772"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Julie Barnes"
+      person_id: "61139"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "J Austin Eyer"
+      person_id: "49265"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lyndy Franklin"
+      person_id: "70393"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Courtney Laine Mazza"
+      person_id: "19907"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Pruiett"
+      person_id: "pbp-michellepruiett"
+      covers: null
+      start: null
+      end: null
+    - character: "Scuttle, Chef Louis"
+      performer: "Joe Abraham"
+      person_id: "pbp-joeabraham"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel"
+      performer: "Megan Campanile"
+      person_id: "pbp-megancampanile"
+      covers: null
+      start: null
+      end: null
+    - character: "Sebastian"
+      performer: "Rhett G George"
+      person_id: "92367"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariel"
+      performer: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      covers: null
+      start: null
+      end: null
+    - character: "King Triton, Grimsby"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -579,6 +652,42 @@ people:
       role: "Dance Music Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Ashman"
+      person_id: "47350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Glenn Slater"
+      person_id: "40998"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Greg Anthony"
+      person_id: "41872"
     - department: "writing"
       role: "source material (based on story)"
       name: "Hans Christian Andersen"
@@ -587,6 +696,10 @@ people:
       role: "source material (based on motion picture)"
       name: "Walt Disney Pictures"
       person_id: "108891"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Doug Wright"
+      person_id: "25624"
     - department: "direction"
       role: "associate director"
       name: "Brian Hill"
@@ -847,6 +960,110 @@ people:
       role: "Magic/Illusion Designer"
       name: "Joe Eddie Fairchild"
       person_id: "56311"
+    - department: "design"
+      role: "Aerial Designer"
+      name: "Pichón Baldinu"
+      person_id: "90137"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Tsypin"
+      person_id: "39505"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tatiana Noginova"
+      person_id: "103114"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Brown"
+      person_id: "64655"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kelly Hanson"
+      person_id: "63086"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Niki Hernandez-Adams"
+      person_id: "pbp-nikihernandezadams"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nathan Heverin"
+      person_id: "pbp-nathanheverin"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Short Janocko"
+      person_id: "pbp-rachelshortjanocko"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jee an Jung"
+      person_id: "pbp-jeeanjung"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mimi Lien"
+      person_id: "80182"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Arnulfo Maldonado"
+      person_id: "6763"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Jonathan Carter"
+      person_id: "59111"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Thomas Augustine"
+      person_id: "104342"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
   producers:
     - role: "producer and president, disney theatrical group"
       name: "Thomas Schumacher"
@@ -860,6 +1077,12 @@ people:
     - role: "Associate Producer"
       name: "Todd Lacy"
       person_id: "105238"
+    - role: "Producer"
+      name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
+      person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
+    - role: "Assistant to the Associate Producer"
+      name: "Kerry McGrath"
+      person_id: "pbp-kerrymcgrath"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -945,6 +1168,21 @@ people:
     - role: "Company Manager"
       name: "Eduardo Castro"
       person_id: "27618"
+    - role: "Assistant Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
   orchestra:
     - instrument: "keyboard 3"
       performer: "Andrew Grobengieser"
@@ -1057,6 +1295,30 @@ people:
     - instrument: "Violin"
       performer: "Mineko Yajima"
       person_id: "80233"
+      chair: null
+    - instrument: "Violin 1/Concertmaster"
+      performer: "Suzanne Ornstein"
+      person_id: "102367"
+      chair: null
+    - instrument: "Trumpet 1, Flugelhorn, Piccolo Trumpet"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Trumpet 2, Flugelhorn"
+      performer: "Frank Greene"
+      person_id: "35505"
+      chair: null
+    - instrument: "Bass Trombone, Tuba"
+      performer: "Jeff Caswell"
+      person_id: "54152"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Greg Anthony"
+      person_id: "41872"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Andrew Grobengieser"
+      person_id: "4710"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1754,10 +2016,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1813,6 +2075,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Bahiyah Hibah |
 | Ensemble | Bahiyah Sayyed Gaines |
 | Ensemble | Ben Hartley |
+| Ensemble | Zakiya Young Mizen |
 | Ensemble | Bret Hanna-Shuford |
 | Ensemble | Michelle Lookadoo |
 | Ensemble; Gull | Tim Federle |
@@ -1855,20 +2118,31 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ariel | Chelsea Morgan Stock | Understudy/Swing |
+| Ariel | Megan Campanile | Understudy/Swing |
+| Ariel | Michelle Lookadoo | Understudy/Swing |
 | Flotsam; Prince Eric | Bret Hanna-Shuford | Understudy/Swing |
 | Grimsby; King Triton | Merwin Foard | Understudy/Swing |
 | Jetsam; Scuttle | Tim Federle | Understudy/Swing |
 | King Triton | Adrian Bailey | Understudy/Swing |
+| King Triton, Grimsby | JC Montgomery | Understudy/Swing |
+| Prince Eric, Flotsam | Bret Shuford | Understudy/Swing |
 | Prince Eric; Sebastian | Arbender J Robinson | Understudy/Swing |
 | Scuttle | Robert Creighton | Understudy/Swing |
+| Scuttle, Chef Louis | Joe Abraham | Understudy/Swing |
 | Sebastian | Alan Mingo Jr. | Understudy/Swing |
 | Sebastian | Derrick Baskin | Understudy/Swing |
+| Sebastian | Rhett G George | Understudy/Swing |
 | Swing | James Brown III | Understudy/Swing |
 | Swing | Joanne Manning | Understudy/Swing |
 | Swing | Meredith Inglesby | Understudy/Swing |
 | Swing; Ariel | Betsy Morgan | Understudy/Swing |
 | Swing; Flotsam | Jason Snow | Understudy/Swing |
 | Swing; Flotsam; Grimsby; Jetsam | Price Waldman | Understudy/Swing |
+| Understudy/Swing | Courtney Laine Mazza | Understudy/Swing |
+| Understudy/Swing | J Austin Eyer | Understudy/Swing |
+| Understudy/Swing | Julie Barnes | Understudy/Swing |
+| Understudy/Swing | Lyndy Franklin | Understudy/Swing |
+| Understudy/Swing | Michelle Pruiett | Understudy/Swing |
 | Ursula | Cicily Daniels | Understudy/Swing |
 | Ursula | Heidi Blickenstaff | Understudy/Swing |
 
@@ -1905,15 +2179,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Larry Hochman, Michael Starobin |
+| Additional Orchestrations by | Larry Hochman, Michael Starobin |
 | Assistant Conductor | Brent-Alan Huffman |
-| Associate Conductor | Greg Anthony Rassen |
+| Associate Conductor | Greg Anthony, Greg Anthony Rassen |
 | Associate Musical Director | Greg Anthony Rassen |
+| Composer | Alan Menken |
 | Conductor | Michael Kosarin |
 | Dance Music Arrangements | David Chase |
 | Incidental Music Arrangements | Michael Kosarin |
+| Incidental music by | Michael Kosarin |
+| Lyricist | Glenn Slater, Howard Ashman |
+| Music orchestrated by | Danny Troob |
 | Musical Director | Michael Kosarin |
 | Orchestrator | Danny Troob |
 | Vocal Arrangements | Michael Kosarin |
+| Vocal arrangements by | Michael Kosarin |
 | associate conductor | Greg Anthony |
 | composer | Alan Menken |
 | dance music arranger | David Chase |
@@ -1943,25 +2223,41 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Aerial Designer | Pichón Baldinu |
+| Assistant Costume Design | Amy Clark, Brian J Bustos |
 | Assistant Costume Designer | Amy Clark, Brian J Bustos |
+| Assistant Hair Design | Thomas Augustine |
 | Assistant Hair Designer | Thomas Augustine |
+| Assistant Lighting Design | Craig Stelzenmuller |
+| Assistant Scenic Design | Arnulfo Maldonado, Frank McCullough, Gaetane Bertol, Jee an Jung, Kelly Hanson, Larry Brown, Mimi Lien, Nathan Heverin, Niki Hernandez-Adams, Rachel Short Janocko |
 | Assistant to the Lighting Designer | Richard Swan |
 | Associate Aerial Designer | Angela Phillips |
+| Associate Costume Design | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Hair Design | Jonathan Carter |
 | Associate Hair Designer | Jon Carter |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design | Peter Eastman |
 | Associate Scenic Designer | Peter Eastman |
+| Associate Sound Design | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Tatiana Noginova |
+| Costume Designer | Tatiana Noginova |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
 | Lighting Design Assistant | Craig Stelzenmuller |
+| Lighting Designer | Natasha Katz |
 | Magic/Illusion Designer | Joe Eddie Fairchild |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection & Video Design | Sven Ortel |
 | Projection Design Assistant | Peter Acken, S. Katy Tucker |
 | Scenic Design | George Tsypin |
 | Scenic Design Assistant | Arnulfo Maldonado, Chisato Uno, Frank McCullough, Gaetane Bertol, Jee an Jung, Kelly Hanson, Larry Brown, Mimi Lien, Nathan Heverin, Niki Hernandez-Adams, Rachel Short Janocko, Robert Pyzocha |
+| Scenic Designer | George Tsypin |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | Wig & Hair Design | David Brian Brown |
 | aerial designer | Pichón Baldinu |
 | assistant costume designer | Amy Clark |
@@ -1988,8 +2284,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Associate Producer | Kerry McGrath |
 | Associate Producer | Todd Lacy |
-| Producer | Disney Theatrical Productions |
+| Producer | Disney Theatrical Productions, Disney Theatrical Productions (under the direction of Thomas Schumacher) |
 | associate producer | Todd Lacy |
 | producer and president, disney theatrical group | Thomas Schumacher |
 
@@ -1997,13 +2294,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Margie Freeswick |
-| Assistant Stage Manager | Alexis Shorter, Kenneth J McGee, Matthew Aaron Stern, Robert M Armitage, Sarah Tschirpke |
-| Casting | The TRC Company |
+| Assistant Stage Manager | Alexis Shorter, Kenneth J McGee, Kenneth McGee, Matthew Aaron Stern, Robert M Armitage, Sarah Tschirpke |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Eduardo Castro, Randy Meyer |
 | General Manager | Disney Theatrical Productions |
-| Press Representative | Adriana Douzos, Aperture Public Relations, Chris Boneau, Danielle Crinnion, Juliana Hannett, Matt Polk |
+| Interactive Marketing | Situation Marketing |
+| Press Representative | Adriana Douzos, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Danielle Crinnion, Juliana Hannett, Matt Polk |
 | Production Manager | Jane Abramson |
 | Production Stage Manager | Clifford Schwartz |
 | Stage Manager | Theresa Bailey |
@@ -2021,6 +2319,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Richard Sarpola |
+| Bass Trombone, Tuba | Jeff Caswell |
 | Bass Trombone/Tuba | Jeff Caswell |
 | Cello 1 | Roger Shell |
 | Cello 2 | Deborah Assael Migliore |
@@ -2028,13 +2327,16 @@ No guest appearances recorded.
 | Drums | John Redsecker |
 | French Horn | Zohar Schondorf |
 | Keyboard 1 | Aron Accurso |
-| Keyboard 2 | Greg Anthony Rassen |
-| Keyboard 3 | Andy Grobengieser |
+| Keyboard 2 | Greg Anthony, Greg Anthony Rassen |
+| Keyboard 3 | Andrew Grobengieser, Andy Grobengieser |
 | Lead Trumpet | Nicholas Marchione |
 | Percussion | Joe Passaro |
 | Trombone | Gary Grimaldi |
 | Trumpet | Frank Greene |
+| Trumpet 1, Flugelhorn, Piccolo Trumpet | Nicholas Marchione |
+| Trumpet 2, Flugelhorn | Frank Greene |
 | Violin | Mineko Yajima |
+| Violin 1/Concertmaster | Suzanne Ornstein |
 | bass | Richard Sarpola |
 | bass trombone/tuba | Jeff Caswell |
 | cello 1 | Roger Shell |
@@ -2152,6 +2454,7 @@ Sebastian and Flounder bring Ariel, newly human, to shore. Scuttle and the seagu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Mermaid (musical)](https://en.wikipedia.org/wiki/The_Little_Mermaid_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-mermaid-456222): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

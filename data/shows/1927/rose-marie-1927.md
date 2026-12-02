@@ -518,6 +518,30 @@ people:
       role: "bookwriter/lyricist"
       name: "Otto Harbach"
       person_id: "86350"
+    - department: "music"
+      role: "Composer"
+      name: "Rudolf Friml"
+      person_id: "96776"
+    - department: "music"
+      role: "Composer"
+      name: "Herbert P Stothart"
+      person_id: "46684"
+    - department: "music"
+      role: "Lyricist"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Otto Harbach"
+      person_id: "86350"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "Director"
       name: "Paul Dickey"
@@ -708,6 +732,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Herbert P Stothart, Rudolf Friml |
+| Lyricist | Oscar Hammerstein II, Otto Harbach |
 | bookwriter/lyricist | Otto Harbach |
 | composer | Herbert P Stothart |
 
@@ -785,3 +811,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rose-Marie](https://en.wikipedia.org/wiki/Rose-Marie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rose-marie-10216): opening-night credits, orchestra and understudies.

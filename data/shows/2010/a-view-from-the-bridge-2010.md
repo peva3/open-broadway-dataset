@@ -226,6 +226,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "First Immigration Officer, Second Immigration Officer, Tony, Tony"
+      performer: "William Connell"
+      person_id: "110413"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -235,6 +241,10 @@ people:
       person_id: "7189"
     - department: "writing"
       role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
       name: "Arthur Miller"
       person_id: "7189"
     - department: "direction"
@@ -329,6 +339,42 @@ people:
       role: "Associate Sound Designer"
       name: "Alex Hawthorn"
       person_id: "2495"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Hawthorn"
+      person_id: "2495"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
@@ -384,6 +430,18 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "Sonia Friedman Productions/Robert G. Bartner"
+      person_id: "ibdbp-soniafriedmanproductionsrobertgbartner"
+    - role: "Producer"
+      name: "Mort Swinsky/Joseph Deitch"
+      person_id: "ibdbp-mortswinskyjosephdeitch"
+    - role: "Producer"
+      name: "Adam Zotovich/Ruth Hendel/Orin Wolf"
+      person_id: "ibdbp-adamzotovichruthhendelorinwolf"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -442,6 +500,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -771,10 +850,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -844,6 +923,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Beatrice | Antoinette Lavecchia | Understudy/Swing |
 | Catherine; Mrs. Lipari | Bonnie Dennison | Understudy/Swing |
 | Eddie | Anthony DeSando | Understudy/Swing |
+| First Immigration Officer, Second Immigration Officer, Tony, Tony | William Connell | Understudy/Swing |
 | Louis; Marco; Mike | Marco Verna | Understudy/Swing |
 | Marco | Matthew Montelongo | Understudy/Swing |
 
@@ -876,15 +956,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Wade Laboissonniere |
 | Associate Costume Designer | Wade Laboissonniere |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | associate costume designer | Ward Laboissonneire |
 | associate lighting designer | John Viesta |
 | associate scenic designer | Kacie Hultgren |
@@ -899,18 +988,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adam Zotovich, Broadway+Across+America, Jeffrey Finn, Jon B Platt, Joseph Deitch, Marisa Sechrest, Morton Swinsky, Olympus Theatricals, Orin Wolf, Robert G Bartner, Ruth Hendel, Shelter Island Enterprises, Sonia Friedman Productions, Stuart Thompson, The Araca Group, The Shubert Organization, Weinstein Live Entertainment |
+| Producer | Adam Zotovich, Adam Zotovich/Ruth Hendel/Orin Wolf, Broadway+Across+America, Jeffrey Finn, Jon B Platt, Joseph Deitch, Marisa Sechrest, Mort Swinsky/Joseph Deitch, Morton Swinsky, Olympus Theatricals, Orin Wolf, Robert G Bartner, Ruth Hendel, Shelter Island Enterprises, Sonia Friedman Productions, Sonia Friedman Productions/Robert G. Bartner, Stuart Thompson, The Araca Group, The Shubert Organization, The Weinstein Company, Weinstein Live Entertainment |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Cindy Tolan |
 | Company Manager | Nathan Gehan |
+| General Manager | David Turner, Stuart Thompson Productions |
 | Internet Marketing | The Araca Group |
 | Marketing Direction | Type A Marketing |
-| Press Representative | Aperture Public Relations, Chris Boneau, Christine Olver, Susanne Tighe |
+| Press Associate | Christine Olver |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Susanne Tighe |
+| Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Thea Bradshaw Scott |
 | advertising | Inc. Spotco |
@@ -998,6 +1091,7 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-view-from-the-bridge-485294): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

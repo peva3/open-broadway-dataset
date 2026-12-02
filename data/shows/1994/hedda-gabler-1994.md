@@ -143,6 +143,10 @@ people:
       role: "Incidental Music"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
     - department: "writing"
       role: "playwright"
       name: "Henrik Ibsen"
@@ -215,6 +219,26 @@ people:
       role: "Sound Design"
       name: "Douglas J Cuomo"
       person_id: "25697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -222,6 +246,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -256,6 +283,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,6 +458,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Dan Moses Schreier |
+| Incidental music by | Dan Moses Schreier |
 | composer (incidental music) | Dan Moses Schreier |
 
 ## Direction and Choreography
@@ -448,9 +479,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
+| Wig Designer | Paul Huntley |
 | costume designer | Martin Pakledinaz |
 | lighting designer | Marc B Weiss |
 | scenic designer | David Jenkins |
@@ -460,7 +496,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
@@ -470,7 +506,7 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | McCorkleCole Casting |
 | Company Manager | Denys Baker |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. Nappi / Eliran /murphy |
@@ -538,4 +574,5 @@ Almost immediately the news comes that Eilert has killed himself after the party
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedda Gabler](https://en.wikipedia.org/wiki/Hedda_Gabler) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedda-gabler-4267): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

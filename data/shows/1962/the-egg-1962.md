@@ -192,6 +192,10 @@ people:
       role: "Incidental Music"
       name: "Gerald Fried"
       person_id: "pbp-geraldfried"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Gerald Fried"
+      person_id: "pbp-geraldfried"
     - department: "writing"
       role: "playwright"
       name: "Félicien Marceau"
@@ -232,6 +236,18 @@ people:
       role: "Lighting Design"
       name: "Robert Brannigan"
       person_id: "93793"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Kelly"
+      person_id: "94343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Brannigan"
+      person_id: "93793"
   producers:
     - role: "producer"
       name: "Alexander Ince"
@@ -245,6 +261,9 @@ people:
     - role: "Producer"
       name: "Pierre Cossette"
       person_id: "pbp-pierrecossette"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "press representative"
       name: "Bill Doll"
@@ -381,6 +400,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Gerald Fried |
+| Incidental music by | Gerald Fried |
 
 ## Direction and Choreography
 
@@ -394,8 +414,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ray Aghayan |
+| Costume Designer | Ray Aghayan |
 | Lighting Design | Robert Brannigan |
+| Lighting Designer | Robert Brannigan |
 | Scenic Design | Robert Kelly |
+| Scenic Designer | Robert Kelly |
 | costume designer | Ray Aghayan |
 | lighting designer | Robert Brannigan |
 | scenic designer | Robert Kelly |
@@ -404,7 +427,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alexander Ince, Pierre Cossette, Zev Buffman |
+| Producer | Alexander Ince, Pierre Cossette, Zev Buffman, Zev Bufman |
 | producer | Alexander Ince |
 
 ## Stage Crew
@@ -457,3 +480,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-egg-2916): opening-night credits, orchestra and understudies.

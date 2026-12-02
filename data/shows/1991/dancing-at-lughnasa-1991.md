@@ -201,6 +201,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gerry, Michael"
+      performer: "Kenneth L Marks"
+      person_id: "63379"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -228,6 +234,10 @@ people:
       role: "Choreographer"
       name: "Terry John Bates"
       person_id: "103554"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Brian Brady"
+      person_id: "ibdbp-brianbrady"
     - department: "design"
       role: "scenic designer"
       name: "Joe Vanek"
@@ -264,6 +274,30 @@ people:
       role: "Associate Lighting Designer"
       name: "Mike Baldassari"
       person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Trevor Dawson"
+      person_id: "106136"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Duke Durfee"
+      person_id: "pbp-dukedurfee"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -317,6 +351,18 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Production Stage Manager"
+      name: "Sally J Jacobs"
+      person_id: "97938"
+    - role: "General Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "General Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -952,10 +998,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1018,6 +1064,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Agnes; Chris | Bernadette Quigley | Understudy/Swing |
+| Gerry, Michael | Kenneth L Marks | Understudy/Swing |
 | Gerry; Michael | Ken Marks | Understudy/Swing |
 | Jack | Liam Gannon | Understudy/Swing |
 | Kate | Alma Cuervo | Understudy/Swing |
@@ -1041,6 +1088,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Brian Brady |
 | Choreographer | Terry John Bates |
 | Director | Patrick Mason |
 | choreographer | Terry John Bates |
@@ -1050,12 +1098,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Michael Baldassari |
+| Assistant Scenic Design | Duke Durfee |
 | Associate Lighting Designer | Mike Baldassari |
 | Associate Set Designer | Duke Durfee |
 | Costume Design | Joe Vanek |
+| Costume Designer | Joe Vanek |
 | Lighting Design | Trevor Dawson |
+| Lighting Designer | Trevor Dawson |
 | Scenic Design | Joe Vanek |
+| Scenic Designer | Joe Vanek |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | lighting designer | Trevor Dawson |
 | scenic designer | Joe Vanek |
 | sound designer | T Richard Fitzgerald |
@@ -1074,11 +1128,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Company Manager | Nancy Simmons |
 | General Manager | Joseph Harris |
-| General Press Representative | Shirley Herz |
-| Production Stage Manager | Sally Jacobs |
+| General Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
+| Production Stage Manager | Sally J Jacobs, Sally Jacobs |
 | Stage Manager | Hillary Blanken |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nancy Simmons |
@@ -1176,6 +1230,7 @@ There is a sense that the close home life the women have known since childhood i
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dancing at Lughnasa](https://en.wikipedia.org/wiki/Dancing_at_Lughnasa) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dancing-at-lughnasa-4647): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

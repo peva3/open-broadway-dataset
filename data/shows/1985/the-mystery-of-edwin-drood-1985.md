@@ -534,6 +534,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lorraine Goodman"
+      person_id: "68729"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Suzan Postel"
+      person_id: "pbp-suzanpostel"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman"
+      performer: "David Cromwell"
+      person_id: "21646"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy / Master Nick Cricker"
+      performer: "Steve Clemente"
+      person_id: "101498"
+      covers: null
+      start: null
+      end: null
+    - character: "John Jasper / Mr. Clive Paget, Neville Landless / Mr. Victor Grinstead"
+      performer: "Richard Cray"
+      person_id: "pbp-richardcray"
+      covers: null
+      start: null
+      end: null
+    - character: "The Reverend Mr. Crisparkle / Mr. Cedric Moncrieff, Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman"
+      performer: "Charles Goff"
+      person_id: "16358"
+      covers: null
+      start: null
+      end: null
+    - character: "Bazzard / Mr. Phillip Bax"
+      performer: "Nicholas Gunn"
+      person_id: "84572"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin Drood / Miss Alice Nutting, Rosa Bud / Miss Deirdre Peregrine, The Princess Puffer / Miss Angela Prysock"
+      performer: "Paige O'Hara"
+      person_id: "86569"
+      covers: null
+      start: null
+      end: null
+    - character: "Bazzard / Mr. Phillip Bax, Durdles / Mr. Nick Cricker, Horace / Mr. Brian Pankhurst"
+      performer: "Joe Pichette"
+      person_id: "56468"
+      covers: null
+      start: null
+      end: null
+    - character: "Deputy / Master Nick Cricker"
+      performer: "Robert Radford"
+      person_id: "94698"
+      covers: null
+      start: null
+      end: null
+    - character: "The Princess Puffer / Miss Angela Prysock, Helena Landless / Miss Janet Conover"
+      performer: "Mary Robin Roth"
+      person_id: "pbp-maryrobinroth"
+      covers: null
+      start: null
+      end: null
+    - character: "Edwin Drood / Miss Alice Nutting, Servant / Miss Gwendolen Pynn"
+      performer: "Christina Saffran"
+      person_id: "17876"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -569,10 +647,26 @@ people:
       role: "Orchestrations"
       name: "Rupert Holmes"
       person_id: "96883"
+    - department: "music"
+      role: "Composer"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -605,6 +699,10 @@ people:
       role: "NYSF Casting Director"
       name: "Nancy Piccione"
       person_id: "83565"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
     - department: "design"
       role: "projection designer"
       name: "James Cochrane"
@@ -653,6 +751,30 @@ people:
       role: "Assistant Lighting Designer"
       name: "Robert W Rosentel"
       person_id: "94948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lindsay W Davis"
+      person_id: "67865"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Magic Lantern Projections by"
+      name: "James Cochrane"
+      person_id: "51341"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -745,6 +867,15 @@ people:
     - role: "Company Manager"
       name: "David Conte"
       person_id: "21637"
+    - role: "NYSF General Manager"
+      name: "Laurel Ann Wilson"
+      person_id: "65048"
+    - role: "NYSF Press Representative"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Keyboards"
       performer: "Edward Strauss"
@@ -828,7 +959,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Sandra Billingslea"
-      person_id: "pbp-sandrabillingslea"
+      person_id: "ibdbp-sandrabillingslea"
       chair: null
     - instrument: "Violin"
       performer: "Ron Oakland"
@@ -845,6 +976,14 @@ people:
     - instrument: "Violin"
       performer: "Marshall Coid"
       person_id: "74977"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ronald Oakland"
+      person_id: "ibdbp-ronaldoakland"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Richard Heckman"
+      person_id: "ibdbp-richardheckman"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1817,10 +1956,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1927,15 +2066,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bazzard / Mr. Phillip Bax | Nicholas Gunn | Understudy/Swing |
+| Bazzard / Mr. Phillip Bax, Durdles / Mr. Nick Cricker, Horace / Mr. Brian Pankhurst | Joe Pichette | Understudy/Swing |
 | Bazzard / Mr. Phillip Bax; Durdles / Mr. Nick Cricker | Ronn Carroll | Understudy/Swing |
+| Deputy / Master Nick Cricker | Steve Clemente | Understudy/Swing |
 | Deputy / Master Nick Cricker | Brad Miskell | Understudy/Swing |
+| Deputy / Master Nick Cricker | Robert Radford | Understudy/Swing |
+| Edwin Drood / Miss Alice Nutting, Rosa Bud / Miss Deirdre Peregrine, The Princess Puffer / Miss Angela Prysock | Paige O'Hara | Understudy/Swing |
+| Edwin Drood / Miss Alice Nutting, Servant / Miss Gwendolen Pynn | Christina Saffran | Understudy/Swing |
 | Edwin Drood / Miss Alice Nutting; Rosa Bud / Miss Deirdre Peregrine | Judy Kuhn | Understudy/Swing |
 | Helena Landless / Miss Janet Conover | Karen Giombetti | Understudy/Swing |
 | Helena Landless / Miss Janet Conover; The Princess Puffer / Miss Angela Prysock | Donna Murphy | Understudy/Swing |
+| John Jasper / Mr. Clive Paget, Neville Landless / Mr. Victor Grinstead | Richard Cray | Understudy/Swing |
 | John Jasper / Mr. Clive Paget; Neville Landless / Mr. Victor Grinstead | Herndon Lackey | Understudy/Swing |
+| Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman | David Cromwell | Understudy/Swing |
 | Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman; The Reverend Mr. Crisparkle / Mr. Cedric Moncrieffe | Peter McRobbie | Understudy/Swing |
 | Swing | Laurent Giroux | Understudy/Swing |
 | Swing; Beatrice / Miss Florence Gill | Michele Pigliavento | Understudy/Swing |
+| The Princess Puffer / Miss Angela Prysock, Helena Landless / Miss Janet Conover | Mary Robin Roth | Understudy/Swing |
+| The Reverend Mr. Crisparkle / Mr. Cedric Moncrieff, Mayor Thomas Sapsea / Mr. William Cartwright, Your Chairman | Charles Goff | Understudy/Swing |
+| Understudy/Swing | Lorraine Goodman | Understudy/Swing |
+| Understudy/Swing | Rick Negron | Understudy/Swing |
+| Understudy/Swing | Suzan Postel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1965,6 +2117,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Edward Strauss |
+| Composer | Rupert Holmes |
+| Lyricist | Rupert Holmes |
+| Music orchestrated by | Rupert Holmes |
 | Musical Director | Edward Strauss, Michael Starobin |
 | Orchestrations | Rupert Holmes |
 | Orchestrations Assistant | Deborah Grunfeld |
@@ -1976,6 +2131,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Rob Marshall |
 | Choreographer | Graciela Daniele |
 | Director | Wilford Leach |
 | NYSF Casting Director | James Mulkin, Nancy Piccione |
@@ -1991,11 +2147,17 @@ No guest appearances recorded.
 | Assistant Costume Designer | Mary Anne Aston |
 | Assistant Lighting Designer | Robert W Rosentel |
 | Costume Design | Lindsay W Davis |
+| Costume Designer | Lindsay W Davis |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Magic Lantern Projections | James Cochrane |
+| Magic Lantern Projections by | James Cochrane |
 | Scenic Design | Bob Shaw |
+| Scenic Designer | Bob Shaw |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Lindsay W Davis |
 | hair and wig designer | Paul Huntley |
 | projection designer | James Cochrane |
@@ -2016,13 +2178,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Susan Sampliner |
 | Assistant Stage Manager | Laurent Giroux, Michele Pigliavento |
 | Company Manager | Bob MacDonald, David Conte |
 | General Manager | Laurel Ann Wilson |
 | NYSF Casting | Rosemarie Tichler |
+| NYSF General Manager | Laurel Ann Wilson |
 | NYSF General Press Representative | Merle Debuskey |
+| NYSF Press Representative | Richard Kornberg |
 | NYSF Production Manager | Andrew Mihok |
 | Press Representative | Richard Kornberg |
 | Production Stage Manager | James Harker |
@@ -2049,10 +2213,10 @@ No guest appearances recorded.
 | Horns | R. Allen Spanjer, Russell Rizner |
 | Keyboards | Donald Rebic, Edward Strauss, James Kowal |
 | Percussion | Skip Reed |
-| Reeds | David Weiss, Lester Cantor, Rick Heckman, Seymour Red Press |
+| Reeds | David Weiss, Lester Cantor, Richard Heckman, Rick Heckman, Seymour Red Press |
 | Trombone | Earl McIntyre, Santo Russo |
 | Trumpet | Phil Granger, Wilmer Wise |
-| Violin | Alvin E Rogers, Gayle Dixon, Katsuko Esaki, Marshall Coid, Ron Oakland, Sandra Billingslea |
+| Violin | Alvin E Rogers, Gayle Dixon, Katsuko Esaki, Marshall Coid, Ron Oakland, Ronald Oakland, Sandra Billingslea |
 
 ## Other Credits
 
@@ -2156,6 +2320,7 @@ The following synopsis represents one particular version of the plot, though lic
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mystery of Edwin Drood (musical)](https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-mystery-of-edwin-drood-4386): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -265,6 +265,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marcy Park, Rona Lisa Peretti"
+      performer: "Angelica-Lee Aspiras"
+      person_id: "pbp-angelicaleeaspiras"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcy Park, Rona Lisa Peretti, Olive Ostrovsky"
+      performer: "Cathryn Basile"
+      person_id: "15504"
+      covers: null
+      start: null
+      end: null
+    - character: "Rona Lisa Peretti"
+      performer: "Elsa Carmona"
+      person_id: "pbp-elsacarmona"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcy Park"
+      performer: "Robin Lee Gallo"
+      person_id: "pbp-robinleegallo"
+      covers: null
+      start: null
+      end: null
+    - character: "William Barfee, Leaf Coneybear, Douglas Panch"
+      performer: "Brian Gonzales"
+      person_id: "12858"
+      covers: null
+      start: null
+      end: null
+    - character: "Mitch Mahoney, Chip Tolentino, Douglas Panch, Leaf Coneybear"
+      performer: "Maurice Murphy"
+      person_id: "77203"
+      covers: null
+      start: null
+      end: null
+    - character: "William Barfee, Leaf Coneybear, Douglas Panch"
+      performer: "Rory O'Malley"
+      person_id: "95896"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcy Park, Olive Ostrovsky, Logainne Schwartzandgrubenierre"
+      performer: "Jacqui Polk"
+      person_id: "51051"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcy Park, Olive Ostrovsky, Logainne Schwartzandgrubenierre"
+      performer: "Sarah Stiles"
+      person_id: "98812"
+      covers: null
+      start: null
+      end: null
+    - character: "William Barfee, Leaf Coneybear"
+      performer: "Lee Zarrett"
+      person_id: "65775"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -300,8 +360,32 @@ people:
       role: "Vocal Arrangements"
       name: "Carmel Dean"
       person_id: "14595"
+    - department: "music"
+      role: "Composer"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Finn"
+      person_id: "110610"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Musical Director"
+      name: "Vadim Feichtner"
+      person_id: "106517"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Carmel Dean"
+      person_id: "14595"
     - department: "writing"
       role: "bookwriter"
+      name: "Rachel Sheinkin"
+      person_id: "90876"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rachel Sheinkin"
       person_id: "90876"
     - department: "direction"
@@ -406,6 +490,46 @@ people:
       person_id: "12943"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Caprio"
+      person_id: "54507"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Marty Kopulsky"
+      person_id: "75418"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "John Viesta"
       person_id: "58736"
   producers:
@@ -515,6 +639,18 @@ people:
     - role: "Press Representative"
       name: "Ryan Ratelle"
       person_id: "pbp-ryanratelle"
+    - role: "Production Manager"
+      name: "Jason Block"
+      person_id: "ibdbp-jasonblock"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "cello"
       performer: "Amy Ralske"
@@ -1740,10 +1876,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1820,7 +1956,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chip Tolentino; Douglas Panch; Mitch Mahoney | Willis White | Understudy/Swing |
 | Douglas Panch; Leaf Coneybear; Mitch Mahoney; William Barfee | Todd Buonopane | Understudy/Swing |
 | Logainne Schwartzandgrubenierre; Marcy Park; Olive Ostrovsky | Kate Wetherhead | Understudy/Swing |
+| Marcy Park | Robin Lee Gallo | Understudy/Swing |
+| Marcy Park, Olive Ostrovsky, Logainne Schwartzandgrubenierre | Jacqui Polk | Understudy/Swing |
+| Marcy Park, Olive Ostrovsky, Logainne Schwartzandgrubenierre | Sarah Stiles | Understudy/Swing |
+| Marcy Park, Rona Lisa Peretti | Angelica-Lee Aspiras | Understudy/Swing |
+| Marcy Park, Rona Lisa Peretti, Olive Ostrovsky | Cathryn Basile | Understudy/Swing |
 | Marcy Park; Olive Ostrovsky; Rona Lisa Peretti | Lisa Yuen | Understudy/Swing |
+| Mitch Mahoney, Chip Tolentino, Douglas Panch, Leaf Coneybear | Maurice Murphy | Understudy/Swing |
+| Rona Lisa Peretti | Elsa Carmona | Understudy/Swing |
+| William Barfee, Leaf Coneybear | Lee Zarrett | Understudy/Swing |
+| William Barfee, Leaf Coneybear, Douglas Panch | Brian Gonzales | Understudy/Swing |
+| William Barfee, Leaf Coneybear, Douglas Panch | Rory O'Malley | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1851,10 +1997,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Carmel Dean |
+| Composer | William Finn |
 | Conductor | Vadim Feichtner |
+| Lyricist | William Finn |
 | Music Director | Vadim Feichtner |
 | Music Orchestrations | Michael Starobin |
+| Musical Director | Vadim Feichtner |
+| Orchestrator | Michael Starobin |
 | Vocal Arrangements | Carmel Dean |
+| Vocal arrangements by | Carmel Dean |
 | associate conductor | Carmel Dean |
 | lyricist | William Finn |
 | orchestrator | Michael Starobin |
@@ -1875,15 +2026,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian Russman |
 | Assistant Costume Designer | Brian Russman |
+| Assistant Lighting Design | John Viesta |
 | Assistant Lighting Designer | John Viesta |
+| Assistant Scenic Design | Jo Winiarski |
 | Assistant Set Designer | Jo Winiarski |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Jennifer Caprio |
+| Costume Designer | Jennifer Caprio |
 | Hair and Wig Design | Marty Kopulsky |
+| Hair and Wig Designer | Marty Kopulsky |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Jo Winiarski |
@@ -1906,15 +2067,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Alex Lyu Volckhausen, Cathryn Basile, Charlene Speyerer, Lisa Yuen |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Lisa Koch Rao, Seth Marquette |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | The Publicity Office |
 | Marketing | The Araca Group |
-| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, Ryan Ratelle |
-| Production Manager | Kai Brothers |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, Ryan Ratelle, The Publicity Office |
+| Production Manager | Jason Block, Kai Brothers |
 | Production Stage Manager | Andrea J Testani |
 | Stage Manager | Dan Shaheen, Kelly Hance |
 | advertising | Inc. Serino Coyne |
@@ -2043,6 +2204,7 @@ Marcy reveals more about her stressful life ("I Speak Six …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 25th Annual Putnam County Spelling Bee](https://en.wikipedia.org/wiki/The_25th_Annual_Putnam_County_Spelling_Bee) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-25th-annual-putnam-county-spelling-bee-392859): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

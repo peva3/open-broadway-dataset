@@ -149,6 +149,10 @@ people:
       role: "Playwright"
       name: "Eugene Ionesco"
       person_id: "32366"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Ionesco"
+      person_id: "32366"
     - department: "direction"
       role: "director"
       name: "Neil Armfield"
@@ -217,6 +221,26 @@ people:
       role: "Associate Sound Design"
       name: "Joanna Lynne Staub"
       person_id: "56090"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dale Ferguson"
+      person_id: "20516"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dale Ferguson"
+      person_id: "20516"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Damien Cooper"
+      person_id: "20583"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Russell Goldsmith"
+      person_id: "96949"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Dan Walker"
+      person_id: "20766"
   producers:
     - role: "producer"
       name: "Carole Winter"
@@ -269,6 +293,18 @@ people:
     - role: "Associate Producer"
       name: "Ronnie Planalp"
       person_id: "pbp-ronnieplanalp"
+    - role: "Producer"
+      name: "Tulchin/Bartner"
+      person_id: "ibdbp-tulchinbartner"
+    - role: "Producer"
+      name: "The Weinstein Company/Norton Herrick"
+      person_id: "ibdbp-theweinsteincompanynortonherrick"
+    - role: "Producer"
+      name: "Michael Edwards & Carole Winter"
+      person_id: "ibdbp-michaeledwardscarolewinter"
+    - role: "Producer"
+      name: "Daniel Sparrow/Mike Walsh"
+      person_id: "ibdbp-danielsparrowmikewalsh"
   crew:
     - role: "company manager"
       name: "Adam Miller"
@@ -330,6 +366,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "STP"
+      person_id: "ibdbp-stp"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "trumpeter"
       performer: "Scott Harrell"
@@ -664,10 +712,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -747,13 +795,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Barry Doss |
-| Associate Lighting Design | Daniel L. Walker |
+| Associate Lighting Design | Dan Walker, Daniel L. Walker |
 | Associate Scenic Design | Ted LeFevre |
 | Associate Sound Design | Joanna Lynne Staub |
 | Costume Design | Dale Ferguson |
+| Costume Designer | Dale Ferguson |
 | Lighting Design | Damien Cooper |
+| Lighting Designer | Damien Cooper |
 | Scenic Design | Dale Ferguson |
+| Scenic Designer | Dale Ferguson |
 | Sound Design | Russell Goldsmith |
+| Sound Designer | Russell Goldsmith |
 | Wig Design Consultant | Paul Huntley |
 | associate costume designer | Barry Doss |
 | associate scenic designer | Edmund A. Lefevre Jr. |
@@ -767,7 +819,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ronnie Planalp |
-| Producer | Carole Winter, Daniel Sparrow, Howard Panter, John Frost, Jon B Platt, Michael Edwards, Mike Walsh, Norton Herrick, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, TulchinBartner Productions, Weinstein Live Entertainment |
+| Producer | Carole Winter, Daniel Sparrow, Daniel Sparrow/Mike Walsh, Howard Panter, John Frost, Jon B Platt, Michael Edwards, Michael Edwards & Carole Winter, Mike Walsh, Norton Herrick, Robert Fox, Scott Rudin, Stuart Thompson, The Shubert Organization, The Weinstein Company/Norton Herrick, Tulchin/Bartner, TulchinBartner Productions, Weinstein Live Entertainment |
 | producer | Carole Winter |
 | producer/commissioner (original) | Malthouse Melbourne |
 
@@ -775,11 +827,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Adam J Miller |
-| General Manager | Dana Sherman, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Dana Sherman, STP, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Press Associate | Christine Olver |
 | Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Evan Ensign |
@@ -867,6 +920,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/exit-the-king-482525): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -170,12 +170,44 @@ people:
       role: "Music Orchestrations"
       name: "Dick Lieb"
       person_id: "23497"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Savage"
+      person_id: "105599"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Savage"
+      person_id: "105599"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ada Janik"
+      person_id: "690"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dick Lieb"
+      person_id: "23497"
     - department: "writing"
       role: "source material (based on story)"
       name: "Larry J Pontillo"
       person_id: "64727"
     - department: "writing"
       role: "Based On An Original Story Concept"
+      name: "Larry J Pontillo"
+      person_id: "64727"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Barry Berg"
+      person_id: "pbp-barryberg"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ken Donnelly"
+      person_id: "pbp-kendonnelly"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Tom Savage"
+      person_id: "105599"
+    - department: "writing"
+      role: "Based on an original story concept by"
       name: "Larry J Pontillo"
       person_id: "64727"
     - department: "direction"
@@ -224,6 +256,18 @@ people:
       person_id: "78786"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ernest Allen Smith"
+      person_id: "31441"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael J Cesario"
+      person_id: "78786"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -288,6 +332,9 @@ people:
     - role: "Advertising"
       name: "Bill Hofstetter"
       person_id: "11158"
+    - role: "Advertising"
+      name: "William Hofstetter, Inc."
+      person_id: "ibdbp-williamhofstetterinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -425,7 +472,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Tom Savage |
+| Lyricist | Tom Savage |
 | Music Orchestrations | Ada Janik, Dick Lieb |
+| Music orchestrated by | Ada Janik, Dick Lieb |
 | Musical Director | Barry H Gordon |
 | lyricist | Tom Savage |
 | musical director | Barry H Gordon |
@@ -447,8 +497,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael J Cesario |
+| Costume Designer | Michael J Cesario |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Ernest Allen Smith |
+| Scenic Designer | Ernest Allen Smith |
 | costume designer | Michael J Cesario |
 | lighting designer | Peggy Clark |
 | scenic designer | Ernest Allen Smith |
@@ -464,7 +517,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Bill Hofstetter |
+| Advertising | Bill Hofstetter, William Hofstetter, Inc. |
 | Casting | Mary Jo Slater |
 | Company Manager | Malcolm Allen |
 | General Manager | Leonard A Mulhern |
@@ -544,3 +597,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Musical chairs](https://en.wikipedia.org/wiki/Musical_chairs) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/musical-chairs-4852): opening-night credits, orchestra and understudies.

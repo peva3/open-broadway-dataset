@@ -63,6 +63,10 @@ people:
       role: "Incidental Music"
       name: "Doug Skinner"
       person_id: "25610"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Doug Skinner"
+      person_id: "25610"
     - department: "writing"
       role: "playwright"
       name: "Bill Irwin"
@@ -89,6 +93,14 @@ people:
       person_id: "25750"
     - department: "design"
       role: "Lighting Design"
+      name: "Robert W Rosentel"
+      person_id: "94948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas O Stein"
+      person_id: "25723"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Robert W Rosentel"
       person_id: "94948"
   producers:
@@ -260,6 +272,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Doug Skinner |
+| Incidental music by | Doug Skinner |
 | composer (incidental music) | Doug Skinner |
 
 ## Direction and Choreography
@@ -273,7 +286,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Robert W Rosentel |
+| Lighting Designer | Robert W Rosentel |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas O Stein |
 | lighting designer | Robert W Rosentel |
 | scenic designer | Douglas O Stein |
 
@@ -357,4 +372,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-regard-of-flight-4453): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

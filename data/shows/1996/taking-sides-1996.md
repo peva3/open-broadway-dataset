@@ -187,6 +187,22 @@ people:
       role: "Associate Costume Design"
       name: "Wallace G. Lane, Jr."
       person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "Duncan C Weldon"
@@ -204,6 +220,9 @@ people:
       name: "Duncan C Weldon"
       person_id: "25925"
     - role: "Co-Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
       name: "Hildy Parks"
       person_id: "47057"
   crew:
@@ -255,6 +274,18 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "Press Representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,9 +535,13 @@ No music credits recorded.
 | --- | --- |
 | Associate Costume Design | Wallace G. Lane, Jr. |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Howell Binkley |
 | scenic designer | David Jenkins |
@@ -517,7 +552,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Hildy Parks |
-| Producer | Alexander H Cohen, Duncan C Weldon, Max Cooper |
+| Producer | Alexander H Cohen, Duncan C Weldon, Hildy Parks, Max Cooper |
 | producer | Duncan C Weldon |
 | producer (co-producer) | Hildy Parks |
 
@@ -525,12 +560,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc., Jon Bierman |
 | Casting | Janet Foster, Meg Simon |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | David Gersten, David P Rothenberg |
-| Production Stage Manager | Robert L Borod |
+| Press Representative | David Gersten, David P Rothenberg, David Rothenberg Associates |
+| Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | David Sugarman |
 | advertising | Grey Entertainment & Media |
 | casting | Meg Simon |
@@ -603,5 +638,6 @@ Taking Sides was originally presented at the Minerva Theatre, Chichester, Englan
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Taking Sides (play)](https://en.wikipedia.org/wiki/Taking_Sides_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/taking-sides-4800): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -199,6 +199,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gaetano Proclo, Carmine Vespucci"
+      performer: "Michael Egan"
+      person_id: "78628"
+      covers: null
+      start: null
+      end: null
+    - character: "Googie Gomez"
+      performer: "Arlene Fontana"
+      person_id: "ibdbp-arlenefontana"
+      covers: null
+      start: null
+      end: null
+    - character: "Vivian Proclo"
+      performer: "Linda Scoullar"
+      person_id: "67820"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Brick"
+      performer: "Michael Beirne"
+      person_id: "pbp-michaelbeirne"
+      covers: null
+      start: null
+      end: null
+    - character: "Patron from Sheridan Square, Patron in Chaps"
+      performer: "Valentine Mayer"
+      person_id: "106562"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris, Claude Perkins"
+      performer: "John Mintun"
+      person_id: "ibdbp-johnmintun"
+      covers: null
+      start: null
+      end: null
+    - character: "Abe"
+      performer: "Hal Norman"
+      person_id: "42921"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -218,6 +260,14 @@ people:
       role: "Director"
       name: "Robert Drivas"
       person_id: "94004"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Geoffrey Johnson"
+      person_id: "38203"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Geri Windsor and Associates"
+      person_id: "ibdbp-geriwindsorandassociates"
     - department: "design"
       role: "lighting designer"
       name: "Martin Aronstein"
@@ -242,6 +292,30 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence King"
+      person_id: "65331"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael H Yeargan"
+      person_id: "78740"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lawrence King"
+      person_id: "65331"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael H Yeargan"
+      person_id: "78740"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Miss Moreno's hairstyles by"
+      name: "Vidal Sassoon"
+      person_id: "pbp-vidalsassoon"
   producers:
     - role: "producer"
       name: "Adela Holzer"
@@ -274,6 +348,30 @@ people:
     - role: "Press Representative"
       name: "Ellen Levene"
       person_id: "29959"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "General Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "General Manager"
+      name: "William Court Cohen"
+      person_id: "ibdbp-williamcourtcohen"
+    - role: "Company Manager"
+      name: "Leo K Cohen"
+      person_id: "66092"
+    - role: "Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -398,10 +496,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -461,13 +559,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Abe | Hal Norman | Understudy/Swing |
 | Abe | Richard Boccelli | Understudy/Swing |
 | Carmine Vespucci; Gaetano Proclo | George Dzundza | Understudy/Swing |
+| Chris, Claude Perkins | John Mintun | Understudy/Swing |
 | Chris; Claude Perkins | John Remme | Understudy/Swing |
 | Duff; Tiger | Steve Scott | Understudy/Swing |
+| Gaetano Proclo, Carmine Vespucci | Michael Egan | Understudy/Swing |
 | Googie Gomez | Hortensia Colorado | Understudy/Swing |
+| Googie Gomez | Arlene Fontana | Understudy/Swing |
 | Michael Brick | Bruce Bauer | Understudy/Swing |
+| Michael Brick | Michael Beirne | Understudy/Swing |
+| Patron from Sheridan Square, Patron in Chaps | Valentine Mayer | Understudy/Swing |
 | Vivian Proclo | Vera Lockwood | Understudy/Swing |
+| Vivian Proclo | Linda Scoullar | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -492,6 +597,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Geoffrey Johnson, Geri Windsor and Associates |
 | Director | Robert Drivas |
 | director | Robert Drivas |
 
@@ -500,8 +606,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Yeargan |
+| Costume Designer | Lawrence King, Michael H Yeargan |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
+| Miss Moreno's hairstyles by | Vidal Sassoon |
 | Scenic Design | Lawrence S King, Michael Yeargan |
+| Scenic Designer | Lawrence King, Michael H Yeargan |
 | costume designer | Michael H Yeargan |
 | lighting designer | Martin Aronstein |
 
@@ -516,9 +626,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson, Mike Mones |
+| Company Manager | Leo K Cohen |
+| General Manager | Edward H Davis, Theatre Now, Inc., William Court Cohen |
+| General Press Representative | Michael Alpert Public Relations |
 | Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations |
 | Production Stage Manager | Larry Forde |
-| Stage Manager | Steven Beckler |
+| Stage Manager | Steve Beckler, Steven Beckler |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Larry Forde |
 | stage manager | Steve Beckler |
@@ -568,5 +682,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ritz (play)](https://en.wikipedia.org/wiki/The_Ritz_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ritz-3720): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

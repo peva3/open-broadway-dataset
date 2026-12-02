@@ -219,6 +219,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Philip S Rosenberg"
       person_id: "89837"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John A Leonard"
+      person_id: "56723"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -326,6 +354,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -696,10 +727,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -785,12 +816,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Michael Jones, Philip S Rosenberg |
+| Assistant Lighting Design | Michael Jones, Philip Rosenberg, Philip S Rosenberg |
 | Associate Costume Design | Irene Bohan |
+| Associate Scenic Design | Nancy Thun |
 | Associate Sound Design | Duncan Edwards |
 | Costume Design | Vicki Mortimer |
+| Costume Designer | Vicki Mortimer |
 | Lighting Design | David Weiner, Mark Henderson |
+| Lighting Designer | David Weiner, Mark Henderson |
+| Scenic Designer | Vicki Mortimer |
 | Sound Design | John Leonard |
+| Sound Designer | John A Leonard |
 | assistant lighting designer | Philip S Rosenberg |
 | associate costume designer | Irene Bohan |
 | associate scenic designer | Nancy Thun |
@@ -821,7 +857,7 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Pro-Marketing |
-| Press Representative | Adrian Bryan Brown, Brian Rubin, Jackie Green, Kila Packett |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Brian Rubin, Jackie Green, Kila Packett |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | Kimberly Russell |
 | UK Casting | Anne McNulty |
@@ -913,6 +949,7 @@ Setting: London in 1982
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Real Thing (play)](https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-real-thing-ethel-barrymore-theatre-vault-0000004298): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-real-thing-12492): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

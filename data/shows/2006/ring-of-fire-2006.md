@@ -327,6 +327,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "David M Lutken"
+      person_id: "22016"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -376,6 +382,10 @@ people:
       person_id: "68054"
     - department: "direction"
       role: "Associate/Resident Choreographer"
+      name: "Michelle Weber"
+      person_id: "79454"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Michelle Weber"
       person_id: "79454"
     - department: "design"
@@ -494,6 +504,66 @@ people:
       role: "Assistant to the Projection Designer"
       name: "Chris Kateff"
       person_id: "pbp-chriskateff"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Arnulfo Maldonado"
+      person_id: "6763"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Domonic Sack"
+      person_id: "23896"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Chris Kateff"
+      person_id: "pbp-chriskateff"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Jennifer Kievit"
+      person_id: "54553"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "GFOUR Productions"
@@ -528,6 +598,12 @@ people:
     - role: "Associate Producer"
       name: "David Maltby"
       person_id: "pbp-davidmaltby"
+    - role: "Producer"
+      name: "CTM Productions (David Weil, Cricket Hooper, Mark Kaufman)"
+      person_id: "ibdbp-ctmproductionsdavidweilcrickethoopermarkkaufman"
+    - role: "Associate Producer"
+      name: "Tamlyn Freund Yerkes"
+      person_id: "103014"
   crew:
     - role: "associate company manager"
       name: "Adam Miller"
@@ -607,6 +683,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Snug Harbor Productions"
+      person_id: "100443"
+    - role: "General Manager"
+      name: "Steven Chaikelson"
+      person_id: "101637"
+    - role: "General Manager"
+      name: "Brannon Wiles"
+      person_id: "12689"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Dave Clemmons Casting"
+      person_id: "21396"
+    - role: "Associate Casting"
+      name: "Sara Schatz"
+      person_id: "pbp-saraschatz"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -807,6 +904,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Randy; Dan | Eric Anthony | Understudy/Swing |
 | Randy; Eric; Brent | Miles Aubrey | Understudy/Swing |
 | Ron | Steve Bartosik | Understudy/Swing |
+| Understudy/Swing | David M Lutken | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -830,6 +928,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Michelle Weber |
 | Associate/Resident Choreographer | Michelle Weber |
 | Choreographer | Lisa Shriver |
 | Director | Richard Maltby Jr. |
@@ -841,20 +940,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Projection Design | Chris Kateff, Jennifer Kievit |
 | Assistant Projection Designer | Jennifer Kievit |
+| Assistant Scenic Design | Arnulfo Maldonado |
 | Assistant Scenic Designer | Arnulfo Maldonado |
+| Assistant Sound Design | Janet Smith |
 | Assistant Sound Designer | Janet Smith |
 | Assistant to the Costume Designer | Angela Harner, Matthew Pachtman |
 | Assistant to the Projection Designer | Chris Kateff |
+| Associate Costume Design | Kevin Brainerd |
 | Associate Costume Designer | Kevin Brainerd |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Scenic Design | Timothy R Mackabee |
 | Associate Scenic Designer | Timothy R Mackabee |
+| Associate Sound Design | Domonic Sack |
 | Associate Sound Designer | Domonic Sack |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Projection Design | Michael Clark |
+| Projection Designer | Michael Clark |
+| Projection Programmer | Paul Vershbow |
 | Sound Design | Carl Casella, Peter Fitzgerald |
+| Sound Designer | Carl Casella, Peter Fitzgerald |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant projection designer | Jennifer Kievit |
 | assistant scenic designer | Arnulfo Maldonado |
@@ -873,9 +985,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | David Maltby, IDT Entertainment, Tamlyn Freund |
+| Associate Producer | David Maltby, IDT Entertainment, Tamlyn Freund, Tamlyn Freund Yerkes |
 | Executive Producer | James B Freydberg |
-| Producer | Bob Cuillo, CTM Productions, GFOUR Productions, James B Freydberg, William Meade |
+| Producer | Bob Cuillo, CTM Productions, CTM Productions (David Weil, Cricket Hooper, Mark Kaufman), GFOUR Productions, James B Freydberg, William Meade |
 | associate producer | Tamlyn Freund Yerkes |
 | producer | GFOUR Productions |
 
@@ -883,14 +995,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Nancy Elizabeth Vest |
+| Associate Casting | Sara Schatz |
 | Associate Company Manager | Adam J Miller |
 | Associate General Manager | Jamie Tyrol |
-| Casting | Dave Clemmons |
+| Casting | Dave Clemmons, Dave Clemmons Casting |
 | Company Manager | Susan Bell |
+| General Manager | Brannon Wiles, Snug Harbor Productions, Steven Chaikelson |
 | Marketing | HHC Marketing |
-| Press Representative | Aperture Public Relations, Chris Boneau, Jessica Johnson, Matt Polk, Shanna Marcus |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jessica Johnson, Matt Polk, Shanna Marcus |
 | Production Stage Manager | Mark Dobrow |
 | Stage Manager | Beverly Jenkins |
 | Web Design and Online Marketing Strategy | Situation Interactive |
@@ -977,4 +1091,5 @@ Johnny Cash was one of the most revered storytellers in American music. Now, his
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ring of Fire (musical)](https://en.wikipedia.org/wiki/Ring_of_Fire_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/ring-of-fire-ethel-barrymore-theatre-vault-0000004293): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ring-of-fire-406669): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

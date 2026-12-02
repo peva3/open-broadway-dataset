@@ -281,6 +281,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Rick Manning"
+      person_id: "93339"
+      covers: null
+      start: null
+      end: null
+    - character: "The Innkeeper"
+      performer: "Chev Rodgers"
+      person_id: "17578"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -300,6 +312,14 @@ people:
       role: "Associate Conductor"
       name: "Cherie Rosen"
       person_id: "17477"
+    - department: "music"
+      role: "Composer"
+      name: "Mitch Leigh"
+      person_id: "81171"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Darion"
+      person_id: "56286"
     - department: "writing"
       role: "source material (suggested by life and works)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -320,6 +340,10 @@ people:
       role: "Staging for Entire Production"
       name: "Albert Marre"
       person_id: "2158"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ted Forlow"
+      person_id: "103205"
     - department: "design"
       role: "associate sound designer"
       name: "David F Shapiro"
@@ -364,6 +388,26 @@ people:
       role: "Associate Sound Design"
       name: "David F Shapiro"
       person_id: "21719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gregory Allen Hirsch"
+      person_id: "41946"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -426,6 +470,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Casting"
+      name: "Richard Shulman"
+      person_id: "93146"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "guitarist"
       performer: "David Serva"
@@ -440,6 +493,14 @@ people:
       person_id: "95168"
       chair: null
     - instrument: "Guitar"
+      performer: "David Serva"
+      person_id: "22265"
+      chair: null
+    - instrument: "Guitarist"
+      performer: "Robin Polseno"
+      person_id: "95168"
+      chair: null
+    - instrument: "Guitarist"
       performer: "David Serva"
       person_id: "22265"
       chair: null
@@ -677,8 +738,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Fermina; Moorish Dancer; The Housekeeper | Tanny McDonald | Understudy/Swing |
 | Sancho Panza; The Barber; The Padre | Darryl Ferrera | Understudy/Swing |
 | Swing | Rick Negron | Understudy/Swing |
+| The Innkeeper | Chev Rodgers | Understudy/Swing |
 | The Innkeeper | Shev Rodgers | Understudy/Swing |
 | The Mule | Bill Santora | Understudy/Swing |
+| Understudy/Swing | Rick Manning | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -693,6 +756,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Cherie Rosen |
+| Composer | Mitch Leigh |
+| Lyricist | Joe Darion |
 | Musical Director | Brian Salesky |
 | associate conductor | Cherie Rosen |
 | musical director | Brian Salesky |
@@ -701,6 +766,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ted Forlow |
 | Staging for Entire Production | Albert Marre |
 | assistant to the director | Ted Forlow |
 | director/choreographer | Albert Marre |
@@ -711,9 +777,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Sound Design | David F Shapiro |
 | Costume Design | Howard Bay, Patton Campbell |
+| Costume Designer | Howard Bay, Patton Campbell |
 | Lighting Design | Gregory Allen Hirsch |
+| Lighting Designer | Gregory Allen Hirsch |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | associate sound designer | David F Shapiro |
 | costume designer | Patton Campbell |
 | lighting designer | Gregory Allen Hirsch |
@@ -733,11 +803,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Larry Bussard |
-| Casting | Rick Shulman |
+| Casting | Richard Shulman, Rick Shulman |
 | Company Manager | Lynn Landis |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Dennis Crowley |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Betsy Nicholson |
@@ -756,6 +826,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Raymond Kilday |
 | Guitar | David Serva, Robin Polseno |
+| Guitarist | David Serva, Robin Polseno |
 | guitarist | David Serva |
 
 ## Other Credits
@@ -823,5 +894,6 @@ The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man of La Mancha](https://en.wikipedia.org/wiki/Man_of_La_Mancha) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/man-of-la-mancha-marquis-theatre-vault-0000008194): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/man-of-la-mancha-4683): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -268,6 +268,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Marty Lawson"
+      person_id: "75419"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Shrek"
       performer: "Ben Crawford"
@@ -365,6 +379,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Ryan Worsing"
+      person_id: "97573"
+      covers: null
+      start: null
+      end: null
+    - character: "Shrek"
+      performer: "Brian Gonzales"
+      person_id: "12858"
+      covers: null
+      start: null
+      end: null
+    - character: "Shrek"
+      performer: "Eric Petersen"
+      person_id: "pbp-ericpetersen"
+      covers: null
+      start: null
+      end: null
+    - character: "Teen Fiona"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -432,10 +470,34 @@ people:
       role: "Dance Music Arrangements"
       name: "Matthew Sklar"
       person_id: "76775"
+    - department: "music"
+      role: "Composer"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jeanine Tesori"
+      person_id: "53921"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Tim Weil"
+      person_id: "105010"
+    - department: "music"
+      role: "Incidental Music Arranger"
+      name: "Tim Weil"
+      person_id: "105010"
     - department: "writing"
       role: "source material (based on book)"
       name: "William Steig"
       person_id: "111534"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Lindsay Abaire"
+      person_id: "21994"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -560,6 +622,82 @@ people:
       role: "Assistant Lighting Designer"
       name: "Anthony Pearson"
       person_id: "6235"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jack Galloway"
+      person_id: "pbp-jackgalloway"
+    - department: "design"
+      role: "U.S. Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "U.S. Associate Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Susan Corrado"
+      person_id: "pbp-susancorrado"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Angela Johnson"
+      person_id: "4961"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Derek Stenborg"
+      person_id: "23131"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Zhanna Gervich"
+      person_id: "ibdbp-zhannagervich"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jessica Wegener"
+      person_id: "ibdbp-jessicawegener"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "DreamWorks Theatricals"
@@ -573,6 +711,9 @@ people:
     - role: "Producer"
       name: "Neal Street Productions"
       person_id: "84020"
+    - role: "Producer"
+      name: "DreamWorks Theatricals"
+      person_id: "25809"
   crew:
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
@@ -628,6 +769,18 @@ people:
     - role: "Associate Company Manager"
       name: "Doug Gaeta"
       person_id: "25579"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jason DeBord"
@@ -724,6 +877,14 @@ people:
     - instrument: "Trombone"
       performer: "Michael Christianson"
       person_id: "pbp-michaelchristianson"
+      chair: null
+    - instrument: "Flute"
+      performer: "Anders Bostrom"
+      person_id: "4500"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Anthony Kadleck"
+      person_id: "6193"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1626,10 +1787,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1667,6 +1828,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Donkey | Daniel Breaker |
 | Dwarf | Maya Goldman |
+| Ensemble | Cameron Adams |
+| Ensemble | Marty Lawson |
 | Lord Farquaad | Christopher Sieber |
 | Performer | Bobby Daye |
 | Performer | Carolyn Ockert Haythe |
@@ -1714,12 +1877,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pinocchio | Noah Rivera | Understudy/Swing |
 | Princess Fiona | Sarah Jane Everman | Understudy/Swing |
 | Princess Fiona; Teen Fiona | Haven Burton | Understudy/Swing |
+| Shrek | Brian Gonzales | Understudy/Swing |
 | Shrek | Jacob Ming Trent | Understudy/Swing |
 | Shrek | Ben Crawford | Understudy/Swing |
+| Shrek | Eric Petersen | Understudy/Swing |
 | Swing | Carolyn Ockert Haythe | Understudy/Swing |
 | Swing | David FM Vaughn | Understudy/Swing |
 | Swing | Heather Jane Rolff | Understudy/Swing |
 | Swing | Justin Greer | Understudy/Swing |
+| Teen Fiona | Kirsten Wyatt | Understudy/Swing |
+| Understudy/Swing | Ryan Worsing | Understudy/Swing |
 | Young Shrek | Leah Greenhaus | Understudy/Swing |
 | Young Shrek | Rachel Resheff | Understudy/Swing |
 
@@ -1757,12 +1924,16 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Jason DeBord |
 | Associate Orchestrator | John Clancy |
+| Composer | Jeanine Tesori |
 | Conductor | Eric Stern, Tim Weil |
 | Dance Music Arrangements | Matthew Sklar |
 | Incidental Music Arrangements | Tim Weil |
+| Incidental Music Arranger | Tim Weil |
+| Lyricist | David Lindsay Abaire |
 | Musical Director | Tim Weil |
 | Orchestrator | Danny Troob |
 | Vocal Arrangements | Jeanine Tesori, Tim Weil |
+| Vocal arrangements by | Jeanine Tesori, Tim Weil |
 | associate conductor | Jason DeBord |
 | associate orchestrator | John Clancy |
 | composer | Jeanine Tesori |
@@ -1787,23 +1958,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jessica Wegener, Sarah Laux |
 | Assistant Costume Designer | Jessica Wegener Shay, Sarah Laux |
+| Assistant Lighting Design | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Design | Derek Stenborg, Zhanna Gervich |
 | Assistant Scenic Designer | Derek Stenborg, Zhanna Gurvich |
+| Associate Costume Design | Jack Galloway |
 | Associate Costume Designer | Jack Galloway |
+| Associate Hair and Wig Design | Susan Corrado |
 | Associate Hair/Wig Designer | Susan Corrado |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Make-Up Design | Angela Johnson |
 | Associate Make-up Designer | Angela Johnson |
 | Associate Prosthetics Designer | Dave Presto |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
+| Associate Sound Design | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Tim Hatley |
+| Costume Designer | Tim Hatley |
 | Hair and Wig Design | David Brian Brown |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Naomi Donne |
+| Make-up Designer | Naomi Donne |
 | Prosthetic Makeup Design | Michael Marino |
 | Scenic Design | Tim Hatley |
+| Scenic Designer | Tim Hatley |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
+| U.S. Associate Costume Design | Brian J Bustos, Tracy Christensen |
 | U.S. Associate Costume Designer | Brian J Bustos, Tracy Christensen |
 | costume designer | Tim Hatley |
 | lighting designer | Hugh Vanstone |
@@ -1812,21 +1999,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bill Damaschke, DreamWorks, Neal Street Productions |
+| Producer | Bill Damaschke, DreamWorks, DreamWorks Theatricals, Neal Street Productions |
 | producer | DreamWorks Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Scott Armstrong |
 | Assistant Stage Manager | Chad Lewis, Stacey Zaloga |
 | Associate Company Manager | Doug Gaeta |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Roeya Banuazizi |
 | General Manager | James Triner, Stuart Thompson Productions |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Heath Schwartz, Matt Polk |
+| Press Associate | Christine Olver |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Christine Olver, Heath Schwartz, Matt Polk |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Beverly Jenkins, Peter Lawrence |
 | Stage Manager | Rachel Wolff |
@@ -1839,6 +2027,7 @@ No guest appearances recorded.
 | Cello | Anja Wood, Jeanne LeBlanc |
 | Drums | Warren Odze |
 | Electric Bass | Luico Hopper |
+| Flute | Anders Bostrom |
 | Flutes | Anders Bostrom |
 | French Horn | Adam Krauthamer |
 | Guitar | Bobby Baxmeyer, Kenny Brescia |
@@ -1847,7 +2036,7 @@ No guest appearances recorded.
 | Reeds | Charles Pillow, Jack Bashkow, Ronald Jannelli |
 | Rehearsal Percussion | Warren Odze |
 | Trombone | Bruce Eidem, Michael Christianson, Morris Kainuma |
-| Trumpet | Bud Burridge, Tony Kadleck |
+| Trumpet | Anthony Kadleck, Bud Burridge, Tony Kadleck |
 | Violin | Entcho Todorov, Jonathan Dinklage, Sean Carney |
 
 ## Other Credits
@@ -1994,6 +2183,7 @@ A benign green ogre and his sidekick Donkey save the land from an evil lord and 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shrek the Musical](https://en.wikipedia.org/wiki/Shrek_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shrek-the-musical-477427): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

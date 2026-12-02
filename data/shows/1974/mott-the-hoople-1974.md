@@ -34,7 +34,10 @@ people:
   swings: []
   standbys: []
   creative: []
-  producers: []
+  producers:
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
   crew: []
   orchestra: []
   replacements: []
@@ -73,7 +76,6 @@ adaptations: []
 recordings: []
 flags:
   - "no-cast"
-  - "no-credits"
   - "no-understudies"
   - "no-box-office"
 gaps:
@@ -159,7 +161,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Ron Delsener |
 
 ## Stage Crew
 
@@ -202,9 +206,10 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`
+Flags: `no-cast`, `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mott the Hoople](https://en.wikipedia.org/wiki/Mott_the_Hoople) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mott-the-hoople-13168): opening-night credits, orchestra and understudies.

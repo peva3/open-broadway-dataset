@@ -628,8 +628,24 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Composer"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carol Hall"
+      person_id: "14731"
     - department: "writing"
       role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Larry L King"
+      person_id: "64735"
+    - department: "writing"
+      role: "Book Writer"
       name: "Peter Masterson"
       person_id: "89323"
     - department: "direction"
@@ -664,6 +680,10 @@ people:
       role: "Assistant to the Choreographer"
       name: "Gabriela Garcia"
       person_id: "pbp-gabrielagarcia"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Solomon"
+      person_id: "22299"
     - department: "design"
       role: "assistant costume designer"
       name: "Derek Moreno"
@@ -720,6 +740,26 @@ people:
       role: "Assistant Costume Design"
       name: "Derek Moreno"
       person_id: "23126"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herrick Goldman"
+      person_id: "46888"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Growler"
+      person_id: "78735"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Make Up For Ever"
+      person_id: "pbp-makeupforever"
   producers:
     - role: "producer"
       name: "Steven Yuhasz"
@@ -736,6 +776,9 @@ people:
     - role: "Artistic Producer"
       name: "Seth Rudetsky"
       person_id: "99346"
+    - role: "Producer"
+      name: "The Actors'+Fund of+America"
+      person_id: "103664"
   crew:
     - role: "marketing"
       name: "Adam Jay"
@@ -800,6 +843,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Assistant Stage Manager"
+      name: "Tom Recktenwald"
+      person_id: "ibdbp-tomrecktenwald"
+    - role: "Marketing"
+      name: "Adam Jay"
+      person_id: "792"
   orchestra:
     - instrument: "sax/clarinet/flute"
       performer: "Dave Reikenberg"
@@ -1063,7 +1112,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Carol Hall |
 | Conductor | Seth Rudetsky |
+| Lyricist | Carol Hall |
 | Musical Director | Seth Rudetsky |
 | Vocal Arrangements | Robert Billig |
 | conductor | Seth Rudetsky |
@@ -1074,7 +1125,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Peter Gregus |
-| Assistant Director | Dave Solomon, Michael O'Donnell |
+| Assistant Director | Dave Solomon, David Solomon, Michael O'Donnell |
 | Assistant to the Choreographer | Gabriela Garcia |
 | Choreographer | Denis Jones |
 | Director | Mark S Hoebee |
@@ -1088,10 +1139,15 @@ No guest appearances recorded.
 | Assistant Costume Design | Derek Moreno |
 | Associate Lighting Design | Susan Nicholson |
 | Costume Design | Michael Growler |
+| Costume Designer | Michael Growler |
 | Lighting Design | Herrick Goldman |
+| Lighting Designer | Herrick Goldman |
 | Make-Up Design | Make Up For Ever |
+| Make-up Designer | Make Up For Ever |
 | Scenic Design | Paul Weimer |
+| Scenic Designer | Paul Weimer |
 | Sound Design | Shannon Slaton |
+| Sound Designer | Shannon Slaton |
 | assistant costume designer | Derek Moreno |
 | associate lighting designer | Susan Nickelson |
 | costume designer | Michael Growler |
@@ -1105,7 +1161,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Producer | Seth Rudetsky |
-| Producer | Steven Yuhasz, The Entertainment Community Fund, Tim Pinckney |
+| Producer | Steven Yuhasz, The Actors'+Fund of+America, The Entertainment Community Fund, Tim Pinckney |
 | producer | Steven Yuhasz |
 
 ## Stage Crew
@@ -1113,8 +1169,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group |
-| Assistant Stage Manager | Alissa Zulvergold, Bryan Rountree, Connie Baker Sabo, Jeffery Wain, Patrick Rinn, Ryan Mekenian, Scott Koonce, Thomas Recktenwald |
+| Assistant Stage Manager | Alissa Zulvergold, Bryan Rountree, Connie Baker Sabo, Jeffery Wain, Patrick Rinn, Ryan Mekenian, Scott Koonce, Thomas Recktenwald, Tom Recktenwald |
 | Event Marketing | Adam Jay |
+| Marketing | Adam Jay |
 | Press Representative | Chuck Mirarchi |
 | Production Manager | Patrick Weaver |
 | Production Stage Manager | Michael T. Clarkston |
@@ -1191,3 +1248,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-little-whorehouse-in-texasbroadway-august-wilson-theatre-2006): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-best-little-whorehouse-in-texas-453561): opening-night credits, orchestra and understudies.

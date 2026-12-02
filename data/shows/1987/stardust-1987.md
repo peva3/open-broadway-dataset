@@ -160,6 +160,18 @@ people:
       role: "Vocal Arrangements"
       name: "James Raitt"
       person_id: "52064"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mitchell Parish"
+      person_id: "81209"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "James Raitt"
+      person_id: "52064"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "James Raitt"
+      person_id: "52064"
     - department: "direction"
       role: "choreographer (tap choreography)"
       name: "Henry LeTang"
@@ -174,6 +186,10 @@ people:
       person_id: "2100"
     - department: "direction"
       role: "Choreographer"
+      name: "Patrice Soriero"
+      person_id: "86910"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Patrice Soriero"
       person_id: "86910"
     - department: "design"
@@ -212,6 +228,30 @@ people:
       role: "Hair Design"
       name: "Dale Brownell"
       person_id: "20509"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mardi Philips"
+      person_id: "72249"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Dale Brownell"
+      person_id: "20509"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brian Monahan"
+      person_id: "12916"
   producers:
     - role: "producer"
       name: "Louise Westergaard"
@@ -243,6 +283,9 @@ people:
     - role: "Associate Producer"
       name: "Richard Jay Smith"
       person_id: "92856"
+    - role: "Producer"
+      name: "William H. Kessler, Jr."
+      person_id: "ibdbp-williamhkesslerjr"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -280,7 +323,38 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
-  orchestra: []
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+  orchestra:
+    - instrument: "Piano"
+      performer: "James Raitt"
+      person_id: "52064"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar/Banjo"
+      performer: "Bill Cadieux"
+      person_id: "ibdbp-billcadieux"
+      chair: null
+    - instrument: "Bass/Tuba"
+      performer: "Gregory Maker"
+      person_id: "41989"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ed Kalney"
+      person_id: "ibdbp-edkalney"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Wayne Andre"
+      person_id: "ibdbp-wayneandre"
+      chair: null
+    - instrument: "Harp"
+      performer: "Kathryn Easter"
+      person_id: "62610"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -408,7 +482,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -488,10 +561,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Mitchell Parish |
 | Music Orchestrations | James Raitt |
+| Music orchestrated by | James Raitt |
 | Musical Director | James Raitt |
 | Musical Supervisor | James Raitt |
 | Vocal Arrangements | James Raitt |
+| Vocal arrangements by | James Raitt |
 | composer | Eleanor Young |
 | lyricist | Mitchell Parish |
 | lyricist (additional) | Jay Jeffries |
@@ -503,6 +579,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Patrice Soriero |
 | Director | Albert Harris |
+| Musical Staging | Patrice Soriero |
 | choreographer (musical staging) | Patrice Soriero |
 | choreographer (tap choreography) | Henry LeTang |
 
@@ -510,11 +587,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Brian Monahan |
 | Costume Design | Mardi Philips |
+| Costume Designer | Mardi Philips |
 | Hair Design | Dale Brownell |
+| Hair Designer | Dale Brownell |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Mardi Philips |
 | hair designer | Dale Brownell |
 | lighting designer | Ken Billington |
@@ -526,7 +609,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Richard Jay Smith |
 | Original Producer | Theatre Off Park |
-| Producer | Burton L. Litwin, Howard Rose, Louise Westergaard, Martin I. Rein |
+| Producer | Burton L. Litwin, Howard Rose, Louise Westergaard, Martin I. Rein, William H. Kessler, Jr. |
 | associate producer | Richard Jay Smith |
 | producer | Louise Westergaard |
 | producer (in association with) | Paula Hutter Gilliam |
@@ -539,7 +622,7 @@ No guest appearances recorded.
 | Advertising | Attisano Levine, Inc. |
 | Casting | Warren Pincus |
 | General Manager | Weiler / Miller Associates |
-| General Press Representative | Henry Luhrman |
+| General Press Representative | Henry Luhrman, Henry Luhrman Associates |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Rachel S Levine |
 | advertising | Inc. Attisano Levine |
@@ -551,7 +634,15 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass/Tuba | Gregory Maker |
+| Guitar/Banjo | Bill Cadieux |
+| Harp | Kathryn Easter |
+| Percussion | Clint de Ganon |
+| Piano | James Raitt |
+| Trombone | Wayne Andre |
+| Trumpet | Ed Kalney |
 
 ## Other Credits
 
@@ -614,7 +705,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -624,5 +714,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/stardust-4440): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

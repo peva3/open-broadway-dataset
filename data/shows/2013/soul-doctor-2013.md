@@ -414,8 +414,36 @@ people:
       role: "Orchestrations & Additional Arrangements"
       name: "Steve Margoshes"
       person_id: "101546"
+    - department: "music"
+      role: "Composer"
+      name: "Shlomo Carlebach"
+      person_id: "pbp-shlomocarlebach"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Schechter"
+      person_id: "22251"
+    - department: "music"
+      role: "Musical Director"
+      name: "Seth Farber"
+      person_id: "99334"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Brian Koonin"
+      person_id: "12891"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Morgan"
+      person_id: "51938"
     - department: "writing"
       role: "playwright"
+      name: "Daniel S Wise"
+      person_id: "21056"
+    - department: "writing"
+      role: "Book Writer"
       name: "Daniel S Wise"
       person_id: "21056"
     - department: "direction"
@@ -546,6 +574,58 @@ people:
       role: "Associate to the Hair Designer"
       name: "Glenna Williamson"
       person_id: "pbp-glennawilliamson"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Maggie Morgan"
+      person_id: "71649"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Angela M Kahler"
+      person_id: "4966"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amy Pedigo-Otto"
+      person_id: "pbp-amypedigootto"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kenneth Wills"
+      person_id: "63482"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Gretchen Androsavich"
+      person_id: "42058"
   producers:
     - role: "producer"
       name: "Edward Steinberg"
@@ -653,6 +733,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Sarah Testerman"
       person_id: "pbp-sarahtesterman"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Joy Dewing Casting"
+      person_id: "ibdbp-joydewingcasting"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website/Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "Seth Farber"
@@ -681,6 +776,10 @@ people:
     - instrument: "Violin"
       performer: "Maria Kistner Conti"
       person_id: "pbp-mariakistnerconti"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maria Conti"
+      person_id: "73069"
       chair: null
   replacements: []
   guest_appearances: []
@@ -904,11 +1003,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Francisco Centeno |
+| Associate Conductor | Francisco Centeno, James Morgan |
 | Associate Music Director | James Morgan |
+| Composer | Shlomo Carlebach |
 | Conductor | Seth Farber |
+| Lyricist | David Schechter |
 | Music Director | Seth Farber |
+| Musical Director | Seth Farber |
+| Musical Supervisor | Brian Koonin |
 | Orchestrations & Additional Arrangements | Steve Margoshes |
+| Orchestrator | Steve Margoshes |
 | composer | Steve Margoshes |
 | lyricist / co-creator | David Schechter |
 | music director / conductor / arrangements | Seth Farber |
@@ -936,18 +1040,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amy Pedigo-Otto |
 | Assistant Costume Designer | Amy Pedigo-Otto, Maggie Chan |
+| Assistant Hair Design | Gretchen Androsavich |
 | Assistant Hair Designer | Gretchen Androsavich |
+| Assistant Lighting Design | Kenneth Wills |
 | Assistant Lighting Designer | Ken Wills |
+| Assistant Scenic Design | Stephen Dobay |
 | Assistant Scenic Designer | Stephen Dobay |
+| Associate Costume Design | Angela M Kahler |
 | Associate Costume Designer | Angela Kahler |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
 | Associate to the Hair Designer | Glenna Williamson |
 | Costume Design | Maggie Morgan |
+| Costume Designer | Maggie Morgan |
+| Hair and Wig Designer | Charles LaPointe |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Scenic Design | Neil Patel |
+| Scenic Designer | Neil Patel |
 | Sound Design | David Patridge, John Shivers |
+| Sound Designer | David Patridge, John Shivers |
 | Wig & Hair Design | Charles G LaPointe |
 | costume designer | Maggie Morgan |
 | hair designer | Charles G LaPointe |
@@ -970,17 +1086,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Rebecca Azenberg |
 | Assistant Stage Manager | Lisa Buxbaum, Sarah Testerman |
+| Casting | Joy Dewing Casting |
 | Company Manager | Kate Egan |
 | General Manager | Bespoke Theatricals, Steve Dow |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | SPOTCo, Inc. |
 | Press Representative | Billy Zavelson, Danielle McGarry, Don Summa, Richard Kornberg |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Brian Bogin, Peter Wolf |
 | Stage Manager | Brian Bogin, Lisa Buxbaum |
-| Website/Interactive Marketing | SpotCo |
+| Website/Interactive Marketing | SPOTCo, Inc., SpotCo |
 | assistant stage manager | Lisa Buxbaum |
 | production stage manager | Peter Wolf |
 | stage manager | Brian Bogin |
@@ -994,7 +1114,7 @@ No guest appearances recorded.
 | Drums | Clint de Ganon |
 | Guitar | Dillon Kondor, Eric J Stockton |
 | Keyboards | Seth Farber |
-| Violin | Maria Kistner Conti |
+| Violin | Maria Conti, Maria Kistner Conti |
 
 ## Other Credits
 
@@ -1075,4 +1195,5 @@ He and Nina Simone end the show back in Vienna, performing a concert in memory o
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Soul Doctor](https://en.wikipedia.org/wiki/Soul_Doctor) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/soul-doctor-494827): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

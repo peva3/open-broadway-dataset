@@ -268,6 +268,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Twig"
+      performer: "Nicolas Womack"
+      person_id: "ibdbp-nicolaswomack"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brooklyn Alexis Freitag"
+      person_id: "pbp-brooklynalexisfreitag"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Cross the Line\" Soloist Recorded voice only"
+      performer: "Joshua Henry"
+      person_id: "60359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Legendary\" Soloist Recorded voice only"
+      performer: "Alysha Umphress"
+      person_id: "4149"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Campbell; Eva; Skylar; Kylar"
       performer: "Nikki Bohne"
@@ -377,6 +405,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Teddy Toye"
+      person_id: "103360"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -412,12 +446,48 @@ people:
       role: "Arrangements & Orchestrations"
       name: "Alex Lacamoire"
       person_id: "2509"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Composer"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - department: "music"
+      role: "Lyricist"
+      name: "Amanda Green"
+      person_id: "4179"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dave Pepin"
+      person_id: "pbp-davepepin"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Alex Lacamoire"
+      person_id: "2509"
     - department: "writing"
       role: "librettist"
       name: "Jeff Whitty"
       person_id: "54242"
     - department: "writing"
       role: "Libretto"
+      name: "Jeff Whitty"
+      person_id: "54242"
+    - department: "writing"
+      role: "Libretto by"
       name: "Jeff Whitty"
       person_id: "54242"
     - department: "direction"
@@ -536,6 +606,58 @@ people:
       role: "Assistant Hair Designer"
       name: "Leah J Loukas"
       person_id: "65498"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andrea Lauer"
+      person_id: "4588"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tristan Raines"
+      person_id: "pbp-tristanraines"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Leah Loukas"
+      person_id: "65503"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
   producers:
     - role: "producer"
       name: "Glenn Ross"
@@ -567,6 +689,15 @@ people:
     - role: "Associate Producer"
       name: "Megan Larche Dominick"
       person_id: "pbp-meganlarchedominick"
+    - role: "Producer"
+      name: "Universal Stage Productions/Glenn Ross"
+      person_id: "ibdbp-universalstageproductionsglennross"
+    - role: "Producer"
+      name: "Beacon Communications/Armyan Bernstein & Charlie Lyons"
+      person_id: "ibdbp-beaconcommunicationsarmyanbernsteincharlielyons"
+    - role: "Associate Producer"
+      name: "Megan Larche"
+      person_id: "77962"
   crew:
     - role: "Production Stage Manager"
       name: "Bonnie Panson"
@@ -619,6 +750,15 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
   orchestra:
     - instrument: "Keyboard"
       performer: "Dave Pepin"
@@ -986,10 +1126,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1026,9 +1166,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Cross the Line" Soloist Recorded voice only | Joshua Henry |
+| "Legendary" Soloist Recorded voice only | Alysha Umphress |
 | Bridget | Ryann Redmond |
 | Campbell | Taylor Louderman |
 | Danielle | Adrienne Warren |
+| Ensemble | Brooklyn Alexis Freitag |
 | Eva | Elle McLemore |
 | Kylar | Janet Krupin |
 | La Cienega | Gregory Haney |
@@ -1060,6 +1203,7 @@ No pre-Broadway engagement recorded.
 | Skylar | Kate Rockwell |
 | Steven | Neil Haskell |
 | Twig | Nick Womack |
+| Twig | Nicolas Womack |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -1085,6 +1229,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Cameron | Rod Harrelson | Understudy/Swing |
 | Swing; Nautica; Danielle | Adrianna Parson | Understudy/Swing |
 | Twig; Cameron | Dexter Carr | Understudy/Swing |
+| Understudy/Swing | Teddy Toye | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1103,8 +1248,13 @@ No guest appearances recorded.
 | --- | --- |
 | Arrangements & Orchestrations | Alex Lacamoire, Tom Kitt |
 | Associate Conductor | Kurt Crowley |
+| Composer | Lin Manuel Miranda, Tom Kitt |
 | Conductor | Dave Pepin |
+| Lyricist | Amanda Green, Lin Manuel Miranda |
 | Music Director | Dave Pepin |
+| Music orchestrated by | Alex Lacamoire, Tom Kitt |
+| Musical Director | Dave Pepin |
+| Musical Supervisor | Alex Lacamoire |
 | composer | Lin Manuel Miranda |
 | music supervisor | Alex Lacamoire |
 | orchestrator | Tom Kitt |
@@ -1123,21 +1273,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tristan Raines |
 | Assistant Costume Designer | Tristan Raines |
+| Assistant Hair Design | Leah Loukas |
 | Assistant Hair Designer | Leah J Loukas |
+| Assistant Lighting Design | Grant Wilcoxen |
 | Assistant Lighting Designer | Grant Wilcoxen |
 | Assistant to the Lighting Designer | Jamie Roderick |
 | Assistant to the Scenic Designer | Stephen Edwards |
+| Associate Costume Design | Amanda Whidden |
 | Associate Costume Designer | Amanda Whidden |
+| Associate Lighting Design | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
+| Associate Scenic Design | Amanda Stephens |
 | Associate Scenic Designer | Amanda Stephens |
+| Associate Sound Design | Cody Spencer, Keith Caggiano |
 | Associate Sound Designer | Cody Spencer, Keith Caggiano |
 | Associate Video Designer | Daniel Brodie |
 | Costume Design | Andrea Lauer |
+| Costume Designer | Andrea Lauer |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Jason Lyons |
+| Lighting Designer | Jason Lyons |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Twig | Nick Womack |
 | associate projection designer | Daniel Brodie |
 | costume designer | Andrea Lauer |
@@ -1151,9 +1313,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Megan Larche Dominick |
+| Associate Producer | Megan Larche, Megan Larche Dominick |
 | Executive Producer | Kristin Caskey, Mike Isaacson |
-| Producer | Armyan Bernstein, Beacon Communications, Charlie Lyons, Glenn Ross, Universal Theatrical Group |
+| Producer | Armyan Bernstein, Beacon Communications, Beacon Communications/Armyan Bernstein & Charlie Lyons, Charlie Lyons, Glenn Ross, Universal Stage Productions/Glenn Ross, Universal Theatrical Group |
 | associate producer | Megan Larche |
 | producer | Glenn Ross |
 
@@ -1164,12 +1326,13 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Tammie Ward |
 | Assistant Stage Manager | RL Campbell |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Michael Bolgar |
 | Digital Marketing | Situation Interactive |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | The Hartman Group |
 | Marketing Direction | Anne Rippey, Type A Marketing |
-| Press Representative | Leslie Papa, Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
+| Press Representative | Leslie Papa, Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group, Whitney Holden Gore |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Ryan J. Bell |
 
@@ -1282,6 +1445,7 @@ Two squads, one mission: claim the title at the National Cheerleading Championsh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bring It On: The Musical](https://en.wikipedia.org/wiki/Bring_It_On%3A_The_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bring-it-on-the-musical-st-james-theatre-vault-0000013953): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bring-it-on-the-musical-492887): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

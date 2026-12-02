@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Chorus"
+      performer: "Karin Dekie"
+      person_id: "ibdbp-karindekie"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Understudy"
       performer: "Carey Bond"
@@ -329,6 +336,18 @@ people:
   creative:
     - department: "music"
       role: "lyricist"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "music"
+      role: "Composer"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "music"
+      role: "Lyricist"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "writing"
+      role: "Book Writer"
       name: "Elizabeth Swados"
       person_id: "29770"
     - department: "direction"
@@ -393,6 +412,30 @@ people:
       person_id: "11107"
     - department: "design"
       role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Woods Mackintosh"
+      person_id: "112108"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bill Dreisbach"
+      person_id: "11107"
+    - department: "design"
+      role: "Hair Designer"
       name: "J Roy Helland"
       person_id: "49744"
   producers:
@@ -463,6 +506,9 @@ people:
     - role: "Press Representative"
       name: "Richard Kornberg"
       person_id: "92887"
+    - role: "Company Manager"
+      name: "Roger Gindi"
+      person_id: "95384"
   orchestra:
     - instrument: "string bass"
       performer: "John Schimmel"
@@ -685,10 +731,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -732,6 +778,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Karen Dekie |
 | Chorus | Lisa Dekie |
 | Chorus | Paula Anderson |
+| Chorus | Karin Dekie |
 | Deidre | Karen Evans |
 | Eddie | Jon Matthews |
 | Eric | Evan H Miranda |
@@ -789,6 +836,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Elizabeth Swados |
+| Lyricist | Elizabeth Swados |
 | lyricist | Elizabeth Swados |
 
 ## Direction and Choreography
@@ -806,10 +855,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hilary Rosenfeld |
+| Costume Designer | Hilary Rosenfeld |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Douglas W Schmidt, Woods Mackintosh |
+| Scenic Designer | Douglas W Schmidt, Woods Mackintosh |
 | Sound Design | Bill Dreisbach |
+| Sound Designer | Bill Dreisbach |
 | costume designer | Hilary Rosenfeld |
 | hair designer | J Roy Helland |
 | lighting designer | Jennifer Tipton |
@@ -831,7 +885,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Bob MacDonald, Roger Alan Gindi |
+| Company Manager | Bob MacDonald, Roger Alan Gindi, Roger Gindi |
 | General Press Representative | Merle Debuskey |
 | NYSF General Manager | Robert Kamlot |
 | NYSF Production Manager | Andrew Mihok |
@@ -925,5 +979,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Runaways (musical)](https://en.wikipedia.org/wiki/Runaways_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/runaways-4060): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

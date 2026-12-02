@@ -411,6 +411,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Anne Marie Runolfsson"
+      person_id: "5866"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Diane Della Piazza"
+      person_id: "23364"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcel Richard"
+      performer: "R F Daley"
+      person_id: "90656"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugo Le Muenier"
+      performer: "Rob Lorey"
+      person_id: "93604"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -442,6 +466,30 @@ people:
       role: "Music Orchestrations"
       name: "David Cullen"
       person_id: "21650"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Hart"
+      person_id: "16450"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nick Archer"
+      person_id: "84638"
     - department: "writing"
       role: "bookwriter (adaptation)"
       name: "Andrew Lloyd+Webber"
@@ -566,6 +614,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Kim Davis"
       person_id: "63790"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Miller"
+      person_id: "pbp-michaelmiller"
   producers:
     - role: "producer"
       name: "Ltd. Really Useful Theatre Company"
@@ -573,6 +633,9 @@ people:
     - role: "Producer"
       name: "LW Entertainment"
       person_id: "pbp-lwentertainment"
+    - role: "Producer"
+      name: "The Really Useful Theatre Company Ltd."
+      person_id: "ibdbp-thereallyusefultheatrecompanyltd"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -631,6 +694,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "Maximo Torres"
       person_id: "77462"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Merle Frimark"
+      person_id: "pbp-merlefrimark"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Blair Tindall"
@@ -1255,10 +1333,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1353,13 +1431,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Giulietta Trapani | Lisa Vroman | Understudy/Swing |
 | Giulietta Trapani; Rose Vibert | Wysandria Woolsey | Understudy/Swing |
 | Hugo Le Muenier | Marcus Lovett | Understudy/Swing |
+| Hugo Le Muenier | Rob Lorey | Understudy/Swing |
 | Jenny Dillingham, age 12 | Brooke Sunny Moriber | Understudy/Swing |
 | Jenny Dillingham, age 14 | Jane Todd Baird | Understudy/Swing |
 | Marcel Richard | Eric Johnson | Understudy/Swing |
+| Marcel Richard | R F Daley | Understudy/Swing |
 | Rose Vibert | Elinore O'Connell | Understudy/Swing |
 | Swing | Wiley Kidd | Understudy/Swing |
 | Swing | Brad Oscar | Understudy/Swing |
 | Swing | Anne Runolfsson | Understudy/Swing |
+| Understudy/Swing | Diane Della Piazza | Understudy/Swing |
+| Understudy/Swing | Anne Marie Runolfsson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1375,8 +1457,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Nicholas Archer |
+| Associate Conductor | Nicholas Archer, Nick Archer |
+| Composer | Andrew Lloyd+Webber |
+| Lyricist | Charles Hart, Don Black |
 | Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
+| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | Paul Bogaev |
 | lyricist | Charles Hart |
 | musical director | Paul Bogaev |
@@ -1403,12 +1488,14 @@ No guest appearances recorded.
 | Assistant Lighting Design | Kim Davis |
 | Associate Costume Design | Richard Schurkamp |
 | Associate Lighting Design | Ted Mather |
-| Associate Scenic Design | R Michael Miller |
+| Associate Scenic Design | Michael Miller, R Michael Miller |
 | Associate Sound Design | Graham Carmichael, James M. Bay |
 | Costume Design | Maria Björnson |
 | Lighting Design | Andrew Bridge |
+| Lighting Designer | Andrew Bridge |
 | Scenic Design | Maria Björnson |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | assistant costume designer | Teresa Snider Stein |
 | assistant lighting designer | Kim Davis |
 | associate costume designer | Richard Schurkamp |
@@ -1423,19 +1510,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | LW Entertainment |
+| Producer | LW Entertainment, The Really Useful Theatre Company Ltd. |
 | producer | Ltd. Really Useful Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Maximo Torres, Peter Wolf |
-| Casting | Johnson Liff Associates |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Mary Miller |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Press Representative | Merle Frimark |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Perry Cline |
 | Stage Manager | Elisabeth Farwell, Michael J Passaro |
@@ -1565,6 +1653,7 @@ Two years later, Alex suggests that Jenny needs a Paris education, which upsets 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Aspects of Love](https://en.wikipedia.org/wiki/Aspects_of_Love) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/aspects-of-love-4559): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

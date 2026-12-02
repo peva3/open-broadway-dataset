@@ -243,6 +243,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "Producer"
       name: "Howard Erskine"
@@ -250,6 +262,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "press representative"
       name: "Bob Ullman"
@@ -284,6 +299,9 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "General Press Representative"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,8 +440,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | Robert Randolph |
@@ -432,14 +453,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Howard Erskine, Zev Buffman |
+| Producer | Howard Erskine, Zev Buffman, Zev Bufman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
 | General Manager | Edward H Davis |
-| General Press Representative | Harvey B Sabinson, Lee Solters |
+| General Press Representative | Harvey B Sabinson, Harvey Sabinson, Lee Solters |
 | Press Representative | Bob Ullman |
 | Production Stage Manager | Howard Whitfield |
 | Stage Manager | Roger Johnson Jr. |
@@ -489,3 +510,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/minor-miracle-3250): opening-night credits, orchestra and understudies.

@@ -144,6 +144,18 @@ people:
       role: "Lighting Design"
       name: "V C Fuqua"
       person_id: "106487"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Evans"
+      person_id: "16261"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Charles Evans"
+      person_id: "16261"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "V C Fuqua"
+      person_id: "106487"
   producers:
     - role: "producer"
       name: "Delancey Prods"
@@ -288,8 +300,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Charles Evans |
+| Costume Designer | Charles Evans |
 | Lighting Design | V C Fuqua |
+| Lighting Designer | V C Fuqua |
 | Scenic Design | Charles Evans |
+| Scenic Designer | Charles Evans |
 | lighting designer | V C Fuqua |
 | scenic designer | Charles Evans |
 
@@ -349,3 +364,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/me-and-thee-3270): opening-night credits, orchestra and understudies.

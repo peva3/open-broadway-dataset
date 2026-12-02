@@ -42,6 +42,10 @@ people:
       role: "Writer"
       name: "Bill Rosenfield"
       person_id: "pbp-billrosenfield"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Rosenfeld"
+      person_id: "11258"
     - department: "design"
       role: "costume designer"
       name: "David Toser"
@@ -56,6 +60,14 @@ people:
       person_id: "22355"
     - department: "design"
       role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
@@ -178,7 +190,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | costume designer | David Toser |
 | lighting designer | Marc B Weiss |
 
@@ -235,3 +249,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-players-club-centennial-salute-4542): opening-night credits, orchestra and understudies.

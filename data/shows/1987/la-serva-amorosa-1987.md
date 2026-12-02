@@ -29,7 +29,77 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Beatrice"
+      performer: "Paola Bacci"
+      person_id: "ibdbp-paolabacci"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lelio"
+      performer: "Riccardo Bini"
+      person_id: "ibdbp-riccardobini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Claudio Carini"
+      person_id: "ibdbp-claudiocarini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ser Agapito"
+      performer: "Angelo Jokaris"
+      person_id: "ibdbp-angelojokaris"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosaura"
+      performer: "Daniela Margherita"
+      person_id: "ibdbp-danielamargherita"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottavio"
+      performer: "Franco Mezzera"
+      person_id: "ibdbp-francomezzera"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arlecchino"
+      performer: "Giancarlo Pratt"
+      person_id: "ibdbp-giancarlopratt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brighella"
+      performer: "Elio Veller"
+      person_id: "ibdbp-elioveller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Florindo"
+      performer: "Luciano Virgilio"
+      person_id: "ibdbp-lucianovirgilio"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pantalone"
+      performer: "Virgilio Zernitz"
+      person_id: "ibdbp-virgiliozernitz"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -50,6 +120,22 @@ people:
       role: "Director"
       name: "Luca Ronconi"
       person_id: "69733"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Angelo Cortu"
+      person_id: "ibdbp-angelocortu"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Pietro Pagnanelli"
+      person_id: "ibdbp-pietropagnanelli"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Giovanna Buzzi"
+      person_id: "ibdbp-giovannabuzzi"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Sergio Rossi"
+      person_id: "ibdbp-sergiorossi"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -103,13 +189,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -152,7 +236,20 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Arlecchino | Giancarlo Pratt |
+| Beatrice | Paola Bacci |
+| Brighella | Elio Veller |
+| Florindo | Luciano Virgilio |
+| Lelio | Riccardo Bini |
+| Ottavio | Franco Mezzera |
+| Pantalone | Virgilio Zernitz |
+| Rosaura | Daniela Margherita |
+| Ser Agapito | Angelo Jokaris |
+| Servant | Claudio Carini |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
@@ -174,12 +271,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Angelo Cortu |
 | Director | Luca Ronconi |
 | director | Luca Ronconi |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Giovanna Buzzi |
+| Lighting Designer | Sergio Rossi |
+| Scenic Designer | Pietro Pagnanelli |
 
 ## Producing and Management
 
@@ -221,7 +323,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -231,8 +332,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-serva-amorosa-13274): opening-night credits, orchestra and understudies.

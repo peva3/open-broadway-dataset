@@ -147,14 +147,46 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Bill Courtney"
+      person_id: "ibdbp-billcourtney"
     - department: "direction"
       role: "Director"
       name: "Myrl A. Schreibman"
       person_id: "pbp-myrlaschreibman"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Brian Foley"
+      person_id: "pbp-brianfoley"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Brian Foley"
+      person_id: "pbp-brianfoley"
+    - department: "direction"
+      role: "Additional choreography"
+      name: "Ellen Burka"
+      person_id: "ibdbp-ellenburka"
     - department: "design"
       role: "Scenic Design"
       name: "Anthony Sabatino"
       person_id: "pbp-anthonysabatino"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Sabatino"
+      person_id: "pbp-anthonysabatino"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William H. Harris"
+      person_id: "ibdbp-williamhharris"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "D. Scott Linder"
+      person_id: "ibdbp-dscottlinder"
   producers:
     - role: "producer"
       name: "Robin Cranston"
@@ -168,7 +200,19 @@ people:
     - role: "Producer"
       name: "Robin Cranston"
       person_id: "95126"
-  crew: []
+  crew:
+    - role: "Production Stage Manager"
+      name: "Joe Lorden"
+      person_id: "56387"
+    - role: "Stage Manager"
+      name: "Judith Binus"
+      person_id: "60673"
+    - role: "Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -212,7 +256,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -287,19 +330,27 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Supervisor | Bill Courtney |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Additional choreography | Ellen Burka |
+| Choreographer | Brian Foley |
 | Director | Myrl A. Schreibman |
+| Musical Staging | Brian Foley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Miles White |
+| Lighting Designer | D. Scott Linder |
 | Scenic Design | Anthony Sabatino |
+| Scenic Designer | Anthony Sabatino, William H. Harris |
 
 ## Producing and Management
 
@@ -310,7 +361,11 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Patricia McLean Krawitz, Seymour Krawitz |
+| Production Stage Manager | Joe Lorden |
+| Stage Manager | Judith Binus |
 
 ## Orchestra
 
@@ -341,7 +396,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -353,3 +407,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/toller-cranstons-the-ice-show-4004): opening-night credits, orchestra and understudies.

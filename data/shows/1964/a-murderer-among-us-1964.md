@@ -144,6 +144,10 @@ people:
       role: "Incidental Music"
       name: "Paul Reif"
       person_id: "87935"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Reif"
+      person_id: "87935"
     - department: "writing"
       role: "playwright"
       name: "Yves Jamiaque"
@@ -184,6 +188,18 @@ people:
       role: "Costume Design"
       name: "Fred Voelpel"
       person_id: "36679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Jeff Britton"
@@ -336,6 +352,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Reif |
+| Incidental music by | Paul Reif |
 | composer (incidental music) | Paul Reif |
 
 ## Direction and Choreography
@@ -350,8 +367,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Fred Voelpel |
 | lighting designer | David Hays |
 
@@ -414,3 +434,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-murderer-among-us-2815): opening-night credits, orchestra and understudies.

@@ -193,6 +193,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "writing"
+      role: "Writer"
+      name: "Euripides"
+      person_id: "pbp-euripides"
     - department: "direction"
       role: "director"
       name: "Deborah Warner"
@@ -247,6 +251,26 @@ people:
       person_id: "22059"
     - department: "design"
       role: "Associate Lighting Designer"
+      name: "Bobby Harrell"
+      person_id: "12287"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jacqueline Durran"
+      person_id: "50948"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gunning"
+      person_id: "78738"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Meschter"
+      person_id: "22059"
+    - department: "design"
+      role: "Associate Lighting Design"
       name: "Bobby Harrell"
       person_id: "12287"
   producers:
@@ -329,6 +353,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -550,10 +580,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -646,11 +676,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Bobby Harrell |
 | Associate Lighting Designer | Bobby Harrell |
 | Costume Design | Jacqueline Durran |
+| Costume Designer | Jacqueline Durran |
 | Lighting Design | Michael Gunning |
+| Lighting Designer | Michael Gunning |
 | Scenic Design | Tom Pye |
+| Scenic Designer | Tom Pye |
 | Sound Design | David Meschter |
+| Sound Designer | David Meschter |
 | associate lighting designer | Bobby Harrell |
 | costume designer | Jacqueline Durran |
 | lighting designer | Michael Gunning |
@@ -673,9 +708,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional U.S. Casting | Cindy Tolan |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Barbara Crompton |
 | General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Barlow Hartman Public Relations |
 | Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | Nevin Hedley |
 | Stage Manager | Patricia McGregor |
@@ -769,6 +805,7 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/medea-13461): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

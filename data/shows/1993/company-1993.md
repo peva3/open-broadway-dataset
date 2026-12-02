@@ -159,8 +159,24 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Furth"
       person_id: "38761"
     - department: "direction"
@@ -183,6 +199,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Director"
+      name: "Barry Brown"
+      person_id: "8513"
     - department: "design"
       role: "sound designer"
       name: "Jon Weston"
@@ -201,6 +221,14 @@ people:
       person_id: "83878"
     - department: "design"
       role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jon Weston"
       person_id: "59075"
   producers:
@@ -337,7 +365,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | John McDaniel |
 | composer | Stephen Sondheim |
 | musical director | John McDaniel |
@@ -347,7 +378,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Barry M Brown |
+| Director | Barry Brown, Barry M Brown |
 | LCT Artistic Director | Andre Bishop |
 | Musical Staging | George Martin |
 | choreographer (musical staging) | George Martin |
@@ -358,7 +389,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | lighting designer | Natasha Katz |
 | scenic designer | Thomas Lynch |
 | sound designer | Jon Weston |
@@ -425,3 +458,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/company-vivian-beaumont-theatre-vault-0000011246): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/company-13366): opening-night credits, orchestra and understudies.

@@ -171,6 +171,14 @@ people:
       role: "Lighting Design"
       name: "Barry Garlinger"
       person_id: "8533"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles T Morrison"
+      person_id: "17034"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Barry Garlinger"
+      person_id: "8533"
   producers:
     - role: "producer (in association with)"
       name: "Susan Davis"
@@ -332,7 +340,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Barry Garlinger |
+| Lighting Designer | Barry Garlinger |
 | Scenic Design | Charles T Morrison |
+| Scenic Designer | Charles T Morrison |
 | lighting designer | Barry Garlinger |
 | scenic designer | Charles T Morrison |
 
@@ -395,3 +405,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/conversation-at-midnight-2833): opening-night credits, orchestra and understudies.

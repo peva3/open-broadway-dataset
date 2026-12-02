@@ -476,6 +476,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lisa Mayer"
+      person_id: "68027"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Melissa Swender"
+      person_id: "pbp-melissaswender"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lee A Wilkins"
+      person_id: "65545"
+      covers: null
+      start: null
+      end: null
+    - character: "Appopolous, Chick Clark"
+      performer: "Darrin Baker"
+      person_id: "21337"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert Baker"
+      performer: "Ken Barnett"
+      person_id: "63136"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -523,6 +553,26 @@ people:
       role: "Vocal Arrangements"
       name: "Rob Fisher"
       person_id: "93597"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph A Fields"
@@ -535,6 +585,14 @@ people:
       role: "Script Adaptation"
       name: "David Ives"
       person_id: "21876"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Chodorov"
+      person_id: "54786"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Chase Brock"
@@ -569,6 +627,10 @@ people:
       person_id: "71986"
     - department: "direction"
       role: "Assistant to the Choreographer"
+      name: "Chase Brock"
+      person_id: "17428"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Chase Brock"
       person_id: "17428"
     - department: "design"
@@ -687,6 +749,70 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ed McCarthy"
       person_id: "26599"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lew Mead"
+      person_id: "66960"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Janine McCabe"
+      person_id: "53023"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Dennis Ballard"
+      person_id: "22999"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Anthony Smolenski"
+      person_id: "6266"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Sten Severson"
+      person_id: "101103"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -712,6 +838,9 @@ people:
     - role: "Associate Producer"
       name: "Daniel M Posener"
       person_id: "20989"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -782,6 +911,15 @@ people:
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "VP Worldwide Marketing"
+      name: "Scott Moore"
+      person_id: "99028"
   orchestra:
     - instrument: "Piano"
       performer: "Leslie Stifelman"
@@ -878,6 +1016,18 @@ people:
     - instrument: "Woodwinds"
       performer: "John Winder"
       person_id: "58848"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lou Bruno"
+      person_id: "68871"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Trigg"
+      person_id: "22358"
+      chair: null
+    - instrument: "Drums & Percussion"
+      performer: "David Ratajczak"
+      person_id: "22184"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1585,10 +1735,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1686,16 +1836,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Appopolous, Chick Clark | Darrin Baker | Understudy/Swing |
 | Appopolous; Chick Clark | Ray Wills | Understudy/Swing |
 | Eileen Sherwood | Susan Derry | Understudy/Swing |
 | Eileen Sherwood | Nancy Anderson | Understudy/Swing |
 | Frank Lippencott | David Eggers | Understudy/Swing |
 | Helen | Joyce Chittick | Understudy/Swing |
 | Mrs. Wade; Ruth Sherwood | Linda Mugleston | Understudy/Swing |
+| Robert Baker | Ken Barnett | Understudy/Swing |
 | Swing | Stephanie Fredricks | Understudy/Swing |
 | Swing | Lisa A. Mayer | Understudy/Swing |
 | Swing; Officer Lonigan; Robert Baker; Wreck | Matthew Shepard | Understudy/Swing |
 | Swing; Speedy Valenti | Randy Donaldson | Understudy/Swing |
+| Understudy/Swing | Lee A Wilkins | Understudy/Swing |
+| Understudy/Swing | Lisa Mayer | Understudy/Swing |
+| Understudy/Swing | Melissa Swender | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1726,11 +1881,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Leslie Stifelman |
 | Associate Musical Director | Robert Berman |
+| Composer | Leonard Bernstein |
 | Conductor | Rob Fisher |
 | Conductor [at certain performances] | Robert Berman |
+| Lyricist | Adolph Green, Betty Comden |
 | Musical Director | Rob Fisher |
 | Original Orchestrations | Don Walker |
+| Original orchestrations by | Don Walker |
 | Vocal Arrangements | Rob Fisher |
+| Vocal arrangements by | Rob Fisher |
 | associate conductor | Leslie Stifelman |
 | composer | Leonard Bernstein |
 | lyricist | Adolph Green |
@@ -1742,6 +1901,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Marc Bruni |
 | Assistant to the Choreographer | Chase Brock |
+| Assistant. to the Choreographer | Chase Brock |
 | Associate Choreographer | Vince Pesce |
 | Choreographer | Kathleen Marshall |
 | Director | Kathleen Marshall |
@@ -1754,19 +1914,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Dennis Ballard, Janine McCabe |
 | Assistant Costume Designer | Dennis Ballard, Janine McCabe |
+| Assistant Lighting Design | Ed McCarthy, James Milkey |
 | Assistant Lighting Designer | Ed McCarthy, James Milkey |
+| Assistant Scenic Design | Chad Owens |
 | Assistant Scenic Designer | Chad Owens |
+| Associate Costume Design | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Design | Mick Smith |
 | Associate Lighting Designer | Mick Smith |
+| Associate Scenic Design | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
+| Associate Sound Design | Anthony Smolenski, Sten Severson |
 | Associate Sound Designer | Sten Severson, Tony Smolenski IV |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Lewis Mead |
+| Sound Designer | Lew Mead |
 | assistant costume designer | Janine McCabe |
 | assistant lighting designer | James Milkey |
 | assistant scenic designer | Chad Owens |
@@ -1787,7 +1960,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Daniel M Posener |
 | Executive Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler, Roger Berlind |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Roger Berlind |
 | associate producer | Daniel M Posener |
 | executive producer | Alecia Parker |
 | producer | Roger Berlind |
@@ -1797,15 +1970,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jay Binder, Laura Stanczyk |
 | Company Manager | Bobby Driggers, Hilary Hamilton, Penelope Daulton |
 | General Manager | BJ Holt |
 | Press Associate | Glenna Freedman, Jim Mannino |
-| Press Representative | The Pete Sanders Group |
+| Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Peter Hanson |
 | Stage Manager | Kimberly Russell, Maximo Torres, Valerie Lau Kee |
 | V.P. Worldwide Marketing | Scott A Moore |
+| VP Worldwide Marketing | Scott Moore |
 | Website/Internet Marketing | Late August Design |
 | advertising | Inc. Spotco |
 | casting | Laura Stanczyk |
@@ -1819,12 +1993,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Louis Bruno |
+| Bass | Lou Bruno, Louis Bruno |
 | Cello | Diane Barere, Lanny Paykin |
-| Drums & Percussion | Dave Ratajczak |
+| Drums & Percussion | Dave Ratajczak, David Ratajczak |
 | Piano | Leslie Stifelman |
 | Trombone | Jack Gale, Jack Schatz, Jason Jackson |
-| Trumpet | Dave Trigg, David Gale, Ron Tooley, Stu Satalof |
+| Trumpet | Dave Trigg, David Gale, David Trigg, Ron Tooley, Stu Satalof |
 | Viola | Crystal Garner, Jill Jaffe |
 | Violin | Christoph Franzgrote, Lisa Matricardi, Marilyn Reynolds, Masako Yanagita, Rebekah Johnson |
 | Woodwinds | Edward Salkin, Fred DeChristofaro, John Winder, Lino Gomez, Steven Kenyon |
@@ -1945,6 +2119,7 @@ In the local jail Eileen finds herself practically running the place, with Offic
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wonderful Town](https://en.wikipedia.org/wiki/Wonderful_Town) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wonderful-town-13560): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

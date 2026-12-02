@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "He (Michael"
+      performer: "Stephen Douglass"
+      person_id: "101249"
+      covers: null
+      start: null
+      end: null
+    - character: "She (Agnes"
+      performer: "Dran Hamilton"
+      person_id: "ibdbp-dranhamilton"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -86,10 +98,26 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "music"
+      role: "Composer"
+      name: "Harvey Schmidt"
+      person_id: "44594"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on play)"
       name: "Jan De+Hartog"
       person_id: "52385"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Tom Jones"
+      person_id: "105459"
     - department: "direction"
       role: "director"
       name: "Gower Champion"
@@ -114,6 +142,14 @@ people:
       role: "46th Street Theatre Managing Director"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - department: "direction"
+      role: "46th Street Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Lucia Victor"
+      person_id: "69772"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -132,6 +168,18 @@ people:
       person_id: "36774"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -208,6 +256,12 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Assistant Stage Manager"
+      name: "Robert Avian"
+      person_id: "93709"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra:
     - instrument: "piano"
       performer: "Albert Mello"
@@ -373,11 +427,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -438,7 +490,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| He (Michael | Stephen Douglass | Understudy/Swing |
+| She (Agnes | Dran Hamilton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -455,7 +510,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harvey Schmidt |
+| Lyricist | Tom Jones |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | John Lesko |
 | composer | Harvey Schmidt |
 | lyricist | Tom Jones |
@@ -466,8 +524,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 46th Street Theatre Managing Director | Lester Osterman Jr. |
+| 46th Street Theatre Managing Director | Lester Osterman, Lester Osterman Jr. |
 | 46th street theatre managing director | Lester Osterman |
+| Assistant to the Director | Lucia Victor |
 | Associate Casting Director | Geoffrey Johnson |
 | Director | Gower Champion |
 | assistant to the director | Lucia Victor |
@@ -478,8 +537,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Freddy Wittop |
 | lighting designer | Jean Rosenthal |
 
@@ -496,8 +558,8 @@ No guest appearances recorded.
 | --- | --- |
 | 46th Street Theatre General Manager | Richard Horner |
 | 46th street theatre general manager | Richard Horner |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
-| Assistant Stage Manager | Bob Avian, Patricia Drylie |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
+| Assistant Stage Manager | Bob Avian, Patricia Drylie, Robert Avian |
 | Casting | Linda Otto |
 | Company Manager | Richard Highley |
 | General Manager | Jack Schlissel |
@@ -575,16 +637,16 @@ They return from the party and argue bitterly. He admits to having an ongoing af
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Do! I Do!](https://en.wikipedia.org/wiki/I_Do%21_I_Do%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/i-do-i-do-46th-street-theatre-vault-0000003103): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-do-i-do-3357): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

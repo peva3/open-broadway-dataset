@@ -221,6 +221,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Sean Palmer"
+      person_id: "99164"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mary Ellen Stuart"
+      person_id: "75744"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -284,6 +302,18 @@ people:
       role: "Vocal Arrangements"
       name: "Bryan Louiselle"
       person_id: "13304"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Bryan Louiselle"
+      person_id: "13304"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dick Lieb"
+      person_id: "23497"
     - department: "direction"
       role: "assistant choreographer"
       name: "Aiko Nakasone"
@@ -396,6 +426,34 @@ people:
       role: "Assistant Costume Design"
       name: "Thom Heyer"
       person_id: "104307"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Deborah Griboff"
+      person_id: "ibdbp-deborahgriboff"
   producers:
     - role: "producer"
       name: "Louise Westergaard"
@@ -491,6 +549,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "reeds"
       performer: "Andrew Sterman"
@@ -615,6 +676,38 @@ people:
     - instrument: "Trumpet"
       performer: "Larry Lunetta"
       person_id: "64746"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Trombones"
+      performer: "John Fedchock"
+      person_id: "pbp-johnfedchock"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Rock Ciccarone"
+      person_id: "pbp-rockciccarone"
+      chair: null
+    - instrument: "Trombones"
+      performer: "George Gesslein"
+      person_id: "38780"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Daniel M. Block"
+      person_id: "ibdbp-danielmblock"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katie Dennis"
+      person_id: "62748"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -848,12 +941,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Performer | Jane Bodle | Understudy/Swing |
 | Standby for Lesley Ann Warren | Jane Summerhays | Understudy/Swing |
 | Standby for Margaret Whiting | Denise Lor | Understudy/Swing |
 | Swing | Bill Szobody | Understudy/Swing |
 | Swing | Deborah Yates | Understudy/Swing |
 | Swing | Jeffry Denman | Understudy/Swing |
 | Swing | Jody Ripplinger | Understudy/Swing |
+| Understudy/Swing | Mary Ellen Stuart | Understudy/Swing |
+| Understudy/Swing | Sean Palmer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -875,10 +971,12 @@ No guest appearances recorded.
 | Assistant Musical Supervisor | Jan Rosenberg |
 | Associate Conductor | Grant Sturiale |
 | Conductor | Bryan Louiselle |
+| Music orchestrated by | Dick Lieb |
 | Musical Director | Bryan Louiselle |
 | Musical Supervisor | Donald Pippin |
 | Orchestrations | Dick Lieb |
 | Vocal Arrangements | Bryan Louiselle, Donald Pippin |
+| Vocal arrangements by | Bryan Louiselle, Donald Pippin |
 | associate conductor | Grant Sturiale |
 | composer/lyricist | Richard A Whiting |
 | dance music arranger | Jeanine Tesori |
@@ -901,17 +999,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Susan Ruddie, Thom Heyer |
-| Assistant Scenic Design | Zhanna Gurvich |
+| Assistant Scenic Design | Deborah Griboff, Zhanna Gurvich |
 | Associate Costume Design | Marcia K McDonald |
 | Associate Lighting Design | Benjamin Pearcy |
 | Associate Scenic Design | Andy Warfel |
 | Associate Sound Design | Janet Smith |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Projection Design | Howard Werner |
+| Projection Designer | Howard Werner |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant scenic designer | Zhanna Gurvich |
 | associate scenic designer | Andy Warfel |
 | costume designer | Ann Hould Ward |
@@ -934,7 +1038,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Russek Advertising |
+| Advertising | Russek Advertising, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jack Gianino, Rachel Swenson |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Joka Kops |
@@ -958,7 +1062,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Peter Donovan |
 | Drums | Tony Tedesco |
-| French Horn | Javier Gandara, Kate Dennis |
+| French Horn | Javier Gandara, Kate Dennis, Katie Dennis |
 | Guitar | Robbie Kirshoff |
 | Harp | Nancy Brennand |
 | Member of John Pizzarelli Trio - Bass | Martin Pizzarelli |
@@ -966,9 +1070,11 @@ No guest appearances recorded.
 | Member of John Pizzarelli Trio - Piano | Ray Kennedy |
 | Percussion | Ed Shea |
 | Piano | Grant Sturiale |
-| Reeds | Andrew Sterman, Dan Block, Dennis Anderson, Robert Eldridge, Scott Shachter |
+| Reeds | Andrew Sterman, Dan Block, Daniel M. Block, Dennis Anderson, Robert Eldridge, Scott Shachter |
 | Trombone | George Gesslein, John Fedchock, Rock Ciccarone |
+| Trombones | George Gesslein, John Fedchock, Rock Ciccarone |
 | Trumpet | Jon Owens, Larry Lunetta, Robert Millikan |
+| Trumpets | Jon Owens, Larry Lunetta, Robert Millikan |
 | bass | Peter Donovan |
 | drums | Tony Tedesco |
 | french horn | Javier Gandara |
@@ -1056,5 +1162,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dream (musical)](https://en.wikipedia.org/wiki/Dream_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dream-4743): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

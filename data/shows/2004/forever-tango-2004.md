@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Mariela Franganillo"
+      person_id: "ibdbp-marielafranganillo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -342,6 +349,26 @@ people:
       role: "Make-Up Design"
       name: "Jean Luc Don Vito"
       person_id: "53833"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Luis Bravo"
+      person_id: "70121"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Argemira Affonso"
+      person_id: "6507"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mike Miller"
+      person_id: "79619"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
   producers:
     - role: "producer"
       name: "Jack Utsick Presents"
@@ -401,6 +428,9 @@ people:
     - role: "Marketing"
       name: "Renee Miller Mutchnik"
       person_id: "92212"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
   orchestra:
     - instrument: "viola"
       performer: "Alexander Sechkin"
@@ -453,6 +483,10 @@ people:
     - instrument: "Violin"
       performer: "Abraham Becker"
       person_id: "pbp-abrahambecker"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Gustavo Casenave"
+      person_id: "42291"
       chair: null
   replacements: []
   guest_appearances: []
@@ -636,6 +670,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Nora Robles |
 | Dancer | Pedro Calveyra |
 | Dancer | Sandra Bootz |
+| Dancer | Mariela Franganillo |
 | Singer | Carlos Morel |
 | Singer | Miguel Velázquez |
 
@@ -673,10 +708,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miro Affonso |
+| Costume Designer | Argemira Affonso |
 | Hair Design | Jean Luc Don Vito |
+| Hair Designer | Jean Luc Don Vito |
 | Lighting Design | Luis Bravo |
+| Lighting Designer | Luis Bravo |
 | Make-Up Design | Jean Luc Don Vito |
+| Make-up Designer | Jean Luc Don Vito |
 | Sound Design | Mike Miller |
+| Sound Designer | Mike Miller |
 | costume designer | Argemira Affonso |
 | hair designer | Jean Luc Don Vito |
 | lighting designer | Luis Bravo |
@@ -697,7 +737,7 @@ No music credits recorded.
 | General Manager | Mary Evelyn Card |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | Renee Miller Mutchnik |
-| Press Representative | Carrie Friedman, Don Summa, Rick Miramontez, Tom D'Ambrosio |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
 | Production Manager | Carlos Diaz |
 | Stage Manager | Jorge González |
 | company manager | Oscar Leguizamón |
@@ -714,6 +754,7 @@ No music credits recorded.
 | Bass | Pablo Motta |
 | Cello | Patricio Villarejo |
 | Keyboard | Gustavo Casenave |
+| Keyboards | Gustavo Casenave |
 | Piano | Jorge Vernieri |
 | Viola | Alexander Sechkin |
 | Violin | Abraham Becker, Rodion Boshoer |
@@ -781,4 +822,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/forever-tango-shubert-theatre-vault-0000010463): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forever-tango-382362): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

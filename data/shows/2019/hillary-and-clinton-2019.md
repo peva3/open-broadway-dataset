@@ -94,6 +94,10 @@ people:
       role: "Playwright"
       name: "Lucas Hnath"
       person_id: "69739"
+    - department: "writing"
+      role: "Writer"
+      name: "Lucas Hnath"
+      person_id: "69739"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -146,6 +150,38 @@ people:
       role: "Associate Sound Designer"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Chloe Lamford"
+      person_id: "17648"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Arsenault"
+      person_id: "ibdbp-davidarsenault"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
   producers:
     - role: "producer"
       name: "Candy Spelling"
@@ -195,6 +231,9 @@ people:
     - role: "Associate Producer"
       name: "Jillian Robbins"
       person_id: "55428"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
   crew:
     - role: "Casting"
       name: "Caparelliotis Casting"
@@ -232,6 +271,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,10 +459,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -486,14 +537,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Richard Schurkamp |
 | Associate Costume Designer | Richard Schurkamp |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Design | David Arsenault |
 | Associate Scenic Designer | David L. Arsenault |
+| Associate Sound Design | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Design | Rita Ryack |
+| Costume Designer | Rita Ryack |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Scenic Design | Chloe Lamford |
+| Scenic Designer | Chloe Lamford |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | lighting designer | Hugh Vanstone |
 | set designer | Chloe Lamford |
 | sound designer | Leon Rothenberg |
@@ -504,7 +563,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Adam Rodner, Bob Boyett, Candy Spelling, Eli Bush, James L Nederlander, John Gore Organization, Len Blavatnik, Scott Rudin, Tom Miller, True Love Productions |
+| Producer | Adam Rodner, Bob Boyett, Candy Spelling, Eli Bush, James L Nederlander, John Gore Organization, Len Blavatnik, Scott Rudin, The John Gore Organization, Tom Miller, True Love Productions |
 | associate producer | Jillian Robbins |
 | producer | Candy Spelling |
 
@@ -512,13 +571,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Celina Lam |
 | Casting | Caparelliotis Casting |
 | Company Manager | Christopher Taggart |
 | General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Marie Bshara, Rick Miramontez |
+| Press Representative | DKC/O&M, Marie Bshara, Rick Miramontez |
+| Production Manager | Aurora Productions |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Devin Day |
@@ -584,6 +644,7 @@ The play takes place in an alternate universe and centers on a woman named Hilla
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hillary and Clinton](https://en.wikipedia.org/wiki/Hillary_and_Clinton) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hillary-and-clintonjohn-golden-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hillary-and-clinton-520344): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

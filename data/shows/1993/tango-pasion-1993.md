@@ -236,6 +236,14 @@ people:
       role: "Music Orchestrations"
       name: "Luis Stazo"
       person_id: "70145"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "José Libertella"
+      person_id: "pbp-joselibertella"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luis Stazo"
+      person_id: "70145"
     - department: "direction"
       role: "choreographer"
       name: "Hector Zaraspe"
@@ -248,6 +256,10 @@ people:
       role: "Artistic Director"
       name: "Arnold Mittelman"
       person_id: "pbp-arnoldmittelman"
+    - department: "direction"
+      role: "Tango duets are based on original choreography of"
+      name: "The Dancing Couples"
+      person_id: "ibdbp-thedancingcouples"
     - department: "design"
       role: "sound designer"
       name: "Jan Nebozenko"
@@ -284,6 +296,26 @@ people:
       role: "Sound Design"
       name: "Jan Nebozenko"
       person_id: "52422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dawn Chiang"
+      person_id: "22479"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Irving Schwartz"
@@ -306,6 +338,9 @@ people:
     - role: "Producer"
       name: "Concert Productions International"
       person_id: "pbp-concertproductionsinternational"
+    - role: "Executive Producer"
+      name: "Norman Rothstein"
+      person_id: "ibdbp-normanrothstein"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -343,6 +378,12 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Manager"
+      name: "Norman Rothstein & Associates, Inc."
+      person_id: "ibdbp-normanrothsteinassociatesinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Bass"
       performer: "Osvaldo Aulicino"
@@ -367,6 +408,30 @@ people:
     - instrument: "Violin"
       performer: "Mario Abramovich"
       person_id: "pbp-marioabramovich"
+      chair: null
+    - instrument: "The Sexteto Mayor - Violin"
+      performer: "Mario Abramovich"
+      person_id: "pbp-marioabramovich"
+      chair: null
+    - instrument: "The Sexteto Mayor - Violin"
+      performer: "Eduardo Walczak"
+      person_id: "27629"
+      chair: null
+    - instrument: "The Sexteto Mayor - Piano"
+      performer: "Oscar Palermo"
+      person_id: "86254"
+      chair: null
+    - instrument: "The Sexteto Mayor - Bass"
+      performer: "Osvaldo Aulicino"
+      person_id: "86296"
+      chair: null
+    - instrument: "Musician - Keyboards, Synthesizer"
+      performer: "Juan Zunini"
+      person_id: "pbp-juanzunini"
+      chair: null
+    - instrument: "Musician - Percussion"
+      performer: "Jorge Orlando"
+      person_id: "pbp-jorgeorlando"
       chair: null
   replacements: []
   guest_appearances: []
@@ -553,6 +618,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | José Libertella, Luis Stazo |
+| Music orchestrated by | José Libertella, Luis Stazo |
 | Musical Director | José Libertella, Luis Stazo |
 | musical director | Luis Stazo |
 
@@ -562,6 +628,7 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director | Arnold Mittelman |
 | Choreographer | Hector Zaraspe |
+| Tango duets are based on original choreography of | The Dancing Couples |
 | choreographer | Hector Zaraspe |
 
 ## Design
@@ -569,9 +636,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Falabella |
+| Costume Designer | John Falabella |
 | Lighting Design | Dawn Chiang, Richard Pilbrow |
+| Lighting Designer | Dawn Chiang, Richard Pilbrow |
 | Scenic Design | John Falabella |
+| Scenic Designer | John Falabella |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | costume designer | John Falabella |
 | lighting designer | Richard Pilbrow |
 | logo designer | Ricardo Carpani |
@@ -581,7 +652,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Norman E Rothstein |
+| Executive Producer | Norman E Rothstein, Norman Rothstein |
 | Producer | Concert Productions International, Donald K Donald, Irving Schwartz, Mel Howard |
 | executive producer | Norman E Rothstein |
 | producer | Irving Schwartz |
@@ -592,8 +663,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Company Manager | Julie Crosby |
-| General Manager | Norman Rothstein &amp; Associates, Inc. |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Norman Rothstein & Associates, Inc., Norman Rothstein &amp; Associates, Inc. |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -609,8 +680,13 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Osvaldo Aulicino |
 | Keyboard | Juan Zunini |
+| Musician - Keyboards, Synthesizer | Juan Zunini |
+| Musician - Percussion | Jorge Orlando |
 | Percussion | Jorge Orlando |
 | Piano | Oscar Palermo |
+| The Sexteto Mayor - Bass | Osvaldo Aulicino |
+| The Sexteto Mayor - Piano | Oscar Palermo |
+| The Sexteto Mayor - Violin | Eduardo Walczak, Mario Abramovich |
 | Violin | Eduardo Walczak, Mario Abramovich |
 
 ## Other Credits
@@ -679,5 +755,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tango-pasion-4567): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -242,6 +242,58 @@ people:
       role: "Associate Hair Designer"
       name: "Sabana Majeed"
       person_id: "pbp-sabanamajeed"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Patrick LaChance"
+      person_id: "87216"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Shannon Slaton"
+      person_id: "99500"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Sabana Majeed"
+      person_id: "pbp-sabanamajeed"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mark Koss"
+      person_id: "pbp-markkoss"
+    - department: "design"
+      role: "Makeup Consultant"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
   producers:
     - role: "producer (senior vice president, jujamcyn theaters)"
       name: "Jack Viertel"
@@ -294,6 +346,15 @@ people:
     - role: "Executive Producer"
       name: "Red Awning"
       person_id: "91923"
+    - role: "Producer"
+      name: "Spencer Ross"
+      person_id: "ibdbp-spencerross"
+    - role: "Producer"
+      name: "AC Orange Entertainment LTD"
+      person_id: "ibdbp-acorangeentertainmentltd"
+    - role: "Executive Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -343,6 +404,21 @@ people:
     - role: "Press Representative"
       name: "Collin Yarusso"
       person_id: "pbp-collinyarusso"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
+      name: "Jereme Kyle Lewis"
+      person_id: "pbp-jeremekylelewis"
+    - role: "Casting"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Marketing, Content and Community"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -679,10 +755,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -771,13 +847,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mark Koss |
 | Assistant Costume Designer | Mark Koss |
+| Associate Costume Design | Tricia Barsamian |
+| Associate Hair Design | Sabana Majeed |
 | Associate Hair Designer | Sabana Majeed |
+| Associate Lighting Design | Kirk Fitzgerald |
+| Associate Scenic Design | Tim McMath |
+| Associate Sound Design | Patrick LaChance, Shannon Slaton |
 | Associate Sound Designer | Patrick LaChance, Shannon Slaton |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
+| Makeup Consultant | Milagros Medina Cerdeira |
+| Scenic Designer | David Zinn |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Susan Hilferty |
 | hair designer | Josh Marquette |
 | lighting designer | Justin Townsend |
@@ -788,8 +876,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Red Awning |
-| Producer | A.C. Orange International, Bruce Robert Harris and Jack W. Batman, Daryl Roth, Eric Falkenstein, Grove Entertainment, Harbor Entertainment, Joe Everett Michaels/Robert F. Ryan, Jordan Roth, Jujamcyn Theaters, Spencer B. Ross, Stephanie P McClelland |
+| Executive Producer | Nicole Kastrinos, Red Awning |
+| Producer | A.C. Orange International, AC Orange Entertainment LTD, Bruce Robert Harris and Jack W. Batman, Daryl Roth, Eric Falkenstein, Grove Entertainment, Harbor Entertainment, Joe Everett Michaels/Robert F. Ryan, Jordan Roth, Jujamcyn Theaters, Spencer B. Ross, Spencer Ross, Stephanie P McClelland |
 | executive producer | Nicole Kastrinos |
 | producer | Robert Ryan |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -802,12 +890,15 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Jereme Kyle Lewis |
-| Casting | Adam Caldwell, Telsey + Company |
+| Casting | Adam Caldwell, Adam Caldwell, CSA, Telsey + Company |
 | Company Manager | Beverly Edwards, Thom Clay |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Collin Yarusso, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Marketing, Content and Community | Serino Coyne |
+| Press Representative | Collin Yarusso, DKC/O&M, Michael Jorgensen, Rick Miramontez, Scott Braun |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | James FitzSimmons |
+| Stage Manager | Jereme Kyle Lewis |
 | casting | Telsey + Company |
 | company manager | Thom Clay |
 | general manager | Bespoke Theatricals |
@@ -886,6 +977,7 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/present-laughter-510583): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

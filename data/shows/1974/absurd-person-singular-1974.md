@@ -155,6 +155,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ronald"
+      performer: "Dalton Dearborn"
+      person_id: "pbp-daltondearborn"
+      covers: null
+      start: null
+      end: null
+    - character: "Marion"
+      performer: "Martha Randall"
+      person_id: "75152"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane, Eva"
+      performer: "Naomi Riordan"
+      person_id: "83684"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -206,6 +224,18 @@ people:
       role: "Hair Designer"
       name: "Michael of New York"
       person_id: "pbp-michaelofnewyork"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Levino Verna"
+      person_id: "66916"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -219,6 +249,9 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "The Theatre Guild (Philip Langner and Armina Marshall)"
+      person_id: "ibdbp-thetheatreguildphiliplangnerandarminamarshall"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -259,6 +292,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Joe Wolhandler Associates"
+      person_id: "56554"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -432,10 +468,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -495,6 +531,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Eva; Jane; Marion | Marilyn Clark | Understudy/Swing |
 | Geoffrey; Ronald; Sidney | Wayne Carson | Understudy/Swing |
+| Jane, Eva | Naomi Riordan | Understudy/Swing |
+| Marion | Martha Randall | Understudy/Swing |
+| Ronald | Dalton Dearborn | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -524,9 +563,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Levino Verna |
+| Costume Designer | Levino Verna |
 | Hair Designer | Michael of New York |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | costume designer | Levino Verna |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Thomas Skelton |
@@ -536,7 +578,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The John F. Kennedy Center for the Performing Arts, The Theatre Guild |
+| Producer | The John F. Kennedy Center for the Performing Arts, The Theatre Guild, The Theatre Guild (Philip Langner and Armina Marshall) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Michael Codron |
 
@@ -547,7 +589,7 @@ No music credits recorded.
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Casting | Terry Fay |
 | General Manager | Victor Samrock |
-| Press Representative | Joe Wolhandler |
+| Press Representative | Joe Wolhandler, Joe Wolhandler Associates |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
 | advertising | Hy Jacobs |
@@ -613,5 +655,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Absurd Person Singular](https://en.wikipedia.org/wiki/Absurd_Person_Singular) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/absurd-person-singular-3476): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

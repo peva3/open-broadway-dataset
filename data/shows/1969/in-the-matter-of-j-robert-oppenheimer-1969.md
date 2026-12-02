@@ -357,6 +357,18 @@ people:
       role: "Still Projections"
       name: "Peter Wexler"
       person_id: "89474"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Ross"
+      person_id: "19602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -364,6 +376,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "production stage manager"
       name: "Barbara Mae Phillips"
@@ -602,8 +617,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Constance Ross |
+| Costume Designer | Constance Ross |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Peter Wexler |
+| Scenic Designer | Peter Wexler |
 | Still Projections | Eleanor Bunin, Peter Wexler |
 | costume designer | Constance Ross |
 | lighting designer | John Gleason |
@@ -613,7 +631,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -674,4 +692,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/in-the-matter-of-j-robert-oppenheimer-vivian-beaumont-theater-vault-0000011295): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-the-matter-of-j-robert-oppenheimer-2856): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

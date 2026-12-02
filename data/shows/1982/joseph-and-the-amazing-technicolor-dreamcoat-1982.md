@@ -376,6 +376,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Howell Deane"
+      person_id: "pbp-michaelhowelldeane"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Terri Homberg"
+      person_id: "103503"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator"
+      performer: "Dorothy Tancredi"
+      person_id: "ibdbp-dorothytancredi"
+      covers: null
+      start: null
+      end: null
+    - character: "Pharaoh"
+      performer: "Barry Tarallo"
+      person_id: "8598"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -419,8 +449,28 @@ people:
       role: "Musical Supervisor"
       name: "Jeremy Stone"
       person_id: "54757"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Martin Silvestri"
+      person_id: "75365"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jeremy Stone"
+      person_id: "54757"
     - department: "writing"
       role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tim Rice"
       person_id: "104990"
     - department: "direction"
@@ -451,6 +501,14 @@ people:
       role: "Original Choreographey at Ford's Theatre in the U.S."
       name: "Wayne Cilento"
       person_id: "109592"
+    - department: "direction"
+      role: "Originally choreographed at Ford's Theatre in the United States by"
+      name: "Wayne Cilento"
+      person_id: "109592"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Joni Masella"
+      person_id: "59231"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
@@ -495,6 +553,30 @@ people:
       role: "Wig Design"
       name: "Charles LoPresto"
       person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Barry Arnold"
+      person_id: "8507"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Toni Goldin"
+      person_id: "105797"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -535,6 +617,9 @@ people:
     - role: "Associate Producer"
       name: "The Rose"
       person_id: "pbp-therose"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -590,6 +675,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -855,10 +943,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -947,10 +1035,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Jacob | David Asher | Understudy/Swing |
 | Joseph | Doug Voet | Understudy/Swing |
+| Narrator | Dorothy Tancredi | Understudy/Swing |
 | Pharaoh | James Rich | Understudy/Swing |
+| Pharaoh | Barry Tarallo | Understudy/Swing |
 | Potiphar | Kenneth Bryan | Understudy/Swing |
 | Swing | John Ganzer | Understudy/Swing |
 | Swing; Narrator | Rosalyn Rahn | Understudy/Swing |
+| Understudy/Swing | Stephen Bourneuf | Understudy/Swing |
+| Understudy/Swing | Terri Homberg | Understudy/Swing |
+| Understudy/Swing | Michael Howell Deane | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -977,7 +1070,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Allen Cohen, Michael Tornick |
+| Composer | Andrew Lloyd+Webber |
+| Lyricist | Tim Rice |
 | Music Orchestrator | Jeremy Stone, Martin Silvestri |
+| Music orchestrated by | Jeremy Stone, Martin Silvestri |
 | Musical Director | David Friedman |
 | Musical Supervisor | Jeremy Stone, Martin Silvestri |
 | assistant conductor | Allen Cohen |
@@ -988,10 +1084,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Joni Masella |
 | Choreographer | Tony Tanner |
 | Director | Tony Tanner |
 | Original Choreographey at Ford's Theatre in the U.S. | Wayne Cilento |
 | Original Director | Frank Dunlop, The Young Vic |
+| Originally choreographed at Ford's Theatre in the United States by | Wayne Cilento |
 | assistant to the choreographer | Joni Masella |
 | choreographer | Tony Tanner |
 
@@ -999,11 +1097,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Lighting Designer | Toni Goldin |
 | Costume Design | Judith Dolan |
+| Costume Designer | Judith Dolan |
 | Lighting Design | Barry Arnold |
+| Lighting Designer | Barry Arnold |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | Wig Design | Charles LoPresto |
+| Wig Designer | Charles LoPresto |
 | assistant to the lighting designer | Toni Goldin |
 | costume designer | Judith Dolan |
 | lighting designer | Barry Arnold |
@@ -1016,7 +1120,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jean Luskin, Jerome Edson, The Rose, Thomas Pennini |
-| Producer | Gail Berman, Melvyn J. Estrin, Sidney Shlenker, Susan R. Rose, Zev Buffman |
+| Producer | Gail Berman, Melvyn J. Estrin, Sidney Shlenker, Susan R. Rose, Zev Buffman, Zev Bufman |
 | associate producer | "i" The Rose |
 | producer | Sidney Shlenker |
 | producer (by arrangement with) | David Land, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1030,7 +1134,7 @@ No guest appearances recorded.
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Helen V Meier |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Michael Martorella |
 | Stage Manager | John Fennessy |
 | advertising | Jon Wilner |
@@ -1125,5 +1229,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joseph and the Amazing Technicolor Dreamcoat](https://en.wikipedia.org/wiki/Joseph_and_the_Amazing_Technicolor_Dreamcoat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/joseph-and-the-amazing-technicolor-dreamcoat-royale-theatre-vault-0000010209): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/joseph-and-the-amazing-technicolor-dreamcoat-4158): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

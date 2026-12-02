@@ -632,10 +632,22 @@ people:
       role: "Conductor"
       name: "Robert Kreis"
       person_id: "94359"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Crandall Diehl"
@@ -660,6 +672,10 @@ people:
       role: "Musical Staging and Choreography Based on the Original by"
       name: "Hanya Holm"
       person_id: "43141"
+    - department: "direction"
+      role: "Musical Staging and Choreography by"
+      name: "Crandall Diehl"
+      person_id: "20013"
     - department: "design"
       role: "costume designer"
       name: "Cecil Beaton"
@@ -700,6 +716,30 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "associate producer"
       name: "Dome  Cutler Herman"
@@ -719,6 +759,12 @@ people:
     - role: "Associate Producer"
       name: "Dome Productions"
       person_id: "pbp-domeproductions"
+    - role: "Associate Producer"
+      name: "Dome  Cutler Herman"
+      person_id: "23860"
+    - role: "Assistant to the Producer"
+      name: "Ruthann M Barshop"
+      person_id: "97502"
   crew:
     - role: "general manager"
       name: "Arthur Anagnostou"
@@ -783,6 +829,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -992,7 +1041,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Frederick Loewe |
 | Conductor | Robert Kreis |
+| Lyricist | Alan Jay Lerner |
 | Musical Director | Franz Allers |
 | composer | Frederick Loewe |
 | conductor | Robert Kreis |
@@ -1007,6 +1058,7 @@ No guest appearances recorded.
 | Director | Patrick Garland |
 | Musical Staging and Choreography | Crandall Diehl |
 | Musical Staging and Choreography Based on the Original by | Hanya Holm |
+| Musical Staging and Choreography by | Crandall Diehl |
 | choreographer | Hanya Holm |
 | choreographer (recreation) | Crandall Diehl |
 | director | Patrick Garland |
@@ -1017,10 +1069,15 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Costume Design | John David Ridge |
 | Costume Design | Cecil Beaton |
+| Costume Designer | Cecil Beaton, John David Ridge |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | John McClure |
+| Sound Designer | John McClure |
 | costume designer | Cecil Beaton |
 | costume designer (co-costume designer) | John David Ridge |
 | hair and wig designer | Paul Huntley |
@@ -1030,7 +1087,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Dome Productions |
+| Assistant to the Producer | Ruthann M Barshop |
+| Associate Producer | Dome  Cutler Herman, Dome Productions |
 | Producer | Don Gregory, Mike Merrick |
 | assistant to the producer | Ruthann M Barshop |
 | associate producer | Dome  Cutler Herman |
@@ -1047,7 +1105,7 @@ No guest appearances recorded.
 | Company Manager | Martin Cohen |
 | General Manager | Arthur Anagnostou |
 | General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Stage Manager | Jack Welles, William Weaver |
 | advertising | Lawrence Weiner And Associates |
 | assistant company manager | Kathryn Frawley |
@@ -1127,4 +1185,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/my-fair-lady-uris-theatre-vault-0000011053): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fair-lady-4129): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

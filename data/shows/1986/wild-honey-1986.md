@@ -204,6 +204,10 @@ people:
       role: "Incidental Music"
       name: "Dominic Muldowney"
       person_id: "23875"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dominic Muldowney"
+      person_id: "23875"
     - department: "writing"
       role: "playwright"
       name: "Michael Frayn"
@@ -252,6 +256,26 @@ people:
       role: "Ms. Walker's Make-Up"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Ms. Walker's Hair by"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Ms. Walker's Make-Up by"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -283,6 +307,9 @@ people:
     - role: "Producer"
       name: "Anita Waxman"
       person_id: "5162"
+    - role: "Producer"
+      name: "Jujamcyn Theaters (under the direction of Richard G. Wolff, President)"
+      person_id: "ibdbp-jujamcyntheatersunderthedirectionofrichardgwolffpresident"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -332,6 +359,21 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Company Manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,10 +531,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -575,6 +617,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Dominic Muldowney |
+| Incidental music by | Dominic Muldowney |
 | composer (incidental music) | Dominic Muldowney |
 
 ## Direction and Choreography
@@ -589,10 +632,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Deirdre Clancy |
+| Costume Designer | Deirdre Clancy |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Ms. Walker's Hair | J Roy Helland |
+| Ms. Walker's Hair by | J Roy Helland |
 | Ms. Walker's Make-Up | J Roy Helland |
+| Ms. Walker's Make-Up by | J Roy Helland |
 | Scenic Design | John Gunter |
+| Scenic Designer | John Gunter |
 | costume designer | Deirdre Clancy |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Gunter |
@@ -601,7 +649,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Waxman, Anita Waxman, Douglas Urbanski, Duncan C Weldon, Jerome Minskoff, Jujamcyn Theaters, Karl Allison, Robert Fryer |
+| Producer | Albert Waxman, Anita Waxman, Douglas Urbanski, Duncan C Weldon, Jerome Minskoff, Jujamcyn Theaters, Jujamcyn Theaters (under the direction of Richard G. Wolff, President), Karl Allison, Robert Fryer |
 | producer | Duncan C Weldon |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -609,13 +657,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Arthur Gaffin |
 | Casting | Howard Feuer |
-| Company Manager | Tom Santopietro |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
-| Production Stage Manager | Robert L Borod |
+| Company Manager | Thomas P Santopietro, Tom Santopietro |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Joseph Cappelli |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Arthur Gaffin |
@@ -694,6 +742,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wild Honey (play)](https://en.wikipedia.org/wiki/Wild_Honey_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wild-honey-4435): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

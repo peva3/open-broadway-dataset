@@ -146,6 +146,22 @@ people:
       role: "Hair Design"
       name: "Roberto Fernandez"
       person_id: "95099"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Roberto Fernandez"
+      person_id: "95099"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -187,6 +203,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Stage Manager"
+      name: "Maxine Taylor"
+      person_id: "77515"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,9 +333,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Roberto Fernandez |
+| Hair Designer | Roberto Fernandez |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Theoni V Aldredge |
 | hair designer | Roberto Fernandez |
 | lighting designer | Martin Aronstein |
@@ -330,11 +356,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Susan L Schulman |
 | Production Stage Manager | Randall Brooks |
+| Stage Manager | Maxine Taylor |
 | advertising | Blaine Thompson |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
@@ -388,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-american-millionaire-3327): opening-night credits, orchestra and understudies.

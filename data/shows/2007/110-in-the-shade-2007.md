@@ -164,6 +164,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vivian Lorraine Taylor"
+      performer: "Valisia Lekae Little"
+      person_id: "ibdbp-valisialekaelittle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Matt Wall"
@@ -213,6 +220,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Snookie"
+      performer: "Valisia Lekae Little"
+      person_id: "ibdbp-valisialekaelittle"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -256,8 +269,28 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Composer"
+      name: "Harvey Schmidt"
+      person_id: "44594"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Dance music arranged by"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "source material (based on play)"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Book Writer"
       name: "N Richard Nash"
       person_id: "83265"
     - department: "direction"
@@ -360,6 +393,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "associate lighting designer"
       name: "Ben Krall"
@@ -456,6 +497,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Caroline Chao"
       person_id: "14905"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Phillip Scott Peglow"
+      person_id: "ibdbp-phillipscottpeglow"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -521,6 +590,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Assistant Stage Manager"
+      name: "Dan da Silva"
+      person_id: "20776"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Ediem"
@@ -926,10 +1004,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -984,6 +1062,7 @@ No pre-Broadway engagement recorded.
 | Snookie | Carla Duren |
 | Starbuck | Steve Kazee |
 | Vivian Lorraine Taylor | Valisia LeKae |
+| Vivian Lorraine Taylor | Valisia Lekae Little |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -996,6 +1075,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lizzie Curry | Colleen Fitzpatrick | Understudy/Swing |
 | Noah Curry | Devin Richards | Understudy/Swing |
 | Snookie | Valisia LeKae | Understudy/Swing |
+| Snookie | Valisia Lekae Little | Understudy/Swing |
 | Starbuck | Will Swenson | Understudy/Swing |
 | Swing | Mamie Parris | Understudy/Swing |
 | Swing | Matt Wall | Understudy/Swing |
@@ -1013,8 +1093,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Mark Mitchell |
+| Composer | Harvey Schmidt |
 | Conductor | Paul Gemignani |
 | Dance Music Arrangements | David Krane |
+| Dance music arranged by | David Krane |
+| Lyricist | Tom Jones |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
 | composer | Harvey Schmidt |
@@ -1036,9 +1120,11 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -1063,13 +1149,18 @@ No guest appearances recorded.
 | Assistant to the Scenic Designer | Kanae Heike |
 | Associate Costume Design | Matthew Pachtman |
 | Associate Lighting Design | Ben Krall |
-| Associate Scenic Design | Jenny Sawyers |
-| Associate Sound Design | Phillip Peglow |
+| Associate Scenic Design | Jenny B Sawyers, Jenny Sawyers |
+| Associate Sound Design | Phillip Peglow, Phillip Scott Peglow |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Make-Up Design | Angelina Avallone |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Tom Watson |
 | assistant lighting designer | Caroline Chao |
 | assistant scenic designer | Tobin Ost |
@@ -1093,11 +1184,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Dave Solomon |
-| Assistant Stage Manager | Daniel Da Silva |
+| Assistant Stage Manager | Dan da Silva, Daniel Da Silva |
 | Company Manager | Nancy Mulliner |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -1225,6 +1317,7 @@ As twilight approaches, lovers still haunt the picnic grounds. Starbuck is there
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [110 in the Shade](https://en.wikipedia.org/wiki/110_in_the_Shade) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/110-in-the-shade-studio-54-vault-0000004920): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/110-in-the-shade-423558): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

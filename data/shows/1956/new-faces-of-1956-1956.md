@@ -479,6 +479,38 @@ people:
       role: "Orchestrations"
       name: "Joe Glover"
       person_id: "56331"
+    - department: "music"
+      role: "Composer"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "music"
+      role: "Composer"
+      name: "John Rox"
+      person_id: "pbp-johnrox"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Siegel"
+      person_id: "7305"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Albert Sendrey"
+      person_id: "2238"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Joe Glover"
+      person_id: "56331"
     - department: "writing"
       role: "director (sketches director)"
       name: "Paul Lynde"
@@ -519,6 +551,38 @@ people:
       role: "\"Twenty Years in the Blackboard Jungle\" sketch"
       name: "Barry Blitzer"
       person_id: "pbp-barryblitzer"
+    - department: "writing"
+      role: "\"Stars in the Rough,\" \"Steady Edna,\" \"Darts\" sketches by"
+      name: "Paul Lynde"
+      person_id: "87795"
+    - department: "writing"
+      role: "\"The Broken Kimona\" sketch by"
+      name: "Richard Maury"
+      person_id: "92965"
+    - department: "writing"
+      role: "\"A Canful of Trash\" sketch by"
+      name: "Louis Botto"
+      person_id: "pbp-louisbotto"
+    - department: "writing"
+      role: "\"Madame Interpreter\" sketch by"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "\"Madame Interpreter\" sketch by"
+      name: "Danny Simon"
+      person_id: "21206"
+    - department: "writing"
+      role: "\"Twenty Years in the Blackboard Jungle\" sketch by"
+      name: "Terry Ryan"
+      person_id: "pbp-terryryan"
+    - department: "writing"
+      role: "\"Twenty Years in the Blackboard Jungle\" sketch by"
+      name: "Barry Blitzer"
+      person_id: "pbp-barryblitzer"
+    - department: "writing"
+      role: "Sketches directed by"
+      name: "Paul Lynde"
+      person_id: "87795"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Peter Conlow"
@@ -527,6 +591,10 @@ people:
       role: "Musical Numbers Staging and Direction"
       name: "David Tihmar"
       person_id: "pbp-davidtihmar"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Peter Conlow"
+      person_id: "89075"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -549,6 +617,18 @@ people:
       person_id: "104357"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -607,6 +687,15 @@ people:
     - role: "Press Assistant"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "General Manager"
+      name: "JH Del Bondio"
+      person_id: "49908"
+    - role: "Production Stage Manager"
+      name: "Morty Halpern"
+      person_id: "81961"
+    - role: "Associate Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -770,6 +859,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Siegel, Dean Fuller, John Rox |
+| Lyricist | June Carroll, Marshall Barer |
+| Music orchestrated by | Albert Sendrey, Joe Glover, Ted Royal |
 | Musical Director | Anton Coppola, Jay Blackton |
 | Orchestrations | Albert Sendrey, Joe Glover, Ted Royal |
 | lyricist | Sid Silvers |
@@ -779,6 +871,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Peter Conlow |
 | Musical Numbers Staging and Direction | David Tihmar |
 | assistant to the choreographer | Peter Conlow |
 
@@ -787,8 +880,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Thomas Becher |
+| Costume Designer | Thomas Becher |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Thomas Becher |
 | lighting designer | Peggy Clark |
 | scenic designer | Peter Larkin |
@@ -806,11 +902,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Bill O'Brien |
-| Associate Press Representative | Bob Ullman |
-| General Manager | John H. Del Bondio |
+| Associate Press Representative | Bob Ullman, Robert Ullman |
+| General Manager | JH Del Bondio, John H. Del Bondio |
 | National Press Representative | Bill Doll |
 | Press Assistant | Seymour Krawitz |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer V Halpern, Morty Halpern |
 | Stage Manager | Leonard Auerbach |
 | assistant stage manager | Bill O'Brien |
 | associate press representative | Robert Ullman |
@@ -887,3 +983,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/new-faces-of-1956-2418): opening-night credits, orchestra and understudies.

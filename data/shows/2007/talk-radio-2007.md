@@ -236,6 +236,10 @@ people:
       role: "Playwright"
       name: "Eric Bogosian"
       person_id: "31116"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Bogosian"
+      person_id: "31116"
     - department: "direction"
       role: "assistant director"
       name: "Jose Zayas"
@@ -316,6 +320,38 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ben Krall"
       person_id: "9236"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Krall"
+      person_id: "9236"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -380,6 +416,15 @@ people:
     - role: "Original Producer"
       name: "Portland Center for Visual Arts"
       person_id: "pbp-portlandcenterforvisualarts"
+    - role: "Producer"
+      name: "Mary Lu Roffe/Mort Swinsky"
+      person_id: "ibdbp-maryluroffemortswinsky"
+    - role: "Producer"
+      name: "Terri & Timothy Childs/StyleFour Productions"
+      person_id: "ibdbp-territimothychildsstylefourproductions"
+    - role: "Producer"
+      name: "Irving Welzer/Herb Blodgett"
+      person_id: "ibdbp-irvingwelzerherbblodgett"
   crew:
     - role: "general manager"
       name: "Albert Poland"
@@ -431,7 +476,7 @@ people:
       person_id: "48451"
     - role: "General Press Representative"
       name: "Mark Barber"
-      person_id: "pbp-markbarber"
+      person_id: "ibdbp-markbarber"
     - role: "General Press Representative"
       name: "Matt Greenstein"
       person_id: "pbp-mattgreenstein"
@@ -447,6 +492,33 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Website Design/Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design/Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design/Marketing"
+      name: "Steve Tate"
+      person_id: "101602"
+    - role: "Press Associate"
+      name: "Mark Barber"
+      person_id: "ibdbp-markbarber"
+    - role: "Press Associate"
+      name: "Matt Greenstein"
+      person_id: "pbp-mattgreenstein"
+    - role: "Press Associate"
+      name: "Nicole Lee"
+      person_id: "pbp-nicolelee"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -718,10 +790,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -818,14 +890,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Krall |
 | Assistant Lighting Designer | Ben Krall |
+| Assistant Scenic Design | Rachel Nemec |
 | Assistant Set Designer | Rachel Nemec |
+| Associate Costume Design | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
+| Associate Sound Design | Jeremy Lee |
 | Associate Sound Designer | Jeremy Lee |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
 | Sound Design | Richard Woodbury |
+| Sound Designer | Richard Woodbury |
 | assistant lighting designer | Ben Krall |
 | assistant scenic designer | Rachel Nemec |
 | associate costume designer | Bobby Tilley |
@@ -840,7 +920,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Portland Center for Visual Arts |
-| Producer | Francis Finlay, Herb Blodgett, Irving Welzer, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri B. Childs, Timothy Childs |
+| Producer | Francis Finlay, Herb Blodgett, Irving Welzer, Irving Welzer/Herb Blodgett, JAM Theatricals, James Fuld Jr., James Riley, Jeffrey Richards, Jerry Frankel, Judith Hansen, Mary Lu Roffe, Mary Lu Roffe/Mort Swinsky, Morton Swinsky, Patty Ann Lacerte, Ronald Frankel, Sheldon Stein, Steve Green, StylesFour Productions, Terri & Timothy Childs/StyleFour Productions, Terri B. Childs, Timothy Childs |
 | producer | Irving Welzer |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -848,15 +928,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Telsey + Company |
 | Company Manager | Daniel Kuney |
 | General Manager | Albert Poland |
 | General Press Representative | Elon Rutberg, Irene Gandy, Jeffrey Richards Associates, Mark Barber, Matt Greenstein, Nicole Lee |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Associate | Elon Rutberg, Mark Barber, Matt Greenstein, Nicole Lee |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Matthew Farrell |
 | Web Design/Web Marketing | Situation Interactive |
+| Website Design/Marketing | Damian Bazadona, Situation Marketing, Steve Tate |
 | advertising | Inc. Serino Coyne |
 | casting | Bernard Telsey |
 | company manager | Daniel Kuney |
@@ -941,6 +1023,7 @@ The story follows Barry Champlain, a Cleveland-area shock jock, on the eve of hi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Talk Radio (play)](https://en.wikipedia.org/wiki/Talk_Radio_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/talk-radio-448819): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

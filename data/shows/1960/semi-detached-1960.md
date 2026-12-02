@@ -172,6 +172,18 @@ people:
       role: "Lighting Design"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -201,6 +213,9 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,8 +353,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Helene Pons |
 | lighting designer | Klaus Holm |
 | scenic designer | Boris Aronson |
@@ -356,7 +374,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press | James D Proctor |
-| Press Representative | Merle Debuskey |
+| Press Representative | James D Proctor, Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach |
 | Stage Manager | Norman Shelly |
 | press representative | James D Proctor |
@@ -403,3 +421,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Semi-Detached (play)](https://en.wikipedia.org/wiki/Semi-Detached_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/semi-detached-2193): opening-night credits, orchestra and understudies.

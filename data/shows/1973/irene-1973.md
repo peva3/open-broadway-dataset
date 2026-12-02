@@ -437,6 +437,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. O'Dare"
+      performer: "Mary McCarty"
+      person_id: "76080"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen McFudd"
+      performer: "Arlene Columbo"
+      person_id: "6565"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen McFudd"
+      performer: "Jean Even"
+      person_id: "53541"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Burke"
+      performer: "Bette Glenn"
+      person_id: "pbp-betteglenn"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene O'Dare"
+      performer: "Pamela Peadon"
+      person_id: "86669"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald Marshall"
+      performer: "Donegan Smith"
+      person_id: "24418"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -472,12 +508,40 @@ people:
       role: "Incidental Music"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Tierney"
+      person_id: "44457"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joseph McCarthy"
+      person_id: "59831"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "writing"
       role: "bookwriter"
       name: "Hugh Wheeler"
       person_id: "47748"
     - department: "writing"
       role: "Book from an adaptation"
+      name: "Harry Rigby"
+      person_id: "44342"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book from an adaptation by"
       name: "Harry Rigby"
       person_id: "44342"
     - department: "direction"
@@ -532,6 +596,22 @@ people:
       role: "Casting Director"
       name: "Wendy Mackenzie"
       person_id: "109700"
+    - department: "direction"
+      role: "Minskoff Theatre Managing Director"
+      name: "Albert W Selden"
+      person_id: "2276"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mary Ann Niles"
+      person_id: "75546"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "David Evans"
+      person_id: "21713"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -584,6 +664,30 @@ people:
       role: "Debbie Reynolds' hairstyles"
       name: "Pinky Babajian"
       person_id: "pbp-pinkybabajian"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Alloy"
+      person_id: "105832"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Nicholas Guerico"
+      person_id: "84570"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Hairstyles"
+      name: "Masarone"
+      person_id: "76420"
+    - department: "design"
+      role: "Debbie Reynolds' hairstyles by"
+      name: "Pinky Babajian"
+      person_id: "pbp-pinkybabajian"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -606,6 +710,9 @@ people:
     - role: "Producer"
       name: "Jerome Minskoff"
       person_id: "54828"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "company manager"
       name: "G Warren McClane"
@@ -667,6 +774,18 @@ people:
     - role: "Press"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "General Manager"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -921,10 +1040,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1019,12 +1138,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Donald Marshall | Donegan Smith | Understudy/Swing |
 | Donald Marshall | John Hamilton | Understudy/Swing |
 | Emmeline Marshall; Mrs. O'Dare | Justine Johnston | Understudy/Swing |
+| Helen McFudd | Jean Even | Understudy/Swing |
+| Helen McFudd | Arlene Columbo | Understudy/Swing |
 | Helen McFudd | Penny Worth | Understudy/Swing |
 | Irene O'Dare | Janie Sell | Understudy/Swing |
+| Irene O'Dare | Pamela Peadon | Understudy/Swing |
 | Jane Burke | Dorothy Wyn Gehgan | Understudy/Swing |
+| Jane Burke | Bette Glenn | Understudy/Swing |
 | Madame Lucy | Emory Bass | Understudy/Swing |
+| Mrs. O'Dare | Mary McCarty | Understudy/Swing |
 | Ozzie Babson | Bob Freschi | Understudy/Swing |
 
 ## Cast Replacements
@@ -1068,8 +1193,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Wally Harper |
+| Composer | Harry Tierney |
 | Incidental Music | Wally Harper |
+| Incidental music by | Wally Harper |
+| Lyricist | Joseph McCarthy |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | composer | Harry Tierney |
 | dance music arranger | Wally Harper |
 | lyricist | Joe McCarthy |
@@ -1081,8 +1210,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | David Evans, Mary Ann Niles, Tony Stevens |
+| Assistant. to the Choreographer | David Evans, Mary Ann Niles, Tony Stevens |
 | Casting Director | Wendy Mackenzie |
 | Director | Gower Champion, John Gielgud |
+| Minskoff Theatre Managing Director | Albert W Selden |
 | Musical Staging | Peter Gennaro |
 | Technical Director | John Higgins |
 | assistant to the choreographer | Tony Stevens |
@@ -1097,11 +1228,16 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Debbie Reynolds' hairstyles | Pinky Babajian |
+| Debbie Reynolds' hairstyles by | Pinky Babajian |
 | Hair Design | Ted Azar |
-| Hairstyles | Jerry Masarone, Tony Marrero |
+| Hair Designer | Ted Azar |
+| Hairstyles | Jerry Masarone, Masarone, Tony Marrero |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Make-Up Design | Nicholas Guerico |
+| Make-up Designer | Nicholas Guerico |
 | Sound Design | Anthony Alloy |
+| Sound Designer | Tony Alloy |
 | costume designer | Raoul Pène+Du+Bois |
 | hair designer | Ted Azar |
 | lighting designer | David F Segal |
@@ -1114,7 +1250,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Producer | Frank Montalvo |
 | Associate Producer | Steven Beckler |
-| Producer | Albert Selden, Harry Rigby, Jerome Minskoff |
+| Producer | Albert Selden, Albert W Selden, Harry Rigby, Jerome Minskoff |
 | assistant to the producer | Frank Montalvo |
 | producer | Albert W Selden |
 
@@ -1122,14 +1258,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Joe Lorden, Steven Beckler |
 | Company Manager | G Warren McClane |
-| General Press Representative | John Springer, The Merlin Group, Ltd. |
+| General Manager | Walter Fried |
+| General Press Representative | John Springer, John Springer Associates, The Merlin Group, Ltd. |
 | Minskoff Theatre General Manager | Walter Fried |
 | Press | Henry Luhrman |
 | Press Representative | Ruth Cage |
-| Production Stage Manager | James S Gelb |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Robert Schear |
 | advertising | Mike Mones |
 | assistant stage manager | Joe Lorden |
@@ -1229,5 +1366,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irene (musical)](https://en.wikipedia.org/wiki/Irene_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/irene-3182): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

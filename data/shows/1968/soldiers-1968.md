@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bell Bishop of Chichester"
+      performer: "Tony Church"
+      person_id: "ibdbp-tonychurch"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Helen MacDonald"
       performer: "Catherine Ellis"
@@ -209,6 +216,14 @@ people:
       role: "Costume Design"
       name: "Richard Anderson"
       person_id: "92472"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Richard Anderson"
+      person_id: "92472"
   producers:
     - role: "producer (by arrangement with)"
       name: "Kenneth Tynan"
@@ -225,6 +240,9 @@ people:
     - role: "Producer"
       name: "Raphael Silver"
       person_id: "91421"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "production stage manager"
       name: "Daniel Broun"
@@ -330,6 +348,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | An Actor (Kocjan) | James Luisi |
+| Bell Bishop of Chichester | Tony Church |
 | Churchill | John Colicos |
 | Dorland | Colin Fox |
 | Dorland's Son | Richard Monette |
@@ -382,7 +401,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Richard Anderson |
+| Costume Designer | Richard Anderson |
 | Scenic Design | Ralph Koltai |
+| Scenic Designer | Ralph Koltai |
 | costume designer | Richard Anderson |
 | scenic designer | Ralph Koltai |
 
@@ -390,7 +411,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Herman Shumlin, Raphael Silver, Zev Buffman |
+| Producer | Herman Shumlin, Raphael Silver, Zev Buffman, Zev Bufman |
 | producer | Raphael Silver |
 | producer (by arrangement with) | Kenneth Tynan |
 
@@ -443,3 +464,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Soldiers (play)](https://en.wikipedia.org/wiki/Soldiers_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/soldiers-3394): opening-night credits, orchestra and understudies.

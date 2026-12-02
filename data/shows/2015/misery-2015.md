@@ -185,6 +185,58 @@ people:
       role: "Assistant Scenic Designer"
       name: "Amanda Stephens"
       person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair & Wig Design by"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Hair & Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
   producers:
     - role: "associate producer"
       name: "Andrew Welch"
@@ -210,6 +262,9 @@ people:
     - role: "Associate Producer"
       name: "Andrew Welch"
       person_id: "4821"
+    - role: "Producer"
+      name: "Warner Bros. Theatre Ventures"
+      person_id: "ibdbp-warnerbrostheatreventures"
   crew:
     - role: "stage manager"
       name: "Chris De+Camillis"
@@ -259,6 +314,51 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Digital Marketing"
+      name: "Jim Glaub"
+      person_id: "pbp-jimglaub"
+    - role: "Digital Marketing"
+      name: "Erin Daigle"
+      person_id: "ibdbp-erindaigle"
+    - role: "Digital Marketing"
+      name: "Whitney Creighton"
+      person_id: "ibdbp-whitneycreighton"
+    - role: "Digital Marketing"
+      name: "Patrick Mediate"
+      person_id: "pbp-patrickmediate"
+    - role: "Digital Marketing"
+      name: "Eden White"
+      person_id: "ibdbp-edenwhite"
+    - role: "Digital Marketing"
+      name: "Ryun Hobbs"
+      person_id: "ibdbp-ryunhobbs"
+    - role: "Digital Marketing"
+      name: "Alex Diaz"
+      person_id: "ibdbp-alexdiaz"
+    - role: "Digital Marketing"
+      name: "Danielle White"
+      person_id: "ibdbp-daniellewhite"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,10 +530,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -510,16 +610,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair & Wig Design by | Campbell Young Associates, Luc Verschueren |
 | Hair, Wigs and Make-Up | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
+| Make-up Designer | Campbell Young Associates, Luc Verschueren |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | costume designer | Ann Roth |
 | hair and makeup designer | Campbell Young Associates |
 | lighting designer | David Weiner |
@@ -532,7 +643,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Andrew Welch |
-| Producer | Liz Glotzer, Mark Kaufman, Martin Shafer, Raymond Wu, Warner Brothers Theatre Ventures |
+| Producer | Liz Glotzer, Mark Kaufman, Martin Shafer, Raymond Wu, Warner Bros. Theatre Ventures, Warner Brothers Theatre Ventures |
 | associate producer | Andrew Welch |
 | producer | Raymond Wu |
 
@@ -542,12 +653,15 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Associate General Manager | Nina Greene |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Thom Clay |
+| Digital Marketing | Alex Diaz, Danielle White, Eden White, Erin Daigle, Jim Glaub, Patrick Mediate, Ryun Hobbs, Serino Coyne, Whitney Creighton |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
-| Production Stage Manager | Jane Grey-Jones |
+| Marketing | Serino Coyne |
+| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
+| Production Manager | David Benken, Rose Palombo |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Chris De+Camillis |
 | casting | Telsey + Company |
 | production stage manager | Jane Grey |
@@ -626,6 +740,7 @@ Successful romance novelist Paul Sheldon is rescued from a car crash by his 'Num
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Misery (play)](https://en.wikipedia.org/wiki/Misery_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/misery-broadhurst-theatre-vault-0000014136): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/misery-501289): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

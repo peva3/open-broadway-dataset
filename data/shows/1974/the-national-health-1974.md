@@ -268,6 +268,18 @@ people:
       role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Virginia Dancy Webb"
+      person_id: "107846"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -312,6 +324,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Resident Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,10 +467,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -552,8 +573,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Whitney Blausen |
+| Costume Designer | Whitney Blausen |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | Virginia Dancy Webb |
+| Scenic Designer | Virginia Dancy Webb |
 | costume designer | Whitney Blausen |
 | lighting designer | Ronald Wallace |
 | scenic designer | Virginia Dancy Webb |
@@ -569,11 +593,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press | Leo Stern |
+| Press Representative | Leo Stern |
 | Production Stage Manager | Anne Keefe |
+| Resident Stage Manager | Randall Brooks |
 | Stage Manager | Randall Brooks |
 | advertising | Blaine Thompson |
 | company manager | William Conn |
@@ -637,5 +663,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The National Health](https://en.wikipedia.org/wiki/The_National_Health) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-national-health-3477): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

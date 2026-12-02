@@ -414,8 +414,44 @@ people:
       role: "Additional Orchestrations"
       name: "James Sampliner"
       person_id: "52125"
+    - department: "music"
+      role: "Composer"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jason Robert Brown"
+      person_id: "53182"
     - department: "writing"
       role: "bookwriter"
+      name: "Andrew Bergman"
+      person_id: "4646"
+    - department: "writing"
+      role: "Book Writer"
       name: "Andrew Bergman"
       person_id: "4646"
     - department: "direction"
@@ -530,6 +566,66 @@ people:
       role: "Assistant Lighting Designer"
       name: "Nick Flinn"
       person_id: "pbp-nickflinn"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Brian Hemesath"
+      person_id: "12869"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Wig & Hair Designs"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Associate Wig/Hair Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sam Brooks"
+      person_id: "pbp-sambrooks"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Nick Flinn"
+      person_id: "pbp-nickflinn"
   producers:
     - role: "associate producer"
       name: "David Goldyn"
@@ -585,6 +681,9 @@ people:
     - role: "Associate Producer"
       name: "David Goldyn"
       person_id: "21779"
+    - role: "Producer"
+      name: "Susan Dietz & Lenny Beer"
+      person_id: "ibdbp-susandietzlennybeer"
   crew:
     - role: "props supervisor"
       name: "Kathy FabianPropstar"
@@ -636,7 +735,7 @@ people:
       person_id: "100362"
     - role: "Interactive Marketing"
       name: "Damian Bazadona"
-      person_id: "pbp-damianbazadona"
+      person_id: "ibdbp-damianbazadona"
     - role: "Interactive Marketing"
       name: "Eric Bornemann"
       person_id: "pbp-ericbornemann"
@@ -661,6 +760,30 @@ people:
     - role: "Interactive Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Matthew Dicarlo"
+      person_id: "76680"
+    - role: "Props"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Props"
+      name: "Propstar"
+      person_id: "ibdbp-propstar"
+    - role: "Casting"
+      name: "Justin Huff, C.S.A."
+      person_id: "ibdbp-justinhuffcsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano"
       performer: "James Sampliner"
@@ -717,6 +840,18 @@ people:
     - instrument: "Drums"
       performer: "Jamie Eblen"
       person_id: "pbp-jamieeblen"
+      chair: null
+    - instrument: "Violin/Viola"
+      performer: "Monica Davis"
+      person_id: "ibdbp-monicadavis"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Anthony Kadleck"
+      person_id: "6193"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bob Renino"
+      person_id: "12127"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1135,9 +1270,14 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | James Sampliner |
 | Associate Conductor | James Sampliner |
+| Composer | Jason Robert Brown |
 | Conductor | Tom Murray |
+| Lyricist | Jason Robert Brown |
 | Music Director | Tom Murray |
+| Musical Director | Tom Murray |
 | Orchestrations | Charlie Rosen, Don Sebesky, Jason Robert Brown, Larry Blank |
+| Orchestrator | Charlie Rosen, Don Sebesky, Jason Robert Brown, Larry Blank |
+| Vocal arrangements by | Jason Robert Brown |
 | additional orchestrations | Charlie Rosen |
 | composer | Jason Robert Brown |
 | music director | Tom Murray |
@@ -1161,18 +1301,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | China Lee, Sam Brooks |
 | Assistant Costume Designer | China Lee, Sam Brooks |
+| Assistant Lighting Design | Nick Flinn |
 | Assistant Lighting Designer | Nick Flinn |
+| Assistant Scenic Design | Todd Potter |
 | Assistant Scenic Designer | Todd Potter |
 | Associate Hair/Wig Designer | Liz Printz |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Jeremy W Foil |
 | Associate Scenic Designer | Jeremy W Foil |
+| Associate Sound Design | Will Pickens |
 | Associate Sound Designer | Will Pickens |
+| Associate Wig/Hair Designer | Liz Printz |
 | Costume Design | Brian C. Hemesath |
+| Costume Designer | Brian Hemesath |
 | Hair and Wig Design | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
+| Projection Designer | Anna Louizos |
 | Scenic & Projection Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Drew Levy, Scott Lehrer |
+| Sound Designer | Drew Levy, Scott Lehrer |
+| Wig & Hair Designs | Charles G LaPointe |
 | costume design | Brian Hemesath |
 | hair and wig design | Charles G LaPointe |
 | lighting design | Howell Binkley |
@@ -1184,7 +1337,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | David Goldyn |
-| Producer | Dan Farah, Dan Frishwasser, Dena Hammerstein, Howard Hoffman/Anna Czekaj, Important Musicals, King's Leaves, LG Scott, Leslie Greif/Thom Beers, Martin Markinson, Metro Card, Rich Entertainment Group, Roy Gabay, Sharon Karmazin, Susan Dietz &amp; Lenny Beer |
+| Producer | Dan Farah, Dan Frishwasser, Dena Hammerstein, Howard Hoffman/Anna Czekaj, Important Musicals, King's Leaves, LG Scott, Leslie Greif/Thom Beers, Martin Markinson, Metro Card, Rich Entertainment Group, Roy Gabay, Sharon Karmazin, Susan Dietz & Lenny Beer, Susan Dietz &amp; Lenny Beer |
 | associate producer | David Goldyn |
 | producer | LG Scott |
 | producer (in association with) | Rick Steiner |
@@ -1193,17 +1346,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | Serino Coyne |
 | Advertising/Marketing | SpotCo |
 | Assistant Stage Manager | Andrea Cibelli |
-| Casting | Justin Huff, Telsey + Company |
+| Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Chris Aniello |
 | General Manager | Roy Gabay Productions |
 | General Press Representative | Aperture Public Relations, DKC/O&amp;M |
 | Interactive Marketing | Damian Bazadona, Eric Bornemann, Katryn Geane, Serino Coyne, Situation Interactive |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Matthew Troillett, Rick Miramontez, Ryan Ratelle |
-| Production Stage Manager | Matt DiCarlo |
-| Props | Kathy FabianPropstar |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Matthew Troillett, Rick Miramontez, Ryan Ratelle |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Matt DiCarlo, Matthew Dicarlo |
+| Props | Kathy Fabian, Kathy FabianPropstar, Propstar |
 | Stage Manager | Rachel Bauder |
 | general manager | Roy Gabay Productions |
 | props supervisor | Kathy FabianPropstar |
@@ -1212,17 +1368,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Robert Renino |
+| Bass | Bob Renino, Robert Renino |
 | Drums | Jamie Eblen |
 | French Horn | Shelagh Abate |
 | Guitar/Ukulele | Gary Sieger |
 | Piano | James Sampliner |
 | Reeds | Giuseppe Fusco, Jay Brandford, Marc Phaneuf |
 | Trombone | Clint Sharman |
-| Trumpet | Jami Dauber, Tony Kadleck |
+| Trumpet | Anthony Kadleck, Jami Dauber, Tony Kadleck |
 | Violin | Katherine Livolsi-Landau |
 | Violin (Concertmaster) | Todd Reynolds |
-| Violin/Viola | Monica K. Davis |
+| Violin/Viola | Monica Davis, Monica K. Davis |
 
 ## Other Credits
 
@@ -1303,5 +1459,6 @@ The travelers arrive in Hawaii ("Hawaii/Waiting for You"). Jack is approached by
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Honeymoon in Vegas (musical)](https://en.wikipedia.org/wiki/Honeymoon_in_Vegas_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/honeymoon-in-vegas-497532): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

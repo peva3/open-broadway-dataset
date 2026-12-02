@@ -142,8 +142,32 @@ people:
       role: "Vocal Arrangements"
       name: "Joseph Baker"
       person_id: "59403"
+    - department: "music"
+      role: "Composer"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Lyricist"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Doug Katsaros"
+      person_id: "25589"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joseph Baker"
+      person_id: "59403"
     - department: "writing"
       role: "bookwriter"
+      name: "Digby Wolfe"
+      person_id: "23575"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dennis Blair"
+      person_id: "pbp-dennisblair"
+    - department: "writing"
+      role: "Book Writer"
       name: "Digby Wolfe"
       person_id: "23575"
     - department: "direction"
@@ -178,6 +202,14 @@ people:
       role: "Assistant Director"
       name: "Jayme McDaniel"
       person_id: "53377"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Danette Holden"
+      person_id: "20841"
+    - department: "direction"
+      role: "Director of Merchandising"
+      name: "Morris Resner"
+      person_id: "pbp-morrisresner"
     - department: "design"
       role: "assistant costume designer"
       name: "Amanda Whidden"
@@ -246,6 +278,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Dale Knoth"
       person_id: "20528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thom Heyer"
+      person_id: "104307"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul D Miller"
+      person_id: "87533"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jon Jordan"
+      person_id: "59035"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Monaco"
+      person_id: "94560"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Whidden"
+      person_id: "4208"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Kate Jones"
+      person_id: "62059"
   producers:
     - role: "producer (in association with)"
       name: "John Morgan"
@@ -308,6 +376,12 @@ people:
     - role: "Advertising/Marketing"
       name: "Echo Advertising"
       person_id: "26516"
+    - role: "Advertising / Marketing"
+      name: "Echo Advertising"
+      person_id: "26516"
+    - role: "Assistant to the General Manager"
+      name: "Tegan Meyer"
+      person_id: "103374"
   orchestra:
     - instrument: "Keyboards I"
       performer: "Joseph Baker"
@@ -332,6 +406,10 @@ people:
     - instrument: "Trombone, Bass Trombone"
       performer: "Charles Gordon"
       person_id: "16364"
+      chair: null
+    - instrument: "Guitars, Bass"
+      performer: "Blaise James"
+      person_id: "pbp-blaisejames"
       chair: null
   replacements: []
   guest_appearances: []
@@ -475,10 +553,14 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Ian Herman |
 | Associate Musical Director | Ian Herman |
+| Composer | Doug Katsaros |
 | Conductor | Joseph Baker |
+| Lyricist | Doug Katsaros |
 | Music Orchestrations | Doug Katsaros |
+| Music orchestrated by | Doug Katsaros |
 | Musical Director | Joseph Baker |
 | Vocal Arrangements | Joseph Baker |
+| Vocal arrangements by | Joseph Baker |
 | dance music arranger | Ian Herman |
 | lyricist | Doug Katsaros |
 | musical director | Joseph Baker |
@@ -489,9 +571,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Jayme McDaniel |
+| Assistant. to the Choreographer | Danette Holden |
 | Associate Choreographer | Joe Bowerman |
 | Choreographer | Michael Lichtefeld |
 | Director | Robert Johanson |
+| Director of Merchandising | Morris Resner |
 | assistant director | Jayme McDaniel |
 | associate choreographer | Joe Bowerman |
 | choreographer | Michael Lichtefeld |
@@ -501,14 +585,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Whidden |
 | Assistant Costume Designer | Amanda Whidden |
+| Assistant Lighting Design | Dale Knoth |
 | Assistant Lighting Designer | Dale Knoth |
+| Assistant Scenic Design | Robert Monaco |
 | Assistant Scenic Designer | Robert Monaco |
+| Assistant to the Costume Designer | Kate Jones |
 | Costume Design | Thom Heyer |
+| Costume Designer | Thom Heyer |
 | Hair Design | Jon Jordan |
+| Hair Designer | Jon Jordan |
 | Lighting Design | Paul Miller |
+| Lighting Designer | Paul D Miller |
 | Scenic Design | Michael Anania |
+| Scenic Designer | Michael Anania |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | assistant costume designer | Amanda Whidden |
 | assistant lighting designer | Dale Knoth |
 | assistant scenic designer | Robert Monaco |
@@ -531,8 +624,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising / Marketing | Echo Advertising |
 | Advertising/Marketing | Echo Advertising |
 | Assistant Stage Manager | Don Myers, Sandra M. Franck |
+| Assistant to the General Manager | Tegan Meyer |
 | Casting | Norman Meranus |
 | Company Manager | Randy Meyer |
 | General Manager | Theatre Production Group |
@@ -552,6 +647,7 @@ No guest appearances recorded.
 | --- | --- |
 | Drums, Percussion | Joe Mowatt |
 | Guitar, Bass | Blaise James |
+| Guitars, Bass | Blaise James |
 | Keyboards I | Joseph Baker |
 | Keyboards II | Ian Herman |
 | Reeds | Jack Bashkow |
@@ -622,4 +718,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jackie-masons-laughing-room-only-13532): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

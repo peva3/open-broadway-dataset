@@ -132,12 +132,20 @@ people:
       role: "composer (incidental music)"
       name: "Gary Yershon"
       person_id: "37789"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Gary Yershon"
+      person_id: "37789"
     - department: "writing"
       role: "playwright"
       name: "Alan Ayckbourn"
       person_id: "1753"
     - department: "writing"
       role: "Playwright"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
+    - department: "writing"
+      role: "Writer"
       name: "Alan Ayckbourn"
       person_id: "1753"
     - department: "direction"
@@ -162,6 +170,10 @@ people:
       person_id: "5744"
     - department: "direction"
       role: "Assistant Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Associate Director"
       name: "Mark Schneider"
       person_id: "74792"
     - department: "design"
@@ -232,6 +244,30 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Howe"
+      person_id: "21861"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer (in association with)"
       name: "Barbara ManocherianJennifer Isaacson"
@@ -290,6 +326,15 @@ people:
     - role: "Producer"
       name: "Richard Winkler"
       person_id: "93268"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+    - role: "Producer"
+      name: "Douglas G Smith"
+      person_id: "25668"
+    - role: "Producer"
+      name: "Michael Filerman/Jennifer Manocherian"
+      person_id: "ibdbp-michaelfilermanjennifermanocherian"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -363,6 +408,21 @@ people:
     - role: "Promotions/Marketing"
       name: "Broadway Print And+Mail"
       person_id: "13042"
+    - role: "Original Casting by"
+      name: "Gabrielle Dawes"
+      person_id: "37460"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "New York Casting by"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -479,6 +539,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Gary Yershon |
 | composer (incidental music) | Gary Yershon |
 
 ## Direction and Choreography
@@ -486,7 +547,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Mark Schneider |
-| Associate Director | Annabel Bolton |
+| Associate Director | Annabel Bolton, Mark Schneider |
 | Director | Matthew Warchus |
 | assistant director | Mark Schneider |
 | associate director | Annabel Bolton |
@@ -496,14 +557,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Paul Weimer |
 | Associate Set Designer | Paul Weimer |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Rob Howell |
 | Lighting Design | David Howe |
+| Lighting Designer | David Howe |
 | Scenic Design | Rob Howell |
 | Sound Design | Autograph, Simon Baker |
+| Sound Designer | Simon Baker |
 | associate costume designer | Daryl Stone |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Paul Weimer |
@@ -518,7 +585,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Old Vic Theatre |
-| Producer | Dede Harris, Douglas Smith, Eric Falkenstein, Harriet Newman Leve, Jamie deRoy, Jennifer Manocherian, Marc Routh, Michael Filerman, Probo Productions, Richard Frankel, Richard Winkler, Sonia Friedman Productions, Steven Baruch, Tom Viertel, Tulchin/Bartner/Lauren Doll |
+| Producer | Dede Harris, Douglas G Smith, Douglas Smith, Eric Falkenstein, Harriet Newman Leve, Jamie deRoy, Jennifer Manocherian, Marc Routh, Michael Filerman, Michael Filerman/Jennifer Manocherian, Probo Productions, Richard Frankel, Richard Winkler, Sonia Friedman Productions, Steven Baruch, Thomas Viertel, Tom Viertel, Tulchin/Bartner/Lauren Doll |
 | producer | Richard Winkler |
 | producer (in association with) | Barbara ManocherianJennifer Isaacson |
 | producer (original) | Old Vic |
@@ -527,12 +594,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Company Manager | Townsend Teague |
 | Company Manager | Kathy Lowe |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | New York Casting | Jim Carnahan |
+| New York Casting by | Jim Carnahan C.S.A. |
 | Original Casting | Gabrielle Dawes |
+| Original Casting by | Gabrielle Dawes |
+| Press Associate | Jim Byk |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Jim Byk, Rachel Stange |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Ira Mont |
@@ -599,3 +669,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-norman-conquests-living-together-483079): opening-night credits, orchestra and understudies.

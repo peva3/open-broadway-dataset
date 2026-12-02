@@ -246,6 +246,10 @@ people:
       role: "Incidental Music"
       name: "William Flanagan"
       person_id: "110614"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Flanagan"
+      person_id: "110614"
     - department: "writing"
       role: "playwright"
       name: "Edward Albee"
@@ -286,6 +290,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -293,6 +309,9 @@ people:
     - role: "Producer"
       name: "Theater 1968"
       person_id: "pbp-theater1968"
+    - role: "Producer"
+      name: "Theater 1966 (Richard Barr, Clinton Wilder)"
+      person_id: "ibdbp-theater1966richardbarrclintonwilder"
   crew:
     - role: "stage manager"
       name: "Arthur Pepine"
@@ -447,6 +466,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | William Flanagan |
+| Incidental music by | William Flanagan |
 | composer (incidental music) | William Flanagan |
 
 ## Direction and Choreography
@@ -461,8 +481,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Willa Kim |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -471,7 +494,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Theater 1968 |
+| Producer | Theater 1966 (Richard Barr, Clinton Wilder), Theater 1968 |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -525,3 +548,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/malcolm-3279): opening-night credits, orchestra and understudies.

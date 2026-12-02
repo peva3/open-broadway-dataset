@@ -187,6 +187,14 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Warren Clymer"
+      person_id: "109484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Inc. Compass Productions"
@@ -237,6 +245,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Julian Barry"
       person_id: "61052"
+    - role: "Advertising"
+      name: "Clifford Strohl Assoc"
+      person_id: "19120"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -375,7 +386,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Scenic Design | Warren Clymer |
+| Scenic Designer | Warren Clymer |
 | costume designer | Noel Taylor |
 | scenic designer | Warren Clymer |
 
@@ -390,7 +403,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Clifford Strohl Associates |
+| Advertising | Clifford Strohl Assoc, Clifford Strohl Associates |
 | Assistant Press Representative | Mary Bryant |
 | Assistant Stage Manager | Julian Barry |
 | Company Manager | James Awe |
@@ -442,3 +455,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Write Me a Murder](https://en.wikipedia.org/wiki/Write_Me_a_Murder) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/write-me-a-murder-2892): opening-night credits, orchestra and understudies.

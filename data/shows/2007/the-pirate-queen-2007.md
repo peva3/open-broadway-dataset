@@ -423,6 +423,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Chieftain O'Flaherty"
+      performer: "Jeff Williams"
+      person_id: "54244"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -466,10 +472,34 @@ people:
       role: "Vocal Arrangements"
       name: "Julian Kelly"
       person_id: "61082"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alain Boublil"
+      person_id: "1729"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Dempsey"
+      person_id: "pbp-johndempsey"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Julian Kelly"
+      person_id: "61082"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Julian Kelly"
+      person_id: "61082"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Morgan Llywelyn"
       person_id: "81802"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alain Boublil"
+      person_id: "1729"
     - department: "direction"
       role: "choreographer (irish dance choreography)"
       name: "Carol Leavy Joyce"
@@ -528,6 +558,14 @@ people:
       person_id: "105109"
     - department: "direction"
       role: "Producer and Artistic Director"
+      name: "John McColgan"
+      person_id: "58099"
+    - department: "direction"
+      role: "Additional choreography by"
+      name: "Mark Dendy"
+      person_id: "74614"
+    - department: "direction"
+      role: "Artistic Director"
       name: "John McColgan"
       person_id: "58099"
     - department: "design"
@@ -662,6 +700,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Brian Hsieh"
       person_id: "12875"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "2nd Assistant Scenic Designer"
+      name: "Jen Price"
+      person_id: "54396"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Erin Spivey"
+      person_id: "31392"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Brian Hsieh"
+      person_id: "12875"
   producers:
     - role: "associate producer"
       name: "Inc. Dancap Productions"
@@ -687,6 +777,12 @@ people:
     - role: "Executive Producer"
       name: "Edgar Dobie"
       person_id: "pbp-edgardobie"
+    - role: "Producer"
+      name: "John McColgan"
+      person_id: "58099"
+    - role: "Executive Producer"
+      name: "Ronan Smith"
+      person_id: "95832"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -787,6 +883,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Web Design/Internet Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Web Design/Internet Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Web Design/Internet Marketing"
+      name: "Chris Powers"
+      person_id: "17759"
+    - role: "Web Design/Internet Marketing"
+      name: "Joey Oliva"
+      person_id: "56664"
   orchestra:
     - instrument: "keyboard 1"
       performer: "Brian Connor"
@@ -867,6 +984,10 @@ people:
     - instrument: "Soprano Sax/Clarinet"
       performer: "Kenneth Edge"
       person_id: "63331"
+      chair: null
+    - instrument: "Horn"
+      performer: "Jeff Nelsen"
+      person_id: "54209"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1159,6 +1280,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Chieftain O'Flaherty | Jeff Williams | Understudy/Swing |
 | Donal O'Flaherty | Daniel Torres | Understudy/Swing |
 | Donal O'Flaherty; Sir Richard Bingham | Richard Todd Adams | Understudy/Swing |
 | Dubhdara | Christopher Garbrecht | Understudy/Swing |
@@ -1194,10 +1316,13 @@ No guest appearances recorded.
 | Associate Musical Director | Brian Connor |
 | Co-Lyricist | John Dempsey |
 | Conductor | Julian Kelly |
+| Lyricist | Alain Boublil, John Dempsey, Richard Maltby Jr. |
 | Musical Director | Julian Kelly |
 | Musical Supervisor | Julian Kelly |
 | Orchestrations | Julian Kelly |
+| Orchestrator | Julian Kelly |
 | Vocal Arrangements | Julian Kelly |
+| Vocal arrangements by | Julian Kelly |
 | composer | Claude Michel Schönberg |
 | musical supervisor | Julian Kelly |
 
@@ -1206,6 +1331,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Mark Dendy |
+| Additional choreography by | Mark Dendy |
+| Artistic Director | John McColgan |
 | Assistant Fight Director | Timothy W Bish |
 | Associate Choreographer | Rachel Bress |
 | Associate Director | Tara Young |
@@ -1230,20 +1357,31 @@ No guest appearances recorded.
 | 1st assistant costume designer | Courtney McClain |
 | 1st assistant scenic designer | Nick Francone |
 | 2nd Assistant Costume Designer | Randall E Klein |
-| 2nd Assistant Scenic Designer | Jennifer Price Fick |
+| 2nd Assistant Scenic Designer | Jen Price, Jennifer Price Fick |
 | 2nd assistant costume designer | Randall E Klein |
 | 2nd assistant scenic designer | Jen Price |
+| Assistant Lighting Design | Erin Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
+| Assistant Sound Design | Brian Hsieh |
 | Assistant Sound Designer | Brian Hsieh |
+| Associate Costume Design | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Design | Patricia Nichols, Philip Rosenberg |
 | Associate Lighting Designer | Patricia Nichols, Philip S Rosenberg |
+| Associate Scenic Design | Edward Pierce |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
+| Hair Designer | Paul Huntley |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Eugene Lee |
 | Scenic Design Associate | Edward Pierce |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | assistant lighting designer | Erin Spivey |
 | assistant sound designer | Brian Hsieh |
 | associate costume designer | MaryAnn D Smith |
@@ -1263,9 +1401,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Dancap Productions, Inc. |
-| Executive Producer | Edgar Dobie |
+| Executive Producer | Edgar Dobie, Ronan Smith |
 | Executive Producer, Development | Ronan Smith |
-| Producer | Moya Doherty, Riverdream |
+| Producer | John McColgan, Moya Doherty, Riverdream |
 | associate producer | Inc. Dancap Productions |
 | executive producer | Ronan Smith |
 | producer | John McColgan |
@@ -1274,19 +1412,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Elizabeth M Talmadge |
 | Assistant Stage Manager | Charlene Speyerer, Michael Wilhoite, Sandra M. Franck |
 | Assistant to the General Manager | Tegan Meyer |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Jim Brandeberry |
 | General Manager | Frank Scardino, Theatre Production Group |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk, Steven Padla |
 | Marketing | TMG - The Marketing Group |
+| Press Representative | Boneau  Bryan Brown |
 | Production Manager | Peter W Lamb |
 | Production Stage Manager | C Randall White |
 | Stage Manager | Kathleen E Purvis |
-| Web Design/Internet Marketing | Situation Interactive |
+| Web Design/Internet Marketing | Chris Powers, Damian Bazadona, Joey Oliva, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant company manager | Elizabeth M Talmadge |
 | assistant stage manager | Michael Wilhoite |
@@ -1309,7 +1448,7 @@ No guest appearances recorded.
 | Fiddle/Violin | Liz Knowles |
 | Guitars/Banjo | Steve Roberts |
 | Harp/Gaelic Harp | Kirsten Agresta |
-| Horn | Neil Kimel |
+| Horn | Jeff Nelsen, Neil Kimel |
 | Keyboard 1 | Brian Connor |
 | Keyboard 2 | Joshua Rosenblum |
 | Percussion | Dave Roth |
@@ -1415,5 +1554,6 @@ In England, Elizabeth faces a complex dilemma. As Queen, her most important obli
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirate Queen](https://en.wikipedia.org/wiki/The_Pirate_Queen) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pirate-queen-426183): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

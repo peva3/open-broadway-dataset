@@ -496,6 +496,10 @@ people:
       role: "composer"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "playwright"
       name: "Arthur Kopit"
@@ -528,6 +532,14 @@ people:
       role: "Choreographer"
       name: "Julie Arenal"
       person_id: "61135"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Tessie Hill"
+      person_id: "103611"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mary Barnett"
+      person_id: "75583"
     - department: "design"
       role: "costume designer"
       name: "Marjorie Slaiman"
@@ -552,6 +564,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
   producers:
     - role: "assistant to the producer"
       name: "Lisa Stamm"
@@ -577,6 +601,12 @@ people:
     - role: "Associate Producer"
       name: "Steve Sinn"
       person_id: "101596"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
+    - role: "Assistant to the Producer"
+      name: "Lisa Stamm"
+      person_id: "68057"
   crew:
     - role: "stage manager"
       name: "Fritz Holt"
@@ -623,6 +653,9 @@ people:
     - role: "General Press Representative"
       name: "Lee Solters"
       person_id: "65735"
+    - role: "General Manager"
+      name: "Oscar Olsen"
+      person_id: "86253"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -755,10 +788,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -881,12 +914,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Peaslee |
 | composer | Richard Peaslee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Tessie Hill |
+| Assistant. to the Choreographer | Mary Barnett |
 | Choreographer | Julie Arenal |
 | Director | Gene Frankel |
 | assistant to the choreographer | Mary Barnett |
@@ -899,8 +935,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marjorie Slaiman |
+| Costume Designer | Marjorie Slaiman |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Marjorie Slaiman |
 | lighting designer | Thomas Skelton |
 | scenic designer | Oliver Smith |
@@ -909,8 +948,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Lisa Stamm |
 | Associate Producer | Steve Sinn |
-| Producer | Joel Schenker, Lyn Austin, Oliver Smith, Roger L Stevens |
+| Producer | Joel Schenker, Joel W Schenker, Lyn Austin, Oliver Smith, Roger L Stevens |
 | assistant to the producer | Lisa Stamm |
 | associate producer | Steve Sinn |
 | producer | Roger L Stevens |
@@ -922,7 +962,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Moose Peting |
 | Casting | Terry Fay |
 | Company Manager | James Walsh |
-| General Manager | Oscar E Olesen |
+| General Manager | Oscar E Olesen, Oscar Olsen |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Production Stage Manager | Kathleen A Sullivan |
 | Stage Manager | Fritz Holt |
@@ -989,5 +1029,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Indians (play)](https://en.wikipedia.org/wiki/Indians_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/indians-3465): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

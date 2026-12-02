@@ -483,8 +483,32 @@ people:
       role: "Vocal Arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Mack Schlefer"
+      person_id: "71197"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Bill Brohn"
+      person_id: "11056"
     - department: "writing"
       role: "bookwriter"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alan Jay Lerner"
       person_id: "1849"
     - department: "direction"
@@ -555,6 +579,30 @@ people:
       role: "Hair Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
@@ -574,6 +622,9 @@ people:
     - role: "Executive Producer Representing Wolf Trap"
       name: "Craig Hankenson"
       person_id: "pbp-craighankenson"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -650,6 +701,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "William Court Cohen"
+      person_id: "ibdbp-williamcourtcohen"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -765,10 +819,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -885,10 +939,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Thomas Helm |
+| Composer | Frederick Loewe |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Mack Schlefer, William David Brohn |
 | Musical Director | Wally Harper |
 | Musical Supervisor | Earl Shendell |
+| Orchestrator | Bill Brohn, Mack Schlefer |
 | Vocal Arrangements | Wally Harper |
+| Vocal arrangements by | Wally Harper |
 | assistant conductor | Thomas Helm |
 | composer | Frederick Loewe |
 | musical supervisor | Earl Shendell |
@@ -912,10 +970,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Michael J Hotopp, Paul dePass |
+| Scenic Designer | Michael J Hotopp, Paul dePass |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Stanley Simmons |
 | hair designer | Paul Huntley |
 | lighting designer | Thomas Skelton |
@@ -927,7 +990,7 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer Representing Wolf Trap | Craig Hankenson |
 | Original Producer | Wolf Trap |
-| Producer | The Shubert Organization, Zev Buffman |
+| Producer | The Shubert Organization, Zev Buffman, Zev Bufman |
 | producer | The Shubert Organization |
 | producer (original producer) | Wolf Trap |
 
@@ -940,7 +1003,7 @@ No guest appearances recorded.
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Hans Hortig |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen, William Court Cohen |
 | General Press Representative | Fred Nathan |
 | Press Representative | Louise Weiner Ment |
 | Production Stage Manager | Joe Lorden |
@@ -1019,5 +1082,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brigadoon](https://en.wikipedia.org/wiki/Brigadoon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brigadoon-majestic-theatre-vault-0000007820): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/brigadoon-3971): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -136,6 +136,18 @@ people:
       role: "Lighting Design"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "David Wayne"
@@ -149,6 +161,9 @@ people:
     - role: "Producer"
       name: "David Wayne"
       person_id: "22407"
+    - role: "Producer"
+      name: "Richard W. Krakeur"
+      person_id: "ibdbp-richardwkrakeur"
   crew:
     - role: "company manager"
       name: "Emmett Callahan"
@@ -192,6 +207,15 @@ people:
     - role: "Press Representative"
       name: "Robert Feinberg"
       person_id: "pbp-robertfeinberg"
+    - role: "Company Manager"
+      name: "Emmett Callahan"
+      person_id: "30956"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Press Representative"
+      name: "Glen Allvine"
+      person_id: "ibdbp-glenallvine"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,15 +341,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Paul Morrison |
+| Costume Designer | Paul Morrison |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | scenic designer | Paul Morrison |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | David Wayne, Richard W Krakauer, Robert Douglas |
+| Producer | David Wayne, Richard W Krakauer, Richard W. Krakeur, Robert Douglas |
 | producer | David Wayne |
 
 ## Stage Crew
@@ -333,9 +360,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | James Karr |
-| Company Manager | Emmett R Callahan |
+| Company Manager | Emmett Callahan, Emmett R Callahan |
 | General Manager | Herman Bernstein |
-| Press Representative | Glendon Allvine, Karl N Bernstein, Robert Feinberg |
+| Press Representative | Glen Allvine, Glendon Allvine, Karl Bernstein, Karl N Bernstein, Robert Feinberg |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Kermit Kegley |
 | assistant stage manager | James Karr |
@@ -390,3 +417,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-loud-red-patrick-2564): opening-night credits, orchestra and understudies.

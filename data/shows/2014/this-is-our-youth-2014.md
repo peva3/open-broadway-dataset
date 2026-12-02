@@ -92,6 +92,10 @@ people:
       role: "Playwright"
       name: "Kenneth Lonergan"
       person_id: "63392"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Lonergan"
+      person_id: "63392"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -168,6 +172,50 @@ people:
       role: "Assistant Costume Designer"
       name: "Sarah Cubbage"
       person_id: "98709"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Courtney O’Neill"
+      person_id: "pbp-courtneyoneill"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
   producers:
     - role: "producer"
       name: "Norman Tulchin"
@@ -238,6 +286,18 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Sonia Friedman"
+      person_id: "ibdbp-soniafriedman"
+    - role: "Producer"
+      name: "Tulchin/Bartner"
+      person_id: "ibdbp-tulchinbartner"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
+    - role: "Producer"
+      name: "Catherine & Fred Adler"
+      person_id: "ibdbp-catherinefredadler"
   crew:
     - role: "Production Stage Manager"
       name: "Cambra Overend"
@@ -275,6 +335,18 @@ people:
     - role: "Advertising"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Will Cantler, CSA"
+      person_id: "ibdbp-willcantlercsa"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -468,10 +540,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -547,15 +619,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Benjamin Travis |
 | Associate Lighting Designer | Benjamin Travis |
+| Associate Scenic Design | Courtney O’Neill |
 | Associate Scenic Designer | Courtney O’Neill |
+| Associate Sound Design | Christopher Cronin, Josh Liebert |
 | Associate Sound Designer | Christopher Cronin, Josh Liebert |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Todd Rosenthal |
+| Scenic Designer | Todd Rosenthal |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | costume design | Ann Roth |
 | lighting design | Brian McDevitt |
 | scenic design | Todd Rosenthal |
@@ -566,7 +647,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Catherine Adler, Daryl Roth, Eli Bush, Frederick R. Adler, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, TulchinBartner Productions, William Berlind |
+| Producer | Catherine & Fred Adler, Catherine Adler, Daryl Roth, Eli Bush, Frederick R. Adler, Heni Koenigsberg, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, The Shubert Organization, Tulchin/Bartner, TulchinBartner Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Norman Tulchin |
 
@@ -574,11 +655,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Mike McLinden |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Kit Ingui |
 | Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi, Philip+Rinaldi+Publicity |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Cambra Overend |
 | Stage Manager | Kathryn L McKee |
 
@@ -648,6 +730,7 @@ The play explores timeless issues of adolescence and maturity, as well as the Re
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [This Is Our Youth](https://en.wikipedia.org/wiki/This_Is_Our_Youth) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/this-is-our-youth-cort-theatre-vault-0000014059): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/this-is-our-youth-496960): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -143,6 +143,10 @@ people:
       role: "composer"
       name: "Giancarlo Chiarmello"
       person_id: "40412"
+    - department: "music"
+      role: "Composer"
+      name: "Giancarlo Chiarmello"
+      person_id: "40412"
     - department: "writing"
       role: "playwright"
       name: "Carlo Goldoni"
@@ -165,6 +169,14 @@ people:
       person_id: "pbp-gianfrancopadovani"
     - department: "design"
       role: "Costume Design"
+      name: "Gianfranco Padovani"
+      person_id: "pbp-gianfrancopadovani"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Gianfranco Padovani"
+      person_id: "pbp-gianfrancopadovani"
+    - department: "design"
+      role: "Costume Designer"
       name: "Gianfranco Padovani"
       person_id: "pbp-gianfrancopadovani"
   producers:
@@ -324,6 +336,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Giancarlo Chiarmello |
 | composer | Giancarlo Chiarmello |
 
 ## Direction and Choreography
@@ -338,7 +351,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gianfranco Padovani |
+| Costume Designer | Gianfranco Padovani |
 | Scenic Design | Gianfranco Padovani |
+| Scenic Designer | Gianfranco Padovani |
 
 ## Producing and Management
 
@@ -401,3 +416,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Venetian Twins](https://en.wikipedia.org/wiki/The_Venetian_Twins) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-venetian-twins-3399): opening-night credits, orchestra and understudies.

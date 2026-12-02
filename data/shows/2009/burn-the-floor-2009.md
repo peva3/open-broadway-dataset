@@ -401,6 +401,10 @@ people:
       role: "Director of Marketing & Promotions"
       name: "Allied Live"
       person_id: "3854"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Allied Live"
+      person_id: "3854"
     - department: "design"
       role: "costume designer"
       name: "Janet Hine"
@@ -441,6 +445,22 @@ people:
       role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Janet Hine"
+      person_id: "52879"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
   producers:
     - role: "producer (by special arrangement with)"
       name: "Dance Partner Inc"
@@ -532,6 +552,27 @@ people:
     - role: "Associate Producer"
       name: "Brad Bauner"
       person_id: "pbp-bradbauner"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+    - role: "Producer"
+      name: "Raise The Roof One"
+      person_id: "ibdbp-raisetheroofone"
+    - role: "Producer"
+      name: "Toppall/Stevens/Mills"
+      person_id: "ibdbp-toppallstevensmills"
+    - role: "Producer"
+      name: "Benigno/Klein"
+      person_id: "ibdbp-benignoklein"
+    - role: "Producer"
+      name: "Caldwell/Allen"
+      person_id: "ibdbp-caldwellallen"
+    - role: "Producer"
+      name: "Carrpailet/Danzansky"
+      person_id: "ibdbp-carrpailetdanzansky"
+    - role: "Producer"
+      name: "Schaffert/Schnuck"
+      person_id: "ibdbp-schaffertschnuck"
   crew:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
@@ -599,6 +640,21 @@ people:
     - role: "Company Manager"
       name: "Adam J Miller"
       person_id: "788"
+    - role: "Production Manager"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Production Manager"
+      name: "Kate Baker"
+      person_id: "ibdbp-katebaker"
+    - role: "Production Stage Manager"
+      name: "Bruce Bolton"
+      person_id: "13130"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "saxophone"
       performer: "David Mann"
@@ -997,6 +1053,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Jason Gilkison |
 | Director | Jason Gilkison |
+| Director of Marketing | Allied Live |
 | Director of Marketing & Promotions | Allied Live |
 | choreographer | Jason Gilkison |
 
@@ -1006,9 +1063,13 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Janet Hine |
 | Costume Design Based on the Original Design by | John Van Gastel |
+| Costume Designer | Janet Hine |
 | Lighting Design | Rick Belzer |
+| Lighting Designer | Rick Belzer |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | costume designer | Janet Hine |
 | costume designer (based on original designs by) | John Van Gastel |
 | lighting designer | Rick Belzer |
@@ -1020,7 +1081,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Brad Bauner, Dan Frishwasser, Nic Notley, Peta Roby |
-| Producer | Bud Martin, Carrie Ann Inaba, Chris Allen, Danzansky Partners, David W. Caldwell, Greg Schaffert, Harley Medcalf, Janet Pailet, Joe Watson, Lauren Stevens, Lawrence S Toppall, Marc Routh, Marianne Mills, Raise the Roof, Richard Frankel, Richard Levi, Sharon A. Carr, Sharon Klein, Steven Baruch, Terry Schnuck, The Production Studio, Tom Viertel, Tom and Angie Benigno |
+| Producer | Benigno/Klein, Bud Martin, Caldwell/Allen, Carrie Ann Inaba, Carrpailet/Danzansky, Chris Allen, Danzansky Partners, David W. Caldwell, Greg Schaffert, Harley Medcalf, Janet Pailet, Joe Watson, Lauren Stevens, Lawrence S Toppall, Marc Routh, Marianne Mills, Raise The Roof One, Raise the Roof, Richard Frankel, Richard Levi, Schaffert/Schnuck, Sharon A. Carr, Sharon Klein, Steven Baruch, Terry Schnuck, The Production Studio, Thomas Viertel, Tom Viertel, Tom and Angie Benigno, Toppall/Stevens/Mills |
 | associate producer | Peta Roby |
 | producer | Joe Watson |
 | producer (by special arrangement with) | Dance Partner Inc |
@@ -1029,16 +1090,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Suzanne Apicella |
 | Company Manager | Adam J Miller, Sammy Ledbetter |
 | General Manager | Frankel Green Theatrical Management, Joe Watson |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Leanne Schanzer Promotions |
 | Online Advertising, Marketing & Design | Art Meets Commerce |
 | Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
-| Production Manager | Peter Fulbright, Tech Production Services, Inc. |
-| Production Stage Manager | Bruce Fossey Bolton |
+| Production Manager | Colleen Houlehen, Kate Baker, Peter Fulbright, Tech Production Services, Inc. |
+| Production Stage Manager | Bruce Bolton, Bruce Fossey Bolton |
 | Specialty Press Representative | Act-e Marketing Solutions |
 | advertising | Inc. Serino Coyne |
 | company manager | Sammy Ledbetter |
@@ -1124,5 +1185,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burn the Floor](https://en.wikipedia.org/wiki/Burn_the_Floor) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/burn-the-floor-longacre-theatre-vault-0000006848): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/burn-the-floor-484014): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -234,6 +234,10 @@ people:
       role: "Musical Supervisor"
       name: "Steven Edis"
       person_id: "101642"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jeremy Sams"
+      person_id: "54751"
     - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
@@ -316,6 +320,22 @@ people:
       person_id: "87923"
     - department: "design"
       role: "Sound Design"
+      name: "Charles Bugbee III"
+      person_id: "16020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Sound Designer"
       name: "Charles Bugbee III"
       person_id: "16020"
   producers:
@@ -695,10 +715,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -780,6 +800,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jeremy Sams |
+| Incidental music by | Jeremy Sams |
 | Musical Director | Joshua Rosenblum |
 | Musical Supervisor | Steven Edis |
 | composer (incidental music) | Jeremy Sams |
@@ -807,9 +828,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Lighting Design | Paul Pyant |
+| Lighting Designer | Paul Pyant |
 | Scenic Design | Mark Thompson |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Charles Bugbee III |
+| Sound Designer | Charles Bugbee III |
 | costume designer | Mark Thompson |
 | lighting designer | Paul Pyant |
 | poster designer | James McMullan |
@@ -913,6 +938,7 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arcadia (play)](https://en.wikipedia.org/wiki/Arcadia_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/arcadia-4291): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -175,6 +175,10 @@ people:
       role: "Playwright"
       name: "Eric Simonson"
       person_id: "31253"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Simonson"
+      person_id: "31253"
     - department: "direction"
       role: "director"
       name: "Eric Simonson"
@@ -251,6 +255,46 @@ people:
       role: "Assistant Lighting Designer"
       name: "Grant Wilcoxen"
       person_id: "pbp-grantwilcoxen"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kim Krumm Sorenson"
+      person_id: "pbp-kimkrummsorenson"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
   producers:
     - role: "producer"
       name: "Primary Stages"
@@ -267,6 +311,12 @@ people:
     - role: "Producer"
       name: "Quinvita Enterprises LLC"
       person_id: "pbp-quinvitaenterprisesllc"
+    - role: "Producer"
+      name: "Quinvita"
+      person_id: "ibdbp-quinvita"
+    - role: "Producer"
+      name: "Primary Stages"
+      person_id: "90401"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -313,6 +363,21 @@ people:
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -497,15 +562,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kim Krumm Sorenson |
 | Assistant Costume Designer | Kim Krumm Sorenson |
+| Assistant Lighting Design | Grant Wilcoxen, Ryan O'Gara |
 | Assistant Lighting Designer | Grant Wilcoxen, Ryan O'Gara |
+| Assistant Scenic Design | Alexis Distler, Jason Lajka |
 | Assistant Scenic Designer | Alexis Distler |
 | Associate Scenic Designer | Jason Lajka |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Jason Lyons |
+| Lighting Designer | Jason Lyons |
 | Original Music and Sound Design | Lindsay Jones |
 | Scenic Design | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
+| Sound Designer | Lindsay Jones |
 | Wig and Hair Design | Paul Huntley |
 | costume designer | David C Woolard |
 | lighting designer | Jason Lyons |
@@ -515,7 +588,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Fran Kirmser, Quinvita Enterprises LLC, Tony Ponturo |
+| Producer | Fran Kirmser, Primary Stages, Quinvita, Quinvita Enterprises LLC, Tony Ponturo |
 | producer | Primary Stages |
 | producer (in association with) | The New York Yankees |
 
@@ -523,14 +596,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Casting | Stephanie Klapper |
 | Company Manager | James Viggiano |
+| General Manager | RichardsCliman Inc |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
+| Marketing | SPOTCo, Inc. |
 | Marketing Coordinator | Marissa Stoll |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Adam John Hunter |
 | Stage Manager | Kelly Glasow |
 | general manager | RichardsCliman Inc |
@@ -599,4 +676,5 @@ Ruth. Berra. Mantle. DiMaggio. Gehrig. Jeter. The New York Yankees have never ha
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bronx Bombers (play)](https://en.wikipedia.org/wiki/Bronx_Bombers_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bronx-bombers-circle-in-the-square-theatre-vault-0000014042): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bronx-bombers-495539): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

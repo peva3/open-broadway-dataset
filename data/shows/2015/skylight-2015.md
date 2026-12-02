@@ -92,6 +92,10 @@ people:
       role: "Playwright"
       name: "David Hare"
       person_id: "21818"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "director"
       name: "Stephen Daldry"
@@ -142,6 +146,34 @@ people:
       person_id: "105969"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski"
+      person_id: "ibdbp-tonysmolenski"
+    - department: "design"
+      role: "Assistant Costume Design"
       name: "Sarah Cubbage"
       person_id: "98709"
   producers:
@@ -217,6 +249,9 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "Production Manager"
       name: "Aurora Productions"
@@ -254,6 +289,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Casting"
+      name: "Jim Carnahan Casting"
+      person_id: "ibdbp-jimcarnahancasting"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -567,10 +611,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -646,13 +690,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
+| Associate Lighting Design | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
+| Associate Scenic Design | Rosalind Coombes |
 | Associate Scenic Designer | Rosalind Coombes |
+| Associate Sound Design | Tony Smolenski |
 | Associate Sound Designer | Tony Smolenski IV |
+| Designer | Bob Crowley |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Set and Costume Design | Bob Crowley |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | lighting design | Natasha Katz |
 | set and costume design | Bob Crowley |
 | sound design | Paul Arditti |
@@ -662,7 +713,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Carlos Arana, Catherine Adler, David Mirvish, Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Robert Fox, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Spring Sirkin, Stephanie P McClelland, Stuart Thompson, The Araca Group, The Shubert Organization, True Love Productions, William Berlind |
+| Producer | Carlos Arana, Catherine Adler, David Mirvish, Eli Bush, Heni Koenigsberg, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Robert Fox, Roger Berlind, Roy Furman, Scott M. Delman, Scott Rudin, Spring Sirkin, Stephanie P McClelland, Stuart Thompson, The Araca Group, The Shubert Organization, True Love Productions, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Stuart Thompson |
 
@@ -670,9 +721,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Mike McLinden |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan Casting |
 | Company Manager | David Van+Zyll+de+Jong |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Representative | Alex Hawkins, Amanda Kaus, Juliana Hannett, Philip Rinaldi |
@@ -753,6 +804,7 @@ On a bitterly cold London evening, schoolteacher Kyra Hollis receives an unexpec
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Skylight (play)](https://en.wikipedia.org/wiki/Skylight_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/skylight-john-golden-theatre-vault-0000014082): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/skylight-497982): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -344,6 +344,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Adult Women"
+      performer: "Alexandria Wailes"
+      person_id: "2785"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -375,10 +381,30 @@ people:
       role: "Orchestrations"
       name: "Duncan Sheik"
       person_id: "25938"
+    - department: "music"
+      role: "Composer"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Lyricist"
+      name: "Steven Sater"
+      person_id: "101704"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Jared Stein"
+      person_id: "53074"
     - department: "writing"
       role: "source material (based on play)"
       name: "Frank Wedekind"
       person_id: "36078"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Steven Sater"
+      person_id: "101704"
     - department: "direction"
       role: "director"
       name: "Michael Arden"
@@ -491,6 +517,58 @@ people:
       role: "Vocal Designer"
       name: "AnnMarie Milazzo"
       person_id: "5475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dane Laffrey"
+      person_id: "20838"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dane Laffrey"
+      person_id: "20838"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Hair & Wig Design by"
+      name: "Carol F Doran"
+      person_id: "14715"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Russell Godwin"
+      person_id: "pbp-russellgodwin"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rose Malone"
+      person_id: "pbp-rosemalone"
+    - department: "design"
+      role: "Second Assistant Lighting Design"
+      name: "Annie Wiegand"
+      person_id: "pbp-anniewiegand"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Emilia Martin"
+      person_id: "pbp-emiliamartin"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Darwin (Trey) Gimore"
+      person_id: "ibdbp-darwintreygimore"
   producers:
     - role: "associate producer"
       name: "Alice Rix"
@@ -543,6 +621,21 @@ people:
     - role: "Associate Producer"
       name: "Alice Rix"
       person_id: "3445"
+    - role: "Producer"
+      name: "David J. Kurs"
+      person_id: "pbp-davidjkurs"
+    - role: "Producer"
+      name: "Deaf West Theatre"
+      person_id: "22553"
+    - role: "Producer"
+      name: "Marguerite Hoffman"
+      person_id: "ibdbp-margueritehoffman"
+    - role: "Producer"
+      name: "MarKolTop Productions"
+      person_id: "ibdbp-markoltopproductions"
+    - role: "Producer"
+      name: "RD Theatricals"
+      person_id: "90612"
   crew:
     - role: "Production Stage Manager"
       name: "T.J. Kearney"
@@ -586,6 +679,21 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "New York Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "Original Casting"
+      name: "Beth Lipari, CSA"
+      person_id: "ibdbp-bethliparicsa"
+    - role: "Original Casting"
+      name: "Bruce Newberg, CSA"
+      person_id: "ibdbp-brucenewbergcsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Digital Marketing & Website"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Violin"
       performer: "Christian Hebel"
@@ -604,6 +712,10 @@ people:
       person_id: "pbp-alonbisk"
       chair: null
     - instrument: "String Orchestrations"
+      performer: "Simon Hale"
+      person_id: "100284"
+      chair: null
+    - instrument: "String Orchestrations by"
       performer: "Simon Hale"
       person_id: "100284"
       chair: null
@@ -1290,10 +1402,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1382,6 +1494,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Voice of Wendla/Guitar/Piano; Voice of Martha/Guitar; Greta/Harp | Lizzy Cuesta | Understudy/Swing |
 | Swing; Wendla; Martha; Thea | Ren | Understudy/Swing |
 | The Adult Men | Daniel Marmion | Understudy/Swing |
+| The Adult Women | Alexandria Wailes | Understudy/Swing |
 | The Adult Women | Elizabeth Greene | Understudy/Swing |
 
 ## Cast Replacements
@@ -1399,9 +1512,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Van Hughes |
+| Composer | Duncan Sheik |
 | Conductor | Sean Grandillo |
+| Lyricist | Steven Sater |
+| Music Supervisor | Jared Stein |
 | Musical Supervisor | Jared Stein |
 | Orchestrations | Duncan Sheik |
+| Orchestrations by | Duncan Sheik |
 | composer | Duncan Sheik |
 | lyricist | Steven Sater |
 | orchestrations | Duncan Sheik |
@@ -1424,19 +1541,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair Design | Emilia Martin |
+| Assistant Lighting Design | Rose Malone |
 | Assistant Lighting Designer | Rose Malone |
+| Assistant Projection Design | Darwin (Trey) Gimore |
 | Assistant Projection Designer | Darwin |
 | Assistant Sound Designer | Russell Godwin |
 | Associate Costume Designer | Ásta Bennie Hostetter |
+| Associate Lighting Design | Ken Elliott |
 | Associate Lighting Designer | Ken Elliott |
+| Associate Scenic Design | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
+| Associate Sound Design | Russell Godwin |
+| Costume Designer | Dane Laffrey |
 | Hair & Wig Design | Carol F Doran |
+| Hair & Wig Design by | Carol F Doran |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Makeup Designer, Assistant Hair Designer | Emilia Martin |
 | Projection Design | Lucy Mackinnon |
+| Projection Designer | Lucy Mackinnon |
 | Scenic & Costume Design | Dane Laffrey |
+| Scenic Designer | Dane Laffrey |
+| Second Assistant Lighting Design | Annie Wiegand |
 | Second Assistant Lighting Designer | Annie Wiegand |
 | Sound Design | Gareth Owen |
+| Sound Designer | Gareth Owen |
 | Vocal Designer | AnnMarie Milazzo |
 | hair and wig designer | Carol F Doran |
 | lighting designer | Ben Stanton |
@@ -1449,7 +1579,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alice Rix, Kayla Greenspan |
-| Producer | Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Chockstone Pictures, Cody Lassen, H. Richard Hopper, Hunter Arnold, Invisible Wall Productions, Ken Davenport, Learytodd Productions, Monica Horan Rosenthal, R&amp;D Theatricals, Sandi Moran |
+| Producer | Brian Cromwell Smith, Caiola Productions, Carl Daikeler, Chockstone Pictures, Cody Lassen, David J. Kurs, Deaf West Theatre, H. Richard Hopper, Hunter Arnold, Invisible Wall Productions, Ken Davenport, Learytodd Productions, MarKolTop Productions, Marguerite Hoffman, Monica Horan Rosenthal, R&amp;D Theatricals, RD Theatricals, Sandi Moran |
 | associate producer | Alice Rix |
 | producer | RD Theatricals |
 
@@ -1461,10 +1591,11 @@ No guest appearances recorded.
 | Assistant Company Manager | Laura Quintela |
 | Assistant Stage Manager | Jennifer Wheeler Kahn |
 | Company Manager | Kristin Stewart |
+| Digital Marketing & Website | AKA |
 | General Press Representative | Aperture Public Relations |
-| New York Casting | Craig Burns, Telsey + Company |
-| Original Casting | Beth Lipari, Bruce H Newberg |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| New York Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
+| Original Casting | Beth Lipari, Beth Lipari, CSA, Bruce H Newberg, Bruce Newberg, CSA |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michelle Farabaugh |
 | Production Stage Manager | T.J. Kearney |
 | Stage Manager | David Sugarman |
 
@@ -1475,6 +1606,7 @@ No guest appearances recorded.
 | Cello | Alon Bisk |
 | Drums | Marques Walls |
 | String Orchestrations | Simon Hale |
+| String Orchestrations by | Simon Hale |
 | Viola | Hiroko Taguchi |
 | Violin | Christian Hebel |
 
@@ -1586,6 +1718,7 @@ Martha accidentally admits to her friends that her father abuses her physically 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spring Awakening (musical)](https://en.wikipedia.org/wiki/Spring_Awakening_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/spring-awakening-501403): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -357,8 +357,32 @@ people:
       role: "Music Orchestrations"
       name: "Russell Warner"
       person_id: "97010"
+    - department: "music"
+      role: "Composer"
+      name: "Clark Gesner"
+      person_id: "18710"
+    - department: "music"
+      role: "Lyricist"
+      name: "Clark Gesner"
+      person_id: "18710"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Russell Warner"
+      person_id: "97010"
     - department: "writing"
       role: "bookwriter"
+      name: "Nagle Jackson"
+      person_id: "83324"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Clark Gesner"
+      person_id: "18710"
+    - department: "writing"
+      role: "Book Writer"
       name: "Nagle Jackson"
       person_id: "83324"
     - department: "direction"
@@ -405,6 +429,26 @@ people:
       role: "Hair Design"
       name: "Vincent"
       person_id: "81087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Graden"
+      person_id: "21785"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vincent"
+      person_id: "81087"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Charles Bellin"
+      person_id: "15966"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -433,6 +477,9 @@ people:
     - role: "Original Producer"
       name: "McCarter Theatre"
       person_id: "pbp-mccartertheatre"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "stage manager"
       name: "Bryan Young"
@@ -482,6 +529,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -633,7 +683,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Woody Kessler |
+| Composer | Clark Gesner |
+| Lyricist | Clark Gesner |
 | Music Orchestrations | Jay Blackton, Russell Warner |
+| Music orchestrated by | Jay Blackton, Russell Warner |
 | Musical Director | John Lesko |
 | associate conductor | Woody Kessler |
 | composer | Clark Gesner |
@@ -653,10 +706,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Graden |
+| Costume Designer | David Graden |
 | Hair Design | Vincent |
+| Hair Designer | Vincent |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | Sound Design | Charles Bellin |
+| Sound Designer | Charles Bellin |
 | costume designer | David Graden |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Howard Bay |
@@ -668,7 +726,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Sandy Stern |
 | Original Producer | McCarter Theatre |
-| Producer | Albert Selden, Arthur Whitelaw, H. Ridgely Bullock |
+| Producer | Albert Selden, Albert W Selden, Arthur Whitelaw, H. Ridgely Bullock |
 | associate producer | Sandy Stern |
 | producer | Arthur Whitelaw |
 | producer (in association with) | Marc Howard |
@@ -678,7 +736,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
+| Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | Gail Pearson |
 | Casting | Elizabeth R Woodman |
 | General Manager | Jack Schlissel, Jay Kingwill |
@@ -748,3 +806,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Utter Glory of Morrissey Hall](https://en.wikipedia.org/wiki/The_Utter_Glory_of_Morrissey_Hall) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-utter-glory-of-morrissey-hall-3944): opening-night credits, orchestra and understudies.

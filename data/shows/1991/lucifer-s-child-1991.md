@@ -49,6 +49,10 @@ people:
       role: "Incidental Music"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "writing"
       role: "playwright"
       name: "William Luce"
@@ -97,6 +101,22 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Ronald S Lee"
@@ -129,6 +149,9 @@ people:
     - role: "General Press Representative"
       name: "David P Rothenberg"
       person_id: "22119"
+    - role: "General Press Representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -239,10 +262,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -294,6 +317,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Charles Gross |
+| Incidental music by | Charles Gross |
 | composer (incidental music) | Charles Gross |
 
 ## Direction and Choreography
@@ -308,9 +332,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Noel Taylor |
 | lighting designer | Pat Collins |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -328,7 +356,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Charlie Willard |
-| General Press Representative | David P Rothenberg |
+| General Press Representative | David P Rothenberg, David Rothenberg Associates |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Jack Doulin |
 | company manager | Charlie Willard |
@@ -397,6 +425,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lucifers-child-4637): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

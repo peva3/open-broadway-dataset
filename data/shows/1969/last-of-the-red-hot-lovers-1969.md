@@ -153,6 +153,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elaine Navazio"
+      performer: "Rita Gardner"
+      person_id: "93476"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobbi Michele"
+      performer: "Carol Richards"
+      person_id: "14811"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +196,10 @@ people:
       role: "Publicity Director"
       name: "Lee Solters"
       person_id: "65735"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Harvey Sabinson"
+      person_id: "ibdbp-harveysabinson"
     - department: "design"
       role: "costume designer"
       name: "Donald Brooks"
@@ -220,6 +236,22 @@ people:
       role: "Hair Stylist"
       name: "Michael Chianese"
       person_id: "pbp-michaelchianese"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joe Tubens"
+      person_id: "56528"
   producers:
     - role: "producer"
       name: "Subber"
@@ -227,6 +259,9 @@ people:
     - role: "Producer"
       name: "Arnold Saint Subber"
       person_id: "6740"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -460,8 +495,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Barney Cashman | Tom Lacy | Understudy/Swing |
+| Bobbi Michele | Carol Richards | Understudy/Swing |
 | Bobbi Michele | Elizabeth Farley | Understudy/Swing |
 | Elaine Navazio | Doris Belack | Understudy/Swing |
+| Elaine Navazio | Rita Gardner | Understudy/Swing |
 | Jeanette Fisher | Stella Longo | Understudy/Swing |
 
 ## Cast Replacements
@@ -484,7 +521,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Robert Moore |
-| Publicity Director | Harvey B Sabinson, Lee Solters |
+| Publicity Director | Harvey B Sabinson, Harvey Sabinson, Lee Solters |
 | director | Robert Moore |
 | publicity director | Lee Solters |
 
@@ -493,10 +530,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Hair Stylist | Michael Chianese |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Peggy Clark |
@@ -506,7 +547,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber |
+| Producer | Arnold Saint Subber, Saint Subber |
 | producer | Subber |
 
 ## Stage Crew
@@ -582,4 +623,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Last of the Red Hot Lovers](https://en.wikipedia.org/wiki/Last_of_the_Red_Hot_Lovers) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/last-of-the-red-hot-lovers-eugene-oneill-theatre-vault-0000004725): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/last-of-the-red-hot-lovers-3311): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

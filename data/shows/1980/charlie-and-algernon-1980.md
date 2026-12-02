@@ -189,10 +189,30 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Rogers"
+      person_id: "22205"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional vocal arrangements by"
+      name: "Tom Fay"
+      person_id: "105383"
     - department: "writing"
       role: "source material (based on novel)"
       name: "\"ii\" Daniel Keyes"
       person_id: "20969"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Rogers"
+      person_id: "22205"
     - department: "direction"
       role: "director"
       name: "Louis W Scheeder"
@@ -241,6 +261,22 @@ people:
       role: "Sound Design"
       name: "William H Clements"
       person_id: "110736"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kate Edmunds"
+      person_id: "62025"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Lester"
+      person_id: "47697"
+    - department: "design"
+      role: "Sound Designer"
+      name: "William H Clements"
+      person_id: "110736"
   producers:
     - role: "producer"
       name: "Isobel Robins Konecky"
@@ -257,6 +293,12 @@ people:
     - role: "Producer"
       name: "Folger Theatre Group"
       person_id: "pbp-folgertheatregroup"
+    - role: "Producer"
+      name: "Isobel Robins Konecky"
+      person_id: "49052"
+    - role: "Producer"
+      name: "Folger Theatre Group (Louis W. Scheeder, Michael Sheehan, Producers)"
+      person_id: "ibdbp-folgertheatregrouplouiswscheedermichaelsheehanproducers"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -306,6 +348,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Mark Goldstaub"
+      person_id: "74639"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,10 +498,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Tom Fay |
+| Additional vocal arrangements by | Tom Fay |
 | Assistant Conductor | Tom Fay |
+| Composer | Charles Strouse |
 | Conductor | Liza Redfield |
+| Lyricist | David Rogers |
 | Music Orchestrations | Philip J Lang |
 | Musical Director | Liza Redfield |
+| Orchestrator | Philip J Lang |
 | assistant conductor | Tom Fay |
 | bookwriter/lyricist | David Rogers |
 | composer | Charles Strouse |
@@ -474,9 +526,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Hugh Lester |
+| Lighting Designer | Hugh Lester |
 | Scenic Design | Kate Edmunds |
+| Scenic Designer | Kate Edmunds |
 | Sound Design | William H Clements |
+| Sound Designer | William H Clements |
 | costume designer | Jess Goldstein |
 | lighting designer | Hugh Lester |
 | scenic designer | Kate Edmunds |
@@ -486,19 +542,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Folger Theatre Group, Isobel Robins, The Fisher Theatre Foundation, The John F. Kennedy Center for the Performing Arts |
+| Producer | Folger Theatre Group, Folger Theatre Group (Louis W. Scheeder, Michael Sheehan, Producers), Isobel Robins, Isobel Robins Konecky, The Fisher Theatre Foundation, The John F. Kennedy Center for the Performing Arts |
 | producer | Isobel Robins Konecky |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | P'nenah Goldstein |
 | Casting | Terry Fay |
 | Company Manager | Michael Lonergan |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Alpert  LeVine |
+| General Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | Peter Dowling |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -565,4 +621,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charlie and Algernon](https://en.wikipedia.org/wiki/Charlie_and_Algernon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/charlie-and-algernon-helen-hayes-theatre-vault-0000004466): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charlie-and-algernon-3965): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

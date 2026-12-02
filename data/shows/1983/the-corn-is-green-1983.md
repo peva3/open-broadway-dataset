@@ -355,6 +355,30 @@ people:
       role: "Miss Tyson's Make-Up Design"
       name: "Joey Mills"
       person_id: "pbp-joeymills"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Miss Tyson's make-up designed by"
+      name: "Joey Mills"
+      person_id: "pbp-joeymills"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -426,6 +450,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Press Representative for Elizabeth Theatre Group"
+      name: "Chen Sam & Associates"
+      person_id: "ibdbp-chensamassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -586,12 +616,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Miss Tyson's Make-Up Design | Joey Mills |
 | Miss Tyson's Wig Design | André Douglas |
+| Miss Tyson's make-up designed by | Joey Mills |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Theoni V Aldredge |
 | hair designer | Paul Huntley |
 | lighting designer | Richard Nelson |
@@ -617,8 +653,8 @@ No guest appearances recorded.
 | Company Manager | G Warren McClane |
 | General Manager | Alexander Morr |
 | National Press Representative | Charles Cinnamon |
-| Press Representative | Fred Nathan &amp; Associates |
-| Press Representative for Elizabeth Theatre Group | Chen Sam &amp; Associates |
+| Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| Press Representative for Elizabeth Theatre Group | Chen Sam & Associates, Chen Sam &amp; Associates |
 | Production Stage Manager | Charles Blackwell |
 | Stage Manager | Henry Velez |
 | advertising | Ash  LeDonne |
@@ -677,3 +713,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Corn Is Green](https://en.wikipedia.org/wiki/The_Corn_Is_Green) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-corn-is-green-4232): opening-night credits, orchestra and understudies.

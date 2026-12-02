@@ -180,10 +180,26 @@ people:
       role: "Additional Orchestrations"
       name: "Jason Livesay"
       person_id: "pbp-jasonlivesay"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jason Robert Brown"
+      person_id: "53182"
     - department: "writing"
       role: "bookwriter"
       name: "David Thompson"
       person_id: "22341"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Thompson"
+      person_id: "22341"
+    - department: "writing"
+      role: "\"Sweeney Todd\" from an adaptation by"
+      name: "Christopher Bond"
+      person_id: "18020"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -248,6 +264,50 @@ people:
       role: "Artistic Director, Manhattan Theatre Club"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "Original New York stage production of \"Fiddler on the Roof\" directed and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Original Broadway production of \"West Side Story\" directed and choreographed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "scenic and projection designer"
       name: "Beowulf Boritt"
@@ -320,6 +380,70 @@ people:
       role: "Assistant Makeup Designer"
       name: "Carole Barone"
       person_id: "pbp-carolebarone"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joe Doran"
+      person_id: "pbp-joedoran"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Carole Barone"
+      person_id: "pbp-carolebarone"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -348,6 +472,12 @@ people:
     - role: "Originating Producer"
       name: "Amuse Inc"
       person_id: "4329"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "general manager"
       name: "Florie Seery"
@@ -388,6 +518,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Piano"
       performer: "James Sampliner"
@@ -752,7 +885,9 @@ No guest appearances recorded.
 | Associate Conductor | James Sampliner |
 | Associate Orchestrator | Charlie Rosen, Larry Blank, Sam Davis |
 | Conductor | Fred Lassen |
+| Music orchestrated by | Jason Robert Brown |
 | Musical Director | Fred Lassen |
+| Musical Supervisor | Jason Robert Brown |
 | Orchestrations | Jason Robert Brown |
 | arranger | Jason Robert Brown |
 | musical director | Fred Lassen |
@@ -765,15 +900,24 @@ No guest appearances recorded.
 | Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
 | Associate Choreographer | James Gray |
 | Associate Director | Daniel Kutner |
-| Casting Director | The TRC Company |
+| Casting Director | Tara Rubin Casting, The TRC Company |
+| Choreographer | Susan Stroman |
 | Co-Direction and Choreography | Susan Stroman |
-| Director | Harold Prince |
+| Director | Harold Prince, Susan Stroman |
 | Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
 | Director of Casting, Manhattan Theatre Club | Nancy Piccione |
 | Director of Development, Manhattan Theatre Club | Lynne Randall |
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
+| Original Broadway production of "West Side Story" directed and choreographed by | Jerome Robbins |
+| Original New York stage production of "Fiddler on the Roof" directed and choreographed by | Jerome Robbins |
 | co-director, choreographer | Susan Stroman |
 | director | Harold Prince |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -782,19 +926,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Make-Up Design | Carole Barone |
 | Assistant Makeup Designer | Carole Barone |
+| Assistant Scenic Design | Christopher Ash |
+| Assistant Sound Design | Josh Millican |
 | Assistant Sound Designer | Josh Millican |
+| Associate Costume Design | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
 | Associate Hair & Wig Designer | Giovanna Calabretta |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | Joe Doran, Ryan O'Gara |
 | Associate Lighting Designer | Joe Doran, Ryan O'Gara |
+| Associate Projection Design | Christopher Ash |
 | Associate Projections Designer/Assistant Set Designer | Christopher Ash |
+| Associate Scenic Design | Alexis Distler |
 | Associate Scenic Designer | Alexis Distler |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Projection Designer | Beowulf Boritt |
+| Scenic Designer | Beowulf Boritt |
 | Scenic and Projection Design | Beowulf Boritt |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | costume designer | William Ivey Long |
 | lighting designer | Howell Binkley |
 | scenic and projection designer | Beowulf Boritt |
@@ -806,6 +965,8 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Line Producer | Nicki Hunter |
 | Originating Producer | Amuse Inc, Tokyo Broadcasting System Intl., Inc., Umeda Arts Theater |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
@@ -820,7 +981,7 @@ No guest appearances recorded.
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | Gregory T. Livoti |
 | Stage Manager | David H Lurie, Libby Unsworth |
 | casting | Tara Rubin |
@@ -920,5 +1081,6 @@ Harold Prince is a legend in the American theatre—the acclaimed director and p
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prince of Broadway](https://en.wikipedia.org/wiki/Prince_of_Broadway) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/prince-of-broadway-512381): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

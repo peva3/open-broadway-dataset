@@ -273,6 +273,10 @@ people:
       role: "Incidental Music"
       name: "John Gromada"
       person_id: "57599"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -361,6 +365,26 @@ people:
       role: "Make-Up and Additional Hair Design"
       name: "Randy Houston Mercer"
       person_id: "91372"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -368,6 +392,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -420,6 +447,9 @@ people:
     - role: "Roundabout General Manager"
       name: "Ellen Richard"
       person_id: "29995"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -614,6 +644,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Gromada |
+| Incidental music by | John Gromada |
 | composer (incidental music) | John Gromada |
 
 ## Direction and Choreography
@@ -636,11 +667,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up and Additional Hair Design | Randy Houston Mercer |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Martin Pakledinaz |
 | hair designer | Paul Huntley |
 | lighting designer | Brian MacDevitt |
@@ -650,7 +686,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -662,7 +698,7 @@ No guest appearances recorded.
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, Stephen Pitalo |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, Stephen Pitalo |
 | Production Stage Manager | Roy Harris |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Julie Baldauff |
@@ -731,4 +767,5 @@ By the play's end, Buchanan and Alma have traded places philosophically. She has
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Summer and Smoke](https://en.wikipedia.org/wiki/Summer_and_Smoke) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/summer-and-smoke-4797): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

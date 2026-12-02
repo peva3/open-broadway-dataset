@@ -123,6 +123,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -199,6 +203,34 @@ people:
       role: "Assistant Lighting Designer"
       name: "Aaron Spivey"
       person_id: "504"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bobby Tilley"
+      person_id: "12345"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
   producers:
     - role: "producer (by special arrangement with )"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -248,6 +280,15 @@ people:
     - role: "Producer"
       name: "ZenDog Productions"
       person_id: "pbp-zendogproductions"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
+    - role: "Producer"
+      name: "CJM Productions"
+      person_id: "ibdbp-cjmproductions"
   crew:
     - role: "general manager"
       name: "Albert Poland"
@@ -297,6 +338,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant Stage Manager"
+      name: "Jill Cordle"
+      person_id: "55376"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Associate Press Representative"
+      name: "Eric Sanders"
+      person_id: "31241"
+    - role: "Associate Press Representative"
+      name: "Adam Farabee"
+      person_id: "ibdbp-adamfarabee"
+    - role: "Associate Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -773,10 +829,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -861,11 +917,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
+| Associate Costume Design | Bobby Tilley |
 | Associate Costume Designer | Bobby Tilley |
+| Associate Scenic Design | Antje Ellermann |
 | Associate Set Designer | Antje Ellermann |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | Santo Loquasto |
+| Wig Designer | Robert Charles Vallance |
 | assistant lighting designer | Aaron Spivey |
 | associate costume designer | Bobby Tilley |
 | associate scenic designer | Antje Ellermann |
@@ -878,7 +941,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry Weisbord, Bob Boyett, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Morton Swinsky, Ostar Productions, Philip Lacerte, Ronald Frankel, Stephanie P McClelland, ZenDog Productions |
+| Producer | Barry Weisbord, Bob Boyett, Boyett Ostar Productions, CJM Productions, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Morton Swinsky, Ostar Productions, Philip Lacerte, Ronald Frankel, Stephanie McClelland, Stephanie P McClelland, ZenDog Productions |
 | producer | Barry Weisbord |
 | producer (by special arrangement with ) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangment) | Roundabout Theatre Company |
@@ -887,7 +950,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Jill Cordle |
+| Associate Press Representative | Adam Farabee, Alana Karpoff, Eric Sanders |
 | Casting | Bernard Telsey |
 | Company Manager | Bruce Klinger |
 | General Manager | Albert Poland |
@@ -997,6 +1062,7 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/glengarry-glen-ross-390715): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

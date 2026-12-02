@@ -203,6 +203,10 @@ people:
       role: "Adaptation"
       name: "Rebecca Lenkiewicz"
       person_id: "91880"
+    - department: "writing"
+      role: "Writer"
+      name: "Henrik Ibsen"
+      person_id: "45979"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -315,6 +319,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ken Elliott"
       person_id: "63155"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Cole McCarty"
+      person_id: "pbp-colemccarty"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -377,6 +433,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Brooks Sag"
+      person_id: "ibdbp-lindseybrookssag"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -586,16 +660,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Cole McCarty, David Newell, Patrick Bevilacqua, Ryan Park |
 | Assistant Costume Designer | Cole McCarty, David Newell, Patrick Bevilacqua, Ryan Park |
+| Assistant Lighting Design | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
+| Assistant Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music & Sound Design | David Van+Tieghem |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
+| Sound Designer | David Van+Tieghem |
 | costume designer | Catherine Zuber |
 | hair & wig designer | Tom Watson |
 | lighting designer | Ben Stanton |
@@ -615,14 +699,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
-| MTC Associate General Manager | Lindsey Sag |
+| MTC Associate General Manager | Lindsey Brooks Sag, Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Marketing | Debra Waxman Pilla |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
 | production stage manager | Winnie Y Lok |
@@ -686,4 +773,5 @@ A small-town doctor considers himself a proud, upstanding member of his close-kn
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Enemy of the People](https://en.wikipedia.org/wiki/An_Enemy_of_the_People) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-enemy-of-the-people-samuel-j-friedman-theatre-vault-0000013958): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-enemy-of-the-people-492979): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

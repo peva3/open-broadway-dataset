@@ -282,6 +282,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut \"Tuff\" Love Levy"
+      performer: "Nicole Foret"
+      person_id: "ibdbp-nicoleforet"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Aunt Corene; Jesse"
       performer: "Adinah Alexander"
@@ -343,6 +350,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sissy, Pam"
+      performer: "Nicole Foret"
+      person_id: "ibdbp-nicoleforet"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -366,12 +379,24 @@ people:
       role: "Music Orchestrations"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jason Robert Brown"
+      person_id: "53182"
     - department: "writing"
       role: "source material (based on film)"
       name: "Paramount Pictures Corporation"
       person_id: "86722"
     - department: "writing"
       role: "bookwriter"
+      name: "Phillip Oesterman"
+      person_id: "89924"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Aaron Latham"
+      person_id: "pbp-aaronlatham"
+    - department: "writing"
+      role: "Book Writer"
       name: "Phillip Oesterman"
       person_id: "89924"
     - department: "direction"
@@ -518,6 +543,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Jill Bc Du Boff"
       person_id: "55367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Projection Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ellis Tillman"
+      person_id: "30114"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Assistant Set & Projections Designer"
+      name: "William Moser"
+      person_id: "111210"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Shannon Koger"
+      person_id: "99493"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jill DuBoff"
+      person_id: "55379"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Mitch Ely"
+      person_id: "81164"
   producers:
     - role: "associate producer"
       name: "Barbara Freitag"
@@ -613,6 +686,18 @@ people:
     - role: "Advertising Photography"
       name: "George Holz"
       person_id: "38903"
+    - role: "General Manager"
+      name: "Leonard Soloway Prods"
+      person_id: "66453"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra:
     - instrument: "drums"
       performer: "Brian Brake"
@@ -845,10 +930,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -891,6 +976,7 @@ No pre-Broadway engagement recorded.
 | Barbie McQueen | Kimberly Dawn Neumann |
 | Bebe "Bubbles" Baker | Michelle Kittrell |
 | Billie "Veruka" Wynette | Kelleia Sheerin |
+| Broadway debut "Tuff" Love Levy | Nicole Foret |
 | Bud | Greg Stone |
 | Bud | "i" Greg Stone |
 | Bud | Matt Cavenaugh |
@@ -931,6 +1017,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bud; Wes | Greg Stone | Understudy/Swing |
 | Pam; Sissy | Nicole Foret Oberleitner | Understudy/Swing |
 | Sissy | Michelle Kittrell | Understudy/Swing |
+| Sissy, Pam | Nicole Foret | Understudy/Swing |
 | Swing | Tyler Hanes | Understudy/Swing |
 | Swing | Cara Cooper | Understudy/Swing |
 | Swing | Jennie Ford | Understudy/Swing |
@@ -951,6 +1038,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Jason Robert Brown, Tom Kitt |
 | Music Orchestrations | Jason Robert Brown |
+| Music orchestrated by | Jason Robert Brown |
 | Musical Director | Jason Robert Brown |
 | composer/lyricist | Bob Stillman |
 
@@ -976,20 +1064,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Shannon Koger |
 | Assistant Costume Designer | Shannon Koger |
+| Assistant Lighting Design | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
+| Assistant Set & Projections Designer | William Moser |
+| Assistant Sound Design | Jill DuBoff |
 | Assistant Sound Designer | Jill Bc Du Boff |
 | Associate Automated Light Designer | Aland Henderson |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
 | Associate Set & Projections Designer | William Moser |
+| Associate Sound Design | Janet Smith |
 | Associate Sound Designer | Janet Smith |
 | Costume Design | Ellis Tillman |
+| Costume Designer | Ellis Tillman |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Projection Consultant | Elaine J McCarthy |
 | Projection Design | James Noone |
+| Projection Designer | James Noone |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | Wig Design | Mitch Ely |
+| Wig Designer | Mitch Ely |
 | assistant costume designer | Shannon Koger |
 | assistant lighting designer | Kristina Kloss |
 | assistant sound designer | Jill DuBoff |
@@ -1014,16 +1114,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Advertising Photography | George Holz |
 | Assistant Stage Manager | Neil Krasnow, Ron Kidd |
 | Associate Company Manager | Grant A Rice |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Sammy Ledbetter |
-| General Manager | Leonard Soloway |
+| General Manager | Leonard Soloway, Leonard Soloway Prods |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble |
+| Press Associate | Glenna Freedman |
+| Press Representative | Glenna Freedman, Pete Sanders, Terence Womble, The Pete Sanders Group |
 | Properties | Mike Pilipski |
 | Stage Manager | Heather Fields |
 | advertising | Inc. Spotco |
@@ -1131,6 +1232,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Urban Cowboy (musical)](https://en.wikipedia.org/wiki/Urban_Cowboy_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/urban-cowboy-13479): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

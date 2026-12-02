@@ -153,6 +153,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Andrew, Porter"
+      performer: "Steven Scott"
+      person_id: "101707"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +202,18 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hutchinson Scott"
+      person_id: "47824"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer (in association with)"
       name: "Columbia Pictures"
@@ -212,6 +230,9 @@ people:
     - role: "Producer"
       name: "Nancy Enterprises, Inc."
       person_id: "pbp-nancyenterprisesinc"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -371,6 +392,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Andrew, Porter | Steven Scott | Understudy/Swing |
 | Andrew; Porter | Stephen Scott | Understudy/Swing |
 | Clare | Judith Searle | Understudy/Swing |
 | Marion | Marie Masters | Understudy/Swing |
@@ -400,8 +422,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | J Hutchinson Scott |
+| Scenic Designer | Hutchinson Scott |
 | costume designer | Stanley Simmons |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Hutchinson Scott |
@@ -410,7 +435,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Saint Subber, Michael Codron, Nancy Enterprises, Inc. |
+| Producer | Arnold Saint Subber, Michael Codron, Nancy Enterprises, Inc., Saint Subber |
 | producer | Subber |
 | producer (in association with) | Columbia Pictures |
 
@@ -476,3 +501,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [There's a Girl in My Soup (play)](https://en.wikipedia.org/wiki/There%27s_a_Girl_in_My_Soup_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/theres-a-girl-in-my-soup-2960): opening-night credits, orchestra and understudies.

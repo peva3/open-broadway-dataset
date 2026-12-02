@@ -250,6 +250,10 @@ people:
       role: "Playwright"
       name: "Peter Morgan"
       person_id: "89345"
+    - department: "writing"
+      role: "Writer"
+      name: "Peter Morgan"
+      person_id: "89345"
     - department: "direction"
       role: "director"
       name: "Stephen Daldry"
@@ -326,6 +330,26 @@ people:
       role: "Associate Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ivana Primorac"
+      person_id: "49142"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ivana Primorac"
+      person_id: "49142"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ros Coombes"
+      person_id: "ibdbp-roscoombes"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Anthony Smolenski"
+      person_id: "6266"
   producers:
     - role: "producer"
       name: "Wle"
@@ -387,6 +411,15 @@ people:
     - role: "Associate Producer"
       name: "Georgia Gatti"
       person_id: "pbp-georgiagatti"
+    - role: "Producer"
+      name: "Beverly Bartner"
+      person_id: "ibdbp-beverlybartner"
+    - role: "Producer"
+      name: "Ed Mirvish Enterprises Limited"
+      person_id: "ibdbp-edmirvishenterpriseslimited"
+    - role: "Producer"
+      name: "MSG WLE"
+      person_id: "ibdbp-msgwle"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -419,6 +452,15 @@ people:
       name: "Kelly Guiod"
       person_id: "pbp-kellyguiod"
     - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing/Insights"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Digital Marketing & Website"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra:
@@ -794,10 +836,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -899,12 +941,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
+| Associate Scenic Design | Ros Coombes |
 | Associate Scenic Designer | Rosalind Coombes |
+| Associate Sound Design | Anthony Smolenski |
 | Associate Sound Designer | Tony Smolenski IV |
 | Designer | Bob Crowley |
+| Hair Designer | Ivana Primorac |
 | Hair and Make-Up Designer | Ivana Primorac |
 | Lighting Designer | Rick Fisher |
+| Make-up Designer | Ivana Primorac |
 | Sound Designer | Paul Arditti |
 | U.S. Associate Costume Designer | Nancy Palmatier |
 | UK Associate Costume Designer | Irene Bohan |
@@ -918,7 +965,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Georgia Gatti, Marieke Spencer, Nia Janis, Nick Salmon |
-| Producer | Alice Tulchin, Andy Harries, Carole Shorenstein Hays, David Mirvish, Jon B Platt, M. Beverly Bartner, MSG WLE, LLC, Matthew Byam Shaw, Playful Productions, Robert Fox, Scott M. Delman, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
+| Producer | Alice Tulchin, Andy Harries, Beverly Bartner, Carole Shorenstein Hays, David Mirvish, Ed Mirvish Enterprises Limited, Jon B Platt, M. Beverly Bartner, MSG WLE, MSG WLE, LLC, Matthew Byam Shaw, Playful Productions, Robert Fox, Scott M. Delman, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
 | associate producer | Marieke Spencer |
 | producer | Wle |
 
@@ -928,9 +975,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Company Manager | Kate Egan |
+| Digital Marketing & Website | AKA |
 | General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
+| Marketing/Insights | AKA |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Props Supervisor | Buist Bickley |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
@@ -1013,6 +1062,7 @@ For sixty years Elizabeth II has met each of her twelve Prime Ministers in a wee
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Audience (2013 play)](https://en.wikipedia.org/wiki/The_Audience_%282013_play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-audience-497830): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -232,6 +232,10 @@ people:
       role: "Playwright"
       name: "Nora Ephron"
       person_id: "85185"
+    - department: "writing"
+      role: "Writer"
+      name: "Nora Ephron"
+      person_id: "85185"
     - department: "direction"
       role: "casting director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -352,6 +356,58 @@ people:
       role: "Associate Projection Designer"
       name: "Adam Casini"
       person_id: "762"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nicky Tobolski"
+      person_id: "84741"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Adam Casini"
+      person_id: "762"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -413,6 +469,21 @@ people:
     - role: "Associate Producer"
       name: "Scott Huff"
       person_id: "98992"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "Roger & William Berlind"
+      person_id: "ibdbp-rogerwilliamberlind"
+    - role: "Producer"
+      name: "Robert Cole & Frederick Zollo"
+      person_id: "ibdbp-robertcolefrederickzollo"
+    - role: "Producer"
+      name: "James D. Stern/Douglas L. Meyer"
+      person_id: "ibdbp-jamesdsterndouglaslmeyer"
+    - role: "Producer"
+      name: "Scott and Brian Zeilinger"
+      person_id: "ibdbp-scottandbrianzeilinger"
   crew:
     - role: "stage manager"
       name: "Cambra Overend"
@@ -459,6 +530,27 @@ people:
     - role: "Website Design & Online Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website Design & Online Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -782,10 +874,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -887,16 +979,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Nicky Tobolski |
 | Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Projection Design | Adam Casini |
 | Associate Projection Designer | Adam Casini |
+| Associate Scenic Design | Richard Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
+| Hair and Wig Designer | Robert Charles Vallance |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | batwin + robin productions |
+| Projection Designer | Batwin & Robin Productions, Inc. |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig and Hair Design | Robert Charles Vallance |
 | associate costume designer | Nicky Tobolski |
 | associate projection designer | Adam Casini |
@@ -913,7 +1016,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Scott Huff, SenovvA |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Arielle Tepper, Colin Callender, Daryl Roth, David Mirvish, Douglas L. Meyer, Frederick Zollo, James D Stern, Robert Cole, Roger Berlind, Roy Furman, Stacey Mindich, William Berlind, Zeilinger Productions |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Colin Callender, Daryl Roth, David Mirvish, Douglas L. Meyer, Frederick Zollo, James D Stern, James D. Stern/Douglas L. Meyer, Robert Cole, Robert Cole & Frederick Zollo, Roger & William Berlind, Roger Berlind, Roy Furman, Scott and Brian Zeilinger, Stacey Mindich, William Berlind, Zeilinger Productions |
 | associate producer | Scott Huff |
 | executive producer | Ltd. 101 Productions |
 | producer | Frederick Zollo |
@@ -923,15 +1026,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Penelope Daulton |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Jim Byk |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Associate | Christine Olver, Jim Byk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Jim Byk |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Cambra Overend |
-| Website Design & Online Marketing | SpotCo |
+| Website Design & Online Marketing | SPOTCo, Inc., SpotCo |
 | production manager | Peter Fulbright |
 | production stage manager | Jane Grey |
 | stage manager | Cambra Overend |
@@ -1013,6 +1117,7 @@ McAlary recovers from the accident and writes two defining stories of his career
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lucky Guy (play)](https://en.wikipedia.org/wiki/Lucky_Guy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lucky-guy-493577): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

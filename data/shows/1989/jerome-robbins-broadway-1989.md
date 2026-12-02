@@ -1273,6 +1273,174 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hildy, Narrator, Mazeppa, Electra, Singer, Rosalia"
+      performer: "Donna Marie Elio"
+      person_id: "24462"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony, 1st Dancer"
+      performer: "Angelo H Fraboni"
+      person_id: "5023"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Protean, Ozzie, Papa Crook"
+      performer: "Michael Lynch"
+      person_id: "78918"
+      covers: null
+      start: null
+      end: null
+    - character: "The Setter, First Workman, Emcee, Pseudolus, Pa, Cigar, Floy, Tevye"
+      performer: "Tom Robbins"
+      person_id: "105583"
+      covers: null
+      start: null
+      end: null
+    - character: "Life Guard"
+      performer: "Greg Schanuel"
+      person_id: "41908"
+      covers: null
+      start: null
+      end: null
+    - character: "First Workman"
+      performer: "Alan Ariano"
+      person_id: "1750"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Protean"
+      performer: "Cleve Asbury"
+      person_id: "19007"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble, Pontdue, Uncle Willy, Life Guard, Twin, Bottle Dancer, Sailor, Tony, 1st Dancer"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo, Riff, Life Guard, Papa Crook, 1st Dancer"
+      performer: "Mark Bove"
+      person_id: "74589"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff, Tony, Pontdue, Twin, 3rd Dancer, Bottle Dancer, Sailor, Ensemble"
+      performer: "Bill Burns"
+      person_id: "11061"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaby, Tony"
+      performer: "Christopher Childers"
+      person_id: "pbp-christopherchilders"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble, Graziella, Twin, 2nd Dancer, Grandma Tzeitel, Ivy"
+      performer: "Tina DeLeone"
+      person_id: "ibdbp-tinadeleone"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Crook, Grandma Tzeitel"
+      performer: "Christine DeVito"
+      person_id: "17912"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Somewhere\" Soloist, Electra"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "First Workman, The Setter, Emcee, Pseudolus, Pa, Cigar, Floy, Tevye"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo, Papa Crook"
+      performer: "Sean Grant"
+      person_id: "99136"
+      covers: null
+      start: null
+      end: null
+    - character: "2nd Protean, Motel Kamzoil, Jet, John"
+      performer: "Ned Hannah"
+      person_id: "84043"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble, Chip, Chief of Police, Papa Crook, The Rabbi, Bottle Dancer, Sailor, Life Guard, Twin"
+      performer: "Mark S Hoebee"
+      person_id: "74784"
+      covers: null
+      start: null
+      end: null
+    - character: "Ozzie, Motel Kamzoil"
+      performer: "K Craig Innes"
+      person_id: "61647"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita, Peter Pan, Topsy"
+      performer: "Lisa Leguillou"
+      person_id: "68013"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble, Little Eva, Uncle Thomas, Louise, Michael, Baby Crook, Eliza"
+      performer: "Andrea Leigh Smith"
+      person_id: "4589"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde"
+      performer: "Karen Mason"
+      person_id: "61814"
+      covers: null
+      start: null
+      end: null
+    - character: "Electra, Peter Pan"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "John"
+      performer: "Steve Ochoa"
+      person_id: "101562"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble, Bottle Dancer, Uncle Willy, Chief of Police, Twin, Sailor, The Rabbi, 2nd Protean"
+      performer: "Stephen Reed"
+      person_id: "101385"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "James Rivera"
+      person_id: "52092"
+      covers: null
+      start: null
+      end: null
+    - character: "The Setter, Emcee, Pseudolus, Pa, Cigar, Floy, Tevye"
+      performer: "Jamie Torcellini"
+      person_id: "52365"
+      covers: null
+      start: null
+      end: null
+    - character: "King Simon, Bottle Dancer"
+      performer: "Sergio Trujillo"
+      person_id: "99320"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1324,6 +1492,14 @@ people:
       role: "Music Orchestrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William D Brohn"
+      person_id: "110457"
     - department: "writing"
       role: "bookwriter (narrative continuity)"
       name: "Jason Alexander"
@@ -1368,6 +1544,22 @@ people:
       role: "Assistant to the Choreographer"
       name: "Cynthia Onrubia"
       person_id: "20226"
+    - department: "direction"
+      role: "Director"
+      name: "Grover Dale"
+      person_id: "42124"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Victor Castelli"
+      person_id: "ibdbp-victorcastelli"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
     - department: "design"
       role: "costume designer (\"on the town\")"
       name: "Alvin Colt"
@@ -1528,6 +1720,54 @@ people:
       role: "Assistant Lighting Design"
       name: "David Finn"
       person_id: "21734"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Neville"
+      person_id: "ibdbp-davidneville"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1614,6 +1854,12 @@ people:
     - role: "Assistant Stage Manager"
       name: "Joe Konicki"
       person_id: "pbp-joekonicki"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "trombone"
       performer: "Dean Plank"
@@ -1778,6 +2024,46 @@ people:
     - instrument: "Woodwinds"
       performer: "Les Scott"
       person_id: "66611"
+      chair: null
+    - instrument: "Viola"
+      performer: "Karl Bargen"
+      person_id: "61877"
+      chair: null
+    - instrument: "Cello"
+      performer: "Lanny Paykin"
+      person_id: "64603"
+      chair: null
+    - instrument: "Bass"
+      performer: "Joseph Bongiorno"
+      person_id: "59435"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Moses"
+      person_id: "ibdbp-johnmoses"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Richard Heckman"
+      person_id: "ibdbp-richardheckman"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Ronald Sell"
+      person_id: "95810"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James Hynes"
+      person_id: "51678"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wilmer Wise"
+      person_id: "111866"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Gale"
+      person_id: "50255"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joseph Passaro"
+      person_id: "59909"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2507,10 +2793,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2678,44 +2964,72 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| "Somewhere" Soloist, Electra | Colleen Fitzpatrick | Understudy/Swing |
 | "Somewhere" Soloist; Dolores Dolores; Ensemble; Fruma-Sarah; Golde; Mama Crook; Mazeppa; Tessie | Pamela Khoury | Understudy/Swing |
 | 1st Dancer; Tony | Angelo Fraboni | Understudy/Swing |
+| 1st Protean, Ozzie, Papa Crook | Michael Lynch | Understudy/Swing |
 | 1st Protean; Jet; Riff | Andrew Grose | Understudy/Swing |
 | 1st Protean; Ozzie; Papa Crook | Michael Sutherland Lynch | Understudy/Swing |
 | 2nd Dancer | Charlotte d'Amboise | Understudy/Swing |
 | 2nd Dancer; Ensemble; Graziella; Ivy; Mama Crook; Twin | Camille de Ganon | Understudy/Swing |
+| 2nd Protean, Motel Kamzoil, Jet, John | Ned Hannah | Understudy/Swing |
 | 2nd Protean; 3rd Dancer; Chip; Riff | Kelly Patterson | Understudy/Swing |
 | 2nd Protean; Chip; Grandma Tzeitel; John; Peter Pan | Jack Noseworthy | Understudy/Swing |
 | 3rd Dancer | Scott Jovovich | Understudy/Swing |
 | 3rd Dancer; Tony | Scott Fowler | Understudy/Swing |
+| 3rd Protean | Cleve Asbury | Understudy/Swing |
 | 3rd Protean; Lazar Wolf | David Lowenstein | Understudy/Swing |
 | 3rd Protean; Ozzie; The Fiddler | Michael Scott Gregory | Understudy/Swing |
 | Angel / George; Baby Crook; Ensemble; Little Eva; Michael; Topsy; Uncle Thomas | Mindy Cartwright | Understudy/Swing |
 | Angel / George; Eliza; Ensemble; Louise; Maria; Twin; Wendy | Ellen Troy | Understudy/Swing |
 | Anita | Barbara Yeager | Understudy/Swing |
+| Anita, Peter Pan, Topsy | Lisa Leguillou | Understudy/Swing |
+| Baby Crook, Grandma Tzeitel | Christine DeVito | Understudy/Swing |
 | Baby Crook; Michael | Barbara Hoon | Understudy/Swing |
+| Bernardo | James Rivera | Understudy/Swing |
+| Bernardo, Papa Crook | Sean Grant | Understudy/Swing |
+| Bernardo, Riff, Life Guard, Papa Crook, 1st Dancer | Mark Bove | Understudy/Swing |
 | Chief of Police; Ensemble; Jet; Uncle Willy | Jeffrey Lee Broadhurst | Understudy/Swing |
 | Chief of Police; Ensemble; Papa Crook | Richard Amaro | Understudy/Swing |
 | Chief of Police; Gaby | Joey McKneely | Understudy/Swing |
 | Cigar; Emcee; First Workman; Floy; Pa; Pseudolus; Tevye; The Setter | Tom Alan Robbins | Understudy/Swing |
 | Claire; Ma; Tessie | Nancy Hess | Understudy/Swing |
 | Dolores Dolores | Faith Prince | Understudy/Swing |
+| Electra, Peter Pan | Maureen Moore | Understudy/Swing |
 | Electra; Fruma-Sarah; Ma | Mary Ellen Stuart | Understudy/Swing |
 | Electra; Hildy; Mazeppa; Narrator; Rosalia; Singer | Donna Marie Asbury | Understudy/Swing |
 | Eliza | Irene Cho | Understudy/Swing |
 | Eliza; Maria | JoAnn M Hunter | Understudy/Swing |
+| Ensemble, Bottle Dancer, Uncle Willy, Chief of Police, Twin, Sailor, The Rabbi, 2nd Protean | Stephen Reed | Understudy/Swing |
+| Ensemble, Chip, Chief of Police, Papa Crook, The Rabbi, Bottle Dancer, Sailor, Life Guard, Twin | Mark S Hoebee | Understudy/Swing |
+| Ensemble, Graziella, Twin, 2nd Dancer, Grandma Tzeitel, Ivy | Tina DeLeone | Understudy/Swing |
+| Ensemble, Little Eva, Uncle Thomas, Louise, Michael, Baby Crook, Eliza | Andrea Leigh Smith | Understudy/Swing |
+| Ensemble, Pontdue, Uncle Willy, Life Guard, Twin, Bottle Dancer, Sailor, Tony, 1st Dancer | Jim Borstelmann | Understudy/Swing |
 | Ensemble; King Simon; The Rabbi; Uncle Thomas | Ramon Galindo | Understudy/Swing |
 | Ensemble; Topsy | Greta Martin | Understudy/Swing |
 | Ensemble; Twin | Carolyn Goor | Understudy/Swing |
 | Ensemble; Uncle Willy | Gregory Garrison | Understudy/Swing |
+| First Workman | Alan Ariano | Understudy/Swing |
+| First Workman, The Setter, Emcee, Pseudolus, Pa, Cigar, Floy, Tevye | Jeff Gardner | Understudy/Swing |
+| Gaby, Tony | Christopher Childers | Understudy/Swing |
 | Gaby; Jet | Christophe Caballero | Understudy/Swing |
+| Golde | Karen Mason | Understudy/Swing |
 | Grandma Tzeitel | Linda Talcott | Understudy/Swing |
+| Hildy, Narrator, Mazeppa, Electra, Singer, Rosalia | Donna Marie Elio | Understudy/Swing |
+| John | Steve Ochoa | Understudy/Swing |
+| King Simon, Bottle Dancer | Sergio Trujillo | Understudy/Swing |
 | Lazar Wolf; Pa | Michael Kubala | Understudy/Swing |
+| Life Guard | Greg Schanuel | Understudy/Swing |
 | Life Guard | Gregory Schanuel | Understudy/Swing |
 | Louise; Tzeitel | Maria Neenan | Understudy/Swing |
 | Motel Kamzoil | Eric A Hoisington | Understudy/Swing |
 | Narrator | Jane Lanier | Understudy/Swing |
+| Ozzie, Motel Kamzoil | K Craig Innes | Understudy/Swing |
 | Papa Crook | Jamie Cohen | Understudy/Swing |
+| Riff, Tony, Pontdue, Twin, 3rd Dancer, Bottle Dancer, Sailor, Ensemble | Bill Burns | Understudy/Swing |
+| The Setter, Emcee, Pseudolus, Pa, Cigar, Floy, Tevye | Jamie Torcellini | Understudy/Swing |
+| The Setter, First Workman, Emcee, Pseudolus, Pa, Cigar, Floy, Tevye | Tom Robbins | Understudy/Swing |
+| Tony, 1st Dancer | Angelo H Fraboni | Understudy/Swing |
 | Topsy | Donna Di Meo | Understudy/Swing |
 | Tzeitel | Leslie Trayer | Understudy/Swing |
 | Understudy/Swing | Terrence Mann | Understudy/Swing |
@@ -2792,6 +3106,7 @@ No guest appearances recorded.
 | Assistant Conductor | Pamela Drews |
 | Conductor | Paul Gemignani |
 | Music Orchestrator | Sid Ramin, William David Brohn |
+| Music orchestrated by | Sid Ramin, William D Brohn |
 | Musical Director | Paul Gemignani |
 | assistant conductor | Pamela Drews |
 | composer | Jule Styne |
@@ -2807,9 +3122,10 @@ No guest appearances recorded.
 | --- | --- |
 | "West Side Story" Co-Choreographer | Peter Gennaro |
 | Assistant to the Choreographer | Cynthia Onrubia, Jerry Mitchell |
+| Assistant. to the Choreographer | Cynthia Onrubia, Jerry Mitchell, Victor Castelli |
 | Choreographer | Jerome Robbins |
 | Co-Director | Grover Dale |
-| Director | Jerome Robbins |
+| Director | Grover Dale, Jerome Robbins |
 | assistant to the choreographer | Cynthia Onrubia |
 | choreographer | Jerome Robbins |
 | director (co-director) | Grover Dale |
@@ -2819,7 +3135,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Marsha L Eck, Mary L. Hayes, Richard Schurkamp |
-| Assistant Lighting Design | David Finn |
+| Assistant Lighting Design | David Finn, David Neville |
 | Assistant Scenic Design | Atkin Pace, Charles E McCarry, Thomas Peter Sarr |
 | Costume Design ("A Funny Thing Happened On The Way To The Forum") | Tony Walton |
 | Costume Design ("Billion Dollar Baby," "West Side Story," "The King and I") | Irene Sharaff |
@@ -2828,16 +3144,22 @@ No guest appearances recorded.
 | Costume Design ("High Button Shoes") | Miles White |
 | Costume Design ("On The Town") | Alvin Colt |
 | Costume Design ("Peter Pan", "Miss Liberty" and "Call Me Madam" ("Mr. Monotony")) | Joseph G Aulisi |
+| Costume Designer | Alvin Colt, Joseph G Aulisi |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Production Scenic Designer | Robin Wagner |
 | Scenic Design ("A Funny Thing Happened On The Way To The Forum") | Tony Walton |
 | Scenic Design ("Fiddler on the Roof") | Boris Aronson |
 | Scenic Design ("On The Town," "Billion Dollar Baby," "High Button Shoes," "West Side Story") | Oliver Smith |
 | Scenic Design ("Peter Pan," "Broadway at Night") | Robin Wagner |
 | Scenic Design ("The King and I," "Gypsy") | Jo Mielziner |
+| Scenic Designer | Boris Aronson, Jo Mielziner, Oliver Smith, Robin Wagner, Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | Supervising Costume Designer | Joseph G Aulisi |
 | assistant costume designer | Richard Schurkamp |
 | assistant lighting designer | David Finn |
@@ -2867,13 +3189,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant General Manager | Abby Evans |
 | Assistant Stage Manager | Joe Konicki |
 | Casting | Jay Binder |
 | Company Manager | Brian Dunbar |
 | General Manager | Leonard Soloway |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Press Representative | Bert Fink |
 | Production Stage Manager | Beverley Randolph, Clayton Phillips |
 | Stage Manager | Dale Kaufman, Jim Woolley, Pamela Singer |
@@ -2890,21 +3212,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Joe Bongiorno |
-| Cello | Roger Shell |
+| Bass | Joe Bongiorno, Joseph Bongiorno |
+| Cello | Lanny Paykin, Roger Shell |
 | Cello (Principal) | Lanny Paykin |
-| French Horn | Richard Hagen |
+| French Horn | Richard Hagen, Ronald Sell |
 | French Horn (Principal) | Ronald Sell |
 | Keyboard | Pamela Drews |
-| Percussion | Joe Passaro |
-| Trombone | Bruce Bonvissuto, Dean Plank |
+| Percussion | Joe Passaro, Joseph Passaro |
+| Trombone | Bruce Bonvissuto, Dean Plank, Jack Gale |
 | Trombone (Principal) | Jack Gale |
-| Trumpet | Dominic Derasse, Lorraine Cohen |
+| Trumpet | Dominic Derasse, James Hynes, Lorraine Cohen, Wilmer Wise |
 | Trumpet (Lead) | James Hynes, Wilmer Wise |
-| Viola | Sarah Adams |
+| Viola | Karl Bargen, Sarah Adams |
 | Viola (Principal) | Karl Bargen |
 | Violin | Ann Leathers, Carol Pool, Dale Stuckenbruck, Martin Agee, Miohiso Takada, Robert Chausow |
-| Woodwinds | Alva Hunt, John Campo, John J Moses, Les Scott, Rick Heckman |
+| Woodwinds | Alva Hunt, John Campo, John J Moses, John Moses, Les Scott, Richard Heckman, Rick Heckman |
 | bass | Joseph Bongiorno |
 | cello | Roger Shell |
 | cello (principal) | Lanny Paykin |
@@ -3043,6 +3365,7 @@ Jerome Robbins recreates the direction and choreography of many of his classic s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jerome Robbins' Broadway](https://en.wikipedia.org/wiki/Jerome_Robbins%27_Broadway) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jerome-robbins-broadway-4533): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

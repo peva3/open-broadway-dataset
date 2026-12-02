@@ -110,6 +110,18 @@ people:
       role: "Costume Design"
       name: "Sandy Cole"
       person_id: "98535"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sandy Cole"
+      person_id: "98535"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -123,6 +135,9 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Assistant to the Producer"
+      name: "Helen Nickerson"
+      person_id: "45489"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -172,6 +187,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -299,8 +317,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sandy Cole |
+| Costume Designer | Sandy Cole |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Sandy Cole |
 | lighting designer | Jo Mielziner |
 
@@ -308,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Helen Nickerson |
 | Producer | David Merrick Arts Foundation, The John F. Kennedy Center for the Performing Arts |
 | assistant to the producer | Helen Nickerson |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -316,7 +338,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, Mike Mones, The Blaine Thompson Agency |
 | Company Manager | Fred Cuneo |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
@@ -373,3 +395,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Out Cry](https://en.wikipedia.org/wiki/Out_Cry) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/out-cry-3178): opening-night credits, orchestra and understudies.

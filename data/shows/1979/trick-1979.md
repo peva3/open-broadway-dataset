@@ -137,6 +137,22 @@ people:
       role: "Make-Up Consultant"
       name: "James M Kabel"
       person_id: "51836"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Raymond C Recht"
+      person_id: "91684"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marshall S Spiller"
+      person_id: "74998"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Joshua Logan"
@@ -199,6 +215,9 @@ people:
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
+    - role: "Production Stage Manager"
+      name: "Tom Kelly"
+      person_id: "105465"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -319,10 +338,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Marshall S Spiller |
+| Lighting Designer | Marshall S Spiller |
 | Make-Up Consultant | James M Kabel |
 | Scenic Design | Ray Recht |
+| Scenic Designer | Raymond C Recht |
 | costume designer | Judy Dearing |
 | hair designer | Patrik D Moreton |
 | lighting designer | Marshall S Spiller |
@@ -348,7 +371,7 @@ No music credits recorded.
 | General Press Representative | The Merlin Group, Ltd. |
 | House Manager | Daniel Melnick |
 | Press Representative | Beatrice Da Silva, Becky Flora, Glen Gary |
-| Production Stage Manager | Thomas A Kelly |
+| Production Stage Manager | Thomas A Kelly, Tom Kelly |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | John Barrett |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -397,3 +420,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/trick-3917): opening-night credits, orchestra and understudies.

@@ -49,6 +49,10 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Chartwell Communications Inc"
@@ -105,6 +109,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "William Court Cohen"
+      person_id: "ibdbp-williamcourtcohen"
+    - role: "Assistant to the General Manager"
+      name: "Dorothy Finn"
+      person_id: "25072"
+    - role: "Press Assistant"
+      name: "Timothy Fisher"
+      person_id: "105054"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -217,6 +233,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | lighting designer | John Gleason |
 
 ## Producing and Management
@@ -231,8 +248,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant to the General Manager | Dorothy Finn |
+| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen, William Court Cohen |
+| Press Assistant | Timothy Fisher |
 | Press Representative | Barbara Schwei, Les Schecter |
 | Production Stage Manager | Lynne Guerra |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -286,3 +305,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-dave-allen-4131): opening-night credits, orchestra and understudies.

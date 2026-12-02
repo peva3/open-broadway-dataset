@@ -155,6 +155,22 @@ people:
       role: "Hair Design"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -217,6 +233,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "J. Walter Thompson Co."
+      person_id: "ibdbp-jwalterthompsonco"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -358,9 +377,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Pearl Somner |
 | hair designer | Patrik D Moreton |
 | lighting designer | Tharon Musser |
@@ -377,7 +400,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | J. Walter Thompson Co., The Entertainment Group of J. W. Thompson |
 | Casting | Liz Woodman Casting |
 | Company Manager | Manny Kladitis |
 | General Manager | Jose Véga |
@@ -438,4 +461,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/last-licks-3820): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

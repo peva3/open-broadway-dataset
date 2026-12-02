@@ -136,6 +136,42 @@ people:
       role: "Ms. Helmond's Hair"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Ms. Helmond's Hairstyle by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Carole Lee Carroll"
+      person_id: "14870"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Stephen Quandt"
+      person_id: "ibdbp-stephenquandt"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Raymond D Schilke"
+      person_id: "91695"
   producers:
     - role: "producer"
       name: "Michael Maurer"
@@ -186,6 +222,12 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -352,11 +394,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Raymond D Schilke |
+| Associate Lighting Design | Stephen Quandt |
+| Associate Scenic Design | Carole Lee Carroll |
+| Associate Sound Design | Gregory Cohen |
 | Costume Design | David Murin |
+| Costume Designer | David Murin |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Ms. Helmond's Hair | Paul Huntley |
+| Ms. Helmond's Hairstyle by | Paul Huntley |
 | Scenic Design | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | David Murin |
 | scenic designer | Neil Peter Jampolis |
 | sound designer | Dan Moses Schreier |
@@ -376,7 +427,7 @@ No music credits recorded.
 | Casting | Diane Silverstadt, Pat McCorkle |
 | Company Manager | Peter Bogyo |
 | General Manager | Gindi Theatrical Management |
-| Press Representative | Shirley Herz |
+| Press Representative | Miller Wright, Shirley Herz, Shirley+Herz+Associates |
 | Production Stage Manager | Tom Aberger |
 | Stage Manager | John F Weeks |
 | casting | Diane Silverstadt |
@@ -440,4 +491,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mixed-emotions-4575): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -103,6 +103,10 @@ people:
       role: "Playwright"
       name: "Douglas Carter Beane"
       person_id: "25646"
+    - department: "writing"
+      role: "Writer"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
     - department: "direction"
       role: "director"
       name: "Scott Ellis"
@@ -171,6 +175,26 @@ people:
       role: "Associate Lighting Designer"
       name: "Hilary Manners"
       person_id: "46961"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeff Mahshie"
+      person_id: "54199"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
   producers:
     - role: "producer"
       name: "Second Stage Theatre"
@@ -205,6 +229,12 @@ people:
     - role: "Producer"
       name: "Second Stage Theater"
       person_id: "99201"
+    - role: "Producer"
+      name: "Jerry Frankel/Doug Nevin"
+      person_id: "ibdbp-jerryfrankeldougnevin"
+    - role: "Producer"
+      name: "Jennifer Manocherian/Ina Meibach"
+      person_id: "ibdbp-jennifermanocherianinameibach"
   crew:
     - role: "assistant stage manager"
       name: "Alex Lyu Volckhausen"
@@ -263,6 +293,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Roy Gabay Productions"
+      person_id: "96534"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -449,10 +488,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -532,11 +571,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
+| Associate Scenic Design | Warren Karp |
 | Associate Set Designer | Warren Karp |
 | Costume Design | Jeff Mahshie |
+| Costume Designer | Jeff Mahshie |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | associate lighting design | Hilary Manners |
 | associate scenic design | Warren Karp |
 | costume designer | Jeff Mahshie |
@@ -548,19 +592,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Doug Nevin, Ina Lea Meibach, Jennifer Manocherian, Jerry Frankel, Morris Berchard, Roy Gabay, Second Stage Theater, Steve Bozeman, Susan Dietz, Ted Snowdon |
+| Producer | Doug Nevin, Ina Lea Meibach, Jennifer Manocherian, Jennifer Manocherian/Ina Meibach, Jerry Frankel, Jerry Frankel/Doug Nevin, Morris Berchard, Roy Gabay, Second Stage Theater, Steve Bozeman, Susan Dietz, Ted Snowdon |
 | producer | Second Stage Theatre |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Alex Lyu Volckhausen |
 | Casting | Mele Nagler |
 | Company Manager | Bruce Klinger |
-| General Manager | Roy Gabay |
-| Press Representative | Don Summa, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
+| General Manager | Roy Gabay, Roy Gabay Productions |
+| Press Representative | Don Summa, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Manager | Jeff Wild, Robert G. Mahon III |
 | Production Stage Manager | Linda Marvel |
 | advertising | Inc. Spotco |
@@ -634,6 +678,7 @@ The four characters are an actor, Mitchell; his acerbic agent Diane; a hustler n
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Dog Laughed](https://en.wikipedia.org/wiki/The_Little_Dog_Laughed) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-dog-laughed-cort-theatre-vault-0000003468): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-little-dog-laughed-421080): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

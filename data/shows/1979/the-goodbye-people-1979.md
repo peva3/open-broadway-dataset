@@ -116,6 +116,18 @@ people:
       role: "Lighting Design"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Elizabeth Palmer"
+      person_id: "29706"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -308,8 +320,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Elizabeth Palmer |
+| Costume Designer | Elizabeth Palmer |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Elizabeth Palmer |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Santo Loquasto |
@@ -386,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goodbye People](https://en.wikipedia.org/wiki/The_Goodbye_People) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-goodbye-people-3941): opening-night credits, orchestra and understudies.

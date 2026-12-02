@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Asaka Mother of the Earth"
+      performer: "Kecia Lewis-Evans"
+      person_id: "ibdbp-kecialewisevans"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Papa Ge"
       performer: "Gerry McIntyre"
@@ -232,6 +239,22 @@ people:
       role: "Music Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stephen Flaherty"
+      person_id: "101263"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Rosa Guy"
@@ -240,6 +263,10 @@ people:
       role: "Musical Theatre Program Director for Playwrights Horizons"
       name: "Ira Weitzman"
       person_id: "48377"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lynn Ahrens"
+      person_id: "70400"
     - department: "direction"
       role: "choreographer"
       name: "Graciela Daniele"
@@ -286,6 +313,22 @@ people:
       person_id: "3786"
     - department: "design"
       role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Designer"
       name: "Scott Lehrer"
       person_id: "99012"
   producers:
@@ -353,8 +396,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Percussion Concepts"
+      performer: "Norbert Goldberg"
+      person_id: "85242"
+      chair: null
+    - instrument: "Percussion concepts by"
       performer: "Norbert Goldberg"
       person_id: "85242"
       chair: null
@@ -902,10 +952,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -946,6 +996,7 @@ No pre-Broadway engagement recorded.
 | Andrea | Nikki Rene |
 | Armand | Gerry McIntyre |
 | Asaka | Kecia Lewis |
+| Asaka Mother of the Earth | Kecia Lewis-Evans |
 | Daniel | Jerry Dixon |
 | Erzulie | Andrea Frierson |
 | Little Ti Moune | Afi Bijou |
@@ -989,10 +1040,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Flaherty |
 | Conductor | Steve Marzullo |
+| Lyricist | Lynn Ahrens |
 | Music Orchestrations | Michael Starobin |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Steve Marzullo |
 | Vocal Arrangements | Stephen Flaherty |
+| Vocal arrangements by | Stephen Flaherty |
 | musical director | Steve Marzullo |
 | orchestrator | Michael Starobin |
 | vocal music arranger | Stephen Flaherty |
@@ -1012,9 +1067,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Loy Arcenas |
+| Scenic Designer | Loy Arcenas |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume designer | Judy Dearing |
 | lighting designer | Allen Lee Hughes |
 | sound designer | Scott Lehrer |
@@ -1030,7 +1089,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | PaSean Wilson |
 | Casting | Alan Filderman, Daniel Swee |
 | Company Manager | Florie Seery |
@@ -1051,6 +1110,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Percussion Concepts | Norbert Goldberg |
+| Percussion concepts by | Norbert Goldberg |
 
 ## Other Credits
 
@@ -1131,6 +1191,7 @@ Ti Moune travels across the island ("Waiting for Life (Reprise)"), and the story
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once on This Island](https://en.wikipedia.org/wiki/Once_on_This_Island) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/once-on-this-island-booth-theatre-vault-0000001681): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/once-on-this-island-4617): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

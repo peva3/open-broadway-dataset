@@ -314,6 +314,18 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer (by arrangement with)"
       name: "Bella Productions"
@@ -340,6 +352,12 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Production Stage Manager"
+      name: "Ben D Kranz"
+      person_id: "9162"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,8 +508,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Jane Greenwood |
 | lighting designer | Donald Oenslager |
 
@@ -507,8 +528,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
-| Production Stage Manager | Ben Kranz |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
+| Production Stage Manager | Ben D Kranz, Ben Kranz |
 | Stage Manager | Alfred Hinckley |
 | press representative | Nat Dorfman |
 | production stage manager | Ben D Kranz |
@@ -554,3 +575,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wrong-way-light-bulb-2854): opening-night credits, orchestra and understudies.

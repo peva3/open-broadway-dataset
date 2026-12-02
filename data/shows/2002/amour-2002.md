@@ -181,6 +181,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Isabelle"
+      performer: "Sarah Litzsinger"
+      person_id: "98759"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -224,6 +230,14 @@ people:
       role: "Vocal Arrangements"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michel Legrand"
+      person_id: "79352"
     - department: "writing"
       role: "librettist"
       name: "Didier van Cauwelaert"
@@ -242,6 +256,14 @@ people:
       person_id: "23562"
     - department: "writing"
       role: "English Adaptation"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "writing"
+      role: "French Libretto by"
+      name: "Didier van Cauwelaert"
+      person_id: "23562"
+    - department: "writing"
+      role: "English adaptation by"
       name: "Jeremy Sams"
       person_id: "54751"
     - department: "direction"
@@ -288,6 +310,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
     - department: "design"
       role: "associate costume designer"
       name: "Brian Russman"
@@ -364,6 +390,38 @@ people:
       role: "Assistant Sound Design"
       name: "David Bullard"
       person_id: "21571"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dona Granata"
+      person_id: "24149"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kate Jones"
+      person_id: "62059"
   producers:
     - role: "producer"
       name: "USA OSTAR Theatricals"
@@ -377,6 +435,9 @@ people:
     - role: "Producer"
       name: "USA OSTAR Theatricals"
       person_id: "106380"
+    - role: "Producer"
+      name: "Jean Doumanian Productions"
+      person_id: "ibdbp-jeandoumanianproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -435,6 +496,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
   orchestra:
     - instrument: "Percussion"
       performer: "Bill Hayes"
@@ -451,6 +524,10 @@ people:
     - instrument: "Shubert Organization Creative Projects Director"
       performer: "D.S. Moynihan"
       person_id: "pbp-dsmoynihan"
+      chair: null
+    - instrument: "Pianos by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -827,10 +904,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -894,6 +971,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Advocate; Bertrand; Dusoleil; Newsvendor; Painter | Christian Borle | Understudy/Swing |
 | Boss; Charles; Doctor; Policeman; President of the Tribunal; Prosecutor | Matthew Bennett | Understudy/Swing |
 | Claire; Isabelle; Madeleine; Whore | Jessica Hendy | Understudy/Swing |
+| Isabelle | Sarah Litzsinger | Understudy/Swing |
 | Isabelle | Sarah E. Litzsinger | Understudy/Swing |
 
 ## Cast Replacements
@@ -911,9 +989,11 @@ No guest appearances recorded.
 | Associate Conductor | Antony Geralis |
 | Composer | Michel Legrand |
 | Conductor | Todd Ellison |
+| Music orchestrated by | Michel Legrand |
 | Musical Director | Todd Ellison |
 | Orchestrator | Michel Legrand |
 | Vocal Arrangements | Todd Ellison |
+| Vocal arrangements by | Todd Ellison |
 | associate conductor | Antony Geralis |
 | composer | Michel Legrand |
 | conductor | Todd Ellison |
@@ -923,6 +1003,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lisa Shriver |
 | Assistant Director | Darren Katz |
 | Associate Choreographer | Lisa Shriver |
 | Choreographer | Jane Comfort |
@@ -939,14 +1020,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kate Jones |
 | Assistant Sound Design | David Bullard |
 | Associate Costume Design | Brian Russman |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
 | Costume Design | Dona Granata |
+| Costume Designer | Dona Granata |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Tom Watson |
 | assistant costume designer | Kate Jones |
 | assistant sound designer | David Bullard |
@@ -962,21 +1049,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Jean Doumanian, The Shubert Organization, USA OSTAR Theatricals |
+| Producer | Jean Doumanian, Jean Doumanian Productions, The Shubert Organization, USA OSTAR Theatricals |
 | producer | USA OSTAR Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jonathan Donahue |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Tom Senter |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Jim Randolph |
+| Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Stage Manager | Leila Knox |
 | Stage Manager | David Sugarman |
 | advertising | Inc. Serino Coyne |
@@ -995,6 +1082,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Mark Vanderpoel |
 | Percussion | Bill Hayes |
+| Pianos by | Steinway & Sons |
 | Shubert Organization Creative Projects Director | D.S. Moynihan |
 | Woodwinds | Ben Kono |
 
@@ -1083,6 +1171,7 @@ Dusoleil's life, as well as Isabelle's and the other characters, takes a rich an
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amour (musical)](https://en.wikipedia.org/wiki/Amour_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/amour-music-box-theatre-vault-0000002571): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amour-13406): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

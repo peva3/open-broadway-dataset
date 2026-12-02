@@ -281,6 +281,10 @@ people:
       role: "Founding Director"
       name: "Tony Randall"
       person_id: "105952"
+    - department: "direction"
+      role: "Fight Choreography by"
+      name: "Jerry Mitchell"
+      person_id: "54992"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -319,6 +323,26 @@ people:
       person_id: "102831"
     - department: "design"
       role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
       name: "Robert Fama"
       person_id: "94086"
   producers:
@@ -377,6 +401,18 @@ people:
     - role: "National Actors Theatre Advertising"
       name: "Ziff Marketing"
       person_id: "112590"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "Assistant Stage Manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -572,6 +608,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | John Tillinger |
 | Fight Choreography | Jerry Mitchell |
+| Fight Choreography by | Jerry Mitchell |
 | Founding Director | Tony Randall |
 | director | John Tillinger |
 
@@ -580,10 +617,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | Robert Fama |
+| Hair Designer | Robert Fama |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Ann Hould Ward |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -603,12 +645,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | David O'Brien, Glen Gardali |
+| Assistant Stage Manager | David John O'Brien, David O'Brien, Glen Gardali |
 | Casting | Georgianne Walken, Sheila Jaffe |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | National Actors Theatre Advertising | Ziff Marketing |
-| Stage Manager | Robert L Borod |
+| Stage Manager | Bob Borod, Robert L Borod |
 | assistant stage manager | David John O'Brien |
 | associate company manager | Brig Berney |
 | casting | Georgianne Walken |
@@ -670,4 +712,5 @@ Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Men on a Horse](https://en.wikipedia.org/wiki/Three_Men_on_a_Horse) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/three-men-on-a-horse-4711): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

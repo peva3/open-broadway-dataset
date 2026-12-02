@@ -70,6 +70,14 @@ people:
       role: "composer"
       name: "Joseph Lamb"
       person_id: "59745"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Joseph Haydn"
+      person_id: "ibdbp-franzjosephhaydn"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Lamb"
+      person_id: "59745"
     - department: "direction"
       role: "choreographer"
       name: "Twyla Tharp"
@@ -92,6 +100,14 @@ people:
       person_id: "98591"
     - department: "design"
       role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jennifer Tipton"
       person_id: "54612"
   producers:
@@ -207,6 +223,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Franz Joseph Haydn, Joseph Lamb |
 | composer | Joseph Lamb |
 | music arranger | David E Bourne |
 
@@ -222,7 +239,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | costume designer | Santo Loquasto |
 | lighting designer | Jennifer Tipton |
 
@@ -280,3 +299,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/push-comes-to-shove-13175): opening-night credits, orchestra and understudies.

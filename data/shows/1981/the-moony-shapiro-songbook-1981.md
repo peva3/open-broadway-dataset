@@ -256,10 +256,58 @@ people:
       role: "Musical Supervisor"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Composer"
+      name: "Monty Norman"
+      person_id: "81758"
+    - department: "music"
+      role: "Lyricist"
+      name: "Julian More"
+      person_id: "61094"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dave Lindup"
+      person_id: "pbp-davelindup"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Roy Moore"
+      person_id: "96589"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ray Cook"
+      person_id: "91491"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Alec Gould"
+      person_id: "pbp-alecgould"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "John Owen Edwards"
+      person_id: "pbp-johnowenedwards"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Grant Hossack"
+      person_id: "41812"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Arthur Harris"
+      person_id: "7053"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ray Cook"
+      person_id: "91491"
     - department: "writing"
       role: "bookwriter"
       name: "Monty Norman"
       person_id: "81758"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Monty Norman"
+      person_id: "81758"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Julian More"
+      person_id: "61094"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "George Faison"
@@ -332,6 +380,30 @@ people:
       role: "Associate Scenic Design"
       name: "John Kasarda"
       person_id: "57861"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Saul Radomsky"
+      person_id: "98873"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -394,6 +466,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Press Representative"
+      name: "John Springer Associates"
+      person_id: "58589"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,11 +610,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Arthur Harris |
+| Additional orchestrations by | Arthur Harris |
 | Associate Conductor | Irving Joseph |
+| Composer | Monty Norman |
+| Lyricist | Julian More |
+| Music orchestrated by | Alec Gould, Dave Lindup, Grant Hossack, John Owen Edwards, Ray Cook, Roy Moore |
 | Musical Director | Elman Anderson |
 | Musical Supervisor | Stanley Lebowsky |
 | Orchestrator | Alec Gould, Dave Lindup, Grant Hossack, John Owen Edwards, Ray Cook, Roy Moore |
 | Vocal Arrangements | Ray Cook |
+| Vocal arrangements by | Ray Cook |
 | associate conductor | Irving Joseph |
 | dance music arranger | Timothy Graphenreed |
 | musical director | Elman Anderson |
@@ -563,11 +643,17 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Scenic Design | John Kasarda |
 | Costume Design | Franne Lee |
+| Costume Designer | Franne Lee |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Saul Radomsky |
+| Scenic Designer | Saul Radomsky |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | associate scenic designer | John Kasarda |
 | costume designer | Franne Lee |
 | hair designer | Lyn Quiyou |
@@ -593,7 +679,7 @@ No guest appearances recorded.
 | Associate General Manager | Peter T Kulok |
 | Casting | Johnson Liff Associates |
 | General Manager | Ira Bernstein, Joseph Harris |
-| General Press Representative | John Springer |
+| General Press Representative | John Springer, John Springer Associates |
 | Production Stage Manager | Phil Friedman |
 | Stage Manager | Perry Cline |
 | advertising | Ash  LeDonne |
@@ -664,4 +750,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-moony-shapiro-songbook-4114): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

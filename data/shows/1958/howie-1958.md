@@ -199,6 +199,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Walter Simms"
+      performer: "John D Seymour"
+      person_id: "57218"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -238,6 +244,18 @@ people:
       role: "Costume Design"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
       name: "James M Slevin"
@@ -407,6 +425,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jimmie Keefe | Charles McDaniel | Understudy/Swing |
 | Professor | Stephen Gray | Understudy/Swing |
 | Sally Simms | Barbara Wilkin | Understudy/Swing |
+| Walter Simms | John D Seymour | Understudy/Swing |
 | Walter Simms | John Davenport Seymour | Understudy/Swing |
 
 ## Cast Replacements
@@ -433,8 +452,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | costume designer | Patton Campbell |
 | lighting designer | Frederick Fox |
 
@@ -500,3 +522,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/howie-2693): opening-night credits, orchestra and understudies.

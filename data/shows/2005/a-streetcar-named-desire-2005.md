@@ -240,6 +240,10 @@ people:
       role: "Playwright"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "associate director"
       name: "Barbara Rubin"
@@ -380,6 +384,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Ryan Rumery"
       person_id: "97556"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -387,6 +435,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -433,6 +484,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Company Manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -699,10 +765,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -812,14 +878,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Dustin O'Neill, Jenny B Sawyers |
 | Assistant Set Designer | Dustin O'Neill, Jenny Sawyers |
+| Assistant Sound Design | Christopher Cronin, Ryan Rumery |
 | Assistant Sound Designer | Christopher Cronin, Ryan Rumery |
+| Associate Costume Design | Rachel Attridge |
 | Associate Costume Designer | Rachel Attridge |
+| Associate Lighting Design | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Ms. Richardson's Hair Design | J Roy Helland |
+| Original Music and Sound Design | John Gromada |
+| Scenic Designer | Robert Brill |
 | Sound Design | John Gromada |
 | assistant scenic designer | Jenny Sawyers |
 | assistant sound designer | Ryan Rumery |
@@ -834,18 +909,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Associate Company Manager | Nancy Mulliner |
 | Associate General Manager/Company Manager | Nichole Larson |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Joe Perrotta, Matt Polk |
-| Production Stage Manager | Jane Grey-Jones |
+| Casting | Jim Carnahan |
+| Company Manager | Nichole Larson |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Philip Cusack |
 | company manager | Nichole Larson |
@@ -935,6 +1012,7 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-streetcar-named-desire-381031): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

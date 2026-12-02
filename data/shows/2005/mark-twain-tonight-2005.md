@@ -45,6 +45,10 @@ people:
       role: "source material (based on writings)"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "direction"
+      role: "Director"
+      name: "Hal Holbrook"
+      person_id: "42902"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
@@ -79,6 +83,9 @@ people:
     - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -107,6 +114,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,7 +249,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Hal Holbrook |
 
 ## Design
 
@@ -246,18 +261,18 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ben Sprecher, Elliot Martin, Emanuel Azenberg, Eve Holbrook, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Michael Moore, Scott Rudin, William P. Miller |
+| Producer | Ben Sprecher, Elliot Martin, Emanuel Azenberg, Eve Holbrook, Ira Pittelman, Jeffrey A. Sine, Jeffrey Sine, Max Cooper, Michael Moore, Scott Rudin, William P. Miller |
 | producer | Ben Sprecher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Jason Ferguson |
 | Company Manager | Sean Free |
 | General Manager | Abbie M Strassler |
-| Press Representative | Bill Evans &amp; Associates, Jim Randolph |
+| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates, Jim Randolph |
 | advertising | Inc. Serino Coyne |
 | company manager | Sean Free |
 | general manager | Abbie M Strassler |
@@ -320,4 +335,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mark Twain Tonight!](https://en.wikipedia.org/wiki/Mark_Twain_Tonight%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mark-twain-tonight-394150): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

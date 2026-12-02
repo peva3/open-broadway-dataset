@@ -44,7 +44,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "April MacGregor"
+      performer: "Wendy Lesniak"
+      person_id: "ibdbp-wendylesniak"
+      covers: null
+      start: null
+      end: null
+    - character: "Skipper Allen"
+      performer: "Paul Thorne"
+      person_id: "88043"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -78,6 +90,18 @@ people:
       person_id: "68218"
     - department: "design"
       role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
   producers:
@@ -124,6 +148,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Associate"
+      name: "MJ Boyer"
+      person_id: "70875"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -160,12 +187,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -215,7 +240,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| April MacGregor | Wendy Lesniak | Understudy/Swing |
+| Skipper Allen | Paul Thorne | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -241,8 +269,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lloyd Burlingame |
+| Costume Designer | Lloyd Burlingame |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Lloyd Burlingame |
+| Scenic Designer | Lloyd Burlingame |
 | costume designer | Lloyd Burlingame |
 
 ## Producing and Management
@@ -259,6 +290,7 @@ No music credits recorded.
 | Advertising | Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Paul Thorne |
 | General Manager | William Craver |
+| Press Associate | MJ Boyer |
 | Press Representative | Merle Debuskey |
 | Production Stage Manager | Chuck Stockton |
 | advertising | Fred Golden |
@@ -295,7 +327,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -303,8 +334,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-is-a-time-of-day-3310): opening-night credits, orchestra and understudies.

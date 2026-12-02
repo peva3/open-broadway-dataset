@@ -65,6 +65,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Amy Ruskin"
+      performer: "Marsha Skaggs"
+      person_id: "74957"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +114,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ben Rosenberg"
@@ -133,6 +151,9 @@ people:
     - role: "Producer"
       name: "Morton Gottlieb"
       person_id: "81933"
+    - role: "Assistant to the Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,6 +194,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -265,6 +289,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Amy Ruskin | Marsha Skaggs | Understudy/Swing |
 | Amy Ruskin | Marsha Waterbury | Understudy/Swing |
 
 ## Cast Replacements
@@ -291,8 +316,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Tharon Musser |
 | scenic designer | David Jenkins |
@@ -301,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Dasha Epstein |
 | Associate Producer | Martin Cohen, Milly Schoenbaum |
 | Producer | Ben Rosenberg, Morton Gottlieb, Warren Crane |
 | assistant to the producer | Dasha Epstein |
@@ -311,7 +340,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
 | General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc. |
@@ -369,3 +398,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/special-occasions-4162): opening-night credits, orchestra and understudies.

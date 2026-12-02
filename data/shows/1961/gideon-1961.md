@@ -307,6 +307,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Angel"
+      performer: "Ivor Francis"
+      person_id: "49162"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -330,6 +336,10 @@ people:
       role: "Director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jack Merigold"
+      person_id: "50499"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -350,6 +360,18 @@ people:
       role: "Costume Design"
       name: "Domingo A Rodriguez"
       person_id: "23864"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Carnegie Productions"
@@ -559,10 +581,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -636,6 +658,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Abimelech | Amnon Meskin | Understudy/Swing |
 | Angel | David Hooks | Understudy/Swing |
+| Angel | Ivor Francis | Understudy/Swing |
 | Gideon | George Segal | Understudy/Swing |
 | Helek; Purah | Bernard Chessler | Understudy/Swing |
 | Hezekiah; Joash | Paul Marin | Understudy/Swing |
@@ -667,6 +690,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jack Merigold |
 | Director | Tyrone Guthrie |
 | assistant to the director | Jack Merigold |
 | director | Tyrone Guthrie |
@@ -676,8 +700,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Domingo A Rodriguez |
+| Costume Designer | Domingo A Rodriguez |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Domingo A Rodriguez |
 | scenic designer | David Hays |
 
@@ -757,5 +784,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gideon (play)](https://en.wikipedia.org/wiki/Gideon_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gideon-2898): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

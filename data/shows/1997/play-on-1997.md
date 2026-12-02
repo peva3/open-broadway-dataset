@@ -308,6 +308,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rev"
+      performer: "Frantz G Hall"
+      person_id: "36239"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -347,8 +353,20 @@ people:
       role: "Musical Supervisor"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Conductor"
+      name: "J Leonard Oxley"
+      person_id: "49592"
     - department: "writing"
       role: "bookwriter"
+      name: "Cheryl L West"
+      person_id: "17505"
+    - department: "writing"
+      role: "Book Writer"
       name: "Cheryl L West"
       person_id: "17505"
     - department: "direction"
@@ -381,6 +399,10 @@ people:
       person_id: "22904"
     - department: "direction"
       role: "Marketing Director"
+      name: "Lesley Mazzotta"
+      person_id: "66624"
+    - department: "direction"
+      role: "Director of Marketing"
       name: "Lesley Mazzotta"
       person_id: "66624"
     - department: "design"
@@ -439,6 +461,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Christopher Reay"
       person_id: "pbp-christopherreay"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Leonard Joy"
+      person_id: "pbp-jamesleonardjoy"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marianna Elliott"
+      person_id: "73269"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jeff Ladman"
+      person_id: "54192"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Alexis Kelley"
+      person_id: "2810"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Ivins"
+      person_id: "ibdbp-toddivins"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nikita Polyansky"
+      person_id: "ibdbp-nikitapolyansky"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -500,6 +550,9 @@ people:
     - role: "Original Producer"
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
+    - role: "Producer"
+      name: "Mike Skipper"
+      person_id: "79641"
   crew:
     - role: "general manager"
       name: "Charlotte W Wilcox"
@@ -567,6 +620,18 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Press Representative"
+      name: "Rick Miramontez"
+      person_id: "93343"
+    - role: "Press Representative"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Representative"
+      name: "Don Summa"
+      person_id: "24116"
   orchestra:
     - instrument: "Piano"
       performer: "George Caldwell"
@@ -791,10 +856,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -872,6 +937,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Duke; Rev; Sweets | Alan H Green | Understudy/Swing |
 | Jester | Lacy Darryl Phillips | Understudy/Swing |
 | Lady Liv; Miss Mary; Vy | Angela Robinson | Understudy/Swing |
+| Rev | Frantz G Hall | Understudy/Swing |
 | Rev | Frantz Hall | Understudy/Swing |
 | Sweets | Gil P | Understudy/Swing |
 | Swing | Germaine Goodson | Understudy/Swing |
@@ -895,6 +961,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | George Caldwell |
 | Composer | Duke Ellington |
+| Conductor | J Leonard Oxley |
+| Music orchestrated by | Luther Henderson |
 | Musical Director | J Leonard Oxley |
 | Musical Supervisor | Luther Henderson |
 | Orchestrations | Luther Henderson |
@@ -910,6 +978,7 @@ No guest appearances recorded.
 | Assistant Choreographer | Delphine T Mantz |
 | Choreographer | Mercedes Ellington |
 | Director | Sheldon Epps |
+| Director of Marketing | Lesley Mazzotta |
 | Marketing Director | Lesley Mazzotta |
 | assistant choreographer | Delphine T Mantz |
 | choreographer | Mercedes Ellington |
@@ -922,12 +991,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Dione H. Lebhar |
 | Assistant Lighting Design | Christopher Reay |
-| Assistant Scenic Design | Peter Yesair |
+| Assistant Scenic Design | Nikita Polyansky, Peter Yesair, Todd Ivins |
 | Costume Design | Marianna Elliot |
+| Costume Designer | Marianna Elliott |
 | Hair Design | Alexis Kelley |
+| Hair Designer | Alexis Kelley |
 | Lighting Design | Jeff Davis |
+| Lighting Designer | Jeff Davis |
 | Scenic Design | James Leonard Joy |
+| Scenic Designer | James Leonard Joy |
 | Sound Design | Jeff Ladman |
+| Sound Designer | Jeff Ladman |
 | assistant scenic designer | Peter Yesair |
 | costume designer | Marianna Elliot |
 | hair designer | Alexis Kelley |
@@ -941,7 +1015,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | David Levy, Fred H. Krones, James L Simon, Leon Memoli, Louis F. Raizin, Nancy Eichorn |
 | Original Producer | The Old Globe Theatre |
-| Producer | Alan Schuster, Bruce Lucker, Eric Nederlander, Hal Luftig, Kery Davis, Michael Skipper, Mitchell Maxwell, Thomas Hall, Victoria Maxwell |
+| Producer | Alan Schuster, Bruce Lucker, Eric Nederlander, Hal Luftig, Kery Davis, Michael Skipper, Mike Skipper, Mitchell Maxwell, Thomas Hall, Victoria Maxwell |
 | associate producer | James L Simon |
 | producer | Mike Skipper |
 | producer (in association with) | Alan J Schuster |
@@ -957,7 +1031,7 @@ No guest appearances recorded.
 | Company Manager | Susan Sampliner |
 | General Manager | Charlotte W Wilcox |
 | Press Associate | Jim Byk |
-| Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Don Summa, Jim Byk, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Jimmie Lee Smith, Lurie Horns Pfeffer, Matthew Aaron Stern |
@@ -1052,6 +1126,7 @@ Meanwhile, Jester and several other Cotton Club performers are rebelling against
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Play On!](https://en.wikipedia.org/wiki/Play_On%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/play-on-4738): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

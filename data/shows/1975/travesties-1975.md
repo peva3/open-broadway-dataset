@@ -159,6 +159,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Henry Carr"
+      performer: "David Dukes"
+      person_id: "21685"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,6 +216,18 @@ people:
       role: "Lighting Design"
       name: "Robert Ornbo"
       person_id: "94623"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Ornbo"
+      person_id: "94623"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -248,6 +266,9 @@ people:
     - role: "Press Representative"
       name: "Bud Westman"
       person_id: "13392"
+    - role: "Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -334,7 +355,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "82765"
+    person_id: "58856"
     productions:
       - "Travesties"
     production_ids:
@@ -397,10 +418,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -458,6 +479,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bennett; Vladimir Ilyich Ulyanov (Lenin) | John Clarkson | Understudy/Swing |
 | Cecily Carruthers; Gwendolen Carr | Kate McGregor Stewart | Understudy/Swing |
+| Henry Carr | David Dukes | Understudy/Swing |
 | James Joyce | Edward Earle | Understudy/Swing |
 | James Joyce | John Bott | Understudy/Swing |
 | Nadezhda Krupskaya | Leila Martin | Understudy/Swing |
@@ -492,8 +514,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carl Toms |
+| Costume Designer | Carl Toms |
 | Lighting Design | Robert Ornbo |
+| Lighting Designer | Robert Ornbo |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | lighting designer | Robert Ornbo |
 | scenic designer | Carl Toms |
 
@@ -509,7 +534,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bud Westman, Solters &amp; Roskin, Inc. |
+| Press Representative | Bud Westman, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Susie Cordon |
 | press representative | Bud Westman |
@@ -573,5 +598,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Travesties](https://en.wikipedia.org/wiki/Travesties) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/travesties-ethel-barrymore-theatre-vault-0000004326): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/travesties-3765): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

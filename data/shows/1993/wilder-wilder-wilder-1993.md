@@ -30,16 +30,44 @@ venues:
   tours: []
 people:
   cast:
-    - character: "Unnamed role"
+    - character: "Elmer"
+      performer: "Laurence Gleason"
+      person_id: "ibdbp-laurencegleason"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beulah"
       performer: "Tasha Lawrence"
       person_id: "103105"
       billing: null
       start: null
       end: null
       note: null
-    - character: "Unnamed role"
-      performer: "Linda Powell"
-      person_id: "67808"
+    - character: "Caroline"
+      performer: "Dede Pochos"
+      person_id: "ibdbp-dedepochos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ma Kirby"
+      performer: "Maria Radman"
+      person_id: "ibdbp-mariaradman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stage Manager"
+      performer: "Michael Rispoli"
+      person_id: "pbp-michaelrispoli"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Craig Zakarian"
+      person_id: "ibdbp-craigzakarian"
       billing: null
       start: null
       end: null
@@ -52,8 +80,44 @@ people:
       role: "playwright"
       name: "Thornton Wilder"
       person_id: "104851"
-  producers: []
-  crew: []
+    - department: "writing"
+      role: "Writer"
+      name: "Thornton Wilder"
+      person_id: "104851"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Berkeley"
+      person_id: "27699"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Miguel Lopez-Castillo"
+      person_id: "ibdbp-miguellopezcastillo"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dede Pochos"
+      person_id: "ibdbp-dedepochos"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fiona Davis"
+      person_id: "33774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Steven Rust"
+      person_id: "101703"
+  producers:
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+  crew:
+    - role: "Company Manager"
+      name: "Susan Elrod"
+      person_id: "102082"
+    - role: "Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
+    - role: "Press Representative"
+      name: "The Bruce Cohen Group"
+      person_id: "ibdbp-thebrucecohengroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -155,7 +219,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -170,10 +233,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -204,8 +267,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
-| Unnamed role | Tasha Lawrence |
-| Unnamed role | Linda Powell |
+| Arthur | Craig Zakarian |
+| Beulah | Tasha Lawrence |
+| Caroline | Dede Pochos |
+| Elmer | Laurence Gleason |
+| Ma Kirby | Maria Radman |
+| Stage Manager | Michael Rispoli |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -227,19 +294,31 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Edward Berkeley |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Dede Pochos, Fiona Davis |
+| Lighting Designer | Steven Rust |
+| Scenic Designer | Miguel Lopez-Castillo |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Circle in the Square |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Susan Elrod |
+| Press Representative | The Bruce Cohen Group |
+| Stage Manager | Wm. Hare |
 
 ## Orchestra
 
@@ -289,7 +368,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -299,6 +377,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wilder-wilder-wilder-4714): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

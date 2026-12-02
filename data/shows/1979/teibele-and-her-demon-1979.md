@@ -125,6 +125,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Menasha"
+      performer: "Stephan Weyte"
+      person_id: "101111"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +142,10 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "playwright"
       name: "Isaac Bashevis Singer"
@@ -144,6 +154,10 @@ people:
       role: "Writer"
       name: "Eve Friedman"
       person_id: "pbp-evefriedman"
+    - department: "writing"
+      role: "Writer"
+      name: "Isaac Bashevis Singer"
+      person_id: "48850"
     - department: "direction"
       role: "director"
       name: "Stephen Kanee"
@@ -174,6 +188,18 @@ people:
       person_id: "23182"
     - department: "design"
       role: "Lighting Design"
+      name: "Duane Schuler"
+      person_id: "25869"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Duane Schuler"
       person_id: "25869"
   producers:
@@ -244,6 +270,15 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "General Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Press Assistant"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -422,6 +457,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alchonon | Steven Gilborn | Understudy/Swing |
 | Genendel; Teibele | Mimi Turque | Understudy/Swing |
 | Menasha | Stephan Mark Weyte | Understudy/Swing |
+| Menasha | Stephan Weyte | Understudy/Swing |
 | Rabbi | Ron Perlman | Understudy/Swing |
 
 ## Cast Replacements
@@ -437,6 +473,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
@@ -451,8 +488,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Desmond Heeley |
+| Costume Designer | Desmond Heeley |
 | Lighting Design | Duane Schuler |
+| Lighting Designer | Duane Schuler |
 | Scenic Design | Desmond Heeley |
+| Scenic Designer | Desmond Heeley |
 | costume designer | Desmond Heeley |
 | lighting designer | Duane Schuler |
 | logo designer | John Melo |
@@ -475,8 +515,9 @@ No guest appearances recorded.
 | Assistant General Manager | Gary Gunas |
 | Assistant Stage Manager | Mimi Turque |
 | Casting | Peter Cereghetti |
-| General Manager | Marvin A. Krauss Associates |
-| General Press Representative | Patricia Krawitz, Seymour Krawitz |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
+| General Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
+| Press Assistant | Scott Mauro |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Mimi Turque |
 | associate general manager | Gary Gunas |
@@ -542,4 +583,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/teibele-and-her-demon-3826): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

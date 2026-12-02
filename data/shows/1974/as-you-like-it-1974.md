@@ -280,6 +280,18 @@ people:
       role: "Lighting Design"
       name: "Robert Ornbo"
       person_id: "94623"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Ornbo"
+      person_id: "94623"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -306,6 +318,12 @@ people:
     - role: "Press Representative"
       name: "Gifford / Wallace, Inc."
       person_id: "pbp-giffordwallaceinc"
+    - role: "Production Stage Manager"
+      name: "Robert Findlay"
+      person_id: "94097"
+    - role: "Stage Manager"
+      name: "Michael Joyce"
+      person_id: "ibdbp-michaeljoyce"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,8 +468,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ralph Koltai |
+| Costume Designer | Ralph Koltai |
 | Lighting Design | Robert Ornbo |
+| Lighting Designer | Robert Ornbo |
 | Scenic Design | Ralph Koltai |
+| Scenic Designer | Ralph Koltai |
 | costume designer | Ralph Koltai |
 | lighting designer | Robert Ornbo |
 
@@ -469,7 +490,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Gifford / Wallace, Inc. |
-| Stage Manager | Robert Findlay |
+| Production Stage Manager | Robert Findlay |
+| Stage Manager | Michael Joyce, Robert Findlay |
 | press representative | Inc. Gifford / Wallace |
 | production stage manager | Robert Findlay |
 
@@ -518,3 +540,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/as-you-like-it-mark-hellinger-theatre-vault-0000005792): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-you-like-it-3499): opening-night credits, orchestra and understudies.

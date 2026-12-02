@@ -208,8 +208,32 @@ people:
       role: "Musical Supervisor"
       name: "Heidi Rodewald"
       person_id: "44933"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stew"
+      person_id: "101740"
+    - department: "music"
+      role: "Composer"
+      name: "Stew"
+      person_id: "101740"
+    - department: "music"
+      role: "Composer"
+      name: "Heidi Rodewald"
+      person_id: "44933"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Stew"
+      person_id: "101740"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Heidi Rodewald"
+      person_id: "44933"
     - department: "writing"
       role: "bookwriter"
+      name: "Stew"
+      person_id: "101740"
+    - department: "writing"
+      role: "Book Writer"
       name: "Stew"
       person_id: "101740"
     - department: "direction"
@@ -312,6 +336,26 @@ people:
       role: "Assistant Sound Design"
       name: "Kevin Brubaker"
       person_id: "63601"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
   producers:
     - role: "executive producer"
       name: "Joey Parnes"
@@ -400,6 +444,36 @@ people:
     - role: "Assistant Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
+    - role: "Producer"
+      name: "Barbara and Buddy Freitag"
+      person_id: "ibdbp-barbaraandbuddyfreitag"
+    - role: "Producer"
+      name: "Emily Fisher Landau"
+      person_id: "ibdbp-emilyfisherlandau"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Janet Pailet/Steve Klein"
+      person_id: "ibdbp-janetpailetsteveklein"
+    - role: "Producer"
+      name: "Elie Hirschfeld/Jed Bernstein"
+      person_id: "ibdbp-eliehirschfeldjedbernstein"
+    - role: "Producer"
+      name: "Spring Sirkin/Ruth Hendel"
+      person_id: "ibdbp-springsirkinruthhendel"
+    - role: "Producer"
+      name: "Vasi Laurence/Pat Flicker Addiss"
+      person_id: "ibdbp-vasilaurencepatflickeraddiss"
+    - role: "Producer"
+      name: "Wendy Federman/Jackie Barlia Florin"
+      person_id: "ibdbp-wendyfedermanjackiebarliaflorin"
+    - role: "Associate Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "assistant stage manager"
       name: "Cynthia Cahill"
@@ -479,6 +553,21 @@ people:
     - role: "Assistant Stage Manager"
       name: "John Bantay"
       person_id: "56834"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Additional Casting By"
+      name: "Jay Binder"
+      person_id: "53242"
+    - role: "Additional Casting By"
+      name: "Jack Bowdan"
+      person_id: "50097"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums"
       performer: "Christian Cassan"
@@ -515,6 +604,14 @@ people:
     - instrument: "Keyboard/Guitar/Backing Vocals"
       performer: "Jon Spurney"
       person_id: "59066"
+      chair: null
+    - instrument: "Guitar Technician"
+      performer: "Mike Fornatale"
+      person_id: "79596"
+      chair: null
+    - instrument: "Guitar Instructor"
+      performer: "Steve Bargunet"
+      person_id: "101476"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1020,10 +1117,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1101,7 +1198,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Composer | Heidi Rodewald, Stew |
+| Composer | Heidi Rodewald, Stew |
+| Lyricist | Stew |
 | Music Orchestrations | Heidi Rodewald |
+| Music orchestrated by | Heidi Rodewald, Stew |
 | Musical Supervisor | Heidi Rodewald, Stew |
 | Orchestrations | Stew |
 | composer | Heidi Rodewald |
@@ -1128,10 +1228,15 @@ No guest appearances recorded.
 | Assistant Lighting Design | Aaron Sporer |
 | Assistant Sound Design | Kevin Brubaker |
 | Assistant to the Set Designer | Amanda Stephens, Nathan Koch |
+| Associate Scenic Design | Rod Lemmond |
 | Costume Design | Elizabeth Hope Clancy |
+| Costume Designer | Elizabeth Hope Clancy |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | assistant costume designer | Chloe Chapin |
 | assistant lighting designer | Aaron Sporer |
 | assistant sound designer | Kevin Brubaker |
@@ -1146,9 +1251,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | John Johnson |
-| Associate Producer | Sue Wagner |
+| Associate Producer | SD Wagner, Sue Wagner |
 | Executive Producer | Joey Parnes |
-| Producer | Barbara &amp; Buddy Freitag, Berkeley Repertory Theatre, Bill Kenwright, Bob Boyett, Broadway+Across+America, Chase Mishkin, Elie Hirschfeld, Elizabeth I McCann, Emily Landau, Jacki Barlia Florin, Jed Bernstein, Larry Hirschhorn, Ostar Productions, Patricia Flicker Addiss, Peter May, Ruth Hendel, Spring Sirkin, The Public Theater, The Shubert Organization, Vasi Laurence, Wendy Federman |
+| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Berkeley Repertory Theatre, Bill Kenwright, Bob Boyett, Boyett Ostar Productions, Broadway+Across+America, Chase Mishkin, Elie Hirschfeld, Elie Hirschfeld/Jed Bernstein, Elizabeth I McCann, Elizabeth Ireland McCann, Emily Fisher Landau, Emily Landau, Jacki Barlia Florin, Janet Pailet/Steve Klein, Jed Bernstein, Larry Hirschhorn, Ostar Productions, Patricia Flicker Addiss, Peter May, Ruth Hendel, Spring Sirkin, Spring Sirkin/Ruth Hendel, The Public Theater, The Shubert Organization, Vasi Laurence, Vasi Laurence/Pat Flicker Addiss, Wendy Federman, Wendy Federman/Jackie Barlia Florin |
 | assistant producer | John Johnson |
 | associate producer | SD Wagner |
 | executive producer | Joey Parnes |
@@ -1160,14 +1265,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Jack Bowdan, Jay Binder |
-| Advertising | Serino Coyne |
+| Additional Casting By | Jack Bowdan, Jay Binder |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Cynthia Cahill, John Bantay |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Kim Sellon |
 | General Manager | Joey Parnes |
 | General Press Representative | Sam Rudy |
 | Interactive Marketing and Website Design | Situation Interactive |
-| Press Representative | Charles J. Siedenburg, Dale R. Heller, Robert Lasko, Sam Rudy |
+| Press Representative | Charles J. Siedenburg, Dale R. Heller, Robert Lasko, Sam Rudy, Sam+Rudy+Media+Relations |
 | Production Stage Manager | Tripp Phillips |
 | Special Marketing | Walk Tall Girl Productions |
 | Stage Manager | Jason Hindelang |
@@ -1186,6 +1292,8 @@ No guest appearances recorded.
 | --- | --- |
 | Bass/Vocals | Heidi Rodewald |
 | Drums | Christian Cassan |
+| Guitar Instructor | Steve Bargunet |
+| Guitar Technician | Mike Fornatale |
 | Guitar/Keyboard/Backing Vocals | Christian Gibbs |
 | Keyboard/Guitar/Backing Vocals | Jon Spurney |
 | drums | Christian Cassan |
@@ -1289,6 +1397,7 @@ The Narrator's self-reflections promptly enter into the Youth's story ("Work the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passing Strange](https://en.wikipedia.org/wiki/Passing_Strange) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/passing-strange-475091): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

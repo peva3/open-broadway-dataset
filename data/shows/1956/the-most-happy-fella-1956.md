@@ -625,6 +625,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Herman"
+      performer: "John Henson"
+      person_id: "57705"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Richard Torigi"
+      person_id: "93206"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Jack Irwin"
+      person_id: "50352"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleo"
+      performer: "Jane Romano"
+      person_id: "52737"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -652,10 +676,34 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestra and choral direction by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sam Farber"
+      person_id: "98077"
     - department: "writing"
       role: "source material (based on film)"
       name: "Sidney Howard"
       person_id: "100109"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Loesser"
+      person_id: "35685"
     - department: "direction"
       role: "choreographer"
       name: "Dania Krupska"
@@ -672,6 +720,10 @@ people:
       role: "Choreographer"
       name: "Dania Krupska"
       person_id: "20848"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Anthony"
+      person_id: "59389"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -696,6 +748,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Lynn Loesser"
@@ -740,6 +804,15 @@ people:
     - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
+    - role: "Production Stage Manager"
+      name: "Henri Caubisens"
+      person_id: "45897"
+    - role: "Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "Assistant Stage Manager"
+      name: "Arthur Rubin"
+      person_id: "7274"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -974,10 +1047,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1099,13 +1172,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ciccio | Ralph Farnworth | Understudy/Swing |
 | Cleo | Helon Blount | Understudy/Swing |
+| Cleo | Jane Romano | Understudy/Swing |
 | Giuseppe; The Postman | Louis Polacek | Understudy/Swing |
 | Gussie; Tessie | Barbara Myers | Understudy/Swing |
+| Herman | John Henson | Understudy/Swing |
+| Joe | Jack Irwin | Understudy/Swing |
 | Marie | Lillian Shelby | Understudy/Swing |
 | Pasquale | Ted Thurston | Understudy/Swing |
 | Rosabella | Carolyn Maye | Understudy/Swing |
 | The Cashier | Walter Kelvin | Understudy/Swing |
 | The Doctor | Ken Ayers | Understudy/Swing |
+| Tony | Richard Torigi | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1134,8 +1211,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Sam Farber |
+| Composer | Frank Loesser |
+| Lyricist | Frank Loesser |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Orchestra and choral direction | Herbert Greene |
+| Orchestra and choral direction by | Herbert Greene |
 | assistant conductor | Sam Farber |
 | lyricist | Frank Loesser |
 | musical director | Herbert Greene |
@@ -1146,6 +1228,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Dania Krupska |
+| Director | Joseph Anthony |
 | Staging | Joseph Anthony |
 | choreographer | Dania Krupska |
 | director (staging) | Joseph Anthony |
@@ -1156,8 +1239,11 @@ No guest appearances recorded.
 | --- | --- |
 | 2nd assistant designer to mr. mielziner | Ming Cho Lee |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 
@@ -1172,10 +1258,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Arthur Rubin |
 | Company Manager | Joseph Harris |
 | General Manager | Max Allentuck |
 | Press Representative | Arthur Cantor, Robert Ganshaw |
-| Stage Manager | Henri Caubisens |
+| Production Stage Manager | Henri Caubisens |
+| Stage Manager | Henri Caubisens, Terence Little |
 | assistant stage manager | Arthur Rubin |
 | company manager | Joseph Harris |
 | general manager | Max Allentuck |
@@ -1251,5 +1339,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Most Happy Fella](https://en.wikipedia.org/wiki/The_Most_Happy_Fella) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-most-happy-fella-2415): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

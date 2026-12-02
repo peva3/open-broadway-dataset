@@ -592,10 +592,34 @@ people:
       role: "Vocal Arrangements"
       name: "Maurice Levine"
       person_id: "77183"
+    - department: "music"
+      role: "Composer"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Craig"
+      person_id: "21641"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "bookwriter"
       name: "Ellen Violett"
       person_id: "30022"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ellen Violett"
+      person_id: "30022"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Craig"
+      person_id: "21641"
     - department: "direction"
       role: "choreographer"
       name: "Anna Sokolow"
@@ -620,6 +644,18 @@ people:
       role: "Costume Design"
       name: "Alvin Colt"
       person_id: "4089"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer (in association with)"
       name: "Anderson Lawler"
@@ -841,9 +877,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Baker |
+| Lyricist | David Craig |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Maurice Levine |
 | Orchestrations | Ralph Burns |
 | Vocal Arrangements | Maurice Levine |
+| Vocal arrangements by | Maurice Levine |
 | lyricist | David Craig |
 | orchestrator | Ralph Burns |
 
@@ -860,6 +900,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
+| Lighting Designer | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Alvin Colt |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -930,3 +973,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/copper-and-brass-2648): opening-night credits, orchestra and understudies.

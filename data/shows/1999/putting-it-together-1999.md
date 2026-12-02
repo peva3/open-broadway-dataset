@@ -132,6 +132,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Wife"
+      performer: "Ronnie Farer"
+      person_id: "95858"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -167,6 +173,18 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Bob Avian"
@@ -199,6 +217,10 @@ people:
       role: "Center Theatre Group / Mark Taper Forum Artistic Director"
       name: "Gordon Davidson"
       person_id: "41263"
+    - department: "direction"
+      role: "Director"
+      name: "Eric D Schaeffer"
+      person_id: "31138"
     - department: "design"
       role: "costume designer"
       name: "Bob Crowley"
@@ -303,6 +325,42 @@ people:
       role: "Assistant Projection Design"
       name: "Michael Clark"
       person_id: "78539"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Miss Burnett's Costume Designed by"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -401,6 +459,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Kathie Lee Gifford's wardrobe by"
+      name: "Donald Deal"
+      person_id: "ibdbp-donalddeal"
+    - role: "Assistant to the General Manager"
+      name: "Bill Klemm"
+      person_id: "11179"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Elizabeth Kieronski"
@@ -457,6 +521,10 @@ people:
     - instrument: "Trumpet"
       performer: "Stu Satalof"
       person_id: "101802"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lou Bruno"
+      person_id: "68871"
       chair: null
   replacements: []
   guest_appearances: []
@@ -628,10 +696,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -686,6 +754,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | The Husband | John Jellison | Understudy/Swing |
 | The Observer; The Younger Man | David Engel | Understudy/Swing |
+| The Wife | Ronnie Farer | Understudy/Swing |
 | The Wife | Rhonda Farer | Understudy/Swing |
 | The Younger Woman | Christina Marie Norrup | Understudy/Swing |
 
@@ -703,9 +772,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Matthew Sklar |
 | Associate Conductor | Nicholas Archer |
+| Composer | Stephen Sondheim |
 | Conductor | Paul Raiman |
+| Lyricist | Stephen Sondheim |
 | Musical Director | Paul Raiman |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Raiman |
 | orchestrator | Jonathan Tunick |
@@ -717,7 +789,7 @@ No guest appearances recorded.
 | Associate Choreographer | Jodi Moccia |
 | Associate Director | Jodi Moccia |
 | Center Theatre Group / Mark Taper Forum Artistic Director | Gordon Davidson |
-| Director | Eric Schaeffer |
+| Director | Eric D Schaeffer, Eric Schaeffer |
 | Musical Staging | Bob Avian |
 | associate director | Jodi Moccia |
 | choreographer (musical staging) | Bob Avian |
@@ -732,13 +804,21 @@ No guest appearances recorded.
 | Assistant Projection Design | Michael Clark |
 | Assistant Scenic Design | Stephan Olson |
 | Assistant Sound Design | Tim Pritchard |
+| Associate Lighting Design | Ed McCarthy |
 | Associate Projection Design | Chelsea Pennebaker |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Lighting Design | Howard Harrison |
+| Lighting Designer | Howard Harrison |
+| Miss Burnett's Costume Designed by | Bob Mackie |
 | Ms. Burnett's Costume Design | Bob Mackie |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Andrew Bruce, Mark Menard |
+| Sound Designer | Andrew Bruce, Mark Menard |
 | assistant costume designer | Rory Powers |
 | assistant lighting designer | Jason Livingston |
 | assistant projection designer | Michael Clark |
@@ -769,12 +849,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Technical Production Manager | Laura Eichholz |
+| Assistant to the General Manager | Bill Klemm |
 | Associate General Manager | Allan Williams |
 | Associate Technical Production Manager | Jack Anderson |
 | Casting | Johnson Liff Associates |
 | Company Manager | Gillian Roth |
 | General Manager | Alan Wasser |
 | General Press Representative | The Publicity Office |
+| Kathie Lee Gifford's wardrobe by | Donald Deal |
 | Press Representative | Bob Fennell, Brett Oberman, Marc Thibodeau, Michael S Borowski |
 | Production Stage Manager | Peter von+Mayrhauser |
 | Stage Manager | Robert Witherow, Susie Walsh |
@@ -792,7 +874,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Louis Bruno |
+| Bass | Lou Bruno, Louis Bruno |
 | Bassoon | John Campo |
 | Clarinet | Les Scott |
 | Drum/Percussion | David Silliman |
@@ -880,6 +962,7 @@ Celebrate legendary composer and lyricist Stephen Sondheim by revisiting nearly 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Putting It Together](https://en.wikipedia.org/wiki/Putting_It_Together) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/putting-it-together-ethel-barrymore-theatre-vault-0000004299): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/putting-it-together-9688): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

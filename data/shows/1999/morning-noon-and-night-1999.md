@@ -80,6 +80,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -124,6 +128,18 @@ people:
     - role: "Advertising"
       name: "James Russek"
       person_id: "52107"
+    - role: "LCT General Manager"
+      name: "Steven C Callahan"
+      person_id: "101633"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "Berenter Greenhouse & Webster"
+      person_id: "ibdbp-berentergreenhousewebster"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,6 +338,7 @@ No music credits recorded.
 | Casting Director | Daniel Swee |
 | LCT Artistic Director | Andre Bishop |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing and Special Projects | Thomas Cott |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Thomas Cott |
@@ -342,13 +359,16 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | James Russek |
+| Advertising | Berenter Greenhouse & Webster, James Russek |
 | Assistant Company Manager | Manjit Kapany |
 | Assistant General Manager | Mala Yee Mosher |
 | Assistant Production Manager | Paul Smithyman |
 | Company Manager | Susan Sampliner |
 | General Manager | Steven C Callahan |
+| General Press Representative | Philip Rinaldi |
+| LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
+| LCT Production Manager | Jeff Hamlin |
 | Production Manager | Jeff Hamlin |
 | assistant company manager | Manjit Kapany |
 | lct general manager | Steven C Callahan |
@@ -419,5 +439,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning, Noon and Night](https://en.wikipedia.org/wiki/Morning%2C_Noon_and_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/morning-noon-and-night-vivian-beaumont-theatre-vault-0000011231): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/morning-noon-and-night-12577): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

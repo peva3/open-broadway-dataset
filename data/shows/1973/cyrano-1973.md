@@ -467,10 +467,30 @@ people:
       role: "Incidental Music"
       name: "Clay Fullum"
       person_id: "18899"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anthony Burgess"
+      person_id: "6137"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Clay Fullum"
+      person_id: "18899"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Pierson"
+      person_id: "104705"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edmond Rostand"
       person_id: "27264"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anthony Burgess"
+      person_id: "6137"
     - department: "direction"
       role: "assistant to the director"
       name: "Gary Menteer"
@@ -495,6 +515,10 @@ people:
       role: "Dueling Scenes Staging"
       name: "Erik Frederickson"
       person_id: "31338"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Gary Menteer"
+      person_id: "37741"
     - department: "design"
       role: "costume designer"
       name: "Desmond Heeley"
@@ -511,6 +535,22 @@ people:
       role: "Lighting Design"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Jensen"
+      person_id: "57841"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "Richard Gregson"
@@ -518,6 +558,9 @@ people:
     - role: "Producer"
       name: "Richard Gregson"
       person_id: "92779"
+    - role: "Producer"
+      name: "Apjac International"
+      person_id: "ibdbp-apjacinternational"
   crew:
     - role: "stage manager"
       name: "Christopher Kelly"
@@ -543,6 +586,9 @@ people:
     - role: "Press Representative"
       name: "Tom Trenkle"
       person_id: "105650"
+    - role: "Stage Manager"
+      name: "Christopher Kelly"
+      person_id: "18101"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -645,10 +691,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -767,7 +813,11 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Michael J Lewis |
 | Incidental Music | Clay Fullum |
+| Incidental music by | Clay Fullum |
+| Lyricist | Anthony Burgess |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
+| Musical Director | Thomas Pierson |
 | bookwriter/lyricist | Anthony Burgess |
 | composer | Michael J Lewis |
 | orchestrator | Philip J Lang |
@@ -776,6 +826,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Gary Menteer |
 | Choreographer | Michael Kidd |
 | Director | Michael Kidd |
 | Dueling Scenes Staging | Erik Frederickson, Patrick Crean |
@@ -787,15 +838,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Desmond Heeley |
+| Costume Designer | Desmond Heeley |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | John T. Jensen, Jr. |
+| Scenic Designer | John Jensen |
+| Sound Designer | Abe Jacob |
 | costume designer | Desmond Heeley |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard Gregson |
+| Producer | Apjac International, Richard Gregson |
 | producer | Richard Gregson |
 
 ## Stage Crew
@@ -804,7 +859,7 @@ No guest appearances recorded.
 | --- | --- |
 | Press Representative | Gifford / Wallace, Inc., Tom Trenkle |
 | Production Stage Manager | Robert D Currie |
-| Stage Manager | Lani Ball, Thomas A Kelly |
+| Stage Manager | Christopher Kelly, Lani Ball, Thomas A Kelly |
 | press representative | Tom Trenkle |
 | production stage manager | Robert D Currie |
 | stage manager | Christopher Kelly |
@@ -861,5 +916,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano (musical)](https://en.wikipedia.org/wiki/Cyrano_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-3192): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

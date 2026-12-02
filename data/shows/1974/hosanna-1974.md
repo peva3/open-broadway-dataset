@@ -76,6 +76,10 @@ people:
       role: "Lighting Design"
       name: "Vladimir Svetlovsky"
       person_id: "108277"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Vladimir Svetlovsky"
+      person_id: "108277"
   producers:
     - role: "producer (in association with)"
       name: "John C Goodwin"
@@ -102,6 +106,9 @@ people:
     - role: "Press Representative"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "Production Stage Manager"
+      name: "Penelope Ritco"
+      person_id: "88757"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -259,6 +266,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Vladimir Svetlovsky |
+| Lighting Designer | Vladimir Svetlovsky |
 | lighting designer | Vladimir Svetlovsky |
 
 ## Producing and Management
@@ -274,6 +282,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Henry Luhrman, Les Schecter Associates |
+| Production Stage Manager | Penelope Ritco |
 | Stage Manager | Penelope Ritco |
 | press representative | Henry Luhrman |
 | production stage manager | Penelope Ritco |
@@ -331,4 +340,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hosanna (play)](https://en.wikipedia.org/wiki/Hosanna_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hosanna-3478): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

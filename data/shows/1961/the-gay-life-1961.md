@@ -473,6 +473,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mimi"
+      performer: "Leslie Franzos"
+      person_id: "66685"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -512,6 +518,30 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Composer"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Schwartz"
+      person_id: "7290"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "writing"
       role: "source material (suggested by play)"
       name: "Arthur Schnitzler"
@@ -520,6 +550,14 @@ people:
       role: "bookwriter"
       name: "Fay Kanin"
       person_id: "33515"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fay Kanin"
+      person_id: "33515"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Kanin"
+      person_id: "78832"
     - department: "direction"
       role: "director"
       name: "Gerald Freedman"
@@ -544,6 +582,10 @@ people:
       role: "Musical Staging"
       name: "Herbert Ross"
       person_id: "46704"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Nora Kaye"
+      person_id: "85195"
     - department: "design"
       role: "lighting designer"
       name: "Jean Rosenthal"
@@ -570,6 +612,22 @@ people:
       person_id: "53730"
     - department: "design"
       role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -625,6 +683,9 @@ people:
     - role: "General Press Representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "Stage Manager"
+      name: "Cliff Cothren"
+      person_id: "19025"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -872,6 +933,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Herr Brandel | Michael Quinn | Understudy/Swing |
 | Liesl Brandel | Luce Ennis | Understudy/Swing |
 | Mimi | June Card | Understudy/Swing |
+| Mimi | Leslie Franzos | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -893,9 +955,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Karen Gustafson |
+| Composer | Arthur Schwartz, Howard Dietz |
+| Lyricist | Arthur Schwartz, Howard Dietz |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Herbert Greene |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | associate conductor | Karen Gustafson |
 | dance music arranger | Robert Starer |
 | lyricist | Howard Dietz |
@@ -906,6 +972,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Nora Kaye |
 | Director | Gerald Freedman |
 | Musical Staging | Herbert Ross |
 | assistant to the choreographer | Nora Kaye |
@@ -918,9 +985,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lucinda Ballard |
+| Costume Designer | Lucinda Ballard |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Lucinda Ballard |
 | hair designer | Ronald De Mann |
 | lighting designer | Jean Rosenthal |
@@ -942,7 +1013,7 @@ No guest appearances recorded.
 | General Manager | Max Allentuck |
 | General Press Representative | Dick Weaver |
 | Production Stage Manager | Kermit Kegley |
-| Stage Manager | Clifford Cothren |
+| Stage Manager | Cliff Cothren, Clifford Cothren |
 | assistant stage manager | Charles McDaniel |
 | casting | Lillian Stein |
 | company manager | Milton Pollack |
@@ -1019,4 +1090,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gay Life](https://en.wikipedia.org/wiki/The_Gay_Life) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gay-life-2899): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

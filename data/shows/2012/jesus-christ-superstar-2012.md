@@ -382,6 +382,22 @@ people:
       role: "Assistant Conductor"
       name: "Sonny Paladino"
       person_id: "100565"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Rick Fox"
+      person_id: "93321"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rick Fox"
+      person_id: "93321"
     - department: "writing"
       role: "bookwriter"
       name: "Tom O'Horgan"
@@ -526,6 +542,66 @@ people:
       role: "Assistant Video Designer"
       name: "Davida Tkach"
       person_id: "pbp-davidatkach"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Steven C Kemp"
+      person_id: "101634"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brandon Kleiman"
+      person_id: "pbp-brandonkleiman"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Angrette McCloskey"
+      person_id: "pbp-angrettemccloskey"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Dustin O'Neill"
+      person_id: "25955"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela M Kahler"
+      person_id: "4966"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jana Hoglund"
+      person_id: "52443"
   producers:
     - role: "producer"
       name: "Dodger Properties"
@@ -602,6 +678,36 @@ people:
     - role: "Executive Producer"
       name: "Sally Campbell Morse"
       person_id: "97900"
+    - role: "Producer"
+      name: "Dodger Properties"
+      person_id: "23693"
+    - role: "Producer"
+      name: "Really Useful Group"
+      person_id: "ibdbp-reallyusefulgroup"
+    - role: "Producer"
+      name: "Tamara and Kevin Kinsella"
+      person_id: "ibdbp-tamaraandkevinkinsella"
+    - role: "Producer"
+      name: "Pelican Group"
+      person_id: "ibdbp-pelicangroup"
+    - role: "Producer"
+      name: "Waxman-Dokton"
+      person_id: "ibdbp-waxmandokton"
+    - role: "Producer"
+      name: "Joe Corcoran"
+      person_id: "ibdbp-joecorcoran"
+    - role: "Producer"
+      name: "Detsky/Sokolowski/Kassie"
+      person_id: "ibdbp-detskysokolowskikassie"
+    - role: "Producer"
+      name: "Florin-Blanshay-Fan/Broadway Across America"
+      person_id: "ibdbp-florinblanshayfanbroadwayacrossamerica"
+    - role: "Producer"
+      name: "Shin/Coleman"
+      person_id: "ibdbp-shincoleman"
+    - role: "Producer"
+      name: "TheatreDreams North America, LLC"
+      person_id: "ibdbp-theatredreamsnorthamericallc"
   crew:
     - role: "Production Manager"
       name: "Jeff Parvin"
@@ -648,6 +754,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Dodger Management Group"
+      person_id: "23691"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Martindale"
+      person_id: "63094"
+    - role: "New York Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Marketing Associate"
+      name: "Tony Lance"
+      person_id: "105916"
+    - role: "Marketing Associate"
+      name: "Jessica Morris"
+      person_id: "55185"
+    - role: "Marketing Associate"
+      name: "Ann E Van+Nostrand"
+      person_id: "5257"
   orchestra:
     - instrument: "Piano/Organ"
       performer: "Rick Fox"
@@ -704,6 +834,26 @@ people:
     - instrument: "Trumpet"
       performer: "Jeff Wilfore"
       person_id: "pbp-jeffwilfore"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Jeff Wilfore"
+      person_id: "pbp-jeffwilfore"
+      chair: null
+    - instrument: "French Horns"
+      performer: "Kate Dennis"
+      person_id: "pbp-katedennis"
+      chair: null
+    - instrument: "French Horns"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joseph Passaro"
+      person_id: "59909"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -943,10 +1093,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1052,8 +1202,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Sonny Paladino |
 | Associate Conductor | Matt Gallagher |
+| Composer | Andrew Lloyd+Webber |
 | Conductor | Rick Fox |
+| Lyricist | Tim Rice |
 | Music Director | Rick Fox |
+| Musical Director | Rick Fox |
+| Musical Supervisor | Rick Fox |
 | associate conductor | Matt Gallagher |
 | associate musical director | Laura Burton |
 | composer | Andrew Lloyd+Webber |
@@ -1082,19 +1236,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Angela M Kahler |
 | Assistant Costume Designer | Angela Kahler |
+| Assistant Lighting Design | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
+| Assistant Scenic Design | Angrette McCloskey, Brandon Kleiman, Dustin O'Neill |
 | Assistant Set Designer | Angrette McCloskey, Brandon Kleiman, Dustin O'Neill |
+| Assistant Sound Design | Jana Hoglund |
 | Assistant Sound Designer | Jana Hoglund |
 | Assistant Video Designer | Davida Tkach |
+| Associate Costume Design | Katie Irish |
 | Associate Costume Designer | Katie Irish |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
+| Associate Sound Design | Andrew Keister, Walter Trarbach |
 | Associate Sound Designer | Andrew Keister, Walter Trarbach |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | associate set designer | Steven C Kemp |
 | costume designer | Paul Tazewell |
 | lighting designer | Howell Binkley |
@@ -1109,7 +1275,7 @@ No guest appearances recorded.
 | Associate Producer | Lauren Mitchell, Nederlander Presentations Inc |
 | Executive Producer | Sally Campbell Morse |
 | Original Producer | The+Stratford+Shakespeare+Festival |
-| Producer | Adam Blanshay, Allan Detsky, Anita Waxman, Broadway+Across+America, Chunsoo Shin, David Kassie, Howard Sokolowski, Jacki Barlia Florin, Joe &amp; Dan Corcoran, Kevin and Tamara Kinsella, LW Entertainment, Latitude Link, Lily Fan, Rich/Caudwell, Roger Coleman, The Pelican Group, The+Dodgers, TheatreDreams, Inc. |
+| Producer | Adam Blanshay, Allan Detsky, Anita Waxman, Broadway+Across+America, Chunsoo Shin, David Kassie, Detsky/Sokolowski/Kassie, Dodger Properties, Florin-Blanshay-Fan/Broadway Across America, Howard Sokolowski, Jacki Barlia Florin, Joe &amp; Dan Corcoran, Joe Corcoran, Kevin and Tamara Kinsella, LW Entertainment, Latitude Link, Lily Fan, Pelican Group, Really Useful Group, Rich/Caudwell, Roger Coleman, Shin/Coleman, Tamara and Kevin Kinsella, The Pelican Group, The+Dodgers, TheatreDreams North America, LLC, TheatreDreams, Inc., Waxman-Dokton |
 | associate producer | Lauren Mitchell |
 | producer | Dodger Properties |
 | producer (original) | The+Stratford+Shakespeare+Festival |
@@ -1120,12 +1286,15 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Michael Altbaum |
-| Assistant Stage Manager | Kelly A Martindale |
+| Assistant Stage Manager | Kelly A Martindale, Kelly Martindale |
 | Associate General Manager | Flora Johnstone |
 | Company Manager | Kimberly Kelley |
+| General Manager | Dodger Management Group |
+| Marketing | Dodger Marketing |
+| Marketing Associate | Ann E Van+Nostrand, Jessica Morris, Tony Lance |
 | National Press Representative | Aperture Public Relations |
-| New York Casting | The TRC Company |
-| Press Representative | Adrian Bryan Brown, Emily Meagher, Susanne Tighe |
+| New York Casting | Tara Rubin Casting, The TRC Company |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Emily Meagher, Susanne Tighe |
 | Production Manager | Jeff Parvin |
 | Production Stage Manager | Frank Hartenstein |
 | Senior Associate General Manager | Jennifer F Vaughan |
@@ -1139,14 +1308,16 @@ No guest appearances recorded.
 | Bass | Francisco Centeno |
 | Drums | Clint de Ganon |
 | French Horn | Kate Dennis, William De Vos |
+| French Horns | Kate Dennis, William De Vos |
 | Guitar 1 | Kevin Ramessar |
 | Guitar 2 | Larry Saltzman |
 | Keyboards | Matt Gallagher, Sonny Paladino |
-| Percussion | Joe Passaro |
+| Percussion | Joe Passaro, Joseph Passaro |
 | Piano/Organ | Rick Fox |
 | Reeds | David Mann |
 | Trombone/Tuba | Nathan Mayland |
 | Trumpet | Dave Trigg, Jeff Wilfore |
+| Trumpets | Dave Trigg, Jeff Wilfore |
 
 ## Other Credits
 
@@ -1228,6 +1399,7 @@ The remaining apostles fall asleep as Jesus retreats to the Garden of Gethsemane
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jesus Christ Superstar](https://en.wikipedia.org/wiki/Jesus_Christ_Superstar) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jesus-christ-superstar-neil-simon-theatre-vault-0000013824): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jesus-christ-superstar-490940): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

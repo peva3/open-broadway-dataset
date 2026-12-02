@@ -57,12 +57,20 @@ people:
       role: "Staging"
       name: "Patrick Stewart"
       person_id: "100354"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Stewart"
+      person_id: "100354"
     - department: "design"
       role: "lighting designer"
       name: "Fred Allen"
       person_id: "36285"
     - department: "design"
       role: "Lighting Design"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Fred Allen"
       person_id: "36285"
   producers:
@@ -106,6 +114,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -228,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Stewart |
 | Staging | Patrick Stewart |
 | director (staging) | Patrick Stewart |
 
@@ -236,6 +254,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Fred Allen |
+| Lighting Designer | Fred Allen |
 | lighting designer | Fred Allen |
 
 ## Producing and Management
@@ -251,9 +270,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| General Manager | Gatchell &amp; Neufeld, Ltd., Nina Lannan |
-| General Press Representative | Aperture Public Relations |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Nina Lannan |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Kate Elliott |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Joanne Heyman |
@@ -316,4 +335,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-christmas-carol-broadhurst-theatre-vault-0000002006): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-christmas-carol-4700): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

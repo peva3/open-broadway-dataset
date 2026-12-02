@@ -454,8 +454,36 @@ people:
       role: "Music Orchestrations"
       name: "Torrie Zito"
       person_id: "106016"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Zippel"
+      person_id: "22452"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Billy Byers"
+      person_id: "11476"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Everly"
+      person_id: "50231"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Fran L Forchetti"
+      person_id: "34493"
     - department: "writing"
       role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Book Writer"
       name: "Neil Simon"
       person_id: "84165"
     - department: "direction"
@@ -482,6 +510,10 @@ people:
       role: "Assistant Choreographer"
       name: "Willie Rosario"
       person_id: "111775"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Graciela Daniele"
+      person_id: "41747"
     - department: "design"
       role: "assistant costume designer"
       name: "Claudia Stephens"
@@ -541,7 +573,7 @@ people:
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Robert Perdziola"
-      person_id: "pbp-robertperdziola"
+      person_id: "ibdbp-robertperdziola"
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Peter Rogness"
@@ -562,6 +594,22 @@ people:
       role: "Assistant Sound Design"
       name: "Stephen Erb"
       person_id: "101257"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
   producers:
     - role: "producer"
       name: "Gladys Nederlander"
@@ -636,6 +684,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "bass"
       performer: "Bill Sloat"
@@ -780,6 +834,26 @@ people:
     - instrument: "Violin"
       performer: "Claudia Hafer Tondi"
       person_id: "18840"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jim Saporito"
+      person_id: "55551"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lee Musiker"
+      person_id: "65688"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Myles Chase"
+      person_id: "83101"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1140,10 +1214,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1256,7 +1330,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Fran L Forchetti |
+| Composer | Marvin Hamlisch |
+| Conductor | Jack Everly |
+| Lyricist | David Zippel |
 | Music Orchestrations | Bill Byers, Torrie Zito |
+| Music orchestrated by | Billy Byers, Torrie Zito |
 | Musical Director | Jack Everly |
 | assistant conductor | Fran L Forchetti |
 | composer | Marvin Hamlisch |
@@ -1273,6 +1352,7 @@ No guest appearances recorded.
 | Assistant Choreographer | Willie Rosario |
 | Choreographer | Graciela Daniele |
 | Director | Michael Kidd |
+| Musical Staging | Graciela Daniele |
 | assistant choreographer | Willie Rosario |
 | choreographer (musical staging) | Graciela Daniele |
 | director | Michael Kidd |
@@ -1287,9 +1367,13 @@ No guest appearances recorded.
 | Associate Lighting Design | Marilyn Rennagel |
 | Associate Scenic Design | Peter Eastman |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Tom Clark |
+| Sound Designer | Tom Clark |
 | assistant costume designer | Claudia Stephens |
 | assistant scenic designer | James Schuette |
 | assistant sound designer | Stephen Erb |
@@ -1312,12 +1396,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Greta Minsky |
 | Casting | Jay Binder |
 | Company Manager | Dana Sherman |
 | General Manager | Leonard Soloway |
-| Press Representative | Bill Evans |
+| Press Representative | Bill Evans, Bill Evans +Associates |
 | Stage Manager | Thomas A Bartlett |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Greta Minsky |
@@ -1332,17 +1416,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | William Sloat |
+| Bass | Bill Sloat, William Sloat |
 | Bass Trombone | George Flynn |
 | Cello | Alvin McCall, Ellen Westerman, Mark Shuman |
 | Drums | Michael Keller |
 | French Horn | John Clark |
 | Harp | Lise Nadeau |
 | Keyboard | Lee Musiker, Myles Chase |
-| Percussion | James Saporito |
+| Keyboards | Lee Musiker, Myles Chase |
+| Percussion | James Saporito, Jim Saporito |
 | Reeds | Albert Regni, Bob Keller, Edward Zuhlke, John Winder |
 | Trombone | Keith O'Quinn |
-| Trumpet | Danny Cahn, Darryl Shaw, Robert Millikan |
+| Trumpet | Bob Millikan, Danny Cahn, Darryl Shaw, Robert Millikan |
 | Violin | Claudia Hafer Tondi, Deborah Wong, Janet Hill, Ron Oakland |
 | bass | Bill Sloat |
 | bass trombone | George Flynn |
@@ -1435,6 +1520,7 @@ While attempting to cohabit as peacefully as possible, despite their differences
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goodbye Girl (musical)](https://en.wikipedia.org/wiki/The_Goodbye_Girl_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-goodbye-girl-4706): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

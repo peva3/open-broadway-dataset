@@ -222,6 +222,10 @@ people:
       role: "Incidental Music"
       name: "Philip Glass"
       person_id: "89724"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Philip Glass"
+      person_id: "89724"
     - department: "writing"
       role: "playwright"
       name: "Jane Bowles"
@@ -310,6 +314,50 @@ people:
       role: "Hair Design"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Tsypin"
+      person_id: "39505"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Marcia K McDonald"
+      person_id: "72162"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Regine Ott"
+      person_id: "ibdbp-regineott"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Miguel Lopez-Castillo"
+      person_id: "ibdbp-miguellopezcastillo"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Scott Zielinski"
+      person_id: "99093"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "JR Conklin"
+      person_id: "49976"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tom Reiter"
+      person_id: "ibdbp-tomreiter"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -576,6 +624,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Philip Glass |
+| Incidental music by | Philip Glass |
 | composer | Paul Bowles |
 | composer (incidental music) | Philip Glass |
 
@@ -597,11 +646,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Marcia K McDonald, Regine Ott |
+| Assistant Lighting Design | Scott Zielinski |
+| Assistant Scenic Design | Miguel Lopez-Castillo |
+| Assistant Sound Design | JR Conklin, Tom Reiter |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | George Tsypin |
+| Scenic Designer | George Tsypin |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Ann Hould Ward |
 | hair designer | Angela Gari |
 | lighting designer | Jennifer Tipton |
@@ -700,5 +758,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/in-the-summer-house-vivian-beaumont-theatre-vault-0000011245): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/in-the-summer-house-4572): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

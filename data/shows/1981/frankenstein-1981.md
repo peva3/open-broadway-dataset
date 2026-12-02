@@ -206,6 +206,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elizabeth Lavenza, Justine Moritz"
+      performer: "Anne Kerry"
+      person_id: "5849"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -225,6 +231,10 @@ people:
       role: "Musical Supervisor"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "playwright"
       name: "Victor Gialanella"
@@ -291,6 +301,30 @@ people:
       person_id: "12635"
     - department: "design"
       role: "Make-Up Design"
+      name: "John Caglione Jr."
+      person_id: "57057"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bran Ferren"
+      person_id: "12635"
+    - department: "design"
+      role: "Make-up Designer"
       name: "John Caglione Jr."
       person_id: "57057"
   producers:
@@ -376,6 +410,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "General Manager"
+      name: "Eric Angelson"
+      person_id: "31101"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -531,6 +571,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alphonse Frankenstein; DeLacey; Lionel Mueller | Leslie Barrett | Understudy/Swing |
+| Elizabeth Lavenza, Justine Moritz | Anne Kerry | Understudy/Swing |
 | Elizabeth Lavenza; Justine Moritz | Anne Kerry Ford | Understudy/Swing |
 | Frau Mueller | Barbara Lester | Understudy/Swing |
 | Hans Metz; Peter Schmidt | Eric Uhler | Understudy/Swing |
@@ -551,6 +592,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | Musical Supervisor | Bruce Coughlin |
 | composer (incidental music) | Richard Peaslee |
 | musical supervisor | Bruce Coughlin |
@@ -568,10 +610,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Lighting Design | Jules Fisher, Robby Monk |
+| Lighting Designer | Jules Fisher, Robby Monk |
 | Make-Up Design | John Caglione Jr. |
+| Make-up Designer | John Caglione Jr. |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Bran Ferren |
+| Sound Designer | Bran Ferren |
 | costume designer | Carrie F Robbins |
 | lighting designer | Robby Monk |
 | make-up designer | John Caglione Jr. |
@@ -596,7 +643,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne |
 | Assistant Stage Manager | Stephen Van Benschoten |
 | Casting | Johnson Liff Associates |
-| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Manager | Eric Angelson, Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Michael Martorella |
@@ -669,4 +716,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frankenstein-4087): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

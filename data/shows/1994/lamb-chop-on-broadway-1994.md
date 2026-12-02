@@ -93,8 +93,28 @@ people:
       role: "Music Orchestrations"
       name: "Stormy Sacks"
       person_id: "101786"
+    - department: "music"
+      role: "Composer"
+      name: "Stormy Sacks"
+      person_id: "101786"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rob Battan"
+      person_id: "93582"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Stormy Sacks"
+      person_id: "101786"
+    - department: "music"
+      role: "Conductor"
+      name: "Stormy Sacks"
+      person_id: "101786"
     - department: "writing"
       role: "bookwriter"
+      name: "Sol Turtletaub"
+      person_id: "100483"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sol Turtletaub"
       person_id: "100483"
     - department: "direction"
@@ -147,6 +167,26 @@ people:
       person_id: "101670"
     - department: "design"
       role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack McAdam"
+      person_id: "pbp-jackmcadam"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard D. Bluhm"
+      person_id: "pbp-richarddbluhm"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Steven Shelley"
+      person_id: "101709"
+    - department: "design"
+      role: "Sound Designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
   producers:
@@ -301,7 +341,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stormy Sacks |
+| Conductor | Stormy Sacks |
+| Lyricist | Rob Battan |
 | Music Orchestrations | Stormy Sacks |
+| Music orchestrated by | Stormy Sacks |
 | Musical Director | Stormy Sacks |
 | composer | Stormy Sacks |
 | composer (additional music) | Lan O'Kun |
@@ -323,8 +367,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Fred Allen, Steven L Shelley |
+| Lighting Designer | Fred Allen, Steven Shelley |
 | Scenic Design | Jack McAdam, Richard D. Bluhm |
+| Scenic Designer | Jack McAdam, Richard D. Bluhm |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | lighting designer | Steven Shelley |
 | scenic designer | Jack Wilfred McAdam |
 | sound designer | Peter Fitzgerald |
@@ -400,3 +447,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lamb-chop-on-broadway-4278): opening-night credits, orchestra and understudies.

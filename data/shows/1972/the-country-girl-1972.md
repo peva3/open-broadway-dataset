@@ -184,6 +184,18 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
   producers:
     - role: "producer (in association with)"
       name: "Hugh O'Brien"
@@ -210,6 +222,9 @@ people:
     - role: "Press Representative"
       name: "Lenny Traube"
       person_id: "65982"
+    - role: "Press Representative"
+      name: "Leonard Traube"
+      person_id: "66465"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,8 +387,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Douglas W Schmidt |
+| Lighting Designer | Douglas W Schmidt |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Frank Thompson |
 | lighting designer | Douglas W Schmidt |
 
@@ -389,7 +407,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Lenny Traube, Michael O'Shea |
+| Press Representative | Lenny Traube, Leonard Traube, Michael O'Shea |
 | Stage Manager | Alan Leichtling |
 | press representative | Leonard Traube |
 | stage manager | Alan Leichtling |
@@ -441,4 +459,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Country Girl](https://en.wikipedia.org/wiki/The_Country_Girl) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-country-girl-3647): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

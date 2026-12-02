@@ -196,6 +196,22 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John McLain"
+      person_id: "58126"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -261,6 +277,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,9 +436,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | John McLain |
+| Lighting Designer | John McLain |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | costume designer | Ann Roth |
 | hair and wig designer | Paul Huntley |
 | lighting designer | John McLain |
@@ -436,7 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Cathy Perry, Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Cathy Perry, Don Josephson, The Blaine Thompson Agency |
 | Associate Company Manager | Alan Wasser |
 | Casting | Deborah Brown, Lynn Kressel |
 | Circle In The Square Press Representative | David Roggensack |
@@ -502,4 +525,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-importance-of-being-earnest-circle-in-the-square-theatre-vault-0000003287): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-importance-of-being-earnest-4007): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

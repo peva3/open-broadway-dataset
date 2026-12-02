@@ -155,6 +155,10 @@ people:
       role: "Director"
       name: "Noel Willman"
       person_id: "85116"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Terry Fay"
+      person_id: "103537"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
@@ -183,6 +187,18 @@ people:
       role: "Hair Stylist"
       name: "Charles LoPresto"
       person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "assistant to the producer"
       name: "Doris Blum"
@@ -199,6 +215,12 @@ people:
     - role: "Producer"
       name: "Konrad Matthaei"
       person_id: "64098"
+    - role: "Assistant to the Producer"
+      name: "Doris Blum"
+      person_id: "24626"
+    - role: "Assistant to the Producer"
+      name: "Jean Bankier"
+      person_id: "53425"
   crew:
     - role: "production stage manager"
       name: "Ben Strobach"
@@ -245,6 +267,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Associate"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -391,6 +416,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Terry Fay |
 | Director | Noel Willman |
 | casting director | Terry Fay |
 | director | Noel Willman |
@@ -400,9 +426,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Stylist | Charles LoPresto |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ben Edwards |
@@ -411,6 +440,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Doris Blum, Jean Bankier |
 | Producer | Konrad Matthaei, Robert Whitehead, Roger L Stevens |
 | assistant to the producer | Doris Blum |
 | producer | Robert Whitehead |
@@ -424,7 +454,7 @@ No music credits recorded.
 | Company Manager | David Hedges |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
-| Press Associate | Patricia Krawitz |
+| Press Associate | Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | Ben Strobach |
 | Stage Manager | Bill Becker |
 | advertising | Lawrence Weiner And Associates |
@@ -490,4 +520,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Matter of Gravity](https://en.wikipedia.org/wiki/A_Matter_of_Gravity) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-matter-of-gravity-3789): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

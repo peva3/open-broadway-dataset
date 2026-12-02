@@ -216,6 +216,22 @@ people:
       role: "Music Orchestrations"
       name: "Michael Reed"
       person_id: "79104"
+    - department: "music"
+      role: "Composer"
+      name: "Dave Brown"
+      person_id: "21391"
+    - department: "music"
+      role: "Lyricist"
+      name: "Andrew Davies"
+      person_id: "4684"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Reed"
+      person_id: "79104"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Andrew Davies"
+      person_id: "4684"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Michael Vernon"
@@ -242,6 +258,14 @@ people:
       person_id: "75378"
     - department: "design"
       role: "Lighting Design"
+      name: "Ruth Roberts"
+      person_id: "97385"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Martin Tilley"
+      person_id: "75378"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ruth Roberts"
       person_id: "97385"
   producers:
@@ -312,6 +336,9 @@ people:
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
+    - role: "Press Representative"
+      name: "James Sapp"
+      person_id: "ibdbp-jamessapp"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,7 +470,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dave Brown |
+| Lyricist | Andrew Davies |
 | Music Orchestrations | Michael Reed |
+| Music orchestrated by | Michael Reed |
 | Musical Director | Michael Rose |
 | composer | Dave Brown |
 | lyricist | Andrew Davies |
@@ -463,7 +493,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ruth Roberts |
+| Lighting Designer | Ruth Roberts |
 | Scenic Design | Martin Tilley |
+| Scenic Designer | Martin Tilley |
 | lighting designer | Ruth Roberts |
 | scenic designer | Martin Tilley |
 
@@ -485,7 +517,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Ralph Bruneau |
 | Casting | Mary Jo Slater |
 | General Manager | Theatre Now, Inc. |
-| Press Representative | Hunt / Pucci Associates |
+| Press Representative | Hunt / Pucci Associates, James Sapp |
 | Production Stage Manager | Larry Forde |
 | Stage Manager | Steven Beckler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -549,3 +581,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fearless Frank](https://en.wikipedia.org/wiki/Fearless_Frank) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fearless-frank-3960): opening-night credits, orchestra and understudies.

@@ -315,6 +315,22 @@ people:
       role: "music arranger"
       name: "Mbongeni Ngema"
       person_id: "77900"
+    - department: "music"
+      role: "Composer"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
+    - department: "music"
+      role: "Conductor"
+      name: "Ndaba Mhlongo"
+      person_id: "83998"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mbongeni Ngema"
+      person_id: "77900"
     - department: "direction"
       role: "associate choreographer"
       name: "Ndaba Mhlongo"
@@ -373,6 +389,22 @@ people:
       person_id: "71875"
     - department: "design"
       role: "Sound Design"
+      name: "Tom Sorce"
+      person_id: "105622"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sarah Roberts"
+      person_id: "98792"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sarah Roberts"
+      person_id: "98792"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mannie Manim"
+      person_id: "71875"
+    - department: "design"
+      role: "Sound Designer"
       name: "Tom Sorce"
       person_id: "105622"
   producers:
@@ -1067,10 +1099,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1168,6 +1200,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mbongeni Ngema |
+| Conductor | Ndaba Mhlongo |
+| Lyricist | Mbongeni Ngema |
 | composer | Mbongeni Ngema |
 | music arranger | Mbongeni Ngema |
 
@@ -1189,9 +1224,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sarah Roberts |
+| Costume Designer | Sarah Roberts |
 | Lighting Design | Mannie Manim |
+| Lighting Designer | Mannie Manim |
 | Scenic Design | Sarah Roberts |
+| Scenic Designer | Sarah Roberts |
 | Sound Design | Tom Sorce |
+| Sound Designer | Tom Sorce |
 | lighting designer | Mannie Manim |
 | scenic designer | Sarah Roberts |
 | sound designer | Tom Sorce |
@@ -1325,6 +1364,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sarafina! (musical)](https://en.wikipedia.org/wiki/Sarafina%21_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sarafina-4492): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

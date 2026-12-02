@@ -172,6 +172,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Maryina, Maria Vasilyevna Voinitskaya"
+      performer: "Anne Ives"
+      person_id: "5839"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -205,6 +211,14 @@ people:
       person_id: "60857"
     - department: "design"
       role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -254,6 +268,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -369,10 +386,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -433,6 +450,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alexander Vladimirovich Serebryakov | R Mack Miller | Understudy/Swing |
 | Ilya Ilyich Telegin | Tom Tarpey | Understudy/Swing |
 | Maria Vasilyevna Voinitskaya; Maryina | Annie Ives | Understudy/Swing |
+| Maryina, Maria Vasilyevna Voinitskaya | Anne Ives | Understudy/Swing |
 | Mikhail lvovich Astrov | Michael Higgins | Understudy/Swing |
 | Sofya Alexandrovna | Joanna Merlin | Understudy/Swing |
 | Yelena Andreyevna | Taina Elg | Understudy/Swing |
@@ -461,7 +479,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | hair designer | Paul Huntley |
 | lighting designer | Jules Fisher |
 | production designer | Tony Walton |
@@ -477,7 +497,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Company Manager | William Conn |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
@@ -550,5 +570,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/uncle-vanya-circle-in-the-square-theatre-vault-0000013065): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/uncle-vanya-3555): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dmitri Karamazov"
+      performer: "Paul Magid"
+      person_id: "ibdbp-paulmagid"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -70,6 +77,10 @@ people:
       role: "Musical Director"
       name: "Douglas Wieselman"
       person_id: "25765"
+    - department: "music"
+      role: "Musical Director"
+      name: "Doug Wieselman"
+      person_id: "25623"
   producers:
     - role: "producer"
       name: "The Imagination Company"
@@ -83,6 +94,9 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Herbert Goldsmith Productions, Inc."
+      person_id: "ibdbp-herbertgoldsmithproductionsinc"
   crew:
     - role: "company manager"
       name: "Abby Evans"
@@ -114,6 +128,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -234,6 +254,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Dmitri Karamazov | Paul David Magid |
+| Dmitri Karamazov | Paul Magid |
 | Ivan Karamazov | Howard Jay Patterson |
 | Rakitin Karamazov | Michael Preston |
 | Smerdyakov Karamazov | Sam Williams |
@@ -256,7 +277,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Douglas Wieselman |
+| Musical Director | Doug Wieselman, Douglas Wieselman |
 | musical director | Doug Wieselman |
 
 ## Direction and Choreography
@@ -271,17 +292,17 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Herbert Goldsmith, Jujamcyn Theaters, The Imagination Company |
+| Producer | Herbert Goldsmith, Herbert Goldsmith Productions, Inc., Jujamcyn Theaters, The Imagination Company |
 | producer | The Imagination Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Abby Evans |
 | General Manager | Childs Management Corporation |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Stage Manager | Shannon Rhodes |
 | advertising | Inc. Serino Coyne |
 | company manager | Abby Evans |
@@ -347,4 +368,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flying-karamazov-brothers-do-the-impossible-4276): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

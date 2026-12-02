@@ -218,6 +218,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Count Carl-Magnus Malcolm"
+      performer: "Justin Patterson"
+      person_id: "61589"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matt Dengler"
+      person_id: "76568"
+      covers: null
+      start: null
+      end: null
+    - character: "Desiree Armfeldt"
+      performer: "Heather Ayers"
+      person_id: "44846"
+      covers: null
+      start: null
+      end: null
+    - character: "Fredrik Egerman"
+      performer: "Ron Bohmer"
+      person_id: "95599"
+      covers: null
+      start: null
+      end: null
+    - character: "Frid, Fredrik Egerman, Count Carl-Magnus Malcolm"
+      performer: "Ben Davis"
+      person_id: "9164"
+      covers: null
+      start: null
+      end: null
+    - character: "Petra, Anne Egerman"
+      performer: "Sara Jean Ford"
+      person_id: "98632"
+      covers: null
+      start: null
+      end: null
+    - character: "Petra, Anne Egerman"
+      performer: "Jessica Grové"
+      person_id: "55163"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess Charlotte Malcolm"
+      performer: "Gina Lamparella"
+      person_id: "40590"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -261,6 +309,26 @@ people:
       role: "Music Supervisor"
       name: "Caroline Humphris"
       person_id: "14922"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jason Carr"
+      person_id: "53111"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Murray"
+      person_id: "105529"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Caroline Humphris"
+      person_id: "14922"
     - department: "writing"
       role: "bookwriter"
       name: "Hugh Wheeler"
@@ -269,6 +337,10 @@ people:
       role: "source material (suggested by film)"
       name: "Ingmar Bergman"
       person_id: "48293"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hugh Wheeler"
+      person_id: "47748"
     - department: "direction"
       role: "director (original)"
       name: "Harold Prince"
@@ -401,6 +473,42 @@ people:
       role: "Assistant to the Wig Designer"
       name: "Giovanna Calabretta"
       person_id: "40659"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Farley"
+      person_id: "21723"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hartley T+A Kemp"
+      person_id: "44539"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Owen"
+      person_id: "37598"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer"
       name: "Nica BurnsMax Weitzenhoffer"
@@ -492,6 +600,12 @@ people:
     - role: "Associate Producer"
       name: "Richard Winkler"
       person_id: "93268"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
+    - role: "Producer"
+      name: "The Menier Chocolate Factory (David Babani, Artistic Director)"
+      person_id: "ibdbp-themenierchocolatefactorydavidbabaniartisticdirector"
   crew:
     - role: "online advertising, marketing & design"
       name: "Art Meets Commerce"
@@ -571,6 +685,18 @@ people:
     - role: "Associate Company Manager"
       name: "Joshua A. Saletnik"
       person_id: "pbp-joshuaasaletnik"
+    - role: "General Manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "viola"
       performer: "David Blinn"
@@ -627,6 +753,18 @@ people:
     - instrument: "Woodwinds"
       performer: "David Young"
       person_id: "22448"
+      chair: null
+    - instrument: "Conductor/Keyboard"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "David Young"
+      person_id: "22448"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dick Sarpola"
+      person_id: "23519"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1188,10 +1326,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1255,13 +1393,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Anne Egerman; Petra | Marissa McGowan | Understudy/Swing |
 | Count Carl-Magnus Malcolm | Bradley Dean | Understudy/Swing |
+| Count Carl-Magnus Malcolm | Justin Patterson | Understudy/Swing |
 | Countess Charlotte Malcolm | Betsy Morgan | Understudy/Swing |
+| Countess Charlotte Malcolm | Gina Lamparella | Understudy/Swing |
+| Desiree Armfeldt | Heather Ayers | Understudy/Swing |
 | Desiree Armfeldt | Jayne Paterson | Understudy/Swing |
+| Fredrik Egerman | Ron Bohmer | Understudy/Swing |
 | Fredrik Egerman; Frid | Stephen R Buntrock | Understudy/Swing |
+| Frid, Fredrik Egerman, Count Carl-Magnus Malcolm | Ben Davis | Understudy/Swing |
 | Henrik Egerman | Kevin David Thomas | Understudy/Swing |
+| Petra, Anne Egerman | Jessica Grové | Understudy/Swing |
+| Petra, Anne Egerman | Sara Jean Ford | Understudy/Swing |
 | Swing; Anne Egerman; Countess Charlotte Malcolm; Petra | Erin Stewart | Understudy/Swing |
 | Swing; Frid | Kevin Vortmann | Understudy/Swing |
 | Swing; Madame Armfeldt | Karen Murphy | Understudy/Swing |
+| Understudy/Swing | Matt Dengler | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1292,10 +1438,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Paul Staroba |
+| Composer | Stephen Sondheim |
 | Conductor | Rob Bowman, Tom Murray |
+| Lyricist | Stephen Sondheim |
 | Music Director | Tom Murray |
 | Music Supervisor | Caroline Humphris |
+| Musical Director | Tom Murray |
+| Musical Supervisor | Caroline Humphris |
 | Orchestrations | Jason Carr |
+| Orchestrator | Jason Carr |
 | associate conductor | Paul Staroba |
 | lyricist | Stephen Sondheim |
 | musical supervisor | Caroline Humphris |
@@ -1322,12 +1473,20 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Designer | Ben Hagen |
 | Assistant to the Wig Designer | Giovanna Calabretta |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | David Farley |
+| Costume Designer | David Farley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Hartley T+A Kemp |
+| Lighting Designer | Hartley T+A Kemp |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | David Farley |
 | Sound Design | Dan Moses Schreier, Gareth Owen |
+| Sound Designer | Dan Moses Schreier, Gareth Owen |
 | US Assistant Costume Designer | Brian J Bustos |
 | US Associate Costume Designer | Tracy Christensen |
 | US Associate Set Designer | Josh Zangen |
@@ -1348,7 +1507,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Broadway+Across+America, Dan Frishwasser, JAM Theatricals, Richard Winkler |
-| Producer | Andrew Fell, Anna Czekaj, Dancap Productions, Inc., Daryl Roth, David Babani, Douglas L. Meyer, Eric Falkenstein, Harvey Weinstein, James D Stern, Jane Bergère, Jerry Frankel, M. Beverly Bartner, Marc Routh, Max Weitzenhoffer, Nica Burns, Raise the Roof 3, Richard Frankel, Roger Berlind, Ronald Frankel, Sonia Friedman Productions, Steven Baruch, The Menier Chocolate Factory, Tom Viertel, Weinstein Live Entertainment |
+| Producer | Andrew Fell, Anna Czekaj, Dancap Productions, Inc., Daryl Roth, David Babani, Douglas L. Meyer, Eric Falkenstein, Harvey Weinstein, James D Stern, Jane Bergère, Jerry Frankel, M. Beverly Bartner, Marc Routh, Max Weitzenhoffer, Nica Burns, Raise the Roof 3, Richard Frankel, Roger Berlind, Ronald Frankel, Sonia Friedman Productions, Steven Baruch, The Menier Chocolate Factory, The Menier Chocolate Factory (David Babani, Artistic Director), Thomas Viertel, Tom Viertel, Weinstein Live Entertainment |
 | associate producer | Richard Winkler |
 | producer | Nica BurnsMax Weitzenhoffer |
 
@@ -1356,15 +1515,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Mary Macleod |
 | Associate Company Manager | Grant A Rice, Joshua A. Saletnik, Kathy Lowe |
 | Campaign Management - Marketing & Promotions | AKA |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Sammy Ledbetter |
+| General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Aperture Public Relations |
 | Online Advertising, Marketing & Design | Art Meets Commerce |
-| Press Representative | Chris Boneau, Heath Schwartz, Michael Strassheim |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Heath Schwartz, Michael Strassheim |
 | Production Stage Manager | Ira Mont, Julia P Jones |
 | Stage Manager | Joseph Sheridan, Julia P Jones |
 | advertising | Inc. Serino Coyne |
@@ -1381,12 +1541,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Richard Sarpola |
+| Bass | Dick Sarpola, Richard Sarpola |
 | Bassoon | Thomas Sefcovic |
 | Cello | Mairi Dorman Phaneuf |
+| Conductor/Keyboard | Tom Murray |
 | Harp | Susan Jolles |
 | Keyboard | Tom Murray |
 | Viola | David Blinn |
+| Woodwind | David Young |
 | Woodwinds | David Young |
 | bass | Dick Sarpola |
 | bassoon | Thomas Sefcovic |
@@ -1503,6 +1665,7 @@ Madame Armfeldt offers advice to young Fredrika. The elderly woman reflects poig
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Little Night Music](https://en.wikipedia.org/wiki/A_Little_Night_Music) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-little-night-music-485016): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -52,6 +52,10 @@ people:
       role: "Musical Director"
       name: "Billy Dennison"
       person_id: "11502"
+    - department: "music"
+      role: "Conductor"
+      name: "Billy Dennison"
+      person_id: "11502"
     - department: "direction"
       role: "Technical Director"
       name: "Robert Tourkow"
@@ -62,6 +66,14 @@ people:
       person_id: "94349"
     - department: "design"
       role: "Sound Design"
+      name: "Robert Kiernan"
+      person_id: "94349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Kiernan"
+      person_id: "94349"
+    - department: "design"
+      role: "Sound Designer"
       name: "Robert Kiernan"
       person_id: "94349"
   producers:
@@ -81,6 +93,15 @@ people:
     - role: "Press Representative"
       name: "Lisa Lipsky"
       person_id: "68017"
+    - role: "Mr. Roselli's wardrobe by"
+      name: "Al Certo"
+      person_id: "pbp-alcerto"
+    - role: "Company Manager"
+      name: "Elizabeth McCann"
+      person_id: "29672"
+    - role: "Advertising"
+      name: "Sicilia Associates"
+      person_id: "ibdbp-siciliaassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -186,6 +207,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Billy Dennison |
 | Musical Director | Billy Dennison |
 
 ## Direction and Choreography
@@ -199,7 +221,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Robert Kiernan |
+| Lighting Designer | Robert Kiernan |
 | Sound Design | Robert Kiernan |
+| Sound Designer | Robert Kiernan |
 
 ## Producing and Management
 
@@ -211,8 +235,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Company Manager | Elizabeth I McCann |
+| Advertising | Sicilia Associates |
+| Company Manager | Elizabeth I McCann, Elizabeth McCann |
 | Mr. Roselli's Wardrobe | Al Certo |
+| Mr. Roselli's wardrobe by | Al Certo |
 | Press Representative | David Lipsky, Lisa Lipsky |
 
 ## Orchestra
@@ -257,3 +283,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-jimmy-roselli-show-2867): opening-night credits, orchestra and understudies.

@@ -283,6 +283,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mother, Sissy"
+      performer: "Sharon K Brooks"
+      person_id: "99529"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -330,6 +336,30 @@ people:
       role: "Choral Arrangements"
       name: "Tasha Thomas"
       person_id: "103106"
+    - department: "music"
+      role: "Composer"
+      name: "Micki Grant"
+      person_id: "79504"
+    - department: "music"
+      role: "Lyricist"
+      name: "Micki Grant"
+      person_id: "79504"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Neal Tate"
+      person_id: "84021"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Tasha Thomas"
+      person_id: "103106"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Micki Grant"
+      person_id: "79504"
     - department: "direction"
       role: "director"
       name: "Frank Corsaro"
@@ -384,6 +414,26 @@ people:
       person_id: "86582"
     - department: "design"
       role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles E Hoefler"
+      person_id: "16225"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Madero"
+      person_id: "91118"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Palmer Shannon"
+      person_id: "86582"
+    - department: "design"
+      role: "Hair Designer"
       name: "Phyllis Della"
       person_id: "90032"
   producers:
@@ -448,6 +498,24 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
+    - role: "Press Representative"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
+    - role: "Press Representative"
+      name: "Sandra Manley"
+      person_id: "98497"
+    - role: "Press Representative"
+      name: "Marguerite Wolfe"
+      person_id: "73031"
+    - role: "Press Representative"
+      name: "Eileen McMahon"
+      person_id: "28776"
+    - role: "Press Representative"
+      name: "Glen Gary"
+      person_id: "pbp-glengary"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -572,6 +640,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | LuAnne | Deborah Burrell | Understudy/Swing |
 | Mollie | Esther Marrow | Understudy/Swing |
 | Mother | Allison Reneé Manson | Understudy/Swing |
+| Mother, Sissy | Sharon K Brooks | Understudy/Swing |
 | Reverend Williams | PL Brown | Understudy/Swing |
 
 ## Cast Replacements
@@ -588,8 +657,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | William Gregg Hunter |
 | Choral Arrangements | Tasha Thomas |
+| Choral arrangements by | Tasha Thomas |
+| Composer | Micki Grant |
 | Conductor | Coleridge Taylor Perkinson |
+| Lyricist | Micki Grant |
 | Music Orchestrations | Danny Holgate |
+| Music orchestrated by | Danny Holgate, Neal Tate |
 | Musical Director | Coleridge Taylor Perkinson |
 | assistant conductor | William Gregg Hunter |
 | dance music arranger | Carl Maultsby |
@@ -612,9 +685,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Charles E Hoefler, Ralph Madero |
+| Lighting Designer | Charles E Hoefler, Ralph Madero |
 | Sound Design | Palmer Shannon |
+| Sound Designer | Palmer Shannon |
 | costume designer | Ruth Morley |
 | hair designer | Phyllis Della |
 | lighting designer | Ralph Madero |
@@ -633,11 +710,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group, The Entertainment Group of J. W. Thompson |
+| Advertising | J Walter Thompson, The Entertainment Group, The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Paul Harman |
 | Casting | June Archibald |
 | Company Manager | John Larson |
 | General Press Representative | The Merlin Group, Ltd. |
+| Press Representative | Cheryl Sue Dolby, Eileen McMahon, Glen Gary, Marguerite Wolfe, Sandra Manley |
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Carolyn Greer |
 | advertising | J Walter Thompson |
@@ -700,3 +778,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/its-so-nice-to-be-civilized-3959): opening-night credits, orchestra and understudies.

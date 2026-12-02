@@ -459,6 +459,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Larry, Harry"
+      performer: "Bob Roman"
+      person_id: "12136"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "John Cunningham"
+      person_id: "57197"
+      covers: null
+      start: null
+      end: null
+    - character: "Joanne"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -498,8 +516,24 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Furth"
       person_id: "38761"
     - department: "direction"
@@ -572,6 +606,42 @@ people:
       person_id: "pbp-mrvincent"
     - department: "design"
       role: "Miss Stritch's make-up"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "DD Ryan"
+      person_id: "20389"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Ornbo"
+      person_id: "94623"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "William H Batchelder"
+      person_id: "110724"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Roberto Vega"
+      person_id: "95106"
+    - department: "design"
+      role: "Miss Stritch's hair by"
+      name: "Mr. Vincent"
+      person_id: "pbp-mrvincent"
+    - department: "design"
+      role: "Miss Stritch's make-up by"
       name: "Mr. Vincent"
       person_id: "pbp-mrvincent"
   producers:
@@ -1069,10 +1139,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1174,8 +1244,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jenny; Marta; Susan | Alice Cannon | Understudy/Swing |
 | Joanne | Jessica James | Understudy/Swing |
 | Joanne | Sandra Deel | Understudy/Swing |
+| Joanne | Sheila Smith | Understudy/Swing |
 | Kathy | Priscilla Lopez | Understudy/Swing |
 | Kathy; Marta; Susan | Marilyn Saunders | Understudy/Swing |
+| Larry, Harry | Bob Roman | Understudy/Swing |
+| Robert | John Cunningham | Understudy/Swing |
 | Robert | Larry Kert | Understudy/Swing |
 
 ## Cast Replacements
@@ -1194,7 +1267,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Arnold Gross |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Arthur Wagner, Harold Hastings |
 | assistant conductor | Arnold Gross |
 | composer | Stephen Sondheim |
@@ -1216,14 +1292,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | William H Batchelder |
 | Costume Design | DD Ryan |
+| Costume Designer | DD Ryan |
 | Hair Design | Roberto Vega |
+| Hair Designer | Roberto Vega |
 | Lighting Design | Robert Ornbo |
+| Lighting Designer | Robert Ornbo |
 | Miss Stritch's hair | Mr. Vincent |
+| Miss Stritch's hair by | Mr. Vincent |
 | Miss Stritch's make-up | Mr. Vincent |
+| Miss Stritch's make-up by | Mr. Vincent |
 | Projection Design | Boris Aronson |
+| Projection Designer | Boris Aronson |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | DD Ryan |
 | hair designer | Roberto Vega |
 | lighting designer | Robert Ornbo |
@@ -1337,5 +1422,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/company-alvin-theatre-vault-0000000885): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/company-3077): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

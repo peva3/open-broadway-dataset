@@ -220,10 +220,22 @@ people:
       role: "music arranger"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "source material (based on novella)"
       name: "Eudora Welty"
       person_id: "32300"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alfred Uhry"
+      person_id: "3070"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -264,6 +276,18 @@ people:
       role: "Lighting Design"
       name: "David F Segal"
       person_id: "21718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer"
       name: "Michael B Kapon"
@@ -281,6 +305,9 @@ people:
       name: "Michael B Kapon"
       person_id: "78432"
     - role: "Producer"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Associate Producer"
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
@@ -329,6 +356,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "fiddle and mandolin"
       performer: "Alan Kaufman"
@@ -619,10 +652,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -703,6 +736,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Waldman |
+| Lyricist | Alfred Uhry |
 | bookwriter/lyricist | Alfred Uhry |
 | composer | Robert Waldman |
 | music arranger | Robert Waldman |
@@ -721,8 +756,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Jeanne Button |
 | lighting designer | David F Segal |
 | scenic designer | Douglas W Schmidt |
@@ -731,6 +769,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Porter Van Zandt |
 | Producer | John Houseman, Margot Harley, Michael B Kapon, Porter Van Zandt |
 | associate producer | Porter Van Zandt |
 | producer | Michael B Kapon |
@@ -739,9 +778,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Mike Mones, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting | Johnson Liff Associates |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | The Merlin Group, Ltd. |
 | Press Representative | Sandra Manley |
 | Production Stage Manager | Mary Porter Hall |
@@ -841,5 +880,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Robber Bridegroom (musical)](https://en.wikipedia.org/wiki/The_Robber_Bridegroom_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-robber-bridegroom-3865): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

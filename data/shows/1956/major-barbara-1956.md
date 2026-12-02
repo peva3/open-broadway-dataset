@@ -175,6 +175,10 @@ people:
       role: "Playwright"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "George Bernard Shaw"
+      person_id: "38378"
     - department: "direction"
       role: "director"
       name: "Charles Laughton"
@@ -203,6 +207,18 @@ people:
       role: "Costume Design"
       name: "Dorothy Jeakins"
       person_id: "25169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
   producers:
     - role: "producer"
       name: "The Producers Theatre"
@@ -213,6 +229,9 @@ people:
     - role: "Producer"
       name: "The Producers Theatre"
       person_id: "103880"
+    - role: "Assistant to the Producer"
+      name: "Louis Criss"
+      person_id: "69028"
   crew:
     - role: "press representative"
       name: "Anne Sloper"
@@ -271,6 +290,15 @@ people:
     - role: "Press Representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Master Carpenter"
+      name: "Howard McDonald"
+      person_id: "47484"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -461,8 +489,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Dorothy Jenkins |
 | lighting designer | Donald Oenslager |
 
@@ -470,6 +501,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Louis Criss |
 | Producer | Robert L Joseph, The Producers Theatre |
 | producer | The Producers Theatre |
 
@@ -479,8 +511,9 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Company Manager | George Oshrin |
-| General Manager | Oscar E Olesen |
-| General Press Representative | Karl N Bernstein |
+| General Manager | Oscar E Olesen, Oscar Olesen |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
+| Master Carpenter | Howard McDonald |
 | Press Representative | Anne Sloper, Glendon Allvine, Robert Feinberg |
 | Production Manager | Louis Criss |
 | Production Stage Manager | Harry Young |
@@ -553,4 +586,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Major Barbara](https://en.wikipedia.org/wiki/Major_Barbara) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/major-barbara-martin-beck-theatre-vault-0000008271): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/major-barbara-2576): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -299,6 +299,26 @@ people:
       role: "Wig Design"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Philipp Jung"
+      person_id: "89879"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stephen Strawbridge"
+      person_id: "101410"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -315,6 +335,12 @@ people:
     - role: "Original Producer"
       name: "American Repertory Theater"
       person_id: "pbp-americanrepertorytheater"
+    - role: "Producer"
+      name: "Gene Wolsk"
+      person_id: "38058"
+    - role: "Assistant to the Producer"
+      name: "Dorsie Hecht"
+      person_id: "25518"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -355,6 +381,12 @@ people:
     - role: "Advertising"
       name: "A. C. &amp; R. Advertising"
       person_id: "pbp-acampradvertising"
+    - role: "Advertising"
+      name: "A. C. & R. Advertising"
+      person_id: "ibdbp-acradvertising"
+    - role: "Press Representative"
+      name: "Bruce Campbell"
+      person_id: "pbp-brucecampbell"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -599,10 +631,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Candice Donnelly |
+| Costume Designer | Candice Donnelly |
 | Lighting Design | Stephen Strawbridge |
+| Lighting Designer | Stephen Strawbridge |
 | Scenic Design | Philipp Jung |
+| Scenic Designer | Philipp Jung |
 | Sound Design | Dennis Diamond, Marc Salzberg |
+| Sound Designer | Marc Salzberg |
 | Wig Design | Tom Watson |
+| Wig Designer | Tom Watson |
 | costume designer | Candice Donnelly |
 | lighting designer | Stephen Strawbridge |
 | scenic designer | Philipp Jung |
@@ -613,8 +650,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Dorsie Hecht |
 | Original Producer | American Repertory Theater |
-| Producer | Eugene V Wolsk |
+| Producer | Eugene V Wolsk, Gene Wolsk |
 | assistant to the producer | Dorsie Hecht |
 | producer | Gene Wolsk |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -623,10 +661,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | A. C. &amp; R. Advertising |
+| Advertising | A. C. & R. Advertising, A. C. &amp; R. Advertising |
 | Casting | Fran Kumin, Meg Simon |
 | General Manager | Steven Suskin |
 | General Press Representative | Merle Debuskey |
+| Press Representative | Bruce Campbell |
 | Production Stage Manager | Cathy B Blaser |
 | Stage Manager | Pat Sosnow |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -697,5 +736,6 @@ It has been argued  that several of the characters have real-life counterparts, 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mastergate](https://en.wikipedia.org/wiki/Mastergate) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mastergate-4246): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

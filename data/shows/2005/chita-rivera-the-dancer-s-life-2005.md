@@ -230,12 +230,24 @@ people:
       role: "Additional Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mark Hummel"
+      person_id: "74669"
     - department: "writing"
       role: "bookwriter"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "writing"
       role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -274,6 +286,14 @@ people:
       role: "Casting Director"
       name: "Mark Simon"
       person_id: "74804"
+    - department: "direction"
+      role: "Jerome Robbins Choreography Reproduced by"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Bob Fosse Choreography Reproduced by"
+      name: "Tony Stevens"
+      person_id: "105971"
     - department: "design"
       role: "associate scenic designer"
       name: "Christine Peters"
@@ -370,6 +390,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Scott Davis"
       person_id: "98954"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Myhrum"
+      person_id: "76744"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Neno Russell"
+      person_id: "84416"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Website Designer"
+      name: "Situation Marketing"
+      person_id: "100363"
   producers:
     - role: "producer (in association with)"
       name: "G Marlyne Sexton"
@@ -516,6 +584,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Casting"
+      name: "Mark Simon"
+      person_id: "74804"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "percussion"
       performer: "\"ii\" Bill Hayes"
@@ -604,6 +684,10 @@ people:
     - instrument: "Violin"
       performer: "Entcho Todorov"
       person_id: "31068"
+      chair: null
+    - instrument: "Trombones/Tuba"
+      performer: "Randy Andos"
+      person_id: "91347"
       chair: null
   replacements: []
   guest_appearances: []
@@ -821,7 +905,9 @@ No guest appearances recorded.
 | Additional Orchestrations | Larry Hochman |
 | Associate Conductor | Gary Adler |
 | Conductor | Mark Hummel |
+| Musical Director | Mark Hummel |
 | Orchestrations | Danny Troob |
+| Orchestrator | Danny Troob |
 | composer | Victor Young |
 | conductor | Mark Hummel |
 | lyricist | Stella Unger |
@@ -833,10 +919,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Choreographer | Madeleine Kelly |
+| Bob Fosse Choreography Reproduced by | Tony Stevens |
 | Bob Fosse Choreography Reproduction | Tony Stevens |
 | Casting Director | Mark Simon |
 | Choreographer | Graciela Daniele |
 | Director | Graciela Daniele |
+| Jerome Robbins Choreography Reproduced by | Alan Johnson |
 | Jerome Robbins Choreography Reproduction | Alan Johnson |
 | choreographer (recreation - fosse) | Tony Stevens |
 | choreographer (recreation - robbins) | Alan Johnson |
@@ -847,16 +935,27 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Designer | Scott Davis |
+| Assistant Scenic Design | Matthew Myhrum |
 | Assistant Scenic Designer | Matthew Myhrum |
+| Associate Costume Design | Neno Russell |
 | Associate Costume Designer | Neno Russell |
+| Associate Lighting Design | Scott Davis |
+| Associate Scenic Design | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
+| Associate Sound Design | Leon Rothenberg |
 | Associate Sound Designer | Leon Rothenberg |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design for Dancers | Patrick Eichler |
 | Make-Up Design for Ms. Rivera | Kate Best |
 | Scenic Design | Loy Arcenas |
+| Scenic Designer | Loy Arcenas |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
+| Website Designer | Situation Marketing |
 | Wig and Hair Design | David Brian Brown |
 | assistant scenic designer | Matthew Myhrum |
 | associate costume designer | Neno Russell |
@@ -886,13 +985,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | David M Beris |
+| Casting | Mark Simon |
 | Company Manager | Judi Wilfore |
-| General Manager | Alan Wasser |
+| General Manager | Alan Wasser, Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Jon Dimond, Michael Hartman, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Gary Mickelson |
@@ -919,7 +1019,7 @@ No guest appearances recorded.
 | Percussion | Bill Hayes |
 | Piano | Mark Hummel |
 | Reeds | Marc Phaneuf, Ted Nash |
-| Trombones/Tuba | Randall Andos |
+| Trombones/Tuba | Randall Andos, Randy Andos |
 | Trumpet | John Chudoba |
 | Violin | Entcho Todorov |
 | bass | Jim Donica |
@@ -1014,5 +1114,6 @@ A sequence devoted to Chita's various co-stars over the years, who all appear in
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chita Rivera: The Dancer's Life](https://en.wikipedia.org/wiki/Chita_Rivera%3A_The_Dancer%27s_Life) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chita-rivera-the-dancers-life-400387): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

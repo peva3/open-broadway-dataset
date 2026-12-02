@@ -295,6 +295,18 @@ people:
       role: "Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "writing"
       role: "bookwriter"
       name: "George C Wolfe"
@@ -303,6 +315,14 @@ people:
       role: "source material (based on poem)"
       name: "Joseph Moncure March"
       person_id: "59863"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George C Wolfe"
+      person_id: "38480"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -455,6 +475,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Bobby Harrell"
       person_id: "12287"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jeffrey Frank"
+      person_id: "54294"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -492,6 +536,9 @@ people:
     - role: "NYSF Artistic Producer"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer)"
+      person_id: "ibdbp-thejosephpapppublictheaternewyorkshakespearefestivalgeorgecw"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -592,6 +639,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "NYSF Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Assistant"
+      name: "Joe Perrotta"
+      person_id: "56464"
   orchestra:
     - instrument: "bass"
       performer: "Benjamin Franklin Brown"
@@ -684,6 +740,30 @@ people:
     - instrument: "Woodwinds"
       performer: "Jimmy Cozier"
       person_id: "55649"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "William Easley"
+      person_id: "ibdbp-williameasley"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Jimmy Cozier"
+      person_id: "55649"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Tim Sessions"
+      person_id: "104998"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley D. Horne"
+      person_id: "ibdbp-ashleydhorne"
       chair: null
   replacements: []
   guest_appearances: []
@@ -990,10 +1070,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1091,7 +1171,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Linda Twine |
+| Composer | Michael John LaChiusa |
 | Conductor | Todd Ellison |
+| Lyricist | Michael John LaChiusa |
+| Music orchestrated by | Bruce Coughlin |
 | Musical Director | Todd Ellison |
 | Orchestrations | Bruce Coughlin |
 | associate conductor | Linda Twine |
@@ -1130,10 +1213,15 @@ No guest appearances recorded.
 | Associate Scenic Design | Atkin Pace, David Peterson |
 | Associate Sound Design | Kai Harada |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
+| Hair Designer | Jeffrey Frank |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up and Hair Design | Jeffrey Frank |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant costume designer | Bonnie McCoy |
 | assistant lighting designer | Bobby Harrell |
 | associate costume designer | Veronica Worts |
@@ -1151,7 +1239,7 @@ No guest appearances recorded.
 | --- | --- |
 | NYSF Artistic Producer | Rosemarie Tichler |
 | NYSF Associate Producer | Wiley Hausam |
-| Producer | Anita Waxman, Elizabeth Williams, George C Wolfe, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Producer | Anita Waxman, Elizabeth Williams, George C Wolfe, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The Joseph Papp Public Theater / New York Shakespeare Festival, The Joseph Papp Public Theater / New York Shakespeare Festival (George C. Wolfe, Producer) |
 | nysf artistic producer | Rosemarie Tichler |
 | nysf associate producer | Wiley Hausam |
 | producer | Elizabeth Williams |
@@ -1168,10 +1256,11 @@ No guest appearances recorded.
 | Company Manager | Charles Underhill |
 | General Manager | 101 Productions, Ltd. |
 | Marketing | The Karpel Group |
-| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | NYSF General Manager | Michael Hurst |
 | NYSF Press Representative | Carol R Fineman, Thomas V Naro |
-| Press Representative | Andy Shearer, Barlow Hartman, John Barlow, Michael Hartman |
+| Press Assistant | Joe Perrotta |
+| Press Representative | Andy Shearer, Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Gwendolyn M Gilliam |
 | Stage Manager | Rick Steiger |
 | assistant company manager | Karl Baudendistel |
@@ -1196,9 +1285,10 @@ No guest appearances recorded.
 | Guitar | Steve Bargonetti |
 | Percussion | Bruce Doctor |
 | Piano | Linda Twine |
-| Trombone | Timothy Sessions |
+| Trombone | Tim Sessions, Timothy Sessions |
 | Trumpet | Brian O'Flaherty, Kamau Adilifu |
-| Violin | Ashley Horne, Julien Barber, Lesa Terry |
+| Violin | Ashley D. Horne, Ashley Horne, Julien Barber, Lesa Terry |
+| Woodwind | Jimmy Cozier, Roger Rosenberg, Steven Kenyon, William Easley |
 | Woodwinds | Bill Easley, Jimmy Cozier, Roger Rosenberg, Steven Kenyon |
 | bass | Benjamin Franklin Brown |
 | drums | Brian Grice |
@@ -1288,6 +1378,7 @@ Manhattan decadence in the 1920's provides the backdrop for this tough musical f
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wild Party](https://en.wikipedia.org/wiki/The_Wild_Party) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-wild-party-12484): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

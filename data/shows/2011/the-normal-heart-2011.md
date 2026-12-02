@@ -264,6 +264,46 @@ people:
       role: "Associate Projection Designer"
       name: "Bob Peterson"
       person_id: "12116"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Bob Peterson"
+      person_id: "12116"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -347,6 +387,18 @@ people:
     - role: "Advertising & New Media Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising & New Media Marketing Associate"
+      name: "Jim Glaub"
+      person_id: "pbp-jimglaub"
+    - role: "Advertising & New Media Marketing Associate"
+      name: "Whitney Manalio Creighton"
+      person_id: "ibdbp-whitneymanaliocreighton"
+    - role: "Advertising & New Media Marketing Associate"
+      name: "Mark Seeley"
+      person_id: "ibdbp-markseeley"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -703,10 +755,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -792,16 +844,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | David Kaley |
 | Associate Costume Designer | David Kaley |
+| Associate Lighting Design | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
+| Associate Projection Design | Bob Peterson |
 | Associate Projection Designer | Bob Peterson |
+| Associate Scenic Design | Richard Jaris |
 | Associate Scenic Designer | Richard Jaris |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Projection Design | batwin + robin productions |
+| Projection Designer | Batwin & Robin Productions, Inc. |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | associate costume designer | David Kaley |
 | associate lighting designer | Michael P Jones |
 | associate projection designer | Bob Peterson |
@@ -827,12 +889,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising & New Media Marketing | Serino Coyne |
+| Advertising & New Media Marketing Associate | Jim Glaub, Mark Seeley, Whitney Manalio Creighton |
 | Casting | Telsey + Company |
 | Company Manager | Ron Gubin |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Serino Coyne |
-| Press Representative | Andy Snyder, Molly Barnett, Rick Miramontez, Sam Corbett |
+| Press Representative | Andy Snyder, Molly Barnett, O+M Co, Rick Miramontez, Sam Corbett |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Matthew Farrell |
 | casting | Telsey + Company |
@@ -924,6 +987,7 @@ As Felix's condition worsens, he visits Ben in order to make his will, and in th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Normal Heart](https://en.wikipedia.org/wiki/The_Normal_Heart) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-normal-heart-489853): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

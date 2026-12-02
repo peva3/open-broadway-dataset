@@ -172,6 +172,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Émilie, Cécile Volanges"
+      performer: "Melody Combs"
+      person_id: "pbp-melodycombs"
+      covers: null
+      start: null
+      end: null
+    - character: "Mme. de Tourval"
+      performer: "Stephanie Roth"
+      person_id: "101166"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -181,6 +193,10 @@ people:
       person_id: "48151"
     - department: "music"
       role: "Incidental Music"
+      name: "Ilona Sekacz"
+      person_id: "48151"
+    - department: "music"
+      role: "Incidental music by"
       name: "Ilona Sekacz"
       person_id: "48151"
     - department: "writing"
@@ -239,6 +255,30 @@ people:
       role: "Sound Design"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Lighting Design in association with"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Sound Design in association with"
+      name: "John A Leonard"
+      person_id: "56723"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,6 +362,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Casting Consultant"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -756,10 +802,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -822,7 +868,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | La Marquise de Merteuil | Kristin Milward | Understudy/Swing |
 | Le Vicomte de Valmont | Hugh Simon | Understudy/Swing |
 | Madame de Rosemonde; Madame de Volanges; Ã‰milie | Cissy Collins | Understudy/Swing |
+| Mme. de Tourval | Stephanie Roth | Understudy/Swing |
 | Understudy/Swing | Cissy Collins | Understudy/Swing |
+| Émilie, Cécile Volanges | Melody Combs | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -840,6 +888,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ilona Sekacz |
+| Incidental music by | Ilona Sekacz |
 | composer (incidental music) | Ilona Sekacz |
 
 ## Direction and Choreography
@@ -856,9 +905,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Lighting Design | Chris Parry |
+| Lighting Design in association with | Beverly Emmons |
+| Lighting Designer | Chris Parry |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Otts Munderloh |
+| Sound Design in association with | John A Leonard |
+| Sound Designer | Otts Munderloh |
 | costume designer | Bob Crowley |
 | lighting designer | Chris Parry |
 | sound designer | Otts Munderloh |
@@ -878,7 +933,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Casting Consultant | Johnson Liff Associates |
 | Company Manager | Jane Tamlyn |
 | General Manager | Next Wave Management |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Jim Sapp, Joshua Ellis, Reva Cooper |
@@ -975,6 +1031,7 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/les-liaisons-dangereuses-4469): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

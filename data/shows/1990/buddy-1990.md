@@ -423,8 +423,20 @@ people:
       role: "Musical Director"
       name: "Paul Jury"
       person_id: "87736"
+    - department: "music"
+      role: "Composer"
+      name: "Buddy Holly"
+      person_id: "13425"
+    - department: "music"
+      role: "Lyricist"
+      name: "Buddy Holly"
+      person_id: "13425"
     - department: "writing"
       role: "bookwriter"
+      name: "Alan Janes"
+      person_id: "1848"
+    - department: "writing"
+      role: "Book Writer"
       name: "Alan Janes"
       person_id: "1848"
     - department: "direction"
@@ -499,6 +511,34 @@ people:
       role: "Associate Lighting Design"
       name: "Kevin Mahoney"
       person_id: "63667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andy Walmsley"
+      person_id: "4915"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Butler"
+      person_id: "11062"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carolyn Smith"
+      person_id: "15064"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Graham McLusky"
+      person_id: "41783"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rick Price"
+      person_id: "93350"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Lawrence Boyette"
+      person_id: "65256"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
   producers:
     - role: "executive producer"
       name: "Brian Sewell"
@@ -594,8 +634,19 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "guitars and basses provided from their reissue collection by"
+      performer: "Fender Musical Instruments"
+      person_id: "33646"
+      chair: null
+    - instrument: "Guitar Strings supplied by"
+      performer: "Ernie Ball"
+      person_id: "ibdbp-ernieball"
+      chair: null
+    - instrument: "Guitars and Basses provided from their Reissue Collection by"
       performer: "Fender Musical Instruments"
       person_id: "33646"
       chair: null
@@ -728,10 +779,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -841,6 +892,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Buddy Holly |
+| Lyricist | Buddy Holly |
 | Musical Director | Paul Jury |
 | lyricist | Buddy Holly |
 | musical director | Paul Jury |
@@ -858,10 +911,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Kevin Mahoney |
 | Costume Design | Bill Butler, Carolyn Smith |
+| Costume Designer | Bill Butler, Carolyn Smith |
 | Hair Design | Lawrence Boyette, Lazaro Arencibia |
+| Hair and Wig Design by | Lawrence Boyette, Lazaro Arencibia |
 | Lighting Design | Graham McLusky |
+| Lighting Designer | Graham McLusky |
 | Scenic Design | Andy Walmsley |
+| Scenic Designer | Andy Walmsley |
 | Sound Design | Rick Price |
+| Sound Designer | Rick Price |
 | Wig Design | Lawrence Boyette, Lazaro Arencibia |
 | associate lighting designer | Kevin Mahoney |
 | costume designer | Carolyn Smith |
@@ -885,7 +943,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | David Auster |
 | Assistant Stage Manager | David Callander |
 | Casting | Pierce Casting, Inc. |
@@ -910,6 +968,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitar Strings supplied by | Ernie Ball |
+| Guitars and Basses provided from their Reissue Collection by | Fender Musical Instruments |
 | guitars and basses provided from their reissue collection by | Fender Musical Instruments |
 
 ## Other Credits
@@ -972,5 +1032,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Buddy: The Buddy Holly Story](https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/buddy-shubert-theatre-vault-0000010468): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/buddy-4619): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

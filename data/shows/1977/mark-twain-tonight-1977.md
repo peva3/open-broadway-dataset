@@ -45,6 +45,10 @@ people:
       role: "source material (based on writings)"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "direction"
+      role: "Director"
+      name: "Hal Holbrook"
+      person_id: "42902"
   producers:
     - role: "producer"
       name: "Dasha Epstein"
@@ -92,6 +96,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -205,7 +212,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Hal Holbrook |
 
 ## Design
 
@@ -224,7 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | Earl Shendell |
 | Press Assistant | Kevin Ottem |
 | Press Associate | Susan Bell |
@@ -285,3 +294,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mark Twain Tonight!](https://en.wikipedia.org/wiki/Mark_Twain_Tonight%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mark-twain-tonight-3900): opening-night credits, orchestra and understudies.

@@ -199,6 +199,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Leo Hubbard"
+      performer: "Aaron Harpold"
+      person_id: "478"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal"
+      performer: "Allie Woods"
+      person_id: "3852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,12 +222,24 @@ people:
       role: "Music Orchestrations"
       name: "Bob James"
       person_id: "12039"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Incidental Music orchestrated by"
+      name: "Bob James"
+      person_id: "12039"
     - department: "writing"
       role: "playwright"
       name: "Lillian Hellman"
       person_id: "67412"
     - department: "writing"
       role: "Playwright"
+      name: "Lillian Hellman"
+      person_id: "67412"
+    - department: "writing"
+      role: "Writer"
       name: "Lillian Hellman"
       person_id: "67412"
     - department: "direction"
@@ -262,6 +286,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -310,6 +338,26 @@ people:
       role: "Assistant Sound Design"
       name: "Keith Lehtinen"
       person_id: "pbp-keithlehtinen"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -372,6 +420,12 @@ people:
     - role: "Company Manager"
       name: "Nina Skriloff"
       person_id: "84980"
+    - role: "Stage Manager"
+      name: "Jeff Lee"
+      person_id: "54195"
+    - role: "Assistant Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -588,10 +642,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -655,9 +709,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alexandra Giddens | Stina Nielsen | Understudy/Swing |
 | Benjamin Hubbard; William Marshall | Jack Davidson | Understudy/Swing |
 | Birdie Hubbard; Regina Giddens | Jennifer Harmon | Understudy/Swing |
+| Cal | Allie Woods | Understudy/Swing |
 | Cal | Allie Woods Jr. | Understudy/Swing |
 | Horace Giddens; Oscar Hubbard | Daniel Ahearn | Understudy/Swing |
 | Leo | William Aaron Harpold | Understudy/Swing |
+| Leo Hubbard | Aaron Harpold | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -671,6 +727,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental Music orchestrated by | Bob James |
+| Incidental music by | Bob James |
 | Music Orchestrations | Bob James |
 | composer (incidental music) | Bob James |
 
@@ -683,6 +741,7 @@ No guest appearances recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Associate Director | Gerald Gutierrez, Nicholas Hytner |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
 | assistant to the director | Philip Schneidman |
 | director | Jack O'Brien |
@@ -697,9 +756,14 @@ No guest appearances recorded.
 | Assistant Lighting Design | Jeff Croiter |
 | Assistant Sound Design | Keith Lehtinen |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Kenneth Posner |
 | scenic designer | John Lee Beatty |
@@ -718,14 +782,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Russek Advertising |
-| Assistant Stage Manager | Deirdre McCrane |
+| Assistant Stage Manager | Deirdre McCrane, Julie Baldauff |
 | Company Manager | Edward J Nelson, Nina Skriloff |
 | LCT Assistant General Manager | Andrew Flatt |
 | LCT Casting | Daniel Swee |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
-| Stage Manager | Julie Baldauff |
+| Stage Manager | Jeff Lee, Julie Baldauff |
 | advertising | Russek Advertising |
 | assistant stage manager | Julie Baldauff |
 | company manager | Edward J Nelson |
@@ -809,6 +873,7 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-little-foxes-4749): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

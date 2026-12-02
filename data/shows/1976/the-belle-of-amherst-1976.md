@@ -68,6 +68,10 @@ people:
       role: "Director"
       name: "Charles Nelson Reilly"
       person_id: "16781"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Timothy Helgeson"
+      person_id: "105063"
     - department: "design"
       role: "lighting designer"
       name: "H R Poindexter"
@@ -94,6 +98,22 @@ people:
       person_id: "104224"
     - department: "design"
       role: "Hair Design"
+      name: "Ray Iagnocco"
+      person_id: "91545"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ray Iagnocco"
       person_id: "91545"
   producers:
@@ -149,6 +169,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Associate"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -237,10 +260,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -303,6 +326,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Timothy Helgeson |
 | Director | Charles Nelson Reilly |
 | assistant to the director | Timothy Helgeson |
 | director | Charles Nelson Reilly |
@@ -312,9 +336,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ray Iagnocco |
+| Hair Designer | Ray Iagnocco |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | H R Poindexter |
+| Scenic Designer | H R Poindexter |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ray Iagnocco |
 | lighting designer | H R Poindexter |
@@ -333,7 +361,7 @@ No music credits recorded.
 | Advertising | Lawrence Weiner And Associates |
 | General Manager | James Awe |
 | General Press Representative | Seymour Krawitz |
-| Press Associate | Patricia Krawitz, Ted Goldsmith |
+| Press Associate | Patricia Krawitz, Patricia McLean Krawitz, Ted Goldsmith |
 | Production Stage Manager | George Eckert |
 | Stage Manager | Bernie Baker |
 | advertising | Lawrence Weiner And Associates |
@@ -396,5 +424,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Belle of Amherst](https://en.wikipedia.org/wiki/The_Belle_of_Amherst) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-belle-of-amherst-3834): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

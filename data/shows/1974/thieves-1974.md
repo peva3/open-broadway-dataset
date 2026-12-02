@@ -193,6 +193,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nancy"
+      performer: "Delphi Harrington"
+      person_id: "22897"
+      covers: null
+      start: null
+      end: null
+    - character: "Gordon"
+      performer: "David Little"
+      person_id: "21998"
+      covers: null
+      start: null
+      end: null
+    - character: "Martin Cramer"
+      performer: "Nicholas Pryor"
+      person_id: "84603"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -240,6 +258,22 @@ people:
       role: "Sound Design"
       name: "Sander Hacker"
       person_id: "98445"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sandy Hacker"
+      person_id: "98546"
   producers:
     - role: "producer"
       name: "Richard Scanga"
@@ -293,6 +327,9 @@ people:
     - role: "Stage Manager"
       name: "Donald Christy"
       person_id: "24202"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -440,8 +477,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Carlton Danfield 2nd | Julio Herrera | Understudy/Swing |
 | Charlie; Johnny MacDonald; Stanley | Pierre Epstein | Understudy/Swing |
+| Gordon | David Little | Understudy/Swing |
 | Gordon; Harry; Perez | George Loros | Understudy/Swing |
 | Joe Kaminsky | Sammy Smith | Understudy/Swing |
+| Martin Cramer | Nicholas Pryor | Understudy/Swing |
+| Nancy | Delphi Harrington | Understudy/Swing |
 | Nancy; Sally Cramer | Susan Browning | Understudy/Swing |
 | Street Lady | Alice Drummond | Understudy/Swing |
 
@@ -477,9 +517,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | Sound Design | Sander Hacker |
+| Sound Designer | Sandy Hacker |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Jules Fisher |
 | scenic designer | Peter Larkin |
@@ -496,7 +540,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | General Manager | James Walsh |
 | Press Representative | Leo Stern, Merle Debuskey, Susan L Schulman |
 | Production Stage Manager | Bud Coffey, Paul Bengston |
@@ -546,3 +590,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Thieves (play)](https://en.wikipedia.org/wiki/Thieves_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/thieves-broadhurst-theatre-vault-0000002028): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/thieves-3325): opening-night credits, orchestra and understudies.

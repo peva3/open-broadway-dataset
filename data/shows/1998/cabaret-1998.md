@@ -688,6 +688,180 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Manoel Felciano"
+      person_id: "71887"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Susan Taylor"
+      person_id: "102206"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lori Eure"
+      person_id: "pbp-lorieure"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Finch"
+      person_id: "pbp-davidfinch"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Derek Isetti"
+      person_id: "pbp-derekisetti"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joshua Judge"
+      person_id: "pbp-joshuajudge"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tom Judson"
+      person_id: "pbp-tomjudson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Penny Ayn Maas"
+      person_id: "88768"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeff Siebert"
+      person_id: "54224"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stacey Sipowicz"
+      person_id: "100749"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alyssa Stec"
+      person_id: "pbp-alyssastec"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Maurice Villa-Lobos"
+      person_id: "pbp-mauricevillalobos"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Werner"
+      person_id: "54624"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Katrina Yaukey"
+      person_id: "62791"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Schneider"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "Sal Mistretta"
+      person_id: "97834"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Schneider"
+      performer: "Maureen Moore"
+      person_id: "77080"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "Scott Robertson"
+      person_id: "99047"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      covers: null
+      start: null
+      end: null
+    - character: "Herr Schultz"
+      performer: "Gordon Stanley"
+      person_id: "41355"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Kost"
+      performer: "Victoria Lecta Cave"
+      person_id: "107293"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifford Bradshaw"
+      performer: "Michael Curry"
+      person_id: "78569"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Alison Ewing"
+      person_id: "pbp-alisonewing"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Milena Govich"
+      person_id: "79927"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles, Fraulein Kost"
+      performer: "Heather Laws"
+      person_id: "44869"
+      covers: null
+      start: null
+      end: null
+    - character: "Master of Ceremonies, Clifford Bradshaw"
+      performer: "Michael O'Donnell"
+      person_id: "79020"
+      covers: null
+      start: null
+      end: null
+    - character: "Fraulein Kost"
+      performer: "Leenya Rideout"
+      person_id: "65778"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Bowles"
+      performer: "Amanda Watkins"
+      person_id: "4206"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -755,6 +929,26 @@ people:
       role: "Original Dance Music Arrangements"
       name: "David Baker"
       person_id: "21516"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Dance and Incidental Music arranged by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Original Dance Music arranged by"
+      name: "David Baker"
+      person_id: "21516"
     - department: "writing"
       role: "source material (based on stories)"
       name: "Christopher Isherwood"
@@ -767,6 +961,10 @@ people:
       role: "source material (based on play)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -855,6 +1053,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -963,6 +1169,38 @@ people:
       role: "Assistant Costume Design"
       name: "Martha Bromelmeier"
       person_id: "75048"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Mercer"
+      person_id: "91382"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Randy Mercer"
+      person_id: "91382"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
   producers:
     - role: "producer (in association with)"
       name: "Elizabeth Williams"
@@ -976,6 +1214,9 @@ people:
     - role: "Executive Producer"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1070,6 +1311,12 @@ people:
     - role: "Roundabout Company Manager"
       name: "Denys Baker"
       person_id: "23102"
+    - role: "Production Manager"
+      name: "Michael D Curry"
+      person_id: "78573"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Kit Kat Band - Piano"
       performer: "Patrick Vaccariello"
@@ -1138,6 +1385,10 @@ people:
     - instrument: "Kit Kat Band - Violin"
       performer: "Leenya Rideout"
       person_id: "65778"
+      chair: null
+    - instrument: "Kit Kat Band - Bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3374,10 +3625,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -3509,13 +3760,42 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Clifford Bradshaw | Brian Duguay | Understudy/Swing |
+| Clifford Bradshaw | Michael Curry | Understudy/Swing |
 | Ernst Ludwig | Fred Rose | Understudy/Swing |
+| Fraulein Kost | Victoria Lecta Cave | Understudy/Swing |
 | Fraulein Kost | Erin Hill | Understudy/Swing |
+| Fraulein Kost | Leenya Rideout | Understudy/Swing |
 | Fraulein Schneider | Taina Elg | Understudy/Swing |
+| Fraulein Schneider | Maureen Moore | Understudy/Swing |
+| Fraulein Schneider | Barbara Andres | Understudy/Swing |
 | Herr Schultz | Bruce Katzman | Understudy/Swing |
+| Herr Schultz | Gordon Stanley | Understudy/Swing |
+| Herr Schultz | Hal Robinson | Understudy/Swing |
+| Herr Schultz | Sal Mistretta | Understudy/Swing |
+| Herr Schultz | Scott Robertson | Understudy/Swing |
+| Master of Ceremonies, Clifford Bradshaw | Michael O'Donnell | Understudy/Swing |
+| Sally Bowles | Amanda Watkins | Understudy/Swing |
 | Sally Bowles | Joyce Chittick | Understudy/Swing |
+| Sally Bowles | Milena Govich | Understudy/Swing |
+| Sally Bowles | Alison Ewing | Understudy/Swing |
+| Sally Bowles, Fraulein Kost | Heather Laws | Understudy/Swing |
 | Swing; Master of Ceremonies | Vance Avery | Understudy/Swing |
 | Swing; Sally Bowles | Linda Romoff | Understudy/Swing |
+| Understudy/Swing | Stacey Sipowicz | Understudy/Swing |
+| Understudy/Swing | Susan Taylor | Understudy/Swing |
+| Understudy/Swing | Jeff Siebert | Understudy/Swing |
+| Understudy/Swing | Jennifer Werner | Understudy/Swing |
+| Understudy/Swing | Katrina Yaukey | Understudy/Swing |
+| Understudy/Swing | Manoel Felciano | Understudy/Swing |
+| Understudy/Swing | Michael Arnold | Understudy/Swing |
+| Understudy/Swing | Penny Ayn Maas | Understudy/Swing |
+| Understudy/Swing | Alyssa Stec | Understudy/Swing |
+| Understudy/Swing | David Finch | Understudy/Swing |
+| Understudy/Swing | Derek Isetti | Understudy/Swing |
+| Understudy/Swing | Joshua Judge | Understudy/Swing |
+| Understudy/Swing | Lori Eure | Understudy/Swing |
+| Understudy/Swing | Maurice Villa-Lobos | Understudy/Swing |
+| Understudy/Swing | Tom Judson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3562,11 +3842,16 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Fred Lassen |
 | Associate Conductor | Jim Laev, John O'Neill |
+| Composer | John Kander |
 | Conductor | Maggie Torre |
 | Dance and Incidental Music Arrangements | David Krane |
+| Dance and Incidental Music arranged by | David Krane |
+| Lyricist | Fred Ebb |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Michael Gibson |
 | Original Dance Music Arrangements | David Baker |
+| Original Dance Music arranged by | David Baker |
 | assistant musical director | Fred Lassen |
 | associate conductor | Jim Laev |
 | composer | John Kander |
@@ -3585,9 +3870,10 @@ No guest appearances recorded.
 | Choreographer | Rob Marshall |
 | Co-Director | Rob Marshall |
 | Director | Sam Mendes |
-| Roundabout Administrative Director | Sydney Beers |
+| Roundabout Administrative Director | Sydney Beers, Sydney Davolos |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Associate | Jim Carnahan |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Founding Director | Gene Feist |
@@ -3609,14 +3895,20 @@ No guest appearances recorded.
 | Assistant Costume Design | Martha Bromelmeier |
 | Assistant Scenic Design | Akiko Kosaka, Jane Epperson, Kris Stone, Pi-te Pan, Zhanna Gurvich |
 | Associate Costume Design | Susan O'Donnell |
-| Associate Lighting Design | David Lander |
+| Associate Lighting Design | David J. Lander, David Lander |
 | Associate Scenic Design | Scott Pask |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Randy Houston Mercer |
+| Hair Designer | Randy Mercer |
 | Lighting Design | Mike Baldassari, Peggy Eisenhauer |
+| Lighting Designer | Mike Baldassari, Peggy Eisenhauer |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Mercer |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Martha Bromelmeier |
 | assistant scenic designer | Kris Stone |
 | associate costume designer | Susan O'Donnell |
@@ -3634,7 +3926,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Sydney Beers |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (in association with) | Elizabeth Williams |
 
@@ -3649,8 +3941,8 @@ No guest appearances recorded.
 | Company / House Manager | Beth Venable |
 | Company Manager | Barbara Crompton |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Nieporent, Andrew Palladino, Erin Dunn, Jackie Green |
-| Production Manager | Michael Curry |
+| Press Representative | Adrian Bryan Brown, Amy Nieporent, Andrew Palladino, Boneau  Bryan Brown, Erin Dunn, Jackie Green |
+| Production Manager | Michael Curry, Michael D Curry |
 | Production Stage Manager | Peter Hanson, Peter Wolf, Richard Hester, Sydney Beers |
 | Roundabout Company Manager | Denys Baker, Peilin Chou |
 | Roundabout General Manager | Ellen Richard |
@@ -3671,7 +3963,7 @@ No guest appearances recorded.
 | --- | --- |
 | Kit Kat Band - Alto & Tenor Sax / Flute | Brian Duguay |
 | Kit Kat Band - Banjo / Accordian | Michele Pawk, Vance Avery |
-| Kit Kat Band - Bass | William Sloat |
+| Kit Kat Band - Bass | Bill Sloat, William Sloat |
 | Kit Kat Band - Cello | Fred Rose |
 | Kit Kat Band - Clarinet | Denis O'Hare, Michael O'Donnell |
 | Kit Kat Band - Clarinet / Tenor Sax | Kristin Olness |
@@ -3798,6 +4090,7 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cabaret-4848): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

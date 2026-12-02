@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Florian Zeller"
       person_id: "34341"
+    - department: "writing"
+      role: "Writer"
+      name: "Florian Zeller"
+      person_id: "34341"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -197,6 +201,38 @@ people:
       role: "Assistant Costume Designer"
       name: "Elivia Bovenzi"
       person_id: "pbp-eliviabovenzi"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Porsche McGovern"
+      person_id: "pbp-porschemcgovern"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -256,6 +292,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing Manager, Sales and Promotions"
+      name: "Tony Lance"
+      person_id: "105916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,10 +508,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -545,14 +590,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ryan Park |
 | Assistant Costume Designer | Elivia Bovenzi, Ryan Park |
+| Assistant Sound Design | Patrick LaChance |
 | Assistant Sound Designer | Patrick LaChance |
+| Associate Lighting Design | Porsche McGovern |
 | Associate Lighting Designer | Porsche McGovern |
+| Associate Scenic Design | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Original Music & Sound Design | Fitz Patton |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
+| Sound Designer | Fitz Patton |
 | costume designer | Catherine Zuber |
 | lighting designer | Donald Holder |
 | original music and sound designer | Fitz Patton |
@@ -573,11 +626,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Caparelliotis Casting, Nancy Piccione |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
 | General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Marketing Manager, Sales and Promotions | Tony Lance |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Katherine Wallace |
 | general manager | Florie Seery |
@@ -654,6 +709,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-502234): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

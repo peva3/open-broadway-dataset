@@ -240,6 +240,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ralph"
+      performer: "Louis Criscuolo"
+      person_id: "ibdbp-louiscriscuolo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -256,10 +263,46 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Matt Dubey"
+      person_id: "76573"
+    - department: "music"
+      role: "Composer"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "music"
+      role: "Lyricist"
+      name: "Matt Dubey"
+      person_id: "76573"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Choral Arrangements by"
+      name: "Dean Fuller"
+      person_id: "22570"
     - department: "writing"
       role: "bookwriter"
       name: "Tony Hendra"
       person_id: "105904"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dean Fuller"
+      person_id: "22570"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Tony Hendra"
+      person_id: "105904"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Matt Dubey"
+      person_id: "76573"
     - department: "direction"
       role: "choreographer"
       name: "Michael Shawn"
@@ -308,6 +351,22 @@ people:
       role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
   producers:
     - role: "producer (in association with)"
       name: "Jack Millstein"
@@ -445,6 +504,7 @@ No pre-Broadway engagement recorded.
 | Performer | Nicholas Dante |
 | Performer | Renee Baughman |
 | Ralph | Lou Criscuolo |
+| Ralph | Louis Criscuolo |
 | Sinclair Firestone | Ted Thurston |
 | Sydney Jones | Patricia Garland |
 | Walter Smith | Don Murray |
@@ -468,7 +528,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Dean Fuller |
+| Choral Arrangements by | Dean Fuller |
+| Composer | Dean Fuller, Matt Dubey |
+| Lyricist | Dean Fuller, Matt Dubey |
 | Music Orchestrations | Jonathan Tunick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Richard Parrinello |
 
 ## Direction and Choreography
@@ -486,9 +550,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Winn Morton |
+| Costume Designer | Winn Morton |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | costume designer | Winn Morton |
 | lighting designer | Martin Aronstein |
 | scenic designer | Fred Voelpel |
@@ -556,3 +624,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/smith-3194): opening-night credits, orchestra and understudies.

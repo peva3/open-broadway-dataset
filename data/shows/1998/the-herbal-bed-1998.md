@@ -140,6 +140,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Susanna Hall, Hester Fletcher"
+      performer: "Elizabeth Hanley Rice"
+      person_id: "29590"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +155,10 @@ people:
       person_id: "1161"
     - department: "music"
       role: "Composer"
+      name: "Adrian Johnston"
+      person_id: "1161"
+    - department: "music"
+      role: "Incidental music by"
       name: "Adrian Johnston"
       person_id: "1161"
     - department: "writing"
@@ -215,6 +225,30 @@ people:
       role: "Associate Costume Designer"
       name: "Joe McFate"
       person_id: "56419"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Joe McFate"
+      person_id: "56419"
   producers:
     - role: "producer"
       name: "Anne Strickland Squadron"
@@ -252,6 +286,9 @@ people:
     - role: "Associate Producer"
       name: "Nancy Myers"
       person_id: "83547"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -301,6 +338,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "David Rothenberg Associates"
+      person_id: "22221"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,6 +486,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Barnabus Goche, Vicar General; Bishop Parry of Worcester; John Hall | Martin Kildare | Understudy/Swing |
 | Hester Fletcher; Susanna Hall | Elizabeth Hanly Rice | Understudy/Swing |
 | Jack Lane; Rafe Smith | Peter Bradbury | Understudy/Swing |
+| Susanna Hall, Hester Fletcher | Elizabeth Hanley Rice | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -454,6 +501,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Adrian Johnston |
+| Incidental music by | Adrian Johnston |
 | composer (incidental music) | Adrian Johnston |
 
 ## Direction and Choreography
@@ -467,11 +515,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Joe McFate |
 | Associate Costume Designer | Joe McFate |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Beverly Emmons, Howell Binkley |
+| Lighting Designer | Beverly Emmons |
+| Scenic Designer | David Jenkins |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | associate costume designer | Joe McFate |
 | costume designer | Alvin Colt |
 | hair designer | David Brian Brown |
@@ -485,7 +539,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Edward Schor, Nancy Myers |
 | Co-Producer | Hildy Parks |
-| Producer | Alexander H Cohen, Anne Strickland Squadron, Chase Mishkin, Duncan C Weldon, Max Cooper |
+| Producer | Alexander H Cohen, Anne Strickland Squadron, Chase Mishkin, Duncan C Weldon, Hildy Parks, Max Cooper |
 | associate producer | Edward Schor |
 | producer | Anne Strickland Squadron |
 | producer (by arrangement with) | Duncan C Weldon |
@@ -496,12 +550,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Grey Entertainment, Inc. |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Kim Sellon |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | David P Rothenberg |
 | Marketing | Pro-Marketing |
-| Press Representative | David Gersten |
+| Press Representative | David Gersten, David Rothenberg Associates |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Ruth E Rinklin |
 | casting | Inc. Bernard Telsey Casting |
@@ -575,4 +629,5 @@ Scene two: At the ecclesiastical court John, Rafe, Susanna and …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Herbal Bed](https://en.wikipedia.org/wiki/The_Herbal_Bed) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-herbal-bed-4866): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

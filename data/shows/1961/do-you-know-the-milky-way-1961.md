@@ -70,6 +70,14 @@ people:
       role: "lyricist"
       name: "Lyon Phelps"
       person_id: "70530"
+    - department: "music"
+      role: "Composer"
+      name: "Alex Fry"
+      person_id: "2487"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lyon Phelps"
+      person_id: "70530"
     - department: "writing"
       role: "playwright"
       name: "Karl Wittlinger"
@@ -108,6 +116,18 @@ people:
       person_id: "27129"
     - department: "design"
       role: "Supervision and Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Colin Low"
+      person_id: "19328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Lutyens Bel Geddes"
+      person_id: "ibdbp-edithlutyensbelgeddes"
+    - department: "design"
+      role: "Supervision and Lighting Design by"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -243,6 +263,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alex Fry |
+| Lyricist | Lyon Phelps |
 | composer | Alex Fry |
 | lyricist | Lyon Phelps |
 
@@ -258,8 +280,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Lutyens |
+| Costume Designer | Edith Lutyens Bel Geddes |
 | Scenic Design | Colin Low |
+| Scenic Designer | Colin Low |
 | Supervision and Lighting Design | Lee Watson |
+| Supervision and Lighting Design by | Lee Watson |
 | costume designer | Edith Lutyens |
 | lighting designer | Lee Watson |
 | scenic designer | Colin Low |
@@ -324,3 +349,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/do-you-know-the-milky-way-2886): opening-night credits, orchestra and understudies.

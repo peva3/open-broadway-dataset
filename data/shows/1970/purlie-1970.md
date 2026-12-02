@@ -324,6 +324,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Arlene Rowlant"
+      person_id: "ibdbp-arlenerowlant"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Alice Crabbe"
       performer: "Frances Sternhagen"
@@ -430,10 +437,50 @@ people:
       role: "Vocal Arrangements"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Conductor"
+      name: "Joyce Brown"
+      person_id: "60489"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ossie Davis"
       person_id: "86291"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ossie Davis"
+      person_id: "86291"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Philip Rose"
+      person_id: "89832"
     - department: "direction"
       role: "choreographer"
       name: "Louis Johnson"
@@ -450,6 +497,10 @@ people:
       role: "Choreographer"
       name: "Louis Johnson"
       person_id: "69140"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mabel Robinson"
+      person_id: "71090"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -482,6 +533,26 @@ people:
       role: "Hair Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Liftin"
+      person_id: "94422"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -541,6 +612,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jerry Laws"
       person_id: "54963"
+    - role: "General Manager"
+      name: "Helen Stern Richards"
+      person_id: "45618"
+    - role: "Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Casting"
+      name: "Lynda Watson"
+      person_id: "70383"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -729,10 +812,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -783,6 +866,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Loretta Abbott |
 | Dancer | Morris Donaldson |
 | Dancer | Myrna White |
+| Dancer | Arlene Rowlant |
 | Gitlow | Ted Ross |
 | Gitlow | Sherman Hemsley |
 | Idella | Helen Martin |
@@ -843,7 +927,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Garry Sherman, Luther Henderson |
+| Choral arrangements by | Garry Sherman, Luther Henderson |
+| Composer | Gary Geld |
+| Conductor | Joyce Brown |
+| Lyricist | Peter Udell |
 | Music Orchestrations | Garry Sherman, Luther Henderson |
+| Music orchestrated by | Garry Sherman, Luther Henderson |
 | Musical Supervisor | Garry Sherman |
 | Vocal Arrangements | Garry Sherman, Luther Henderson |
 | composer | Gary Geld |
@@ -856,6 +945,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Mabel Robinson |
 | Choreographer | Louis Johnson |
 | Director | Philip Rose |
 | assistant to the choreographer | Mabel Robinson |
@@ -866,10 +956,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | Robert Liftin |
+| Sound Designer | Robert Liftin |
 | hair designer | Ernest Adler |
 | lighting designer | Thomas Skelton |
 | sound designer | Robert Liftin |
@@ -885,13 +980,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Ingram Ash, The Blaine Thompson Agency |
 | Assistant Stage Manager | Charles Briggs, Jerry Laws |
+| Casting | Lynda Watson |
 | Casting [also credited as Linda Watson] | Lynda Watson |
-| General Manager | Helen Richards |
+| General Manager | Helen Richards, Helen Stern Richards |
 | Press Representative | Faith Geer, Merle Debuskey |
 | Production Stage Manager | Leonard Auerbach |
-| Stage Manager | Mortimer V Halpern |
+| Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | advertising | Blaine Thompson |
 | assistant stage manager | Charles Briggs |
 | casting | Linda Watson |
@@ -967,5 +1063,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Purlie](https://en.wikipedia.org/wiki/Purlie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/purlie-3514): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

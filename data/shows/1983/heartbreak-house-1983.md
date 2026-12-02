@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Boss Mangan, Hector Hushabye, Randall Utterword"
+      performer: "Jeff David"
+      person_id: "54163"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariadne Utterword, Hesione Hushabye, Nurse Guinness"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellie Dunn"
+      performer: "Maia Danziger"
+      person_id: "71678"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Shotover, Mazzini Dunn"
+      performer: "Robert Dale Martin"
+      person_id: "ibdbp-robertdalemartin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -129,6 +153,14 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Fight Staging by"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -159,6 +191,22 @@ people:
       person_id: "87618"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -202,6 +250,15 @@ people:
     - role: "Press Representative"
       name: "David Roggensack"
       person_id: "22206"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Circle in the Square Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Casting"
+      name: "Pulvino & Howard, Ltd."
+      person_id: "ibdbp-pulvinohowardltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,10 +445,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -409,10 +464,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -462,7 +517,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariadne Utterword, Hesione Hushabye, Nurse Guinness | Glynis Bell | Understudy/Swing |
+| Boss Mangan, Hector Hushabye, Randall Utterword | Jeff David | Understudy/Swing |
+| Captain Shotover, Mazzini Dunn | Robert Dale Martin | Understudy/Swing |
+| Ellie Dunn | Maia Danziger | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -481,8 +541,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Anthony Page |
 | Fight Staging | BH Barry |
+| Fight Staging by | BH Barry |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
@@ -493,9 +555,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Paul Gallo |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -513,10 +579,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Pulvino &amp; Howard, Ltd. |
+| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd. |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Ted William Sowa |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | David Roggensack |
@@ -571,18 +638,18 @@ A servant enters with news that an air-raid is about to happen. The lights are s
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heartbreak House](https://en.wikipedia.org/wiki/Heartbreak_House) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/heartbreak-house-4243): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

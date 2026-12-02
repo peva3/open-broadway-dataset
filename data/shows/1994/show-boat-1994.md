@@ -930,6 +930,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Sherrita Duran"
+      person_id: "99810"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeffery Ferguson"
+      person_id: "pbp-jefferyferguson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kathi Gillmore"
+      person_id: "pbp-kathigillmore"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Conny Sasfai"
+      person_id: "pbp-connysasfai"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim"
+      performer: "Renee Bergeron"
+      person_id: "pbp-reneebergeron"
+      covers: null
+      start: null
+      end: null
+    - character: "Magnolia"
+      performer: "Michelle Dawson"
+      person_id: "79417"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie"
+      performer: "Roberta Gumbel"
+      person_id: "95055"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaylord Ravenal"
+      performer: "Fred Love"
+      person_id: "pbp-fredlove"
+      covers: null
+      start: null
+      end: null
+    - character: "Queenie"
+      performer: "Amy Jo Phillips"
+      person_id: "4382"
+      covers: null
+      start: null
+      end: null
+    - character: "Parthy Ann Hawks, Landlady, Mother Superior, Old Lady on the Levee"
+      performer: "Darcy Pulliam"
+      person_id: "21257"
+      covers: null
+      start: null
+      end: null
+    - character: "Magnolia"
+      performer: "Katherine Valentine"
+      person_id: "62402"
+      covers: null
+      start: null
+      end: null
+    - character: "Ellie, Lottie"
+      performer: "Ann Van Cleave"
+      person_id: "5450"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1001,10 +1079,30 @@ people:
       role: "Production Musical Supervisor"
       name: "Jeffrey Huard"
       person_id: "54308"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
       person_id: "27428"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -1057,6 +1155,10 @@ people:
       role: "Livent Director of Casting and Creative Development"
       name: "Arnold J. Mungioli"
       person_id: "pbp-arnoldjmungioli"
+    - department: "direction"
+      role: "Livent Director of Casting and Creative Development"
+      name: "Arnold Mungioli"
+      person_id: "ibdbp-arnoldmungioli"
     - department: "design"
       role: "second assistant lighting designer"
       name: "Allen Hahn"
@@ -1169,6 +1271,26 @@ people:
       role: "Second Assistant Sound Designer"
       name: "Jane Harrington"
       person_id: "52604"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
   producers:
     - role: "producer"
       name: "Inc. Livent"
@@ -1270,6 +1392,21 @@ people:
     - role: "Stage Manager"
       name: "Peter Wolf"
       person_id: "89484"
+    - role: "General Manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "Livent VP & General Manager of Production"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "Livent Press Representatives"
+      name: "Norman Zagier"
+      person_id: "85530"
+    - role: "Livent Press Representatives"
+      name: "Dennis Kucherawy"
+      person_id: "pbp-denniskucherawy"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "trumpet"
       performer: "Bob Millikan"
@@ -1458,6 +1595,14 @@ people:
     - instrument: "Violin"
       performer: "Joel Pitchon"
       person_id: "56600"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Katie Dennis"
+      person_id: "62748"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2597,10 +2742,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2750,23 +2895,31 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dottie; Lottie | Laurie Walton | Understudy/Swing |
 | Drunk; Pete; Steve; Windy | David Earl Hart | Understudy/Swing |
 | Ellie | Karen Curlee | Understudy/Swing |
+| Ellie, Lottie | Ann Van Cleave | Understudy/Swing |
 | Frank | Steve Girardi | Understudy/Swing |
 | Frank | Bob Walton | Understudy/Swing |
 | Frank | Ron Gibbs | Understudy/Swing |
 | Gaylord Ravenal | Joseph Cassidy | Understudy/Swing |
 | Gaylord Ravenal | Doug LaBrecque | Understudy/Swing |
+| Gaylord Ravenal | Fred Love | Understudy/Swing |
 | Joe | André Solomon Glover | Understudy/Swing |
 | Joe | Jose Garcia | Understudy/Swing |
 | Joe | Richard L Hobson | Understudy/Swing |
 | Julie | Debbie de Coudreaux | Understudy/Swing |
 | Julie | Derin Altay | Understudy/Swing |
+| Julie | Roberta Gumbel | Understudy/Swing |
 | Kim | Karen Lifshey | Understudy/Swing |
 | Kim | Kiri Lyn Muir | Understudy/Swing |
+| Kim | Renee Bergeron | Understudy/Swing |
 | Landlady; Mother Superior; Old Lady on the Levee | Panchali Null | Understudy/Swing |
 | Magnolia | Gay Willis | Understudy/Swing |
+| Magnolia | Katherine Valentine | Understudy/Swing |
 | Magnolia | Kim Lindsay | Understudy/Swing |
+| Magnolia | Michelle Dawson | Understudy/Swing |
 | Mother Superior; Old Lady on the Levee; Parthy Ann Hawks | Lorraine Foreman | Understudy/Swing |
 | Parthy Ann Hawks | Sheila Smith | Understudy/Swing |
+| Parthy Ann Hawks, Landlady, Mother Superior, Old Lady on the Levee | Darcy Pulliam | Understudy/Swing |
+| Queenie | Amy Jo Phillips | Understudy/Swing |
 | Queenie | Pamela Harley | Understudy/Swing |
 | Queenie | Jo Ann Hawkins White | Understudy/Swing |
 | Swing | Richie McCall | Understudy/Swing |
@@ -2776,6 +2929,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Dottie; Ellie; Lottie | Tari Kelly | Understudy/Swing |
 | Swing; Ethel | Kimberley Michaels | Understudy/Swing |
 | Swing; Ethel | Louise St Cyr | Understudy/Swing |
+| Understudy/Swing | Sherrita Duran | Understudy/Swing |
+| Understudy/Swing | Conny Sasfai | Understudy/Swing |
+| Understudy/Swing | Jeffery Ferguson | Understudy/Swing |
+| Understudy/Swing | Kathi Gillmore | Understudy/Swing |
+| Understudy/Swing | Peggy Taphorn | Understudy/Swing |
 | Young Kim | Kimberly Jean Brown | Understudy/Swing |
 
 ## Cast Replacements
@@ -2824,8 +2982,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Ethyl Will |
 | Associate Conductor | Catherine Matejka, David Holcenberg |
+| Composer | Jerome Kern |
 | Conductor | Eric Stern, Jeffrey Huard |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrator | Robert Russell Bennett, William David Brohn |
+| Orchestrator | Robert Russell Bennett, William David Brohn |
 | Production Musical Supervisor | Jeffrey Huard |
 | assistant conductor | Ethyl Will |
 | associate conductor | Catherine Matejka |
@@ -2847,7 +3008,7 @@ No guest appearances recorded.
 | Choreographer | Susan Stroman |
 | Director | Harold Prince |
 | Livent Associate Resident Director | Niki Harris |
-| Livent Director of Casting and Creative Development | Arnold J. Mungioli |
+| Livent Director of Casting and Creative Development | Arnold J. Mungioli, Arnold Mungioli |
 | Livent Resident Director | Anne Allan, Madeline Paul |
 | Technical Director | Peter W Lamb |
 | associate choreographer | Tara Young |
@@ -2861,18 +3022,22 @@ No guest appearances recorded.
 | Assistant Costume Design | Melanie Huston, Nancy Granfield |
 | Assistant Scenic Designer / Properties Coordinator | Randi Savoy |
 | Assistant to Costume Designer | Robert Jackson |
-| Associate Costume Design | Domingo A Rodriguez |
+| Associate Costume Design | Domingo A Rodriguez, Domingo Rodriguez |
 | Associate Lighting Design | Dawn Chiang |
 | Associate Scenic Design | Peter Baran |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | First Assistant Lighting Designer | Eric Cornwell |
 | First Assistant Sound Designer | Christopher Jordan |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Production Costumer Coordinator / Associate Costume Designer | Janet Grant |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | Second Assistant Lighting Designer | Allen Hahn |
 | Second Assistant Sound Designer | Jane Harrington |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | assistant costume designer | Melanie Huston |
 | assistant to costume designer | Robert Jackson |
 | associate costume designer | Domingo Rodriguez |
@@ -2897,15 +3062,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Andrew Fenton, Lisa Dawn Cave |
 | Associate Company Manager | David Turner, Ken Davenport |
 | Associate General Manager | Judith Richardson |
 | Company Manager | Jim Brandeberry |
-| General Manager | Frank Scardino |
+| General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant |
+| Livent Press Representatives | Dennis Kucherawy, Norman Zagier |
 | Livent Press Representatives (Canada) | Dennis Kucherawy, Norman Zagier |
-| Livent VP & General Manager of Production | Frank Scardino |
+| Livent VP & General Manager of Production | Frank P Scardino, Frank Scardino |
 | Livent VP, Casting and Creative Development | Beth Russell |
 | Marketing Consultant | Margery Singer |
 | Press Associate | Wayne Wolfe |
@@ -2937,13 +3103,13 @@ No guest appearances recorded.
 | Drums | Hank Jaramillo |
 | Flute / Clarinet / Soprano Sax | Vincent DellaRocca |
 | Flute / Piccolo | Brian Miller |
-| French Horn | Jeffrey Scott, Kate Dennis |
+| French Horn | Jeffrey Scott, Kate Dennis, Katie Dennis |
 | Harp | Pattee Cohen |
 | Oboe / English Horn | Marsha Heller |
 | Percussion | Richard Fitz |
 | Piano | David Holcenberg |
 | Tenor Trombone | Dan Levine |
-| Trumpet | Richard Kelley, Robert Millikan |
+| Trumpet | Bob Millikan, Richard Kelley, Robert Millikan |
 | Tuba / Bass Trombone | Nathan Durham |
 | Viola | Katherine Sinsabaugh, Susan Follari |
 | Violin | Byong Kwak, Christina Sunnerstam, Christopher Cardona, Joel Pitchon, Lesa Terry, Mara Milkis, Nina Simon, Yuval Waldman |
@@ -3069,6 +3235,7 @@ Ravenal returns and asks for passage on the boat. Andy hires him as the new lead
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/show-boat-4269): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

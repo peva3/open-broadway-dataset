@@ -100,7 +100,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Vera Vidor, Jane Escobar"
+      performer: "Gaye Jordan"
+      person_id: "37839"
+      covers: null
+      start: null
+      end: null
+    - character: "Otto Vidor"
+      performer: "Robert Keegan"
+      person_id: "94333"
+      covers: null
+      start: null
+      end: null
+    - character: "Miguel Escobar, Bill Shannon"
+      performer: "Michael Reardon"
+      person_id: "ibdbp-michaelreardon"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +138,14 @@ people:
       role: "Staging"
       name: "Milton Katselas"
       person_id: "80091"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Katselas"
+      person_id: "80091"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ron Satlof"
+      person_id: "ibdbp-ronsatlof"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -140,6 +166,22 @@ people:
       role: "Costume Design"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "Tivice"
+      person_id: "ibdbp-tivice"
   producers:
     - role: "producer"
       name: "Current Productions"
@@ -208,12 +250,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -271,7 +311,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miguel Escobar, Bill Shannon | Michael Reardon | Understudy/Swing |
+| Otto Vidor | Robert Keegan | Understudy/Swing |
+| Vera Vidor, Jane Escobar | Gaye Jordan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -289,6 +333,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ron Satlof |
+| Director | Milton Katselas |
 | Staging | Milton Katselas |
 | director (staging) | Milton Katselas |
 
@@ -297,8 +343,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
+| Hair Stylist | Tivice |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Jean Rosenthal |
+| Scenic Designer | Jean Rosenthal |
 | costume designer | Florence Klotz |
 | scenic designer | Jean Rosenthal |
 
@@ -348,7 +398,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -356,8 +405,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-an-open-roof-2981): opening-night credits, orchestra and understudies.

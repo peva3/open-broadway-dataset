@@ -166,6 +166,18 @@ people:
       role: "Music Orchestrations"
       name: "Robby Merkin"
       person_id: "93654"
+    - department: "music"
+      role: "Composer"
+      name: "Dan Sticco"
+      person_id: "20752"
+    - department: "music"
+      role: "Lyricist"
+      name: "George H Gorham"
+      person_id: "38840"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robby Merkin"
+      person_id: "93654"
     - department: "writing"
       role: "bookwriter"
       name: "Dan Sticco"
@@ -212,6 +224,18 @@ people:
       person_id: "22088"
     - department: "design"
       role: "Lighting Design"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jeff Davis"
       person_id: "pbp-jeffdavis"
   producers:
@@ -270,7 +294,35 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
-  orchestra: []
+    - role: "General Manager"
+      name: "Gindi Theatrical Management"
+      person_id: "40609"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
+    - role: "Press Representative"
+      name: "Sam Rudy"
+      person_id: "98184"
+    - role: "Press Associate"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Dale Thompson"
+      person_id: "ibdbp-dalethompson"
+      chair: null
+    - instrument: "Piano"
+      performer: "Rob Bowman"
+      person_id: "93589"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Keith Zaharia"
+      person_id: "ibdbp-keithzaharia"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -332,7 +384,6 @@ adaptations: []
 recordings: []
 flags: []
 gaps:
-  - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -420,8 +471,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dan Sticco |
 | Conductor | Rob Bowman |
+| Lyricist | George H Gorham |
 | Music Orchestrations | Robby Merkin |
+| Music orchestrated by | Robby Merkin |
 | Musical Director | Rob Bowman |
 | lyricist | George H Gorham |
 | musical director | Rob Bowman |
@@ -440,8 +494,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Murin |
+| Costume Designer | David Murin |
 | Lighting Design | Jeff Davis |
+| Lighting Designer | Jeff Davis |
 | Scenic Design | Michael Anania |
+| Scenic Designer | Michael Anania |
 | costume designer | David Murin |
 | logo designer | Bill Spewack |
 | scenic designer | Michael Anania |
@@ -457,12 +514,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Assistant Stage Manager | David Serko |
 | Casting | Joseph Abaldo |
 | Company Manager | Barbara Seinfeld |
-| General Manager | Roger Alan Gindi |
-| Press Representative | Shirley+Herz+Associates |
+| General Manager | Gindi Theatrical Management, Roger Alan Gindi |
+| Press Associate | Miller Wright |
+| Press Representative | Sam Rudy, Shirley+Herz+Associates |
 | Production Stage Manager | Terrence J Witter |
 | Stage Manager | Cheryl Mintz |
 | advertising | Grey Entertainment & Media |
@@ -476,7 +534,12 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Dale Thompson |
+| Percussion | Thad Wheeler |
+| Piano | Rob Bowman |
+| Woodwinds | Keith Zaharia |
 
 ## Other Credits
 
@@ -531,7 +594,6 @@ Nicholas decides that the only way to sort this …
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -540,4 +602,5 @@ Nicholas decides that the only way to sort this …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Change in the Heir](https://en.wikipedia.org/wiki/A_Change_in_the_Heir) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-change-in-the-heir-4563): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

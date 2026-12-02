@@ -113,6 +113,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Boy"
+      performer: "Cameron Clifford"
+      person_id: "14039"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,6 +128,10 @@ people:
       person_id: "98304"
     - department: "writing"
       role: "Playwright"
+      name: "Samuel Beckett"
+      person_id: "98304"
+    - department: "writing"
+      role: "Writer"
       name: "Samuel Beckett"
       person_id: "98304"
     - department: "direction"
@@ -192,6 +202,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -276,6 +294,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Keri Thibodeau"
       person_id: "63548"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn Smith"
+      person_id: "ibdbp-maryannsmith"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Keri Thibodeau"
+      person_id: "63548"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -347,6 +401,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Roundabout Casting Associate"
+      name: "Kate Boka, CSA"
+      person_id: "ibdbp-katebokacsa"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -628,10 +691,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -684,6 +747,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Boy | Cameron Clifford | Understudy/Swing |
 | Estragon; Pozzo | John Ahlin | Understudy/Swing |
 | Lucky; Vladimir | Anthony Newfield | Understudy/Swing |
 
@@ -709,8 +773,10 @@ No music credits recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director Of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -725,17 +791,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Keri Thibodeau |
 | Assistant Lighting Designer | Keri Thibodeau |
+| Assistant Scenic Design | Jenny B Sawyers |
 | Assistant to the Costume Designer | Anya Klepikov |
+| Associate Costume Design | MaryAnn Smith |
 | Associate Costume Designer | MaryAnn D Smith |
 | Associate Set Designer | Jenny Sawyers |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Tom Watson |
 | assistant lighting designer | Keri Thibodeau |
 | assistant scenic designer | Jenny Sawyers |
@@ -759,13 +834,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Denise Cooper |
-| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Interactive Marketing | Situation Interactive |
 | Production Stage Manager | Peter Hanson |
 | Properties Coordinator | Kathy FabianPropstar |
-| Roundabout Casting Associate | Kate Boka |
+| Roundabout Casting Associate | Kate Boka, Kate Boka, CSA |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Jon Krause |
 | advertising | Inc. Spotco |
@@ -851,6 +926,7 @@ Soon after, the boy reappears to again report that Godot will not be coming toni
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/waiting-for-godot-481504): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

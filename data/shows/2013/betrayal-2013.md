@@ -113,6 +113,10 @@ people:
       role: "Playwright"
       name: "Harold Pinter"
       person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "assistant director"
       name: "Colleen O'Donnell"
@@ -257,6 +261,78 @@ people:
       role: "Assistant Lighting Designer"
       name: "Peter Hoerburger"
       person_id: "89225"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Brian Beasley"
+      person_id: "12801"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
   producers:
     - role: "executive producer"
       name: "SD Wagner"
@@ -318,6 +394,12 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Sonia Friedman/Tulchin Bartner"
+      person_id: "ibdbp-soniafriedmantulchinbartner"
+    - role: "Executive Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -376,6 +458,27 @@ people:
     - role: "Creative Advertising Design & Website"
       name: "BLT Communications"
       person_id: "pbp-bltcommunications"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
+    - role: "UK Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "US Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Creative Advertising Design & Website"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -583,19 +686,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Joel Silver, Peter Hoerburger |
 | Assistant Lighting Designer | Joel Silver, Peter Hoerburger |
+| Assistant Scenic Design | Jennifer Price Fick, Nick Francone, Stephen Davan |
 | Assistant Scenic Designer | Jennifer Price Fick, Nick Francone, Stephen Davan |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Projection Design | Brian Beasley |
 | Associate Projection Designer | Brian Beasley |
+| Associate Sound Design | Alex Neumann, Drew Levy |
 | Associate Sound Designer | Alex Neumann, Drew Levy |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair and Wig Design by | Campbell Young, Luc Verschueren |
 | Hair, Wigs & Makeup Design | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-up Designer | Campbell Young, Luc Verschueren |
 | Projection/Video Design | Finn Ross |
 | Scenic Design | Ian MacNeil |
 | Scenic Design Supervision | Edward Pierce |
+| Scenic Designer | Ian MacNeil |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant lighting designer | Joel Silver |
 | assistant scenic designer | Jennifer Price Fick |
 | associate costume designer | Matthew Pachtman |
@@ -613,8 +728,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Barry Diller, Daryl Roth, Eli Bush, Heni Koenigsberg, John Gore, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
+| Executive Producer | Joey Parnes, John Johnson, SD Wagner, Sue Wagner |
+| Producer | Barry Diller, Daryl Roth, Eli Bush, Heni Koenigsberg, John Gore, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman/Tulchin Bartner, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
 | executive producer | SD Wagner |
 | producer | Scott Rudin |
 
@@ -625,11 +740,15 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Kathryn L McKee |
 | Company Manager | Penelope Daulton |
-| Creative Advertising Design & Website | BLT Communications |
+| Creative Advertising Design & Website | BLT Communications, BLT Communications, Inc. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Press Associate | Jim Byk |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Kelly Guiod |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
-| Stage Manager | Morgan R Holbrook |
+| Stage Manager | Kathryn L McKee, Morgan R Holbrook |
+| UK Casting | Anne McNulty |
+| US Casting | Cindy Tolan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting (uk) | Anne McNulty |
 | casting (us) | Cindy Tolan |
@@ -723,4 +842,5 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/betrayal-ethel-barrymore-theatre-vault-0000014006): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/betrayal-494564): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

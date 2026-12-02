@@ -575,6 +575,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Quico"
+      performer: "Herb Coleman"
+      person_id: "46486"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -602,10 +608,34 @@ people:
       role: "Dance Music and Additional Vocals"
       name: "Peter Matz"
       person_id: "89326"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Arlen"
+      person_id: "43203"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Dance Music and Additional Vocals by"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
       person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
     - department: "direction"
       role: "choreographer"
       name: "Jack Cole"
@@ -646,6 +676,18 @@ people:
       role: "Hair Stylist"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -705,6 +747,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1025,6 +1073,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Joe Nashua | Roy Thompson | Understudy/Swing |
 | Koli; Radio Announcer | Hugh Bryant | Understudy/Swing |
 | Koli; The Governor | Alan Shayne | Understudy/Swing |
+| Quico | Herb Coleman | Understudy/Swing |
 | Savannah | Ethel Ayler | Understudy/Swing |
 
 ## Cast Replacements
@@ -1046,7 +1095,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Arlen |
 | Dance Music and Additional Vocals | Peter Matz |
+| Dance Music and Additional Vocals by | Peter Matz |
+| Lyricist | EY Harburg |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Sherman Frank |
 | Orchestrations | Philip J Lang |
 | composer | Harold Arlen |
@@ -1067,9 +1120,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Hair Stylist | Ernest Adler |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Miles White |
 | lighting designer | Jean Rosenthal |
 
@@ -1084,13 +1140,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Alan Shayne, James E Wall |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | David Powers |
-| Production Stage Manager | Neil C Hartley |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Charles Blackwell |
 | advertising | Fred Golden |
 | assistant stage manager | James E Wall |
@@ -1163,4 +1219,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jamaica (musical)](https://en.wikipedia.org/wiki/Jamaica_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jamaica-2653): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

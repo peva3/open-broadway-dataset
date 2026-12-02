@@ -197,6 +197,10 @@ people:
       role: "Incidental Music"
       name: "Charles Strouse"
       person_id: "17016"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles Strouse"
+      person_id: "17016"
     - department: "writing"
       role: "playwright"
       name: "Carson McCullers"
@@ -239,6 +243,22 @@ people:
       person_id: "63139"
     - department: "design"
       role: "Hairstyles designed"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hairstyles designed by"
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
@@ -413,6 +433,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Charles Strouse |
+| Incidental music by | Charles Strouse |
 | composer (incidental music) | Charles Strouse |
 
 ## Direction and Choreography
@@ -427,9 +448,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Hairstyles designed | Lyn Quiyou |
+| Hairstyles designed by | Lyn Quiyou |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Douglas Higgins |
+| Scenic Designer | Douglas Higgins |
 | costume designer | Donald Brooks |
 | lighting designer | Ken Billington |
 | scenic designer | Douglas Higgins |
@@ -496,3 +521,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-member-of-the-wedding-3714): opening-night credits, orchestra and understudies.

@@ -659,6 +659,78 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ashley"
+      performer: "Jamie Beth Chandler"
+      person_id: "52335"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dawn Marie Church"
+      person_id: "pbp-dawnmariechurch"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Roger Kachel"
+      person_id: "pbp-rogerkachel"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Janice Lorraine"
+      person_id: "ibdbp-janicelorraine"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Prescott"
+      person_id: "54585"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marty Simpson"
+      person_id: "pbp-martysimpson"
+      covers: null
+      start: null
+      end: null
+    - character: "Greaseball"
+      performer: "Bryan Batt"
+      person_id: "13289"
+      covers: null
+      start: null
+      end: null
+    - character: "Ashley, Buffy, Dinah"
+      performer: "Kimberly Blake"
+      person_id: "pbp-kimberlyblake"
+      covers: null
+      start: null
+      end: null
+    - character: "Greaseball"
+      performer: "Ronny DeVito"
+      person_id: "95882"
+      covers: null
+      start: null
+      end: null
+    - character: "Krupp"
+      performer: "Marvin Engran"
+      person_id: "75462"
+      covers: null
+      start: null
+      end: null
+    - character: "Dinah, Ashley, Wrench"
+      performer: "Terri Homberg"
+      person_id: "103503"
+      covers: null
+      start: null
+      end: null
+    - character: "Red Caboose"
+      performer: "Michael O'Steen"
+      person_id: "79028"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -710,6 +782,26 @@ people:
       role: "Musical Supervisor"
       name: "David Caddick"
       person_id: "21587"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Stilgoe"
+      person_id: "93172"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Caddick"
+      person_id: "21587"
     - department: "direction"
       role: "choreographer"
       name: "Arlene Phillips"
@@ -734,6 +826,10 @@ people:
       role: "Choreographer"
       name: "Arlene Phillips"
       person_id: "6580"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Ilse Challis"
+      person_id: "48160"
     - department: "design"
       role: "wig designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -798,6 +894,34 @@ people:
       role: "Lighting Design Assistant"
       name: "Debra Dumas"
       person_id: "22729"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "ibdbp-paulhuntleyproductionsinc"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Sue Jenkinson"
+      person_id: "ibdbp-suejenkinson"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Peter Gould"
+      person_id: "89182"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -820,6 +944,12 @@ people:
     - role: "Producer"
       name: "Lew Grade"
       person_id: "pbp-lewgrade"
+    - role: "Producer"
+      name: "Lord Lew Grade"
+      person_id: "ibdbp-lordlewgrade"
+    - role: "Executive Producer"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -875,6 +1005,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Gindi"
+      person_id: "95384"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Woodwinds"
       performer: "Edward Salkin"
@@ -1649,10 +1791,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1764,7 +1906,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ashley | Jamie Beth Chandler | Understudy/Swing |
 | Ashley | Jamie Chandler Torns | Understudy/Swing |
+| Ashley, Buffy, Dinah | Kimberly Blake | Understudy/Swing |
 | Ashley; Belle; Joule; Wrench | Amelia Prentice | Understudy/Swing |
 | Ashley; Volta | Christina Youngman | Understudy/Swing |
 | Belle; Buffy; Joule; Pearl; Volta; Wrench | Lola Knox | Understudy/Swing |
@@ -1775,6 +1919,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Buffy | Mary Ann Lamb | Understudy/Swing |
 | Buffy; Dinah; Joule; Pearl; Volta; Wrench | Christine Langner | Understudy/Swing |
 | Dinah | Nicole Picard | Understudy/Swing |
+| Dinah, Ashley, Wrench | Terri Homberg | Understudy/Swing |
 | Dustin | D Michael Heath | Understudy/Swing |
 | Dustin; Rusty | Sean McDermott | Understudy/Swing |
 | Electra | Gordon Owens | Understudy/Swing |
@@ -1782,12 +1927,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | Electra; Espresso; Krupp; Poppa; Prince of Wales; Purse; Rocky I; Rocky II; Rocky IV | Broderick Wilson | Understudy/Swing |
 | Electra; Purse; Rocky I; Rocky II; Rocky III; Rocky IV; Rusty | Michael Demby Cain | Understudy/Swing |
 | Flat-Top | Joey McKneely | Understudy/Swing |
+| Greaseball | Bryan Batt | Understudy/Swing |
 | Greaseball | Frank Mastrocola | Understudy/Swing |
+| Greaseball | Ronny DeVito | Understudy/Swing |
 | Greaseball; Rocky I | William Frey | Understudy/Swing |
+| Krupp | Marvin Engran | Understudy/Swing |
 | Poppa | Danny Strayhorn | Understudy/Swing |
 | Red Caboose | Todd Lester | Understudy/Swing |
+| Red Caboose | Michael O'Steen | Understudy/Swing |
 | Rocky III | AC Ciulla | Understudy/Swing |
 | Rusty | Sean Grant | Understudy/Swing |
+| Understudy/Swing | Jennifer Prescott | Understudy/Swing |
+| Understudy/Swing | Janice Lorraine | Understudy/Swing |
+| Understudy/Swing | Dawn Marie Church | Understudy/Swing |
+| Understudy/Swing | Marty Simpson | Understudy/Swing |
+| Understudy/Swing | Roger Kachel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1813,8 +1967,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Caddick |
+| Composer | Andrew Lloyd+Webber |
 | Conductor | Paul Bogaev |
+| Lyricist | Richard Stilgoe |
 | Music Orchestrations | Andrew Lloyd+Webber, David Cullen |
+| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
 | Musical Director | David Caddick, Paul Bogaev |
 | Musical Supervisor | David Caddick |
 | associate conductor | David Caddick |
@@ -1828,6 +1986,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Ilse Challis |
 | Choreographer | Arlene Phillips |
 | Director | Trevor Nunn |
 | Second Director | Dion McHugh |
@@ -1842,14 +2001,20 @@ No guest appearances recorded.
 | Costume Design | John Napier |
 | Costume Design Assistant | Alison Todd |
 | Costume Design Associate | Ann Emonts |
+| Costume Designer | John Napier |
 | Lighting Design | David Hersey |
 | Lighting Design Assistant | Debra Dumas |
 | Lighting Design Associate | Rick Belzer |
+| Lighting Designer | David Hersey |
 | Scenic Design | John Napier |
+| Scenic Design Assistant | Peter Gould, Sue Jenkinson |
 | Scenic Design Assistant (London) | Sue Jenkinson DiAmico |
 | Scenic Design Assistant (New York) | Peter David Gould |
+| Scenic Designer | John Napier |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley Productions, Inc. |
 | lighting designer | David Hersey |
 | poster designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | John Napier |
@@ -1860,8 +2025,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Gatchell &amp; Neufeld, Ltd. |
-| Producer | Lew Grade, Martin Starger |
+| Executive Producer | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| Producer | Lew Grade, Lord Lew Grade, Martin Starger |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Martin Starger |
 | producer (in association with) | Inc. Mca, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1870,12 +2035,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Janet Friedman, Michael J Passaro, Randall Whitescarver |
 | Casting | Johnson Liff Associates |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans |
+| Company Manager | Roger Alan Gindi, Roger Gindi |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Perry Cline |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1966,6 +2131,7 @@ This synopsis reflects the show as it was first produced, in the West End in 198
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Starlight Express](https://en.wikipedia.org/wiki/Starlight_Express) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/starlight-express-4444): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

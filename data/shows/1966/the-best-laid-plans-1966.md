@@ -126,6 +126,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jason Beckman, Dr. Ralph Brodie"
+      performer: "Lawrence Keith"
+      person_id: "65329"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -167,6 +173,18 @@ people:
       person_id: "34110"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -303,6 +321,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alicia Hopper; Lorna | Rue McClanahan | Understudy/Swing |
 | Dr. Ralph Brodie; Jason Beckman | Larry Keith | Understudy/Swing |
 | Evelyn Hopper | Ethel Britton | Understudy/Swing |
+| Jason Beckman, Dr. Ralph Brodie | Lawrence Keith | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -328,8 +347,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Florence Klotz |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -394,3 +416,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-best-laid-plans-3136): opening-night credits, orchestra and understudies.

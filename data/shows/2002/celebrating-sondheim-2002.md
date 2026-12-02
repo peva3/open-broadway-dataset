@@ -49,6 +49,26 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Ford"
+      person_id: "87607"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "direction"
+      role: "Production Director"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "direction"
+      role: "Associate Production Director"
+      name: "Gayle Jeffrey"
+      person_id: "ibdbp-gaylejeffrey"
     - department: "design"
       role: "lighting designer"
       name: "Eric Cornwell"
@@ -57,8 +77,28 @@ people:
       role: "sound designer"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers: []
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "Dodger Marketing"
+      person_id: "23692"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -102,7 +142,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -164,17 +203,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
+| Musical Director | Paul Ford |
 | composer | Stephen Sondheim |
 | musical director | Paul Ford |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Production Director | Gayle Jeffrey |
+| Production Director | Eric Cornwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Designer | Eric Cornwell |
+| Sound Designer | Otts Munderloh |
 | lighting designer | Eric Cornwell |
 | sound designer | Otts Munderloh |
 
@@ -184,7 +231,12 @@ No producing and management credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne, Inc. |
+| General Manager | Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
+| General Press Representative | Boneau  Bryan Brown |
+| Marketing | Dodger Marketing |
 
 ## Orchestra
 
@@ -217,7 +269,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -229,3 +280,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/celebrating-sondheim-13463): opening-night credits, orchestra and understudies.

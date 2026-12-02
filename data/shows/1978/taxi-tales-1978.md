@@ -192,6 +192,22 @@ people:
       role: "Sound Design"
       name: "Gary Harris"
       person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Joe Regan"
@@ -353,9 +369,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hilary Rosenfeld |
+| Costume Designer | Hilary Rosenfeld |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | Hugh Landwehr |
+| Scenic Designer | Hugh Landwehr |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Hilary Rosenfeld |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Hugh Landwehr |
@@ -419,3 +439,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/taxi-tales-3911): opening-night credits, orchestra and understudies.

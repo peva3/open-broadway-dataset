@@ -164,6 +164,10 @@ people:
       role: "Playwright"
       name: "Nicky Silver"
       person_id: "84740"
+    - department: "writing"
+      role: "Writer"
+      name: "Nicky Silver"
+      person_id: "84740"
     - department: "direction"
       role: "director"
       name: "Mark Brokaw"
@@ -240,6 +244,42 @@ people:
       role: "Linda Lavin's Hair Design"
       name: "Antonio Soddu"
       person_id: "6380"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brenda Abbandandolo"
+      person_id: "pbp-brendaabbandandolo"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Emma Wilk"
+      person_id: "30924"
   producers:
     - role: "associate producer"
       name: "Jonathan Tessero"
@@ -279,6 +319,18 @@ people:
       name: "Shane Marshall Brown"
       person_id: "99475"
     - role: "Advertising and Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Henry Russell Bergstein, C.S.A."
+      person_id: "ibdbp-henryrussellbergsteincsa"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra: []
@@ -507,10 +559,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -596,17 +648,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brenda Abbandandolo |
 | Assistant Costume Designer | Brenda Abbandandolo |
+| Assistant Lighting Design | Travis McHale |
 | Assistant Lighting Designer | Travis McHale |
+| Assistant Scenic Design | Warren Karp |
 | Assistant Set Designer | Warren Karp |
+| Assistant Sound Design | Emma Wilk |
 | Assistant Sound Designer | Emma Wilk |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | David Lander |
+| Lighting Designer | David Lander |
 | Linda Lavin's Hair Design | Antonio Soddu |
 | Linda Lavin's Make-up Design | J Roy Helland |
 | Original Music and Sound Design | David Van+Tieghem |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
+| Sound Designer | David Van+Tieghem |
 | costume designer | Michael Krass |
 | lighting designer | "iii" David Lander |
 | scenic designer | Allen Moyer |
@@ -625,11 +686,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising and Marketing | AKA |
-| Casting | Henry Russell Bergstein |
+| Casting | Henry Russell Bergstein, Henry Russell Bergstein, C.S.A. |
 | General Manager | Niko Companies, Ltd. |
 | General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | AKA |
 | Press Representative | Sam Rudy, Shane Marshall Brown |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Lois Griffing |
 | press associate | Shane Marshall Brown |
@@ -698,6 +762,7 @@ Ben Lyons is in a hospital where he is dying from cancer. His family gathers aro
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lyons](https://en.wikipedia.org/wiki/The_Lyons) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lyons-491879): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

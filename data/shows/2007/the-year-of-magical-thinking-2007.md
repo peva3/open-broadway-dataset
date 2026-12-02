@@ -62,6 +62,10 @@ people:
       role: "Playwright"
       name: "Joan Didion"
       person_id: "55885"
+    - department: "writing"
+      role: "Writer"
+      name: "Joan Didion"
+      person_id: "55885"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -162,6 +166,30 @@ people:
       role: "Associate Sound Design"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Kalman"
+      person_id: "53607"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -257,6 +285,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -479,10 +516,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -558,11 +595,17 @@ No music credits recorded.
 | Associate Scenic Design | Bryan Johnson, Jeffrey Hinchee |
 | Associate Sound Design | Tony Smolenski IV, Walter Trarbach |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Naomi Donne |
+| Hair Designer | Naomi Donne |
 | Lighting Design | Jean Kalman |
+| Lighting Designer | Jean Kalman |
 | Make-Up Design | Naomi Donne |
+| Make-up Designer | Naomi Donne |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | associate costume designer | Michelle Matland |
 | associate lighting designer | Bobby Harrell |
 | associate scenic designer | Bryan Johnson |
@@ -586,12 +629,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Cassidy J Briggs |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Steven Padla |
 | Marketing | Eric Schnall |
+| Press Associate | Heath Schwartz |
+| Press Representative | Boneau  Bryan Brown |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Karen Armstrong |
 | Stage Manager | Martha Donaldson |
@@ -669,6 +714,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Year of Magical Thinking](https://en.wikipedia.org/wiki/The_Year_of_Magical_Thinking) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-year-of-magical-thinking-448761): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

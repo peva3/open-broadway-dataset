@@ -219,6 +219,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Cleo"
+      performer: "Lisa Brescia"
+      person_id: "67962"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -258,6 +264,22 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Dansicker"
       person_id: "78581"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Dylan"
+      person_id: "11977"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Dylan"
+      person_id: "11977"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Dansicker"
+      person_id: "78581"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bob Dylan"
+      person_id: "11977"
     - department: "writing"
       role: "Musical Adaptation"
       name: "Michael Dansicker"
@@ -394,6 +416,38 @@ people:
       role: "Assistant to the Costume Designer - San Diego"
       name: "Charlotte DeVaux Shields"
       person_id: "pbp-charlottedevauxshields"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -443,6 +497,15 @@ people:
     - role: "Associate Producer"
       name: "Rhoda Mayerson"
       person_id: "92386"
+    - role: "Producer"
+      name: "Hal Luftig/Warren Trepp"
+      person_id: "ibdbp-halluftigwarrentrepp"
+    - role: "Producer"
+      name: "Rick Steiner/Mayerson Bell Staton Group"
+      person_id: "ibdbp-ricksteinermayersonbellstatongroup"
+    - role: "Producer"
+      name: "Jon B. Platt/Roland Sturm"
+      person_id: "ibdbp-jonbplattrolandsturm"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -503,7 +566,7 @@ people:
       person_id: "99455"
     - role: "General Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "General Press Representative"
       name: "Jeremy Shaffer"
       person_id: "54753"
@@ -513,6 +576,33 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Megan Larche"
+      person_id: "77962"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Internet Marketing/Website Design"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Internet Marketing/Website Design"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Internet Marketing/Website Design"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
+    - role: "Internet Marketing/Website Design"
+      name: "Sara Fitzpatrick"
+      person_id: "ibdbp-sarafitzpatrick"
+    - role: "Internet Marketing/Website Design"
+      name: "Samantha Mobarek"
+      person_id: "ibdbp-samanthamobarek"
+    - role: "Internet Marketing/Website Design"
+      name: "Chris Powers"
+      person_id: "17759"
   orchestra:
     - instrument: "drums, percussion"
       performer: "Brian Doherty"
@@ -712,6 +802,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Captain Ahrab | John Herrera | Understudy/Swing |
 | Cleo | Katie Klaus | Understudy/Swing |
+| Cleo | Lisa Brescia | Understudy/Swing |
 | Coyote | Jason Wooten | Understudy/Swing |
 | Swing | Cary Tedder | Understudy/Swing |
 | Swing | Alaine Kashian | Understudy/Swing |
@@ -732,7 +823,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bob Dylan |
 | Conductor | Henry Aronson |
+| Lyricist | Bob Dylan |
+| Music orchestrated by | Bob Dylan, Michael Dansicker |
 | Musical Director | Henry Aronson |
 | Musical Supervisor | Michael Dansicker |
 | Orchestrations | Bob Dylan, Michael Dansicker |
@@ -762,14 +856,20 @@ No guest appearances recorded.
 | Assistant to the Costume Designer | Sarah Sophia Turner |
 | Assistant to the Costume Designer - San Diego | Charlotte DeVaux Shields |
 | Assistant to the Set Designer - San Diego | Amanda Stephens |
-| Associate Costume Design | Matthew Pachtman |
+| Associate Costume Design | Matthew Pachtman, Mitchell Bloom |
 | Associate Costume Design - San Diego | Mitchell Bloom |
 | Associate Lighting Design | Aland Henderson, Jeanne Koenig |
+| Associate Scenic Design | Jenny B Sawyers, Wilson Chin |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | assistant lighting designer | Carolyn Wong |
 | assistant sound designer | T J McEvoy |
 | associate costume designer | Matthew Pachtman |
@@ -785,7 +885,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ginger Montel, Jesse Huot, Rhoda Mayerson |
-| Producer | Debra Black, East of Doheny, Hal Luftig, James L Nederlander, Jon B Platt, Patrick Catullo, Rick Steiner, Roland Sturm, Terry Allen Kramer, The Mayerson Bell Staton Group, Warren Trepp |
+| Producer | Debra Black, East of Doheny, Hal Luftig, Hal Luftig/Warren Trepp, James L Nederlander, Jon B Platt, Jon B. Platt/Roland Sturm, Patrick Catullo, Rick Steiner, Rick Steiner/Mayerson Bell Staton Group, Roland Sturm, Terry Allen Kramer, The Mayerson Bell Staton Group, Warren Trepp |
 | associate producer | Ginger Montel |
 | producer | Warren Trepp |
 
@@ -793,13 +893,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Justin Scribner |
 | Associate Company Manager | Alexandra Gushin |
-| Casting | Jack Bowdan, Jay Binder, Megan Larche Dominick |
+| Casting | Jack Bowdan, Jay Binder, Megan Larche, Megan Larche Dominick |
 | Company Manager | James Lawson |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Adriana Douzos, Bill Coyle, Jeremy Shaffer, Shaffer Coyle Public Relations |
+| Internet Marketing/Website Design | Chris Powers, Damian Bazadona, Ian Bennett, Samantha Mobarek, Sara Fitzpatrick, Situation Marketing |
+| Press Representative | Bill Coyle |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
 | advertising | Inc. Spotco |
@@ -893,4 +995,5 @@ Tony Award-winning choreographer/director Twyla Tharp uses Bob Dylan's greatest 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Times They Are a-Changin'](https://en.wikipedia.org/wiki/The_Times_They_Are_a-Changin%27) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-times-they-are-a-changin-brooks-atkinson-theatre-vault-0000007984): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-times-they-are-a-changin-423560): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

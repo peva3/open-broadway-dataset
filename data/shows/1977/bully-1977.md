@@ -53,6 +53,10 @@ people:
       role: "Director"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "direction"
+      role: "Director"
+      name: "Peter H Hunt"
+      person_id: "89197"
     - department: "design"
       role: "costume designer"
       name: "John Conklin"
@@ -73,6 +77,18 @@ people:
       role: "Costume Design"
       name: "John Conklin"
       person_id: "57153"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter H Hunt"
+      person_id: "89197"
   producers:
     - role: "associate producer"
       name: "Dan Lieberman"
@@ -138,8 +154,21 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "General Manager"
+      name: "Richard Horner Associates, Ltd."
+      person_id: "ibdbp-richardhornerassociatesltd"
+    - role: "Company Manager"
+      name: "Jo Rosner"
+      person_id: "55777"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra:
     - instrument: "\"Ragtime Piano\""
+      performer: "Sam Anderson"
+      person_id: "pbp-samanderson"
+      chair: null
+    - instrument: "\"Ragtime Piano\" by"
       performer: "Sam Anderson"
       person_id: "pbp-samanderson"
       chair: null
@@ -248,15 +277,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Peter Hunt |
+| Director | Peter H Hunt, Peter Hunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Costume Design | John Conklin |
+| Costume Designer | John Conklin |
 | Lighting Design | Peter Hunt |
+| Lighting Designer | Peter H Hunt |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | John Conklin |
 | lighting designer | Peter H Hunt |
 
@@ -276,9 +308,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Matthew Serino, The Blaine Thompson Agency |
 | Assistant Stage Manager | Leanna Lenhart |
-| General Manager | Richard Horner |
+| Company Manager | Jo Rosner |
+| General Manager | Richard Horner, Richard Horner Associates, Ltd. |
 | Press Representative | Faith Geer |
 | Production Stage Manager | Martha Knight |
 | advertising | Matthew Serino |
@@ -293,6 +326,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | "Ragtime Piano" | Sam Anderson |
+| "Ragtime Piano" by | Sam Anderson |
 
 ## Other Credits
 
@@ -337,3 +371,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bully-4024): opening-night credits, orchestra and understudies.

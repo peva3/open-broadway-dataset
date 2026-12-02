@@ -61,6 +61,14 @@ people:
       role: "Sound Design"
       name: "Charles McIntyre"
       person_id: "pbp-charlesmcintyre"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "Jyll Rosenfeld"
@@ -69,6 +77,9 @@ people:
       name: "Abe Hirschfeld"
       person_id: "pbp-abehirschfeld"
     - role: "Executive Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+    - role: "Producer"
       name: "Jyll Rosenfeld"
       person_id: "61634"
   crew:
@@ -93,6 +104,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,6 +428,8 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | Sound Design | Charles McIntyre |
 | scenic designer | Neil Peter Jampolis |
 
@@ -419,18 +438,19 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Jyll Rosenfeld |
-| Producer | Abe Hirschfeld |
+| Producer | Abe Hirschfeld, Jyll Rosenfeld |
 | producer | Jyll Rosenfeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Veronica Claypool |
 | General Manager | Joseph Harris |
 | General Press Representative | Rubenstein Public Relations Company, Inc. |
 | Press Representative | Mitchell Zamarin |
+| Production Stage Manager | Don Myers |
 | Stage Manager | Don Myers |
 | general manager | Joseph Harris |
 
@@ -488,4 +508,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-thy-neighbor-4324): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

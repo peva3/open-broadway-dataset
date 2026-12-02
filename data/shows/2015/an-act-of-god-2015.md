@@ -61,12 +61,24 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Adam Schlesinger"
+      person_id: "822"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Javerbaum"
+      person_id: "21885"
     - department: "writing"
       role: "writer"
       name: "David Javerbaum"
       person_id: "21885"
     - department: "writing"
       role: "Playwright"
+      name: "David Javerbaum"
+      person_id: "21885"
+    - department: "writing"
+      role: "Writer"
       name: "David Javerbaum"
       person_id: "21885"
     - department: "direction"
@@ -145,6 +157,46 @@ people:
       role: "Special Effects Designer"
       name: "Gregory Meeh"
       person_id: "41991"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Delilah"
+      person_id: "ibdbp-delilah"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -200,6 +252,9 @@ people:
     - role: "Producer"
       name: "Daryl Roth"
       person_id: "21367"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
   crew:
     - role: "Production Properties Supervisor"
       name: "Buist Bickley"
@@ -229,6 +284,12 @@ people:
       name: "Colgan McNeil"
       person_id: "pbp-colganmcneil"
     - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra:
@@ -431,7 +492,10 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Adam Schlesinger |
+| Lyricist | David Javerbaum |
 
 ## Direction and Choreography
 
@@ -445,15 +509,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
 | Associate Projections Designer | Christopher Ash |
+| Associate Scenic Design | Frank McCullough, Jeffrey Hinchee |
 | Associate Scenic Designer | Frank McCullough, Jeffrey Hinchee |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
+| Hair Designer | Delilah |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | Special Effects Designer | Gregory Meeh |
 | costume design | David Zinn |
 | lighting design | Hugh Vanstone |
@@ -466,7 +539,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Arielle Tepper, Bob Boyett, Carl Moellenberg, Corinne Hayoun, Daryl Roth, David Mirvish, FG Productions, Jamie Kaye-Phillips, Jeffrey Finn, John Frost, Larry Magid, Scott Landis, Stacey Mindich, Stephanie P McClelland, The Shubert Organization |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Bob Boyett, Carl Moellenberg, Corinne Hayoun, Daryl Roth, David Mirvish, FG Productions, Jamie Kaye-Phillips, Jeffrey Finn, John Frost, Larry Magid, Scott Landis, Stacey Mindich, Stephanie P McClelland, The Shubert Organization |
 | executive producer | Ltd. 101 Productions |
 | producer | Daryl Roth |
 
@@ -478,7 +551,8 @@ No music credits recorded.
 | Casting | Caparelliotis Casting |
 | Company Manager | Roseanna Sharrow |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk |
+| Marketing | Serino Coyne |
+| Press Representative | Colgan McNeil, Jessica Johnson, Matt Polk, Polk  Co |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Lee Micklin |
@@ -548,5 +622,6 @@ Based on a satirical book and twitter account, An Act of God is a 90- minute con
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Act of God](https://en.wikipedia.org/wiki/An_Act_of_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-act-of-god-studio-54-vault-0000014102): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/an-act-of-god-499263): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

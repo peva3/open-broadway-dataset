@@ -386,8 +386,32 @@ people:
       role: "Musical Supervisor"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "music"
+      role: "Composer"
+      name: "Benny Andersson"
+      person_id: "pbp-bennyandersson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Anders Eljas"
+      person_id: "4502"
+    - department: "music"
+      role: "Assistant Orchestrator"
+      name: "Steven Margoshes"
+      person_id: "101686"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nicholas Cerrato"
+      person_id: "84544"
     - department: "writing"
       role: "bookwriter"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard Nelson"
       person_id: "93005"
     - department: "direction"
@@ -404,6 +428,10 @@ people:
       person_id: "106147"
     - department: "direction"
       role: "Dance Staging"
+      name: "Lynne Taylor Corbett"
+      person_id: "70519"
+    - department: "direction"
+      role: "Dance Staging by"
       name: "Lynne Taylor Corbett"
       person_id: "70519"
     - department: "design"
@@ -490,6 +518,46 @@ people:
       role: "Assistant Sound Design"
       name: "Mark Menard"
       person_id: "74729"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Schubert  DiNiro"
+      person_id: "98911"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Schubert  DiNiro"
+      person_id: "98911"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Gloria Rivera"
+      person_id: "ibdbp-gloriarivera"
+    - department: "design"
+      role: "Assistant Designer to Mr. Wagner"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Designer to Mr. Hersey"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Designer to Mr. Hersey"
+      name: "Ted Mather"
+      person_id: "103246"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -509,6 +577,9 @@ people:
     - role: "Producer"
       name: "Robert Fox Ltd"
       person_id: "94120"
+    - role: "Executive Producer"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -552,6 +623,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "clarinet, bass clarinet, flute"
       performer: "Charles Millard"
@@ -695,7 +778,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Sandra Billingslea"
-      person_id: "pbp-sandrabillingslea"
+      person_id: "ibdbp-sandrabillingslea"
       chair: null
     - instrument: "Violin"
       performer: "Stanley Hunte"
@@ -704,6 +787,22 @@ people:
     - instrument: "Violin"
       performer: "Jue Yao"
       person_id: "60827"
+      chair: null
+    - instrument: "Violin"
+      performer: "Dale Struckenbruck"
+      person_id: "ibdbp-dalestruckenbruck"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi"
+      person_id: "62320"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Steven Margoshes"
+      person_id: "101686"
+      chair: null
+    - instrument: "Bass"
+      performer: "Hugh Mason"
+      person_id: "47706"
       chair: null
   replacements: []
   guest_appearances: []
@@ -950,10 +1049,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1058,7 +1157,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Orchestrator | Steven Margoshes |
+| Associate Conductor | Nicholas Cerrato |
+| Composer | Benny Andersson |
+| Lyricist | Tim Rice |
 | Music Orchestrations | Anders Eljas |
+| Music orchestrated by | Anders Eljas |
 | Musical Director | Paul Bogaev |
 | Musical Supervisor | Paul Bogaev |
 | composer | BjÃ¶rn Ulvaeus |
@@ -1071,6 +1175,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Dance Staging | Lynne Taylor Corbett |
+| Dance Staging by | Lynne Taylor Corbett |
 | Director | Trevor Nunn |
 | choreographer | Lynne Taylor Corbett |
 | director | Trevor Nunn |
@@ -1079,16 +1184,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Designer to Mr. Hersey | Jeffrey Whitsett, Ted Mather |
+| Assistant Designer to Mr. Wagner | David Peterson |
+| Assistant Hair Design | Gloria Rivera |
 | Assistant Scenic Design | Charles E McCarry, Ron Kadri |
 | Assistant Sound Design | Mark Menard |
 | Associate Costume Design | Frank Krenz |
 | Associate Sound Design | Tony Meola |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Schubert &amp; DiNiro |
+| Hair Designer | Schubert  DiNiro |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Make-Up Design | Schubert &amp; DiNiro |
+| Make-up Designer | Schubert  DiNiro |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Andrew Bruce |
+| Sound Designer | Andrew Bruce |
 | assistant scenic designer | Charles E McCarry |
 | assistant sound designer | Mark Menard |
 | associate costume designer | Frank Krenz |
@@ -1104,7 +1218,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Gatchell &amp; Neufeld, Ltd. |
+| Executive Producer | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | Producer | 3 Knights Ltd., Robert Fox Ltd, The Shubert Organization |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | The Shubert Organization |
@@ -1113,10 +1227,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | Johnson Liff Associates |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Bill Evans |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Bill Evans, Bill Evans +Associates |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jake Bell, Ruth E Rinklin, Zane Weiner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1130,6 +1244,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Hugh Mason |
 | Bass Trombone | Richard Blanc |
 | Bassoon, Clarinet, Baritone Sax | Peter Simmons |
 | Cello | Mark Shuman, Roberta Cooper |
@@ -1138,13 +1253,13 @@ No guest appearances recorded.
 | Flute, Piccolo, Clarinet | David Weiss |
 | French Horn | Russell Rizner |
 | Guitar | Kevin Kuhn |
-| Keyboards | John Mahoney, Robert Gustafson, Steve Margoshes |
+| Keyboards | John Mahoney, Robert Gustafson, Steve Margoshes, Steven Margoshes |
 | Oboe, English Horn, Clarinet, Flute | Edward Zuhlke |
 | Percussion | Nicholas Cerrato |
 | Trombone | Clint Sharman |
 | Trumpet, Flugelhorn | David Rogers, Richard Hammett |
 | Trumpet, Flugelhorn, Piccolo Trumpet | James Hynes |
-| Violin | Dale Stuckenbruck, Jue Yao, Katherine Livolsi-Landau, Sandra Billingslea, Stanley Hunte |
+| Violin | Dale Struckenbruck, Dale Stuckenbruck, Jue Yao, Katherine Livolsi, Katherine Livolsi-Landau, Sandra Billingslea, Stanley Hunte |
 | bass trombone | Richard Blanc |
 | bassoon, clarinet, baritone sax | Peter Simmons |
 | cello | Mark Shuman |
@@ -1237,6 +1352,7 @@ The musical's American incarnation has noticeably different settings, lyrics, so
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chess (musical)](https://en.wikipedia.org/wiki/Chess_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/chess-imperial-theatre-vault-0000006035): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chess-4504): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

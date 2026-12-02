@@ -70,6 +70,14 @@ people:
       role: "Scenic Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "associate producer"
       name: "Allison McLeod"
@@ -99,6 +107,18 @@ people:
     - role: "Press Representative"
       name: "Gurtman &amp; Murtha Associates"
       person_id: "pbp-gurtmanampmurthaassociates"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Richard Grayson"
+      person_id: "92775"
+    - role: "Production Stage Manager"
+      name: "Don Judge"
+      person_id: "24002"
+    - role: "Press Representative"
+      name: "Gurtman & Murtha Associates"
+      person_id: "ibdbp-gurtmanmurthaassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -214,7 +234,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jane Reisman |
 | Scenic Design | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | scenic designer | Neil Peter Jampolis |
 
 ## Producing and Management
@@ -230,7 +252,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Gurtman &amp; Murtha Associates |
+| Company Manager | Richard Grayson |
+| General Manager | McCann & Nugent Productions, Inc. |
+| Press Representative | Gurtman & Murtha Associates, Gurtman &amp; Murtha Associates |
+| Production Stage Manager | Don Judge |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Orchestra
@@ -273,3 +298,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/comedy-with-music-4014): opening-night credits, orchestra and understudies.

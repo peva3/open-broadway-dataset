@@ -208,8 +208,28 @@ people:
       role: "Vocal and Choral Arrangements"
       name: "Earl Brown"
       person_id: "26353"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal and Choral arrangements by"
+      name: "Earl Brown"
+      person_id: "26353"
     - department: "writing"
       role: "bookwriter"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Book Writer"
       name: "George Furth"
       person_id: "38761"
     - department: "direction"
@@ -268,6 +288,26 @@ people:
       role: "Miss Minnelli's hairstyle"
       name: "Sydney Guilaroff"
       person_id: "pbp-sydneyguilaroff"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Halston"
+      person_id: "ibdbp-halston"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Miss Minnelli's hairstyle by"
+      name: "Sydney Guilaroff"
+      person_id: "pbp-sydneyguilaroff"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
@@ -275,6 +315,9 @@ people:
     - role: "Producer"
       name: "Feuer &amp; Martin"
       person_id: "pbp-feuerampmartin"
+    - role: "Producer"
+      name: "Feuer  Martin"
+      person_id: "33736"
   crew:
     - role: "advertising representative"
       name: "Don Josephson"
@@ -324,6 +367,9 @@ people:
     - role: "Advertising Representative"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "Advertising Representative"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -410,7 +456,7 @@ awards:
     result: "nominated"
     recipient: "Halston"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-halston"
     productions:
       - "The Act"
     production_ids:
@@ -552,9 +598,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Stanley Lebowsky |
 | Vocal and Choral Arrangements | Earl Brown |
+| Vocal and Choral arrangements by | Earl Brown |
 | composer | John Kander |
 | dance music arranger | Ron Melrose |
 | lyricist | Fred Ebb |
@@ -578,10 +628,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Roy Halston Frowick |
+| Costume Designer | Halston |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Miss Minnelli's hairstyle | Sydney Guilaroff |
+| Miss Minnelli's hairstyle by | Sydney Guilaroff |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | lighting designer | Tharon Musser |
 | scenic designer | Tony Walton |
 | sound designer | Abe Jacob |
@@ -590,14 +645,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Feuer &amp; Martin |
+| Producer | Feuer  Martin, Feuer &amp; Martin |
 | producer | The Shubert Organization |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising Representative | Don Josephson, The Blaine Thompson Agency |
+| Advertising Representative | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Richard Lombard |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Merle Debuskey |
@@ -674,4 +729,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Act (musical)](https://en.wikipedia.org/wiki/The_Act_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-act-majestic-theatre-vault-0000007828): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-act-4022): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

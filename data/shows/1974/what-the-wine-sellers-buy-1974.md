@@ -326,6 +326,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Harris"
+      performer: "Starletta Depaur"
+      person_id: "100999"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -357,6 +363,10 @@ people:
       role: "NYSF Casting Director"
       name: "Mary Goldberg"
       person_id: "75810"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Aketa Jamal"
+      person_id: "1520"
     - department: "design"
       role: "costume designer"
       name: "Judy Dearing"
@@ -385,6 +395,18 @@ people:
       role: "Graphic Designer"
       name: "Susan Frank"
       person_id: "102088"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -407,6 +429,12 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Assistant to the Producer"
+      name: "Gail Merrifield"
+      person_id: "37529"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -471,6 +499,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -568,10 +599,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -646,6 +677,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mae Harris | Berlinda Tolbert | Understudy/Swing |
 | Make-up | Debbie Morgan | Understudy/Swing |
 | Melvin | Ron Rayford | Understudy/Swing |
+| Mrs. Harris | Starletta Depaur | Understudy/Swing |
 | Mrs. Harris | Starletta DuPois | Understudy/Swing |
 | Mrs. Laura Carlton | Jean Du Shon | Understudy/Swing |
 | Old Bob | Steve Laws | Understudy/Swing |
@@ -670,6 +702,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Aketa Jamal |
 | Director | Michael Schultz |
 | NYSF Casting Director | Mary Goldberg |
 | assistant to the director | Aketa Jamal |
@@ -681,9 +714,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Graphic Designer | Susan Frank |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Judy Dearing |
 | lighting designer | Martin Aronstein |
 | scenic designer | Santo Loquasto |
@@ -692,9 +728,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Gail Merrifield |
 | Associate Producer | Bernard Gersten |
 | Consultant to the Producer | Novella Nelson |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -704,7 +741,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Company Manager | Patricia Carney |
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
@@ -783,5 +820,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-the-wine-sellers-buy-3702): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

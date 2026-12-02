@@ -197,6 +197,18 @@ people:
       role: "Lighting Design"
       name: "Clarke Dunham"
       person_id: "18736"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leon Munier"
+      person_id: "66250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
   producers:
     - role: "producer"
       name: "David Wilde"
@@ -382,8 +394,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Lighting Design | Clarke Dunham |
+| Lighting Designer | Clarke Dunham |
 | Scenic Design | Leon Munier |
+| Scenic Designer | Leon Munier |
 | costume designer | Pearl Somner |
 | lighting designer | Clarke Dunham |
 | scenic designer | Leon Munier |
@@ -446,3 +461,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ninety Day Mistress](https://en.wikipedia.org/wiki/The_Ninety_Day_Mistress) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ninety-day-mistress-3375): opening-night credits, orchestra and understudies.

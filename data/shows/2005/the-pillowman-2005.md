@@ -151,6 +151,10 @@ people:
       role: "Playwright"
       name: "Martin McDonagh"
       person_id: "75316"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "fight director"
       name: "J Steven White"
@@ -267,6 +271,42 @@ people:
       role: "Assistant Lighting Design"
       name: "Rachel Eichorn"
       person_id: "90838"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Scenic Design Assistant"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Irene Bohan"
+      person_id: "48397"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -316,6 +356,12 @@ people:
     - role: "Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,6 +408,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "Company Manager"
+      name: "Leslie A Glassburn"
+      person_id: "66634"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Assistant Stage Manager"
+      name: "Thea Bradshaw Gillies"
+      person_id: "103964"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Press Representative"
+      name: "Dennis Crowley"
+      person_id: "23021"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -818,10 +885,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -909,16 +976,23 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Rachel Eichorn |
 | Assistant Scenic Design | Tobin Ost |
+| Associate Costume Design | Brian Russman, Irene Bohan |
 | Associate Costume Design (UK) | Irene Bohan |
 | Associate Costume Design (US) | Brian Russman |
 | Associate Lighting Design | Jason Lyons |
-| Associate Scenic Design | Nancy Thun, Orit Jacoby Carroll |
+| Associate Scenic Design | Nancy Thun, Orit Carroll, Orit Jacoby Carroll |
 | Associate Sound Design | Christopher Cronin |
 | Costume Design | Scott Pask |
+| Costume Designer | Scott Pask |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Scott Pask |
+| Scenic Design Assistant | Tobin Ost |
+| Scenic Designer | Scott Pask |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | assistant lighting designer | Rachel Eichorn |
 | associate costume designer (uk) | Irene Bohan |
 | associate costume designer (us) | Brian Russman |
@@ -936,7 +1010,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arielle Tepper, Bob Boyett, Debra Black, Dede Harris, Jon Avnet, Joyce Schweickert, Morton Swinsky, National Theatre, Ostar Productions, Robert Fox, Roy Furman, Stephanie P McClelland |
+| Producer | Arielle Tepper, Bob Boyett, Boyett Ostar Productions, Debra Black, Dede Harris, Jon Avnet, Joyce Schweickert, Morton Swinsky, National Theatre, Ostar Productions, Robert Fox, Roy Furman, Stephanie McClelland, Stephanie P McClelland |
 | producer | Morton Swinsky |
 | producer (in association with) | Joyce Schweickert |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -946,13 +1020,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | Thea Bradshaw Scott |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Thea Bradshaw Gillies, Thea Bradshaw Scott |
 | Casting | Jim Carnahan |
-| General Manager | Nina Lannan |
+| Company Manager | Leslie A Glassburn |
+| General Manager | Nina Lannan, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Barlow Hartman Public Relations, Dennis Crowley |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | James Harker |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thea Bradshaw Gillies |
@@ -1046,6 +1122,7 @@ Katurian writes out a false confession and adds the names of his mother and fath
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pillowman](https://en.wikipedia.org/wiki/The_Pillowman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-pillowman-392093): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

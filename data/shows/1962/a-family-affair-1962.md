@@ -493,6 +493,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Alfie Nathan"
+      performer: "Bill Linton"
+      person_id: "11193"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -516,10 +522,50 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Composer"
+      name: "William Goldman"
+      person_id: "110691"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Goldman"
+      person_id: "110691"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "bookwriter"
       name: "James Goldman"
       person_id: "51569"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Goldman"
+      person_id: "110691"
     - department: "direction"
       role: "choreographer"
       name: "Bob Herget"
@@ -560,6 +606,18 @@ people:
       role: "Hair Stylist"
       name: "Grady Bundrick"
       person_id: "41751"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Andrew Siff"
@@ -570,6 +628,9 @@ people:
     - role: "Producer"
       name: "Andrew Siff"
       person_id: "4799"
+    - role: "Assistant to the Producer"
+      name: "Gordon Bogdan"
+      person_id: "41246"
   crew:
     - role: "assistant stage manager"
       name: "Geoffry Brown"
@@ -619,6 +680,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -770,6 +834,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alfie Nathan | William Linton | Understudy/Swing |
+| Alfie Nathan | Bill Linton | Understudy/Swing |
 | Babs Sanditz | Linda Lavin | Understudy/Swing |
 | Big Sadie Lederer; Mother Lederer | Jean Bruno | Understudy/Swing |
 | Christopher Sanditz | Kenneth Kealey | Understudy/Swing |
@@ -796,7 +861,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | James Goldman, John Kander, William Goldman |
+| Lyricist | James Goldman, John Kander, William Goldman |
 | Music Orchestrations | Robert Ginzler |
+| Music orchestrated by | Robert Ginzler |
 | composer | John Kander |
 | dance music arranger | Gerald Alters |
 | musical director | Stanley Lebowsky |
@@ -816,9 +884,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Hair Stylist | Grady Bundrick |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Robert Fletcher |
 | lighting designer | David Hays |
 
@@ -826,6 +897,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Gordon Bogdan |
 | Producer | Andrew Siff |
 | assistant to the producer | Gordon Bogdan |
 | producer | Andrew Siff |
@@ -839,7 +911,7 @@ No guest appearances recorded.
 | Company Manager | Ira Bernstein |
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |
-| Press Representative | Lila Glaser King |
+| Press Representative | Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | James Bronson |
 | advertising | Ingram Ash |
@@ -912,3 +984,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Family Affair (musical)](https://en.wikipedia.org/wiki/A_Family_Affair_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-family-affair-2762): opening-night credits, orchestra and understudies.

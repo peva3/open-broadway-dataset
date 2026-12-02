@@ -464,6 +464,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Judge Paul Barriere"
+      performer: "Tom Batten"
+      person_id: "105291"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -507,8 +513,36 @@ people:
       role: "Vocal Arrangements"
       name: "Stanley Lebowsky"
       person_id: "100910"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance arrangments and new dance music by"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Nick Archer"
+      person_id: "84638"
     - department: "writing"
       role: "bookwriter"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "writing"
+      role: "Book Writer"
       name: "Abe Burrows"
       person_id: "554"
     - department: "direction"
@@ -521,6 +555,10 @@ people:
       person_id: "554"
     - department: "direction"
       role: "Staging and Choreography for Entire Production"
+      name: "Roland Petit"
+      person_id: "95513"
+    - department: "direction"
+      role: "Entire productions staged and choreographed by"
       name: "Roland Petit"
       person_id: "95513"
     - department: "design"
@@ -559,6 +597,26 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franca Squarciapino"
+      person_id: "34512"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Larry Spurgeon"
+      person_id: "64805"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Carole J Shorenstein"
@@ -581,6 +639,12 @@ people:
     - role: "Producer"
       name: "Charles Kelman"
       person_id: "pbp-charleskelman"
+    - role: "Producer"
+      name: "Carole J Shorenstein"
+      person_id: "14867"
+    - role: "Producer"
+      name: "Charles D. Kelman"
+      person_id: "ibdbp-charlesdkelman"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -636,6 +700,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -839,6 +909,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hercule | Joe Cusanelli | Understudy/Swing |
 | Judge Aristide Forestier | Michael Dantuono | Understudy/Swing |
 | Judge Paul Barriere | Thomas Batten | Understudy/Swing |
+| Judge Paul Barriere | Tom Batten | Understudy/Swing |
 | Swing | Bob Renny | Understudy/Swing |
 | Swing | Kim Noor | Understudy/Swing |
 | Theophile | John Remme | Understudy/Swing |
@@ -855,11 +926,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Nicholas Archer |
+| Associate Conductor | Nicholas Archer, Nick Archer |
+| Composer | Cole Porter |
 | Dance Arrangements and New Dance Music | Donald York |
+| Dance arrangments and new dance music by | Donald York |
+| Lyricist | Cole Porter |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Stanley Lebowsky |
 | Vocal Arrangements | Stanley Lebowsky |
+| Vocal arrangements by | Stanley Lebowsky |
 | associate conductor | Nick Archer |
 | composer | Cole Porter |
 | dance music arranger | Donald York |
@@ -871,6 +947,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Abe Burrows |
+| Entire productions staged and choreographed by | Roland Petit |
 | Staging and Choreography for Entire Production | Roland Petit |
 | director | Roland Petit |
 
@@ -879,10 +956,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franca Squarciapino |
+| Costume Designer | Franca Squarciapino |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Larry Spurgeon |
+| Sound Designer | Larry Spurgeon |
 | costume designer | Franca Squarciapino |
 | hair designer | Ronald De Mann |
 | lighting designer | Thomas Skelton |
@@ -892,7 +974,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arthur Rubin, Carole Shorenstein Hays, Charles Kelman, James M Nederlander, Jerome Minskoff, Stewart F Lane |
+| Producer | Arthur Rubin, Carole J Shorenstein, Carole Shorenstein Hays, Charles D. Kelman, Charles Kelman, James M Nederlander, Jerome Minskoff, Stewart F Lane |
 | producer | Carole J Shorenstein |
 
 ## Stage Crew
@@ -903,9 +985,9 @@ No guest appearances recorded.
 | Assistant Stage Manager | Sherry Lambert |
 | Casting | Richard Vos, The Nederlander Organization |
 | Company Manager | Duke Kant |
-| General Manager | Marvin A Krauss, Marvin A. Krauss Associates |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | The Merlin Group, Ltd. |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Nate Barnett |
 | advertising | Lawrence Weiner And Associates |
 | assistant stage manager | Sherry Lambert |
@@ -976,4 +1058,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Can-Can (musical)](https://en.wikipedia.org/wiki/Can-Can_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/can-can-4113): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

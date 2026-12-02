@@ -317,6 +317,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Choir"
+      performer: "Emily Herrring"
+      person_id: "ibdbp-emilyherrring"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choir"
+      performer: "Rachel Hoffman CSA"
+      person_id: "90847"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -362,6 +376,10 @@ people:
     - instrument: "Woodwinds"
       performer: "David Mann"
       person_id: "22032"
+      chair: null
+    - instrument: "Drums"
+      performer: "David Ratajczak"
+      person_id: "22184"
       chair: null
   replacements: []
   guest_appearances: []
@@ -445,6 +463,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Choir | Rachel Hoffman CSA |
+| Choir | Emily Herrring |
 | Performer | Stephen Brown |
 | Performer | Timothy A Fitzgerald |
 | Performer | Brandi Chavonne Massey |
@@ -531,7 +551,7 @@ No producing and management credits recorded.
 | --- | --- |
 | Bass | David Finck |
 | Cello | Stephanie Cummins |
-| Drums | Dave Ratajczak |
+| Drums | Dave Ratajczak, David Ratajczak |
 | Keyboard | Bill Stein |
 | Percussion | Joe Passaro |
 | Trombone | Dan Levine |
@@ -573,3 +593,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/linda-eder-the-holiday-concert-391571): opening-night credits, orchestra and understudies.

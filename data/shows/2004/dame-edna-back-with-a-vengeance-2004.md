@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dame Edna Everage"
+      performer: "Dame Edna Everage"
+      person_id: "ibdbp-dameednaeverage"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Dame Edna"
       performer: "Barry Humphries"
@@ -102,6 +109,18 @@ people:
       person_id: "109587"
     - department: "music"
       role: "music arranger"
+      name: "Wayne Barker"
+      person_id: "109587"
+    - department: "music"
+      role: "Lyricist"
+      name: "Barry Humphries"
+      person_id: "8542"
+    - department: "music"
+      role: "Lyricist"
+      name: "Wayne Barker"
+      person_id: "109587"
+    - department: "music"
+      role: "Composer"
       name: "Wayne Barker"
       person_id: "109587"
     - department: "writing"
@@ -124,6 +143,14 @@ people:
       role: "Technical Director"
       name: "Tech Production Services, Inc."
       person_id: "pbp-techproductionservicesinc"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Lee Martindell"
+      person_id: "ibdbp-leemartindell"
     - department: "design"
       role: "production designer"
       name: "Brian Thomson"
@@ -188,6 +215,38 @@ people:
       role: "Assistant Scenic Designer"
       name: "Nicholas Dare"
       person_id: "84555"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Scheivert"
+      person_id: "20741"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Will Goodwin"
+      person_id: "109960"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stephen Adnitt"
+      person_id: "101188"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nicholas Dare"
+      person_id: "84555"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Matthew Elie"
+      person_id: "76686"
   producers:
     - role: "producer"
       name: "Creative Battery"
@@ -247,6 +306,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -479,6 +544,7 @@ No pre-Broadway engagement recorded.
 | Dame Edna Everage | Edna Everage |
 | Dame Edna Everage | Madge Allsop |
 | Dame Edna Everage | Barry Humphries |
+| Dame Edna Everage | Dame Edna Everage |
 | Equally Gorgeous TestEdnarones | Gerrard Carter |
 | Equally Gorgeous TestEdnarones | Randy Aaron |
 | Gorgeous Ednaette | Teri DiGianfelice |
@@ -505,6 +571,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Wayne Barker |
+| Lyricist | Barry Humphries, Wayne Barker |
 | composer | Wayne Barker |
 | music arranger | Wayne Barker |
 
@@ -513,20 +581,27 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Jason Gilkison |
-| Technical Director | Tech Production Services, Inc. |
+| Technical Director | Colleen Houlehen, Lee Martindell, Tech Production Services, Inc. |
 | choreographer | Jason Gilkison |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Nicholas Dare |
 | Assistant Scenic Designer | Nicholas Dare |
+| Associate Lighting Design | Josh Epstein |
 | Associate Lighting Designer | Josh Epstein |
+| Associate Scenic Design | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
+| Associate Sound Design | Matthew Elie |
 | Associate Sound Designer | Matthew Elie |
 | Costume Design | Stephen Adnitt, Will Goodwin |
+| Costume Designer | Stephen Adnitt, Will Goodwin |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
 | Sound Design | Dan Scheivert |
+| Sound Designer | Dan Scheivert |
 | assistant scenic designer | Nicholas Dare |
 | associate lighting designer | Josh Epstein |
 | associate scenic designer | Nancy Thun |
@@ -548,12 +623,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Scott Wilcox |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | HHC Marketing |
-| Press Representative | Jim Randolph |
+| Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | James W Gibbs |
 | Stage Manager | Ruth Saunders |
@@ -632,5 +707,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dame-edna-back-with-a-vengeance-384260): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

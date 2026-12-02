@@ -69,6 +69,22 @@ people:
       role: "Orchestrator"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mario Cantone"
+      person_id: "73918"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Dixon"
+      person_id: "54916"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Lubin"
+      person_id: "43354"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tom Kitt"
+      person_id: "105470"
     - department: "writing"
       role: "playwright"
       name: "Mario Cantone"
@@ -97,6 +113,10 @@ people:
       role: "Musical Staging"
       name: "Lisa Leguillou"
       person_id: "68013"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jerry Dixon"
+      person_id: "54916"
     - department: "design"
       role: "assistant scenic designer"
       name: "Jenny Sawyers"
@@ -145,6 +165,38 @@ people:
       role: "Assistant Sound Designer"
       name: "Ryan Powers"
       person_id: "97555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Pamela Kupper"
+      person_id: "86657"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ryan Powers"
+      person_id: "97555"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,6 +207,9 @@ people:
     - role: "Producer"
       name: "Showtime Networks Inc."
       person_id: "pbp-showtimenetworksinc"
+    - role: "Producer"
+      name: "Showtime"
+      person_id: "ibdbp-showtime"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -207,6 +262,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Roy Gabay+Theatrical Management"
+      person_id: "96535"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra:
     - instrument: "drums"
       performer: "Damien Bassman"
@@ -235,6 +302,10 @@ people:
     - instrument: "Guitar"
       performer: "Michael Aarons"
       person_id: "78404"
+      chair: null
+    - instrument: "Band Leader/Keyboards"
+      performer: "Tom Kitt"
+      person_id: "105470"
       chair: null
   replacements: []
   guest_appearances: []
@@ -416,7 +487,9 @@ No guest appearances recorded.
 | --- | --- |
 | Composer | Jerry Dixon |
 | Conductor | Tom Kitt |
+| Lyricist | Harold Lubin, Jerry Dixon, Mario Cantone |
 | Music Supervisor | Jerry Dixon |
+| Music orchestrated by | Tom Kitt |
 | Musical Director | Tom Kitt |
 | Orchestrator | Tom Kitt |
 | composer (additional music) | Harold Lubin |
@@ -426,6 +499,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jerry Dixon |
 | Director | Joe Mantello |
 | Musical Staging | Lisa Leguillou |
 | assistant director | Jerry Dixon |
@@ -436,11 +510,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Pamela Kupper, Scott Davis |
 | Assistant Lighting Designer | Pamela Kupper, Scott Davis |
+| Assistant Scenic Design | Jenny B Sawyers |
 | Assistant Scenic Designer | Jenny Sawyers |
+| Assistant Sound Design | Ryan Powers |
 | Assistant Sound Designer | Ryan Powers |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
+| Scenic Designer | Robert Brill |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant lighting designer | Pamela Kupper |
 | assistant scenic designer | Jenny Sawyers |
 | assistant sound designer | Ryan Powers |
@@ -451,7 +531,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Showtime Networks Inc. |
+| Producer | Showtime, Showtime Networks Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Jonathan Burkhart |
 
@@ -459,12 +539,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Bruce Klinger |
-| General Manager | Roy Gabay |
+| General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | HHC Marketing |
-| Press Representative | Glenna Freedman, Jim Mannino, Pete Sanders |
+| Press Associate | Glenna Freedman |
+| Press Representative | Glenna Freedman, Jim Mannino, Pete Sanders, The Pete Sanders Group |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | Jon Krause |
@@ -479,6 +560,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Band Leader/Keyboards | Tom Kitt |
 | Bass | Dan Grennes |
 | Drums | Damien Bassman |
 | Guitar | Michael Aarons |
@@ -551,5 +633,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/laugh-whore-cort-theatre-vault-0000003471): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/laugh-whore-384287): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

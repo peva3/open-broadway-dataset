@@ -49,6 +49,14 @@ people:
       role: "Lighting Design"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Chairman of the Playhouse Theatre"
+      name: "Steven A. Greenberg"
+      person_id: "pbp-stevenagreenberg"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Greer Garson"
@@ -90,6 +98,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -202,7 +213,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chairman of the Playhouse Theatre | Steven A. Greenberg |
 | Lighting Design | Leo B Meyer |
+| Lighting Designer | Leo B Meyer |
 | lighting designer | Leo B Meyer |
 
 ## Producing and Management
@@ -216,7 +229,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
+| Advertising | Ash  LeDonne, Jon Wilner |
 | Company Manager | Arthur Cantor |
 | General Manager | Harvey Elliott |
 | Press Representative | Arthur Cantor Associates, Arthur Solomon |
@@ -266,3 +279,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/st-marks-gospel-4121): opening-night credits, orchestra and understudies.

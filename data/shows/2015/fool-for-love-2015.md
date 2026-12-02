@@ -88,6 +88,10 @@ people:
       role: "Playwright"
       name: "Sam Shepard"
       person_id: "98196"
+    - department: "writing"
+      role: "Writer"
+      name: "Sam Shepard"
+      person_id: "98196"
     - department: "direction"
       role: "director"
       name: "Daniel Aukin"
@@ -192,6 +196,42 @@ people:
       role: "Assistant Costume Designer"
       name: "Jenny O'Donnell"
       person_id: "pbp-jennyodonnell"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dane Laffrey"
+      person_id: "20838"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Scott Tedmon-Jones"
+      person_id: "pbp-scotttedmonjones"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kirk Fitzgerald"
+      person_id: "pbp-kirkfitzgerald"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "M. Florian Staab"
+      person_id: "pbp-mflorianstaab"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christine Meyers"
+      person_id: "pbp-christinemeyers"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jenny O'Donnell"
+      person_id: "pbp-jennyodonnell"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -266,6 +306,21 @@ people:
     - role: "Press Representative"
       name: "Michelle Farabaugh"
       person_id: "pbp-michellefarabaugh"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Sag"
+      person_id: "67871"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing Manager, Sales and Promotions"
+      name: "Tony Lance"
+      person_id: "105916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,14 +542,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christine Meyers, Jenny O'Donnell |
 | Assistant Costume Designer | Christine Meyers, Jenny O'Donnell |
+| Associate Lighting Design | Kirk Fitzgerald |
 | Associate Lighting Designer | Kirk Fitzgerald |
+| Associate Scenic Design | Scott Tedmon-Jones |
 | Associate Scenic Designer | Scott Tedmon-Jones |
+| Associate Sound Design | M. Florian Staab |
 | Associate Sound Designer | M. Florian Staab |
 | Costume Design | Anita Yavich |
+| Costume Designer | Anita Yavich |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Scenic Design | Dane Laffrey |
+| Scenic Designer | Dane Laffrey |
 | Sound Design | Ryan Rumery |
+| Sound Designer | Ryan Rumery |
 | costume designer | Anita Yavich |
 | lighting designer | Justin Townsend |
 | scenic designer | Dane Laffrey |
@@ -517,13 +580,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Nancy Piccione |
+| Advertising | SPOTCo, Inc. |
 | Assistant Production Manager | Steven Dalton |
 | Associate Production Manager | Bethany Weinstein Stewert |
 | Company Manager | Erin Moeller |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC General Manager | Florie Seery |
+| Marketing Manager, Sales and Promotions | Tony Lance |
 | Original Casting | Calleri Casting |
-| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Manager | Joshua Helman |
 | Production Stage Manager | Kyle Gates |
 | Stage Manager | Colleen M Sherry |
@@ -589,5 +656,6 @@ The "fools" in the play are battling lovers at a run-down Mojave Desert motel. M
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fool for Love (play)](https://en.wikipedia.org/wiki/Fool_for_Love_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/fool-for-love-samuel-j-friedman-theatre-vault-0000014113): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fool-for-love-498865): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

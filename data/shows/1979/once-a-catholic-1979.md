@@ -219,6 +219,10 @@ people:
       role: "Director"
       name: "Mike Ockrent"
       person_id: "79629"
+    - department: "direction"
+      role: "Helen Hayes Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "lighting designer"
       name: "Marc B Weiss"
@@ -241,6 +245,18 @@ people:
       person_id: "86912"
     - department: "design"
       role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Adshead"
+      person_id: "86912"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
@@ -305,6 +321,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Helen Hayes Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Mark Goldstaub"
+      person_id: "74639"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -464,6 +492,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Mike Ockrent |
+| Helen Hayes Theatre Managing Director | Lester Osterman |
 | director | Mike Ockrent |
 
 ## Design
@@ -471,8 +500,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Adshead |
+| Costume Designer | Patricia Adshead |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Patricia Adshead |
 | lighting designer | Marc B Weiss |
 | scenic designer | William Ritman |
@@ -490,11 +522,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Linda Beckett |
 | Company Manager | Douglas C Baker |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Alpert  LeVine, Mark Goldstaub |
+| Helen Hayes Theatre General Manager | Richard Horner |
+| Press Representative | Mark Goldstaub |
 | Production Stage Manager | Robert Vandergriff |
 | Stage Manager | Audrey Koran |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -556,4 +590,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once a Catholic](https://en.wikipedia.org/wiki/Once_a_Catholic) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/once-a-catholic-3813): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

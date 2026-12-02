@@ -183,8 +183,32 @@ people:
       role: "Music Supervisor & Coordinator"
       name: "Ethan Popp"
       person_id: "31920"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Trask"
+      person_id: "101421"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Trask"
+      person_id: "101421"
+    - department: "music"
+      role: "Musical Director"
+      name: "Justin Craig"
+      person_id: "61564"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Stephen Trask"
+      person_id: "101421"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ethan Popp"
+      person_id: "31920"
     - department: "writing"
       role: "bookwriter"
+      name: "John Cameron Mitchell"
+      person_id: "57065"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Cameron Mitchell"
       person_id: "57065"
     - department: "direction"
@@ -297,6 +321,78 @@ people:
       person_id: "pbp-kengoodwin"
     - department: "design"
       role: "Assistant Hair & Make-up Designer"
+      name: "Nicole Bridgeford"
+      person_id: "pbp-nicolebridgeford"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Arianne Phillips"
+      person_id: "6527"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tim O'Heir"
+      person_id: "ibdbp-timoheir"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Mike Potter"
+      person_id: "79632"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Mike Potter"
+      person_id: "79632"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Projection Designer"
+      name: "59+Productions"
+      person_id: "92"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James E. Lawlor III"
+      person_id: "pbp-jameselawloriii"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Assistant Wig Design"
+      name: "Nicole Bridgeford"
+      person_id: "pbp-nicolebridgeford"
+    - department: "design"
+      role: "Assistant Make-Up Design"
       name: "Nicole Bridgeford"
       person_id: "pbp-nicolebridgeford"
   producers:
@@ -415,6 +511,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Mike McLinden"
       person_id: "pbp-mikemclinden"
+    - role: "Stage Manager"
+      name: "Rachel A Wolff"
+      person_id: "90822"
+    - role: "Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
+    - role: "Casting"
+      name: "Paul Davis"
+      person_id: "87543"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "bass"
       performer: "Matt Duncan"
@@ -978,7 +1086,7 @@ awards:
     result: "nominated"
     recipient: "Tim O'Heir"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-timoheir"
     productions:
       - "Hedwig and the Angry Inch"
     production_ids:
@@ -1147,10 +1255,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1225,8 +1333,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Trask |
+| Lyricist | Stephen Trask |
 | Music Director | Justin Craig |
 | Music Supervisor & Coordinator | Ethan Popp |
+| Music orchestrated by | Stephen Trask |
+| Musical Director | Justin Craig |
+| Musical Supervisor | Ethan Popp |
 | Orchestrations | Stephen Trask |
 | lyricist | Stephen Trask |
 | musical director | Justin Craig |
@@ -1248,19 +1361,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Seymour |
 | Assistant Costume Designer | Amanda Seymour |
 | Assistant Hair & Make-up Designer | Nicole Bridgeford |
+| Assistant Lighting Design | James E. Lawlor III |
 | Assistant Lighting Designer | James E. Lawlor III |
+| Assistant Make-Up Design | Nicole Bridgeford |
+| Assistant Scenic Design | Evan Adamson, Lauren Alvarez |
 | Assistant Scenic Designer | Evan Adamson, Lauren Alvarez |
+| Assistant Sound Design | Ken Goodwin |
 | Assistant Sound Designer | Ken Goodwin |
+| Assistant Wig Design | Nicole Bridgeford |
+| Associate Costume Design | Valerie Marcus Ramshur |
 | Associate Costume Designer | Valerie Marcus Ramshur |
+| Associate Lighting Design | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
+| Associate Scenic Design | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
 | Costume Design | Arianne Phillips |
+| Costume Designer | Arianne Phillips |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
+| Make-up Designer | Mike Potter |
 | Projection Design | 59 Studio, Benjamin Pearcy |
+| Projection Designer | 59+Productions, Benjamin Pearcy |
 | Scenic Design | Julian Crouch |
+| Scenic Designer | Julian Crouch |
 | Sound Design | Timothy O'Heir |
+| Sound Designer | Tim O'Heir |
+| Wig Designer | Mike Potter |
 | Wigs and Make-up Design | Mike Potter |
 | costume designer | Arianne Phillips |
 | hair designer | Mike Potter |
@@ -1285,14 +1414,14 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Mike McLinden |
-| Casting | James Calleri |
+| Casting | Calleri Casting, James Calleri, Paul Davis |
 | Company Manager | Ashley Berman, Barbara Crompton |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown |
 | Production Stage Manager | Lisa Iacucci, Rachel Wolff |
 | Rehearsal Stage Manager | Jeff Siebert, Megan Schneid, Shelley Miles |
-| Stage Manager | Megan Schneid, Rachel Wolff |
+| Stage Manager | Megan Schneid, Rachel A Wolff, Rachel Wolff |
 | casting | James Calleri |
 | press representative | Boneau  Bryan Brown |
 
@@ -1397,6 +1526,7 @@ Hedwig grows more erratic and unstable as the evening progresses, …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hedwig and the Angry Inch (musical)](https://en.wikipedia.org/wiki/Hedwig_and_the_Angry_Inch_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hedwig-and-the-angry-inch-495294): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

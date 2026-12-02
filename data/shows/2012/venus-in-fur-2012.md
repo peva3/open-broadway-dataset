@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "David Ives"
       person_id: "21876"
+    - department: "writing"
+      role: "Writer"
+      name: "David Ives"
+      person_id: "21876"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra Waxman Pilla"
@@ -138,6 +142,10 @@ people:
       role: "Associate Director"
       name: "Ross Evans"
       person_id: "96392"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -206,6 +214,46 @@ people:
       role: "Associate Sound Designer"
       name: "David Thomas"
       person_id: "pbp-davidthomas"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nicole Jescinth Smith"
+      person_id: "pbp-nicolejescinthsmith"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -325,6 +373,18 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -528,6 +588,7 @@ No music credits recorded.
 | Executive Director, Classic Stage Company | Jessica R Jenen |
 | MTC Artistic Director | Lynne Meadow |
 | MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Lynne Randall |
 | MTC Director of Marketing | Debra Waxman Pilla |
 | director | Walter Bobbie |
@@ -541,17 +602,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Nicole Jescinth Smith |
 | Assistant Costume Designer | Nicole Jescinth Smith |
+| Assistant Lighting Design | Gina Scherr |
 | Assistant Lighting Designer | Gina Scherr |
 | Associate Costume Designer | Nicole Jescinth Smith |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | David Thomas, Jason Crystal |
 | Costume Design | Anita Yavich |
+| Costume Designer | Anita Yavich |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | costume designer | Anita Yavich |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | John Lee Beatty |
@@ -576,7 +646,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | James Calleri, Nancy Piccione |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
@@ -585,7 +655,9 @@ No music credits recorded.
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
 | Marketing | SpotCo |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | Winnie Y Lok |
 | Stage Manager | Carlos Maisonet |
 | advertising | Inc. Spotco |
@@ -665,5 +737,6 @@ Thomas Novachek is the writer-director of a new play opening in New York City; t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Venus in Fur](https://en.wikipedia.org/wiki/Venus_in_Fur) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/venus-in-fur-samuel-j-friedman-theatre-vault-0000013742): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/venus-in-fur-490533): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

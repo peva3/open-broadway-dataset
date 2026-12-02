@@ -373,6 +373,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bride's Aunt"
+      performer: "Bronna Lipton"
+      person_id: "13056"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -428,10 +434,38 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Uncredited additional vocal arrangements by"
+      name: "Larry Blank"
+      person_id: "64649"
     - department: "writing"
       role: "source material (based on play)"
       name: "Franz Werfel"
       person_id: "36260"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mark Bramble"
+      person_id: "74590"
     - department: "direction"
       role: "choreographer"
       name: "Donald Saddler"
@@ -496,6 +530,30 @@ people:
       role: "Make-Up Design"
       name: "Vincent Prestia"
       person_id: "107458"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vincenzo Prestia"
+      person_id: "107497"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Vincenzo Prestia"
+      person_id: "107497"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer (in association with)"
       name: "Carole J Shorenstein"
@@ -573,6 +631,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "Advertising"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -697,10 +764,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -785,6 +852,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bride's Aunt | Bronna Lipton | Understudy/Swing |
 | Captain Meuller | Jack Karcher | Understudy/Swing |
 | Colonel Tadeusz Boleslav Stjerbinsky | Jay Stuart | Understudy/Swing |
 | Man with Flower in His Lapel | Bob Morrisey | Understudy/Swing |
@@ -810,11 +878,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Rod Derefinko |
+| Composer | Jerry Herman |
 | Conductor | Gene Varrone |
+| Lyricist | Jerry Herman |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Wally Harper |
 | Uncredited Additional Vocal Arrangements | Larry Blank |
+| Uncredited additional vocal arrangements by | Larry Blank |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | assistant conductor | Rod Derefinko |
 | composer | Jerry Herman |
 | dance music arranger | Peter Howard |
@@ -839,11 +912,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Vincent Prestia |
+| Hair Designer | Vincenzo Prestia |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Make-Up Design | Vincent Prestia |
+| Make-up Designer | Vincenzo Prestia |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | make-up designer | Vincenzo Prestia |
@@ -861,10 +940,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates, Serino, Coyne &amp; Nappi |
+| Advertising | Lawrence Weiner And Associates, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi, Weiner Associates |
 | Assistant Stage Manager | Debra Lyman, Marc Schlackman |
 | Associate General Manager | Charles Willard |
-| Casting | Feuer &amp; Ritzer |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | General Manager | Jack Schlissel, Jay Kingwill |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
 | Production Stage Manager | Mary Porter Hall |
@@ -946,5 +1025,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Grand Tour (musical)](https://en.wikipedia.org/wiki/The_Grand_Tour_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-grand-tour-3913): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

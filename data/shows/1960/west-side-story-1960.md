@@ -474,6 +474,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Maria"
+      performer: "Jan Canada"
+      person_id: "52381"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Doug Clarke"
+      person_id: "25577"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Donald Corby"
+      person_id: "24210"
+      covers: null
+      start: null
+      end: null
+    - character: "Action"
+      performer: "Eddie Gasper"
+      person_id: "26738"
+      covers: null
+      start: null
+      end: null
+    - character: "Krupke, Gladhand"
+      performer: "Arthur Rubin"
+      person_id: "7274"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "Carmine Terra"
+      person_id: "14654"
+      covers: null
+      start: null
+      end: null
+    - character: "Krupke, Gladhand"
+      performer: "John Armstrong"
+      person_id: "56787"
+      covers: null
+      start: null
+      end: null
+    - character: "Action"
+      performer: "Al De Sio"
+      person_id: "1559"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Lester James"
+      person_id: "66836"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby John"
+      performer: "Roger Le Page"
+      person_id: "95410"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -509,6 +569,30 @@ people:
       role: "Music Orchestrator"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Alfonso Cavaliere"
+      person_id: "2838"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -517,6 +601,10 @@ people:
       role: "source material (based on concept)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "assistant to the director"
       name: "Gerald Freedman"
@@ -561,6 +649,14 @@ people:
       role: "Assistant to the Director"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Wallace Seibert"
+      person_id: "108849"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -589,6 +685,18 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -602,6 +710,9 @@ people:
     - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "assistant stage manager"
       name: "Arthur Rubin"
@@ -848,16 +959,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | A-Rab | Barry Burns | Understudy/Swing |
 | Action | Vince Baggetta | Understudy/Swing |
+| Action | Al De Sio | Understudy/Swing |
+| Action | Eddie Gasper | Understudy/Swing |
 | Anita; Rosalia | Genii Prior | Understudy/Swing |
 | Anybodys | Sandy Leeds | Understudy/Swing |
 | Anybodys; Maria | Judy Aldene | Understudy/Swing |
 | Baby John | Sterling Clark | Understudy/Swing |
+| Baby John | Roger Le Page | Understudy/Swing |
+| Bernardo | Carmine Terra | Understudy/Swing |
 | Bernardo | Ben Vargas | Understudy/Swing |
 | Big Deal | Eddie Miller | Understudy/Swing |
 | Chino | Marc Scott | Understudy/Swing |
 | Doc; Schrank | Ross Hertz | Understudy/Swing |
 | Gladhand; Krupke | Larry Pool | Understudy/Swing |
+| Krupke, Gladhand | John Armstrong | Understudy/Swing |
+| Krupke, Gladhand | Arthur Rubin | Understudy/Swing |
+| Maria | Jan Canada | Understudy/Swing |
+| Riff | Doug Clarke | Understudy/Swing |
 | Riff | Glenn Gibson | Understudy/Swing |
+| Tony | Donald Corby | Understudy/Swing |
+| Tony | Lester James | Understudy/Swing |
 | Tony | Robert Kole | Understudy/Swing |
 
 ## Cast Replacements
@@ -882,7 +1003,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Alfonso Cavaliere |
+| Composer | Leonard Bernstein |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrator | Irwin Kostal, Leonard Bernstein, Sid Ramin |
+| Music orchestrated by | Irwin Kostal, Leonard Bernstein, Sid Ramin |
 | Musical Director | Joseph Lewis |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
@@ -896,7 +1021,8 @@ No guest appearances recorded.
 | Assistant Dance Director | Howard Jeffrey |
 | Assistant to the Choreographer | Wallace Seibert |
 | Assistant to the Director | Gerald Freedman |
-| Choreographer | Jerome Robbins |
+| Assistant. to the Choreographer | Wallace Seibert |
+| Choreographer | Jerome Robbins, Peter Gennaro |
 | Co-Choreographer | Peter Gennaro |
 | Director | Jerome Robbins |
 | assistant dance director | Howard Jeffrey |
@@ -910,8 +1036,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -921,7 +1050,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Harold Prince, Robert E Griffith |
+| Producer | Harold Prince, Harold S Prince, Robert E Griffith |
 | producer | Harold S Prince |
 | producer (by arrangement with) | Roger L Stevens |
 
@@ -1002,3 +1131,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-story-winter-garden-theatre-vault-0000011562): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/west-side-story-2244): opening-night credits, orchestra and understudies.

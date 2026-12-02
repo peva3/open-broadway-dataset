@@ -290,6 +290,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "G-Man"
+      performer: "William Castleman"
+      person_id: "110373"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -347,6 +353,22 @@ people:
       person_id: "83569"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -408,6 +430,9 @@ people:
     - role: "Advertising"
       name: "Attisano Levine, Inc."
       person_id: "pbp-attisanolevineinc"
+    - role: "Assistant to the General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -576,6 +601,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Boris Kolenkhov; Mr. DePinna; Wilbur C. Henderson | Page Johnson | Understudy/Swing |
 | Donald | Wayne Elbert | Understudy/Swing |
 | Ed Carmichael; Tony Kirby | Orrin Reiley | Understudy/Swing |
+| G-Man | William Castleman | Understudy/Swing |
 | Gay Wellington; Mrs. Kirby; Olga; Penelope Sycamore | Frances Helm | Understudy/Swing |
 | Martin Vanderhof; Mr. Kirby; Paul Sycamore | William Cain | Understudy/Swing |
 | Rheba | Alyce Webb | Understudy/Swing |
@@ -608,9 +634,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 | wig designer | Paul Huntley |
@@ -630,6 +660,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Attisano Levine, Inc. |
 | Assistant Stage Manager | William Castleman |
+| Assistant to the General Manager | Susan Sampliner |
 | General Manager | The Kingwill Office |
 | Press Representative | Henry Luhrman Associates |
 | Production Stage Manager | Mitchell Erickson |
@@ -699,4 +730,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/you-cant-take-it-with-you-4215): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

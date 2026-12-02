@@ -133,6 +133,14 @@ people:
       role: "Lighting Design"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vic Symonds"
+      person_id: "107079"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -306,7 +314,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Vic Symonds |
+| Scenic Designer | Vic Symonds |
 | lighting designer | Will Steven Armstrong |
 | scenic designer | Vic Symonds |
 
@@ -372,3 +382,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rattle of a Simple Man](https://en.wikipedia.org/wiki/Rattle_of_a_Simple_Man) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/rattle-of-a-simple-man-3005): opening-night credits, orchestra and understudies.

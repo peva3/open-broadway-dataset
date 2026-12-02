@@ -310,6 +310,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Linda Gabler"
+      person_id: "67746"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rod McCune"
+      person_id: "95264"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jim T Ruttman"
+      person_id: "55571"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David A. Wood"
+      person_id: "pbp-davidawood"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Valerie Wright"
+      person_id: "106637"
+      covers: null
+      start: null
+      end: null
+    - character: "Meg Boyd"
+      performer: "Meg Bussert"
+      person_id: "77939"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Hardy"
+      performer: "David Elder"
+      person_id: "21698"
+      covers: null
+      start: null
+      end: null
+    - character: "Van Buren, Welch, Joe Boyd"
+      performer: "Allen Fitzpatrick"
+      person_id: "3761"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Hardy"
+      performer: "Troy Britton Johnson"
+      person_id: "106226"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister"
+      performer: "Roxie Lucas"
+      person_id: "96470"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola, Gloria Thorpe"
+      performer: "Malinda Shaffer"
+      person_id: "71804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -353,8 +419,40 @@ people:
       role: "Vocal Arrangements"
       name: "James Raitt"
       person_id: "52064"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Douglas Besterman"
+      person_id: "25634"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "James Raitt"
+      person_id: "52064"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Douglass Wallop"
+      person_id: "25773"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "Douglass Wallop"
       person_id: "25773"
     - department: "direction"
@@ -437,6 +535,34 @@ people:
       role: "Associate Lighting Designer"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -507,6 +633,9 @@ people:
     - role: "Original Producer"
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
+    - role: "Producer"
+      name: "The Frankel-Viertel-Baruch Group"
+      person_id: "ibdbp-thefrankelviertelbaruchgroup"
   crew:
     - role: "national press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -571,6 +700,15 @@ people:
     - role: "Company Manager"
       name: "Bruce Kagel"
       person_id: "13194"
+    - role: "Assistant Stage Manager"
+      name: "Cosmo P. Hanson"
+      person_id: "ibdbp-cosmophanson"
+    - role: "National Press Representative"
+      name: "Peter Cromarty & Company"
+      person_id: "ibdbp-petercromartycompany"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "french horn"
       performer: "Ann Yarbrough"
@@ -739,6 +877,22 @@ people:
     - instrument: "Violin"
       performer: "Elizabeth Chang"
       person_id: "pbp-elizabethchang"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Kenneth Hitchcock"
+      person_id: "ibdbp-kennethhitchcock"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Drums"
+      performer: "Raymond Marchica"
+      person_id: "91756"
+      chair: null
+    - instrument: "Pianos by"
+      performer: "Baldwin"
+      person_id: "80500"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1363,10 +1517,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1443,13 +1597,24 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Applegate | Patrick Quinn | Understudy/Swing |
 | Joe Boyd; Van Buren; Welch | Scott Robertson | Understudy/Swing |
+| Joe Hardy | Troy Britton Johnson | Understudy/Swing |
+| Joe Hardy | David Elder | Understudy/Swing |
 | Joe Hardy | John Ganun | Understudy/Swing |
 | Joe Hardy | Michael Berresse | Understudy/Swing |
+| Lola | Valerie Wright | Understudy/Swing |
 | Lola | Nancy Ticotin | Understudy/Swing |
+| Lola, Gloria Thorpe | Malinda Shaffer | Understudy/Swing |
+| Meg Boyd | Meg Bussert | Understudy/Swing |
 | Meg Boyd | Paula Leggett Chase | Understudy/Swing |
 | Sister | Amy Ryder | Understudy/Swing |
+| Sister | Roxie Lucas | Understudy/Swing |
 | Swing | Mark Santoro | Understudy/Swing |
 | Swing; Gloria Thorpe | Robyn Peterman | Understudy/Swing |
+| Understudy/Swing | Jim T Ruttman | Understudy/Swing |
+| Understudy/Swing | Linda Gabler | Understudy/Swing |
+| Understudy/Swing | Rod McCune | Understudy/Swing |
+| Understudy/Swing | David A. Wood | Understudy/Swing |
+| Van Buren, Welch, Joe Boyd | Allen Fitzpatrick | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1487,9 +1652,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | David Chase, Robert Hirschhorn |
+| Composer | Jerry Ross, Richard Adler |
+| Lyricist | Jerry Ross, Richard Adler |
 | Music Orchestrations | Doug Besterman |
+| Music orchestrated by | Douglas Besterman |
 | Musical Director | David Chase |
 | Vocal Arrangements | James Raitt |
+| Vocal arrangements by | James Raitt |
 | dance music arranger | Tom Fay |
 | lyricist | Jerry Ross |
 | musical director | David Chase |
@@ -1512,13 +1681,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Susan A White |
 | Associate Lighting Designer | Susan A White |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | associate lighting designer | Susan A White |
 | costume designer | David C Woolard |
 | hair designer | J Roy Helland |
@@ -1532,7 +1708,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Andrea Pines, Jennifer Manocherian, Jonathan Pillot, Julian Schlossberg, Mark Balsam, Meyer Ackerman, TDI Inc, Thomas Hall, Workin' Man Films, Inc. |
 | Original Producer | The Old Globe Theatre |
-| Producer | Andrea Nasher, Dan Markley, Fred H. Krones, Julie Ross, Kevin McCollum, Mitchell Maxwell, Paula Heil Fisher, PolyGram Diversified Entertainment, The RFBV Group, Victoria Maxwell |
+| Producer | Andrea Nasher, Dan Markley, Fred H. Krones, Julie Ross, Kevin McCollum, Mitchell Maxwell, Paula Heil Fisher, PolyGram Diversified Entertainment, The Frankel-Viertel-Baruch Group, The RFBV Group, Victoria Maxwell |
 | associate producer | Julian Schlossberg |
 | producer (in association with) | Alan J Schuster |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1541,13 +1717,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | James Mountcastle, Peter Hanson |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | Cosmo P. Hanson, James Mountcastle, Peter Hanson |
 | Associate General Manager | Susan Sampliner |
 | Casting | Jay Binder |
 | Company Manager | Bruce Kagel, Robb Lady |
 | General Manager | Charlotte W Wilcox |
-| National Press Representative | Peter Cromarty |
+| National Press Representative | Peter Cromarty, Peter Cromarty & Company |
 | Production Stage Manager | Douglas Pagliotti, Maureen F Gibson |
 | Stage Manager | Peter Hanson |
 | advertising | Inc. Serino Coyne |
@@ -1567,13 +1743,14 @@ No guest appearances recorded.
 | Bass | Ronald Raffio |
 | Bass Trombone | Jack Schatz |
 | Cello | Sarah Carter |
-| Drums | Martin Fischer, Ray Marchica |
+| Drums | Martin Fischer, Ray Marchica, Raymond Marchica |
 | French Horn | Ann Yarbrough |
 | Harp | Kathryn Easter |
 | Keyboard 2 | Nancy Blair Wolfe |
 | Percussion | Ian Finkel, Ian Finkle |
 | Piano | David Chase, Robert Hirschhorn |
-| Reeds | Edward Joffe, Frank Santagata, Ken Hitchcock, Lawrence Feldman, Rick Centalonza, Rodger Rosenberg, William Meade |
+| Pianos by | Baldwin |
+| Reeds | Edward Joffe, Frank Santagata, Ken Hitchcock, Kenneth Hitchcock, Lawrence Feldman, Rick Centalonza, Rodger Rosenberg, Roger Rosenberg, William Meade |
 | Trombone | Dale Kirkland, Keith O'Quinn, Randall Andos |
 | Trumpet | Danny Cahn, David Stahl, Steve Guttman |
 | Violin | Carlos Villa, David Niwa, Elizabeth Chang, Rebekah Johnson |
@@ -1690,6 +1867,7 @@ Back at home, Joe rushes into …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Damn Yankees](https://en.wikipedia.org/wiki/Damn_Yankees) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/damn-yankees-4595): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

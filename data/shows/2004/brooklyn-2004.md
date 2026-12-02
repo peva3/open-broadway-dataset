@@ -166,6 +166,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Romelda T. Benjamin"
+      person_id: "pbp-romeldatbenjamin"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott Foster"
+      person_id: "pbp-scottfoster"
+      covers: null
+      start: null
+      end: null
+    - character: "Taylor Collins"
+      performer: "Lee Morgan"
+      person_id: "65683"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooklyn, Faith"
+      performer: "Sara Schmidt"
+      person_id: "98662"
+      covers: null
+      start: null
+      end: null
+    - character: "Taylor Collins, Street Singer"
+      performer: "Will Swenson"
+      person_id: "110052"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooklyn, Paradice, Faith"
+      performer: "Shelley Thomas"
+      person_id: "99720"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -197,10 +233,38 @@ people:
       role: "Musical Supervisor"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "music"
+      role: "Composer"
+      name: "Mark Schoenfeld"
+      person_id: "74793"
+    - department: "music"
+      role: "Composer"
+      name: "Barri McPherson"
+      person_id: "pbp-barrimcpherson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mark Schoenfeld"
+      person_id: "74793"
+    - department: "music"
+      role: "Lyricist"
+      name: "Barri McPherson"
+      person_id: "pbp-barrimcpherson"
+    - department: "music"
+      role: "Orchestrator"
+      name: "John McDaniel"
+      person_id: "58107"
     - department: "writing"
       role: "bookwriter"
       name: "Mark Schoenfeld"
       person_id: "74793"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mark Schoenfeld"
+      person_id: "74793"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Barri McPherson"
+      person_id: "pbp-barrimcpherson"
     - department: "direction"
       role: "associate director"
       name: "Coy Middlebrook"
@@ -305,6 +369,46 @@ people:
       role: "Assistant Lighting Design"
       name: "John Viesta"
       person_id: "58736"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Randall Parsons"
+      person_id: "91301"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mark Erbaugh"
+      person_id: "pbp-markerbaugh"
+    - department: "design"
+      role: "Hair and Makeup Design"
+      name: "Justen M Brosnan"
+      person_id: "61554"
+    - department: "design"
+      role: "Associate Lighting Designer / Automated Lights"
+      name: "Warren Flynn"
+      person_id: "109503"
   producers:
     - role: "producer (in association with)"
       name: "Dallas Summer Musicals"
@@ -372,6 +476,12 @@ people:
     - role: "Associate Producer"
       name: "Cathy Pinsky"
       person_id: "pbp-cathypinsky"
+    - role: "Producer"
+      name: "Producers Four (Benjamin Mordecai, Robert G. Bartner, Brian Brolly, Michael A. Jenkins)"
+      person_id: "ibdbp-producersfourbenjaminmordecairobertgbartnerbrianbrollymichae"
+    - role: "Coordinating Producer"
+      name: "Lauren Doll"
+      person_id: "65066"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -445,6 +555,30 @@ people:
     - role: "Stage Manager"
       name: "Jennifer Marik"
       person_id: "54568"
+    - role: "General Manager"
+      name: "WWE"
+      person_id: "ibdbp-wwe"
+    - role: "Assistant Stage Manager"
+      name: "Thomas Gates"
+      person_id: "104480"
+    - role: "Casting"
+      name: "Dave Clemmons Casting"
+      person_id: "21396"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Web Design/Internet Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Web Design/Internet Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Web Design/Internet Marketing"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
   orchestra:
     - instrument: "cello"
       performer: "Clay C Ruede"
@@ -848,11 +982,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Brooklyn, Faith | Sara Schmidt | Understudy/Swing |
+| Brooklyn, Paradice, Faith | Shelley Thomas | Understudy/Swing |
 | Brooklyn; Faith | Caren Lyn Manuel | Understudy/Swing |
 | Paradice | Haneefah Wood | Understudy/Swing |
 | Swing; Brooklyn; Faith | Julie Reiber | Understudy/Swing |
 | Swing; Street Singer | Horace V Rogers | Understudy/Swing |
 | Swing; Taylor Collins | Manoel Felciano | Understudy/Swing |
+| Taylor Collins | Lee Morgan | Understudy/Swing |
+| Taylor Collins, Street Singer | Will Swenson | Understudy/Swing |
+| Understudy/Swing | Romelda T. Benjamin | Understudy/Swing |
+| Understudy/Swing | Scott Foster | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -874,10 +1014,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Daniel A Weiss |
+| Composer | Barri McPherson, Mark Schoenfeld |
 | Conductor | James Sampliner |
+| Lyricist | Barri McPherson, Mark Schoenfeld |
 | Music Orchestrations | John McDaniel |
 | Musical Director | James Sampliner |
 | Musical Supervisor | John McDaniel |
+| Orchestrator | John McDaniel |
 | musical director | James Sampliner |
 | orchestrator | John McDaniel |
 
@@ -898,13 +1041,21 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Katherine Hampton Noland |
 | Assistant Lighting Design | John Viesta |
+| Assistant Scenic Design | Mark Erbaugh, Randall Parsons |
 | Assistant Set Designer | Mark Erbaugh, Randall Parsons |
 | Associate Lighting Design | Warren Flynn |
+| Associate Lighting Designer / Automated Lights | Warren Flynn |
+| Associate Scenic Design | Tobin Ost |
 | Costume Design | Tobin Ost |
+| Costume Designer | Tobin Ost |
 | Hair & Makeup Design | Justen M Brosnan |
+| Hair and Makeup Design | Justen M Brosnan |
 | Lighting Design | Michael Gilliam |
+| Lighting Designer | Michael Gilliam |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | Jonathan Deans, Peter Hylenski |
+| Sound Designer | Jonathan Deans, Peter Hylenski |
 | assistant costume designer | Katherine Hampton Noland |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Randall Parsons |
@@ -922,7 +1073,8 @@ No guest appearances recorded.
 | Associate Producer | Cathy Pinsky, Charlie Maffei, Douglas R. Feurring, Gary Maffei, Jonathan Pinsky, Ken Denison |
 | Co-Producer | Dallas Summer Musicals, Danny Seraphine, Rick Wolkenberg, Robert G Bartner |
 | Co-Producers | Sibling Entertainment |
-| Producer | Gutterman Productions, Jeff Calhoun, John McDaniel, Leiter /Levine, Producers Four, Scott Prisand |
+| Coordinating Producer | Lauren Doll |
+| Producer | Gutterman Productions, Jeff Calhoun, John McDaniel, Leiter /Levine, Producers Four, Producers Four (Benjamin Mordecai, Robert G. Bartner, Brian Brolly, Michael A. Jenkins), Scott Prisand |
 | associate producer | Jonathan Pinsky |
 | coordinating producer | Lauren Doll |
 | producer | Gutterman Productions |
@@ -932,16 +1084,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | Thomas J Gates |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Thomas Gates, Thomas J Gates |
 | Associate Company Manager | Charlissa Jackson |
-| Casting | Dave Clemmons |
+| Casting | Dave Clemmons, Dave Clemmons Casting |
 | Company Manager | Seth Marquette |
-| General Manager | Ken Denison |
+| General Manager | Ken Denison, WWE |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Kimberly Russell |
 | Stage Manager | Jason Trubitt, Jennifer Marik |
+| Web Design/Internet Marketing | Damian Bazadona, Ian Bennett, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Thomas Gates |
 | associate company manager | Charlissa Jackson |
@@ -1043,4 +1196,5 @@ Once upon a time, a famous young Parisian came to America to search for the Fath
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brooklyn (musical)](https://en.wikipedia.org/wiki/Brooklyn_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brooklyn-plymouth-theatre-vault-0000009544): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/brooklyn-383057): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -133,6 +133,10 @@ people:
       role: "Incidental Music"
       name: "Harold J Rome"
       person_id: "43326"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Harold Rome"
+      person_id: "43412"
     - department: "writing"
       role: "playwright"
       name: "Peter Ustinov"
@@ -147,6 +151,10 @@ people:
       person_id: "39348"
     - department: "direction"
       role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Director"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -165,6 +173,14 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Denis Malclés"
+      person_id: "22944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "assistant to the producer"
       name: "David M Pelham"
@@ -175,6 +191,9 @@ people:
     - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Assistant to the Producer"
+      name: "David M Pelham"
+      person_id: "22018"
   crew:
     - role: "press representative"
       name: "Bernard Simon"
@@ -236,6 +255,12 @@ people:
     - role: "Press Representative"
       name: "Bernard Simon"
       person_id: "9686"
+    - role: "General Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - role: "General Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -427,12 +452,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Harold J Rome |
+| Incidental music by | Harold Rome |
 | composer (incidental music) | Harold Rome |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | George S Kaufman |
 | Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
@@ -441,7 +468,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Scenic Design | Jean Denis Malclés |
+| Scenic Designer | Denis Malclés |
 | costume designer | Helene Pons |
 | scenic designer | Denis Malclés |
 
@@ -449,6 +478,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | David M Pelham |
 | Producer | David Merrick |
 | assistant to the producer | David M Pelham |
 | producer | David Merrick |
@@ -459,7 +489,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Paul Groll, Sam Font, Vince McKnight |
 | General Manager | Jack Schlissel |
-| General Press Representative | Bob Ullman, Harvey B Sabinson, Samuel Friedman, Shirley Herz |
+| General Press Representative | Bob Ullman, Harvey B Sabinson, Robert Ullman, Samuel Friedman, Samuel J Friedman, Shirley Herz |
 | Press Representative | Bernard Simon, David Powers, Frank Goodman |
 | Production Stage Manager | Joseph Olney |
 | Stage Manager | Ben Janney, Wood Romoff |
@@ -521,4 +551,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romanoff and Juliet (play)](https://en.wikipedia.org/wiki/Romanoff_and_Juliet_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/romanoff-and-juliet-2645): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

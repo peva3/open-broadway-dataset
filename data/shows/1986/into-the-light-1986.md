@@ -297,8 +297,28 @@ people:
       role: "Musical Supervisor"
       name: "Stan Sheldone"
       person_id: "100811"
+    - department: "music"
+      role: "Composer"
+      name: "Lee Holdridge"
+      person_id: "65630"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Forster"
+      person_id: "57471"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ira Hearshen"
+      person_id: "48357"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Al Cavaliere"
+      person_id: "1549"
     - department: "writing"
       role: "bookwriter"
+      name: "Jeff Tambornino"
+      person_id: "54234"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jeff Tambornino"
       person_id: "54234"
     - department: "direction"
@@ -329,6 +349,10 @@ people:
       role: "Assistant Choreographer"
       name: "Ron Chisholm"
       person_id: "95606"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Mary Dierson"
+      person_id: "75703"
     - department: "design"
       role: "settings/projections"
       name: "Hervig Libowitzky"
@@ -367,6 +391,34 @@ people:
       person_id: "61830"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hervig Libowitzky"
+      person_id: "46910"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Karen Roston"
+      person_id: "61830"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Hervig Libowitzky"
+      person_id: "46910"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Mann"
       person_id: "50460"
   producers:
@@ -431,6 +483,12 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "Company Manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "General Press Representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,7 +647,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Al Cavaliere |
+| Composer | Lee Holdridge |
+| Lyricist | John Forster |
 | Music Orchestrations | Ira Hearshen |
+| Music orchestrated by | Ira Hearshen |
 | Musical Director | Peter Howard |
 | Musical Supervisor | Stan Sheldone |
 | assistant conductor | Al Cavaliere |
@@ -604,6 +666,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Ron Chisholm |
+| Assistant to the Director | Mary Dierson |
 | Choreographer | Mary Jane Houdina |
 | Director | Michael Maurer |
 | assistant choreographer | Ron Chisholm |
@@ -616,10 +679,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Karen Roston |
+| Costume Designer | Karen Roston |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Projection Design | Hervig Libowitzky, Neil Peter Jampolis |
+| Projection Designer | Hervig Libowitzky, Neil Peter Jampolis |
 | Scenic Design | Hervig Libowitzky, Neil Peter Jampolis |
+| Scenic Designer | Hervig Libowitzky, Neil Peter Jampolis |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Karen Roston |
 | settings/projections | Hervig Libowitzky |
 | special effects designer (laser effects) | Marilyn Lowey |
@@ -638,9 +706,9 @@ No guest appearances recorded.
 | Advertising | Fisher / LeDonne / Wilner |
 | Assistant Stage Manager | Paul Reid Roman |
 | Casting | Dennis D'Amico |
-| Company Manager | Mitzi C Harder |
+| Company Manager | Mitzi C Harder, Mitzi Harder |
 | General Manager | Darwall Associates |
-| General Press Representative | The Jacksina Company, Inc. |
+| General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Steven Shaw |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -710,4 +778,5 @@ A physicist from Los Alamos, James Prescott is attempting to prove (or disprove)
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Into the Light (musical)](https://en.wikipedia.org/wiki/Into_the_Light_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/into-the-light-4428): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

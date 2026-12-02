@@ -102,6 +102,10 @@ people:
       role: "Lighting Design"
       name: "Paul Whitaker"
       person_id: "88085"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Whitaker"
+      person_id: "88085"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -116,6 +120,9 @@ people:
     - role: "Casting"
       name: "Telsey + Company"
       person_id: "103384"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -236,6 +243,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Paul Whitaker |
+| Lighting Designer | Paul Whitaker |
 | lighting designer | Paul Whitaker |
 
 ## Producing and Management
@@ -249,7 +257,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Telsey + Company |
+| Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | casting | Inc. Bernard Telsey Casting |
 
 ## Orchestra
@@ -296,3 +304,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/escape-6-ways-to-get-away-1-391487): opening-night credits, orchestra and understudies.

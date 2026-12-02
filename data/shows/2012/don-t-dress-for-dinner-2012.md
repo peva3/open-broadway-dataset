@@ -98,6 +98,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Robert"
+      performer: "Timothy McGeever"
+      person_id: "ibdbp-timothymcgeever"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -113,6 +119,10 @@ people:
       role: "Adaptation"
       name: "Robin Hawdon"
       person_id: "95134"
+    - department: "writing"
+      role: "Writer"
+      name: "Marc Camoletti"
+      person_id: "71989"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -165,6 +175,14 @@ people:
       role: "Roundabout Associate Managing Director"
       name: "Greg Backstrom"
       person_id: "41875"
+    - department: "direction"
+      role: "Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "Thomas Mygatt"
+      person_id: "pbp-thomasmygatt"
     - department: "design"
       role: "sound designer"
       name: "David Van+Tieghem"
@@ -221,6 +239,42 @@ people:
       role: "Associate Sound Designer"
       name: "David Sanderson"
       person_id: "22248"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Dave Sanderson"
+      person_id: "21446"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -283,6 +337,30 @@ people:
     - role: "Stage Manager"
       name: "Davin De Santis"
       person_id: "pbp-davindesantis"
+    - role: "General Manager, American Airlines Theatre"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Casting"
+      name: "Laura Stanczyk C.S.A."
+      person_id: "65014"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -463,10 +541,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -518,6 +596,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bernard; George | James Andrew O'Connor | Understudy/Swing |
 | Jacqueline; Suzette; Suzanne | Frances Mercanti Anthony | Understudy/Swing |
 | Robert | Tom Galantich | Understudy/Swing |
+| Robert | Timothy McGeever | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -537,6 +616,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director | Scott Ellis |
 | Assistant Director | Jessica Creane |
 | Director | John Tillinger |
 | Fight Director | Thomas Schall |
@@ -546,6 +626,7 @@ No music credits recorded.
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
 | Roundabout Director of Marketing & Sales Promotion | Thomas Mygatt |
+| Roundabout Director of Marketing and Sales Promotion | Thomas Mygatt |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -555,16 +636,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Design | Dave Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | costume designer | Jess Goldstein |
 | lighting designer | Ken Billington |
 | set designer | John Lee Beatty |
@@ -581,13 +671,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan, Laura Stanczyk, Stephen Kopel |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Laura Stanczyk, Laura Stanczyk C.S.A., Stephen Kopel |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Denise Cooper |
+| General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Barclay Stiff |
 | Properties Supervisor | Peter Sarafin |
 | Roundabout General Manager | Sydney Beers |
@@ -666,6 +758,7 @@ After Bernard and Jacqueline go to bed, Suzanne visits Robert's bedroom, claims 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don't Dress for Dinner](https://en.wikipedia.org/wiki/Don%27t_Dress_for_Dinner) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dont-dress-for-dinner-491120): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

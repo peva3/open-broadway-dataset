@@ -212,6 +212,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Pearl Krabs"
+      performer: "Jai'len Christine Li Josey"
+      person_id: "pbp-jailenchristinelijosey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Narrator Recorded voice only"
+      performer: "Tom Kenny"
+      person_id: "pbp-tomkenny"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Larry the Lobster"
+      performer: "Allan K. Washington"
+      person_id: "pbp-allankwashington"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Squidward Q. Tentacles"
       performer: "Alex Gibson"
@@ -273,6 +294,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jordan Grubb"
+      person_id: "59255"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Allysa Shorte"
+      person_id: "3906"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Phil Sloves"
+      person_id: "pbp-philsloves"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldon Plankton"
+      performer: "Brandon Espinoza"
+      person_id: "12649"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -292,6 +337,22 @@ people:
       role: "Music Director"
       name: "Julie McBride"
       person_id: "61218"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julie McBride"
+      person_id: "61218"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kyle Jarrow"
+      person_id: "64270"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -318,6 +379,14 @@ people:
       person_id: "74743"
     - department: "direction"
       role: "\"When the Going Gets Tough\" Assistant Choreographer"
+      name: "Jon Rua"
+      person_id: "59062"
+    - department: "direction"
+      role: "Director"
+      name: "Tina Landau"
+      person_id: "105133"
+    - department: "direction"
+      role: "'When the Going Gets Tough' Assistant Choreographer"
       name: "Jon Rua"
       person_id: "59062"
     - department: "design"
@@ -416,6 +485,86 @@ people:
       role: "Assistant Makeup Designer"
       name: "Valeria Kole"
       person_id: "pbp-valeriakole"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peter Nigrini"
+      person_id: "89359"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Meredith Ries"
+      person_id: "ibdbp-meredithries"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "David Bengali"
+      person_id: "pbp-davidbengali"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Ted Boyce-Smith"
+      person_id: "pbp-tedboycesmith"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Samantha Figueroa"
+      person_id: "pbp-samanthafigueroa"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Johnson"
+      person_id: "ibdbp-patrickjohnson"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Barbara Samuels"
+      person_id: "pbp-barbarasamuels"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tracy Cowit"
+      person_id: "pbp-tracycowit"
+    - department: "design"
+      role: "Assistant Makeup Design by"
+      name: "Valeria Kole"
+      person_id: "pbp-valeriakole"
   producers:
     - role: "producer"
       name: "Kelp On The Road"
@@ -438,6 +587,9 @@ people:
     - role: "Executive Producer"
       name: "Susan Vargo"
       person_id: "102215"
+    - role: "Producer"
+      name: "Sony Music Masterworks"
+      person_id: "pbp-sonymusicmasterworks"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -514,6 +666,21 @@ people:
     - role: "Press Representative"
       name: "Adriana Douzos"
       person_id: "pbp-adrianadouzos"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Julia Jones"
+      person_id: "ibdbp-juliajones"
+    - role: "Casting"
+      name: "Patrick Goodwin C.S.A."
+      person_id: "87185"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Keyboard"
       performer: "Julie McBride"
@@ -598,6 +765,22 @@ people:
     - instrument: "Assistant Keyboard Programmer"
       performer: "Jeremy King"
       person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Violin"
+      performer: "Matt Lehmann"
+      person_id: "ibdbp-mattlehmann"
+      chair: null
+    - instrument: "Viola"
+      performer: "Rob Taylor"
+      person_id: "93628"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1873,10 +2056,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1914,6 +2097,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Larry the Lobster | Allan K. Washington |
+| Broadway debut Pearl Krabs | Jai'len Christine Li Josey |
 | Ensemble | Stephanie Hsu |
 | Ensemble | Vasthy Mompoint |
 | Ensemble | Brynn Williams |
@@ -1934,6 +2119,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Oneika Phillips |
 | Ensemble | Robert Taylor Jr. |
 | Eugene Krabs | Brian Ray Norris |
+| French Narrator Recorded voice only | Tom Kenny |
 | Patrick Star | Danny Skinner |
 | Performer | Alex Gibson |
 | Sandy Cheeks | Lilli Cooper |
@@ -1949,6 +2135,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Patrick Star | Brian Ray Norris | Understudy/Swing |
 | Sandy Cheeks | Vasthy Mompoint | Understudy/Swing |
+| Sheldon Plankton | Brandon Espinoza | Understudy/Swing |
 | Sheldon Plankton | Allan K. Washington | Understudy/Swing |
 | SpongeBob SquarePants | Curtis Holbrook | Understudy/Swing |
 | Squidward Q. Tentacles | JC Schuster | Understudy/Swing |
@@ -1957,6 +2144,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Sandy Cheeks | Brynn Williams | Understudy/Swing |
 | Swing; SpongeBob SquarePants; Eugene Krabs | Jesse JP Johnson | Understudy/Swing |
 | Swing; Squidward Q. Tentacles | Alex Gibson | Understudy/Swing |
+| Understudy/Swing | Allysa Shorte | Understudy/Swing |
+| Understudy/Swing | Jordan Grubb | Understudy/Swing |
+| Understudy/Swing | Phil Sloves | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1979,6 +2169,9 @@ No guest appearances recorded.
 | Associate Conductor | Marco Paguia |
 | Conductor | Julie McBride |
 | Music Director | Julie McBride |
+| Music orchestrated by | Tom Kitt |
+| Musical Director | Julie McBride |
+| Musical Supervisor | Tom Kitt |
 | Orchestrations | Tom Kitt |
 
 ## Direction and Choreography
@@ -1986,10 +2179,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "When the Going Gets Tough" Assistant Choreographer | Jon Rua |
+| 'When the Going Gets Tough' Assistant Choreographer | Jon Rua |
 | Associate Choreographer | Lou Castro |
 | Associate Director | Kenneth Ferrone |
 | Choreographer | Christopher Gattelli |
 | Choreography Consultant | Mark Myars |
+| Director | Tina Landau |
 | choreographer | Christopher Gattelli |
 | director | Tina Landau |
 
@@ -1997,23 +2192,41 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Johnson |
 | Assistant Costume Designer | Patrick M. Johnson |
+| Assistant Lighting Design | Barbara Samuels, Ken Elliott |
 | Assistant Lighting Designer | Barbara Samuels, Ken Elliott |
+| Assistant Makeup Design by | Valeria Kole |
 | Assistant Makeup Designer | Valeria Kole |
+| Assistant Scenic Design | Tim McMath |
 | Assistant Scenic Designer | Tim McMath |
+| Assistant Sound Design | Tracy Cowit |
 | Assistant Sound Designer | Tracy Cowit |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Hair Design | Samantha Figueroa |
 | Associate Hair Designer | Samantha Figueroa |
+| Associate Lighting Design | Jake DeGroot |
 | Associate Lighting Designer | Jake DeGroot |
+| Associate Projection Design | David Bengali, Ted Boyce-Smith |
 | Associate Projection Designer | David Bengali, Ted Boyce-Smith |
+| Associate Scenic Design | Meredith Ries |
 | Associate Scenic Designer | Meredith B. Ries |
+| Associate Sound Design | Drew Levy |
 | Associate Sound Designer | Drew Levy |
+| Costume Designer | David Zinn |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair Designer | Charles G LaPointe |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Projection Design | Peter Nigrini |
+| Projection Designer | Peter Nigrini |
 | Scenic & Costume Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | Walter Trarbach |
+| Sound Designer | Walter Trarbach |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Kevin Adams |
 | projection designer | Peter Nigrini |
@@ -2025,7 +2238,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Susan Vargo |
-| Producer | Kelp On The Road, Nickelodeon, SonyATV+Music+Publishing, The Araca Group |
+| Producer | Kelp On The Road, Nickelodeon, Sony Music Masterworks, SonyATV+Music+Publishing, The Araca Group |
 | executive producer | Susan Vargo |
 | producer | Kelp On The Road |
 
@@ -2037,14 +2250,16 @@ No guest appearances recorded.
 | Assistant Company Manager | Justin Gleiberman |
 | Assistant Stage Manager | David Sugarman, Joe Bowerman, Lizzy Lee, Lou Castro, Mary Macleod |
 | Associate Company Manager | Justin Gleiberman |
-| Casting | Patrick Goodwin, Telsey + Company |
+| Casting | Patrick Goodwin, Patrick Goodwin C.S.A., Telsey + Company |
 | Company Manager | Penelope Daulton |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | Aperture Public Relations |
 | Initial Development Casting | Calleri Casting |
 | Marketing | On the Rialto |
-| Press Representative | Adriana Douzos, Amy Kass, Chris Boneau, Melissa Cohen |
+| Press Representative | Adriana Douzos, Amy Kass, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen |
+| Production Manager | Juniper Street Productions |
 | Production Properties Supervisor | Buist Bickley |
-| Production Stage Manager | Julia P Jones |
+| Production Stage Manager | Julia Jones, Julia P Jones |
 | Stage Manager | Lizzy Lee, Mary Macleod, Matthew Lacey |
 | casting | Patrick Goodwin |
 | general manager | 321 Theatrical Management |
@@ -2060,6 +2275,7 @@ No guest appearances recorded.
 | Concertmaster | Sylvia D'Avanzo |
 | Drums | Damien Bassman |
 | Foley Artist/Percussion | Mike Dobson |
+| Guitar | Nate Brown, Sean Driscoll |
 | Guitar/Keyboard | Matt Hinkley |
 | Guitars | Nate Brown, Sean Driscoll |
 | Keyboard | Julie McBride, Marco Paguia |
@@ -2067,8 +2283,8 @@ No guest appearances recorded.
 | Reeds | Aaron Heick, Dave Noland |
 | Trombone | Mike Davis |
 | Trumpet | John Chudoba |
-| Viola | Orlando Wells, Robert Taylor |
-| Violin | Katherine Livolsi-Landau, Matthew Lehmann |
+| Viola | Orlando Wells, Rob Taylor, Robert Taylor |
+| Violin | Katherine Livolsi-Landau, Matt Lehmann, Matthew Lehmann |
 
 ## Other Credits
 
@@ -2243,5 +2459,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [SpongeBob SquarePants (musical)](https://en.wikipedia.org/wiki/SpongeBob_SquarePants_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spongebobopening): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spongebob-squarepants-515039): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

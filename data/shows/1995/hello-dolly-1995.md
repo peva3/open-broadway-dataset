@@ -549,6 +549,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Dolly Gallagher Levi"
+      performer: "Florence Lacey"
+      person_id: "34118"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -596,6 +602,18 @@ people:
       role: "Musical Supervisor"
       name: "Tim Stella"
       person_id: "105001"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
@@ -604,6 +622,10 @@ people:
       role: "source material (based on play)"
       name: "Thornton Wilder"
       person_id: "104851"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "choreographer"
       name: "Lee Roy Reams"
@@ -632,6 +654,10 @@ people:
       role: "Associate Choreographer"
       name: "Bill Bateman"
       person_id: "11036"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Matthew A. Sipress"
+      person_id: "pbp-matthewasipress"
     - department: "design"
       role: "assistant costume designer"
       name: "Gregory Gale"
@@ -696,6 +722,34 @@ people:
       role: "Assistant Lighting Designer"
       name: "Laura Manteuffel"
       person_id: "64964"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Bixby"
+      person_id: "59098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Miss Channing's wigs by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Kevin Maybee"
+      person_id: "63675"
   producers:
     - role: "producer"
       name: "Jon B Platt"
@@ -712,6 +766,9 @@ people:
     - role: "Producer"
       name: "Jon B Platt"
       person_id: "59009"
+    - role: "Producer"
+      name: "Magic Promotions & Theatricals"
+      person_id: "ibdbp-magicpromotionstheatricals"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -770,6 +827,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "violin"
       performer: "Carlos Villa"
@@ -882,6 +948,10 @@ people:
     - instrument: "Violin"
       performer: "Claudia Hafer Tondi"
       person_id: "18840"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steven Bargonetti"
+      person_id: "ibdbp-stevenbargonetti"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1146,6 +1216,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Irene Molloy | Mary Setrakian | Understudy/Swing |
 | Judge | Halden Michaels | Understudy/Swing |
 | Minnie Fay | Christine DeVito | Understudy/Swing |
+| Mrs. Dolly Gallagher Levi | Florence Lacey | Understudy/Swing |
 | Mrs. Rose | Milica Govich | Understudy/Swing |
 | Swing Dancer | Jennifer Joan Joy | Understudy/Swing |
 | Swing Dancer | John Salvatore | Understudy/Swing |
@@ -1165,7 +1236,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Richard Riskin |
+| Composer | Jerry Herman |
 | Conductor | Jack Everly |
+| Lyricist | Jerry Herman |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Jack Everly |
 | Musical Supervisor | Tim Stella |
 | Orchestrations | Philip J Lang |
@@ -1180,6 +1254,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Matthew A. Sipress |
 | Associate Choreographer | Bill Bateman |
 | Associate Director | Bill Bateman |
 | Choreographer | Lee Roy Reams |
@@ -1192,16 +1267,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Gregory Gale |
 | Assistant Lighting Designer | Benjamin Pearcy, Laura Manteuffel |
 | Associate Costume Design | Gregory Gale |
 | Associate Lighting Design | Jason Kantrowitz |
 | Associate Sound Design | Richard Dunning |
 | Costume Design | Jonathan Bixby |
+| Costume Designer | Jonathan Bixby |
 | Hair and Wig Design | Kevin Maybee |
+| Hair and Wig Design by | Kevin Maybee |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Miss Channing's Wigs | Paul Huntley |
+| Miss Channing's wigs by | Paul Huntley |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | assistant costume designer | Gregory Gale |
 | costume designer | Jonathan Bixby |
 | hair and wig designer | Kevin Maybee |
@@ -1212,21 +1294,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Jon B Platt, Magic Promotions and Theatricals, Manny Kladitis, PACE Theatrical Group, Inc. |
+| Producer | Jon B Platt, Magic Promotions & Theatricals, Magic Promotions and Theatricals, Manny Kladitis, PACE Theatrical Group, Inc. |
 | producer | Jon B Platt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Company Manager | John Salvatore |
 | Assistant Stage Manager | John Salvatore |
 | Casting | Mark Reiner |
 | Company Manager | Brig Berney |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | Marketing Consultant | McCabes |
-| Press Representative | Aperture Public Relations, Dennis Crowley |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Dennis Crowley |
 | Production Stage Manager | Thomas P Carr |
 | Stage Manager | Jim Semmelman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1245,7 +1327,7 @@ No guest appearances recorded.
 | Bass | Jeff Ganz |
 | Cello | Daniel D Miller, Ellen Westerman |
 | Drums | Joseph DeLuca |
-| Guitar | Steve Bargonetti |
+| Guitar | Steve Bargonetti, Steven Bargonetti |
 | Harp | Lise Nadeau |
 | Keyboard | Richard Riskin |
 | Percussion | Ian Finkel |
@@ -1331,5 +1413,6 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/hello-dolly-lunt-fontanne-theatre-vault-0000005017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-dolly-4308): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

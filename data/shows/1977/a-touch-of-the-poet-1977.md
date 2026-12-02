@@ -178,6 +178,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sara Melody"
+      performer: "Linda Martin"
+      person_id: "67790"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -217,6 +223,18 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -279,6 +297,18 @@ people:
     - role: "Advertising"
       name: "Matthew Serino &amp; Associates"
       person_id: "pbp-matthewserinoampassociates"
+    - role: "Production Stage Manager"
+      name: "Mitch Erickson"
+      person_id: "81165"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Advertising"
+      name: "Matthew Serino & Associates"
+      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -430,6 +460,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Jamie Cregan | Walter Flanagan | Understudy/Swing |
 | Mickey Maloy | Dermot McNamara | Understudy/Swing |
 | Paddy O'Dowd | John Handy | Understudy/Swing |
+| Sara Melody | Linda Martin | Understudy/Swing |
 | Sara Melody | Sara Martin | Understudy/Swing |
 
 ## Cast Replacements
@@ -456,8 +487,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | scenic designer | Ben Edwards |
 
@@ -473,14 +507,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
+| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
 | Casting Consultant | Marjorie Martin |
 | Company Manager | Malcolm Allen |
 | General Manager | Leonard A Mulhern |
 | General Press Representative | Seymour Krawitz |
 | Press | Louise Weiner Ment |
-| Press Representative | Patricia Krawitz |
-| Production Stage Manager | Mitchell Erickson |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
+| Production Stage Manager | Mitch Erickson, Mitchell Erickson |
 | Stage Manager | John Handy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Marjorie Martin |
@@ -538,4 +572,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Touch of the Poet](https://en.wikipedia.org/wiki/A_Touch_of_the_Poet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-touch-of-the-poet-4033): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

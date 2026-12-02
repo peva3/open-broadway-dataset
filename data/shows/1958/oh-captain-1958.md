@@ -686,12 +686,72 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Livingston"
+      person_id: "53310"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Evans"
+      person_id: "pbp-rayevans"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jay Livingston"
+      person_id: "53310"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ray Evans"
+      person_id: "pbp-rayevans"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ray Jaimes"
+      person_id: "pbp-rayjaimes"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip Lang"
+      person_id: "89765"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Walter Eiger"
+      person_id: "pbp-waltereiger"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sy Oliver"
+      person_id: "102449"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Cornel Tanassy"
+      person_id: "pbp-corneltanassy"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Oscar Kosarin"
+      person_id: "86235"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jacques Rabiroff"
+      person_id: "51036"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Alec Coppel"
       person_id: "2383"
     - department: "writing"
       role: "Writer"
+      name: "Al Morgan"
+      person_id: "1643"
+    - department: "writing"
+      role: "Book Writer"
       name: "Al Morgan"
       person_id: "1643"
     - department: "direction"
@@ -734,6 +794,26 @@ people:
       role: "Associate Designer to Mr. Mielziner"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "associate to the producers"
       name: "Jeff Britton"
@@ -744,6 +824,9 @@ people:
     - role: "Producer"
       name: "Theatre Corporation of America"
       person_id: "pbp-theatrecorporationofamerica"
+    - role: "Associate to the Producers"
+      name: "Jeff Britton"
+      person_id: "54147"
   crew:
     - role: "press representative"
       name: "Bernard Simon"
@@ -784,6 +867,9 @@ people:
     - role: "Press Representative"
       name: "Jay Russell"
       person_id: "53347"
+    - role: "Assistant Stage Manager"
+      name: "Rafael Ferrer"
+      person_id: "90940"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -977,10 +1063,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1126,9 +1212,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jacques Rabiroff |
+| Composer | Jay Livingston, Ray Evans |
+| Lyricist | Jay Livingston, Ray Evans |
 | Music Orchestrations | Cornel Tanassy, Joe Glover, Oscar Kosarin, Philip J Lang, Ray Jaimes, Robert Ginzler, Sy Oliver, Walter Eiger |
+| Music orchestrated by | Cornel Tanassy, Joe Glover, Oscar Kosarin, Philip Lang, Ray Jaimes, Robert Ginzler, Sy Oliver, Walter Eiger |
 | Musical Director | Jay Blackton |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | assistant conductor | Jacques Rabiroff |
 | composer/lyricist | Jay Livingston |
 | orchestrator | Sy Oliver |
@@ -1144,11 +1235,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Will Steven Armstrong |
 | Associate Designer to Mr. Mielziner | John Harvey |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Will Steven Armstrong |
 | hair designer | Ernest Adler |
 | scenic designer | Jo Mielziner |
@@ -1157,6 +1253,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate to the Producers | Jeff Britton |
 | Producer | Howard Merrill, Theatre Corporation of America |
 | associate to the producers | Jeff Britton |
 
@@ -1164,6 +1261,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rafael Ferrer |
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | Bernard Simon, David Powers, Jay Russell |
@@ -1246,5 +1344,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh, Captain!](https://en.wikipedia.org/wiki/Oh%2C_Captain%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oh-captain-2671): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

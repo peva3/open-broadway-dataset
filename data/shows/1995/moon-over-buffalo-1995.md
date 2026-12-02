@@ -153,6 +153,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Charlotte Hay, Ethel"
+      performer: "Jane Trese"
+      person_id: "52783"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -252,6 +258,26 @@ people:
       role: "Assistant Sound Design"
       name: "Jason P Krueger"
       person_id: "53169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Ms. Burnett's Make-up Designed by"
+      name: "Kate Best"
+      person_id: "61989"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -280,6 +306,15 @@ people:
     - role: "Associate Producer"
       name: "James R. Jundt"
       person_id: "pbp-jamesrjundt"
+    - role: "Producer"
+      name: "Heidi Landesman"
+      person_id: "44929"
+    - role: "Producer"
+      name: "DLT Entertainment, Ltd"
+      person_id: "ibdbp-dltentertainmentltd"
+    - role: "Associate Producer"
+      name: "James J Jundt"
+      person_id: "51693"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -331,13 +366,22 @@ people:
       person_id: "pbp-bobfennell"
     - role: "Press Representative"
       name: "James Sapp"
-      person_id: "pbp-jamessapp"
+      person_id: "ibdbp-jamessapp"
     - role: "Marketing Consultant"
       name: "Margery Singer"
       person_id: "72795"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting by"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -649,10 +693,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -708,6 +752,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Charlotte Hay, Ethel | Jane Trese | Understudy/Swing |
 | Charlotte Hay; Ethel | Janie Sell | Understudy/Swing |
 | Eileen; Rosalind | Lannyl Stephens | Understudy/Swing |
 | George Hay; Richard Maynard | Richard Poe | Understudy/Swing |
@@ -748,10 +793,15 @@ No guest appearances recorded.
 | Associate Lighting Design | Jason Kantrowitz |
 | Associate Scenic Design | Joel Reynolds |
 | Costume Design | Bob Mackie |
+| Costume Designer | Bob Mackie |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Ms. Burnett's Make-up Design | Kate Best |
+| Ms. Burnett's Make-up Designed by | Kate Best |
 | Scenic Design | Heidi Ettinger |
+| Scenic Designer | Heidi Landesman |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | Bob Mackie |
 | lighting designer | Ken Billington |
 | scenic designer | Heidi Landesman |
@@ -761,8 +811,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Jack Cullen, James R. Jundt |
-| Producer | DLT Entertainment, Elizabeth Williams, Hal Luftig, Heidi Ettinger, Jujamcyn Theaters |
+| Associate Producer | Jack Cullen, James J Jundt, James R. Jundt |
+| Producer | DLT Entertainment, DLT Entertainment, Ltd, Elizabeth Williams, Hal Luftig, Heidi Ettinger, Heidi Landesman, Jujamcyn Theaters |
 | associate producer | James J Jundt |
 | producer | Elizabeth Williams |
 
@@ -770,13 +820,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Production Manager | Robert W. Shuck |
+| Casting by | Johnson Liff Associates |
 | Company Manager | Richard Biederman |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Bob Fennell, Jackie Green, James Sapp |
+| Press Representative | Adrian Bryan Brown, Bob Fennell, Boneau  Bryan Brown, Jackie Green, James Sapp |
 | Production Manager | Peter Fulbright |
 | Production Properties | Laura Koch |
 | Stage Manager | Tom Capps |
@@ -851,6 +902,7 @@ George and Charlotte Hay, a husband-and-wife team of actors, struggle to perform
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Moon Over Buffalo](https://en.wikipedia.org/wiki/Moon_Over_Buffalo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/moon-over-buffalo-martin-beck-theatre-vault-0000008215): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/moon-over-buffalo-4304): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

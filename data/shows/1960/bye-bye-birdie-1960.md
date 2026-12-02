@@ -605,6 +605,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Reporter"
+      performer: "Jim Sisco"
+      person_id: "ibdbp-jimsisco"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Rose Grant"
       performer: "Carmen Alvarez"
@@ -708,6 +715,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rose Grant"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Kim MacAfee"
+      performer: "Vicki Belmonte"
+      person_id: "107089"
+      covers: null
+      start: null
+      end: null
+    - character: "Conrad Birdie"
+      performer: "Tony Mordente"
+      person_id: "105939"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Beth Howland"
+      person_id: "10309"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor"
+      performer: "Bill Joyce"
+      person_id: "11172"
+      covers: null
+      start: null
+      end: null
+    - character: "Hugo Peabody, Randolph MacAfee"
+      performer: "Bob Mariano"
+      person_id: "12080"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -747,8 +790,28 @@ people:
       role: "Music Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Sam Kramer"
+      person_id: "98126"
     - department: "writing"
       role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
       name: "Michael Stewart"
       person_id: "79207"
     - department: "direction"
@@ -799,6 +862,22 @@ people:
       role: "Hair Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Edward Padula"
@@ -846,6 +925,12 @@ people:
     - role: "Company Manager"
       name: "Michael Goldreyer"
       person_id: "78708"
+    - role: "Martin Beck General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "Assistant Stage Manager"
+      name: "Elsa Walden"
+      person_id: "30278"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1096,10 +1181,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1202,6 +1287,7 @@ No pre-Broadway engagement recorded.
 | Randolph MacAfee | Johnny Borden |
 | Reporter | Don Farnworth |
 | Reporter | Jimmy Sisco |
+| Reporter | Jim Sisco |
 | Reporter; Shriner | Don Farnworth |
 | Reporter; Shriner | Jimmy Sisco |
 | Reporter; Shriner | John Coyle |
@@ -1227,20 +1313,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Albert Peterson | Charles Nelson Reilly | Understudy/Swing |
 | Charles F. Maude | Ed Becker | Understudy/Swing |
+| Conrad Birdie | Tony Mordente | Understudy/Swing |
 | Gloria Rasputin | Lynn Bowin | Understudy/Swing |
 | Harvey | Bob Spencer | Understudy/Swing |
 | How to Kill a Man Ballet | Bud Fleming | Understudy/Swing |
+| Hugo Peabody, Randolph MacAfee | Bob Mariano | Understudy/Swing |
 | Hugo Peabody; Randolph MacAfee | Dean Stolber | Understudy/Swing |
+| Kim MacAfee | Vicki Belmonte | Understudy/Swing |
 | Kim MacAfee | Karin Wolfe | Understudy/Swing |
 | Mae Peterson | Pat McEnnis | Understudy/Swing |
+| Mayor | Bill Joyce | Understudy/Swing |
 | Mayor | Don Farnworth | Understudy/Swing |
 | Mr. Henkel; Mr. MacAfee | Lee Howard | Understudy/Swing |
 | Mrs. MacAfee | Jeannine Masterson | Understudy/Swing |
 | Mrs. Merkle | Amelia Haas | Understudy/Swing |
 | Rose Grant | Carmen Alvarez | Understudy/Swing |
+| Rose Grant | Patti Karr | Understudy/Swing |
 | Swing | Ed Kresley | Understudy/Swing |
 | Swing | Penny Ann Green | Understudy/Swing |
 | TV Stage Manager | Michael Vita | Understudy/Swing |
+| Understudy/Swing | Beth Howland | Understudy/Swing |
 | Ursula Merkle | Jessica Albright | Understudy/Swing |
 
 ## Cast Replacements
@@ -1267,7 +1359,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Sam Kramer |
+| Composer | Charles Strouse |
+| Lyricist | Lee Adams |
 | Music Orchestrations | Robert Ginzler |
+| Music orchestrated by | Robert Ginzler |
 | Musical Director | Elliot Lawrence, Sherman Frank |
 | assistant conductor | Don Plumby |
 | composer | Charles Strouse |
@@ -1291,9 +1387,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Miles White |
 | hair designer | Ernest Adler |
 | lighting designer | Peggy Clark |
@@ -1311,8 +1411,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Assistant Stage Manager | Elsa Walden |
 | Company Manager | Michael Goldreyer |
 | General Manager | Robert Rapport |
+| Martin Beck General Manager | Louis A Lotito |
 | Press Representative | Reuben Rabinovitch |
 | Production Stage Manager | Michael Thoma |
 | Stage Manager | Edward Nayor, Elsa Walden |
@@ -1405,5 +1507,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bye Bye Birdie](https://en.wikipedia.org/wiki/Bye_Bye_Birdie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bye-bye-birdie-martin-beck-theatre-vault-0000008258): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bye-bye-birdie-2199): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

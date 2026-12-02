@@ -280,6 +280,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Gerald Oestreicher"
@@ -315,6 +327,9 @@ people:
     - role: "Press Representative"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Production Stage Manager"
+      name: "Burry Frederick"
+      person_id: "13534"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,8 +474,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Pearl Somner |
 | lighting designer | Jules Fisher |
 | scenic designer | Oliver Smith |
@@ -477,7 +495,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
-| Production Stage Manager | Burry Fredrik |
+| Production Stage Manager | Burry Frederick, Burry Fredrik |
 | Stage Manager | Schorling Schneider |
 | press representative | Violet Welles |
 | production stage manager | Burry Frederick |
@@ -523,3 +541,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/but-seriously-2852): opening-night credits, orchestra and understudies.

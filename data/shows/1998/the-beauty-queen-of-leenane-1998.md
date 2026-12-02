@@ -79,7 +79,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Ray Dooley, Pato Dooley"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      covers: null
+      start: null
+      end: null
+    - character: "Maureen Folan"
+      performer: "Laura Hughes"
+      person_id: "ibdbp-laurahughes"
+      covers: null
+      start: null
+      end: null
+    - character: "Mag Folan"
+      performer: "Aideen O'Kelly"
+      person_id: "1440"
+      covers: null
+      start: null
+      end: null
+    - character: "Ray Dooley, Pato Dooley"
+      performer: "Sean Patrick Reilly"
+      person_id: "99166"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -93,6 +117,10 @@ people:
       person_id: "75316"
     - department: "writing"
       role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Writer"
       name: "Martin McDonagh"
       person_id: "75316"
     - department: "direction"
@@ -145,6 +173,30 @@ people:
       person_id: "22089"
     - department: "design"
       role: "Associate Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Ormerod"
+      person_id: "9265"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Murphy"
+      person_id: "22089"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Associate Lighting Design"
       name: "Neil Austin"
       person_id: "84098"
   producers:
@@ -250,13 +302,31 @@ people:
       person_id: "102256"
     - role: "Press Representative"
       name: "James Sapp"
-      person_id: "pbp-jamessapp"
+      person_id: "ibdbp-jamessapp"
     - role: "Marketing"
       name: "Pro-Marketing"
       person_id: "pbp-promarketing"
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Soloway  Levy"
+      person_id: "100505"
+    - role: "General Manager"
+      name: "Steven M Levy"
+      person_id: "101681"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "U.S. Casting by"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "Grey Advertising"
+      person_id: "42108"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -802,10 +872,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -825,10 +893,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -876,7 +944,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mag Folan | Aideen O'Kelly | Understudy/Swing |
+| Maureen Folan | Laura Hughes | Understudy/Swing |
+| Ray Dooley, Pato Dooley | Stevie Ray Dallimore | Understudy/Swing |
+| Ray Dooley, Pato Dooley | Sean Patrick Reilly | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -903,11 +976,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Neil Austin |
 | Associate Lighting Designer | Neil Austin |
 | Costume Design | Francis O'Connor |
+| Costume Designer | Francis O'Connor |
 | Lighting Design | Ben Ormerod |
+| Lighting Designer | Ben Ormerod |
 | Scenic Design | Francis O'Connor |
+| Scenic Designer | Francis O'Connor |
 | Sound Design | David Murphy, Peter Fitzgerald |
+| Sound Designer | David Murphy, Peter J Fitzgerald |
 | associate lighting designer | Neil Austin |
 | lighting designer | Ben Ormerod |
 | scenic designer | Francis O'Connor |
@@ -930,16 +1008,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Advertising, Grey Entertainment, Inc. |
 | Company Manager | Victoria Stevenson |
-| General Manager | Soloway/Levy Productions, Inc. |
+| General Manager | Soloway  Levy, Soloway/Levy Productions, Inc., Steven M Levy |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Pro-Marketing |
-| Press Representative | Amy Nieporent, Andy Shearer, Chris Boneau, James Sapp, Susanne Tighe |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Amy Nieporent, Andy Shearer, Boneau  Bryan Brown, Chris Boneau, James Sapp, Susanne Tighe |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Matthew Silver |
 | Stage Manager | Darcy Stephens |
 | U.S. Casting | Bernard Telsey |
+| U.S. Casting by | Bernard Telsey Casting, Inc. |
 | advertising | Grey Advertising |
 | company manager | Victoria Stevenson |
 | general manager | Steven M Levy |
@@ -1019,18 +1098,16 @@ A lonely Irish spinster yearns for a relationship but must cope with the manipul
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beauty Queen of Leenane](https://en.wikipedia.org/wiki/The_Beauty_Queen_of_Leenane) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-beauty-queen-of-leenane-4725): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -150,6 +150,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tad Jones"
+      performer: "Gary Keith Steven"
+      person_id: "ibdbp-garykeithsteven"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -174,6 +181,34 @@ people:
       role: "Vocal Arrangements"
       name: "Jack Lee"
       person_id: "50412"
+    - department: "music"
+      role: "Composer"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "music"
+      role: "Composer"
+      name: "Larry Frank"
+      person_id: "pbp-larryfrank"
+    - department: "music"
+      role: "Lyricist"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "music"
+      role: "Lyricist"
+      name: "Larry Frank"
+      person_id: "pbp-larryfrank"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Arnold Goland"
+      person_id: "6709"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Holmes"
+      person_id: "50338"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Burt L Standish"
@@ -182,6 +217,18 @@ people:
       role: "bookwriter"
       name: "Skip Redwine"
       person_id: "100388"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Skip Redwine"
+      person_id: "100388"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Larry Frank"
+      person_id: "pbp-larryfrank"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Heywood Gould"
+      person_id: "pbp-heywoodgould"
     - department: "direction"
       role: "assistant choreographer"
       name: "Bonnie Ano"
@@ -220,6 +267,18 @@ people:
       person_id: "36014"
     - department: "design"
       role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom John"
+      person_id: "105457"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -281,6 +340,9 @@ people:
     - role: "Press Representative"
       name: "Patricia Krawitz"
       person_id: "87030"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,6 +442,7 @@ No pre-Broadway engagement recorded.
 | Snella Jean | Lori Cesar |
 | Tad Jones | Gary Keith Stevens |
 | Tad Jones | Gary Stevens |
+| Tad Jones | Gary Keith Steven |
 | Una Marle | Ellie Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -400,9 +463,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Larry Frank, Skip Redwine |
+| Conductor | Jack Holmes |
+| Lyricist | Larry Frank, Skip Redwine |
 | Music Orchestrations | Arnold Goland |
+| Music orchestrated by | Arnold Goland |
 | Musical Director | Jack Lee |
 | Vocal Arrangements | Jack Lee |
+| Vocal arrangements by | Jack Lee |
 | dance music arranger | Jack Holmes |
 | orchestrator | Arnold Goland |
 
@@ -421,8 +489,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Tom H John |
+| Scenic Designer | Tom John |
 | lighting designer | John Gleason |
 | scenic designer | Tom John |
 
@@ -442,7 +513,7 @@ No guest appearances recorded.
 | --- | --- |
 | Company Manager | Barry Hoffman |
 | General Manager | Elias Goldin |
-| Press Representative | Martin Shwartz, Patricia Krawitz, Seymour Krawitz |
+| Press Representative | Martin Shwartz, Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Don Lamb |
 | Stage Manager | James Bernardi |
 | company manager | Barry Hoffman |
@@ -499,3 +570,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/frank-merriwell-3600): opening-night credits, orchestra and understudies.

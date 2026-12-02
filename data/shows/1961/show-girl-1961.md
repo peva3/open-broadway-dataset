@@ -104,6 +104,22 @@ people:
       role: "Additional Orchestrations"
       name: "Clare Grundman"
       person_id: "18568"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Hunter"
+      person_id: "94274"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Clare Grundman"
+      person_id: "18568"
     - department: "writing"
       role: "Sketches"
       name: "Charles Gaynor"
@@ -116,8 +132,28 @@ people:
       role: "Additional Sketches"
       name: "Ernest Chambers"
       person_id: "pbp-ernestchambers"
+    - department: "writing"
+      role: "Sketches by"
+      name: "Charles Gaynor"
+      person_id: "16339"
+    - department: "writing"
+      role: "Additional sketches by"
+      name: "Ernest Chambers"
+      person_id: "pbp-ernestchambers"
+    - department: "writing"
+      role: "Sketches staged by"
+      name: "Charles Gaynor"
+      person_id: "16339"
     - department: "direction"
       role: "assistant to the choreographer"
+      name: "Forrest Bonshire"
+      person_id: "34431"
+    - department: "direction"
+      role: "Eugene O'Neill Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Forrest Bonshire"
       person_id: "34431"
     - department: "design"
@@ -146,6 +182,22 @@ people:
       person_id: "88510"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Mann"
       person_id: "50460"
   producers:
@@ -198,6 +250,9 @@ people:
     - role: "Press Representative"
       name: "Martin Shwartz"
       person_id: "75364"
+    - role: "Eugene O'Neill Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -325,8 +380,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Clare Grundman |
+| Additional orchestrations by | Clare Grundman |
 | Assistant Musical Director | Sam Goldstein |
+| Composer | Charles Gaynor |
+| Lyricist | Charles Gaynor |
 | Music Orchestrations | Robert Hunter |
+| Music orchestrated by | Robert Hunter |
 | Musical Director | Robert Hunter |
 | assistant musical director | Sam Goldstein |
 | lyricist | Charles Gaynor |
@@ -336,6 +395,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Forrest Bonshire |
+| Eugene O'Neill Theatre Managing Director | Lester Osterman |
 | assistant to the choreographer | Forrest Bonshire |
 
 ## Design
@@ -343,9 +404,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Miles White |
 | lighting designer | Peggy Clark |
 | sound designer | Jack Mann |
@@ -362,6 +427,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Jeff Warren |
 | Company Manager | Paul Groll |
+| Eugene O'Neill Theatre General Manager | Richard Horner |
 | General Manager | Michael Goldreyer |
 | Press Representative | Martin Shwartz, Richard Maney |
 | Production Stage Manager | Frank Coletti |
@@ -427,4 +493,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/show-girl-2284): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

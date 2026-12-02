@@ -660,6 +660,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Emile de Becque"
+      performer: "William Michals"
+      person_id: "111181"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Becca Ayers"
+      person_id: "8961"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jacqueline Bayne"
+      person_id: "pbp-jacquelinebayne"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric L Christian"
+      person_id: "31185"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Julie Foldesi"
+      person_id: "61171"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Greg Roderick"
+      person_id: "pbp-gregroderick"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Correy West"
+      person_id: "pbp-correywest"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain George Brackett, U.S.N."
+      performer: "Eric Anderson"
+      person_id: "31100"
+      covers: null
+      start: null
+      end: null
+    - character: "Stewpot"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      covers: null
+      start: null
+      end: null
+    - character: "Stewpot, Captain George Brackett, U.S.N."
+      performer: "Todd Cerveris"
+      person_id: "105219"
+      covers: null
+      start: null
+      end: null
+    - character: "Liat"
+      performer: "Margot de+la+Barre"
+      person_id: "72900"
+      covers: null
+      start: null
+      end: null
+    - character: "Emile de Becque, Cmdr. William Harbison, U.S.N."
+      performer: "Rob Gallagher"
+      person_id: "pbp-robgallagher"
+      covers: null
+      start: null
+      end: null
+    - character: "Liat"
+      performer: "Deborah Lew"
+      person_id: "22696"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Joseph Cable, U.S.M.C."
+      performer: "Peter Lockyer"
+      person_id: "89301"
+      covers: null
+      start: null
+      end: null
+    - character: "Bloody Mary"
+      performer: "Liz McCartney"
+      person_id: "68135"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry"
+      performer: "Alfie Parker, Jr."
+      person_id: "pbp-alfieparkerjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor"
+      performer: "Jason Michael Snow"
+      person_id: "53162"
+      covers: null
+      start: null
+      end: null
+    - character: "Bloody Mary"
+      performer: "Lucia Spina"
+      person_id: "69771"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -719,12 +833,40 @@ people:
       role: "Dance and Incidental Music Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Dance and incidental music arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Charles duChateau"
+      person_id: "17185"
     - department: "writing"
       role: "source material (based on book \"tales of the south pacific\")"
       name: "James A Michener"
       person_id: "51135"
     - department: "writing"
       role: "bookwriter"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "direction"
@@ -891,6 +1033,66 @@ people:
       role: "Assistant Sound Designer"
       name: "Bridget O'Connor"
       person_id: "12989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Lawrence King"
+      person_id: "65331"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mikiko Suzuki"
+      person_id: "79668"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Holly Cain"
+      person_id: "47139"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "producer (in association with)"
       name: "Bob Boyett"
@@ -905,6 +1107,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
     - role: "LCT Musical Theater Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "LCT Musical Theatre Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -995,6 +1200,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Daniel Hoyos"
       person_id: "20949"
+    - role: "General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
   orchestra:
     - instrument: "drums/percussion"
       performer: "Bill Lanham"
@@ -1195,6 +1409,18 @@ people:
     - instrument: "Violin"
       performer: "Louise Owen"
       person_id: "69572"
+      chair: null
+    - instrument: "Violin"
+      performer: "James Tsao"
+      person_id: "52234"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne J. du Maine"
+      person_id: "ibdbp-waynejdumaine"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2433,27 +2659,46 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bloody Mary | Lisa Howard | Understudy/Swing |
+| Bloody Mary | Liz McCartney | Understudy/Swing |
+| Bloody Mary | Lucia Spina | Understudy/Swing |
 | Bloody Mary | MaryAnn Hu | Understudy/Swing |
+| Captain George Brackett, U.S.N. | Eric Anderson | Understudy/Swing |
 | Captain George Brackett; Luther Billis | Victor W Hawks | Understudy/Swing |
 | Captain George Brackett; Stewpot | Genson Blimline | Understudy/Swing |
 | Cmdr. William Harbison; Lt. Joseph Cable | Andrew Samonsky | Understudy/Swing |
 | Cmdr. William Harbison; Professor | George Merrick | Understudy/Swing |
+| Emile de Becque | William Michals | Understudy/Swing |
+| Emile de Becque, Cmdr. William Harbison, U.S.N. | Rob Gallagher | Understudy/Swing |
 | Ensign Dinah Murphy | Laura Griffith | Understudy/Swing |
 | Ensign Nellie Forbush | Garrett Long | Understudy/Swing |
 | Ensign Nellie Forbush | Laura Marie Duncan | Understudy/Swing |
 | Henry | Christian Carter | Understudy/Swing |
 | Henry | Mike Evariste | Understudy/Swing |
+| Henry | Alfie Parker, Jr. | Understudy/Swing |
 | Jerome; Ngana | Kimber Monroe | Understudy/Swing |
+| Liat | Deborah Lew | Understudy/Swing |
 | Liat | Emily Morales | Understudy/Swing |
+| Liat | Margot de+la+Barre | Understudy/Swing |
 | Lieutenant Eustis Carmichael; Lt. Buzz Adams | Charlie Brady | Understudy/Swing |
 | Lieutenant Eustis Carmichael; Lt. Buzz Adams; Luther Billis | Nick Mayo | Understudy/Swing |
 | Lt. Joseph Cable | Robert Lenzi | Understudy/Swing |
+| Lt. Joseph Cable, U.S.M.C. | Peter Lockyer | Understudy/Swing |
+| Professor | Jason Michael Snow | Understudy/Swing |
 | Professor | Matt Caplan | Understudy/Swing |
 | Stewpot | Jeremy Davis | Understudy/Swing |
+| Stewpot | Michael Arnold | Understudy/Swing |
+| Stewpot, Captain George Brackett, U.S.N. | Todd Cerveris | Understudy/Swing |
 | Swing | Darius Nichols | Understudy/Swing |
 | Swing; Ensign Dinah Murphy; Liat | Wendi Bergamini | Understudy/Swing |
 | Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale | George Psomas | Understudy/Swing |
 | Swing; Radio Operator Bob McCaffrey; Yeoman Herbert Quale | Grady McLeod Bowman | Understudy/Swing |
+| Understudy/Swing | Eric L Christian | Understudy/Swing |
+| Understudy/Swing | Julie Foldesi | Understudy/Swing |
+| Understudy/Swing | Becca Ayers | Understudy/Swing |
+| Understudy/Swing | Sarah Solie | Understudy/Swing |
+| Understudy/Swing | Correy West | Understudy/Swing |
+| Understudy/Swing | Greg Roderick | Understudy/Swing |
+| Understudy/Swing | Jacqueline Bayne | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2502,9 +2747,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Charles duChateau |
-| Associate Conductor | Fred Lassen |
+| Associate Conductor | Charles duChateau, Fred Lassen |
+| Composer | Richard Rodgers |
 | Conductor | Fred Lassen, James Moore, Ted Sperling |
 | Dance and Incidental Music Arrangements | Trude Rittman |
+| Dance and incidental music arrangements by | Trude Rittman |
+| Lyricist | Oscar Hammerstein II |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Ted Sperling |
 | Orchestrations | Robert Russell Bennett |
 | assistant conductor | Charles duChateau |
@@ -2538,17 +2787,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Court Watson, David Newell, Holly Cain |
 | Assistant Costume Designer | Court Watson, David Newell, Holly Cain |
+| Assistant Lighting Design | Caroline Chao |
 | Assistant Lighting Designer | Caroline Chao |
+| Assistant Scenic Design | Mikiko Suzuki |
 | Assistant Set Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Design | Bridget O'Connor |
 | Assistant Sound Designer | Bridget O'Connor |
+| Associate Lighting Design | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
+| Associate Scenic Design | Lawrence King |
 | Associate Set Designer | Lawrence S King |
+| Associate Sound Design | Leon Rothenberg |
 | Associate Sound Designer | Leon Rothenberg |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Cookie Jordan |
+| Make-up Designer | Cookie Jordan |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig and Hair Design | Tom Watson |
 | assistant costume designer | Court Watson |
 | assistant lighting designer | Caroline Chao |
@@ -2569,6 +2831,7 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
+| LCT Musical Theatre Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
 | lct musical theatre associate producer | Ira Weitzman |
 | producer (in association with) | Bob Boyett |
@@ -2577,17 +2840,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Daniel Hoyos, Jessica Perlmeter Cochrane |
 | Assistant Stage Manager | Dana Williams, David Sugarman, Samantha Greene |
 | Associate General Manager | Jessica Niebanck |
 | Associate Production Manager | Paul Smithyman |
 | Casting | Telsey + Company |
 | Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Matthew Markoff |
+| General Manager | Adam Siegel |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Press Representative | Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner, Rolt Smith |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Daniel Hoyos |
@@ -2606,6 +2871,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Lisa Stokes Chin |
+| Bass Trombone | Mike Boschen |
 | Bassoon | Damian Primis |
 | Cello | Caryl Paisner, Charles duChateau, Peter Sachon |
 | Clarinet | Shari Hoffman, Todd Palmer |
@@ -2616,10 +2882,10 @@ No guest appearances recorded.
 | Harp | Grace Paradise |
 | Oboe/English Horn | Kelly Peral, Matt Dine |
 | Trombone | Mark Patterson, Mike Boschen, Nathan Mayland |
-| Trumpet | Dominic Derasse, Gareth Flowers, Wayne duMaine |
+| Trumpet | Dominic Derasse, Gareth Flowers, Wayne J. du Maine, Wayne duMaine |
 | Tuba | Andrew Rodgers, Marcus Rojas |
 | Viola | David Blinn, David Creswell |
-| Violin | Antoine Silverman, Belinda Whitney, Jim Tsao, Karl Kawahara, Katherine Livolsi-Landau, Lisa Matricardi, Louise Owen, Michael Nicholas, Rena Isbin |
+| Violin | Antoine Silverman, Belinda Whitney, James Tsao, Jim Tsao, Karl Kawahara, Katherine Livolsi-Landau, Lisa Matricardi, Louise Owen, Michael Nicholas, Rena Isbin |
 | bass | Lisa Stokes Chin |
 | bass trombone | Mike Boschen |
 | bassoon | Damian Primis |
@@ -2731,5 +2997,6 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/south-pacific-vivian-beaumont-theatre-vault-0000011212): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/south-pacific-463981): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

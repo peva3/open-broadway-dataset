@@ -46,6 +46,10 @@ people:
       role: "Musical Director"
       name: "OF Korte"
       person_id: "85628"
+    - department: "music"
+      role: "Composer"
+      name: "OF Korte"
+      person_id: "85628"
     - department: "writing"
       role: "playwright"
       name: "Josef Svoboda"
@@ -194,6 +198,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | OF Korte |
 | Musical Director | OF Korte |
 | composer | OF Korte |
 | musical director | OF Korte |
@@ -277,3 +282,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/coquelico-3921): opening-night credits, orchestra and understudies.

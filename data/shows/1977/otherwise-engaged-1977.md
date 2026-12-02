@@ -205,6 +205,18 @@ people:
       role: "Set Supervision and Lighting Design"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eileen Diss"
+      person_id: "28741"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Set Supervision and Lighting Design by"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -273,6 +285,12 @@ people:
     - role: "Company Manager"
       name: "James Mennen"
       person_id: "51914"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -463,10 +481,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -553,8 +571,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Scenic Design | Eileen Diss |
+| Scenic Designer | Eileen Diss |
 | Set Supervision and Lighting Design | Neil Peter Jampolis |
+| Set Supervision and Lighting Design by | Neil Peter Jampolis |
 | costume designer | Jane Greenwood |
 | scenic designer | Eileen Diss |
 
@@ -570,10 +591,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Jeff Rubin |
 | Company Manager | James Mennen, Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | Press Associate | Warren Knowlton |
 | Press Representative | Marilynn LeVine, Michael Alpert |
 | Production Stage Manager | Ben Janney |
@@ -645,5 +666,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Otherwise Engaged](https://en.wikipedia.org/wiki/Otherwise_Engaged) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/otherwise-engaged-3891): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

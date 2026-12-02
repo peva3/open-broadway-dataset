@@ -58,7 +58,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lee Carroll"
+      performer: "Beverly Bentley"
+      person_id: "ibdbp-beverlybentley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Hubley"
+      performer: "Murray Hamilton"
+      person_id: "83037"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sylvia Barr"
+      performer: "Rose Arrick"
+      person_id: "96046"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Hubley, Phil Barr"
+      performer: "Bill Lazarus"
+      person_id: "11185"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,8 +92,16 @@ people:
       role: "playwright"
       name: "Frank Tarloff"
       person_id: "36007"
+    - department: "writing"
+      role: "Writer"
+      name: "Frank Tarloff"
+      person_id: "36007"
     - department: "direction"
       role: "director (staging)"
+      name: "Larry Arrick"
+      person_id: "64638"
+    - department: "direction"
+      role: "Director"
       name: "Larry Arrick"
       person_id: "64638"
     - department: "design"
@@ -82,14 +116,41 @@ people:
       role: "costume designer"
       name: "Mary McKinley"
       person_id: "76093"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Charles Brandon"
+      person_id: "16001"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mary McKinley"
+      person_id: "76093"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
   crew:
     - role: "stage manager"
       name: "Bernard Pollock"
       person_id: "9667"
+    - role: "Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
+      name: "Bernard Pollock"
+      person_id: "9667"
+    - role: "General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "General Press Representative"
+      name: "Seymour Krawitz"
+      person_id: "99379"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -126,11 +187,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -173,6 +232,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Jerry Hubley | Murray Hamilton |
+| Lee Carroll | Beverly Bentley |
 | Performer | Doris Belack |
 | Performer | Joe Silver |
 | Performer | Kay Medford |
@@ -182,7 +243,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jerry Hubley, Phil Barr | Bill Lazarus | Understudy/Swing |
+| Sylvia Barr | Rose Arrick | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -200,12 +264,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Larry Arrick |
 | director (staging) | Larry Arrick |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Mary McKinley |
+| Lighting Designer | Klaus Holm |
+| Scenic Designer | Charles Brandon |
 | costume designer | Mary McKinley |
 | lighting designer | Klaus Holm |
 | scenic designer | Charles Brandon |
@@ -214,12 +282,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Philip Rose |
 | producer | Philip Rose |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Stage Manager | Bernard Pollock, Leonard Auerbach |
 | stage manager | Bernard Pollock |
 
 ## Orchestra
@@ -248,7 +319,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -256,8 +326,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heroine-2988): opening-night credits, orchestra and understudies.

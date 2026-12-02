@@ -616,6 +616,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Clara"
+      performer: "Elizabeth Graham"
+      person_id: "29584"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Alexander B Smalls"
+      person_id: "2576"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Barbara Ann Webb"
+      person_id: "8115"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Bruce Hubbard"
+      person_id: "13189"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Queen Jahna"
+      person_id: "pbp-queenjahna"
+      covers: null
+      start: null
+      end: null
+    - character: "Detective"
+      performer: "John B Ross"
+      person_id: "56815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -647,12 +683,32 @@ people:
       role: "Conductor"
       name: "Ross Reimueller"
       person_id: "96415"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Musical Director and Chorus Master"
+      name: "John DeMain"
+      person_id: "57250"
     - department: "writing"
       role: "librettist"
       name: "DuBose Heyward"
       person_id: "25854"
     - department: "writing"
       role: "Libretto"
+      name: "DuBose Heyward"
+      person_id: "25854"
+    - department: "writing"
+      role: "Libretto by"
       name: "DuBose Heyward"
       person_id: "25854"
     - department: "direction"
@@ -671,6 +727,14 @@ people:
       role: "Choreographer"
       name: "Mabel Robinson"
       person_id: "71090"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mabel Robinson"
+      person_id: "71090"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Helaine Head"
+      person_id: "44958"
     - department: "design"
       role: "lighting designer"
       name: "Gilbert V. Hemsley Jr."
@@ -695,6 +759,18 @@ people:
       role: "Lighting Design"
       name: "Gilbert V. Hemsley Jr."
       person_id: "40510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -708,6 +784,27 @@ people:
     - role: "Producer"
       name: "The Houston Grand Opera"
       person_id: "pbp-thehoustongrandopera"
+    - role: "The Producers wish to express their gratitude for the assistance, advice and confidence of"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - role: "The Producers wish to express their gratitude for the assistance, advice and confidence of"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - role: "The Producers wish to express their gratitude for the assistance, advice and confidence of"
+      name: "Leonore Gershwin"
+      person_id: "ibdbp-leonoregershwin"
+    - role: "The Producers wish to express their gratitude for the assistance, advice and confidence of"
+      name: "Jennifer Heyward"
+      person_id: "ibdbp-jenniferheyward"
+    - role: "The Producers wish to express their gratitude for the assistance, advice and confidence of"
+      name: "Robert Kimball"
+      person_id: "ibdbp-robertkimball"
+    - role: "The Producers wish to express their gratitude for the assistance, advice and confidence of"
+      name: "Kay Swift"
+      person_id: "62889"
+    - role: "The Producers wish to express their gratitude for the assistance, advice and confidence of"
+      name: "Mrs. Edgar Tobin"
+      person_id: "ibdbp-mrsedgartobin"
   crew:
     - role: "company manager"
       name: "Bill Liberman"
@@ -745,6 +842,15 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Michael Alpert"
+      person_id: "78411"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1053,10 +1159,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1172,15 +1278,21 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Annie | Barbara L Young | Understudy/Swing |
 | Bess | Phyllis Bash | Understudy/Swing |
+| Clara | Elizabeth Graham | Understudy/Swing |
 | Clara | Alma Johnson | Understudy/Swing |
 | Clara | Myra Merritt | Understudy/Swing |
 | Crab Man; Nelson | Dwight Ransom | Understudy/Swing |
 | Crown | John D Anthony | Understudy/Swing |
 | Detective | William Gammon | Understudy/Swing |
+| Detective | John B Ross | Understudy/Swing |
 | Frazier; Undertaker | Earl Grandison | Understudy/Swing |
+| Jake | Bruce Hubbard | Understudy/Swing |
+| Jake | Alexander B Smalls | Understudy/Swing |
 | Jake | Kenneth Hamilton | Understudy/Swing |
 | Jim | William Penn | Understudy/Swing |
 | Lily; Strawberry Woman | Barbara Buck | Understudy/Swing |
+| Maria | Barbara Ann Webb | Understudy/Swing |
+| Maria | Queen Jahna | Understudy/Swing |
 | Mingo | Wardell Woodard | Understudy/Swing |
 | Peter | Kenneth Bates | Understudy/Swing |
 | Porgy | Hartwell Mace | Understudy/Swing |
@@ -1209,8 +1321,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Ross Reimueller |
+| Composer | George Gershwin |
 | Conductor | Ross Reimueller |
+| Lyricist | DuBose Heyward, Ira Gershwin |
 | Musical Director And Chorus Master | John L DeMain |
+| Musical Director and Chorus Master | John DeMain |
 | assistant conductor | Ross Reimueller |
 | composer | George Gershwin |
 | lyricist (additional) | Ira Gershwin |
@@ -1220,6 +1335,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Helaine Head, Mabel Robinson |
 | Choreographer | Mabel Robinson |
 | Director | Jack O'Brien |
 | assistant director | Mabel Robinson |
@@ -1230,8 +1346,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Nancy Potts |
 | lighting designer | Gilbert V. Hemsley Jr. |
 | scenic designer | Robert Randolph |
@@ -1241,6 +1360,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Producer | Sherwin M Goldman, The Houston Grand Opera |
+| The Producers wish to express their gratitude for the assistance, advice and confidence of | Ira Gershwin, Jennifer Heyward, Kay Swift, Leonore Gershwin, Milton Aborn, Mrs. Edgar Tobin, Robert Kimball |
 | producer | Sherwin M Goldman |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1252,6 +1372,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | William Gammon |
 | Company Manager | Bill Liberman |
 | General Manager | Robert A Buckley |
+| Press Representative | Marilynn LeVine, Michael Alpert, Warren Knowlton |
 | Production Stage Manager | Helaine Head |
 | Stage Manager | Sally McCravey |
 | advertising | Lawrence Weiner And Associates |
@@ -1331,5 +1452,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/porgy-and-bess-3860): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

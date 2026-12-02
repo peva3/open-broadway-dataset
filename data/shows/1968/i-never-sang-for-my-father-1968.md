@@ -222,6 +222,22 @@ people:
       role: "Costume Design"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Paul Trautvetter"
+      person_id: "88050"
   producers:
     - role: "producer (in association with)"
       name: "Doris Vidor"
@@ -284,6 +300,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -444,9 +466,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Designer | Paul Trautvetter |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jo Mielziner |
@@ -463,13 +489,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Earl Sydnor |
 | Company Manager | Peter Neufeld |
 | General Manager | Robert Kamlot |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Harry Nigro |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | William Callan |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Earl Sydnor |
@@ -531,4 +557,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Never Sang for My Father](https://en.wikipedia.org/wiki/I_Never_Sang_for_My_Father) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-never-sang-for-my-father-3117): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

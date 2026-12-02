@@ -225,6 +225,30 @@ people:
       role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Chybowski"
+      person_id: "78536"
   producers:
     - role: "producer"
       name: "Mike Weatherly"
@@ -247,6 +271,9 @@ people:
     - role: "Producer"
       name: "Michael M Weatherly"
       person_id: "78921"
+    - role: "Producer"
+      name: "Mike Weatherly"
+      person_id: "79655"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -287,6 +314,30 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Manager"
+      name: "Kepam Corporation"
+      person_id: "ibdbp-kepamcorporation"
+    - role: "General Manager"
+      name: "Sylrich Management"
+      person_id: "102590"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "Stage Manager"
+      name: "John McNamara"
+      person_id: "58131"
+    - role: "Assistant Stage Manager"
+      name: "Pamela Stewart"
+      person_id: "86688"
+    - role: "Press Representative"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
+    - role: "Press Associate"
+      name: "Chris Day"
+      person_id: "ibdbp-chrisday"
+    - role: "Press Associate"
+      name: "Joel Dein"
+      person_id: "56572"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -438,10 +489,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Michael Chybowski |
+| Associate Scenic Design | Richard Jaris |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Judy Dearing |
 | lighting designer | Richard Nelson |
 | scenic designer | Tony Straiges |
@@ -451,7 +508,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ellis Weatherly, Furuyama International, Inc., Michael M Weatherly, Paul B Berkowsky, Richard Seader |
+| Producer | Ellis Weatherly, Furuyama International, Inc., Michael M Weatherly, Mike Weatherly, Paul B Berkowsky, Richard Seader |
 | producer | Mike Weatherly |
 | producer (in association with) | Sally Sears |
 
@@ -460,11 +517,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
+| Assistant Stage Manager | Pamela Stewart |
 | Casting | Elissa Myers, Paul Fouquet |
-| Press Associate | Jim Byk |
-| Press Representative | Keith Sherman &amp; Associates |
+| Company Manager | Robb Lady |
+| General Manager | Kepam Corporation, Sylrich Management |
+| Press Associate | Chris Day, Jim Byk, Joel Dein |
+| Press Representative | Keith Sherman &amp; Associates, Keith Sherman Associates |
 | Production Stage Manager | Martin Gold |
-| Stage Manager | John C McNamara |
+| Stage Manager | John C McNamara, John McNamara |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Elissa Myers |
 | press associate | Joel Dein |
@@ -527,4 +587,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shimada-4682): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

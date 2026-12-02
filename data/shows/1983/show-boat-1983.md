@@ -715,10 +715,26 @@ people:
       role: "Assistant Conductor"
       name: "Michael Battistelli"
       person_id: "78454"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Musical Director"
+      name: "John DeMain"
+      person_id: "57250"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Edna Ferber"
       person_id: "27428"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "fight director"
       name: "Conal O'Brien"
@@ -779,6 +795,26 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Molly Maginnis"
+      person_id: "81545"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -856,6 +892,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -989,10 +1031,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1145,7 +1187,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Michael Battistelli |
+| Composer | Jerome Kern |
 | Conductor | Jack Everly |
+| Lyricist | Oscar Hammerstein II |
+| Musical Director | John DeMain |
 | assistant conductor | Michael Battistelli |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
@@ -1170,9 +1215,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Molly Maginnis |
+| Costume Designer | Molly Maginnis |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Molly Maginnis |
 | lighting designer | Thomas Skelton |
 | scenic designer | Herbert Senn |
@@ -1193,11 +1242,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Fred Tyson |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Martin Cohen |
-| General Manager | Buckley &amp; Urbanski |
+| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
 | General Press Representative | Marilynn LeVine Public Relations |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Amy Pell |
@@ -1274,5 +1323,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/show-boat-uris-theatre-vault-0000011051): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/show-boat-4219): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

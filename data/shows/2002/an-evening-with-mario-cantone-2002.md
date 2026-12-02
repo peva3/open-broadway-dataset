@@ -65,6 +65,22 @@ people:
       role: "Musical Supervisor"
       name: "Jerry Dixon"
       person_id: "54916"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Dixon"
+      person_id: "54916"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mario Cantone"
+      person_id: "73918"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Dixon"
+      person_id: "54916"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Lubin"
+      person_id: "43354"
     - department: "writing"
       role: "playwright"
       name: "Mario Cantone"
@@ -206,6 +222,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Dixon |
+| Lyricist | Harold Lubin, Jerry Dixon, Mario Cantone |
 | Musical Director | Tom Kitt |
 | Musical Supervisor | Jerry Dixon |
 | composer | Jerry Dixon |
@@ -287,3 +305,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/an-evening-with-mario-cantone-american-airlines-theatre-vault-0000010389): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-mario-cantone-13410): opening-night credits, orchestra and understudies.

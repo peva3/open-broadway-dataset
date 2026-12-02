@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cousin Capulet"
+      performer: "Erik Fredricksen"
+      person_id: "31339"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Capulet; Montague"
       performer: "Daniel Ben Zali"
@@ -329,6 +336,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Romeo"
+      performer: "John V Shea"
+      person_id: "58716"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -350,6 +363,14 @@ people:
       person_id: "104698"
     - department: "music"
       role: "Music Supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Thomas Pasatieri"
+      person_id: "104698"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "writing"
@@ -412,6 +433,18 @@ people:
       role: "Hair and Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -468,6 +501,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Circle in the Square General Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -570,6 +609,7 @@ No pre-Broadway engagement recorded.
 | Chorus | Jim Broaddus |
 | Chorus; Guard; Musician | Jim Broaddus |
 | Cousin Capulet | Erik Frederickson |
+| Cousin Capulet | Erik Fredricksen |
 | Cousin Capulet; Watchman | Erik Frederickson |
 | Escalus | Richard Greene |
 | Friar John | Peter Van Norden |
@@ -612,6 +652,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mercutio; Paris | Dennis Lipscomb | Understudy/Swing |
 | Nurse to Juliet | Helen Harrelson | Understudy/Swing |
 | Romeo | John Shea | Understudy/Swing |
+| Romeo | John V Shea | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -626,7 +667,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Thomas Pasatieri |
+| Incidental music by | Thomas Pasatieri |
 | Music Supervisor | Earl Shendell |
+| Musical Supervisor | Earl Shendell |
 | composer | Michael Friedman |
 | composer (incidental music) | Thomas Pasatieri |
 | musical supervisor | Earl Shendell |
@@ -647,8 +690,11 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Designer | John Conklin |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | John Conklin |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Thomas Skelton |
@@ -665,9 +711,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Casting Consultant | Deborah Brown, Lynn Kressel |
 | Circle In The Square Press Representative | Merle Debuskey |
+| Circle in the Square General Press Representative | Merle Debuskey |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack, Susan L Schulman |
 | Production Stage Manager | Randall Brooks |
@@ -733,3 +780,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Romeo and Juliet](https://en.wikipedia.org/wiki/Romeo_and_Juliet) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/romeo-and-juliet-circle-in-the-square-theatre-vault-0000003288): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/romeo-and-juliet-3901): opening-night credits, orchestra and understudies.

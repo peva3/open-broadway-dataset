@@ -125,6 +125,22 @@ people:
       role: "Music orchestrations"
       name: "Gordon Lowry Harrell"
       person_id: "41310"
+    - department: "music"
+      role: "Composer"
+      name: "Helen Miller"
+      person_id: "45457"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eve Merriam"
+      person_id: "32776"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gordon Harrell"
+      person_id: "ibdbp-gordonharrell"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Helen Miller"
+      person_id: "45457"
     - department: "direction"
       role: "director"
       name: "Tom O'Horgan"
@@ -167,6 +183,26 @@ people:
       person_id: "57283"
     - department: "design"
       role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Dodd"
+      person_id: "57283"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "Sound Designer"
       name: "Gary Harris"
       person_id: "37712"
   producers:
@@ -219,6 +255,9 @@ people:
     - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
+    - role: "Press Representative"
+      name: "Bill Doll & Company, Inc."
+      person_id: "ibdbp-billdollcompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -303,10 +342,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -365,9 +404,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Helen Miller |
+| Lyricist | Eve Merriam |
+| Music orchestrated by | Gordon Harrell |
 | Music orchestrations | Gordon Lowry Harrell |
 | Musical Director | Clay Fullum |
 | Vocal Arrangements | Helen Miller |
+| Vocal arrangements by | Helen Miller |
 | lyricist | Eve Merriam |
 | musical director | Clay Fullum |
 | orchestrator | Gordon Lowry Harrell |
@@ -384,10 +427,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jane Reisman |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | John Dodd |
+| Lighting Designer | John Dodd |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | associate lighting designer | Jane Reisman |
 | costume designer | Joseph G Aulisi |
 | lighting designer | John Dodd |
@@ -407,7 +455,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Cindy Reagan, Susan L Schulman, Virginia Holden |
+| Press Representative | Bill Doll, Bill Doll & Company, Inc., Cindy Reagan, Susan L Schulman, Virginia Holden |
 | Production Stage Manager | Nicholas Russiyan |
 | Stage Manager | Daniel Landau |
 | press representative | Susan L Schulman |
@@ -467,5 +515,6 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/inner-city-3629): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

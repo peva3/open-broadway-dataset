@@ -411,10 +411,42 @@ people:
       role: "Choral Arrangements"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Choral Arranger"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Choral Arranger"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ossie Davis"
       person_id: "86291"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ossie Davis"
+      person_id: "86291"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Udell"
+      person_id: "89451"
     - department: "direction"
       role: "choreographer"
       name: "Louis Johnson"
@@ -451,6 +483,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "Producer"
       name: "Philip Rose"
@@ -471,6 +515,9 @@ people:
     - role: "Press Representative"
       name: "Maurice Turet"
       person_id: "77242"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -630,9 +677,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Garry Sherman, Luther Henderson |
+| Choral Arranger | Garry Sherman, Luther Henderson |
 | Composer | Gary Geld |
 | Conductor | Charles Austin |
+| Lyricist | Peter Udell |
 | Music Orchestrations | Garry Sherman, Luther Henderson |
+| Music orchestrated by | Garry Sherman, Luther Henderson |
 | Musical Supervisor | Garry Sherman |
 | composer | Gary Geld |
 | conductor | Charles Austin |
@@ -653,8 +703,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | lighting designer | Thomas Skelton |
 | sound designer | Robert Liftin |
 
@@ -669,6 +722,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Maurice Turet, Merle Debuskey |
+| Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Lou Rodgers |
 | press representative | Maurice Turet |
 | stage manager | Lou Rodgers |
@@ -718,3 +772,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Purlie](https://en.wikipedia.org/wiki/Purlie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/purlie-3161): opening-night credits, orchestra and understudies.

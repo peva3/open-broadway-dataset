@@ -79,6 +79,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Carrie, Nora"
+      performer: "Lisa Sloan"
+      person_id: "68056"
+      covers: null
+      start: null
+      end: null
+    - character: "Oliver, Leo, Peter"
+      performer: "Anthony McKay"
+      person_id: "6216"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,6 +148,26 @@ people:
       person_id: "22087"
     - department: "design"
       role: "Hair Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Murdock"
+      person_id: "22087"
+    - department: "design"
+      role: "Hair Designer"
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
@@ -312,7 +344,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Carrie, Nora | Lisa Sloan | Understudy/Swing |
 | Leo; Oliver; Peter | Jack Gilpin | Understudy/Swing |
+| Oliver, Leo, Peter | Anthony McKay | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -338,10 +372,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | David Murdock |
+| Sound Designer | David Murdock |
 | costume designer | Ann Roth |
 | hair designer | Lyn Quiyou |
 | lighting designer | Jennifer Tipton |
@@ -423,4 +462,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lunch Hour](https://en.wikipedia.org/wiki/Lunch_Hour) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lunch-hour-4076): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -153,6 +153,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Kathy Lacey, Justy Lacey"
+      performer: "Sandra Smith"
+      person_id: "ibdbp-sandrasmith"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -188,6 +194,18 @@ people:
       role: "Costume Design"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -220,6 +238,9 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -326,6 +347,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Grace Sample | Nancy Sheridan | Understudy/Swing |
 | Jason Sample; Paul Keyes | Richard Rust | Understudy/Swing |
 | Justy Lacey; Kathy Lacey | Sandy Smith | Understudy/Swing |
+| Kathy Lacey, Justy Lacey | Sandra Smith | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -350,8 +372,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Florence Klotz |
 | scenic designer | Donald Oenslager |
 
@@ -366,7 +391,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Jeb Schary |
 | Stage Manager | Harry Young |
 | press representative | Irvin Dorfman |
@@ -411,3 +436,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-by-one-2841): opening-night credits, orchestra and understudies.

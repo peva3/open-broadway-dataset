@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Bill Hurlbird, Mike"
+      performer: "Robert Blackburn"
+      person_id: "93776"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Hurlbird, Peter Culhane"
+      performer: "Frederick Combs"
+      person_id: "36894"
+      covers: null
+      start: null
+      end: null
+    - character: "Cathy Hurlbird, Little Margaret"
+      performer: "Sally Kirkland"
+      person_id: "97947"
+      covers: null
+      start: null
+      end: null
+    - character: "Naomi Mazer"
+      performer: "Dolores Woji"
+      person_id: "ibdbp-doloreswoji"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -138,6 +162,10 @@ people:
       person_id: "12333"
     - department: "music"
       role: "Incidental Music"
+      name: "Bobby Scott"
+      person_id: "12333"
+    - department: "music"
+      role: "Incidental music by"
       name: "Bobby Scott"
       person_id: "12333"
     - department: "writing"
@@ -154,6 +182,14 @@ people:
       person_id: "46737"
     - department: "direction"
       role: "Incidental Choreography"
+      name: "Buddy Schwab"
+      person_id: "13440"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Swope Jr."
+      person_id: "46737"
+    - department: "direction"
+      role: "Incidental Choreography by"
       name: "Buddy Schwab"
       person_id: "13440"
     - department: "design"
@@ -176,6 +212,18 @@ people:
       role: "Costume Design"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -235,11 +283,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -301,7 +347,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cathy Hurlbird, Little Margaret | Sally Kirkland | Understudy/Swing |
+| Dr. Bill Hurlbird, Mike | Robert Blackburn | Understudy/Swing |
+| Mark Hurlbird, Peter Culhane | Frederick Combs | Understudy/Swing |
+| Naomi Mazer | Dolores Woji | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -316,13 +367,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Bobby Scott |
+| Incidental music by | Bobby Scott |
 | composer (incidental music) | Bobby Scott |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Swope Jr. |
 | Incidental Choreography | Buddy Schwab |
+| Incidental Choreography by | Buddy Schwab |
 | Staging | Herbert Swope Jr. |
 
 ## Design
@@ -330,8 +384,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Patricia Zipprodt |
 | lighting designer | George Jenkins |
 
@@ -377,7 +434,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -385,8 +441,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/step-on-a-crack-2921): opening-night credits, orchestra and understudies.

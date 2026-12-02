@@ -206,6 +206,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Phil Brennan"
+      performer: "Arlen Dean Snyder"
+      person_id: "6559"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -245,6 +251,18 @@ people:
       role: "Costume Design"
       name: "Thomas Becher"
       person_id: "104357"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer (in association with)"
       name: "Ann Rork"
@@ -403,6 +421,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bobo Crane | Christopher Man | Understudy/Swing |
 | Fred Smith; Stan Smith | Clark Ranger | Understudy/Swing |
 | Julie Crane | Marya Manning Case | Understudy/Swing |
+| Phil Brennan | Arlen Dean Snyder | Understudy/Swing |
 | Phil Brennan | Arlen Snyder | Understudy/Swing |
 | Richie Goldman | Steve Chall | Understudy/Swing |
 
@@ -430,8 +449,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Thomas Becher |
+| Costume Designer | Thomas Becher |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Thomas Becher |
 | lighting designer | Ben Edwards |
 
@@ -496,3 +518,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Family Way](https://en.wikipedia.org/wiki/The_Family_Way) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-family-way-3223): opening-night credits, orchestra and understudies.

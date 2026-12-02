@@ -148,6 +148,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert Lundell"
+      person_id: "63571"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
   producers:
     - role: "producer"
       name: "Jim D'Spain"
@@ -207,6 +219,9 @@ people:
     - role: "Advertising"
       name: "Krone-Olim Advertising, Inc"
       person_id: "pbp-kroneolimadvertisinginc"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "pbp-dorothyolimassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,8 +346,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert Lundell |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Thomas Skelton |
 | scenic designer | Kert Lundell |
@@ -351,7 +369,7 @@ No music credits recorded.
 | Advertising | Krone-Olim Advertising, Inc |
 | Casting | Elizabeth R Woodman |
 | Company Manager | Gail Bell |
-| General Manager | Dorothy Olim |
+| General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |
 | General Press Representative | Shirley Herz |
 | Press Representative | William Schelble |
 | Production Stage Manager | Alan Hall |
@@ -406,3 +424,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-november-people-4036): opening-night credits, orchestra and understudies.

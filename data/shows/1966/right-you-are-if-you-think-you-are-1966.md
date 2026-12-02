@@ -322,6 +322,10 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "writing"
       role: "playwright"
       name: "Luigi Pirandello"
@@ -358,6 +362,18 @@ people:
       role: "Lighting Design"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
   producers:
     - role: "producer"
       name: "APA Phoenix Repertory Company"
@@ -511,6 +527,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Conrad Susa |
+| Incidental music by | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
@@ -525,8 +542,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Conrad Susa |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -582,3 +602,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/right-you-are-if-you-think-you-are-3350): opening-night credits, orchestra and understudies.

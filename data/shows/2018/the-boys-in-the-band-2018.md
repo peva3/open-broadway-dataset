@@ -118,6 +118,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Michael, Harold, Emory"
+      performer: "David Turner"
+      person_id: "22366"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +133,10 @@ people:
       person_id: "75014"
     - department: "writing"
       role: "Playwright"
+      name: "Mart Crowley"
+      person_id: "75014"
+    - department: "writing"
+      role: "Writer"
       name: "Mart Crowley"
       person_id: "75014"
     - department: "direction"
@@ -185,6 +195,38 @@ people:
       role: "Associate Sound Designer"
       name: "Alex Neumann"
       person_id: "2527"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer"
       name: "David Stone"
@@ -241,6 +283,18 @@ people:
     - role: "Advertising/Interactive Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Morgan Holbrook"
+      person_id: "ibdbp-morganholbrook"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -461,6 +515,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bernard | Sekou Laidlow | Understudy/Swing |
 | Donald; Larry; Cowboy | Kyle Dean Massey | Understudy/Swing |
 | Hank; Alan | Curt Bouril | Understudy/Swing |
+| Michael, Harold, Emory | David Turner | Understudy/Swing |
 | Michael; Harold; Emory | Matt McGrath | Understudy/Swing |
 
 ## Cast Replacements
@@ -490,13 +545,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Design | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
+| Costume Designer | David Zinn |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Scenic & Costume Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | lighting designer | Hugh Vanstone |
 | scenic & costume designer | David Zinn |
 | sound designer | Leon Rothenberg |
@@ -515,11 +578,13 @@ No music credits recorded.
 | Advertising/Interactive Marketing | Serino Coyne |
 | Casting | Caparelliotis Casting |
 | Company Manager | Eduardo Castro |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Production Manager | Aurora Productions |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | James FitzSimmons |
-| Stage Manager | Morgan R Holbrook |
+| Stage Manager | Morgan Holbrook, Morgan R Holbrook |
 | general manager | Bespoke Theatricals |
 
 ## Orchestra
@@ -593,5 +658,6 @@ During the party, the humor takes a nasty turn, as the nine men become increasin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boys in the Band (play)](https://en.wikipedia.org/wiki/The_Boys_in_the_Band_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-boys-in-the-band-booth-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boys-in-the-band-516746): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

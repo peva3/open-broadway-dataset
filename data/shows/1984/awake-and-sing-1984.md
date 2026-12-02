@@ -185,6 +185,14 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Director of Development"
+      name: "Joan C Clark"
+      person_id: "55850"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing"
+      name: "Ann E Conable"
+      person_id: "5256"
     - department: "design"
       role: "costume designer"
       name: "Jennifer Von+Mayrhauser"
@@ -207,6 +215,18 @@ people:
       person_id: "54620"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Nelson"
       person_id: "93005"
   producers:
@@ -251,6 +271,15 @@ people:
       name: "Merle Debuskey"
       person_id: "78261"
     - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
       name: "David Roggensack"
       person_id: "22206"
   orchestra: []
@@ -383,6 +412,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Director of Development | Joan C Clark |
+| Circle in the Square Director of Marketing | Ann E Conable |
 | Director | Theodore Mann |
 | Director of Development | Joan C Clark |
 | Director of Marketing | Ann E Conable |
@@ -396,8 +427,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Richard Nelson |
 | scenic designer | John Conklin |
@@ -414,9 +448,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | David Roggensack |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Senior Press Agent | Merle Debuskey |
 | Stage Manager | Ted William Sowa |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -469,3 +505,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/awake-and-sing-circle-in-the-square-theatre-vault-0000003265): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/awake-and-sing-4334): opening-night credits, orchestra and understudies.

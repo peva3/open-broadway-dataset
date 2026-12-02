@@ -475,6 +475,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Pasha Antipov / Strelnikov"
+      performer: "Drew Foster"
+      person_id: "25817"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -510,6 +516,50 @@ people:
       role: "Orchestrations"
       name: "Danny Troob"
       person_id: "21214"
+    - department: "music"
+      role: "Composer"
+      name: "Lucy Simon"
+      person_id: "70056"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Korie"
+      person_id: "78858"
+    - department: "music"
+      role: "Lyricist"
+      name: "Amy Powers"
+      person_id: "4417"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Orchestrations for \"Ashes and Tears\" and \"Nowhere to Hide\" by"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Louis King"
+      person_id: "ibdbp-louisking"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "David Siegel"
+      person_id: "22287"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Weller"
+      person_id: "79285"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -652,6 +702,90 @@ people:
       person_id: "pbp-lillismeeh"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Stephanie Celustka"
+      person_id: "101123"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Scott Mitchell"
+      person_id: "79155"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "SCK Sound Design"
+      person_id: "97722"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Walter Trarbach"
+      person_id: "109339"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Projection & Video Design by"
+      name: "Sean Nieuwenhuis"
+      person_id: "99160"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brett J Banakis"
+      person_id: "12777"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan J. O'Gara"
+      person_id: "ibdbp-ryanjogara"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Brandalyn Fulton"
+      person_id: "pbp-brandalynfulton"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Sweetnam"
+      person_id: "pbp-robertsweetnam"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Seymour"
+      person_id: "pbp-amandaseymour"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joe Doran"
+      person_id: "pbp-joedoran"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Stephanie Celustka"
       person_id: "101123"
   producers:
@@ -799,6 +933,21 @@ people:
     - role: "Producer"
       name: "Andy Tavel/Shelley-Quagline"
       person_id: "pbp-andytavelshelleyquagline"
+    - role: "Producer"
+      name: "Margo & Roger Coleman"
+      person_id: "ibdbp-margorogercoleman"
+    - role: "Producer"
+      name: "Pelican Group"
+      person_id: "ibdbp-pelicangroup"
+    - role: "Producer"
+      name: "Conrad Prebys & Debbie Turner"
+      person_id: "ibdbp-conradprebysdebbieturner"
+    - role: "Producer"
+      name: "Lisa & Bill Glenn"
+      person_id: "ibdbp-lisabillglenn"
+    - role: "Producer"
+      name: "Carl-Henric Louise & Johan Svanberg"
+      person_id: "ibdbp-carlhenriclouisejohansvanberg"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -848,6 +997,24 @@ people:
     - role: "Digital Advertising & Marketing"
       name: "87AM"
       person_id: "pbp-87am"
+    - role: "General Manager"
+      name: "Alchemy Production Group"
+      person_id: "2346"
+    - role: "General Manager"
+      name: "Carl Pasbjerg & Abbie M. Strassler"
+      person_id: "ibdbp-carlpasbjergabbiemstrassler"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -944,6 +1111,26 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Jeremy King"
       person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Bb Clarinet/ Eb Clarinet/ Clarinet in A/Bass Clarinet"
+      performer: "Liam Burke"
+      person_id: "67104"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Michael P. Atkinson"
+      person_id: "ibdbp-michaelpatkinson"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Logan Medland"
+      person_id: "pbp-loganmedland"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1165,6 +1352,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anna Gromeko | Wendi Bergamini | Understudy/Swing |
 | Lara Guishar; Tonia Gromeko | Briana Carlson Goodman | Understudy/Swing |
 | Lara Guishar; Tonia Gromeko | Heather Botts | Understudy/Swing |
+| Pasha Antipov / Strelnikov | Drew Foster | Understudy/Swing |
 | Pasha Antipov/Stelnikov | Drew Wildman Foster | Understudy/Swing |
 | Pasha Antipov/Strelnikov | Josh Canfield | Understudy/Swing |
 | Swing | Denis Lambert | Understudy/Swing |
@@ -1185,11 +1373,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional orchestrations by | David Siegel, Louis King, Ned Ginsburg |
 | Associate Conductor | Matt Gallagher |
+| Composer | Lucy Simon |
 | Conductor | Rick Fox |
+| Lyricist | Amy Powers, Michael Korie |
 | Music Director | Ron Melrose |
 | Music Supervisor | Ron Melrose |
+| Music orchestrated by | Danny Troob |
+| Musical Director | Ron Melrose |
+| Musical Supervisor | Ron Melrose |
 | Orchestrations | Danny Troob |
+| Orchestrations for "Ashes and Tears" and "Nowhere to Hide" by | Steve Margoshes |
 | associate conductor | Matt Gallagher |
 | composer | Lucy Simon |
 | orchestrations | Danny Troob |
@@ -1211,25 +1406,41 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Seymour, Angela Kahler |
 | Assistant Costume Designer | Amanda Seymour, Angela Kahler |
+| Assistant Lighting Design | Amanda Zieve, Joe Doran |
 | Assistant Lighting Designer | Amanda Zieve, Joe Doran |
+| Assistant Scenic Design | Jason Ardizzone-West, Robert Sweetnam |
 | Assistant Scenic Designer | Jason Ardizzone-West, Robert Sweetnam |
+| Assistant Sound Design | Stephanie Celustka |
 | Assistant Sound Designer | Stephanie Celustka |
 | Assistant Special Effects Designer | Lillis Meeh |
+| Associate Costume Design | China Lee |
 | Associate Costume Designer | China Lee |
+| Associate Hair Design | Liz Printz |
 | Associate Hair Designer | Liz Printz |
+| Associate Lighting Design | Ryan J. O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Make-Up Design | Brandalyn Fulton |
 | Associate Makeup Designer | Brandalyn Fulton |
+| Associate Scenic Design | Brett J Banakis |
 | Associate Scenic Designer | Brett J Banakis |
 | Associate Video Designer | Christian DeAngelis |
 | Co-Sound Designer | Andrew Keister, Walter Trarbach |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Projection & Video Design | Sean Nieuwenhuis |
+| Projection & Video Design by | Sean Nieuwenhuis |
 | Scenic Design | Michael Scott Mitchell |
+| Scenic Designer | Michael Scott Mitchell |
 | Sound Design | SCK Sound Design |
+| Sound Designer | Andrew Keister, SCK Sound Design, Walter Trarbach |
 | costume design | Paul Tazewell |
 | lighting design | Howell Binkley |
 | projection design | Sean Nieuwenhuis |
@@ -1242,7 +1453,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Broadway+Across+America, Dark Style Agency, David T. Loudermilk/Cheryl Lachowicz, Denise Rich, Grove Entertainment, Halloran Entertainment/Lyubov' Productions, Itai Shoffman &amp; Sar Inbar, Jim &amp; Judy Harpel, Joan &amp; Irwin Jacobs, John &amp; Bonnie Hegeman, John Frost, Kelvingrove Ventures, Lois Weiner &amp; Dr. Robert Weiner/Carl Pate, Rao Makineni/Jessica Green, Robert &amp; Debra Gottlieb/Sharon Azrieli, Stage Entertainment, Stephanie Torreno/Eugenie &amp; Keith Goggin, Susan Polis Schutz, The Revolution Group/Samajaca Productions, The Shubert Organization, The Stanford Group, Tilted Windmills, Tom McInerney |
 | Executive Producer | Junkyard+Dog+Productions |
-| Producer | Adam Silberman, Ahmos Hassan, Andy Tavel/Shelley-Quagline, Anita Waxman, Bruce D. Long, Carl-Henric, Louise &amp; Johan Svanberg, Chase Mishkin, Chunsoo Shin, Conrad Prebys &amp; Debbie Turner, Corcoran Productions, Federman Ryan/Samajaca Productions, J. Todd Harris, LaJolla Playhouse, Latitude Link, Margo &amp; Roger Coleman, Parrothead Productions, Ted Hartley/RKO Stage, The Goldiner Group/Caroline Lieberman, The Pelican Group, Tom Dokton, Wasserman Shaw |
+| Producer | Adam Silberman, Ahmos Hassan, Andy Tavel/Shelley-Quagline, Anita Waxman, Bruce D. Long, Carl-Henric Louise & Johan Svanberg, Carl-Henric, Louise &amp; Johan Svanberg, Chase Mishkin, Chunsoo Shin, Conrad Prebys & Debbie Turner, Conrad Prebys &amp; Debbie Turner, Corcoran Productions, Federman Ryan/Samajaca Productions, J. Todd Harris, LaJolla Playhouse, Latitude Link, Lisa & Bill Glenn, Margo & Roger Coleman, Margo &amp; Roger Coleman, Parrothead Productions, Pelican Group, Ted Hartley/RKO Stage, The Goldiner Group/Caroline Lieberman, The Pelican Group, Tom Dokton, Wasserman Shaw |
 | executive producer | Junkyard+Dog+Productions |
 | producer | Anita Waxman |
 | producer (in association with) | Robert Weiner |
@@ -1254,11 +1465,14 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Deirdre Murphy |
 | Assistant Stage Manager | Bethany Russell, Matthew Aaron Stern |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Barbara Crompton |
 | Digital Advertising & Marketing | 87AM |
+| General Manager | Alchemy Production Group, Carl Pasbjerg & Abbie M. Strassler |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Wayne Wolfe |
+| Marketing | Serino Coyne |
+| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Wayne Wolfe |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | James Harker |
 | Stage Manager | Gary Mickelson, Kelly A Martindale |
 | Strategic Marketing | On the Rialto |
@@ -1269,12 +1483,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Keyboard Programmer | Jeremy King, Taylor Williams, Tim Crook |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
+| Bb Clarinet/ Eb Clarinet/ Clarinet in A/Bass Clarinet | Liam Burke |
 | Bb Clarinet/Eb Clarinet/Clarinet in A/Bass Clarinet | Liam Burke |
 | Cello | Anja Wood, Deborah Assael Migliore |
 | Flute/Piccolo/Alto Flute | Brian Miller |
-| French Horn | Michael Atkinson |
+| French Horn | Michael Atkinson, Michael P. Atkinson |
 | Harp | Stacey Shames |
+| Keyboard | Logan Medland, Matt Gallagher |
 | Keyboard Programmer | Randy Cohen |
 | Keyboards | Logan Medland, Matt Gallagher |
 | Oboe/English Horn | Alexandra Knoll |
@@ -1374,5 +1590,6 @@ It is …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doctor Zhivago (musical)](https://en.wikipedia.org/wiki/Doctor_Zhivago_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/doctor-zhivago-broadway-theatre-vault-0000014085): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/doctor-zhivago-498431): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

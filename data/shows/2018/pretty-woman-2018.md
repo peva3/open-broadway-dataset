@@ -608,7 +608,7 @@ people:
       chair: null
     - instrument: "Cello"
       performer: "Susan Mandel"
-      person_id: "pbp-susanmandel"
+      person_id: "ibdbp-susanmandel"
       chair: null
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"

@@ -156,6 +156,10 @@ people:
       role: "Incidental Music"
       name: "Conrad Susa"
       person_id: "19513"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Conrad Susa"
+      person_id: "19513"
     - department: "writing"
       role: "playwright"
       name: "Molière"
@@ -188,6 +192,10 @@ people:
       role: "Publicity Director"
       name: "Lewis Harmon"
       person_id: "67025"
+    - department: "direction"
+      role: "Assistant to the Managing Director"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
     - department: "design"
       role: "scenic designer"
       name: "James Tilton"
@@ -212,6 +220,18 @@ people:
       role: "Hair Styles"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -256,6 +276,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -413,10 +436,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -493,12 +516,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Conrad Susa |
+| Incidental music by | Conrad Susa |
 | composer (incidental music) | Conrad Susa |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Managing Director | Daniel Freudenberger |
 | Director | Stephen Porter |
 | Publicity Director | Lewis Harmon, Sol Jacobson |
 | assistant to the managing director | Daniel Freudenberger |
@@ -510,9 +535,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Hair Styles | Steve Atha |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -527,7 +555,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant General Manager | Gintare Sileika |
 | Assistant Stage Manager | Anthony Manionis |
 | General Manager | Marilyn S Miller |
@@ -596,5 +624,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Wives](https://en.wikipedia.org/wiki/The_School_for_Wives) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-school-for-wives-3583): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

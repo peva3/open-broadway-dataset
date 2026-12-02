@@ -57,6 +57,10 @@ people:
       role: "Director"
       name: "Ronald Graham"
       person_id: "95760"
+    - department: "direction"
+      role: "Director"
+      name: "Ranald Graham"
+      person_id: "ibdbp-ranaldgraham"
     - department: "design"
       role: "lighting designer"
       name: "Lloyd Burlingame"
@@ -79,6 +83,18 @@ people:
       person_id: "pbp-mrfish"
     - department: "design"
       role: "Lighting Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Cheveley"
+      person_id: "95365"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mr. Fish"
+      person_id: "pbp-mrfish"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
   producers:
@@ -218,7 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Ronald Graham |
+| Director | Ranald Graham, Ronald Graham |
 | director | Ronald Graham |
 
 ## Design
@@ -226,8 +242,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mr. Fish |
+| Costume Designer | Mr. Fish |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | Scenic Design | Roger Cheveley |
+| Scenic Designer | Roger Cheveley |
 | costume designer | Fish |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Roger Cheveley |
@@ -293,3 +312,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/opium-3087): opening-night credits, orchestra and understudies.

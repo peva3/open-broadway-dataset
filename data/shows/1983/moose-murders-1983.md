@@ -151,12 +151,20 @@ people:
       role: "Music Supervisor"
       name: "Ken Lundie"
       person_id: "63188"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ken Lundie"
+      person_id: "63188"
     - department: "writing"
       role: "playwright"
       name: "Arthur Bicknell"
       person_id: "6862"
     - department: "writing"
       role: "Playwright"
+      name: "Arthur Bicknell"
+      person_id: "6862"
+    - department: "writing"
+      role: "Writer"
       name: "Arthur Bicknell"
       person_id: "6862"
     - department: "direction"
@@ -201,6 +209,26 @@ people:
       person_id: "pbp-chucklondonmedia"
     - department: "design"
       role: "Sound Design"
+      name: "Stewart Werner"
+      person_id: "101766"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Carver Sullivan"
+      person_id: "57097"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Designer"
       name: "Stewart Werner"
       person_id: "101766"
   producers:
@@ -276,13 +304,19 @@ people:
       person_id: "73072"
     - role: "General Press Representative"
       name: "James Sapp"
-      person_id: "pbp-jamessapp"
+      person_id: "ibdbp-jamessapp"
     - role: "General Press Representative"
       name: "Maurice Turet"
       person_id: "77242"
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Casting"
+      name: "Pulvino & Howard, Ltd."
+      person_id: "ibdbp-pulvinohowardltd"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -409,6 +443,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Supervisor | Ken Lundie |
+| Musical Supervisor | Ken Lundie |
 | musical supervisor | Ken Lundie |
 
 ## Direction and Choreography
@@ -423,9 +458,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Carver Sullivan |
+| Costume Designer | John Carver Sullivan |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | Sound Design | Chuck London Media, Stewart Werner |
+| Sound Designer | Chuck London Media, Stewart Werner |
 | costume designer | John Carver Sullivan |
 | lighting designer | Pat Collins |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -444,9 +483,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant to the General Manager | Dorothy Finn |
-| Casting | Pulvino &amp; Howard, Ltd., Stuart Howard |
+| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd., Stuart Howard |
 | General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
 | General Press Representative | Betty Lee Hunt, Hunt / Pucci Associates, James Sapp, Maria Cristina Pucci, Maurice Turet |
 | Production Stage Manager | Jerry Bihm |
@@ -508,3 +547,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Moose Murders](https://en.wikipedia.org/wiki/Moose_Murders) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/moose-murders-4207): opening-night credits, orchestra and understudies.

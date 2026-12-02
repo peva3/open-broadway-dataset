@@ -179,6 +179,10 @@ people:
       role: "Incidental Music"
       name: "Larry Grossman"
       person_id: "64709"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Larry Grossman"
+      person_id: "64709"
     - department: "writing"
       role: "playwright"
       name: "Arthur Kopit"
@@ -199,6 +203,10 @@ people:
       role: "Director"
       name: "Harold Prince"
       person_id: "43400"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -247,6 +255,26 @@ people:
       role: "Projection Consultant"
       name: "Westerfield / Quitt Productions, Ltd."
       person_id: "pbp-westerfieldquittproductionsltd"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Gorton"
+      person_id: "93598"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "producer"
       name: "Michael Frazier"
@@ -306,6 +334,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,12 +506,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Larry Grossman |
+| Incidental music by | Larry Grossman |
 | composer (incidental music) | Larry Grossman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ruth Mitchell |
 | Director | Harold Prince |
 | assistant to the director | Ruth Mitchell |
 | director | Harold Prince |
@@ -490,11 +523,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Projection Consultant | Westerfield / Quitt Productions, Ltd. |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | Sound Design | Rob Gorton |
+| Sound Designer | Rob Gorton |
 | costume designer | William Ivey Long |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |
@@ -513,7 +551,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Joanna Merlin |
 | Company Manager | John Caruso |
 | General Manager | Howard Haines |
@@ -581,4 +619,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/end-of-the-world-4337): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

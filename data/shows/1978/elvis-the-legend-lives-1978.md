@@ -54,6 +54,10 @@ people:
       role: "Lighting Design"
       name: "Barry Arnold"
       person_id: "8507"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Barry Arnold"
+      person_id: "8507"
   producers:
     - role: "producer"
       name: "DL Theatrical Prods"
@@ -177,6 +181,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Barry Arnold |
+| Lighting Designer | Barry Arnold |
 | lighting designer | Barry Arnold |
 
 ## Producing and Management
@@ -232,3 +237,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/elvis-the-legend-lives-4039): opening-night credits, orchestra and understudies.

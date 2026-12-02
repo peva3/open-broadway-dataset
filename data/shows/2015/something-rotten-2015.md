@@ -466,6 +466,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Matt Allen"
+      person_id: "76544"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Callie Carter"
+      person_id: "14009"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia"
+      performer: "Beth Johnson Nicely"
+      person_id: "10311"
+      covers: null
+      start: null
+      end: null
+    - character: "Nigel Bottom"
+      performer: "Brian Ogilvie"
+      person_id: "12926"
+      covers: null
+      start: null
+      end: null
+    - character: "Shakespeare"
+      performer: "Aleks Pevec"
+      person_id: "2420"
+      covers: null
+      start: null
+      end: null
+    - character: "Portia"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      covers: null
+      start: null
+      end: null
+    - character: "Nostradamus"
+      performer: "Andre Ward"
+      person_id: "4559"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -509,6 +563,42 @@ people:
       role: "Additional Orchestrations"
       name: "Bruce Coughlin"
       person_id: "13145"
+    - department: "music"
+      role: "Composer"
+      name: "Wayne Kirkpatrick"
+      person_id: "109605"
+    - department: "music"
+      role: "Composer"
+      name: "Karey Kirkpatrick"
+      person_id: "61857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Wayne Kirkpatrick"
+      person_id: "109605"
+    - department: "music"
+      role: "Lyricist"
+      name: "Karey Kirkpatrick"
+      person_id: "61857"
+    - department: "music"
+      role: "Musical Director"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Karey Kirkpatrick"
+      person_id: "61857"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John O'Farrell"
+      person_id: "58252"
     - department: "direction"
       role: "producer (managing director, the 5th avenue theatre)"
       name: "Bernadine Griffin"
@@ -633,6 +723,78 @@ people:
       role: "Assistant Costume Designer"
       name: "Amanda Bujak"
       person_id: "4169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Lindsay McWilliams"
+      person_id: "pbp-lindsaymcwilliams"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeff Hinchee"
+      person_id: "ibdbp-jeffhinchee"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Bujak"
+      person_id: "4169"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Timothy Reed"
+      person_id: "105094"
   producers:
     - role: "producer (developed in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -709,6 +871,18 @@ people:
     - role: "Associate Producer"
       name: "Lucas McMahon"
       person_id: "69742"
+    - role: "Producer"
+      name: "Jerry & Ronald Frankel"
+      person_id: "ibdbp-jerryronaldfrankel"
+    - role: "Producer"
+      name: "LAMS Productions"
+      person_id: "ibdbp-lamsproductions"
+    - role: "Producer"
+      name: "Winkler/DeSimone"
+      person_id: "ibdbp-winklerdesimone"
+    - role: "Producer"
+      name: "Harris/Karmazin"
+      person_id: "ibdbp-harriskarmazin"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -767,6 +941,24 @@ people:
     - role: "Associate Company Manager"
       name: "Reeve Pierson"
       person_id: "91963"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Bethany Knox C.S.A."
+      person_id: "10360"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "Mat Eisenstein"
@@ -851,6 +1043,26 @@ people:
     - instrument: "Violin"
       performer: "Rachel Handman Robison"
       person_id: "pbp-rachelhandmanrobison"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steven Lyon"
+      person_id: "ibdbp-stevenlyon"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Michael Davis"
+      person_id: "78590"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "Violin"
+      performer: "Erin Benim Mayland"
+      person_id: "ibdbp-erinbenimmayland"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2010,10 +2222,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2107,19 +2319,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bea | Tari Kelly | Understudy/Swing |
 | Bea | Marisha Wallace | Understudy/Swing |
 | Brother Jeremiah; Lord Clapham; Master of the Justice; Shylock | Aaron Kaburick | Understudy/Swing |
 | Brother Jeremiah; Nick Bottom | Stacey Todd Holt | Understudy/Swing |
 | Lord Clapham; Master of the Justice; Shylock; Nostradamus | David Hibbard | Understudy/Swing |
+| Nigel Bottom | Brian Ogilvie | Understudy/Swing |
 | Nigel Bottom | Austin Lesch | Understudy/Swing |
+| Nostradamus | Andre Ward | Understudy/Swing |
+| Portia | Beth Johnson Nicely | Understudy/Swing |
+| Portia | Catherine Brunell | Understudy/Swing |
 | Portia | Chelsea Morgan Stock | Understudy/Swing |
+| Portia | Hayley Podschun | Understudy/Swing |
 | Portia; Bea | Jenny Hill | Understudy/Swing |
+| Shakespeare | Aleks Pevec | Understudy/Swing |
 | Shakespeare | Ryan VanDenBoom | Understudy/Swing |
 | Shakespeare; Nigel Bottom | Eric Sciotto | Understudy/Swing |
 | Swing | Courtney Iventosch | Understudy/Swing |
 | Swing | Elizabeth Earley | Understudy/Swing |
 | Swing | Eric Giancola | Understudy/Swing |
 | Swing; Nick Bottom | Matt Wall | Understudy/Swing |
+| Understudy/Swing | Callie Carter | Understudy/Swing |
+| Understudy/Swing | Matt Allen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2154,9 +2375,14 @@ No guest appearances recorded.
 | Additional Orchestrations | Bruce Coughlin, Phil Reno |
 | Assistant Conductor | Antony Geralis |
 | Associate Conductor | Mat Eisenstein |
+| Composer | Karey Kirkpatrick, Wayne Kirkpatrick |
 | Conductor | Phil Reno |
+| Lyricist | Karey Kirkpatrick, Wayne Kirkpatrick |
+| Music orchestrated by | Larry Hochman |
+| Musical Director | Phil Reno |
 | Orchestrations | Larry Hochman |
 | Vocal Arrangements | Phil Reno |
+| Vocal arrangements by | Phil Reno |
 | music arranger | Glen Kelly |
 | music director and vocal arranger | Phil Reno |
 | orchestrations | Larry Hochman |
@@ -2178,19 +2404,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Bujak |
 | Assistant Costume Designer | Amanda Bujak |
+| Assistant Lighting Design | Timothy Reed |
 | Assistant Lighting Designer | Timothy Reed |
+| Assistant Scenic Design | Frank McCullough, Jeff Hinchee, Jerome Martin, Lauren Alvarez |
 | Assistant Scenic Designer | Frank McCullough, Jeffrey Hinchee, Jerome Martin, Lauren Alvarez |
+| Associate Costume Design | Lindsay McWilliams, Tricia Barsamian |
 | Associate Costume Designer | Lindsay McWilliams, Tricia Barsamian |
+| Associate Lighting Design | Aaron Spivey, Travis McHale |
 | Associate Lighting Designer | Aaron Spivey, Travis McHale |
+| Associate Scenic Design | Orit Jacoby Carroll |
 | Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Design | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
+| Make-up Designer | Milagros Medina Cerdeira |
 | Makeup Design | Milagros Medina Cerdeira |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | costume designer | Gregg Barnes |
 | lighting design | Jeff Croiter |
 | scenic designer | Scott Pask |
@@ -2202,7 +2441,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lucas McMahon |
-| Producer | Barbara Freitag, Broadway Global Ventures, CMC, Dan Markley, DeSimone/Winkler, Harris Karma Productions, JAM Theatricals, Jerry &amp; Ronald Frankel, Jujamcyn Theaters, Kevin McCollum, Kyodo Tokyo, Inc, LAMS Productions, Inc., Mastro/Goodman, Morris Berchard, Robert Greenblatt, Timothy Laczynski, Wendy Federman |
+| Producer | Barbara Freitag, Broadway Global Ventures, CMC, Dan Markley, DeSimone/Winkler, Harris Karma Productions, Harris/Karmazin, JAM Theatricals, Jerry & Ronald Frankel, Jerry &amp; Ronald Frankel, Jujamcyn Theaters, Kevin McCollum, Kyodo Tokyo, Inc, LAMS Productions, LAMS Productions, Inc., Mastro/Goodman, Morris Berchard, Robert Greenblatt, Timothy Laczynski, Wendy Federman, Winkler/DeSimone |
 | associate producer | Lucas McMahon |
 | producer | Broadway Global Ventures |
 | producer (developed in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -2215,15 +2454,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Reeve Pierson |
 | Assistant Stage Manager | Patrick Wetzel, Peyton Taylor Becker |
 | Associate Company Manager | Reeve Pierson |
 | Associate General Manager | Nathan Gehan |
-| Casting | Bethany Knox, Telsey + Company |
+| Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Doug Gaeta, J Anthony Magner |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michelle Farabaugh |
+| Interactive Marketing | SPOTCo, Inc. |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michelle Farabaugh |
 | Production Stage Manager | Charles Underhill |
 | Props Supervisor | Peter Sarafin |
 | Stage Manager | Mary Kathryn Flynt |
@@ -2238,13 +2481,14 @@ No guest appearances recorded.
 | Cello | Kate Spingarn |
 | Drums | Perry Cavari, Ray Marchica |
 | French Horn | Kyle Hoyt |
+| Guitar | Larry Saltzman, Nate Brown |
 | Guitars | Larry Saltzman, Nate Brown |
 | Keyboards | Antony Geralis, Mat Eisenstein |
 | Percussion | Sean Ritenauer |
-| Reeds | Frank Santagata, Greg Thymius, Steve Lyon |
-| Trombone/Bass Trombone | Mike Davis |
+| Reeds | Frank Santagata, Greg Thymius, Steve Lyon, Steven Lyon |
+| Trombone/Bass Trombone | Michael Davis, Mike Davis |
 | Trumpet/Flugelhorn | Craig Johnson, Jeremy Miloszewicz |
-| Violin | Erin Benim, Rachel Handman Robison |
+| Violin | Erin Benim, Erin Benim Mayland, Rachel Handman Robison |
 | Violin (Concertmaster) | Rick Dolan |
 | Violin/Viola | Orlando Wells, Yuko Naito-Gotay |
 
@@ -2360,6 +2604,7 @@ The troupe is rehearsing Omelette: The Musical ("It's Eggs!"). Shylock is their 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something Rotten!](https://en.wikipedia.org/wiki/Something_Rotten%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-rotten-498917): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

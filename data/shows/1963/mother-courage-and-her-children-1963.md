@@ -268,6 +268,10 @@ people:
       role: "Musical Director"
       name: "Samuel Matlovsky"
       person_id: "98388"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Dessau"
+      person_id: "87554"
     - department: "writing"
       role: "playwright"
       name: "Bertolt Brecht"
@@ -282,6 +286,10 @@ people:
       person_id: "54836"
     - department: "direction"
       role: "Staging"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
@@ -306,6 +314,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -540,6 +560,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul Dessau |
 | Musical Director | Samuel Matlovsky |
 | composer | Paul Dessau |
 | musical director | Samuel Matlovsky |
@@ -548,6 +569,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerome Robbins |
 | Staging | Jerome Robbins |
 | director (staging) | Jerome Robbins |
 
@@ -556,8 +578,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Tharon Musser |
 | scenic designer | Ming Cho Lee |
@@ -637,4 +662,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mother Courage and Her Children](https://en.wikipedia.org/wiki/Mother_Courage_and_Her_Children) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mother-courage-and-her-children-martin-beck-theatre-vault-0000008252): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mother-courage-and-her-children-2999): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

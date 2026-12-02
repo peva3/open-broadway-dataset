@@ -463,6 +463,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Brad Moranz"
+      person_id: "ibdbp-bradmoranz"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christina Saffran"
+      person_id: "17876"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Lockwood"
+      performer: "Ray Benson"
+      person_id: "91470"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -510,6 +528,26 @@ people:
       role: "Music Orchestrations"
       name: "Larry Wilcox"
       person_id: "64826"
+    - department: "music"
+      role: "Composer"
+      name: "Nacio Herb Brown"
+      person_id: "83284"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Freed"
+      person_id: "7002"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Freed"
+      person_id: "7002"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Michael Dansicker"
+      person_id: "78581"
     - department: "writing"
       role: "Book Adaptation"
       name: "Betty Comden"
@@ -536,6 +574,14 @@ people:
       person_id: "37970"
     - department: "direction"
       role: "Original Choreography"
+      name: "Stanley Donen"
+      person_id: "100861"
+    - department: "direction"
+      role: "Original film choreography by"
+      name: "Gene Kelly"
+      person_id: "37970"
+    - department: "direction"
+      role: "Original film choreography by"
       name: "Stanley Donen"
       person_id: "100861"
     - department: "design"
@@ -586,6 +632,66 @@ people:
       role: "Make-Up Design"
       name: "Ann Belsky"
       person_id: "5196"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Sound System Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ann Belsky"
+      person_id: "5196"
+    - department: "design"
+      role: "Projection Consultants"
+      name: "Westerfield / Quitt Productions, Ltd."
+      person_id: "pbp-westerfieldquittproductionsltd"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Richard Dunning"
+      person_id: "92677"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Speed Hopkins"
+      person_id: "ibdbp-speedhopkins"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Perdziola"
+      person_id: "ibdbp-robertperdziola"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Loy Arcenas"
+      person_id: "69701"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Glenn Lloyd"
+      person_id: "ibdbp-glennlloyd"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Josie Caruso"
+      person_id: "ibdbp-josiecaruso"
   producers:
     - role: "associate producer"
       name: "Eugene V Wolsk"
@@ -657,8 +763,15 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
   orchestra:
     - instrument: "assistant to miss tharp"
+      performer: "John Carrafa"
+      person_id: "57088"
+      chair: null
+    - instrument: "Assistant to Miss Tharp"
       performer: "John Carrafa"
       person_id: "57088"
       chair: null
@@ -1118,10 +1231,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1219,6 +1332,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Don Lockwood | Donn Simione | Understudy/Swing |
+| Don Lockwood | Ray Benson | Understudy/Swing |
 | Kathy Selden | Cynthia Thole | Understudy/Swing |
 | Lina Lamont | Barbara Moroz | Understudy/Swing |
 | Miss Mary; Kathy Selden | Connie Kunkle | Understudy/Swing |
@@ -1227,6 +1341,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | David Askler | Understudy/Swing |
 | Swings | Cheri Butcher | Understudy/Swing |
 | Swings; Cosmo Brown | Brad Morantz | Understudy/Swing |
+| Understudy/Swing | Christina Saffran | Understudy/Swing |
+| Understudy/Swing | Brad Moranz | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1249,7 +1365,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Michael Dansicker |
+| Composer | Arthur Freed, Nacio Herb Brown |
+| Lyricist | Arthur Freed |
 | Music Orchestrations | Larry Wilcox |
+| Music orchestrated by | Larry Wilcox |
 | Musical Director | Robert Billig |
 | Musical Supervisor | Stanley Lebowsky |
 | associate conductor | Michael Dansicker |
@@ -1268,18 +1388,29 @@ No guest appearances recorded.
 | Choreographer | Twyla Tharp |
 | Director | Twyla Tharp |
 | Original Choreography | Gene Kelly, Stanley Donen |
+| Original film choreography by | Gene Kelly, Stanley Donen |
 | director/choreographer | Twyla Tharp |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Glenn Lloyd, Josie Caruso, Loy Arcenas, Michael Miller, Robert Perdziola, Speed Hopkins |
+| Associate Sound Design | Richard Dunning |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Make-Up Design | Ann Belsky |
+| Make-up Designer | Ann Belsky |
+| Projection Consultants | Westerfield / Quitt Productions, Ltd. |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Sound Associates, Inc. |
+| Sound Designer | Sound Associates, Inc. |
+| Sound System Designer | Peter J Fitzgerald |
 | hair designer | Paul Huntley |
 | lighting designer | Jennifer Tipton |
 | make-up designer | Ann Belsky |
@@ -1305,6 +1436,7 @@ No guest appearances recorded.
 | Casting | Slater/MCL |
 | Company Manager | Steven Suskin |
 | General Press Representative | Shirley+Herz+Associates |
+| Press Associate | Peter Cromarty |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 | advertising | Jon Wilner |
@@ -1321,6 +1453,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Tharp | John Carrafa |
 | assistant to miss tharp | John Carrafa |
 
 ## Other Credits
@@ -1403,6 +1536,7 @@ Don and Lina take diction courses in order to perfect their speech for their upc
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Singin' in the Rain (musical)](https://en.wikipedia.org/wiki/Singin%27_in_the_Rain_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/singin-in-the-rain-4376): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

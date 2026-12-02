@@ -224,6 +224,18 @@ people:
       role: "Lighting Design"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -289,6 +301,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -393,10 +411,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -489,8 +507,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carl Toms |
+| Costume Designer | Carl Toms |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | Wig Consultant | Paul Huntley |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Carl Toms |
@@ -506,8 +527,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Casting | Feuer &amp; Ritzer |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | Company Manager | James Turner |
 | General Manager | Nelle Nugent |
 | General Press Representative | Marilynn LeVine, Michael Alpert |
@@ -578,5 +599,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Habeas Corpus (play)](https://en.wikipedia.org/wiki/Habeas_Corpus_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/habeas-corpus-3772): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

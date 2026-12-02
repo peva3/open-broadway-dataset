@@ -178,6 +178,18 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Martha Contente"
       person_id: "pbp-marthacontente"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Merritt"
+      person_id: "78980"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nan Cibula"
+      person_id: "83350"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
   producers:
     - role: "producer"
       name: "Theatre"
@@ -194,6 +206,9 @@ people:
     - role: "Producer"
       name: "The Goodman Theatre"
       person_id: "pbp-thegoodmantheatre"
+    - role: "Producer"
+      name: "Goodman Theatre"
+      person_id: "ibdbp-goodmantheatre"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -451,10 +466,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -539,8 +554,11 @@ No music credits recorded.
 | Assistant to the Lighting Designer | Martha Contente |
 | Assistant to the Set Designer | Evelyn Sakash |
 | Costume Design | Nan Cibula Jenkins |
+| Costume Designer | Nan Cibula |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Scenic Design | Michael Merritt |
+| Scenic Designer | Michael Merritt |
 | costume designer | Nan Cibula |
 | lighting designer | Kevin Rigdon |
 | scenic designer | Michael Merritt |
@@ -549,7 +567,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arnold Bernhard, Elliot Martin, The Goodman Theatre, The Shubert Organization |
+| Producer | Arnold Bernhard, Elliot Martin, Goodman Theatre, The Goodman Theatre, The Shubert Organization |
 | producer | Theatre |
 
 ## Stage Crew
@@ -642,5 +660,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/glengarry-glen-ross-4458): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

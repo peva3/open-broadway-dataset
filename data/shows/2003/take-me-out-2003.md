@@ -228,6 +228,10 @@ people:
       role: "Playwright"
       name: "Richard Greenberg"
       person_id: "92776"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -312,6 +316,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Michael Creason"
       person_id: "78555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Janet Kalas"
+      person_id: "52885"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael McDonald"
+      person_id: "78961"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer"
       name: "Frederick De Mann"
@@ -340,6 +380,9 @@ people:
     - role: "Original Producer"
       name: "The Public Theater"
       person_id: "103884"
+    - role: "Producer"
+      name: "Frederick De Mann"
+      person_id: "36902"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -410,6 +453,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1022,10 +1083,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1126,15 +1187,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael McDonald |
 | Assistant Costume Designer | Michael McDonald |
 | Assistant Set Designer | Tobin Ost |
+| Assistant Sound Design | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design | Orit Carroll, Tobin Ost |
 | Associate Set Designer | Orit Jacoby Carroll |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Janet Kalas |
+| Sound Designer | Janet Kalas |
 | assistant costume designer | Michael McDonald |
 | assistant sound designer | Michael Creason |
 | associate lighting designer | Yael Lubetzky |
@@ -1150,7 +1219,7 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer | Greg Holland, Pilar De Mann |
 | Original Producer | The Donmar Warehouse, The Public Theater |
-| Producer | Carole Shorenstein Hays, Freddy De Mann |
+| Producer | Carole Shorenstein Hays, Freddy De Mann, Frederick De Mann |
 | executive producer | Pilar De Mann |
 | producer | Frederick De Mann |
 | producer (original producer) | The Donmar Warehouse |
@@ -1159,13 +1228,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Shawn M Fertitta |
 | General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | TMG - The Marketing Group |
+| Press Associate | Amy Jacobs, Juliana Hannett |
 | Press Representative | Amy Jacobs, Chris Boneau, Juliana Hannett |
+| Production Manager | Gene O'Donovan |
 | Production Stage Manager | William Joseph Barnes |
 | Stage Manager | CA Clark |
 | advertising | Inc. Serino Coyne |
@@ -1259,6 +1330,7 @@ Much of the play is set in the locker room of a professional baseball team, and 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Take Me Out (play)](https://en.wikipedia.org/wiki/Take_Me_Out_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/take-me-out-walter-kerr-theatre-vault-0000010040): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/take-me-out-13460): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

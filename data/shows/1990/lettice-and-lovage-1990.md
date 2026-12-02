@@ -227,6 +227,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Brian Monahan"
       person_id: "12916"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
   producers:
     - role: "producer"
       name: "Robert Fox Ltd"
@@ -289,6 +301,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Mitzi Harder"
+      person_id: "81233"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "William Schelble"
+      person_id: "111459"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -670,10 +700,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -764,8 +794,11 @@ No music credits recorded.
 | Assistant Lighting Design | Brian Monahan |
 | Assistant Scenic Design | Charles Colville |
 | Costume Design | Frank Krenz |
+| Costume Designer | Frank Krenz |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | assistant costume designer | Mitchell Bloom |
 | assistant lighting designer | Brian Monahan |
 | assistant scenic designer | Charles Colville |
@@ -784,12 +817,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Tyrone Wilson |
-| Casting | Johnson Liff Associates |
-| Company Manager | Mitzi C Harder |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
+| Company Manager | Mitzi C Harder, Mitzi Harder |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Press Representative | William Schelble |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | John Handy |
 | advertising | Inc. Serino Coyne |
@@ -870,6 +904,7 @@ Lettice and Lovage is set in England.  The action takes place in three primary l
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lettice and Lovage](https://en.wikipedia.org/wiki/Lettice_and_Lovage) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/lettice-and-lovage-4558): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

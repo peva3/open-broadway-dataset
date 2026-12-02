@@ -161,11 +161,43 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hal"
+      performer: "Brian Hutchison"
+      person_id: "12876"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine, Claire"
+      performer: "Andrea Anders"
+      person_id: "pbp-andreaanders"
+      covers: null
+      start: null
+      end: null
+    - character: "Hal"
+      performer: "Stephen Kunken"
+      person_id: "101317"
+      covers: null
+      start: null
+      end: null
+    - character: "Hal"
+      performer: "Baylen Thomas"
+      person_id: "8704"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "writing"
       role: "Playwright"
+      name: "David Auburn"
+      person_id: "21509"
+    - department: "writing"
+      role: "Writer"
       name: "David Auburn"
       person_id: "21509"
     - department: "direction"
@@ -202,6 +234,18 @@ people:
       person_id: "70508"
     - department: "direction"
       role: "Associate Artistic Director"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Casting Director at MTC"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
       name: "Michael Bush"
       person_id: "78508"
     - department: "design"
@@ -260,6 +304,38 @@ people:
       role: "Assistant Sound Designer"
       name: "Michael Creason"
       person_id: "78555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Michael Creason"
+      person_id: "78555"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
@@ -288,6 +364,9 @@ people:
     - role: "Producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "OSTAR Enterprises"
+      person_id: "85635"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -376,6 +455,18 @@ people:
     - role: "Press Associate"
       name: "Jim Byk"
       person_id: "55452"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Marketing Consultants"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
+    - role: "Marketing Consultants"
+      name: "Leanne Schanzer Promotions"
+      person_id: "65526"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1273,10 +1364,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1334,8 +1425,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Catherine, Claire | Andrea Anders | Understudy/Swing |
 | Catherine; Claire | Caroline Bootle | Understudy/Swing |
+| Hal | Stephen Kunken | Understudy/Swing |
+| Hal | Brian Hutchison | Understudy/Swing |
 | Hal | Adam Dannheisser | Understudy/Swing |
+| Hal | Baylen Thomas | Understudy/Swing |
 | Robert | Ron Parady | Understudy/Swing |
 
 ## Cast Replacements
@@ -1353,18 +1448,23 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | John Gromada |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Associate Artistic Director | Michael Bush |
+| Casting Director at MTC | David Caparelliotis |
 | Director | Daniel Sullivan |
 | Director of Artistic Development | Clifford Lee Johnson, III |
 | Director of Development | Andrew D Hamingson |
 | Director of Marketing | Debra Waxman Pilla |
 | MTC Artistic Director | Lynne Meadow |
+| MTC Associate Artistic Director | Michael Bush |
+| MTC Director of Casting | Nancy Piccione |
 | casting director at mtc | David Caparelliotis |
 | mtc associate artistic director | Michael Bush |
 | mtc director of casting | Nancy Piccione |
@@ -1373,13 +1473,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Daryl Stone |
 | Assistant Costume Designer | Daryl A Stone |
+| Assistant Scenic Design | Eric Renschler |
 | Assistant Set Designer | Eric Renschler |
+| Assistant Sound Design | Michael Creason |
 | Assistant Sound Designer | Michael Creason |
+| Associate Lighting Design | D M Wood |
 | Associate Lighting Designer | D M Wood |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | assistant costume designer | Daryl Stone |
 | assistant scenic designer | Eric Renschler |
 | assistant sound designer | Michael Creason |
@@ -1393,14 +1501,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | MTC Executive Producer | Barry Grove |
-| Producer | Carole Shorenstein Hays, Daryl Roth, Jujamcyn Theaters, Manhattan+Theatre+Club, Ostar Productions, Roger Berlind, Stuart Thompson |
+| Producer | Carole Shorenstein Hays, Daryl Roth, Jujamcyn Theaters, Manhattan+Theatre+Club, OSTAR Enterprises, Ostar Productions, Roger Berlind, Stuart Thompson |
 | producer | Stuart Thompson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Jon Bierman |
+| Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Shawn M Fertitta |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | James Triner |
@@ -1410,8 +1518,9 @@ No music credits recorded.
 | MTC General Manager | Harold Wolpert |
 | MTC Production Manager | Michael R Moody |
 | Marketing Consultant | Leanne Schanzer Promotions, TMG - The Marketing Group |
+| Marketing Consultants | Leanne Schanzer Promotions, The Marketing Group |
 | Press Associate | Jim Byk, Martine Sainvil |
-| Press Representative | Chris Boneau, Rachel Applegate, Steven Padla |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Rachel Applegate, Steven Padla |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens, Thea Bradshaw Scott |
 | advertising | Jon Bierman |
@@ -1501,6 +1610,7 @@ The play focuses on Catherine, the daughter of Robert, a recently deceased mathe
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Proof (play)](https://en.wikipedia.org/wiki/Proof_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/proof-12546): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

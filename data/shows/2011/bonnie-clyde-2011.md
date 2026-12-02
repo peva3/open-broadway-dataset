@@ -392,8 +392,32 @@ people:
       role: "Music Orchestrations"
       name: "John McDaniel"
       person_id: "58107"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Howland"
+      person_id: "53134"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "John McDaniel"
+      person_id: "58107"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "John McDaniel"
+      person_id: "58107"
     - department: "writing"
       role: "bookwriter"
+      name: "Ivan Menchell"
+      person_id: "49120"
+    - department: "writing"
+      role: "Book Writer"
       name: "Ivan Menchell"
       person_id: "49120"
     - department: "direction"
@@ -516,6 +540,66 @@ people:
       role: "Assistant Projection Designer"
       name: "Daniel Durkin"
       person_id: "pbp-danieldurkin"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Aaron Rhyne"
+      person_id: "497"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Leslie Malitz"
+      person_id: "pbp-lesliemalitz"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Leah Loukas"
+      person_id: "65503"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brian Kalin"
+      person_id: "pbp-briankalin"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Christian DeAngelis"
+      person_id: "17814"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Ned Stresen-Reuter"
+      person_id: "pbp-nedstresenreuter"
   producers:
     - role: "producer"
       name: "Irving Welzer"
@@ -592,6 +676,21 @@ people:
     - role: "Assistant Producer"
       name: "Michael Crea"
       person_id: "78554"
+    - role: "Producer"
+      name: "Bernie Abrams/Michael Speyer"
+      person_id: "ibdbp-bernieabramsmichaelspeyer"
+    - role: "Producer"
+      name: "Barry & Carole Kaye"
+      person_id: "ibdbp-barrycarolekaye"
+    - role: "Producer"
+      name: "Corey Brunish/Brisa Trinchero"
+      person_id: "ibdbp-coreybrunishbrisatrinchero"
+    - role: "Producer"
+      name: "Alden Badway/The Broadway Consortium"
+      person_id: "ibdbp-aldenbadwaythebroadwayconsortium"
+    - role: "Producer"
+      name: "Bazinet & Company"
+      person_id: "ibdbp-bazinetcompany"
   crew:
     - role: "Production Stage Manager"
       name: "Paul J Smith"
@@ -632,6 +731,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Stage Manager"
+      name: "Megan J. Schneid"
+      person_id: "ibdbp-meganjschneid"
+    - role: "Marketing"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Marketing"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Marketing"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Interactive Marketing Service"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "Interactive Marketing Service"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Interactive Marketing Service"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
   orchestra:
     - instrument: "Piano"
       performer: "Jason Howland"
@@ -945,10 +1068,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1054,9 +1177,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jeff Tanski |
+| Composer | Frank Wildhorn |
 | Conductor | Jason Howland |
+| Lyricist | Don Black |
 | Music Director | Jason Howland |
 | Music Orchestrations | John McDaniel |
+| Music orchestrated by | John McDaniel |
+| Musical Director | Jason Howland |
+| Musical Supervisor | John McDaniel |
 | composer | Frank Wildhorn |
 | lyricist | Don Black |
 | music arranger | John McDaniel |
@@ -1081,30 +1209,44 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Christian DeAngelis |
 | Assistant Lighting Designer | Christian DeAngelis |
+| Assistant Projection Design | Ned Stresen-Reuter |
 | Assistant Projection Designer | Daniel Durkin |
+| Assistant Scenic Design | Brian Kalin, Frank McCullough |
 | Assistant Scenic Designer | Brian Kalin, Frank McCullough |
+| Associate Costume Design | Leslie Malitz |
 | Associate Costume Designer | Leslie Malitz |
+| Associate Hair Design | Leah Loukas |
 | Associate Hair Designer | Leah J Loukas |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
 | Associate Lighting Designer/Automated Lights | Warren Flynn |
 | Associate Projection Designer | Ned Stresen-Reuter |
+| Associate Scenic Design | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Tobin Ost |
+| Costume Designer | Tobin Ost |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Michael Gilliam |
+| Lighting Designer | Michael Gilliam |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Projection Design | Aaron Rhyne |
+| Projection Designer | Aaron Rhyne |
 | Scenic Design | Tobin Ost |
+| Scenic Designer | Tobin Ost |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Michael Crea |
-| Producer | Albert Podell, Barry &amp; Carole Kaye, Barry Satchwell Smith, Bazinet &amp; Company, Bernard Abrams, Brisa Trinchero, Corey Brunish, Dale Badway, Howard Caplan, Howard Kagan, Jeffrey Richards, Jeremy Scott Blaustein, Jerry Frankel, Kathleen Raitt, Ken Mahoney, Michael A. Alden, Michael Jenkins, Michael Speyer, Nederlander Presentations Inc, Patty Baker, Terry Schnuck, The Broadway Consortium, UniteUs Entertainment |
+| Producer | Albert Podell, Alden Badway/The Broadway Consortium, Barry & Carole Kaye, Barry &amp; Carole Kaye, Barry Satchwell Smith, Bazinet & Company, Bazinet &amp; Company, Bernard Abrams, Bernie Abrams/Michael Speyer, Brisa Trinchero, Corey Brunish, Corey Brunish/Brisa Trinchero, Dale Badway, Howard Caplan, Howard Kagan, Jeffrey Richards, Jeremy Scott Blaustein, Jerry Frankel, Kathleen Raitt, Ken Mahoney, Michael A. Alden, Michael Jenkins, Michael Speyer, Nederlander Presentations Inc, Patty Baker, Terry Schnuck, The Broadway Consortium, UniteUs Entertainment |
 | producer | Irving Welzer |
 
 ## Stage Crew
@@ -1116,10 +1258,13 @@ No guest appearances recorded.
 | Associate Company Manager | Roseanna Sharrow |
 | Casting | Telsey + Company |
 | Company Manager | Doug Gaeta |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing Service | Andy Drachenberg, Broadway's+Best+Shows, Christopher Pineda |
+| Marketing | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
 | Press Representative | Elon Rutberg, Ryan Hallett |
 | Production Stage Manager | Paul J Smith |
-| Stage Manager | Megan Schneid |
+| Stage Manager | Megan J. Schneid, Megan Schneid |
 | Website Design/Online Marketing Strategy | Situation Interactive |
 
 ## Orchestra
@@ -1222,6 +1367,7 @@ The infamous duo, meanwhile, continues on their robbery spree, growing increasin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bonnie & Clyde (musical)](https://en.wikipedia.org/wiki/Bonnie_%26_Clyde_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bonnie-and-clyde-490509): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

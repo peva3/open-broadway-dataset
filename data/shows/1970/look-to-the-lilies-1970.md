@@ -397,6 +397,22 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sammy Cahn"
+      person_id: "98270"
+    - department: "music"
+      role: "Vocal Arrangements and Direction by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Wilcox"
+      person_id: "64826"
     - department: "writing"
       role: "bookwriter"
       name: "Leonard Spigelgass"
@@ -405,6 +421,10 @@ people:
       role: "source material (based on novel)"
       name: "William E Barrett"
       person_id: "110535"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leonard Spigelgass"
+      person_id: "66455"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
@@ -441,6 +461,18 @@ people:
       role: "Costume Design"
       name: "Carrie F Robbins"
       person_id: "15102"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "Producer"
       name: "Edgar Lansbury"
@@ -628,9 +660,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Sammy Cahn |
 | Music Orchestrations | Larry Wilcox |
+| Music orchestrated by | Larry Wilcox |
 | Musical Director | Milton Rosenstock |
 | Vocal Arrangements and Direction | Buster Davis |
+| Vocal Arrangements and Direction by | Buster Davis |
 | composer | Jule Styne |
 | lyricist | Sammy Cahn |
 
@@ -648,8 +684,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | costume designer | Carrie F Robbins |
 | scenic designer | Jo Mielziner |
 
@@ -715,3 +754,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Look to the Lilies](https://en.wikipedia.org/wiki/Look_to_the_Lilies) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/look-to-the-lilies-3518): opening-night credits, orchestra and understudies.

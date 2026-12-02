@@ -73,6 +73,18 @@ people:
       role: "Sound Design"
       name: "Joseph Light"
       person_id: "59770"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Denise Stansfield"
+      person_id: "22982"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eric Todd"
+      person_id: "31271"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Joseph Light"
+      person_id: "59770"
   producers:
     - role: "producer"
       name: "Skylar Communications"
@@ -102,6 +114,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -221,8 +236,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Eric Todd |
+| Lighting Designer | Eric Todd |
 | Scenic Design | Denise Stansfield |
+| Scenic Designer | Denise Stansfield |
 | Sound Design | Joseph Light |
+| Sound Designer | Joseph Light |
 | lighting designer | Eric Todd |
 | scenic designer | Denise Stansfield |
 | sound designer | Joseph Light |
@@ -238,7 +256,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | General Manager | Marty Hom |
 | Press Representative | Susan Blond, Inc. |
 | Production Stage Manager | Gary Lanvy |
@@ -302,4 +320,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/men-are-from-mars-women-are-from-venus-5142): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

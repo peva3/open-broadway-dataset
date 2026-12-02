@@ -466,10 +466,34 @@ people:
       role: "Musical Director"
       name: "Gene Salzer"
       person_id: "38032"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Souvaine"
+      person_id: "46393"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Gorney"
+      person_id: "53280"
+    - department: "music"
+      role: "Lyricist"
+      name: "Morrie Ryskind"
+      person_id: "81837"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "writing"
       role: "bookwriter"
       name: "Morrie Ryskind"
       person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Morrie Ryskind"
+      person_id: "81837"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Dietz"
+      person_id: "47391"
     - department: "direction"
       role: "director (staging)"
       name: "Allan Dinehart"
@@ -492,6 +516,10 @@ people:
       person_id: "91765"
     - department: "direction"
       role: "Director"
+      name: "Allan Dinehart"
+      person_id: "3663"
+    - department: "direction"
+      role: "Director"
       name: "Alan Dinehart"
       person_id: "1800"
     - department: "design"
@@ -510,6 +538,14 @@ people:
       role: "Scenic Design"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walt Kuhn"
+      person_id: "108896"
   producers:
     - role: "producer"
       name: "Richard Herndon"
@@ -517,6 +553,9 @@ people:
     - role: "Producer"
       name: "Richard G Herndon"
       person_id: "92740"
+    - role: "Producer"
+      name: "Richard Herndon"
+      person_id: "92815"
   crew: []
   orchestra: []
   replacements: []
@@ -682,6 +721,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Henry Souvaine, Jay Gorney |
+| Lyricist | Howard Dietz, Morrie Ryskind |
 | Musical Director | Gene Salzer |
 | composer | Henry Souvaine |
 | musical director | Gene Salzer |
@@ -691,7 +732,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Raymond Midgley, Walt Kuhn |
-| Director | Alan Dinehart |
+| Director | Alan Dinehart, Allan Dinehart |
 | Staging | Alan Dinehart |
 | choreographer | Raymond Midgley |
 | director (staging) | Allan Dinehart |
@@ -701,7 +742,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Walt Kuhn |
+| Costume Designer | Walt Kuhn |
 | Scenic Design | P Dodd Ackerman |
+| Scenic Designer | P Dodd Ackerman |
 | costume designer | Walt Kuhn |
 | scenic designer | P Dodd Ackerman |
 
@@ -709,7 +752,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Richard G Herndon |
+| Producer | Richard G Herndon, Richard Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -761,3 +804,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/merry-go-round-10329): opening-night credits, orchestra and understudies.

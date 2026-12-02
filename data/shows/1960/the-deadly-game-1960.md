@@ -141,6 +141,18 @@ people:
       role: "Lighting Design"
       name: "Wolfgang Roth"
       person_id: "112085"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
   producers:
     - role: "producer"
       name: "Alton Wilkes"
@@ -215,6 +227,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,8 +355,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Wolfgang Roth |
+| Costume Designer | Wolfgang Roth |
 | Lighting Design | Wolfgang Roth |
+| Lighting Designer | Wolfgang Roth |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 | costume designer | Wolfgang Roth |
 
 ## Producing and Management
@@ -363,7 +381,7 @@ No music credits recorded.
 | Company Manager | Max Gendel |
 | General Manager | Morris Jacobs |
 | General Press Representative | Harvey B Sabinson |
-| Press Representative | David Powers, Lila Glaser King, Ted Goldsmith |
+| Press Representative | David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | George Mully |
 | advertising | Ingram Ash |
 | assistant stage manager | Richard Everhart |
@@ -420,3 +438,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-deadly-game-2090): opening-night credits, orchestra and understudies.

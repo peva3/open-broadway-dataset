@@ -298,6 +298,14 @@ people:
       role: "Playwright"
       name: "Moss Hart"
       person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "writing"
+      role: "Writer"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -398,6 +406,54 @@ people:
       role: "Assistant Costume Designer"
       name: "Jessica Ford"
       person_id: "55161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jessica Ford"
+      person_id: "55161"
+    - department: "design"
+      role: "Effects Designer"
+      name: "Jeremy Chernick"
+      person_id: "54717"
   producers:
     - role: "producer"
       name: "Richard Winkler"
@@ -480,6 +536,9 @@ people:
     - role: "Associate Producer"
       name: "Steven Strauss"
       person_id: "101716"
+    - role: "Producer"
+      name: "Gutterman  Winkler"
+      person_id: "42301"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -519,7 +578,7 @@ people:
       person_id: "1973"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
@@ -535,6 +594,12 @@ people:
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Associate"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -916,10 +981,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1032,17 +1097,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jessica Ford |
 | Assistant Costume Designer | Jessica Ford |
+| Assistant Scenic Design | TJ Greenway |
 | Assistant Scenic Designer | TJ Greenway |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
+| Associate Scenic Design | Richard Jaris |
 | Associate Scenic Designer | Richard Jaris |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
+| Effects Designer | Jeremy Chernick |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | costume design | Jane Greenwood |
 | haor and wig design | Tom Watson |
 | lighting design | Donald Holder |
@@ -1053,7 +1130,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Crea, Steven Strauss |
-| Producer | Caiola Productions, Daryl Roth, Dominick LaRuffa, Jr., Dominion Pictures, Gabrielle Palitz, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jessica Genick, Jim Kierstead, Larry Magid, Louis G. Spisto, Rebecca Gold, Richard Winkler, Rob Hinderliter, SunnySpot Productions, Terry Schnuck, VenuWorks Theatricals, Will Trice |
+| Producer | Caiola Productions, Daryl Roth, Dominick LaRuffa, Jr., Dominion Pictures, Gabrielle Palitz, Gutterman  Winkler, JAM Theatricals, Jane Bergère, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jessica Genick, Jim Kierstead, Larry Magid, Louis G. Spisto, Rebecca Gold, Richard Winkler, Rob Hinderliter, SunnySpot Productions, Terry Schnuck, VenuWorks Theatricals, Will Trice |
 | associate producer | Steven Strauss |
 | producer | Richard Winkler |
 | producer (by special arrangement) | Roundabout Theatre Company |
@@ -1065,12 +1142,13 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Katie Titley |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing | Broadway's+Best+Shows |
 | Marketing and Promotions | Jeffrey Richards Associates |
+| Press Associate | Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Stage Manager | Jennifer Rae Moore, Lori M Doyle |
 | Roundabout General Manager | Sydney Beers |
@@ -1166,6 +1244,7 @@ To break the tension, Penny suggests they play a free association game and instr
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/you-cant-take-it-with-you-497263): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -184,6 +184,10 @@ people:
       role: "composer/lyricist"
       name: "Sam Waymon"
       person_id: "98228"
+    - department: "music"
+      role: "Conductor"
+      name: "Sam Waymon"
+      person_id: "98228"
     - department: "writing"
       role: "Writer"
       name: "Bill Gunn"
@@ -216,6 +220,18 @@ people:
       role: "Lighting Design"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "associate producer"
       name: "Bernard Gersten"
@@ -229,6 +245,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "production stage manager"
       name: "Dyanne Hochman"
@@ -369,10 +388,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -448,6 +467,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Sam Waymon |
 | composer/lyricist | Sam Waymon |
 | conductor | Sam Waymon |
 
@@ -463,8 +483,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Peter Harvey |
+| Scenic Designer | Peter Harvey |
 | costume designer | Judy Dearing |
 | scenic designer | Peter Harvey |
 
@@ -473,7 +496,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Joseph Papp |
 
@@ -541,5 +564,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black Picture Show](https://en.wikipedia.org/wiki/Black_Picture_Show) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/black-picture-show-3717): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -417,6 +417,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Yazbeck"
+      person_id: "105993"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -468,6 +474,18 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Composer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Robert Billig"
+      person_id: "93771"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "source material (based on story)"
       name: "Erwin Gelsey"
@@ -478,6 +496,10 @@ people:
       person_id: "39440"
     - department: "writing"
       role: "bookwriter"
+      name: "Jeffrey Hatcher"
+      person_id: "54300"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jeffrey Hatcher"
       person_id: "54300"
     - department: "direction"
@@ -632,6 +654,74 @@ people:
       role: "Sound Design Assistant"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Melissa Silver"
+      person_id: "78117"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Sound Design Assistant"
+      name: "Jeffrey Lee"
+      person_id: "ibdbp-jeffreylee"
   producers:
     - role: "producer"
       name: "Harvey Weinstein"
@@ -654,6 +744,12 @@ people:
     - role: "Producer"
       name: "Harvey Weinstein"
       person_id: "44605"
+    - role: "Producer"
+      name: "Weissberger Theater Group (Jay Harris, Producer)"
+      person_id: "ibdbp-weissbergertheatergroupjayharrisproducer"
+    - role: "Producer"
+      name: "RKO"
+      person_id: "ibdbp-rko"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -730,6 +826,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Leslie A Glassburn"
+      person_id: "66634"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboard"
       performer: "James Sampliner"
@@ -1047,10 +1155,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1149,6 +1257,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Denis Jones | Understudy/Swing |
 | Swing | Ashley Hull | Understudy/Swing |
 | Swing; Penny Carroll | Nili Bassman | Understudy/Swing |
+| Understudy/Swing | Tony Yazbeck | Understudy/Swing |
 | Velma | Ipsita Paul | Understudy/Swing |
 | Velma | Kenya Unique Massey | Understudy/Swing |
 
@@ -1168,10 +1277,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Howard Joines |
 | Associate Conductor | James Sampliner |
+| Composer | Jerome Kern |
 | Conductor | Robert Billig |
 | Music Orchestrations | Harold Wheeler |
+| Music orchestrated by | Harold Wheeler |
 | Musical Director | Robert Billig |
 | Vocal Arrangements | Robert Billig |
+| Vocal arrangements by | Robert Billig |
 | assistant conductor | Howard Joines |
 | composer | Jerome Kern |
 | composer (incidental music) | James Sampliner |
@@ -1198,19 +1310,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian Russman, Robert J Martin |
 | Assistant Costume Designer | Brian Russman, Robert J Martin |
+| Assistant Lighting Design | John Viesta |
 | Assistant Lighting Designer | John Viesta |
+| Assistant Scenic Design | Robert F Wolin, Thomas Peter Sarr |
 | Assistant Scenic Designer | Robert F Wolin, Thomas Peter Sarr |
+| Assistant to Costume Designer | Donald Sanders, Rachel Attridge |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | David Peterson |
 | Associate Scenic Designer | David Peterson |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-Up Design | Melissa Silver |
+| Make-up Designer | Melissa Silver |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | ACME Sound Partners |
-| Sound Design Assistant | Jeffrey Yoshi Lee |
+| Sound Design Assistant | Jeffrey Lee, Jeffrey Yoshi Lee |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Robert F Wolin |
@@ -1229,23 +1354,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Edgar Bronfman Jr., Harvey Weinstein, James Walsh, RKO Stage, Ted Hartley, Weissberger Theater Group |
+| Producer | Edgar Bronfman Jr., Harvey Weinstein, James Walsh, RKO, RKO Stage, Ted Hartley, Weissberger Theater Group, Weissberger Theater Group (Jay Harris, Producer) |
 | producer | Harvey Weinstein |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jason Trubitt |
 | Associate Company Manager | Janice Jacobson |
-| Casting | Bernard Telsey |
-| Company Manager | LA Glassburn |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
+| Company Manager | LA Glassburn, Leslie A Glassburn |
 | General Manager | Devin Keudell, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
 | Press Associate | Amy Jacobs, Juliana Hannett |
-| Press Representative | Adrian Bryan Brown |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown |
 | Production Stage Manager | Kristen Harris |
 | Stage Manager | Michael John Egan |
 | advertising | Inc. Spotco |
@@ -1353,6 +1478,7 @@ John "Lucky" Garnett is a dancer in vaudeville. His fiancée's father does not t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Never Gonna Dance](https://en.wikipedia.org/wiki/Never_Gonna_Dance) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/never-gonna-dance-13518): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -78,6 +78,10 @@ people:
       role: "Playwright"
       name: "Simon Stephens"
       person_id: "100306"
+    - department: "writing"
+      role: "Writer"
+      name: "Simon Stephens"
+      person_id: "100306"
     - department: "direction"
       role: "producer (artistic director, manhattan theatre club)"
       name: "Lynne Meadow"
@@ -130,6 +134,10 @@ people:
       role: "MTC Director of Development"
       name: "Lynne Randall"
       person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
     - department: "design"
       role: "lighting designer"
       name: "Austin R Smith"
@@ -178,6 +186,38 @@ people:
       role: "Associate Sound Designer"
       name: "Emma Wilk"
       person_id: "30924"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Austin R Smith"
+      person_id: "7798"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Emma Wilk"
+      person_id: "30924"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daisy Long"
+      person_id: "pbp-daisylong"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -240,6 +280,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -448,6 +491,7 @@ No music credits recorded.
 | MTC Director of Development | Lynne Randall |
 | MTC Director of Marketing | Debra Waxman Pilla |
 | MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | choreographer | Sam Pinkleton |
 | director | Mark Brokaw |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -456,14 +500,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Heather Lockard |
 | Assistant Costume Designer | Heather Lockard |
+| Assistant Lighting Design | Daisy Long |
 | Assistant Lighting Designer | Daisy Long |
+| Assistant Scenic Design | A Ram Kim |
 | Assistant Scenic Designer | A Ram Kim |
+| Associate Sound Design | Emma Wilk |
 | Associate Sound Designer | Emma Wilk |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Austin R Smith |
+| Lighting Designer | Austin R Smith |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | costume designer | Michael Krass |
 | lighting designer | Austin R Smith |
 | scenic designer | Mark Wendland |
@@ -490,7 +542,7 @@ No music credits recorded.
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | James FitzSimmons |
 | Stage Manager | Jeff Brancato |
 | production stage manager | James FitzSimmons |
@@ -555,5 +607,6 @@ Georgie Burns, a 42-year-old woman, and Alex Priest, a 75-year-old butcher, meet
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heisenberg (play)](https://en.wikipedia.org/wiki/Heisenberg_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/heisenberg-samuel-j-friedman-theatre-vault-0000014158): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heisenberg-504820): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

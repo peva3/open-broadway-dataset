@@ -688,6 +688,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Heine"
+      performer: "Sanit de Silva"
+      person_id: "ibdbp-sanitdesilva"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Albert Narracott; Billy Narracott; Private David Taylor"
       performer: "Stephen James Anthony"
@@ -809,6 +816,114 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Captain Charles Stewart, Lieutenant James Nicholls, Priest, Unteroffizier Klebb"
+      performer: "Sanit de Silva"
+      person_id: "ibdbp-sanitdesilva"
+      covers: null
+      start: null
+      end: null
+    - character: "Chapman Carter, Priest, Haumptmann Friedrich Muller, Veterinary Officer Martin"
+      performer: "Elliot Villar"
+      person_id: "30066"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Harlan Bengel"
+      person_id: "pbp-harlanbengel"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Narracott, Albert Narracott, Private David Taylor"
+      performer: "Hunter Canning"
+      person_id: "pbp-huntercanning"
+      covers: null
+      start: null
+      end: null
+    - character: "Ted Narracott, Sergeant Thunder, Arthur Narracott"
+      performer: "Anthony Cochrane"
+      person_id: "6148"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Narracott, Thomas Bone"
+      performer: "Matt Dickson"
+      person_id: "76569"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey as a Foal, Lieutenant James Nicholls, Captain Charles Stewart, Private David Taylor"
+      performer: "Ben Graney"
+      person_id: "9193"
+      covers: null
+      start: null
+      end: null
+    - character: "Allan, Thomas Bone, Soldat Klausen, Taff, Doctor Schweyk, Oberst Strauss, Heine"
+      performer: "Ben Horner"
+      person_id: "9217"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey as a Foal, Rose Narracott, Matron Callaghan, Annie Gilbert"
+      performer: "Tessa Klein"
+      person_id: "pbp-tessaklein"
+      covers: null
+      start: null
+      end: null
+    - character: "Chapman Carter, Allan"
+      performer: "David Lansbury"
+      person_id: "21959"
+      covers: null
+      start: null
+      end: null
+    - character: "Haumptmann Friedrich Muller, Manfred"
+      performer: "David Manis"
+      person_id: "22029"
+      covers: null
+      start: null
+      end: null
+    - character: "Ted Narracott, Soldat Schnabel, Doctor Schweyk, Taff, Sergeant Fine"
+      performer: "Nat McIntyre"
+      person_id: "pbp-natmcintyre"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Geoffrey Allen Murphy"
+      person_id: "pbp-geoffreyallenmurphy"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Thunder, Oberst Strauss, Manfred"
+      performer: "Andy Murray"
+      person_id: "pbp-andymurray"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieutenant James Nicholls, Captain Charles Stewart, Priest, Unteroffizier Klebb"
+      performer: "Tommy Schrider"
+      person_id: "pbp-tommyschrider"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Bone, Soldat Schnabel, Oberst Strauss, Unteroffizier Klebb, Heine"
+      performer: "Jack Spann"
+      person_id: "pbp-jackspann"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie Gilbert"
+      performer: "Jessica Tyler Wright"
+      person_id: "pbp-jessicatylerwright"
+      covers: null
+      start: null
+      end: null
+    - character: "Song Woman, Rose Narracott, Paulette"
+      performer: "Katrina Yaukey"
+      person_id: "62791"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -822,6 +937,14 @@ people:
       person_id: "58664"
     - department: "music"
       role: "Music Director"
+      name: "Greg Pliska"
+      person_id: "pbp-gregpliska"
+    - department: "music"
+      role: "Composer"
+      name: "Adrian Sutton"
+      person_id: "1177"
+    - department: "music"
+      role: "Musical Director"
       name: "Greg Pliska"
       person_id: "pbp-gregpliska"
     - department: "writing"
@@ -912,6 +1035,10 @@ people:
       role: "LCT Executive Director of Development & Planning"
       name: "Hattie K Jutagir"
       person_id: "44641"
+    - department: "direction"
+      role: "LCT Director of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "puppet designer"
       name: "Adrian Kohler"
@@ -968,6 +1095,54 @@ people:
       role: "US Assistant Sound Designer"
       name: "Bridget O'Connor"
       person_id: "12989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rae Smith"
+      person_id: "90933"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Animation and Projection Design"
+      name: "59+Productions"
+      person_id: "92"
+    - department: "design"
+      role: "UK Associate Costume Design"
+      name: "Johanna Coe"
+      person_id: "pbp-johannacoe"
+    - department: "design"
+      role: "US Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "UK Associate Lighting Design"
+      name: "Nick Simmons"
+      person_id: "pbp-nicksimmons"
+    - department: "design"
+      role: "US Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "UK Associate Sound Design"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "US Assistant Sound Design"
+      name: "Bridget O'Connor"
+      person_id: "12989"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
@@ -1008,6 +1183,9 @@ people:
     - role: "Boyett Theatricals Producer"
       name: "Tim Levy"
       person_id: "104963"
+    - role: "Producer"
+      name: "The National Theatre of Great Britain (Under the Direction of Nicholas Hytner and Nick Starr)"
+      person_id: "ibdbp-thenationaltheatreofgreatbritainunderthedirectionofnicholash"
   crew:
     - role: "general manager"
       name: "Adam Siegel"
@@ -1114,6 +1292,12 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -2142,10 +2326,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2198,6 +2382,7 @@ No pre-Broadway engagement recorded.
 | Emilie | Madeleine Rose Yen |
 | Goose; Joey; Topthorn | Jude Sandy |
 | Hauptmann Friedrich Müller; Priest | Peter Hermann |
+| Heine | Sanit de Silva |
 | Heine; Oberst Strauss; Thomas Bone | Bhavesh Patel |
 | Joey | Zach Villa |
 | Joey | Jeslyn Kelly |
@@ -2283,24 +2468,42 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Albert Narracott | Matt Doyle | Understudy/Swing |
 | Albert Narracott; Billy Narracott; Private David Taylor | Stephen James Anthony | Understudy/Swing |
+| Allan, Thomas Bone, Soldat Klausen, Taff, Doctor Schweyk, Oberst Strauss, Heine | Ben Horner | Understudy/Swing |
 | Allan; Chapman Carter | Peter Hermann | Understudy/Swing |
 | Allan; Doctor Schweyk; Heine; Oberst Strauss; Soldat Klausen; Taff; Thomas Bone | Ian Lassiter | Understudy/Swing |
 | Annie Gilbert | Kate Pfaffl | Understudy/Swing |
+| Annie Gilbert | Jessica Tyler Wright | Understudy/Swing |
 | Annie Gilbert; Joey as a foal; Matron Callaghan; Rose Narracott | Cat Walleck | Understudy/Swing |
 | Arthur Narracott; Sergeant Thunder; Ted Narracott | Austin Durant | Understudy/Swing |
 | Arthur Narracott; Unteroffizier Klebb | Richard Crawford | Understudy/Swing |
+| Billy Narracott, Albert Narracott, Private David Taylor | Hunter Canning | Understudy/Swing |
+| Billy Narracott, Thomas Bone | Matt Dickson | Understudy/Swing |
 | Billy Narracott; Thomas Bone | David Pegram | Understudy/Swing |
+| Captain Charles Stewart, Lieutenant James Nicholls, Priest, Unteroffizier Klebb | Sanit de Silva | Understudy/Swing |
 | Captain Charles Stewart; Lieutenant James Nicholls; Priest; Unteroffizier Klebb | Sanjit De+Silva | Understudy/Swing |
 | Captain Charles Stewart; Lieutenant James Nicholls; Private David Taylor | Zach Appelman | Understudy/Swing |
+| Chapman Carter, Allan | David Lansbury | Understudy/Swing |
+| Chapman Carter, Priest, Haumptmann Friedrich Muller, Veterinary Officer Martin | Elliot Villar | Understudy/Swing |
 | Doctor Schweyk; Sergeant Fine; Soldat Schnabel; Taff; Ted Narracott | Bhavesh Patel | Understudy/Swing |
 | Emilie; Joey as a foal; Paulette | Hannah Sloat | Understudy/Swing |
+| Haumptmann Friedrich Muller, Manfred | David Manis | Understudy/Swing |
 | Hauptmann Friedrich Müller; Manfred | T Ryder Smith | Understudy/Swing |
+| Joey as a Foal, Lieutenant James Nicholls, Captain Charles Stewart, Private David Taylor | Ben Graney | Understudy/Swing |
+| Joey as a Foal, Rose Narracott, Matron Callaghan, Annie Gilbert | Tessa Klein | Understudy/Swing |
 | Joey as a foal; Sergeant Fine | Brian Lee Huynh | Understudy/Swing |
+| Lieutenant James Nicholls, Captain Charles Stewart, Priest, Unteroffizier Klebb | Tommy Schrider | Understudy/Swing |
 | Manfred; Oberst Strauss; Sergeant Thunder | Boris McGiver | Understudy/Swing |
 | Matron Callaghan | Alyssa Bresnahan | Understudy/Swing |
 | Paulette; Rose Narracott; Song Man; Song Woman | Leenya Rideout | Understudy/Swing |
+| Sergeant Thunder, Oberst Strauss, Manfred | Andy Murray | Understudy/Swing |
 | Soldat Klausen; Veterinary Officer Martin | Stephen Plunkett | Understudy/Swing |
 | Soldat Schnabel | Liam Robinson | Understudy/Swing |
+| Song Woman, Rose Narracott, Paulette | Katrina Yaukey | Understudy/Swing |
+| Ted Narracott, Sergeant Thunder, Arthur Narracott | Anthony Cochrane | Understudy/Swing |
+| Ted Narracott, Soldat Schnabel, Doctor Schweyk, Taff, Sergeant Fine | Nat McIntyre | Understudy/Swing |
+| Thomas Bone, Soldat Schnabel, Oberst Strauss, Unteroffizier Klebb, Heine | Jack Spann | Understudy/Swing |
+| Understudy/Swing | Geoffrey Allen Murphy | Understudy/Swing |
+| Understudy/Swing | Harlan Bengel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2338,7 +2541,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Adrian Sutton |
 | Music Director | Greg Pliska |
+| Musical Director | Greg Pliska |
 | composer (original music) | Adrian Sutton |
 | composer (songs) | John Tams |
 
@@ -2353,6 +2558,7 @@ No guest appearances recorded.
 | Fight Director | Thomas Schall |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
+| LCT Director of Casting | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Linda Mason Ross |
 | LCT Executive Director of Development & Planning | Hattie K Jutagir |
@@ -2370,13 +2576,25 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Animation & Projection Design | 59 Studio |
+| Animation and Projection Design | 59+Productions |
+| Costume Designer | Rae Smith |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
+| Lighting Designer | Paule Constable |
 | Make-Up Design | Cynthia Demand |
+| Scenic Designer | Rae Smith |
+| Sound Designer | Christopher Shutt |
+| UK Associate Costume Design | Johanna Coe |
 | UK Associate Costume Designer | Johanna Coe |
+| UK Associate Lighting Design | Nick Simmons |
 | UK Associate Lighting Designer | Nick Simmons |
+| UK Associate Sound Design | John Owens |
 | UK Associate Sound Designer | John Owens |
+| US Assistant Sound Design | Bridget O'Connor |
 | US Assistant Sound Designer | Bridget O'Connor |
+| US Associate Costume Design | Sarah Laux |
 | US Associate Costume Designer | Sarah Laux |
+| US Associate Lighting Design | Karen Spahn |
 | US Associate Lighting Designer | Karen Spahn |
 | US Associate Set Designer | Frank McCullough |
 | costume designer | Rae Smith |
@@ -2395,7 +2613,7 @@ No guest appearances recorded.
 | NT Producer | Chris Harper |
 | NT Technical Producer | Katrina Gilroy |
 | Original Producer | National Theatre |
-| Producer | Lincoln Center Theater, National Theatre |
+| Producer | Lincoln Center Theater, National Theatre, The National Theatre of Great Britain (Under the Direction of Nicholas Hytner and Nick Starr) |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 | producer (in association with) | Bob Boyett, Debbie Bisno |
 | producer (the national theatre of great britain) | Nick Starr |
@@ -2409,7 +2627,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Amy Marsico, Brian Bogin, Christopher Munnell, Lisa Iacucci |
 | Associate Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal |
 | Company Manager | Jessica Perlmeter Cochrane, Josh Lowenthal, Lizbeth Cone, Matthew Markoff |
-| General Press Representative | The Hartman Group |
+| General Press Representative | Philip Rinaldi, The Hartman Group |
 | LCT Associate General Manager | Jessica Niebanck, Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel, Jessica Niebanck |
@@ -2420,6 +2638,7 @@ No guest appearances recorded.
 | NT Marketing | Alex Bayley |
 | Online Marketing | SpotCo |
 | Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Rick Steiger |
 | advertising | Inc. Serino Coyne |
@@ -2536,6 +2755,7 @@ Behind the lines, in a British encampment, Albert tells his story to a nurse jus
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [War Horse (play)](https://en.wikipedia.org/wiki/War_Horse_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/war-horse-488128): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

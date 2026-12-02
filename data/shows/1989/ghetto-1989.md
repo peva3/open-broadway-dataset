@@ -367,6 +367,18 @@ people:
       role: "Assistant Costume Design"
       name: "Leslie McGovern"
       person_id: "66732"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrian Vaux"
+      person_id: "1179"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edna Sobol"
+      person_id: "27553"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -423,6 +435,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,10 +539,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -640,8 +655,11 @@ No guest appearances recorded.
 | Assistant Costume Design | Cynthia Boty, Leslie McGovern |
 | Assistant Scenic Design | Sharon Sprague |
 | Costume Design | Edna Sobol |
+| Costume Designer | Edna Sobol |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Scenic Design | Adrian Vaux |
+| Scenic Designer | Adrian Vaux |
 | assistant costume designer | Leslie McGovern |
 | assistant scenic designer | Sharon Sprague |
 | costume designer | Edna Sobol |
@@ -662,6 +680,7 @@ No guest appearances recorded.
 | Advertising | The Golden Group |
 | Associate Company Manager | Bill Schaeffer |
 | Casting | Hughes / Moss Casting |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |
 | Press Representative | Leo Stern |
 | Production Stage Manager | Wm. Hare |
@@ -731,5 +750,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghetto (play)](https://en.wikipedia.org/wiki/Ghetto_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ghetto-4544): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

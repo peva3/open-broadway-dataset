@@ -515,6 +515,18 @@ people:
       role: "Musical Director"
       name: "Alfonso Cavaliere"
       person_id: "2838"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Cavaliere"
+      person_id: "1549"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
@@ -523,6 +535,10 @@ people:
       role: "source material (based on play)"
       name: "Thornton Wilder"
       person_id: "104851"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "choreographer (recreation)"
       name: "Jack Craig"
@@ -539,6 +555,10 @@ people:
       role: "Original Direction and Choreography"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Originally directed and choreographed by"
+      name: "Gower Champion"
+      person_id: "41384"
     - department: "design"
       role: "lighting designer"
       name: "John Gleason"
@@ -549,6 +569,14 @@ people:
       person_id: "85993"
     - department: "design"
       role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -607,6 +635,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -785,7 +816,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Alfonso Cavaliere |
+| Composer | Jerry Herman |
+| Lyricist | Jerry Herman |
+| Musical Director | Al Cavaliere, Alfonso Cavaliere |
 | composer/lyricist (additional) | Charles Strouse |
 | lyricist | Jerry Herman |
 | musical director | Al Cavaliere |
@@ -796,6 +829,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Lucia Victor |
 | Original Direction and Choreography | Gower Champion |
+| Originally directed and choreographed by | Gower Champion |
 | choreographer (recreation) | Jack Craig |
 | director | Lucia Victor |
 
@@ -804,7 +838,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | lighting designer | John Gleason |
 
 ## Producing and Management
@@ -819,7 +855,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Richard Maxon |
 | General Manager | Edward H Davis, Norman E Rothstein, Theatre Now, Inc., William C. Cohen |
 | General Press Representative | Betty Lee Hunt Associates, Inc. |
@@ -885,3 +921,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hello-dolly-minskoff-theatre-vault-0000002368): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-dolly-3769): opening-night credits, orchestra and understudies.

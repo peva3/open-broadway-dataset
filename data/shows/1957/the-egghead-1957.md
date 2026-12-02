@@ -136,6 +136,10 @@ people:
       role: "Writer"
       name: "Molly Day Thacher"
       person_id: "pbp-mollydaythacher"
+    - department: "writing"
+      role: "Writer"
+      name: "Molly Kazan"
+      person_id: "ibdbp-mollykazan"
     - department: "direction"
       role: "director"
       name: "Hume Cronyn"
@@ -158,6 +162,14 @@ people:
       person_id: "93185"
     - department: "design"
       role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Sylbert"
+      person_id: "93185"
+    - department: "design"
+      role: "Costume Designer"
       name: "Anna Hill Johnstone"
       person_id: "5570"
   producers:
@@ -336,7 +348,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Scenic Design | Richard Sylbert |
+| Scenic Designer | Richard Sylbert |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Richard Sylbert |
 
@@ -406,3 +420,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-egghead-2644): opening-night credits, orchestra and understudies.

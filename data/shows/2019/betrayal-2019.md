@@ -88,6 +88,10 @@ people:
       role: "Playwright"
       name: "Harold Pinter"
       person_id: "43398"
+    - department: "writing"
+      role: "Writer"
+      name: "Harold Pinter"
+      person_id: "43398"
     - department: "direction"
       role: "director"
       name: "Jamie Lloyd"
@@ -160,6 +164,38 @@ people:
       role: "U.K. Assistant Sound Designer"
       name: "Matt Russell"
       person_id: "pbp-mattrussell"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jon Clark"
+      person_id: "59016"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ben Ringham"
+      person_id: "9278"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Max Ringham"
+      person_id: "77391"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mike Carnahan"
+      person_id: "ibdbp-mikecarnahan"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Samuels"
+      person_id: "60325"
   producers:
     - role: "Executive Producer"
       name: "ATG Entertainment"
@@ -209,6 +245,42 @@ people:
     - role: "Co-Producer"
       name: "Richard Winkler/Alan Shorr"
       person_id: "pbp-richardwinkleralanshorr"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "Annapurna Theatre"
+      person_id: "pbp-annapurnatheatre"
+    - role: "Producer"
+      name: "Hunter Arnold"
+      person_id: "pbp-hunterarnold"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Rashad V. Chambers"
+      person_id: "pbp-rashadvchambers"
+    - role: "Producer"
+      name: "Eilene Davidson Productions"
+      person_id: "pbp-eilenedavidsonproductions"
+    - role: "Producer"
+      name: "KFF Productions"
+      person_id: "pbp-kffproductions"
+    - role: "Producer"
+      name: "Dominick LaRuffa, Jr."
+      person_id: "pbp-dominicklaruffajr"
+    - role: "Producer"
+      name: "Antonio Marion"
+      person_id: "pbp-antoniomarion"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Richard Winkler/Alan Shorr"
+      person_id: "pbp-richardwinkleralanshorr"
+    - role: "Executive Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
   crew:
     - role: "casting"
       name: "Jim Carnahan"
@@ -258,6 +330,24 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "House Manager"
+      name: "Heidi Giovine"
+      person_id: "ibdbp-heidigiovine"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Stuart Burt, CDG"
+      person_id: "ibdbp-stuartburtcdg"
+    - role: "Casting"
+      name: "Alexandre Bleau, CSA"
+      person_id: "ibdbp-alexandrebleaucsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,10 +579,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -567,13 +657,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Josh Samuels |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Mike Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
 | Associate Sound Designer | Josh Samuels |
 | Costume Design | Soutra Gilmour |
+| Costume Designer | Soutra Gilmour |
 | Lighting Design | Jon Clark |
+| Lighting Designer | Jon Clark |
 | Scenic Design | Soutra Gilmour |
+| Scenic Designer | Soutra Gilmour |
 | Sound Design and Composition | Ben Ringham, Max Ringham |
+| Sound Designer | Ben Ringham, Max Ringham |
 | U.K. Assistant Sound Designer | Matt Russell |
 | U.K. Associate Designer | Rachel Wingate |
 | U.K. Associate Lighting Designer | Peter Harrison |
@@ -587,8 +684,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Annapurna Theatre, Antonio Marion, Burnt Umber Productions, Dominick LaRuffa, Jr., Eilene Davidson Productions, Hunter Arnold, KFF Productions, Rashad V. Chambers, Richard Winkler/Alan Shorr, Smith &amp; Brant Theatricals, Stephanie P McClelland |
-| Executive Producer | ATG Entertainment |
-| Producer | Benjamin Lowy Productions, Gavin Kalin Productions, Glass Half Full Productions, The Jamie Lloyd Company |
+| Executive Producer | ATG Entertainment, Ambassador Theatre Group |
+| Producer | Ambassador Theatre Group, Annapurna Theatre, Antonio Marion, Benjamin Lowy Productions, Burnt Umber Productions, Dominick LaRuffa, Jr., Eilene Davidson Productions, Gavin Kalin Productions, Glass Half Full Productions, Hunter Arnold, KFF Productions, Rashad V. Chambers, Richard Winkler/Alan Shorr, Stephanie P McClelland, The Jamie Lloyd Company |
 
 ## Stage Crew
 
@@ -596,11 +693,13 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Associate General Manager | Edward J Nelson |
-| Casting | Alexandre Bleau, Jim Carnahan, Stuart Burt |
+| Casting | Alexandre Bleau, Alexandre Bleau, CSA, Jim Carnahan, Jim Carnahan C.S.A., Stuart Burt, Stuart Burt, CDG |
 | Company Manager | Bruce Klinger |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Kendall Edwards, Michael Jorgensen, Rick Miramontez |
+| House Manager | Heidi Giovine |
+| Press Representative | DKC/O&M, Kendall Edwards, Michael Jorgensen, Rick Miramontez |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Frank Lombardi |
 | Stage Manager | Diane DiVita |
 | U.K. General Manager | Ambassador Theatre Group Productions U.K. |
@@ -694,6 +793,7 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/betrayalbernard-b-jacobs-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/betrayal-523033): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

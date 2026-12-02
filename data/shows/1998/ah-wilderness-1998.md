@@ -221,12 +221,20 @@ people:
       role: "music arranger"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "Eugene O'Neill"
       person_id: "32404"
     - department: "writing"
       role: "Playwright"
+      name: "Eugene O'Neill"
+      person_id: "32404"
+    - department: "writing"
+      role: "Writer"
       name: "Eugene O'Neill"
       person_id: "32404"
     - department: "direction"
@@ -265,6 +273,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "costume designer"
       name: "Dunya Ramicova"
@@ -325,6 +337,26 @@ people:
       role: "Assistant Sound Designer"
       name: "Ken Travis"
       person_id: "63239"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dunya Ramicova"
+      person_id: "25945"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -378,6 +410,12 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Company Manager"
+      name: "Mala Mosher"
+      person_id: "71736"
+    - role: "Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -580,10 +618,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -666,6 +704,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Stanley Silverman |
 | music arranger | Stanley Silverman |
 
 ## Direction and Choreography
@@ -676,6 +715,7 @@ No guest appearances recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
 | director | Daniel Sullivan |
 | lct casting director | Daniel Swee |
@@ -692,9 +732,14 @@ No guest appearances recorded.
 | Assistant Set Designer | Curtis Wallen, Matthew Bliss |
 | Assistant Sound Designer | Ken Travis |
 | Costume Design | Dunya Ramicova |
+| Costume Designer | Dunya Ramicova |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Dunya Ramicova |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Thomas Lynch |
@@ -715,10 +760,11 @@ No guest appearances recorded.
 | Advertising | Russek Advertising |
 | Assistant Stage Manager | Lisa Iacucci |
 | Casting Associate | Cindy Tolan |
-| Company Manager | Mala Yee Mosher |
+| Company Manager | Mala Mosher, Mala Yee Mosher |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Press Representative | Philip Rinaldi |
 | Stage Manager | Roy Harris |
 | advertising | Russek Advertising |
 | assistant stage manager | Lisa Iacucci |
@@ -797,6 +843,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ah-wilderness-4870): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

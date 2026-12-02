@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "The Billy Byers Orchestra"
+      person_id: "ibdbp-thebillybyersorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -121,6 +128,10 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -161,6 +172,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -253,6 +270,7 @@ No pre-Broadway engagement recorded.
 | Performer | Mary Frances Crosby |
 | Performer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Performer | Rosemary Clooney |
+| Performer | The Billy Byers Orchestra |
 | Performer | Billy Byers Orchestra |
 | Performer | Bing Crosby |
 | Performer | Nathaniel Crosby |
@@ -286,6 +304,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | lighting designer | Martin Aronstein |
 
 ## Producing and Management
@@ -299,8 +318,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| General Manager | Marvin A. Krauss Associates |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Marilynn LeVine, Michael Alpert Public Relations |
 | Production Stage Manager | Robert V Straus |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -355,3 +374,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bing-crosby-on-broadway-3878): opening-night credits, orchestra and understudies.

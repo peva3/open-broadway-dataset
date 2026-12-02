@@ -62,6 +62,22 @@ people:
       role: "Lighting Design"
       name: "Dale Wasserman"
       person_id: "20547"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motohiro Nagasaka"
+      person_id: "pbp-motohironagasaka"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Seison Maeda"
+      person_id: "99211"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiyokata Kaburagi"
+      person_id: "pbp-kiyokatakaburagi"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dale Wasserman"
+      person_id: "20547"
   producers:
     - role: "Producer"
       name: "S Hurok"
@@ -204,8 +220,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiyokata Kaburagi, Seison Maeda |
+| Costume Designer | Kiyokata Kaburagi, Seison Maeda |
 | Lighting Design | Dale Wasserman |
+| Lighting Designer | Dale Wasserman |
 | Scenic Design | Motohiro Nagasaka |
+| Scenic Designer | Motohiro Nagasaka |
 
 ## Producing and Management
 
@@ -262,3 +281,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-azuma-kabuki-dancers-and-musicians-2391): opening-night credits, orchestra and understudies.

@@ -241,6 +241,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Simon Able"
+      performer: "Darryl Croxton"
+      person_id: "21341"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Crouch, Lawyer Craven"
+      performer: "Charles Maggiore"
+      person_id: "16682"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Crouch, Lawyer Craven"
+      performer: "Brooks Morton"
+      person_id: "13096"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -296,6 +314,18 @@ people:
       role: "Assistant Costume Design"
       name: "Bill Kellard"
       person_id: "11175"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Vincent Callaghan"
+      person_id: "107396"
   producers:
     - role: "producer"
       name: "Martin Starger"
@@ -309,6 +339,9 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Sir Lew Grade"
+      person_id: "ibdbp-sirlewgrade"
   crew:
     - role: "advertising"
       name: "Cathy Perry"
@@ -528,10 +561,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -602,10 +635,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | 1st Policeman; 2nd Policeman; Court Clerk | Joel Simon | Understudy/Swing |
 | Abner Truckle; The Chief of Police | Willy Switkes | Understudy/Swing |
 | Captain Crouch | Robb Webb | Understudy/Swing |
+| Captain Crouch, Lawyer Craven | Brooks Morton | Understudy/Swing |
+| Captain Crouch, Lawyer Craven | Charles Maggiore | Understudy/Swing |
 | Foxwell J. Sly; The Judge | John Ramsey | Understudy/Swing |
 | Jethro Crouch | Howland Chamberlin | Understudy/Swing |
 | Lawyer Craven; Simon Able | Jeffrey Tambor | Understudy/Swing |
 | Miss Fancy; Mrs. Truckle | Sandra Seacat | Understudy/Swing |
+| Simon Able | Darryl Croxton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -636,8 +672,11 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Bill Kellard |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Make-Up Design | Vincent Callaghan |
+| Make-up Designer | Vincent Callaghan |
 | assistant costume designer | Bill Kellard |
 | costume designer | Albert Wolsky |
 | make-up designer | Vincent Callaghan |
@@ -647,7 +686,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lew Grade, Martin Starger, The Shubert Organization |
+| Producer | Lew Grade, Martin Starger, Sir Lew Grade, The Shubert Organization |
 | producer | Martin Starger |
 
 ## Stage Crew
@@ -727,5 +766,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sly Fox](https://en.wikipedia.org/wiki/Sly_Fox) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sly-fox-3880): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

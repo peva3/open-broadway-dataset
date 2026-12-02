@@ -356,6 +356,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Reciter"
+      performer: "Joseph Anthony Foronda"
+      person_id: "59390"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael J Bulatao"
+      person_id: "78785"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Orville Mendoza"
+      person_id: "86184"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -387,8 +405,24 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
+      name: "John Weidman"
+      person_id: "58806"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Weidman"
       person_id: "58806"
     - department: "direction"
@@ -479,6 +513,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Fight Director"
+      name: "Yoshihisa Kuwayama"
+      person_id: "112315"
+    - department: "direction"
+      role: "Dramaturg to the Director"
+      name: "Mariko Kojima"
+      person_id: "73804"
     - department: "design"
       role: "associate lighting designer"
       name: "Anne McMills"
@@ -539,6 +581,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Rachel Eichorn"
       person_id: "90838"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Junko Koshino"
+      person_id: "61546"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -555,6 +609,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -610,6 +667,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "cello"
       performer: "Deborah Assael Migliore"
@@ -656,6 +722,10 @@ people:
       person_id: "102367"
       chair: null
     - instrument: "Woodwinds"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Flute / Clarinet"
       performer: "Dennis Anderson"
       person_id: "22995"
       chair: null
@@ -886,10 +956,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -977,11 +1047,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Kayama | Telly Leung | Understudy/Swing |
 | Lord Abe; Old Man; Shogun's Mother | Ming Lee | Understudy/Swing |
 | Manjiro | Darren Lee | Understudy/Swing |
+| Reciter | Joseph Anthony Foronda | Understudy/Swing |
 | Reciter | Joseph Foronda | Understudy/Swing |
 | Sailor | Daniel Jay Park | Understudy/Swing |
 | Swing; American Admiral; Boy; Councilor; Emperor Priest; French Admiral; Kanagawa Girl; Noble; Observer; Officer; Priest; Sailor; Shogun's Companion | Eric Bondoc | Understudy/Swing |
 | Swing; British Admiral; Commodore Matthew Calbraith Perry; Councilor; Fisherman; Grandmother; Lord of the South; Merchant; Observer; Officer; Old Man; Older Swordsman; Physician; Russian Admiral; Sailor; Shogun's Mother; Warrior | Rick Edinger | Understudy/Swing |
 | Swing; Daughter; Kanagawa Girl; Shogun's Wife; Shogun's Wife's Servant; Son; Tamate | Kim Varhola | Understudy/Swing |
+| Understudy/Swing | Michael J Bulatao | Understudy/Swing |
+| Understudy/Swing | Orville Mendoza | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -999,9 +1072,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Mark Mitchell |
+| Composer | Stephen Sondheim |
 | Conductor | Paul Gemignani |
+| Lyricist | Stephen Sondheim |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | conductor | Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | orchestrator | Jonathan Tunick |
@@ -1011,9 +1087,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Scott Smith |
+| Assistant Fight Director | Yoshihisa Kuwayama |
 | Associate Choreographer | Darren Lee |
 | Choreographer | Amon Miyamoto |
 | Director | Amon Miyamoto |
+| Dramaturg to the Director | Mariko Kojima |
 | Fight Director | Kuzuki Takase |
 | Original Broadway Production Director | Harold Prince |
 | Roundabout Artistic Director | Todd Haimes |
@@ -1042,9 +1120,12 @@ No guest appearances recorded.
 | Associate Lighting Design | Anne McMills |
 | Associate Sound Design | David Bullard |
 | Costume Design | Junko Koshino |
+| Costume Designer | Junko Koshino |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Set Designer | Rumi Matsui |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant lighting designer | Rachel Eichorn |
 | associate lighting designer | Anne McMills |
 | associate sound designer | David Bullard |
@@ -1058,7 +1139,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Sydney Beers |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | executive producer | Sydney Beers |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Gorgeous Entertainment |
@@ -1068,13 +1149,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Eliran Murphy Group |
+| Casting | Jim Carnahan |
 | Company Manager | Nichole Larson |
 | General Press Representative | Aperture Public Relations |
 | House Manager | LaConya Robinson |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Joe Perrotta, Matt Polk |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout General Manager | Sydney Beers |
-| Stage Manager | Justin Scribner, Kenneth J McGee |
+| Stage Manager | Justin Scribner, Kenneth J McGee, Kenneth McGee |
 | casting | Jim Carnahan |
 | company manager | Nichole Larson |
 | house manager | LaConya Robinson |
@@ -1087,6 +1169,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cello | Deborah Assael Migliore |
+| Flute / Clarinet | Dennis Anderson |
 | Keyboard #1 | Paul Ford |
 | Keyboard #2 | Mark Mitchell |
 | Percussion #1 | Paul Pizzuti |
@@ -1185,6 +1268,7 @@ The child …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pacific Overtures](https://en.wikipedia.org/wiki/Pacific_Overtures) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pacific-overtures-studio-54-vault-0000004926): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pacific-overtures-383003): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

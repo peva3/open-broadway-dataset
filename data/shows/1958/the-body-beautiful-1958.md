@@ -586,6 +586,30 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Greene"
+      person_id: "80080"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
     - department: "direction"
       role: "choreographer"
       name: "\"ii\" Herbert Ross"
@@ -614,6 +638,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean and William Eckart"
+      person_id: "ibdbp-jeanandwilliameckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean and William Eckart"
+      person_id: "ibdbp-jeanandwilliameckart"
   producers:
     - role: "producer"
       name: "Albert Selden"
@@ -624,6 +660,9 @@ people:
     - role: "Producer"
       name: "Albert Selden"
       person_id: "2236"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "press representative"
       name: "Frank Goodman"
@@ -838,9 +877,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
+| Music orchestrated by | Ted Royal |
 | Musical Director | Milton Greene |
 | Orchestration | Ted Royal |
 | Vocal Arrangements | Milton Greene |
+| Vocal arrangements by | Milton Greene |
 | dance music arranger | Genevieve Pitot |
 
 ## Direction and Choreography
@@ -856,15 +899,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | Jean and William Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | Jean and William Eckart |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden, Richard Kollmar |
+| Producer | Albert Selden, Albert W Selden, Richard Kollmar |
 | producer | Albert Selden |
 
 ## Stage Crew
@@ -925,3 +971,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Body Beautiful](https://en.wikipedia.org/wiki/The_Body_Beautiful) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-body-beautiful-2668): opening-night credits, orchestra and understudies.

@@ -98,12 +98,20 @@ people:
       role: "Composer"
       name: "John Gromada"
       person_id: "57599"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Gromada"
+      person_id: "57599"
     - department: "writing"
       role: "playwright"
       name: "William Nicholson"
       person_id: "111239"
     - department: "writing"
       role: "Playwright"
+      name: "William Nicholson"
+      person_id: "111240"
+    - department: "writing"
+      role: "Writer"
       name: "William Nicholson"
       person_id: "111240"
     - department: "direction"
@@ -186,6 +194,34 @@ people:
       role: "Assistant Sound Design"
       name: "Sten Severson"
       person_id: "101103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anne E. McMills"
+      person_id: "ibdbp-anneemcmills"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
   producers:
     - role: "associate producer"
       name: "McGhee Entertainment Inc"
@@ -214,6 +250,9 @@ people:
     - role: "Associate Producer"
       name: "McGhee Entertainment Inc"
       person_id: "77913"
+    - role: "Producer"
+      name: "True Love Productions, Inc."
+      person_id: "ibdbp-trueloveproductionsinc"
   crew:
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
@@ -281,6 +320,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -537,10 +582,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -607,6 +652,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | John Gromada |
+| Incidental music by | John Gromada |
 
 ## Direction and Choreography
 
@@ -621,12 +667,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Wade Laboissonniere |
-| Assistant Lighting Design | Anne McMills, Jason Lyons |
+| Assistant Lighting Design | Anne E. McMills, Anne McMills, Jason Lyons |
 | Assistant Sound Design | Christopher Cronin, Sten Severson |
+| Assistant to the Lighting Designer | Rachel Eichorn |
+| Associate Scenic Design | Eric Renschler |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | assistant costume designer | Wade Laboissonniere |
 | assistant sound designer | Sten Severson |
 | assistant to the lighting designer | Rachel Eichorn |
@@ -641,7 +693,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | McGhee Entertainment Inc |
-| Producer | JAM Theatricals, Mary Lu Roffe, Ron Kastner, Stuart Thompson, Susan Quint Gallin, True Love Productions |
+| Producer | JAM Theatricals, Mary Lu Roffe, Ron Kastner, Stuart Thompson, Susan Quint Gallin, True Love Productions, True Love Productions, Inc. |
 | associate producer | McGhee Entertainment Inc |
 | producer | Stuart Thompson |
 
@@ -649,11 +701,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Company Manager | Matthew Aibel |
 | Casting | Daniel Swee |
 | General Manager | James Triner, Stuart Thompson Productions |
-| General Press Representative | Barlow Hartman |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Marketing | TMG - The Marketing Group |
 | Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Aurora Productions, Gene O'Donovan |
@@ -739,6 +791,7 @@ A history teacher and an editor of poetry discover that after 33 years their mar
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Retreat from Moscow](https://en.wikipedia.org/wiki/The_Retreat_from_Moscow) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-retreat-from-moscow-13527): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

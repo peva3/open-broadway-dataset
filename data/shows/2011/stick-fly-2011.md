@@ -136,6 +136,10 @@ people:
       role: "Playwright"
       name: "Lydia R Diamond"
       person_id: "70312"
+    - department: "writing"
+      role: "Writer"
+      name: "Lydia R Diamond"
+      person_id: "70312"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -204,6 +208,46 @@ people:
       role: "Assistant Costume Designer"
       name: "Maggie Dick"
       person_id: "pbp-maggiedick"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Reggie Ray"
+      person_id: "91975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan F Adamson"
+      person_id: "32704"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Richard Gross"
+      person_id: "pbp-richardgross"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Maggie Dick"
+      person_id: "pbp-maggiedick"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Greg Guarnaccia"
+      person_id: "41884"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Judith Daitsman"
+      person_id: "pbp-judithdaitsman"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Megan Henninger"
+      person_id: "77960"
   producers:
     - role: "associate producer"
       name: "ERIKA ROSE"
@@ -268,6 +312,15 @@ people:
     - role: "Associate Producer"
       name: "ERIKA ROSE"
       person_id: "26330"
+    - role: "Producer"
+      name: "Jay H. Harris/Joseph Sirola"
+      person_id: "ibdbp-jayhharrisjosephsirola"
+    - role: "Producer"
+      name: "Daveed D. Frazier/Mark Thompson"
+      person_id: "ibdbp-daveeddfraziermarkthompson"
+    - role: "Producer"
+      name: "Sharon A. Carr/Patricia Klausner/Rick Danzansky"
+      person_id: "ibdbp-sharonacarrpatriciaklausnerrickdanzansky"
   crew:
     - role: "general press representative"
       name: "Boneau  Bryan Brown"
@@ -308,6 +361,21 @@ people:
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "lark hackshaw"
+      person_id: "pbp-larkhackshaw"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing and Promotions"
+      name: "Walker International Communications Group"
+      person_id: "pbp-walkerinternationalcommunicationsgroup"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -469,10 +537,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -553,14 +621,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Maggie Dick, Richard Gross |
 | Assistant Costume Designer | Maggie Dick, Richard Gross |
+| Associate Lighting Design | Greg Guarnaccia, Judith Daitsman |
 | Associate Lighting Designer | Greg Guarnaccia, Judith Daitsman |
+| Associate Scenic Design | Evan F Adamson |
 | Associate Set Designer | Evan Adamson |
+| Associate Sound Design | Megan Henninger |
 | Associate Sound Designer | Megan Henninger |
 | Costume Design | Reggie Ray |
+| Costume Designer | Reggie Ray |
 | Hair Designer | Gregory Bazemore |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
+| Scenic Designer | David Gallo |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Reggie Ray |
 | lighting designer | Beverly Emmons |
 | scenic designer | David Gallo |
@@ -571,7 +647,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | ERIKA ROSE, Michael Maso, Sarahbeth Grossman |
-| Producer | Alicia Keys, Catherine Schreiber, Charles Salameno, Dan Frishwasser, Daveed D. Frazier, Huntington Theatre Company, Jay H. Harris, Joe Sirola, Mark Thompson, Nelle Nugent, Patricia R. Klausner, Reuben Cannon, Rick Danzansky, Samuel Nappi, Sharon A. Carr |
+| Producer | Alicia Keys, Catherine Schreiber, Charles Salameno, Dan Frishwasser, Daveed D. Frazier, Daveed D. Frazier/Mark Thompson, Huntington Theatre Company, Jay H. Harris, Jay H. Harris/Joseph Sirola, Joe Sirola, Mark Thompson, Nelle Nugent, Patricia R. Klausner, Reuben Cannon, Rick Danzansky, Samuel Nappi, Sharon A. Carr, Sharon A. Carr/Patricia Klausner/Rick Danzansky |
 | associate producer | ERIKA ROSE |
 | producer | Matthew Watley |
 | producer (in association with) | Joseph Sirola |
@@ -580,15 +656,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
 | Assistant Stage Manager | lark hackshaw |
 | Casting | Melcap Casting |
 | Company Manager | Bobby Driggers, Chris Morey |
 | General Manager | Peter Bogyo |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing & Promotions | Walker International Communications Group |
+| Marketing and Promotions | Walker International Communications Group |
 | Press Representative | Chris Boneau, Emily Meagher, Heath Schwartz |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Robert Bennett |
+| Stage Manager | lark hackshaw |
 | general press representative | Boneau  Bryan Brown |
 
 ## Orchestra
@@ -655,6 +735,7 @@ The show takes place at the LeVay Home, in Edgartown, as it is a point of conten
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stick Fly](https://en.wikipedia.org/wiki/Stick_Fly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/stick-fly-cort-theatre-vault-0000013745): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stick-fly-490503): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

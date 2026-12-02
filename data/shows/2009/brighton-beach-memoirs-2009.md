@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Laurie Morton"
+      performer: "Grace Bea Lawrence"
+      person_id: "ibdbp-gracebealawrence"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Jack Jerome"
       performer: "Adam Grupper"
@@ -140,6 +147,10 @@ people:
       person_id: "84165"
     - department: "writing"
       role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
       name: "Neil Simon"
       person_id: "84165"
     - department: "direction"
@@ -214,6 +225,50 @@ people:
       role: "Assistant Sound Designer"
       name: "David Koch"
       person_id: "21925"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Josh Schmidt"
+      person_id: "60326"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jennifer Moeller"
+      person_id: "54570"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Koch"
+      person_id: "21925"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
@@ -251,6 +306,12 @@ people:
     - role: "Associate Producer"
       name: "Sheila Steinberg"
       person_id: "pbp-sheilasteinberg"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
+    - role: "Producer"
+      name: "Scott Delman"
+      person_id: "98955"
   crew:
     - role: "production stage manager"
       name: "Barclay Stiff"
@@ -300,6 +361,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -479,6 +549,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Blanche | Jessica Hecht |
 | Blanche Morton | Jessica Hecht |
+| Broadway debut Laurie Morton | Grace Bea Lawrence |
 | Eugene Jerome | Noah Robbins |
 | Jack Jerome | Dennis Boutsikaris |
 | Kate Jerome | Laurie Metcalf |
@@ -524,16 +595,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Design | David Koch |
 | Assistant Sound Designer | David Koch |
+| Associate Costume Design | Jennifer Moeller |
 | Associate Costume Designer | Jennifer Moeller |
+| Associate Lighting Design | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
+| Associate Sound Design | David Stollings |
 | Associate Sound Designer | David Stollings |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Fitz Patton, Josh Schmidt |
+| Sound Designer | Fitz Patton, Josh Schmidt |
 | costume designer | Jane Greenwood |
 | lighting designer | Brian MacDevitt |
 | scenic designer | John Lee Beatty |
@@ -544,19 +625,20 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Sheila Steinberg |
-| Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Max Cooper, Roy Furman, Ruth Hendel, Scott Landis, Scott M. Delman, Wendy Federman |
+| Producer | Ben Sprecher, Emanuel Azenberg, Ira Pittelman, Jeffrey A. Sine, Jeffrey Sine, Max Cooper, Roy Furman, Ruth Hendel, Scott Delman, Scott Landis, Scott M. Delman, Wendy Federman |
 | producer | Ben Sprecher |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Chelsea Salyer |
 | Casting | Jack Bowdan, Jay Binder |
 | General Manager | John E Gendron |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
+| Press Associate | Jim Byk |
 | Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
 | Stage Manager | Brandon Kahn |
 | advertising | Inc. Serino Coyne |
@@ -629,5 +711,6 @@ Neil Simon's semi-autobiographical comedy follows Depression-era teenager Eugene
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brighton Beach Memoirs](https://en.wikipedia.org/wiki/Brighton_Beach_Memoirs) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/brighton-beach-memoirs-484111): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -97,6 +97,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Evan Duffy"
+      person_id: "pbp-evanduffy"
     - department: "writing"
       role: "Writer/Magic Consultant"
       name: "David Regal"
@@ -105,6 +109,10 @@ people:
       role: "Writer/Magic Consultant"
       name: "Evan Duffy"
       person_id: "pbp-evanduffy"
+    - department: "writing"
+      role: "Writer"
+      name: "David Regal"
+      person_id: "pbp-davidregal"
     - department: "direction"
       role: "director"
       name: "Neil Dorward"
@@ -129,6 +137,14 @@ people:
       role: "Assistant Director"
       name: "Ash McCready"
       person_id: "pbp-ashmccready"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Vincent Schonbrodt"
+      person_id: "pbp-vincentschonbrodt"
+    - department: "direction"
+      role: "Creative Director"
+      name: "Neil Dorward"
+      person_id: "84116"
     - department: "design"
       role: "Costume Design"
       name: "Angela Aaron"
@@ -143,6 +159,26 @@ people:
       person_id: "pbp-benselke"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "David Santillanes"
+      person_id: "pbp-davidsantillanes"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vincent Schonbrodt"
+      person_id: "pbp-vincentschonbrodt"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Angela Aaron"
+      person_id: "4934"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugo Bosseny"
+      person_id: "ibdbp-hugobosseny"
+    - department: "design"
+      role: "Halogauze Video Designer"
+      name: "Oliver Venning"
+      person_id: "ibdbp-olivervenning"
+    - department: "design"
+      role: "Assistant Costume Design by"
       name: "David Santillanes"
       person_id: "pbp-davidsantillanes"
   producers:
@@ -170,6 +206,12 @@ people:
     - role: "Associate Producer"
       name: "Jacob Harvey"
       person_id: "pbp-jacobharvey"
+    - role: "Producer"
+      name: "Simon Painter"
+      person_id: "100299"
+    - role: "Producer"
+      name: "Tim Lawson"
+      person_id: "104961"
   crew:
     - role: "Production Manager"
       name: "Joshua Scherr"
@@ -210,6 +252,24 @@ people:
     - role: "Tour Marketing"
       name: "Kristy Maple"
       person_id: "pbp-kristymaple"
+    - role: "House Manager"
+      name: "Judy Brown"
+      person_id: "ibdbp-judybrown"
+    - role: "Production Stage Manager"
+      name: "Julia Jones"
+      person_id: "ibdbp-juliajones"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "National Publicity"
+      name: "DKC"
+      person_id: "pbp-dkc"
+    - role: "Marketing Consultant"
+      name: "Marketing Entertainment Group"
+      person_id: "ibdbp-marketingentertainmentgroup"
+    - role: "Marketing Consultant"
+      name: "Keith Hurd"
+      person_id: "62987"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -351,7 +411,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Evan Duffy |
 
 ## Direction and Choreography
 
@@ -359,18 +421,25 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Ash McCready |
 | Associate Director | Jenn Rapp |
+| Creative Director | Neil Dorward |
 | Creative Director/Creative Producer | Neil Dorward |
 | Magic Director/Consultant | Mark Kalin |
 | Set Designer/Technical Director | Vincent Schonbrodt |
+| Technical Director | Vincent Schonbrodt |
 | director | Neil Dorward |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design by | David Santillanes |
 | Assistant Costume Designer | David Santillanes |
 | Costume Design | Angela Aaron |
+| Costume Designer | Angela Aaron |
+| Halogauze Video Designer | Oliver Venning |
 | Lighting Design | Hugo Mercier Bosseny |
+| Lighting Designer | Hugo Bosseny |
+| Scenic Designer | Vincent Schonbrodt |
 | Sound Design | Ben Selke |
 
 ## Producing and Management
@@ -380,7 +449,7 @@ No music credits recorded.
 | Associate Producer | Jacob Harvey |
 | Executive Producer | Tim Lawson |
 | Executive/Creative Producer | Simon Painter |
-| Producer | MagicSpace Entertainment, The Works Entertainment |
+| Producer | MagicSpace Entertainment, Simon Painter, The Works Entertainment, Tim Lawson |
 | U.K. Producer | Illusionists Live |
 | creative producer | Simon Painter |
 | executive producer | Tim Lawson |
@@ -394,11 +463,13 @@ No music credits recorded.
 | Company Manager | Jenny Peek |
 | General Manager | MagicSpace Entertainment |
 | General Press Representative | Aperture Public Relations |
-| Marketing Consultant | Marketing Entertainment Group of America, Inc. |
+| House Manager | Judy Brown |
+| Marketing Consultant | Keith Hurd, Marketing Entertainment Group, Marketing Entertainment Group of America, Inc. |
+| National Publicity | DKC |
 | National Publicity Representation | DKC |
-| Press Representative | Adrian Bryan Brown, Angela Yamarone, Michelle Farabaugh |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Boneau  Bryan Brown, Michelle Farabaugh |
 | Production Manager | Joshua Scherr |
-| Production Stage Manager | Julia P Jones |
+| Production Stage Manager | Julia Jones, Julia P Jones |
 | Tour Marketing | Kristy Maple |
 
 ## Orchestra
@@ -459,4 +530,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-illusionists-magic-of-the-holidays-523538): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

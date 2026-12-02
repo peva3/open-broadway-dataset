@@ -49,6 +49,10 @@ people:
       role: "Playwright"
       name: "John Logan"
       person_id: "57995"
+    - department: "writing"
+      role: "Writer"
+      name: "John Logan"
+      person_id: "57995"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -137,6 +141,50 @@ people:
       role: "Assistant Scenic Designer"
       name: "Lauren Alvarez"
       person_id: "65057"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
@@ -174,6 +222,12 @@ people:
     - role: "Producer"
       name: "Zeilinger Productions"
       person_id: "112536"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "Scott and Brian Zeilinger"
+      person_id: "ibdbp-scottandbrianzeilinger"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -220,6 +274,21 @@ people:
     - role: "Website Design & Online Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Properties"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Website Design & Online Marketing Associate"
+      name: "Mark Seeley"
+      person_id: "ibdbp-markseeley"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -457,17 +526,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
+| Associate Costume Design | Michelle Matland |
 | Associate Costume Designer | Michelle Matland |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Design | Jeffrey Hinchee, Orit Carroll |
 | Associate Scenic Designer | Jeffrey Hinchee, Orit Jacoby Carroll |
+| Associate Sound Design | Alex Hawthorn, Joshua Reid |
 | Associate Sound Designer | Alex Hawthorn, Joshua Reid |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Designer | Mary Brunetti |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-up Designer | Oslyn Holder |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Ann Roth |
 | lighting designer | Hugh Vanstone |
 | set designer | Scott Pask |
@@ -477,23 +555,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arielle Tepper, Graydon Carter, James L Nederlander, Jeffrey Finn, Jon B Platt, Larry Magid, Ruth Hendel, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, Zeilinger Productions |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Graydon Carter, James L Nederlander, Jeffrey Finn, Jon B Platt, Larry Magid, Ruth Hendel, Scott and Brian Zeilinger, Stephanie P McClelland, Terry Allen Kramer, The Shubert Organization, Zeilinger Productions |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Company Manager | Barbara Crompton |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Adrian Bryan Brown, Kelly Guiod |
+| Marketing | Serino Coyne |
+| Press Representative | Aaron Meier, Adrian Bryan Brown, Boneau  Bryan Brown, Kelly Guiod |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | William Joseph Barnes |
+| Properties | Kathy Fabian |
 | Props | Kathy FabianPropstar |
 | Stage Manager | Laurie Goldfeder |
 | Website Design & Online Marketing | Serino Coyne |
+| Website Design & Online Marketing Associate | Mark Seeley |
 | general manager | Ltd. 101 Productions |
 | production stage manager | Juniper Street Productions |
 | stage manager | Laurie Goldfeder |
@@ -558,5 +640,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ill-eat-you-last-a-chat-with-sue-mengers-494064): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

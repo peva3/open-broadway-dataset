@@ -86,6 +86,10 @@ people:
       role: "composer"
       name: "Don Elliott"
       person_id: "23954"
+    - department: "music"
+      role: "Composer"
+      name: "Don Elliott"
+      person_id: "23954"
     - department: "writing"
       role: "playwright"
       name: "Frank D Gilroy"
@@ -126,6 +130,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
@@ -149,6 +165,9 @@ people:
     - role: "General Press Representative"
       name: "Jane Friedman"
       person_id: "pbp-janefriedman"
+    - role: "Production Stage Manager"
+      name: "Ben D Kranz"
+      person_id: "9162"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -264,6 +283,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Don Elliott |
 | composer | Don Elliott |
 
 ## Direction and Choreography
@@ -278,8 +298,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | George Jenkins |
@@ -297,7 +320,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Press Representative | Jane Friedman, Samuel J Friedman |
-| Production Stage Manager | Ben Kranz |
+| Production Stage Manager | Ben D Kranz, Ben Kranz |
 | production stage manager | Ben D Kranz |
 
 ## Orchestra
@@ -341,3 +364,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Only Game in Town (play)](https://en.wikipedia.org/wiki/The_Only_Game_in_Town_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-only-game-in-town-3398): opening-night credits, orchestra and understudies.

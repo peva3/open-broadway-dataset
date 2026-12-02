@@ -177,6 +177,10 @@ people:
       role: "Playwright"
       name: "August Wilson"
       person_id: "7678"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "producer (artistic director, manhattan theatre club)"
       name: "Lynne Meadow"
@@ -227,6 +231,30 @@ people:
       person_id: "pbp-elizabethrothman"
     - department: "direction"
       role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Awoye Timpo"
+      person_id: "ibdbp-awoyetimpo"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
       name: "Lynne Randall"
       person_id: "70514"
     - department: "design"
@@ -301,6 +329,50 @@ people:
       role: "Associate Sound Designer"
       name: "Charles Coes"
       person_id: "16096"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ann Beyersdorfer"
+      person_id: "5198"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Solomon Weisbard"
+      person_id: "100500"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael Magaraci"
+      person_id: "pbp-michaelmagaraci"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -315,6 +387,12 @@ people:
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
     - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
       name: "Nicki Hunter"
       person_id: "pbp-nickihunter"
   crew:
@@ -363,6 +441,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -840,7 +921,7 @@ No music credits recorded.
 | --- | --- |
 | Artistic Director, Manhattan Theatre Club | Lynne Meadow |
 | Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
-| Associate Director | Awpye Timpo |
+| Associate Director | Awoye Timpo, Awpye Timpo |
 | Director | Ruben Santiago Hudson |
 | Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
 | Director of Development, Manhattan Theatre Club | Lynne Randall |
@@ -848,6 +929,11 @@ No music credits recorded.
 | Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
 | Executive Director, Manhattan Theatre Club | Barry Grove |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | director | Ruben Santiago Hudson |
 | fight director | Thomas Schall |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
@@ -856,16 +942,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael Magaraci |
 | Assistant Costume Designer | Michael Magaraci |
+| Assistant Lighting Design | Tess James |
 | Assistant Lighting Designer | Tess James |
+| Associate Lighting Design | Solomon Weisbard |
 | Associate Lighting Designer | Solomon Weisbard |
+| Associate Scenic Design | Ann Beyersdorfer |
 | Associate Scenic Designer | Ann Beyersdorfer |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair & Make-Up Design | Robert Charles Vallance |
+| Hair Designer | Robert Charles Vallance |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
+| Make-up Designer | Robert Charles Vallance |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | associate lighting designer | Solomon Weisbard |
 | associate scenic designer | Ann Beyersdorfer |
 | associate sound designer | Charles Coes |
@@ -880,6 +977,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
@@ -894,7 +993,7 @@ No music credits recorded.
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
 | Production Stage Manager | James Latus |
 | Stage Manager | Laura Wilson |
 | associate general manager | Lindsey Sag |
@@ -983,5 +1082,6 @@ Tragedy strikes unexpectedly when Becker, who has taken a second job at the stee
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jitney (play)](https://en.wikipedia.org/wiki/Jitney_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jitney-507859): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -388,6 +388,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephanie Youell"
+      person_id: "pbp-stephanieyouell"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgia Hendricks, Jessica Cranshaw"
+      performer: "Bridget Berger"
+      person_id: "12983"
+      covers: null
+      start: null
+      end: null
+    - character: "Bambi Bernét"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -431,8 +455,32 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Sam Davis"
+      person_id: "98068"
     - department: "writing"
       role: "bookwriter"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rupert Holmes"
       person_id: "96883"
     - department: "direction"
@@ -575,6 +623,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Mike Farfalla"
       person_id: "79592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Zhanna Gurvich"
+      person_id: "112587"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mike Farfalla"
+      person_id: "79592"
   producers:
     - role: "associate producer"
       name: "Barbara Fodor"
@@ -691,6 +791,24 @@ people:
     - role: "Assistant Company Manager"
       name: "Kevin Beebee"
       person_id: "63589"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
+    - role: "Press Associate"
+      name: "Matt Ross"
+      person_id: "76622"
   orchestra:
     - instrument: "reed 2 (oboe/english horn/tenor sax/clarinet)"
       performer: "\"i\" Al Hunt"
@@ -839,6 +957,26 @@ people:
     - instrument: "Trumpet 2"
       performer: "Jeremy Miloszewicz"
       person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Trumpet 1/Flugelhorn"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet 2/Flugelhorn"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Bass trombone/Tuba"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Acoustic/Electric/Banjo/Classical guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "Piano/Synthesizer"
+      performer: "Sam Davis"
+      person_id: "98068"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1751,10 +1889,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1838,11 +1976,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aaron Fox; Christopher Belling; Lieutenant Frank Cioffi | Kevin Bernard | Understudy/Swing |
 | Aaron Fox; Daryl Grady | Matt Farnsworth | Understudy/Swing |
 | Bambi Bernét | Jennifer Dunne | Understudy/Swing |
+| Bambi Bernét | Shannon Lewis | Understudy/Swing |
 | Bobby Pepper | Ward Billeisen | Understudy/Swing |
 | Bobby Pepper; Johnny Harmon | Jim Newman | Understudy/Swing |
 | Carmen Bernstein | Patty Goble | Understudy/Swing |
 | Carmen Bernstein; Georgia Hendricks; Jessica Cranshaw | Paula Leggett Chase | Understudy/Swing |
 | Daryl Grady; Oscar Shapiro; Sidney Bernstein | Michael X Martin | Understudy/Swing |
+| Georgia Hendricks, Jessica Cranshaw | Bridget Berger | Understudy/Swing |
 | Georgia Hendricks; Jessica Cranshaw | Darcie Roberts | Understudy/Swing |
 | Niki Harris | Nili Bassman | Understudy/Swing |
 | Swing | J Austin Eyer | Understudy/Swing |
@@ -1850,6 +1990,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Bobby Pepper | David Eggers | Understudy/Swing |
 | Swing; Johnny Harmon; Oscar Shapiro; Sidney Bernstein | Jerome Vivona | Understudy/Swing |
 | Swing; Niki Harris | Allison Spratt | Understudy/Swing |
+| Understudy/Swing | Lorin Latarro | Understudy/Swing |
+| Understudy/Swing | Stephanie Youell | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1878,11 +2020,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Sam Davis |
 | Associate Musical Director | Sam Davis |
+| Composer | John Kander |
 | Conductor | David Loud |
+| Lyricist | Fred Ebb |
+| Music orchestrated by | William David Brohn |
 | Musical Director | David Loud |
 | Orchestrations | William David Brohn |
 | Vocal Arrangements | David Loud |
+| Vocal arrangements by | David Loud |
 | composer | John Kander |
 | dance music arranger | David Chase |
 | lyricist | Fred Ebb |
@@ -1908,17 +2055,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Design | Joel Silver |
 | Assistant Lighting Designer | Joel Silver |
+| Assistant Scenic Design | Zhanna Gurvich |
+| Assistant Sound Design | Mike Farfalla |
 | Assistant Sound Designer | Mike Farfalla |
+| Associate Costume Design | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
+| Associate Lighting Design | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
+| Associate Scenic Design | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | aerial effects designer | Paul Rubin |
 | assistant costume designer | Rachel Attridge |
 | assistant lighting designer | Joel Silver |
@@ -1948,7 +2108,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kevin Beebee |
 | Assistant Stage Manager | Jerome Vivona, Kevin Bertolacci |
 | Associate Company Manager | Beverly Edwards |
@@ -1957,7 +2117,9 @@ No guest appearances recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Ross |
+| Press Associate | Jim Byk, Juliana Hannett, Matt Ross |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Juliana Hannett, Matt Ross |
+| Production Stage Manager | Beverley Randolph |
 | Stage Manager | Scott Taylor Rollison |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Kevin Beebee |
@@ -1977,7 +2139,9 @@ No guest appearances recorded.
 | --- | --- |
 | Acoustic Bass | Bill Ellison, Robert Renino |
 | Acoustic Guitar, Electric Guitar, Banjo, Classical Guitar | Greg Utzig |
+| Acoustic/Electric/Banjo/Classical guitar | Greg Utzig |
 | Bass Trombone, Tuba | Jennifer Wharton |
+| Bass trombone/Tuba | Jennifer Wharton |
 | Bassoon, Bass Clarinet, Baritone Sax, Flute, Clarinet | Mark Thrasher |
 | Clarinet, Alto Sax, Soprano Sax | Owen Kotler |
 | Drums | Bruce Doctor |
@@ -1988,9 +2152,12 @@ No guest appearances recorded.
 | Oboe, English Horn, Clarinet, Tenor Sax | Al Hunt, Julia Ferrara |
 | Percussion | Gregory Landes |
 | Piano and Synthesizer | Sam Davis |
+| Piano/Synthesizer | Sam Davis |
 | Trombone 1 | Charles Gordon |
 | Trumpet 1 | Don Downs |
+| Trumpet 1/Flugelhorn | Don Downs |
 | Trumpet 2 | Jeremy Miloszewicz, Matthew Peterson |
+| Trumpet 2/Flugelhorn | Matthew Peterson |
 | acoustic bass | Robert Renino, William Ellison |
 | acoustic/electric/banjo/classical guitar | Greg Utzig |
 | bass trombone/tuba | Jennifer Wharton |
@@ -2125,6 +2292,7 @@ Cioffi is left alone with the winsome Niki, who is now the understudy for Georgi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Curtains (musical)](https://en.wikipedia.org/wiki/Curtains_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/curtains-453332): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

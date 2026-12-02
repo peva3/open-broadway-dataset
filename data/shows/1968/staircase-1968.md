@@ -84,6 +84,18 @@ people:
       role: "Lighting Design"
       name: "Gil Wechsler"
       person_id: "40452"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gil Wechsler"
+      person_id: "40452"
   producers:
     - role: "producer"
       name: "Charles Kasher"
@@ -261,8 +273,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Annals |
+| Costume Designer | Michael Annals |
 | Lighting Design | Gil Wechsler |
+| Lighting Designer | Gil Wechsler |
 | Scenic Design | Michael Annals |
+| Scenic Designer | Michael Annals |
 | costume designer | Michael Annals |
 | lighting designer | Gil Wechsler |
 
@@ -329,4 +344,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Staircase (play)](https://en.wikipedia.org/wiki/Staircase_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/staircase-3112): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

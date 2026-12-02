@@ -618,6 +618,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Jennifer Perry"
+      person_id: "54582"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Carnage; Gangster; Kraven the Hunter; Swiss Miss; The Lizard"
       performer: "Kevin Aubin"
@@ -739,6 +746,228 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Norman Osborn / The Green Goblin"
+      performer: "Jeb Brown"
+      person_id: "54116"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Gribrock, Aunt May, Emily Osborn, Marbles, Maxie"
+      performer: "Jessica Leigh Brown"
+      person_id: "ibdbp-jessicaleighbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Jonah Jameson"
+      performer: "Ken Marks"
+      person_id: "63192"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ashley Adamek"
+      person_id: "pbp-ashleyadamek"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Darius Barnes"
+      person_id: "21275"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daniel Case"
+      person_id: "pbp-danielcase"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Dawson"
+      person_id: "79417"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adam Ray Dyer"
+      person_id: "pbp-adamraydyer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Drew Heflin"
+      person_id: "pbp-drewheflin"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dana Marie Ingraham"
+      person_id: "20801"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Heather Lang"
+      person_id: "44868"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Aaron LaVigne"
+      person_id: "pbp-aaronlavigne"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leon Le"
+      person_id: "pbp-leonle"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Natalie Lomonte"
+      person_id: "83828"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Paul McGill"
+      person_id: "87830"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jake Odmark"
+      person_id: "51099"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "America Olivo"
+      person_id: "4288"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Sanchez"
+      person_id: "54600"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Josh Sassanella"
+      person_id: "pbp-joshsassanella"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Savelli"
+      person_id: "54601"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jamison Scott"
+      person_id: "52375"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Emily Shoolin"
+      person_id: "pbp-emilyshoolin"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Jonah Jameson"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      covers: null
+      start: null
+      end: null
+    - character: "Electro"
+      performer: "David Armstrong"
+      person_id: "21501"
+      covers: null
+      start: null
+      end: null
+    - character: "Bud, Newsboy, Electro, Swarm, The Lizard, A Gangster, Trainer"
+      performer: "Gerald Avery"
+      person_id: "39848"
+      covers: null
+      start: null
+      end: null
+    - character: "Kong, Meeks, Kraven the Hunter, Electro"
+      performer: "Emmanuel Brown"
+      person_id: "30931"
+      covers: null
+      start: null
+      end: null
+    - character: "Boyle, Robertson"
+      performer: "Julius C. Carter"
+      person_id: "ibdbp-juliusccarter"
+      covers: null
+      start: null
+      end: null
+    - character: "Kraven the Hunter"
+      performer: "Craig Henningsen"
+      person_id: "19968"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jane Watson, Mary Jane Watson"
+      performer: "Elizabeth Judd"
+      person_id: "pbp-elizabethjudd"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Jane Watson"
+      performer: "Kristen Oei"
+      person_id: "64142"
+      covers: null
+      start: null
+      end: null
+    - character: "Swiss Miss, Purse Snatcher"
+      performer: "Adam Roberts"
+      person_id: "pbp-adamroberts"
+      covers: null
+      start: null
+      end: null
+    - character: "Norman Osborn / The Green Goblin, Uncle Ben, J. Jonah Jameson"
+      performer: "Dan Sharkey"
+      person_id: "20748"
+      covers: null
+      start: null
+      end: null
+    - character: "Ring Girl"
+      performer: "Whitney Sprayberry"
+      person_id: "pbp-whitneysprayberry"
+      covers: null
+      start: null
+      end: null
+    - character: "Electro"
+      performer: "Brett Thiele"
+      person_id: "12785"
+      covers: null
+      start: null
+      end: null
+    - character: "Flash"
+      performer: "Christopher Tierney"
+      person_id: "18163"
+      covers: null
+      start: null
+      end: null
+    - character: "Norman Osborn / The Green Goblin, Uncle Ben, J. Jonah Jameson, Buttons, Norman Osborn / The Green Goblin, Uncle Ben"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Cobwell, Viper Executive, Peter Parker / Spider-Man"
+      performer: "Matthew Wilkas"
+      person_id: "ibdbp-matthewwilkas"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -798,6 +1027,46 @@ people:
       role: "Additional Arrangements/Vocal Arrangements"
       name: "Rori Coleman"
       person_id: "pbp-roricoleman"
+    - department: "music"
+      role: "Composer"
+      name: "Bono"
+      person_id: "12458"
+    - department: "music"
+      role: "Composer"
+      name: "The Edge"
+      person_id: "pbp-theedge"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bono"
+      person_id: "12458"
+    - department: "music"
+      role: "Lyricist"
+      name: "The Edge"
+      person_id: "pbp-theedge"
+    - department: "music"
+      role: "Arrangements & Orchestrations"
+      name: "David Campbell"
+      person_id: "21597"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Campbell"
+      person_id: "21597"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Teese Gohl"
+      person_id: "pbp-teesegohl"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Teese Gohl"
+      person_id: "pbp-teesegohl"
     - department: "writing"
       role: "bookwriter"
       name: "Julie Taymor"
@@ -812,6 +1081,18 @@ people:
       person_id: "pbp-glenberger"
     - department: "writing"
       role: "Co-Book Writer"
+      name: "Roberto Aguirre Sacasa"
+      person_id: "95091"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Julie Taymor"
+      person_id: "61244"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Glen Berger"
+      person_id: "pbp-glenberger"
+    - department: "writing"
+      role: "Book Writer"
       name: "Roberto Aguirre Sacasa"
       person_id: "95091"
     - department: "direction"
@@ -886,6 +1167,26 @@ people:
       role: "Assistant Director"
       name: "Eileen F Haggerty"
       person_id: "28749"
+    - department: "direction"
+      role: "Choreography and Aerial Choreography by"
+      name: "Daniel Ezralow"
+      person_id: "20912"
+    - department: "direction"
+      role: "Additional Choreography by"
+      name: "Chase Brock"
+      person_id: "17428"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Fred Gallo"
+      person_id: "pbp-fredgallo"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Jason Snow"
+      person_id: "53190"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Len Gill"
+      person_id: "pbp-lengill"
     - department: "design"
       role: "lighting designer"
       name: "Donald Holder"
@@ -1058,6 +1359,74 @@ people:
       role: "Assistant Hair Designer"
       name: "Cory McCutcheon"
       person_id: "pbp-corymccutcheon"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Kyle Cooper"
+      person_id: "64257"
+    - department: "design"
+      role: "Media Designer"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rob Bissinger"
+      person_id: "93588"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Angela Johnson"
+      person_id: "4961"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Brian Hsieh"
+      person_id: "12875"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tijana Bjelajac"
+      person_id: "pbp-tijanabjelajac"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Szu-Feng Chen"
+      person_id: "pbp-szufengchen"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mimi Lien"
+      person_id: "80182"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Qin (Lucy) Lu"
+      person_id: "ibdbp-qinlucylu"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela M Kahler"
+      person_id: "4966"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
   producers:
     - role: "executive producer"
       name: "Adam Silberman"
@@ -1155,6 +1524,33 @@ people:
     - role: "Executive Producer"
       name: "Adam Silberman"
       person_id: "827"
+    - role: "Producer"
+      name: "Michael Cohl & Jeremiah J. Harris"
+      person_id: "ibdbp-michaelcohljeremiahjharris"
+    - role: "Producer"
+      name: "Hello Entertainment/David Garfinkle/Tony Adams"
+      person_id: "ibdbp-helloentertainmentdavidgarfinkletonyadams"
+    - role: "Producer"
+      name: "Norton Herrick & Herrick Entertainment"
+      person_id: "ibdbp-nortonherrickherrickentertainment"
+    - role: "Producer"
+      name: "Billy Rovzar & Fernando Rovzar"
+      person_id: "ibdbp-billyrovzarfernandorovzar"
+    - role: "Producer"
+      name: "Omneity Entertainment/Richard G. Weinberg"
+      person_id: "ibdbp-omneityentertainmentrichardgweinberg"
+    - role: "Producer"
+      name: "S2BN Entertainment"
+      person_id: "ibdbp-s2bnentertainment"
+    - role: "Producer"
+      name: "Mayerson/Gould/Hauser/Tysoe"
+      person_id: "ibdbp-mayersongouldhausertysoe"
+    - role: "Music Producer"
+      name: "Louie Zakarian"
+      person_id: "pbp-louiezakarian"
+    - role: "Consulting Producer"
+      name: "Jeffrey Auerbach"
+      person_id: "54271"
   crew:
     - role: "general manager"
       name: "Alan Wasser Associates"
@@ -1294,6 +1690,18 @@ people:
     - role: "Advertising & Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Manager"
+      name: "MB Productions"
+      person_id: "pbp-mbproductions"
+    - role: "Second Assistant Stage Manager"
+      name: "Jenny Slattery"
+      person_id: "54674"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
   orchestra:
     - instrument: "Concertmaster"
       performer: "Antoine Silverman"
@@ -1368,6 +1776,22 @@ people:
       person_id: "pbp-christophercardona"
       chair: null
     - instrument: "Piano Vocal Score Coordination"
+      performer: "Mark Baechle"
+      person_id: "pbp-markbaechle"
+      chair: null
+    - instrument: "Hammered Dulcet/Percussion"
+      performer: "Bill Ruyle"
+      person_id: "11262"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Piano Vocal Score Coordinator"
       performer: "Mark Baechle"
       person_id: "pbp-markbaechle"
       chair: null
@@ -2510,10 +2934,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2576,6 +3000,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dollar Tan |
 | Ensemble | Emmanuel Brown |
 | Ensemble | Gerald Avery |
+| Ensemble | Jennifer Perry |
 | Ensemble | "ii" Jennifer Perry |
 | Ensemble | Jodi McFadden |
 | Ensemble | Kristen Faith Oei |
@@ -2644,11 +3069,28 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aunt May; Mrs. Gribrock | Laura Beth Wells | Understudy/Swing |
 | Boyle | Collin Baja | Understudy/Swing |
 | Boyle | Sean Samuels | Understudy/Swing |
+| Boyle, Robertson | Julius C. Carter | Understudy/Swing |
+| Bud, Newsboy, Electro, Swarm, The Lizard, A Gangster, Trainer | Gerald Avery | Understudy/Swing |
 | Carnage; Swiss Miss | Brandon Rubendall | Understudy/Swing |
+| Electro | Brett Thiele | Understudy/Swing |
+| Electro | David Armstrong | Understudy/Swing |
 | Electro | Dollar Tan | Understudy/Swing |
+| Flash | Christopher Tierney | Understudy/Swing |
+| J. Jonah Jameson | Stephen Lee Anderson | Understudy/Swing |
+| J. Jonah Jameson | Ken Marks | Understudy/Swing |
+| Kong, Meeks, Kraven the Hunter, Electro | Emmanuel Brown | Understudy/Swing |
+| Kraven the Hunter | Craig Henningsen | Understudy/Swing |
 | MJ's Father | Luther Creek | Understudy/Swing |
 | Mary Jane Watson | Kristen Martin | Understudy/Swing |
+| Mary Jane Watson | Kristen Oei | Understudy/Swing |
+| Mary Jane Watson, Mary Jane Watson | Elizabeth Judd | Understudy/Swing |
+| Mrs. Gribrock, Aunt May, Emily Osborn, Marbles, Maxie | Jessica Leigh Brown | Understudy/Swing |
+| Norman Osborn / The Green Goblin | Jeb Brown | Understudy/Swing |
+| Norman Osborn / The Green Goblin, Uncle Ben, J. Jonah Jameson | Dan Sharkey | Understudy/Swing |
+| Norman Osborn / The Green Goblin, Uncle Ben, J. Jonah Jameson, Buttons, Norman Osborn / The Green Goblin, Uncle Ben | Timothy Warmen | Understudy/Swing |
 | Peter Parker/Spider-Man; Viper Executive | Matt Caplan | Understudy/Swing |
+| Professor Cobwell, Viper Executive, Peter Parker / Spider-Man | Matthew Wilkas | Understudy/Swing |
+| Ring Girl | Whitney Sprayberry | Understudy/Swing |
 | Swarm | Marcus Bellamy | Understudy/Swing |
 | Swing | Erin Elliott | Understudy/Swing |
 | Swing; Arachne; Aunt May; Emily Osborn; Marbles; Maxie; Mrs. Gribrock | Megan Lewis | Understudy/Swing |
@@ -2660,6 +3102,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Carnage; Gangster; Kraven the Hunter; Swiss Miss; The Lizard | Kevin Aubin | Understudy/Swing |
 | Swing; Electro; Gangster; Kraven the Hunter; Swarm; The Lizard | Ari Loeb | Understudy/Swing |
 | Swing; Kraven the Hunter; Meeks | Joshua Kobak | Understudy/Swing |
+| Swiss Miss, Purse Snatcher | Adam Roberts | Understudy/Swing |
+| Understudy/Swing | Dana Marie Ingraham | Understudy/Swing |
+| Understudy/Swing | Darius Barnes | Understudy/Swing |
+| Understudy/Swing | America Olivo | Understudy/Swing |
+| Understudy/Swing | Heather Lang | Understudy/Swing |
+| Understudy/Swing | Jake Odmark | Understudy/Swing |
+| Understudy/Swing | Jamison Scott | Understudy/Swing |
+| Understudy/Swing | Jennifer Sanchez | Understudy/Swing |
+| Understudy/Swing | Jennifer Savelli | Understudy/Swing |
+| Understudy/Swing | Michelle Dawson | Understudy/Swing |
+| Understudy/Swing | Natalie Lomonte | Understudy/Swing |
+| Understudy/Swing | Paul McGill | Understudy/Swing |
+| Understudy/Swing | Aaron LaVigne | Understudy/Swing |
+| Understudy/Swing | Adam Ray Dyer | Understudy/Swing |
+| Understudy/Swing | Ashley Adamek | Understudy/Swing |
+| Understudy/Swing | Daniel Case | Understudy/Swing |
+| Understudy/Swing | Drew Heflin | Understudy/Swing |
+| Understudy/Swing | Emily Shoolin | Understudy/Swing |
+| Understudy/Swing | Josh Sassanella | Understudy/Swing |
+| Understudy/Swing | Leon Le | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2741,12 +3203,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Arrangements/Vocal Arrangements | Dawn Kenny, Rori Coleman |
+| Arrangements & Orchestrations | David Campbell |
 | Arrangements and Orchestrations | David Campbell |
 | Associate Conductor | Charles duChateau |
+| Composer | Bono, The Edge |
 | Conductor | Kimberly Grigsby |
+| Lyricist | Bono, The Edge |
 | Music Director | Kimberly Grigsby |
 | Music Supervisor | Teese Gohl |
+| Musical Director | Kimberly Grigsby |
+| Musical Supervisor | Teese Gohl |
 | Vocal Arrangements | David Campbell, Kimberly Grigsby, Teese Gohl |
+| Vocal arrangements by | David Campbell, Kimberly Grigsby, Teese Gohl |
 | composer | Bono |
 | lyricist | "i" The Edge |
 | music arranger (additional arrangements) | Dawn Kenny |
@@ -2757,16 +3225,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Chase Brock |
+| Additional Choreography by | Chase Brock |
 | Aerial Choreographer | Daniel Ezralow |
 | Assistant Choreographer | Cherice Barton |
 | Assistant Director | Dodd Loomis, Eileen F Haggerty |
 | Associate Choreographer | Jason Snow |
 | Associate Director | Keith Batten |
 | Choreographer | Daniel Ezralow |
+| Choreography and Aerial Choreography by | Daniel Ezralow |
 | Director | Julie Taymor |
+| Director of Marketing | Len Gill |
 | Marketing Director | Len Gill |
+| Resident Choreographer | Jason Snow |
 | Resident Director | David Ruttura, Jason Snow, Keith Batten |
-| Technical Director | Fred Gallo Jr. |
+| Technical Director | Fred Gallo, Fred Gallo Jr. |
 | ariel choreographer | Daniel Ezralow |
 | choreographer | Chase Brock |
 | director | Philip William McKinley |
@@ -2778,15 +3250,23 @@ No guest appearances recorded.
 | --- | --- |
 | Aerial Designer | Scott Rogers |
 | Aerial Rigging Designer | Jaque Paquin |
+| Assistant Costume Design | Angela M Kahler, Katie Irish |
 | Assistant Costume Designer | Angela Kahler, Katie Irish, Michael Hannah |
 | Assistant Hair Designer | Cory McCutcheon |
+| Assistant Lighting Design | Caroline Chao, Carolyn Wong |
 | Assistant Lighting Designer | Caroline Chao, Carolyn Wong, Michael Jones |
+| Assistant Scenic Design | Heather Dunbar, Mimi Lien, Qin (Lucy) Lu, Szu-Feng Chen, Tijana Bjelajac |
 | Assistant Set Designer | Chisato Uno, Frank McCullough, Heather Dunbar, Mimi Lien, Qin, Robert Pyzocha, Szu-Feng Chen, Tijana Bjelajac |
 | Assistant Video Designer | Sarah Jakubasz |
+| Associate Costume Design | Mary Nemecek Peterson |
 | Associate Costume Designer | Mary Nemecek Peterson |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Make-Up Design | Angela Johnson |
 | Associate Make-Up Designer | Angela Johnson |
+| Associate Scenic Design | Rob Bissinger |
 | Associate Scenic Designer | Robert Bissinger |
+| Associate Sound Design | Brian Hsieh, Keith Caggiano |
 | Associate Sound Designer | Brian Hsieh, Keith Caggiano |
 | Costume Designer | Eiko Ishioka |
 | Electronic Music Designer | Billy Jay Stein |
@@ -2794,6 +3274,8 @@ No guest appearances recorded.
 | Lighting Designer | Donald Holder |
 | Make-Up Designer | Judy Chin |
 | Mask Designer | Julie Taymor |
+| Media Designer | Howard Werner |
+| Projection Designer | Kyle Cooper |
 | Projections Designer | Kyle Cooper |
 | Scenic Designer | George Tsypin |
 | Sound Designer | Jonathan Deans |
@@ -2812,9 +3294,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Anne Tanaka |
+| Consulting Producer | Jeffrey Auerbach |
 | Executive Producer | Adam Silberman, Glenn Orsher, Martin McCallum, Stephen Howard |
-| Music Producer | Paul Bogaev |
-| Producer | Billy Rovzar, Fernando Rovzar, Hello Entertainment, JAM Theatricals, James L Nederlander, Jeffrey B. Hecktman, Jeremiah J Harris, Land Line Productions, Michael Cohl, Norton Herrick &amp; Herrick Entertainment, Omneity Entertainment, Patricia Lambrecht, Paul McGuinness, Richard G Weinberg, S2BN Entertainment Corporation, Sony Pictures Entertainment, Stephen Bronfman, Terry Allen Kramer, The Mayerson/Gould/Hauser/Tysoe Group, Tony Adams |
+| Music Producer | Louie Zakarian, Paul Bogaev |
+| Producer | Billy Rovzar, Billy Rovzar & Fernando Rovzar, Fernando Rovzar, Hello Entertainment, Hello Entertainment/David Garfinkle/Tony Adams, JAM Theatricals, James L Nederlander, Jeffrey B. Hecktman, Jeremiah J Harris, Land Line Productions, Mayerson/Gould/Hauser/Tysoe, Michael Cohl, Michael Cohl & Jeremiah J. Harris, Norton Herrick & Herrick Entertainment, Norton Herrick &amp; Herrick Entertainment, Omneity Entertainment, Omneity Entertainment/Richard G. Weinberg, Patricia Lambrecht, Paul McGuinness, Richard G Weinberg, S2BN Entertainment, S2BN Entertainment Corporation, Sony Pictures Entertainment, Stephen Bronfman, Terry Allen Kramer, The Mayerson/Gould/Hauser/Tysoe Group, Tony Adams |
 | associate producer | Anne Tanaka |
 | consulting producer | Jeffrey Auerbach |
 | executive producer | Adam Silberman |
@@ -2838,9 +3321,10 @@ No guest appearances recorded.
 | General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Keith Hurd |
-| Press Representative | Andrew Esposito, Andy Snyder, Elizabeth Wagner, Jaron Caldwell, Michael Jorgensen, Molly Barnett, Rick Miramontez, Ryan Ratelle, Sam Corbett |
+| Press Representative | Andrew Esposito, Andy Snyder, Elizabeth Wagner, Jaron Caldwell, Michael Jorgensen, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle, Sam Corbett |
+| Production Manager | Juniper Street Productions, MB Productions |
 | Production Stage Manager | C Randall White, Kathleen E Purvis, Theresa Bailey |
-| Second Assistant Stage Manager | Jennifer Slattery, Michael Wilhoite, Sandra M. Franck, Valerie Lau Kee |
+| Second Assistant Stage Manager | Jennifer Slattery, Jenny Slattery, Michael Wilhoite, Sandra M. Franck, Valerie Lau Kee |
 | Stage Manager | Andrew Neal |
 | Sub Stage Manager | Bonnie Panson, Jason Brouillard, Jeffrey Rodriguez, Samantha Preiss, Theresa Bailey, Valerie Lau Kee |
 | Website Design & Internet Marketing | Situation Interactive |
@@ -2857,13 +3341,16 @@ No guest appearances recorded.
 | Drums | Jon Epcar |
 | French Horn | Theresa MacDonnell |
 | Guitar | Ben Butler, Matt Beck, Zane Carney |
+| Hammered Dulcet/Percussion | Bill Ruyle |
 | Hammered Dulcimer/Percussion | Bill Ruyle |
 | Keyboards | Billy Jay Stein, Charles duChateau |
 | Percussion | John Clancy |
 | Piano Vocal Score Coordination | Mark Baechle |
+| Piano Vocal Score Coordinator | Mark Baechle |
 | Reeds | Aaron Heick |
 | Trombone/Tuba | Marcus Rojas |
 | Trumpet | Don Downs, Tony Kadleck |
+| Trumpets | Don Downs, Tony Kadleck |
 | Viola/Violin | Christopher Cardona |
 
 ## Other Credits
@@ -2957,6 +3444,7 @@ Peter wants to spend more time with Mary Jane after missing the opening night of
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Spider-Man: Turn Off the Dark](https://en.wikipedia.org/wiki/Spider-Man%3A_Turn_Off_the_Dark) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/spider-man-turn-off-the-dark-foxwoods-theatre-vault-0000013708): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/spider-man-turn-off-the-dark-488485): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

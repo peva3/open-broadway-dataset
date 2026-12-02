@@ -96,6 +96,10 @@ people:
       role: "Staging"
       name: "Stuart Vaughan"
       person_id: "101876"
+    - department: "direction"
+      role: "Director"
+      name: "Stuart Vaughan"
+      person_id: "101876"
   producers:
     - role: "producer"
       name: "The Playhouse"
@@ -249,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stuart Vaughan |
 | Staging | Stuart Vaughan |
 | director (staging) | Stuart Vaughan |
 
@@ -320,4 +325,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pictures-in-the-hallway-2562): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

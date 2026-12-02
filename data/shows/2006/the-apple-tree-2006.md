@@ -244,6 +244,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Taylor Farrell"
+      person_id: "54610"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Laura Schutter"
+      person_id: "65005"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -283,10 +295,34 @@ people:
       role: "Vocal Arrangements"
       name: "Rob Fisher"
       person_id: "93597"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Rob Fisher"
+      person_id: "93597"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on story)"
       name: "Mark Twain"
       person_id: "74829"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sheldon Harnick"
+      person_id: "99680"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -371,6 +407,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "assistant lighting designer"
       name: "Catherine Tate"
@@ -463,6 +507,38 @@ people:
       role: "Assistant Sound Design"
       name: "Phillip Peglow"
       person_id: "89928"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Matthew Myhrum"
+      person_id: "76744"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanokura"
+      person_id: "112317"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -522,6 +598,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "trumpet"
       performer: "Charles Porter"
@@ -622,6 +704,10 @@ people:
     - instrument: "Woodwinds"
       performer: "James Ercole"
       person_id: "pbp-jamesercole"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Sean Frank"
+      person_id: "pbp-seanfrank"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -854,10 +940,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -930,6 +1016,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ella and Passionella; Eve; Princess Barbára | Sarah Jane Everman | Understudy/Swing |
 | Swing | Eric Santagata | Understudy/Swing |
 | Swing | Jen Taylor | Understudy/Swing |
+| Understudy/Swing | Jennifer Taylor Farrell | Understudy/Swing |
+| Understudy/Swing | Laura Schutter | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -948,10 +1036,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Sam Davis |
+| Composer | Jerry Bock |
 | Conductor | Rob Fisher |
+| Lyricist | Sheldon Harnick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Rob Fisher |
 | Orchestrations | Jonathan Tunick |
 | Vocal Arrangements | Rob Fisher |
+| Vocal arrangements by | Rob Fisher |
 | composer | Jerry Bock |
 | conductor | Rob Fisher |
 | lyricist | Sheldon Harnick |
@@ -969,9 +1061,11 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -989,14 +1083,22 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | David Withrow |
 | Assistant Lighting Design | Catherine Tate |
+| Assistant Scenic Design | Yoshinori Tanokura |
 | Assistant Sound Design | Phillip Peglow |
 | Associate Costume Design | China Lee |
 | Associate Lighting Design | Michael Jones |
+| Associate Scenic Design | Matthew Myhrum |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Charles G LaPointe |
 | assistant costume designer | David Withrow |
 | assistant lighting designer | Catherine Tate |
@@ -1022,10 +1124,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Jon Krause |
 | Company Manager | Nancy Mulliner |
 | General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Peter Hanson |
 | Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1050,7 +1153,7 @@ No guest appearances recorded.
 | Trumpet | Charles Porter, Dominic Derasse |
 | Viola | David Blinn |
 | Violin | Marilyn Reynolds, Sylvia D'Avanzo |
-| Woodwinds | James Ercole, Mark Thrasher, Sean Franz |
+| Woodwinds | James Ercole, Mark Thrasher, Sean Frank, Sean Franz |
 | bass | John Beal |
 | cello | Roger Shell |
 | drums/percussion | Paul Pizzuti |
@@ -1146,6 +1249,7 @@ Three one-act musicals about men, women and temptation, based on stories by Mark
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Apple Tree](https://en.wikipedia.org/wiki/The_Apple_Tree) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-apple-tree-450811): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

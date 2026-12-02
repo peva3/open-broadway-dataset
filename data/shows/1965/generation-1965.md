@@ -110,6 +110,14 @@ people:
       role: "Incidental Music"
       name: "Jerry Bock"
       person_id: "54890"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Goodhart"
+      person_id: "110694"
     - department: "writing"
       role: "playwright"
       name: "William Goodhart"
@@ -146,6 +154,18 @@ people:
       role: "Costume Design"
       name: "Albert Wolsky"
       person_id: "2293"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Frederick Brisson"
@@ -343,6 +363,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jerry Bock |
+| Incidental music by | Jerry Bock |
+| Lyricist | William Goodhart |
 | composer (incidental music) | Jerry Bock |
 
 ## Direction and Choreography
@@ -357,8 +379,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Albert Wolsky |
 | scenic designer | George Jenkins |
 
@@ -435,4 +460,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Generation (play)](https://en.wikipedia.org/wiki/Generation_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/generation-3249): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

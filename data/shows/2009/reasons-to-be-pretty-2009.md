@@ -85,6 +85,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Greg, Kent"
+      performer: "Michael D Dempsey"
+      person_id: "78574"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +100,10 @@ people:
       person_id: "84138"
     - department: "writing"
       role: "Playwright"
+      name: "Neil LaBute"
+      person_id: "84138"
+    - department: "writing"
+      role: "Writer"
       name: "Neil LaBute"
       person_id: "84138"
     - department: "direction"
@@ -180,6 +190,42 @@ people:
       role: "Assistant Costume Designer"
       name: "Maggie Lee Burdorff"
       person_id: "71637"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Music and Sound Design by"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Music and Sound Design by"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Steven C Kemp"
+      person_id: "101634"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Lauren Phillips"
+      person_id: "65089"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Maggie Lee Burdorff"
+      person_id: "71637"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -226,6 +272,18 @@ people:
     - role: "World Premiere Producer"
       name: "MCC Theater"
       person_id: "70890"
+    - role: "Producer"
+      name: "Ronald Frankel/Bat-Barry Productions"
+      person_id: "ibdbp-ronaldfrankelbatbarryproductions"
+    - role: "Producer"
+      name: "Kathleen Seidel"
+      person_id: "ibdbp-kathleenseidel"
+    - role: "Producer"
+      name: "Rachel Helson/Heather Provost"
+      person_id: "ibdbp-rachelhelsonheatherprovost"
+    - role: "Associate Producer"
+      name: "Adam Cunningham"
+      person_id: "ibdbp-adamcunningham"
   crew:
     - role: "production stage manager"
       name: "Christine Lemme"
@@ -278,6 +336,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -521,10 +585,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -569,6 +633,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Carly; Steph | Anne Bowles | Understudy/Swing |
+| Greg, Kent | Michael D Dempsey | Understudy/Swing |
 | Greg; Kent | Michael Dempsey | Understudy/Swing |
 
 ## Cast Replacements
@@ -598,13 +663,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Maggie Lee Burdorff |
 | Assistant Costume Designer | Maggie Lee Burdorff |
+| Associate Lighting Design | Lauren Phillips |
 | Associate Lighting Designer | Lauren Phillips |
+| Associate Scenic Design | Steven C Kemp |
 | Associate Scenic Designer | Steven Kemp |
+| Associate Sound Design | David Stollings |
 | Associate Sound Designer | David Stollings |
 | Costume Design | Sarah J Holden |
+| Costume Designer | Sarah J Holden |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
+| Music and Sound Design by | Michael Bodeen, Rob Milburn |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | assistant costume designer | Maggie Lee Burdorff |
 | associate lighting designer | Lauren Phillips |
 | associate scenic designer | Steven C Kemp |
@@ -618,7 +691,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bat-Barry Productions, Doug Nevin/Erica Lynn Schwartz, Gary Goddard Entertainment, Heather Provost, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kelpie Arts, Kit Seidel, Rachel Helson, Ronald Frankel, Ted Snowdon |
+| Associate Producer | Adam Cunningham |
+| Producer | Bat-Barry Productions, Doug Nevin/Erica Lynn Schwartz, Gary Goddard Entertainment, Heather Provost, JAM Theatricals, Jeffrey Richards, Jerry Frankel, Kathleen Seidel, Kelpie Arts, Kit Seidel, Rachel Helson, Rachel Helson/Heather Provost, Ronald Frankel, Ronald Frankel/Bat-Barry Productions, Ted Snowdon |
 | World Premiere Producer | MCC Theater |
 | producer | JAM Theatricals |
 | producer (world premiere) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -627,11 +701,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Telsey + Company |
 | Company Manager | Christopher D'Angelo |
 | General Manager | Daniel Kuney |
-| General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, Rick Miramontez |
+| General Press Representative | Amanda Kaus, DKC/O&amp;M, Jon Dimond, O+M Co, Rick Miramontez |
 | Interactive Marketing | Situation Interactive |
 | Production Stage Manager | Christine Lemme |
 | Stage Manager | Matthew Farrell |
@@ -716,6 +790,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/reasons-to-be-pretty-482214): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

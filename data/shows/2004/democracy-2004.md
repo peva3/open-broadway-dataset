@@ -185,6 +185,10 @@ people:
       role: "Playwright"
       name: "Michael Frayn"
       person_id: "78673"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "associate director"
       name: "Jenny Eastop"
@@ -261,6 +265,38 @@ people:
       role: "Assistant Costume Designer"
       name: "Philip Heckman"
       person_id: "89741"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sue Wilmington"
+      person_id: "101954"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Philip Heckman"
+      person_id: "89741"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Neil Alexander"
+      person_id: "84095"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -298,6 +334,12 @@ people:
     - role: "Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -353,6 +395,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -575,10 +629,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -671,14 +725,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Philip Heckman |
 | Assistant Costume Designer | Philip Heckman |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Sue Wilmington |
+| Costume Designer | Sue Wilmington |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | Peter J Davison |
+| Scenic Designer | Peter J Davison |
 | Sound Design | Neil Alexander |
+| Sound Designer | Neil Alexander |
 | assistant costume designer | Philip Heckman |
 | associate costume designer | Scott Traugott |
 | associate sound designer | Christopher Cronin |
@@ -691,7 +753,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Amy Nederlander, Arielle Tepper, Bob Boyett, Eric Falkenstein, Jean Doumanian, National Theatre, Nederlander Presentations Inc, Ostar Productions, Roy Furman, Stephanie P McClelland |
+| Producer | Amy Nederlander, Arielle Tepper, Bob Boyett, Boyett Ostar Productions, Eric Falkenstein, Jean Doumanian, National Theatre, Nederlander Presentations Inc, Ostar Productions, Roy Furman, Stephanie McClelland, Stephanie P McClelland |
 | producer | Boyett Ostar Productions |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -699,13 +761,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan |
 | Company Manager | Shawn M Fertitta |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
+| Press Associate | Jim Byk, Juliana Hannett |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Juliana Hannett |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Deirdre McCrane |
 | advertising | Inc. Spotco |
@@ -778,6 +841,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Democracy (play)](https://en.wikipedia.org/wiki/Democracy_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/democracy-383002): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

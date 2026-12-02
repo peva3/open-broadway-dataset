@@ -536,6 +536,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Joyce Chittick"
+      person_id: "60497"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Steve Dahlem"
+      person_id: "pbp-stevedahlem"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Peter Ermides"
+      person_id: "pbp-peterermides"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Doug Friedman"
+      person_id: "pbp-dougfriedman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Troy Myers"
+      person_id: "106233"
+      covers: null
+      start: null
+      end: null
+    - character: "Cousin Kevin"
+      performer: "Aaron Ellis"
+      person_id: "pbp-aaronellis"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Walker"
+      performer: "Matt Farnsworth"
+      person_id: "76577"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Walker"
+      performer: "Angela Garrison"
+      person_id: "pbp-angelagarrison"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy, Age 10"
+      performer: "Travis Jordan Greisler"
+      person_id: "ibdbp-travisjordangreisler"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Walker"
+      performer: "Jim Newman"
+      person_id: "55527"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gypsy"
+      performer: "April Nixon"
+      person_id: "6420"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Walker, Uncle Ernie"
+      performer: "Tom Rocco"
+      person_id: "pbp-tomrocco"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy"
+      performer: "Matt Zarley"
+      person_id: "76647"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -587,6 +665,30 @@ people:
       role: "Musical Supervisor"
       name: "Joseph Church"
       person_id: "59488"
+    - department: "music"
+      role: "Composer"
+      name: "Pete Townshend"
+      person_id: "88988"
+    - department: "music"
+      role: "Lyricist"
+      name: "Pete Townshend"
+      person_id: "88988"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jeanine Levenson"
+      person_id: "53917"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Pete Townshend"
+      person_id: "88988"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Des McAnuff"
+      person_id: "23162"
     - department: "direction"
       role: "director"
       name: "Des McAnuff"
@@ -627,6 +729,14 @@ people:
       role: "Assistant Director"
       name: "Lisa Portes"
       person_id: "pbp-lisaportes"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Douglas Garland"
+      person_id: "25670"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Lisa Mordente"
+      person_id: "68034"
     - department: "design"
       role: "video designer"
       name: "Inc. Batwin & Robin Productions"
@@ -747,6 +857,46 @@ people:
       role: "Second Assistant Lighting Designer"
       name: "Tim Becker"
       person_id: "104921"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey M Whitsett"
+      person_id: "54327"
+    - department: "design"
+      role: "2nd Assistant Lighting Designer"
+      name: "Tim Becker"
+      person_id: "104921"
+    - department: "design"
+      role: "Projection Production Coordinator"
+      name: "Sage Carter"
+      person_id: "97808"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -787,6 +937,12 @@ people:
     - role: "Original Producer"
       name: "LaJolla Playhouse"
       person_id: "64469"
+    - role: "Producer"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Associate Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -866,6 +1022,30 @@ people:
     - role: "Assistant Company Manager"
       name: "Joshua Rosenblum"
       person_id: "60370"
+    - role: "Company Manager"
+      name: "Sandy Carlson"
+      person_id: "98534"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Martindale"
+      person_id: "63094"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Mary Margiotta"
+      person_id: "pbp-marymargiotta"
+    - role: "Casting"
+      name: "Brian Chavanne"
+      person_id: "pbp-brianchavanne"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Advertising"
+      name: "Jim Edwards"
+      person_id: "ibdbp-jimedwards"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "viola"
       performer: "Crystal Garner"
@@ -970,6 +1150,10 @@ people:
     - instrument: "Violin"
       performer: "Dale Stuckenbruck"
       person_id: "20546"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jeanine Levenson"
+      person_id: "53917"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2080,10 +2264,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2186,19 +2370,32 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Captain Walker | Timothy Warmen | Understudy/Swing |
+| Captain Walker | Jim Newman | Understudy/Swing |
+| Captain Walker | Matt Farnsworth | Understudy/Swing |
 | Captain Walker | Paul Dobie | Understudy/Swing |
+| Captain Walker, Uncle Ernie | Tom Rocco | Understudy/Swing |
+| Cousin Kevin | Aaron Ellis | Understudy/Swing |
 | Cousin Kevin; Tommy | Donnie Kehr | Understudy/Swing |
 | Mrs. Walker | Alice Ripley | Understudy/Swing |
 | Mrs. Walker | Jody Gelb | Understudy/Swing |
 | Mrs. Walker | Pam Klinger | Understudy/Swing |
+| Mrs. Walker | Angela Garrison | Understudy/Swing |
 | Swing | Victoria Lecta Cave | Understudy/Swing |
 | Swing; Captain Walker | Todd Hunter | Understudy/Swing |
 | Swing; Cousin Kevin; Tommy | Romain Frugé | Understudy/Swing |
 | Swing; The Gypsy | Tracey Langran | Understudy/Swing |
 | The Gypsy | Tracy Nicole Chapman | Understudy/Swing |
+| The Gypsy | April Nixon | Understudy/Swing |
+| Tommy | Matt Zarley | Understudy/Swing |
 | Tommy, Age 10 | Ari Vernon | Understudy/Swing |
+| Tommy, Age 10 | Travis Jordan Greisler | Understudy/Swing |
 | Uncle Ernie | Tom Flynn | Understudy/Swing |
 | Uncle Ernie | Bill Buell | Understudy/Swing |
+| Understudy/Swing | Troy Myers | Understudy/Swing |
+| Understudy/Swing | Joyce Chittick | Understudy/Swing |
+| Understudy/Swing | Doug Friedman | Understudy/Swing |
+| Understudy/Swing | Peter Ermides | Understudy/Swing |
+| Understudy/Swing | Steve Dahlem | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2234,9 +2431,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Henry Aronson, Jan Rosenberg, Jeanine Tesori, Mick Rossi |
+| Associate Conductor | Henry Aronson, Jan Rosenberg, Jeanine Levenson, Jeanine Tesori, Mick Rossi |
+| Composer | Pete Townshend |
 | Conductor | Joseph Church |
+| Lyricist | Pete Townshend |
 | Music Orchestrator | Steve Margoshes |
+| Music orchestrated by | Steve Margoshes |
 | Musical Director | Joseph Church |
 | Musical Supervisor | Joseph Church |
 | composer/lyricist (additional) | Keith Moon |
@@ -2250,6 +2450,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Lisa Portes, Michael Wilson |
 | Assistant to the Choreographer | Lisa Mordente |
+| Assistant to the Director | Douglas Garland |
+| Assistant. to the Choreographer | Lisa Mordente |
 | Choreographer | Wayne Cilento |
 | Director | Des McAnuff |
 | assistant to the choreographer | Lisa Mordente |
@@ -2262,20 +2464,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Lighting Designer | Tim Becker |
 | 2nd assistant lighting designer | Tim Becker |
-| Assistant Lighting Design | Jeffrey Whitsett, Katy Orrick |
+| Assistant Lighting Design | Jeffrey M Whitsett, Jeffrey Whitsett, Katy Orrick |
 | Associate Projection Design | Bo G Eriksson |
 | Associate Sound Design | Jon Weston |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Chris Parry |
+| Lighting Designer | Chris Parry |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Projection Graphics | Eriksson Design, Inc |
 | Projection Photography | Jock Pottle, Peter Cunningham |
-| Projection Production Coordinator | Sage Marie Carter |
+| Projection Production Coordinator | Sage Carter, Sage Marie Carter |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Second Assistant Lighting Designer | Tim Becker |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | assistant lighting designer | Jeffrey Whitsett |
 | associate projection designer | Bo G Eriksson |
 | associate sound designer | Jon Weston |
@@ -2295,9 +2505,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | The John F. Kennedy Center for the Performing Arts |
 | Executive Producer | David, Strong, Warner, Inc., Gary Gunas, Scott Zeiger |
 | Original Producer | LaJolla Playhouse |
-| Producer | Kardana Productions, PACE Theatrical Group, Inc., The John F. Kennedy Center for the Performing Arts, The+Dodgers |
+| Producer | Dodger Productions, Kardana Productions, PACE Theatrical Group, Inc., The John F. Kennedy Center for the Performing Arts, The+Dodgers |
 | Producer, Kardana Productions | John N. Hart Jr. |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | executive producer | Scott Zeiger |
@@ -2308,15 +2519,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Jim Edwards, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Joshua Rosenblum, Karl Baudendistel |
-| Assistant Stage Manager | Donna A Drake, Jill Larmett, Kelly A Martindale |
+| Assistant Stage Manager | Donna A Drake, Jill Larmett, Kelly A Martindale, Kelly Martindale |
+| Casting | Brian Chavanne, Hughes / Moss Casting, Mary Margiotta |
 | Casting (L.A.) | Brian Chavanne, Mary Margiotta |
 | Casting (NY) | Hughes / Moss Casting |
-| Company Manager | Sandra Carlson |
+| Company Manager | Sandra Carlson, Sandy Carlson |
 | General Manager | David, Strong, Warner, Inc. |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Frank Hartenstein, Karen Armstrong |
 | Stage Manager | Dan Hild, Karen Armstrong |
 | advertising | Inc. Serino Coyne |
@@ -2338,7 +2550,7 @@ No guest appearances recorded.
 | Drums | Luther Rix |
 | French Horn | Alexandra Cook, Kaitilin Mahoney |
 | Guitars | John Putnam, Kevin Kuhn |
-| Keyboards | Henry Aronson, Jeanine Tesori, Mick Rossi, Ted Baker |
+| Keyboards | Henry Aronson, Jeanine Levenson, Jeanine Tesori, Mick Rossi, Ted Baker |
 | Percussion | Charles Descarfino, John Meyers |
 | Viola | Crystal Garner |
 | Violin | Cecelia Hobbs Gardner, Dale Stuckenbruck |
@@ -2461,6 +2673,7 @@ Note that there are several plot differences between the album, the film, and th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Who's Tommy](https://en.wikipedia.org/wiki/The_Who%27s_Tommy) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-whos-tommy-4715): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

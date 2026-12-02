@@ -272,6 +272,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Oskar Rose"
+      performer: "Alex Reed"
+      person_id: "2535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -311,6 +317,18 @@ people:
       role: "Sound Design"
       name: "Sound Associates, Inc."
       person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Bury"
+      person_id: "57003"
   producers:
     - role: "producer (by arrangement with)"
       name: "Robert Whitehead"
@@ -361,6 +379,9 @@ people:
     - role: "Advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,6 +511,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Herbert George Beutler (Newton) | Rod Colbin | Understudy/Swing |
 | Johann Wilhelm Mobius | David Ford | Understudy/Swing |
 | Monika Stettler | Susan Carr | Understudy/Swing |
+| Oskar Rose | Alex Reed | Understudy/Swing |
 | Oskar Rose | Alexander Reed | Understudy/Swing |
 | Police Doctor | Jack Woods | Understudy/Swing |
 | Police Inspector Richard Voss | Frank Daly | Understudy/Swing |
@@ -518,8 +540,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Bury |
+| Costume Designer | John Bury |
 | Lighting Design | John Bury |
+| Lighting Designer | John Bury |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | Sound Design | Sound Associates, Inc. |
 | lighting designer | John Bury |
 
@@ -539,7 +564,7 @@ No music credits recorded.
 | Casting | Terry Fay |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Martin Beck Theatre General Manager | Louis A Lotito |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | Jack Woods |
 | advertising | Hy Jacobs |
 | casting | Terry Fay |
@@ -599,3 +624,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Physicists](https://en.wikipedia.org/wiki/The_Physicists) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-physicists-3218): opening-night credits, orchestra and understudies.

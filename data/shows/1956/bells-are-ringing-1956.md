@@ -653,6 +653,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jeff Moss"
+      performer: "George Gaynes"
+      person_id: "38775"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis"
+      performer: "Willy Sumner"
+      person_id: "111833"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella Peterson"
+      performer: "June Ericson"
+      person_id: "pbp-juneericson"
+      covers: null
+      start: null
+      end: null
+    - character: "Carl"
+      performer: "Doria Avila"
+      person_id: "24594"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeff Moss"
+      performer: "Vincent Beck"
+      person_id: "107392"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol, Olga"
+      performer: "Jain Fairfax"
+      person_id: "pbp-jainfairfax"
+      covers: null
+      start: null
+      end: null
+    - character: "Man from Corvello Mob"
+      performer: "Louis Kosman"
+      person_id: "69155"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandor"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      covers: null
+      start: null
+      end: null
+    - character: "Gwynne"
+      performer: "Frances Martin"
+      person_id: "34743"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis"
+      performer: "Mitchell Nutick"
+      person_id: "81207"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Arnold, Ludwig Smiley"
+      performer: "Bob Roman"
+      person_id: "12136"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella Peterson"
+      performer: "Lynne Stuart"
+      person_id: "70518"
+      covers: null
+      start: null
+      end: null
+    - character: "Blake Barton"
+      performer: "Mark Tully"
+      person_id: "74828"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -704,6 +782,46 @@ people:
       role: "Vocal Arrangements and Direction"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Vocal arrangements and direction by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Vocal arrangements and direction by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Frank Nowicki"
+      person_id: "35813"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "director/choreographer"
       name: "Jerome Robbins"
@@ -724,6 +842,10 @@ people:
       role: "Choreographer"
       name: "Bob Fosse"
       person_id: "11992"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -742,6 +864,10 @@ people:
       person_id: "91409"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -809,6 +935,9 @@ people:
     - role: "Press"
       name: "Alfred H Tamarin"
       person_id: "2953"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1080,10 +1209,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1203,19 +1332,32 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Blake Barton | David McDaniel | Understudy/Swing |
+| Blake Barton | Mark Tully | Understudy/Swing |
+| Carl | Doria Avila | Understudy/Swing |
 | Carl | Ben Vargas | Understudy/Swing |
+| Carol, Olga | Jain Fairfax | Understudy/Swing |
 | Carol; Gwynne | Beryl Towbin | Understudy/Swing |
 | Dr. Kitchell | Frank Milton | Understudy/Swing |
 | Dr. Kitchell | Marc Leon | Understudy/Swing |
+| Ella Peterson | Lynne Stuart | Understudy/Swing |
 | Ella Peterson | Marge Redmond | Understudy/Swing |
 | Ella Peterson | Phyllis Newman | Understudy/Swing |
+| Ella Peterson | June Ericson | Understudy/Swing |
 | Francis | William Sumner | Understudy/Swing |
+| Francis | Willy Sumner | Understudy/Swing |
+| Francis | Mitchell Nutick | Understudy/Swing |
+| Gwynne | Frances Martin | Understudy/Swing |
 | Inspector Barnes | Gordon Woodburn | Understudy/Swing |
+| Jeff Moss | Vincent Beck | Understudy/Swing |
+| Jeff Moss | George Gaynes | Understudy/Swing |
 | Jeff Moss | Hal Linden | Understudy/Swing |
 | Larry Hastings; Ludwig Smiley; Man from Corvello Mob; Voice in Advertisement | Steve Roland | Understudy/Swing |
+| Man from Corvello Mob | Louis Kosman | Understudy/Swing |
 | Olga | Jeannine Masterson | Understudy/Swing |
 | Paul Arnold | Frank Green | Understudy/Swing |
+| Paul Arnold, Ludwig Smiley | Bob Roman | Understudy/Swing |
 | Sandor | George S Irving | Understudy/Swing |
+| Sandor | Paul Lipson | Understudy/Swing |
 | Sue | Michelle Reiner | Understudy/Swing |
 
 ## Cast Replacements
@@ -1266,11 +1408,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | I Frank Nowicki |
+| Assistant Conductor | Frank Nowicki, I Frank Nowicki |
+| Composer | Jule Styne |
 | Incidental Music | John Morris |
+| Incidental music by | John Morris |
+| Lyricist | Adolph Green, Betty Comden |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Milton Rosenstock |
 | Orchestrations | Robert Russell Bennett |
 | Vocal Arrangements and Direction | Buster Davis, Herbert Greene |
+| Vocal arrangements and direction by | Buster Davis, Herbert Greene |
 | assistant conductor | Frank Nowicki |
 | composer | Jule Styne |
 | dance/incidental music | John Morris |
@@ -1282,6 +1429,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Robert Tucker |
 | Choreographer | Bob Fosse, Jerome Robbins |
 | Director | Jerome Robbins |
 | assistant to the director | Robert Tucker |
@@ -1293,6 +1441,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Raoul Pène+Du+Bois |
 | costume designer | Raoul Pène+Du+Bois |
 | lighting designer | Peggy Clark |
@@ -1310,7 +1459,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Fred Smith, Paul Davis |
 | Casting | Ruth Frankenstein |
 | General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | General Stage Manager | Billy Matthews, Charles Atkin |
 | Press | Alfred H Tamarin |
 | Press Representative | Dick Weaver, John L Toohey, Max Gendel |
@@ -1391,5 +1540,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bells Are Ringing (musical)](https://en.wikipedia.org/wiki/Bells_Are_Ringing_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bells-are-ringing-shubert-theatre-vault-0000010496): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bells-are-ringing-2590): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

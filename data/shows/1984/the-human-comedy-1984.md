@@ -339,6 +339,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Kate Macauley, Mexican Woman"
+      performer: "Lisa Kirchner"
+      person_id: "68006"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -362,6 +368,14 @@ people:
       role: "Music Orchestrations"
       name: "Galt MacDermot"
       person_id: "37568"
+    - department: "music"
+      role: "Composer"
+      name: "Galt MacDermot"
+      person_id: "37568"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Galt MacDermot"
+      person_id: "37568"
     - department: "writing"
       role: "librettist"
       name: "William Dumaresq"
@@ -372,6 +386,10 @@ people:
       person_id: "111452"
     - department: "writing"
       role: "Libretto"
+      name: "William Dumaresq"
+      person_id: "110526"
+    - department: "writing"
+      role: "Libretto by"
       name: "William Dumaresq"
       person_id: "110526"
     - department: "direction"
@@ -442,6 +460,34 @@ people:
       role: "Make-Up Design"
       name: "Marlies Vallant"
       person_id: "74884"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Shaw"
+      person_id: "12147"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Marlies Vallant"
+      person_id: "74884"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Marlies Vallant"
+      person_id: "74884"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall Harrington"
+      person_id: "109665"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -510,6 +556,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -642,10 +691,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -729,6 +778,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mexican Woman; Mrs. Kate Macauley | Liza Kirchner | Understudy/Swing |
 | Miss Hicks | Debra Byrd | Understudy/Swing |
 | Mrs. Kate Macauley | Cass Morgan | Understudy/Swing |
+| Mrs. Kate Macauley, Mexican Woman | Lisa Kirchner | Understudy/Swing |
 | Spangler | Walter Hudson | Understudy/Swing |
 | Swing; Mr. Grogan | David Vogel | Understudy/Swing |
 | Thief | Daniel Noel | Understudy/Swing |
@@ -747,8 +797,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Galt MacDermot |
 | Conductor | Tania León |
 | Music Orchestrations | Galt MacDermot |
+| Music orchestrated by | Galt MacDermot |
 | Musical Director | Galt MacDermot |
 | conductor | Tania León |
 | musical director | Galt MacDermot |
@@ -767,12 +819,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rita Ryack |
+| Costume Designer | Rita Ryack |
 | Hair Design | Marlies Vallant |
+| Hair Designer | Marlies Vallant |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Make-Up Design | Marlies Vallant |
+| Make-up Designer | Marlies Vallant |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall Harrington |
 | Scenic Design | Bob Shaw |
+| Scenic Designer | Bob Shaw |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Rita Ryack |
 | lighting designer | James F Ingalls |
 | make-up designer | Marlies Vallant |
@@ -794,7 +853,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | David Conte |
 | General Manager | Laurel Ann Wilson |
 | NYSF General Press Representative | Merle Debuskey |
@@ -871,5 +930,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Human Comedy (musical)](https://en.wikipedia.org/wiki/The_Human_Comedy_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-human-comedy-4460): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

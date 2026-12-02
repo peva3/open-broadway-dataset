@@ -186,6 +186,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Tom, Jamaican Waiter, Taylor, Minister"
+      performer: "Brandon Dirden"
+      person_id: "12647"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -195,6 +201,10 @@ people:
       person_id: "19977"
     - department: "writing"
       role: "Playwright"
+      name: "Craig Lucas"
+      person_id: "19977"
+    - department: "writing"
+      role: "Writer"
       name: "Craig Lucas"
       person_id: "19977"
     - department: "direction"
@@ -261,6 +271,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "assistant costume designer"
       name: "Amela Baksic"
@@ -341,6 +355,34 @@ people:
       role: "Assistant Sound Design"
       name: "Ryan Rumery"
       person_id: "97556"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -409,6 +451,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -598,6 +646,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Old Man; Uncle Fred | MacIntyre Dixon | Understudy/Swing |
 | Peter | Matthew Rauch | Understudy/Swing |
 | Rita | Karen Walsh | Understudy/Swing |
+| Tom, Jamaican Waiter, Taylor, Minister | Brandon Dirden | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -620,6 +669,7 @@ No music credits recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
@@ -638,11 +688,17 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Amela Baksic, Camille Assaf |
 | Assistant Lighting Design | Caroline Chao |
+| Assistant Scenic Design | Tobin Ost |
 | Assistant Sound Design | Ryan Rumery |
-| Associate Scenic Design | Jenny Sawyers |
+| Associate Scenic Design | Jenny B Sawyers, Jenny Sawyers |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Original Music & Sound Design | John Gromada |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | John Gromada |
 | Wig Design | Tom Watson |
 | assistant costume designer | Amela Baksic |
@@ -667,11 +723,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Associate General Manager | Greg Backstrom |
 | Casting | Mele Nagler |
 | Company Manager | Nichole Jennino |
-| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Jessica Johnson, Matt Polk |
+| General Press Representative | Adrian Bryan Brown, Amy Kass, Aperture Public Relations, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Leslie C Lyter |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -749,5 +805,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prelude to a Kiss (play)](https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/prelude-to-a-kiss-455728): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -187,6 +187,14 @@ people:
       role: "Costume Design"
       name: "Edith Head"
       person_id: "27092"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Edith Head"
+      person_id: "27092"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Frederick Brisson"
@@ -246,6 +254,9 @@ people:
     - role: "Press Associate"
       name: "Reginald Denenholz"
       person_id: "92034"
+    - role: "Assistant Stage Manager"
+      name: "Jeff Killion"
+      person_id: "54189"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,10 +388,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -466,7 +477,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Edith Head |
+| Costume Designer | Edith Head |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | costume designer | Edith Head |
 | lighting designer | Donald Oenslager |
 
@@ -481,6 +494,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jeff Killion |
 | Business Manager | Victor Samrock |
 | Company Manager | Ben Rosenberg |
 | Press Associate | Reginald Denenholz, Walter Alford |
@@ -554,5 +568,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pleasure of His Company](https://en.wikipedia.org/wiki/The_Pleasure_of_His_Company) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pleasure-of-his-company-2704): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

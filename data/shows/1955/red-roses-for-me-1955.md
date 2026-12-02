@@ -273,6 +273,10 @@ people:
       role: "Incidental Music"
       name: "Edwin Finckel"
       person_id: "28473"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Edwin Finckel"
+      person_id: "28473"
     - department: "writing"
       role: "playwright"
       name: "Sean O'Casey"
@@ -311,6 +315,18 @@ people:
       person_id: "47356"
     - department: "design"
       role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Howard Bay"
       person_id: "47356"
   producers:
@@ -510,6 +526,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Edwin Finckel |
+| Incidental music by | Edwin Finckel |
 | composer (incidental music) | Edwin Finckel |
 
 ## Direction and Choreography
@@ -525,8 +542,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Ballou |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Howard Bay |
 
@@ -594,4 +614,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Red Roses for Me (play)](https://en.wikipedia.org/wiki/Red_Roses_for_Me_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/red-roses-for-me-2393): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

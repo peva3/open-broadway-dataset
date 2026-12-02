@@ -275,7 +275,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "All Men"
+      performer: "Ray Edelstein"
+      person_id: "pbp-rayedelstein"
+      covers: null
+      start: null
+      end: null
+    - character: "All Women"
+      performer: "Ellie Smith"
+      person_id: "30041"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -331,6 +343,18 @@ people:
       role: "Lighting Design"
       name: "David F Segal"
       person_id: "21718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
   producers:
     - role: "producer"
       name: "Hillard Elkins"
@@ -347,6 +371,9 @@ people:
     - role: "Associate Producer"
       name: "Gordon Crowe"
       person_id: "41262"
+    - role: "Assistant to the Producer"
+      name: "Barbara Platoff"
+      person_id: "ibdbp-barbaraplatoff"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -437,11 +464,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -534,7 +559,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| All Men | Ray Edelstein | Understudy/Swing |
+| All Women | Ellie Smith | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -569,8 +597,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Fred Voelpel |
 | lighting designer | David F Segal |
 | scenic designer | James Tilton |
@@ -579,6 +610,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Barbara Platoff |
 | Associate Producer | Gordon Crowe |
 | Producer | Hillard Elkins |
 | assistant to the producer | William Roden |
@@ -643,17 +675,17 @@ A number of sketches were cut before the show opened, by writers including Julia
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh! Calcutta!](https://en.wikipedia.org/wiki/Oh%21_Calcutta%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oh-calcutta-eden-theatre-vault-0000010791): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oh-calcutta-3457): opening-night credits, orchestra and understudies.

@@ -176,6 +176,14 @@ people:
       role: "Conductor"
       name: "Paul Shaffer"
       person_id: "87979"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "music"
+      role: "Musical Director"
+      name: "Steve Reinhardt"
+      person_id: "101576"
     - department: "writing"
       role: "source material (original author)"
       name: "St Matthew"
@@ -210,6 +218,18 @@ people:
       person_id: "100687"
     - department: "design"
       role: "Sound Design"
+      name: "Robert Minor"
+      person_id: "94553"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Spencer Mosse"
+      person_id: "100687"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Tsu"
+      person_id: "102211"
+    - department: "design"
+      role: "Sound Designer"
       name: "Robert Minor"
       person_id: "94553"
   producers:
@@ -277,6 +297,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "bass"
       performer: "Chris Warwin"
@@ -485,8 +511,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Schwartz |
 | Conductor | Paul Shaffer |
-| Musical Director | Stephen Reinhardt |
+| Musical Director | Stephen Reinhardt, Steve Reinhardt |
 | composer (additional) | Peggy Gordon |
 | lyricist (additional) | Stephen Schwartz |
 | musical director | Steve Reinhardt |
@@ -503,8 +530,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Tsu |
+| Costume Designer | Susan Tsu |
 | Lighting Design | Spencer Mosse |
+| Lighting Designer | Spencer Mosse |
 | Sound Design | Robert Minor |
+| Sound Designer | Robert Minor |
 | costume designer | Susan Tsu |
 | lighting designer | Spencer Mosse |
 | sound designer | Robert Minor |
@@ -524,10 +554,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Kitty Rea |
 | Company Manager | Gail Bell |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Gifford / Wallace, Inc. |
 | Stage Manager | Michael J Frank |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -620,4 +650,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Godspell](https://en.wikipedia.org/wiki/Godspell) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/godspell-broadhurst-theatre-vault-0000002024): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/godspell-3847): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

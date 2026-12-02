@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Denise Mauthe"
+      person_id: "ibdbp-denisemauthe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "David"
       performer: "James Brennan"
@@ -344,12 +351,28 @@ people:
       role: "Music Orchestrations"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Composer"
+      name: "Stan Daniels"
+      person_id: "100784"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stan Daniels"
+      person_id: "100784"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
     - department: "writing"
       role: "source material (based on book)"
       name: "Carl Reiner"
       person_id: "14364"
     - department: "writing"
       role: "bookwriter"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joseph Stein"
       person_id: "60043"
     - department: "direction"
@@ -380,6 +403,18 @@ people:
       role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Riley"
+      person_id: "52090"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Frederick Brisson"
@@ -406,6 +441,12 @@ people:
     - role: "Stage Manager"
       name: "Bryan Young"
       person_id: "13320"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -513,6 +554,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Meribeth Kisner |
 | Ensemble | Michael Blue Aiken |
 | Ensemble | Rita Rudner |
+| Ensemble | Denise Mauthe |
 | Ensemble; Girl | Freda Soiffer |
 | Girl | Freda Soiffer |
 | Harry Hamburger; Pope | Robert Barry |
@@ -558,7 +600,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stan Daniels |
+| Lyricist | Stan Daniels |
 | Music Orchestrations | Luther Henderson |
+| Music orchestrated by | Luther Henderson |
 | Musical Director | John Lesko |
 | composer | Stan Daniels |
 | dance music arranger | Wally Harper |
@@ -577,8 +622,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | James Riley |
+| Scenic Designer | James Riley |
 | costume designer | Stanley Simmons |
 
 ## Producing and Management
@@ -593,7 +641,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Production Stage Manager | Mortimer V Halpern |
+| Press Representative | Solters & Roskin, Inc. |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Bryan Young |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Mortimer Halpern |
@@ -649,3 +698,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [So Long, 174th Street](https://en.wikipedia.org/wiki/So_Long%2C_174th_Street) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/so-long-174th-street-3988): opening-night credits, orchestra and understudies.

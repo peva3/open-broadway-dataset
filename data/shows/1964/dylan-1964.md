@@ -258,6 +258,10 @@ people:
       role: "Incidental Music"
       name: "Laurence Rosenthal"
       person_id: "65140"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Laurence Rosenthal"
+      person_id: "65140"
     - department: "writing"
       role: "playwright"
       name: "Sidney Michaels"
@@ -272,6 +276,14 @@ people:
       person_id: "pbp-johnmalcolmbrinnin"
     - department: "writing"
       role: "Source Material from <i>Leftover Life to Kill</i>"
+      name: "Caitlin Thomas"
+      person_id: "pbp-caitlinthomas"
+    - department: "writing"
+      role: "Basic source material for Mr. Michael's play from \"Dylan Thomas in America\" by"
+      name: "John Malcolm Brinnin"
+      person_id: "pbp-johnmalcolmbrinnin"
+    - department: "writing"
+      role: "Basic source material for Mr. Michael's play from \"Leftover Life to Kill\" by"
       name: "Caitlin Thomas"
       person_id: "pbp-caitlinthomas"
     - department: "direction"
@@ -310,6 +322,18 @@ people:
       role: "Associate Designer"
       name: "Jack Brown"
       person_id: "50103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jack Brown"
+      person_id: "50103"
   producers:
     - role: "producer"
       name: "Frank Granat"
@@ -323,6 +347,9 @@ people:
     - role: "Producer"
       name: "Frank Granat"
       person_id: "35501"
+    - role: "Assistant to the Producer"
+      name: "Gloria Banta"
+      person_id: "41021"
   crew:
     - role: "company manager"
       name: "Abe Cohen"
@@ -582,6 +609,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Laurence Rosenthal |
+| Incidental music by | Laurence Rosenthal |
 | composer (incidental music) | Laurence Rosenthal |
 
 ## Direction and Choreography
@@ -597,8 +625,11 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Designer | Jack Brown |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Jack Brown |
+| Lighting Designer | Jack Brown |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ruth Morley |
 | lighting designer | Jack Brown |
 | scenic designer | Oliver Smith |
@@ -607,6 +638,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Gloria Banta |
 | Producer | Frank Granat, George W George |
 | assistant to the producer | Gloria Banta |
 | producer | Frank Granat |
@@ -683,4 +715,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dylan (play)](https://en.wikipedia.org/wiki/Dylan_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dylan-2811): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

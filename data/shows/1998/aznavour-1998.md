@@ -62,6 +62,9 @@ people:
     - role: "Producer"
       name: "Clear Channel Entertainment"
       person_id: "18943"
+    - role: "Producer"
+      name: "SFX Entertainment, Inc."
+      person_id: "ibdbp-sfxentertainmentinc"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -90,7 +93,11 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
-  orchestra: []
+  orchestra:
+    - instrument: "Piano supplied by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -150,7 +157,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -229,7 +235,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Clear Channel Entertainment, Delsener/Slater Enterprises |
+| Producer | Clear Channel Entertainment, Delsener/Slater Enterprises, SFX Entertainment, Inc. |
 | producer | Inc. Sfx Entertainment |
 | producer (by arrangement with) | Lévon Sayan |
 
@@ -248,7 +254,9 @@ No design credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano supplied by | Steinway & Sons |
 
 ## Other Credits
 
@@ -293,7 +301,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -304,4 +311,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/aznavour-4882): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

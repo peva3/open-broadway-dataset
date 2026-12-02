@@ -49,6 +49,10 @@ people:
       role: "Lighting Design"
       name: "David F Segal"
       person_id: "21718"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer"
       name: "Richard M Kagan"
@@ -176,6 +180,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | lighting designer | David F Segal |
 
 ## Producing and Management
@@ -232,3 +237,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-worlds-a-stage-2870): opening-night credits, orchestra and understudies.

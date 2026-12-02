@@ -88,12 +88,20 @@ people:
       role: "Staging"
       name: "Felix G Gerstman"
       person_id: "33614"
+    - department: "direction"
+      role: "Director"
+      name: "Felix G Gerstman"
+      person_id: "33614"
     - department: "design"
       role: "lighting designer"
       name: "Michael Price"
       person_id: "79079"
     - department: "design"
       role: "Lighting Design"
+      name: "Michael Price"
+      person_id: "79079"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Michael Price"
       person_id: "79079"
   producers:
@@ -116,6 +124,18 @@ people:
     - role: "Josephine Baker's Wardrobe"
       name: "House of Lanvin"
       person_id: "pbp-houseoflanvin"
+    - role: "Josephine Baker's wardrobe by"
+      name: "Christian Dior"
+      person_id: "pbp-christiandior"
+    - role: "Josephine Baker's wardrobe by"
+      name: "House of Lanvin"
+      person_id: "pbp-houseoflanvin"
+    - role: "Josephine Baker's wardrobe by"
+      name: "Balenciaga"
+      person_id: "pbp-balenciaga"
+    - role: "Josephine Baker's wardrobe by"
+      name: "Pierre Balmain"
+      person_id: "90152"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -237,6 +257,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Felix G Gerstman |
 | Staging | Felix G Gerstman |
 | director (staging) | Felix G Gerstman |
 
@@ -245,6 +266,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Michael Price |
+| Lighting Designer | Michael Price |
 | lighting designer | Michael Price |
 
 ## Producing and Management
@@ -259,6 +281,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Josephine Baker's Wardrobe | Balenciaga, Christian Dior, House of Lanvin, Pierre Balmain |
+| Josephine Baker's wardrobe by | Balenciaga, Christian Dior, House of Lanvin, Pierre Balmain |
 
 ## Orchestra
 
@@ -302,3 +325,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/josephine-baker-3056): opening-night credits, orchestra and understudies.

@@ -260,6 +260,10 @@ people:
       role: "Incidental Music"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "Stuart Ostrow"
@@ -332,6 +336,34 @@ people:
       role: "Assistant Costume Designer"
       name: "Patricia McGourty"
       person_id: "87050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Roger Jay"
+      person_id: "95401"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patricia McGourty"
+      person_id: "87050"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -342,6 +374,9 @@ people:
     - role: "Producer"
       name: "Edgar Bronfman Jr."
       person_id: "26882"
+    - role: "Producer"
+      name: "Edgar Bronfman"
+      person_id: "ibdbp-edgarbronfman"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -391,6 +426,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Production Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -525,6 +563,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
@@ -538,12 +577,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Nanzi Adzima, Patricia McGourty |
 | Assistant Costume Designer | Nanzi Adzima, Patricia McGourty |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Roger Jay |
+| Sound Designer | Roger Jay |
 | assistant costume designer | Patricia McGourty |
 | costume designer | Patricia Zipprodt |
 | hair designer | Patrik D Moreton |
@@ -556,7 +601,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Edgar Bronfman Jr., Stuart Ostrow |
+| Producer | Edgar Bronfman, Edgar Bronfman Jr., Stuart Ostrow |
 | producer | Stuart Ostrow |
 
 ## Stage Crew
@@ -568,6 +613,7 @@ No guest appearances recorded.
 | Company Manager | Nancy Simmons |
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Hunt / Pucci Associates |
+| Production Stage Manager | D W Koehler |
 | Stage Manager | D W Koehler, Frank di Filia |
 | advertising | Jon Wilner |
 | casting | Scott Rudin |
@@ -622,3 +668,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stages-4049): opening-night credits, orchestra and understudies.

@@ -111,6 +111,10 @@ people:
       role: "Director"
       name: "Val May"
       person_id: "106532"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
   producers:
     - role: "producer (by arrangement with)"
       name: "Bernard Delfont"
@@ -137,6 +141,15 @@ people:
     - role: "Stage Manager"
       name: "Anne Murray"
       person_id: "5887"
+    - role: "Press Representative"
+      name: "Dorothy Ross"
+      person_id: "25361"
+    - role: "Press Representative"
+      name: "Richard O'Brien"
+      person_id: "93015"
+    - role: "Press Representative"
+      name: "Michael Gershman"
+      person_id: "pbp-michaelgershman"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,7 +324,9 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Jane Greenwood |
 
 ## Producing and Management
 
@@ -325,6 +340,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross, Michael Gershman, Richard O'Brien |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Anne Murray |
 | production stage manager | Warren Crane |
@@ -378,4 +394,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Killing of Sister George](https://en.wikipedia.org/wiki/The_Killing_of_Sister_George) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-killing-of-sister-george-3293): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

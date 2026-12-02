@@ -119,6 +119,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Shelby, Annelle"
+      performer: "Kathleen Early"
+      person_id: "ibdbp-kathleenearly"
+      covers: null
+      start: null
+      end: null
+    - character: "Clairee, Ouiser"
+      performer: "Darrie Lawrence"
+      person_id: "21336"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,6 +140,10 @@ people:
       person_id: "94210"
     - department: "writing"
       role: "Playwright"
+      name: "Robert Harling"
+      person_id: "94210"
+    - department: "writing"
+      role: "Writer"
       name: "Robert Harling"
       person_id: "94210"
     - department: "direction"
@@ -218,6 +234,30 @@ people:
       role: "Assistant Wig Design"
       name: "Inga Thrasher"
       person_id: "pbp-ingathrasher"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair Design and Supervision"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Donyale Werle"
+      person_id: "24510"
   producers:
     - role: "producer"
       name: "Elsa Daspin Suisman"
@@ -267,6 +307,9 @@ people:
     - role: "Associate Producer"
       name: "William P. Goodman"
       person_id: "pbp-williampgoodman"
+    - role: "Associate Producer"
+      name: "Bill Goodman"
+      person_id: "ibdbp-billgoodman"
   crew:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
@@ -319,6 +362,24 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Showman Fabricators"
+      person_id: "100000"
+    - role: "Props Coordinator"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -544,8 +605,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Annelle; Shelby | Ginifer King | Understudy/Swing |
+| Clairee, Ouiser | Darrie Lawrence | Understudy/Swing |
 | Clairee; Ouiser | Patricia Kilgarriff | Understudy/Swing |
 | M'Lynn; Truvy | Sally Mayes | Understudy/Swing |
+| Shelby, Annelle | Kathleen Early | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -576,10 +639,16 @@ No music credits recorded.
 | Assistant Sound Design | Shannon Slaton |
 | Assistant Wig Design | Inga Thrasher |
 | Associate Lighting Design | Aaron Copp |
+| Associate Scenic Design | Donyale Werle |
 | Costume Design | David Murin |
+| Costume Designer | David Murin |
 | Hair Design & Supervision | Bobby H Grayson |
+| Hair Design and Supervision | Bobby H Grayson |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Ken Travis |
+| Sound Designer | Ken Travis |
 | assistant costume designer | Leslie Fuhs Allen |
 | assistant sound designer | Shannon Slaton |
 | associate lighting designer | Aaron Copp |
@@ -595,7 +664,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Stephen Kocis, William P. Goodman |
+| Associate Producer | Bill Goodman, Stephen Kocis, William P. Goodman |
 | Producer | Billy Huddleston, Danzansky Partners, Elsa Daspin Suisman, Ergo Entertainment, Ina Lea Meibach, Martha R. Gasparian, Michael Galvis, Robyn Goodman, Roy Gabay, Ruth Hendel, Sharon Karmazin, Susan Dietz |
 | associate producer | Stephen Kocis |
 | producer | Elsa Daspin Suisman |
@@ -604,13 +673,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Cheryl Dennis |
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
+| Press Associate | Heath Schwartz |
+| Press Representative | Boneau  Bryan Brown |
+| Production Manager | Showman Fabricators |
 | Production Stage Manager | James FitzSimmons |
-| Props Coordinator | Kathy FabianPropstar |
+| Props Coordinator | Kathy Fabian, Kathy FabianPropstar |
 | Stage Manager | Neil Krasnow |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
@@ -695,5 +767,6 @@ The organ transplant failed and Shelby fell into a coma during reparative surger
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Steel Magnolias (play)](https://en.wikipedia.org/wiki/Steel_Magnolias_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/steel-magnolias-lyceum-theatre-vault-0000007087): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/steel-magnolias-386798): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

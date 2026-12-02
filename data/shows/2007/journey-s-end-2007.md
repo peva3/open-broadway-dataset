@@ -184,6 +184,10 @@ people:
       role: "Playwright"
       name: "R C Sherriff"
       person_id: "90640"
+    - department: "writing"
+      role: "Writer"
+      name: "R C Sherriff"
+      person_id: "90640"
     - department: "direction"
       role: "director"
       name: "David Grindley"
@@ -232,6 +236,22 @@ people:
       role: "Sound Design"
       name: "Gregory Clarke"
       person_id: "41954"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Taylor"
+      person_id: "53201"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
   producers:
     - role: "producer"
       name: "Bill Rollnick"
@@ -257,6 +277,12 @@ people:
     - role: "Original U.K. Producer"
       name: "Phil Cameron"
       person_id: "pbp-philcameron"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -309,6 +335,27 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Press Representative"
+      name: "Pete Sanders"
+      person_id: "88982"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Advertising"
+      name: "Frank Verlizzo"
+      person_id: "36044"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -680,10 +727,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -775,9 +822,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jonathan Fensom |
+| Costume Designer | Jonathan Fensom |
 | Lighting Design | Jason Taylor |
+| Lighting Designer | Jason Taylor |
 | Scenic Design | Jonathan Fensom |
+| Scenic Designer | Jonathan Fensom |
 | Sound Design | Gregory Clarke |
+| Sound Designer | Gregory Clarke |
 | lighting designer | Jason Taylor |
 | scenic designer | Jonathan Fensom |
 | sound designer | Gregory Clarke |
@@ -787,19 +838,21 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original U.K. Producer | Phil Cameron |
-| Producer | Bill Rollnick, Bob Boyett, James D'Orta, Ostar Productions, Philip Geier, Stephanie P McClelland |
+| Producer | Bill Rollnick, Bob Boyett, Boyett Ostar Productions, James D'Orta, Ostar Productions, Philip Geier, Stephanie McClelland, Stephanie P McClelland |
 | producer | Bill Rollnick |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Frank Verlizzo, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Penelope Daulton |
-| General Manager | Alan Wasser Associates, Allan Williams |
+| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
 | General Press Representative | Glenna Freedman, Pete Sanders, The Pete Sanders Group |
 | Marketing | HHC Marketing |
+| Press Associate | Glenna Freedman |
+| Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
 | company manager | Penelope Daulton |
@@ -905,6 +958,7 @@ Tuesday, 19 March 1918: afternoon. In a meeting with the Sergeant Major it is an
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Journey's End](https://en.wikipedia.org/wiki/Journey%27s_End) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/journeys-end-454928): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

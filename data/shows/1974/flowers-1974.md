@@ -122,6 +122,18 @@ people:
       role: "Lighting Design"
       name: "John Spradbery"
       person_id: "58587"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lindsay Kemp"
+      person_id: "67856"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lindsay Kemp"
+      person_id: "67856"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Spradbery"
+      person_id: "58587"
   producers:
     - role: "producer (in association with)"
       name: "Larry Parnes"
@@ -142,6 +154,9 @@ people:
     - role: "Production Stage Manager"
       name: "John Spradbery"
       person_id: "58587"
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -281,7 +296,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | John Spradbery, Lindsay Kemp |
+| Lighting Designer | John Spradbery, Lindsay Kemp |
 | Scenic Design | Lindsay Kemp |
+| Scenic Designer | Lindsay Kemp |
 | lighting designer | John Spradbery |
 | scenic designer | Lindsay Kemp |
 
@@ -297,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | John Spradbery |
 
 ## Orchestra
@@ -347,4 +365,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flowers-3474): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -194,6 +194,10 @@ people:
       role: "Incidental Music Adapted"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Incidental music adapted by"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "writing"
       role: "playwright"
       name: "Lillian Hellman"
@@ -250,6 +254,26 @@ people:
       role: "Hair Design"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer (in association with)"
       name: "Jon Cutler"
@@ -260,6 +284,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -315,6 +342,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -479,10 +509,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -563,6 +593,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music Adapted | Stanley Silverman |
+| Incidental music adapted by | Stanley Silverman |
 
 ## Direction and Choreography
 
@@ -576,10 +607,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Florence Klotz |
 | hair designer | Patrik D Moreton |
 | lighting designer | Paul Gallo |
@@ -590,7 +626,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Zev Buffman |
+| Producer | Zev Buffman, Zev Bufman |
 | producer | Zev Bufman |
 | producer (in association with) | Jon Cutler |
 
@@ -602,7 +638,7 @@ No guest appearances recorded.
 | Casting | Hughes / Moss Casting |
 | Company Manager | Michael Lonergan |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | National Press Representative | Charles Cinnamon |
 | Press Associate | Patt Dale |
 | Production Stage Manager | Patrick Horrigan |
@@ -675,5 +711,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-little-foxes-martin-beck-theatre-vault-0000008227): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-little-foxes-4117): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

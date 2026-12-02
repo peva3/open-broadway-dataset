@@ -73,6 +73,18 @@ people:
       role: "Sound Design"
       name: "Christopher Bond"
       person_id: "18020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bethia Jane Green"
+      person_id: "10368"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Bond"
+      person_id: "18020"
   producers:
     - role: "producer (in association with)"
       name: "Geffen Playhouse"
@@ -123,6 +135,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Press Representative"
+      name: "Peter Cromarty & Company"
+      person_id: "ibdbp-petercromartycompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -254,8 +269,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | Bethia Jane Green |
+| Scenic Designer | Bethia Jane Green |
 | Sound Design | Christopher Bond |
+| Sound Designer | Christopher Bond |
 | lighting designer | Richard Winkler |
 | scenic designer | Bethia Jane Green |
 | sound designer | Christopher Bond |
@@ -276,6 +294,7 @@ No music credits recorded.
 | Company Manager | Joann Swanson |
 | General Manager | Richard Martini |
 | General Press Representative | Cromarty and Company, Peter Cromarty |
+| Press Representative | Peter Cromarty & Company |
 | Production Stage Manager | Thomas P Carr |
 | Stage Manager | Newton Cole |
 | advertising | Russek Advertising |
@@ -344,4 +363,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jack-a-night-on-the-town-with-john-barrymore-4717): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

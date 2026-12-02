@@ -154,6 +154,22 @@ people:
       role: "Sound Design"
       name: "Jan Nebozenko"
       person_id: "52422"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Philipp Jung"
+      person_id: "89879"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
   producers:
     - role: "producer"
       name: "Jessica Levy"
@@ -213,6 +229,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "General Manager"
+      name: "Kingwill & Goossen, Inc."
+      person_id: "ibdbp-kingwillgoosseninc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -404,10 +423,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -484,9 +503,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | Philipp Jung |
+| Scenic Designer | Philipp Jung |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | costume designer | William Ivey Long |
 | lighting designer | Donald Holder |
 | logo designer | Jon Bierman |
@@ -508,7 +531,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | The Golden Group |
 | Casting | Lyons/ Isaacson |
-| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
 | General Press Representative | David Powers |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Pat Sosnow |
@@ -583,6 +606,7 @@ In the second act, six months have elapsed, and the sextet are spending the week
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eastern Standard](https://en.wikipedia.org/wiki/Eastern_Standard) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eastern-standard-4527): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

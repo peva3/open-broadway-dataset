@@ -113,12 +113,20 @@ people:
       role: "composer (incidental music)"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "playwright"
       name: "John Pielmeier"
       person_id: "58345"
     - department: "writing"
       role: "Playwright"
+      name: "John Pielmeier"
+      person_id: "58345"
+    - department: "writing"
+      role: "Writer"
       name: "John Pielmeier"
       person_id: "58345"
     - department: "direction"
@@ -205,6 +213,26 @@ people:
       role: "Sound Effects Designer"
       name: "Raymond Schilke"
       person_id: "pbp-raymondschilke"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lauren Helpern"
+      person_id: "65073"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Ben Sprecher"
@@ -443,6 +471,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
@@ -463,9 +492,13 @@ No guest appearances recorded.
 | Associate Set Designer | Robert John Andrusko |
 | Associate Sound Designer | Dan Tramon |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | David Gallo, Lauren Helpern |
+| Scenic Designer | David Gallo, Lauren Helpern |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | Sound Effects Designer | Raymond Schilke |
 | Special Effects Designer | Gregory Meeh |
 | costume designer | David C Woolard |
@@ -566,4 +599,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/voices-in-the-dark-longacre-theatre-vault-0000006860): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/voices-in-the-dark-11794): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

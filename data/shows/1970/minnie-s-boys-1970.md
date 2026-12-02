@@ -494,10 +494,42 @@ people:
       role: "Vocal Arrangements"
       name: "John Berkman"
       person_id: "56897"
+    - department: "music"
+      role: "Composer"
+      name: "Larry Grossman"
+      person_id: "64709"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hal Hackady"
+      person_id: "42895"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Marx"
       person_id: "7173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Marx"
+      person_id: "7173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Fisher"
+      person_id: "94100"
     - department: "direction"
       role: "assistant choreographer"
       name: "Dennis Cole"
@@ -552,6 +584,22 @@ people:
       person_id: "60857"
     - department: "design"
       role: "Hair Design"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
       name: "Joe Tubens"
       person_id: "56528"
   producers:
@@ -849,10 +897,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Richard Leonard |
+| Composer | Larry Grossman |
 | Incidental Music | Marvin Hamlisch, Peter Howard |
+| Incidental music by | Marvin Hamlisch, Peter Howard |
+| Lyricist | Hal Hackady |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | John Berkman |
 | Vocal Arrangements | John Berkman |
+| Vocal arrangements by | John Berkman |
 | assistant musical director | Richard Leonard |
 | composer | Larry Grossman |
 | composer (incidental music) | Peter Howard |
@@ -876,9 +929,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Peter Wexler |
+| Scenic Designer | Peter Wexler |
 | costume designer | Donald Brooks |
 | hair designer | Joe Tubens |
 | lighting designer | Jules Fisher |
@@ -982,4 +1039,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Minnie's Boys](https://en.wikipedia.org/wiki/Minnie%27s_Boys) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/minnies-boys-3517): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -179,6 +179,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Joel W Schenker"
@@ -192,6 +204,9 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
   crew:
     - role: "general manager"
       name: "Arthur Waxman"
@@ -355,8 +370,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Ruth Morley |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -365,7 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Cheryl Crawford, Joel Schenker |
+| Producer | Cheryl Crawford, Joel Schenker, Joel W Schenker |
 | producer | Joel W Schenker |
 | producer (by arrangement with) | The Actors Studio |
 
@@ -422,3 +440,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shadow of a Gunman](https://en.wikipedia.org/wiki/The_Shadow_of_a_Gunman) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-shadow-of-a-gunman-2716): opening-night credits, orchestra and understudies.

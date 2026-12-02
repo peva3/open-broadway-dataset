@@ -105,6 +105,10 @@ people:
       role: "Incidental Music"
       name: "Zvi Rosen"
       person_id: "112655"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Zvi Rosen"
+      person_id: "112655"
     - department: "writing"
       role: "playwright"
       name: "Ben Zio Tomer"
@@ -113,6 +117,10 @@ people:
       role: "Writer"
       name: "Ben Zio Tomer"
       person_id: "9352"
+    - department: "writing"
+      role: "Writer"
+      name: "Ben-Zion Tomer"
+      person_id: "ibdbp-benziontomer"
     - department: "direction"
       role: "director"
       name: "Israel Becker"
@@ -135,6 +143,14 @@ people:
       person_id: "22270"
     - department: "design"
       role: "Lighting Design"
+      name: "Michael Lieberman"
+      person_id: "78901"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Sharir"
+      person_id: "22270"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Michael Lieberman"
       person_id: "78901"
   producers:
@@ -273,6 +289,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Zvi Rosen |
+| Incidental music by | Zvi Rosen |
 | composer (incidental music) | Zvi Rosen |
 
 ## Direction and Choreography
@@ -287,7 +304,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Michael Lieberman |
+| Lighting Designer | Michael Lieberman |
 | Scenic Design | David Sharir |
+| Scenic Designer | David Sharir |
 | lighting designer | Michael Lieberman |
 | scenic designer | David Sharir |
 
@@ -347,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/children-of-the-shadows-13051): opening-night credits, orchestra and understudies.

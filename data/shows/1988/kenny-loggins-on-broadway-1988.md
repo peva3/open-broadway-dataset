@@ -60,6 +60,14 @@ people:
       role: "Lighting Design"
       name: "Michael Ledesma"
       person_id: "78886"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Ledesma"
+      person_id: "78886"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Ledesma"
+      person_id: "78886"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -83,6 +91,15 @@ people:
     - role: "Press Representative"
       name: "Jim Baldassare"
       person_id: "55435"
+    - role: "Production Manager"
+      name: "Skip Rickert"
+      person_id: "ibdbp-skiprickert"
+    - role: "Press Representative"
+      name: "Kevin Brockman"
+      person_id: "ibdbp-kevinbrockman"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "Bass"
       performer: "Cornelius Mims"
@@ -103,6 +120,10 @@ people:
     - instrument: "Saxophone"
       performer: "Marc Russo"
       person_id: "72051"
+      chair: null
+    - instrument: "Drums"
+      performer: "Tris Imboden"
+      person_id: "ibdbp-trisimboden"
       chair: null
   replacements: []
   guest_appearances: []
@@ -216,7 +237,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Michael Ledesma |
+| Lighting Designer | Michael Ledesma |
 | Scenic Design | Michael Ledesma |
+| Scenic Designer | Michael Ledesma |
 | lighting designer | Michael Ledesma |
 
 ## Producing and Management
@@ -230,14 +253,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Gersten, Jim Baldassare, Peter Cromarty |
+| Advertising | LeDonne  Wilner |
+| Press Representative | David Gersten, Jim Baldassare, Kevin Brockman, Peter Cromarty |
+| Production Manager | Skip Rickert |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
 | Bass | Cornelius Mims |
-| Drums | Guy Thomas |
+| Drums | Guy Thomas, Tris Imboden |
 | Keyboards | Steve Wood |
 | Lead Guitar | Guy Thomas |
 | Saxophone | Marc Russo |
@@ -277,3 +302,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kenny-loggins-on-broadway-4521): opening-night credits, orchestra and understudies.

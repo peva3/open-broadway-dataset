@@ -115,6 +115,26 @@ people:
       role: "Sound Design"
       name: "Sound Associates, Inc."
       person_id: "pbp-soundassociatesinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -137,6 +157,9 @@ people:
     - role: "Associate Producer"
       name: "Joseph D'Alesandro"
       person_id: "pbp-josephdalesandro"
+    - role: "Producer"
+      name: "Family Affair Enterprizes, Inc."
+      person_id: "pbp-familyaffairenterprizesinc"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -180,6 +203,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Production Stage Manager"
+      name: "Ed Aldridge"
+      person_id: "26521"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -301,8 +327,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Michael J Hotopp, Paul dePass |
+| Lighting Designer | Michael J Hotopp, Paul dePass |
 | Scenic Design | Michael J Hotopp, Paul dePass |
+| Scenic Designer | Michael J Hotopp, Paul dePass |
 | Sound Design | Sound Associates, Inc. |
+| Sound Designer | Sound Associates, Inc. |
 | scenic designer | Michael J Hotopp |
 | sound designer | Inc. Sound Associates |
 
@@ -312,6 +341,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Joseph D'Alesandro, Spyros Venduras |
 | Executive Producer | David S Fitzpatrick, Edward J. Lynch, Jr. |
+| Producer | Family Affair Enterprizes, Inc. |
 | associate producer | Spyros Venduras |
 | executive producer | David S Fitzpatrick |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -325,7 +355,7 @@ No music credits recorded.
 | General Manager | Frank Scardino |
 | General Press Representative | The Merlin Group, Ltd. |
 | Press Representative | Becky Flora |
-| Production Stage Manager | Edwin Aldridge |
+| Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Stage Manager | Bruce Laffey |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Sam Pagliaro |
@@ -379,3 +409,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/broadway-opry-79-3803): opening-night credits, orchestra and understudies.

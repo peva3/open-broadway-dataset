@@ -81,12 +81,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Thom Yorke"
+      person_id: "104317"
     - department: "writing"
       role: "playwright"
       name: "Harold Pinter"
       person_id: "43398"
     - department: "writing"
       role: "Playwright"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "writing"
+      role: "Writer"
       name: "Harold Pinter"
       person_id: "43398"
     - department: "direction"
@@ -145,6 +153,26 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Managing Director"
+      name: "Steve Dow"
+      person_id: "101508"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "set designer"
       name: "Christine Jones"
@@ -209,6 +237,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Gary Slootskiy"
       person_id: "37769"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Amanda Miller"
+      person_id: "pbp-amandamiller"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Amanda Miller"
+      person_id: "pbp-amandamiller"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Carolyn Mraz"
+      person_id: "pbp-carolynmraz"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Alex Jainchill"
+      person_id: "pbp-alexjainchill"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Gary Slootskiy"
+      person_id: "37769"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -250,6 +326,30 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"Old Times\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -420,7 +520,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Thom Yorke |
 
 ## Direction and Choreography
 
@@ -436,6 +538,11 @@ No music credits recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director | Gene Feist |
 | Managing Director, Roundabout Theatre Company | Harold Wolpert |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Associate Managing Director | Steve Dow |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
+| Roundabout Founding Director | Gene Feist |
 | director | Douglas Hodge |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -445,17 +552,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Gary Slootskiy |
 | Assistant Lighting Designer | Gary Slootskiy |
+| Associate Costume Design | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Design | Alex Jainchill |
 | Associate Lighting Designer | Alex Jainchill |
+| Associate Scenic Design | Brett Banakis, Carolyn Mraz |
 | Associate Set Designer | Brett J Banakis, Carolyn Mraz |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Constance Hoffman |
+| Costume Designer | Constance Hoffman |
 | Hair Design | Amanda Miller |
+| Hair Designer | Amanda Miller |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Make-up Designer | Amanda Miller |
 | Makeup Design | Amanda Miller |
 | Scenic Design | Christine Jones |
+| Scenic Designer | Christine Jones |
 | Sound Design | Clive Goodwin |
+| Sound Designer | Clive Goodwin |
 | costume designer | Constance Hoffman |
 | lighting designer | Japhy Weideman |
 | set designer | Christine Jones |
@@ -473,13 +591,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Carrie Gardner, Jim Carnahan |
+| "Old Times" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Props | Buist Bickley |
 | Production Stage Manager | Nevin Hedley |
+| Roundabout General Manager | Sydney Beers |
 | Stage Manager | Janet Takami |
 | general manager | Denise Cooper |
 
@@ -540,4 +664,5 @@ Kate returns in her bathrobe, and the two compete for her attention, while she c
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Old Times](https://en.wikipedia.org/wiki/Old_Times) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/old-times-american-airlines-theatre-vault-0000014105): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/old-times-500238): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

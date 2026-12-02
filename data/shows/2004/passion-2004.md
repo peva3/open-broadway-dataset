@@ -141,6 +141,14 @@ people:
       role: "Conductor"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
     - department: "writing"
       role: "source material (based on film)"
       name: "Ettore Scola"
@@ -151,6 +159,10 @@ people:
       person_id: "47878"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -302,7 +314,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
 | Conductor | Paul Gemignani |
+| Lyricist | Stephen Sondheim |
 | Musical Director | Paul Gemignani |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -380,3 +394,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Passion (musical)](https://en.wikipedia.org/wiki/Passion_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/passion-broadway-ambassador-theatre-2004): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/passion-390386): opening-night credits, orchestra and understudies.

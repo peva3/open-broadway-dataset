@@ -96,6 +96,18 @@ people:
       role: "Lighting Design"
       name: "Arden Fingerhut"
       person_id: "6499"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
   producers:
     - role: "Producer"
       name: "Circle in the Square"
@@ -140,6 +152,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Press Agent"
+      name: "Maria Somma"
+      person_id: "73151"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,8 +332,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Zack Brown |
+| Costume Designer | Zack Brown |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | costume designer | Zack Brown |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Zack Brown |
@@ -337,6 +355,7 @@ No music credits recorded.
 | Casting | Alycia Aumuller, Judy Henderson |
 | Company Manager | Susan Elrod |
 | Press | Maria Somma |
+| Press Agent | Maria Somma |
 | Production Stage Manager | Wm. Hare |
 | Stage Manager | Jack Gianino, Joe Lorden |
 | advertising | The Golden Group |
@@ -399,4 +418,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chinese Coffee](https://en.wikipedia.org/wiki/Chinese_Coffee) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chinese-coffee-4689): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -72,7 +72,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jerry Ryan"
+      performer: "Philip Abbott"
+      person_id: "89647"
+      covers: null
+      start: null
+      end: null
+    - character: "Gittel Mosca"
+      performer: "Gaby Rodgers"
+      person_id: "37485"
+      covers: null
+      start: null
+      end: null
+    - character: "Gittel Mosca"
+      performer: "Lee Grant"
+      person_id: "65619"
+      covers: null
+      start: null
+      end: null
+    - character: "Gittel Mosca"
+      performer: "Bernice Massi"
+      person_id: "9755"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Ryan"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Ryan"
+      performer: "James Pritchett"
+      person_id: "52037"
+      covers: null
+      start: null
+      end: null
+    - character: "Gittel Mosca"
+      performer: "Mary Tahmin"
+      person_id: "pbp-marytahmin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +154,18 @@ people:
       role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "George Jenkins"
+      person_id: "38939"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -275,11 +329,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -297,10 +349,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -347,7 +399,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gittel Mosca | Gaby Rodgers | Understudy/Swing |
+| Gittel Mosca | Lee Grant | Understudy/Swing |
+| Gittel Mosca | Bernice Massi | Understudy/Swing |
+| Gittel Mosca | Mary Tahmin | Understudy/Swing |
+| Jerry Ryan | James Pritchett | Understudy/Swing |
+| Jerry Ryan | Philip Abbott | Understudy/Swing |
+| Jerry Ryan | Kevin Mccarthy | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -376,8 +436,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | George Jenkins |
+| Lighting Designer | George Jenkins |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | costume designer | Virginia Volland |
 | scenic designer | George Jenkins |
 
@@ -447,18 +510,18 @@ The third act opens in March, with Mosca healing from her bleeding ulcer and Rya
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two for the Seesaw (play)](https://en.wikipedia.org/wiki/Two_for_the_Seesaw_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/two-for-the-seesaw-booth-theatre-vault-0000001730): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/two-for-the-seesaw-2666): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

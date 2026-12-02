@@ -216,6 +216,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Henry, Max"
+      performer: "Lewis Arlt"
+      person_id: "66989"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie, Charlotte"
+      performer: "Mary Denham"
+      person_id: "ibdbp-marydenham"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie"
+      performer: "Kathleen Dennehy"
+      person_id: "ibdbp-kathleendennehy"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte, Annie"
+      performer: "Joanna Gleason"
+      person_id: "56082"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie"
+      performer: "Sarah Inglis"
+      person_id: "98739"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie"
+      performer: "Mary O'Sullivan"
+      person_id: "ibdbp-maryosullivan"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy, Brodie"
+      performer: "Campbell Scott"
+      person_id: "14108"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy, Brodie"
+      performer: "Steven Weber"
+      person_id: "101730"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +333,34 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthea Sylbert"
+      person_id: "6110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Stein"
+      person_id: "pbp-richardstein"
+    - department: "design"
+      role: "Make-up Designer"
       name: "J Roy Helland"
       person_id: "49744"
   producers:
@@ -373,6 +449,12 @@ people:
     - role: "Assistant Company Manager"
       name: "Leslie Butler"
       person_id: "66662"
+    - role: "Production Electrician"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -661,10 +743,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -730,9 +812,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Annie, Charlotte | Mary Denham | Understudy/Swing |
 | Annie; Charlotte | Leslie Lyles | Understudy/Swing |
+| Billy, Brodie | Steven Weber | Understudy/Swing |
+| Billy, Brodie | Campbell Scott | Understudy/Swing |
 | Billy; Brodie | Todd Waring | Understudy/Swing |
+| Charlotte, Annie | Joanna Gleason | Understudy/Swing |
 | Debbie | Yeardley Smith | Understudy/Swing |
+| Debbie | Sarah Inglis | Understudy/Swing |
+| Debbie | Kathleen Dennehy | Understudy/Swing |
+| Debbie | Mary O'Sullivan | Understudy/Swing |
+| Henry, Max | Lewis Arlt | Understudy/Swing |
 | Henry; Max | Edmond Genest | Understudy/Swing |
 
 ## Cast Replacements
@@ -762,12 +852,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anthea Sylbert |
+| Costume Designer | Anthea Sylbert |
 | Hair Design | Richard Stein |
+| Hair Designer | Richard Stein |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Anthea Sylbert |
 | lighting designer | Tharon Musser |
 | make-up designer | J Roy Helland |
@@ -788,13 +885,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Simon &amp; Kumin Casting, Inc. |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Company Manager | Leslie Butler |
 | Assistant Stage Manager | Jane E Cooper |
 | Casting | DAVID RUBIN, Mary Goldberg |
 | General Manager | Jose Véga, Robert Kamlot |
 | General Press Representative | Bill Evans |
 | Press Representative | Sandra Manley |
+| Production Electrician | Brian Lynch |
 | Production Stage Manager | Alan Hall |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Jane E Cooper |
@@ -872,5 +970,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Real Thing (play)](https://en.wikipedia.org/wiki/The_Real_Thing_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-real-thing-plymouth-theatre-vault-0000009566): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-real-thing-4330): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

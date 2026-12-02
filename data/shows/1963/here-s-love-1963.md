@@ -541,6 +541,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marvin Shellhammer, Tammany O'Halloran"
+      performer: "Bob McClure"
+      person_id: "12090"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -580,6 +586,26 @@ people:
       role: "Vocal Arrangements"
       name: "Elliot Lawrence"
       person_id: "30056"
+    - department: "music"
+      role: "Composer"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Meredith Willson"
+      person_id: "78243"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -644,6 +670,30 @@ people:
       role: "Assistant Costume Designer"
       name: "Frank Spencer"
       person_id: "35974"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "Producer"
       name: "Stuart Ostrow"
@@ -685,6 +735,9 @@ people:
     - role: "Press Representative"
       name: "Harry Nigro"
       person_id: "44273"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -860,6 +913,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Doris Walker | Leesa Troy | Understudy/Swing |
 | Fred Gaily | Larry Douglas | Understudy/Swing |
 | Judge Martin Group; Mr. Kris Kringle | William Griffis | Understudy/Swing |
+| Marvin Shellhammer, Tammany O'Halloran | Bob McClure | Understudy/Swing |
 | Marvin Shellhammer; Tammany O'Halloran | Robert McClure | Understudy/Swing |
 | Mr. Gimbel; Mr. Psawyer | Del Horstmann | Understudy/Swing |
 | R. H. Macy | Hal Norman | Understudy/Swing |
@@ -881,9 +935,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Donald Smith |
+| Composer | Meredith Willson |
+| Lyricist | Meredith Willson |
 | Music Orchestrations | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Elliot Lawrence |
 | Vocal Arrangements | Elliot Lawrence |
+| Vocal arrangements by | Elliot Lawrence |
 | associate conductor | Donald Smith |
 | dance music arranger | Peter Howard |
 | lyricist | Meredith Willson |
@@ -903,11 +961,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Frank Spencer, Stanley Simmons |
 | Assistant Costume Designer | Frank Spencer, Stanley Simmons |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | assistant costume designer | Frank Spencer |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
@@ -928,7 +991,7 @@ No guest appearances recorded.
 | General Manager | Joseph Harris |
 | General Press Representative | Harvey B Sabinson |
 | Press Representative | Harry Nigro |
-| Production Stage Manager | Terence J. Little |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Arthur Rubin, Ralph Linn |
 | general manager | Joseph Harris |
 | general press representative | Harvey B Sabinson |
@@ -985,3 +1048,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Here's Love](https://en.wikipedia.org/wiki/Here%27s_Love) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/heres-love-shubert-theatre-vault-0000010488): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heres-love-3024): opening-night credits, orchestra and understudies.

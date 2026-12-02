@@ -583,6 +583,180 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Joey Calveri"
+      person_id: "56646"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bahiyah Sayyed Gaines"
+      person_id: "8077"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherrie"
+      performer: "Ericka Hunter"
+      person_id: "31330"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Callie Carter"
+      person_id: "14009"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jenifer Foote"
+      person_id: "54407"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Geoff Packard"
+      person_id: "38174"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Rias"
+      person_id: "54590"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Becca Tobin"
+      person_id: "pbp-beccatobin"
+      covers: null
+      start: null
+      end: null
+    - character: "Franz"
+      performer: "Andrew C Call"
+      person_id: "4665"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherrie"
+      performer: "Emily Padgett"
+      person_id: "30760"
+      covers: null
+      start: null
+      end: null
+    - character: "Lonny, Dennis, Hertz"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherrie"
+      performer: "Katie Webber"
+      person_id: "62777"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jake Boyd"
+      person_id: "pbp-jakeboyd"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cristy Candler"
+      person_id: "20056"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lindsay Janisse"
+      person_id: "pbp-lindsayjanisse"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony LePage"
+      person_id: "105917"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauralyn Mcclelland"
+      person_id: "65044"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ralph Meitzler"
+      person_id: "pbp-ralphmeitzler"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Josh Sassanella"
+      person_id: "pbp-joshsassanella"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cassie Silva"
+      person_id: "pbp-cassiesilva"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Valerie Stanois"
+      person_id: "pbp-valeriestanois"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherrie, Regina, Justice"
+      performer: "Tessa Alves"
+      person_id: "103602"
+      covers: null
+      start: null
+      end: null
+    - character: "Drew"
+      performer: "Frankie J. Grande"
+      person_id: "ibdbp-frankiejgrande"
+      covers: null
+      start: null
+      end: null
+    - character: "Regina, Sherrie, Justice"
+      performer: "Alyssa Herrera"
+      person_id: "pbp-alyssaherrera"
+      covers: null
+      start: null
+      end: null
+    - character: "Drew"
+      performer: "Cody Scott Lancaster"
+      person_id: "pbp-codyscottlancaster"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherrie"
+      performer: "Rebecca Riker"
+      person_id: "91890"
+      covers: null
+      start: null
+      end: null
+    - character: "Justice, Regina"
+      performer: "Sarrah Strimel"
+      person_id: "98845"
+      covers: null
+      start: null
+      end: null
+    - character: "Regina"
+      performer: "Neka Zang"
+      person_id: "84185"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -614,8 +788,16 @@ people:
       role: "Musical Supervisor"
       name: "Ethan Popp"
       person_id: "31920"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ethan Popp"
+      person_id: "31920"
     - department: "writing"
       role: "bookwriter"
+      name: "Chris D'Arienzo"
+      person_id: "17692"
+    - department: "writing"
+      role: "Book Writer"
       name: "Chris D'Arienzo"
       person_id: "17692"
     - department: "direction"
@@ -794,6 +976,78 @@ people:
       role: "Assistant Projection Designer"
       name: "Austin Switser"
       person_id: "7802"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Karl Ruckdeschel"
+      person_id: "61927"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Julia Broer"
+      person_id: "pbp-juliabroer"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Maiko Chii"
+      person_id: "pbp-maikochii"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Buist Bickley"
+      person_id: "13458"
   producers:
     - role: "associate producer"
       name: "David Gibbs"
@@ -840,6 +1094,12 @@ people:
     - role: "Producer"
       name: "S2BN Entertainment Corporation"
       person_id: "pbp-s2bnentertainmentcorporation"
+    - role: "Producer"
+      name: "Relativity Media"
+      person_id: "ibdbp-relativitymedia"
+    - role: "Producer"
+      name: "Corner Store Fund"
+      person_id: "ibdbp-cornerstorefund"
   crew:
     - role: "stage manager"
       name: "Adam John Hunter"
@@ -1006,6 +1266,27 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "General Manager"
+      name: "Leslie Ledbetter"
+      person_id: "pbp-leslieledbetter"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Dicarlo"
+      person_id: "76680"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Associate Press Representative"
+      name: "Matt Shea"
+      person_id: "76628"
+    - role: "Internet Marketing/Website Design"
+      name: "Art Meets Commerce"
+      person_id: "6792"
   orchestra:
     - instrument: "guitar 1"
       performer: "Joel Hoekstra"
@@ -2856,10 +3137,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2976,13 +3257,42 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dennis; Hertz; Lonny | Tad Wilson | Understudy/Swing |
+| Drew | Frankie J. Grande | Understudy/Swing |
+| Drew | Cody Scott Lancaster | Understudy/Swing |
 | Drew; Franz; Stacee Jaxx | Jeremy Woodard | Understudy/Swing |
+| Franz | Andrew C Call | Understudy/Swing |
+| Justice, Regina | Sarrah Strimel | Understudy/Swing |
 | Justice; Regina | Katherine Tokarz | Understudy/Swing |
+| Lonny, Dennis, Hertz | Matthew Stocke | Understudy/Swing |
+| Regina | Neka Zang | Understudy/Swing |
+| Regina, Sherrie, Justice | Alyssa Herrera | Understudy/Swing |
+| Sherrie | Emily Padgett | Understudy/Swing |
+| Sherrie | Ericka Hunter | Understudy/Swing |
+| Sherrie | Katie Webber | Understudy/Swing |
+| Sherrie | Rebecca Riker | Understudy/Swing |
 | Sherrie | Savannah Wise | Understudy/Swing |
 | Sherrie | Ericka Hunter Yang | Understudy/Swing |
+| Sherrie, Regina, Justice | Tessa Alves | Understudy/Swing |
 | Swing; Dennis; Hertz; Lonny; Stacee Jaxx | Michael Minarik | Understudy/Swing |
 | Swing; Drew; Franz; Joey Primo; Stacee Jaxx | Jeremy Jordan | Understudy/Swing |
 | Swing; Justice | Bahiyah Hibah | Understudy/Swing |
+| Understudy/Swing | Tony LePage | Understudy/Swing |
+| Understudy/Swing | Callie Carter | Understudy/Swing |
+| Understudy/Swing | Cristy Candler | Understudy/Swing |
+| Understudy/Swing | Eric Sciotto | Understudy/Swing |
+| Understudy/Swing | Geoff Packard | Understudy/Swing |
+| Understudy/Swing | Jenifer Foote | Understudy/Swing |
+| Understudy/Swing | Jennifer Rias | Understudy/Swing |
+| Understudy/Swing | Joey Calveri | Understudy/Swing |
+| Understudy/Swing | Lauralyn Mcclelland | Understudy/Swing |
+| Understudy/Swing | Bahiyah Sayyed Gaines | Understudy/Swing |
+| Understudy/Swing | Becca Tobin | Understudy/Swing |
+| Understudy/Swing | Cassie Silva | Understudy/Swing |
+| Understudy/Swing | Jake Boyd | Understudy/Swing |
+| Understudy/Swing | Josh Sassanella | Understudy/Swing |
+| Understudy/Swing | Lindsay Janisse | Understudy/Swing |
+| Understudy/Swing | Ralph Meitzler | Understudy/Swing |
+| Understudy/Swing | Valerie Stanois | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3034,6 +3344,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Henry Aronson |
+| Music orchestrated by | Ethan Popp |
 | Musical Director | Henry Aronson |
 | Musical Supervisor | Ethan Popp |
 | Orchestrations | Ethan Popp |
@@ -3058,23 +3369,38 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Colleen Kesterson, Julia Broer |
 | Assistant Costume Designer | Colleen Kesterson, Julia Broer |
+| Assistant Lighting Design | Driscoll Otto |
 | Assistant Lighting Designer | Driscoll Otto, Sean Beach |
+| Assistant Projection Design | Daniel Brodie |
 | Assistant Projection Designer | Austin Switser, Daniel Brodie |
+| Assistant Scenic Design | Alexis Distler, Buist Bickley, Maiko Chii |
 | Assistant Scenic Designer | Alexis Distler, Buist Bickley, Maiko Chii |
 | Assistant Sound Designer | Drew Levy |
+| Associate Costume Design | Karl Ruckdeschel |
 | Associate Costume Designer | Karl Ruckdeschel |
 | Associate Lighting Designer | Grant Wilcoxen |
+| Associate Projection Design | Austin Switser |
 | Associate Projection Designer | Daniel Brodie |
 | Associate Projection Designer/Projection Programmer | Austin Switser |
+| Associate Scenic Design | Jo Winiarski |
 | Associate Scenic Designer | Jo Winiarski |
+| Associate Sound Design | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | Gregory Gale |
+| Costume Designer | Gregory Gale |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Jason Lyons |
+| Lighting Designer | Jason Lyons |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | Zachary Borovay |
+| Projection Designer | Zachary Borovay |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | assistant costume designer | Colleen Kesterson |
 | assistant lighting designer | Driscoll Otto |
 | assistant projection designer | Daniel Brodie |
@@ -3095,7 +3421,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | David Gibbs |
-| Producer | Barry Habib, Carl Levin, Jeff Davis, Jonathan Linden, Matthew Weaver, Michael Cohl, Reagan Silber, Relativity Media, LLC, S2BN Entertainment Corporation, Scott Prisand |
+| Producer | Barry Habib, Carl Levin, Corner Store Fund, Jeff Davis, Jonathan Linden, Matthew Weaver, Michael Cohl, Reagan Silber, Relativity Media, Relativity Media, LLC, S2BN Entertainment Corporation, Scott Prisand |
 | associate producer | David Gibbs |
 | producer | Matthew Weaver |
 | producer (in association with) | Israel Wolfson, Laura Smith |
@@ -3104,14 +3430,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | AKA, Serino Coyne |
+| Advertising | AKA, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Susan Keappock |
-| Assistant Stage Manager | Bryan Bradford, Francesca Russell, Heather Weiss, Joanne E. McInerney, Justin Scribner, Marisha Ploski, Matt DiCarlo |
+| Assistant Stage Manager | Bryan Bradford, Francesca Russell, Heather Weiss, Joanne E. McInerney, Justin Scribner, Marisha Ploski, Matt DiCarlo, Matthew Dicarlo |
 | Associate General Manager | Aliza Wassner |
+| Associate Press Representative | Matt Shea |
 | Casting | Telsey + Company, Tiffany Little Canfield |
 | Company Manager | Tracy Geltman |
-| General Press Representative | Barlow Hartman, The Hartman Group, Vivacity Media Group |
+| General Manager | Frankel Green Theatrical Management, Leslie Ledbetter |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations, The Hartman Group, Vivacity Media Group |
 | Internet Marketing/Web Design | Art Meets Commerce |
+| Internet Marketing/Website Design | Art Meets Commerce |
 | Marketing | AKA, Leanne Schanzer Promotions |
 | Marketing & Promotions | The Pekoe Group |
 | Press Representative | Alyssa Hart, Emily McGill, John Barlow, Leslie Papa, Matt Shea, Michael Hartman, Whitney Holden Gore |
@@ -3239,6 +3568,7 @@ Hertz and Franz begin demolition on the Sunset Strip, alienating them from each 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rock of Ages (musical)](https://en.wikipedia.org/wiki/Rock_of_Ages_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rock-of-ages-482291): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

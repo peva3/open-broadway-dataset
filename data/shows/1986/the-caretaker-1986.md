@@ -121,6 +121,18 @@ people:
       role: "Lighting Design"
       name: "Kevin Rigdon"
       person_id: "63705"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Rigdon"
+      person_id: "63705"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Malkovich"
+      person_id: "58053"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -177,6 +189,9 @@ people:
     - role: "Circle in the Square Press Representative"
       name: "William Schelble"
       person_id: "111459"
+    - role: "Production Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,8 +326,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Malkovich |
+| Costume Designer | John Malkovich |
 | Lighting Design | Kevin Rigdon |
+| Lighting Designer | Kevin Rigdon |
 | Scenic Design | Kevin Rigdon |
+| Scenic Designer | Kevin Rigdon |
 | costume designer | John Malkovich |
 | scenic designer | Kevin Rigdon |
 
@@ -333,7 +351,7 @@ No music credits recorded.
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |
-| Production Manager | Michael Ritchie |
+| Production Manager | Michael F Ritchie, Michael Ritchie |
 | Production Stage Manager | Teri McClure |
 | Stage Manager | Carol Klein |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -417,4 +435,5 @@ It appears to Davies that "the damn light's gone now", but, it becomes clear tha
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caretaker (play)](https://en.wikipedia.org/wiki/The_Caretaker_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-caretaker-circle-in-the-square-theatre-vault-0000003259): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-caretaker-4397): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

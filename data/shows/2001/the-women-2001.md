@@ -348,6 +348,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Crystal Allen"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -431,6 +437,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -511,10 +521,53 @@ people:
       role: "Assistant Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Isaac Mizrahi"
+      person_id: "48860"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Douglas J Cuomo"
+      person_id: "25697"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jeff Francis"
+      person_id: "54171"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Gary Arave"
+      person_id: "37670"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Azzura"
+      person_id: "78431"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mattie Ullrich"
+      person_id: "76826"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -561,6 +614,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -819,6 +878,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | A Nurse; Miss Watts; Olga | Cheryl Stern | Understudy/Swing |
 | Countess de Lage; Mrs. Morehead | Barbara Marineau | Understudy/Swing |
+| Crystal Allen | Roxanna Hope | Understudy/Swing |
 | Crystal Allen | Roxanna Hope Radja | Understudy/Swing |
 | Edith; Nancy Blake | Jennifer Butt | Understudy/Swing |
 | Exercise Instructress; Jane; Miss Shapiro | Jen Davis | Understudy/Swing |
@@ -853,6 +913,7 @@ No music credits recorded.
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
@@ -869,16 +930,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mattie Ullrich |
 | Assistant Costume Designer | Mattie Ullrich |
+| Assistant Lighting Design | Jason Lyons |
 | Assistant Lighting Designer | Jason Lyons |
+| Assistant Scenic Design | Michael Azzura |
 | Assistant Scenic Designer | Michael Azzura |
+| Assistant Sound Design | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
 | Costume Design | Isaac Mizrahi |
+| Costume Designer | Isaac Mizrahi |
 | Hair Design | Jeff Francis |
+| Hair Designer | Jeff Francis |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Douglas J Cuomo |
+| Sound Designer | Douglas J Cuomo |
 | Wig Design | Gary Arave |
+| Wig Designer | Gary Arave |
 | assistant costume designer | Mattie Ullrich |
 | assistant lighting designer | Jason Lyons |
 | assistant scenic designer | Michael Azzura |
@@ -894,7 +965,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 
 ## Stage Crew
 
@@ -903,9 +974,9 @@ No music credits recorded.
 | Advertising | Eliran Murphy Group |
 | Company Manager | Jean Haring |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Cindy Valk, Karalee Dawn, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Cindy Valk, Karalee Dawn, Matt Polk |
 | Production Stage Manager | Peter Hanson |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Valerie A Peterson |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
@@ -979,5 +1050,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-women-12906): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

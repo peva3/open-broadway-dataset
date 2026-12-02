@@ -280,10 +280,66 @@ people:
       role: "Choral Arrangements and Vocal Preparation"
       name: "Cleavant Derricks"
       person_id: "18944"
+    - department: "music"
+      role: "Composer"
+      name: "Bert Keyes"
+      person_id: "9879"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Larimer"
+      person_id: "12064"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Larimer"
+      person_id: "12064"
+    - department: "music"
+      role: "Choral Arrangements and Vocal Preparation by"
+      name: "Cleavant Derricks"
+      person_id: "18944"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bert Keyes"
+      person_id: "9879"
+    - department: "music"
+      role: "Special Orchestration by"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Special Orchestration by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Dance Music by"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Gary Anderson"
+      person_id: "pbp-garyanderson"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Walt Levinsky"
+      person_id: "pbp-waltlevinsky"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Dick Loeb"
+      person_id: "23498"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Donald Johnston"
+      person_id: "24285"
     - department: "writing"
       role: "source material (based on books)"
       name: "Lewis Carroll"
       person_id: "67003"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Vinnette Carroll"
+      person_id: "107510"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bob Larimer"
+      person_id: "12064"
     - department: "direction"
       role: "choreographer"
       name: "Talley Beatty"
@@ -328,6 +384,22 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "associate producer"
       name: "Gene Messinger"
@@ -350,6 +422,9 @@ people:
     - role: "Associate Producer"
       name: "Gene Messinger"
       person_id: "37993"
+    - role: "Producer"
+      name: "Urban Arts Theatre (Anita MacShane, Producing Director)"
+      person_id: "ibdbp-urbanartstheatreanitamacshaneproducingdirector"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -390,6 +465,9 @@ people:
     - role: "Press Representative"
       name: "Mark Goldstaub"
       person_id: "74639"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -526,13 +604,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Dick Loeb, Gary Anderson, Walt Levinsky |
+| Additional Orchestrations by | Dick Loeb, Gary Anderson, Walt Levinsky |
 | Choral Arrangements and Vocal Preparation | Cleavant Derricks |
+| Choral Arrangements and Vocal Preparation by | Cleavant Derricks |
+| Composer | Bert Keyes, Bob Larimer |
 | Dance Music | HB Barnum |
+| Dance Music by | HB Barnum |
 | Incidental Music | Donald Johnston |
+| Incidental music by | Donald Johnston |
+| Lyricist | Bob Larimer |
 | Music Orchestrations | Bert Keyes |
+| Music orchestrated by | Bert Keyes |
 | Musical Director | Donald Johnston |
 | Orchestrator | Dick Loeb |
 | Special Orchestration | HB Barnum, Larry Blank |
+| Special Orchestration by | HB Barnum, Larry Blank |
 | composer | Bob Larimer |
 | orchestrator | Bert Keyes |
 | orchestrator (additional orchestrations) | Dick Loeb |
@@ -552,9 +638,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Schroder |
+| Costume Designer | William Schroder |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | William Schroder |
+| Scenic Designer | William Schroder |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | lighting designer | Ken Billington |
 | scenic designer | William Schroder |
 | sound designer | T Richard Fitzgerald |
@@ -565,7 +655,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Gene Messinger, Herb Hugel |
-| Producer | Anita MacShane, Arch Nadler, Urban Arts Theatre |
+| Producer | Anita MacShane, Arch Nadler, Urban Arts Theatre, Urban Arts Theatre (Anita MacShane, Producing Director) |
 | associate producer | Gene Messinger |
 | producer | Urban Arts Theatre |
 
@@ -575,7 +665,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Gerard Campbell |
 | Company Manager | James Kimo Gerald |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | Press Representative | Alpert  LeVine, Mark Goldstaub |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | Robert Charles |
@@ -639,3 +729,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [But Never Jam Today](https://en.wikipedia.org/wiki/But_Never_Jam_Today) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/but-never-jam-today-longacre-theatre-vault-0000006884): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/but-never-jam-today-3804): opening-night credits, orchestra and understudies.

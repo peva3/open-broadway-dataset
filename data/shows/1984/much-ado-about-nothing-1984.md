@@ -324,6 +324,14 @@ people:
       role: "Incidental Music"
       name: "Nigel Hess"
       person_id: "84816"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Nigel Hess"
+      person_id: "84816"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dennis Elliott"
+      person_id: "23034"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -376,6 +384,26 @@ people:
       role: "Costume Design"
       name: "Alexander Reid"
       person_id: "2688"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alexander Reid"
+      person_id: "2688"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "design"
+      role: "American production lighting designed in association with"
+      name: "Jeffrey Beecroft"
+      person_id: "ibdbp-jeffreybeecroft"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John A Leonard"
+      person_id: "56723"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -480,6 +508,12 @@ people:
     - role: "Advertising"
       name: "Ash / LeDonne / Fisher"
       person_id: "pbp-ashledonnefisher"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "New York Casting Consultantt"
+      name: "Johnson Liff Associates"
+      person_id: "58990"
   orchestra:
     - instrument: "horn"
       performer: "Brooks Tillotson"
@@ -563,11 +597,15 @@ people:
       chair: null
     - instrument: "Bassoon/Percussion"
       performer: "Ethan Bauch"
-      person_id: "pbp-ethanbauch"
+      person_id: "ibdbp-ethanbauch"
       chair: null
     - instrument: "Horn"
       performer: "Richard Hagen"
       person_id: "92787"
+      chair: null
+    - instrument: "Violin"
+      performer: "Luann Montesi"
+      person_id: "69715"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -791,10 +829,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -894,7 +932,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Dennis Elliott |
 | Incidental Music | Nigel Hess |
+| Incidental music by | Nigel Hess |
 | Musical Director | Donald Johnston |
 | associate conductor | Dennis Elliott |
 | composer (incidental music) | Nigel Hess |
@@ -914,9 +954,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| American production lighting designed in association with | Jeffrey Beecroft |
+| Associate Sound Design | John A Leonard |
 | Costume Design | Alexander Reid |
+| Costume Designer | Alexander Reid |
 | Lighting Design | Terry Hands |
+| Lighting Designer | Terry Hands |
 | Scenic Design | Ralph Koltai |
+| Scenic Designer | Ralph Koltai |
 | costume designer | Alexander Reid |
 | scenic designer | Ralph Koltai |
 
@@ -939,9 +984,10 @@ No guest appearances recorded.
 | Company Manager | Susan Gustafson |
 | Company Stage Manager | Jane Tamlyn |
 | Deputy Stage Manager | Jill MacFarlane |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Adrian Bryan Brown, Cindy Valk, Joshua Ellis, Keith Sherman, Solters / Roskin / Friedman, Inc. |
 | New York Casting Consultant | Johnson Liff Associates |
+| New York Casting Consultantt | Johnson Liff Associates |
 | Production Manager | Simon Opie |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Vikki Heywood |
@@ -969,7 +1015,7 @@ No guest appearances recorded.
 | Keyboards | Donald Johnston |
 | Percussion | Jan Hagiwara, Michael Hinton |
 | Trombone | Dennis Elliott |
-| Violin | Louann Montesi |
+| Violin | Louann Montesi, Luann Montesi |
 | cello | Joan Spergel |
 | clarinet | Mathew Goodman |
 | double bass | Gregory Maker |
@@ -1038,5 +1084,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/much-ado-about-nothing-george-gershwin-theatre-vault-0000011047): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/much-ado-about-nothing-4347): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

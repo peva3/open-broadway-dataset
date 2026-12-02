@@ -270,6 +270,30 @@ people:
       role: "Associate Lighting Design"
       name: "Craig Miller"
       person_id: "19981"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Neil Spisak"
+      person_id: "84167"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Kelvin R Trahan"
+      person_id: "63126"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Kelvin R Trahan"
+      person_id: "63126"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -332,6 +356,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "The Jacksina Company"
+      person_id: "103802"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -478,10 +508,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -576,11 +606,17 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Craig Miller |
 | Costume Design | Neil Spisak |
+| Costume Designer | Neil Spisak |
 | Hair Design | Kelvin R Trahan |
+| Hair Designer | Kelvin R Trahan |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Make-Up Design | Kelvin R Trahan |
+| Make-up Designer | Kelvin R Trahan |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | associate lighting designer | Craig Miller |
 | costume designer | Neil Spisak |
 | hair designer | Kelvin R Trahan |
@@ -602,10 +638,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Lyons/ Isaacson |
 | General Manager | Next Wave Management |
-| General Press Representative | The Jacksina Company, Inc. |
+| General Press Representative | The Jacksina Company, The Jacksina Company, Inc. |
 | Production Stage Manager | Bruce Lumpkin |
 | Stage Manager | David Wolfe |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -673,6 +709,7 @@ The play concerns eight individuals from disparate backgrounds and with differin
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stepping Out (play)](https://en.wikipedia.org/wiki/Stepping_Out_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stepping-out-4439): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

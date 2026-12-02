@@ -470,6 +470,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Major Domo"
+      performer: "Mark Torres"
+      person_id: "74825"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio Salieri"
+      performer: "Daniel Davis"
+      person_id: "20897"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio Salieri"
+      performer: "Nicholas Kepros"
+      person_id: "84585"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolfgang Amadeus Mozart"
+      performer: "David Bryant"
+      person_id: "pbp-davidbryant"
+      covers: null
+      start: null
+      end: null
+    - character: "Constanze Weber"
+      performer: "Mary Dierson"
+      person_id: "75703"
+      covers: null
+      start: null
+      end: null
+    - character: "One of the \"Venticelli\", Guiseppe Bonno, Valet"
+      performer: "Allen Kennedy"
+      person_id: "pbp-allenkennedy"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolfgang Amadeus Mozart"
+      performer: "Peter Kingsley"
+      person_id: "89271"
+      covers: null
+      start: null
+      end: null
+    - character: "One of the \"Venticelli\", Major Domo, Valet"
+      performer: "Robert Langdon-Lloyd"
+      person_id: "pbp-robertlangdonlloyd"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph II, Guiseppe Bonno, One of the \"Venticelli\""
+      performer: "Russell Leib"
+      person_id: "96971"
+      covers: null
+      start: null
+      end: null
+    - character: "Constanze Weber"
+      performer: "Mary Elizabeth Mastrantonio"
+      person_id: "75727"
+      covers: null
+      start: null
+      end: null
+    - character: "Constanze Weber"
+      performer: "Jean McNally"
+      person_id: "53667"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Orsini-Rosenberg, Salieri's Cook"
+      performer: "Donald C. Moore"
+      person_id: "pbp-donaldcmoore"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Johann Kilian Von Strack, Baron van Swieten, Salieri's Valet"
+      performer: "Jonathan Moore"
+      person_id: "59171"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph II, One of the \"Venticelli\""
+      performer: "Patrick O'Connell"
+      person_id: "pbp-patrickoconnell"
+      covers: null
+      start: null
+      end: null
+    - character: "One of the \"Venticelli\", Major Domo, Valet"
+      performer: "Brad O'Hare"
+      person_id: "ibdbp-bradohare"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolfgang Amadeus Mozart"
+      performer: "John Pankow"
+      person_id: "58297"
+      covers: null
+      start: null
+      end: null
+    - character: "Teresa Salieri, Katherina Cavalieri"
+      performer: "Kristin Rudrud"
+      person_id: "pbp-kristinrudrud"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Johann Kilian Von Strack, Baron van Swieten, Salieri's Valet"
+      performer: "John Swindells"
+      person_id: "58629"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolfgang Amadeus Mozart"
+      performer: "John Thomas Waite"
+      person_id: "pbp-johnthomaswaite"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -561,6 +675,26 @@ people:
       role: "Associate Lighting Design"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Nelle Nugent"
@@ -577,6 +711,9 @@ people:
     - role: "Producer"
       name: "Roger Berlind"
       person_id: "95353"
+    - role: "Producer"
+      name: "Roger S. Berlind"
+      person_id: "ibdbp-rogersberlind"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -629,6 +766,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1030,10 +1170,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1133,12 +1273,31 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | "Venticello"; Joseph II | Philip Pleasants | Understudy/Swing |
 | "Venticello"; Wolfgang Amadeus Mozart | Warren Manzi | Understudy/Swing |
+| Antonio Salieri | Daniel Davis | Understudy/Swing |
 | Antonio Salieri | Jeremiah Sullivan | Understudy/Swing |
+| Antonio Salieri | Nicholas Kepros | Understudy/Swing |
 | Baron van Swieten; Johann Kilian von Strack; Salieri's Valet | Russell Gold | Understudy/Swing |
 | Constanze Weber | Caris Corfman | Understudy/Swing |
+| Constanze Weber | Jean McNally | Understudy/Swing |
+| Constanze Weber | Mary Dierson | Understudy/Swing |
+| Constanze Weber | Mary Elizabeth Mastrantonio | Understudy/Swing |
+| Count Johann Kilian Von Strack, Baron van Swieten, Salieri's Valet | John Swindells | Understudy/Swing |
+| Count Johann Kilian Von Strack, Baron van Swieten, Salieri's Valet | Jonathan Moore | Understudy/Swing |
+| Count Orsini-Rosenberg, Salieri's Cook | Donald C. Moore | Understudy/Swing |
 | Count Orsini-Rosenberg; Salieri's Cook | Michael McCarty | Understudy/Swing |
+| Joseph II, Guiseppe Bonno, One of the "Venticelli" | Russell Leib | Understudy/Swing |
+| Joseph II, One of the "Venticelli" | Patrick O'Connell | Understudy/Swing |
 | Katherina Cavalieri; Teresa Salieri | Michele Farr | Understudy/Swing |
+| Major Domo | Mark Torres | Understudy/Swing |
 | Major Domo; Valets | Martin LaPlatney | Understudy/Swing |
+| One of the "Venticelli", Guiseppe Bonno, Valet | Allen Kennedy | Understudy/Swing |
+| One of the "Venticelli", Major Domo, Valet | Brad O'Hare | Understudy/Swing |
+| One of the "Venticelli", Major Domo, Valet | Robert Langdon-Lloyd | Understudy/Swing |
+| Teresa Salieri, Katherina Cavalieri | Kristin Rudrud | Understudy/Swing |
+| Wolfgang Amadeus Mozart | John Pankow | Understudy/Swing |
+| Wolfgang Amadeus Mozart | Peter Kingsley | Understudy/Swing |
+| Wolfgang Amadeus Mozart | David Bryant | Understudy/Swing |
+| Wolfgang Amadeus Mozart | John Thomas Waite | Understudy/Swing |
 | Wolfgang Amadeus Mozart (second understudy) | Mark Nelson | Understudy/Swing |
 
 ## Cast Replacements
@@ -1192,10 +1351,15 @@ No guest appearances recorded.
 | Associate Lighting Design | Beverly Emmons |
 | Associate Scenic Design | Ursula Belden |
 | Costume Design | John Bury |
+| Costume Designer | John Bury |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | John Bury |
+| Lighting Designer | John Bury |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | associate costume designer | John David Ridge |
 | associate lighting designer | Beverly Emmons |
 | associate scenic designer | Ursula Belden |
@@ -1208,7 +1372,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Elizabeth I McCann, Nelle Nugent, Roger Berlind, The Shubert Organization |
+| Producer | Elizabeth I McCann, Nelle Nugent, Roger Berlind, Roger S. Berlind, The Shubert Organization |
 | producer | Nelle Nugent |
 
 ## Stage Crew
@@ -1219,7 +1383,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Richard Jay Alexander |
 | Casting | Johnson Liff Associates |
 | Company Manager | Susan Gustafson |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
 | General Press Representative | Merle Debuskey |
 | Press Representative | William Schelble |
 | Production Stage Manager | Robert L Borod |
@@ -1311,5 +1475,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amadeus (play)](https://en.wikipedia.org/wiki/Amadeus_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amadeus-4083): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

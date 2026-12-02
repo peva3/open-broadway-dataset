@@ -519,6 +519,22 @@ people:
       role: "\"Broadway\" Choreographer"
       name: "Bonnie Walker"
       person_id: "12453"
+    - department: "direction"
+      role: "Director"
+      name: "Barry Brown"
+      person_id: "8513"
+    - department: "direction"
+      role: "\"Mame\" choreographed by"
+      name: "Diana Baffa Brill"
+      person_id: "23243"
+    - department: "direction"
+      role: "\"Me and My Town\" choreographed by"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "\"Broadway\" choreographed by"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - department: "design"
       role: "sound designer"
       name: "David Gotwald"
@@ -535,6 +551,14 @@ people:
       role: "Sound Design"
       name: "David Gotwald"
       person_id: "21784"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Gotwald"
+      person_id: "21784"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -545,6 +569,9 @@ people:
     - role: "Producer"
       name: "Barry M Brown"
       person_id: "8562"
+    - role: "Producer"
+      name: "Barry Brown"
+      person_id: "8513"
   crew:
     - role: "press representative"
       name: "Shirley+Herz+Associates"
@@ -737,16 +764,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | "Broadway" Choreographer | Bonnie Walker |
+| "Broadway" choreographed by | Bonnie Walker |
 | "Mame" Choreographer | Diana Brill |
+| "Mame" choreographed by | Diana Baffa Brill |
 | "Me and My Town" Choreographer | Alan Johnson |
-| Director | Barry M Brown |
+| "Me and My Town" choreographed by | Alan Johnson |
+| Director | Barry Brown, Barry M Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jason Kantrowitz |
+| Lighting Designer | Jason Kantrowitz |
 | Sound Design | David Gotwald |
+| Sound Designer | David Gotwald |
 | lighting designer | Jason Kantrowitz |
 | sound designer | David Gotwald |
 
@@ -754,7 +786,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry M Brown |
+| Producer | Barry Brown, Barry M Brown |
 | producer | Barry Brown |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -816,3 +848,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/angela-lansbury-a-celebration-13338): opening-night credits, orchestra and understudies.

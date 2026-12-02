@@ -553,6 +553,22 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harold Rome"
+      person_id: "43412"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
       name: "Leonard Gershe"
@@ -561,6 +577,10 @@ people:
       role: "source material (based on story)"
       name: "Max Brand"
       person_id: "77302"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Leonard Gershe"
+      person_id: "66376"
     - department: "direction"
       role: "choreographer"
       name: "Michael Kidd"
@@ -605,6 +625,22 @@ people:
       role: "Hair Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -676,7 +712,20 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Assistant Stage Manager"
+      name: "Neil Laurence"
+      person_id: "84139"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+  orchestra:
+    - instrument: "Drums"
+      performer: "Hank Jaramillo"
+      person_id: "43049"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Jeff Duncan"
@@ -807,7 +856,6 @@ flags:
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -958,9 +1006,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harold Rome |
+| Lyricist | Harold Rome |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | John Passaretti, Lehman Engel |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | composer | Karen Gustafson |
 | composer/lyricist | Harold Rome |
 | dance music arranger | Genevieve Pitot |
@@ -979,9 +1031,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Frank Spencer |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | assistant costume designer | Frank Spencer |
 | costume designer | Alvin Colt |
 | hair designer | Ernest Adler |
@@ -1001,13 +1057,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant Stage Manager | Neil Laurence |
 | Company Manager | Joe Roth |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
 | General Stage Manager | Leonard Patrick |
 | Press Representative | Bud Westman, David Powers |
-| Production Stage Manager | Neil C Hartley |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Janney |
 | advertising | Fred Golden |
 | assistant stage manager | Neil Laurence |
@@ -1021,7 +1078,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Hank Jaramillo |
 
 ## Other Credits
 
@@ -1074,7 +1133,6 @@ At Frenchy's house, Destry pays a visit to Frenchy, who tries to seduce him ("I 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -1085,4 +1143,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Destry Rides Again (musical)](https://en.wikipedia.org/wiki/Destry_Rides_Again_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/destry-rides-again-2740): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

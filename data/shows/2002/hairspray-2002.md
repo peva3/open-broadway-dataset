@@ -814,6 +814,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "One of The Dynamites"
+      performer: "Judine Richárd"
+      person_id: "60663"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Joshua Bergasse"
@@ -935,6 +942,414 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Penny Pingleton"
+      performer: "Jennifer Gambatese"
+      person_id: "54525"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Inez"
+      performer: "Judine Richárd"
+      person_id: "60663"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joe Abraham"
+      person_id: "pbp-joeabraham"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Clyde Alves"
+      person_id: "19197"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Denosh Bennett"
+      person_id: "pbp-denoshbennett"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gretchen Bieber"
+      person_id: "pbp-gretchenbieber"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Summer Broyhill"
+      person_id: "pbp-summerbroyhill"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ryan Christopher Chotto"
+      person_id: "pbp-ryanchristopherchotto"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brooke Engen"
+      person_id: "13068"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennie Ford"
+      person_id: "54457"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leslie Goddard"
+      person_id: "pbp-lesliegoddard"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Kittrell"
+      person_id: "79426"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauren Kling"
+      person_id: "pbp-laurenkling"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Abdul Latif"
+      person_id: "pbp-abdullatif"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Longoria"
+      person_id: "78912"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leslie McDonel"
+      person_id: "66731"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew S. Morgan"
+      person_id: "ibdbp-matthewsmorgan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rusty Mowery"
+      person_id: "97018"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cjay Hardy Philip"
+      person_id: "ibdbp-cjayhardyphilip"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jacqui Polk"
+      person_id: "51051"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nicole Powell"
+      person_id: "84794"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robbie Roby"
+      person_id: "pbp-robbieroby"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jason Snow"
+      person_id: "53190"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lindsay Thomas"
+      person_id: "67864"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Willis White"
+      person_id: "111815"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tommar Wilson"
+      person_id: "105700"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad"
+      performer: "Kathy Brier"
+      person_id: "62708"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Inez"
+      performer: "Iris Burruss"
+      person_id: "pbp-irisburruss"
+      covers: null
+      start: null
+      end: null
+    - character: "Penny Pingleton, Prudy Pingleton, Gym Teacher, Matron"
+      performer: "Lindsay Nicole Chambers"
+      person_id: "67861"
+      covers: null
+      start: null
+      end: null
+    - character: "Motormouth Maybelle"
+      performer: "Charlotte Crossley"
+      person_id: "17286"
+      covers: null
+      start: null
+      end: null
+    - character: "Corny Collins, Principal, Harriman F. Spritzer, Mr. Pinky, Guard"
+      performer: "Michael Cunio"
+      person_id: "pbp-michaelcunio"
+      covers: null
+      start: null
+      end: null
+    - character: "Seaweed J. Stubbs"
+      performer: "Steven Cutts"
+      person_id: "pbp-stevencutts"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna Turnblad, Wilbur Turnblad, Harriman F. Spritzer, Principal, Mr. Pinky, Guard"
+      performer: "Scott Davidson"
+      person_id: "pbp-scottdavidson"
+      covers: null
+      start: null
+      end: null
+    - character: "Amber Von Tussle"
+      performer: "Katie Donohue"
+      person_id: "ibdbp-katiedonohue"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna Turnblad, Harriman F. Spritzer, Principal, Mr. Pinky, Guard, Wilbur Turnblad"
+      performer: "JP Dougherty"
+      person_id: "49970"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad"
+      performer: "Michelle Dowdy"
+      person_id: "pbp-michelledowdy"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad"
+      performer: "Shannon Durig"
+      person_id: "pbp-shannondurig"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad"
+      performer: "Annie Funke"
+      person_id: "pbp-anniefunke"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Von Tussle"
+      performer: "Julie Halston"
+      person_id: "61182"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriman F. Spritzer, Principal, Mr. Pinky, Guard, Edna Turnblad, Wilbur Turnblad"
+      performer: "Blake Hammond"
+      person_id: "11714"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin, Corny Collins, Mr. Pinky, Principal, Harriman F. Spritzer, Guard"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin"
+      performer: "Curt Hansen"
+      person_id: "pbp-curthansen"
+      covers: null
+      start: null
+      end: null
+    - character: "Motormouth Maybelle, Little Inez"
+      performer: "Carla J Hargrove"
+      person_id: "14428"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin, Corny Collins"
+      performer: "Van Hughes"
+      person_id: "106674"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Von Tussle"
+      performer: "Lisa Jolley"
+      person_id: "pbp-lisajolley"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin"
+      performer: "Serge Kushnier"
+      person_id: "pbp-sergekushnier"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Von Tussle, Prudy Pingleton, Gym Teacher, Matron"
+      performer: "Liz Larsen"
+      person_id: "68132"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad"
+      performer: "Lori Eve Marinacci"
+      person_id: "68642"
+      covers: null
+      start: null
+      end: null
+    - character: "Corny Collins"
+      performer: "Kasey Marino"
+      person_id: "pbp-kaseymarino"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin, Corny Collins"
+      performer: "John Jeffrey Martin"
+      person_id: "57837"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna Turnblad, Wilbur Turnblad"
+      performer: "Kevin Meaney"
+      person_id: "63681"
+      covers: null
+      start: null
+      end: null
+    - character: "Principal, Mr. Pinky, Harriman F. Spritzer"
+      performer: "Kenny Morris"
+      person_id: "63504"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Von Tussle"
+      performer: "Susan Mosher"
+      person_id: "pbp-susanmosher"
+      covers: null
+      start: null
+      end: null
+    - character: "One of The Dynamites, Seaweed J. Stubbs"
+      performer: "Rashad Naylor"
+      person_id: "91435"
+      covers: null
+      start: null
+      end: null
+    - character: "Amber Von Tussle, Penny Pingleton"
+      performer: "Hayley Podschun"
+      person_id: "44689"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin, Corny Collins, Harriman F. Spritzer, Principal, Mr. Pinky, Guard"
+      performer: "Andrew Rannells"
+      person_id: "4780"
+      covers: null
+      start: null
+      end: null
+    - character: "One of The Dynamites, Motormouth Maybelle"
+      performer: "Terita R. Redd"
+      person_id: "ibdbp-teritarredd"
+      covers: null
+      start: null
+      end: null
+    - character: "Seaweed J. Stubbs, One of The Dynamites"
+      performer: "Travis Robertson"
+      person_id: "pbp-travisrobertson"
+      covers: null
+      start: null
+      end: null
+    - character: "Seaweed J. Stubbs"
+      performer: "Arbender J Robinson"
+      person_id: "6434"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin, Corny Collins"
+      performer: "Daniel Robinson"
+      person_id: "pbp-danielrobinson"
+      covers: null
+      start: null
+      end: null
+    - character: "Edna Turnblad, Wilbur Turnblad, Harriman F. Spritzer, Principal, Mr. Pinky, Guard"
+      performer: "Ed Romanoff"
+      person_id: "26625"
+      covers: null
+      start: null
+      end: null
+    - character: "Amber Von Tussle"
+      performer: "Jackie Seiden"
+      person_id: "50833"
+      covers: null
+      start: null
+      end: null
+    - character: "Tracy Turnblad, Velma Von Tussle, Prudy Pingleton, Gym Teacher, Matron"
+      performer: "Donna Vivino"
+      person_id: "24487"
+      covers: null
+      start: null
+      end: null
+    - character: "Amber Von Tussle"
+      performer: "Anne Warren"
+      person_id: "pbp-annewarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Link Larkin, Corny Collins"
+      performer: "Bryan West"
+      person_id: "13319"
+      covers: null
+      start: null
+      end: null
+    - character: "Little Inez"
+      performer: "Candice Marie Woods"
+      person_id: "14131"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -982,6 +1397,22 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Composer"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Lyricist"
+      name: "Scott Wittman"
+      person_id: "99090"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "source material (based on film)"
       name: "John Waters"
@@ -990,6 +1421,14 @@ people:
       role: "bookwriter"
       name: "Mark O'Donnell"
       person_id: "74753"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mark O'Donnell"
+      person_id: "74753"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -1142,6 +1581,70 @@ people:
       role: "Assistant Lighting Designer"
       name: "Paul Miller"
       person_id: "87847"
+    - department: "design"
+      role: "The world premiere of HAIRSPRAY was produced with"
+      name: "The 5th Avenue Theatre"
+      person_id: "pbp-the5thavenuetheatre"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve C Kennedy"
+      person_id: "101492"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laura Oppenheimer"
+      person_id: "64987"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Amy Solomon"
+      person_id: "4438"
   producers:
     - role: "associate producer"
       name: "Daniel C Staton"
@@ -1194,6 +1697,18 @@ people:
     - role: "Associate Producer"
       name: "Rhoda Mayerson"
       person_id: "92386"
+    - role: "Producer"
+      name: "The Baruch-Viertel-Routh-Frankel Group"
+      person_id: "ibdbp-thebaruchviertelrouthfrankelgroup"
+    - role: "Producer"
+      name: "SEL"
+      person_id: "ibdbp-sel"
+    - role: "Producer"
+      name: "GFO"
+      person_id: "ibdbp-gfo"
+    - role: "Associate Producer"
+      name: "The Aspen Group"
+      person_id: "ibdbp-theaspengroup"
   crew:
     - role: "associate company manager"
       name: "Aliza Wassner"
@@ -1303,6 +1818,12 @@ people:
     - role: "Press Representative"
       name: "Alyssa Hart"
       person_id: "pbp-alyssahart"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "trombone"
       performer: "Birch Johnson"
@@ -1451,6 +1972,38 @@ people:
     - instrument: "Onstage Keyboards"
       performer: "Karen Mason"
       person_id: "61814"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "David Spinozza"
+      person_id: "22305"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Peter Calo"
+      person_id: "89055"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Lon Hoyt"
+      person_id: "68464"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Keith Cotton"
+      person_id: "pbp-keithcotton"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Seth Farber"
+      person_id: "99334"
+      chair: null
+    - instrument: "Drums/Synth drums/Percussion"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn/Piccolo Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Birch Johnson"
+      person_id: "11648"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -4299,10 +4852,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -4377,6 +4930,7 @@ No pre-Broadway engagement recorded.
 | Lou Ann | Katharine Leonard |
 | Matron | Jackie Hoffman |
 | Motormouth Maybelle | Mary Bond Davis |
+| One of The Dynamites | Judine Richárd |
 | One Of The Dynamites | Kamilah Martin |
 | Penny Pingleton | Kerry Butler |
 | Performer | Brooke Tansley |
@@ -4457,26 +5011,94 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Amber Von Tussle | Jackie Seiden | Understudy/Swing |
 | Amber Von Tussle | Katharine Leonard | Understudy/Swing |
+| Amber Von Tussle | Katie Donohue | Understudy/Swing |
+| Amber Von Tussle | Anne Warren | Understudy/Swing |
+| Amber Von Tussle, Penny Pingleton | Hayley Podschun | Understudy/Swing |
 | Amber Von Tussle; Penny Pingleton | Hollie Howard | Understudy/Swing |
 | Corny Collins | Peter Matthew Smith | Understudy/Swing |
+| Corny Collins | Kasey Marino | Understudy/Swing |
+| Corny Collins, Principal, Harriman F. Spritzer, Mr. Pinky, Guard | Michael Cunio | Understudy/Swing |
 | Corny Collins; Link Larkin | John Hill | Understudy/Swing |
+| Edna Turnblad, Harriman F. Spritzer, Principal, Mr. Pinky, Guard, Wilbur Turnblad | JP Dougherty | Understudy/Swing |
+| Edna Turnblad, Wilbur Turnblad | Kevin Meaney | Understudy/Swing |
+| Edna Turnblad, Wilbur Turnblad, Harriman F. Spritzer, Principal, Mr. Pinky, Guard | Ed Romanoff | Understudy/Swing |
+| Edna Turnblad, Wilbur Turnblad, Harriman F. Spritzer, Principal, Mr. Pinky, Guard | Scott Davidson | Understudy/Swing |
 | Edna Turnblad; Wilbur Turnblad | David Greenspan | Understudy/Swing |
 | Edna Turnblad; Wilbur Turnblad | Joel Vig | Understudy/Swing |
+| Harriman F. Spritzer, Principal, Mr. Pinky, Guard, Edna Turnblad, Wilbur Turnblad | Blake Hammond | Understudy/Swing |
 | Link Larkin | Adam Fleming | Understudy/Swing |
+| Link Larkin | Curt Hansen | Understudy/Swing |
+| Link Larkin | Serge Kushnier | Understudy/Swing |
+| Link Larkin, Corny Collins | Van Hughes | Understudy/Swing |
+| Link Larkin, Corny Collins | Bryan West | Understudy/Swing |
+| Link Larkin, Corny Collins | John Jeffrey Martin | Understudy/Swing |
+| Link Larkin, Corny Collins | Daniel Robinson | Understudy/Swing |
+| Link Larkin, Corny Collins, Harriman F. Spritzer, Principal, Mr. Pinky, Guard | Andrew Rannells | Understudy/Swing |
+| Link Larkin, Corny Collins, Mr. Pinky, Principal, Harriman F. Spritzer, Guard | Tyler Hanes | Understudy/Swing |
+| Little Inez | Candice Marie Woods | Understudy/Swing |
 | Little Inez | Judine Hawkins Richárd | Understudy/Swing |
+| Little Inez | Judine Richárd | Understudy/Swing |
 | Little Inez | Shayna Steele | Understudy/Swing |
+| Little Inez | Iris Burruss | Understudy/Swing |
+| Motormouth Maybelle | Charlotte Crossley | Understudy/Swing |
 | Motormouth Maybelle | Danielle Lee Greaves | Understudy/Swing |
 | Motormouth Maybelle | Kamilah Martin | Understudy/Swing |
+| Motormouth Maybelle, Little Inez | Carla J Hargrove | Understudy/Swing |
+| One of The Dynamites, Motormouth Maybelle | Terita R. Redd | Understudy/Swing |
+| One of The Dynamites, Seaweed J. Stubbs | Rashad Naylor | Understudy/Swing |
 | Penny Pingleton | Jenn Gambatese | Understudy/Swing |
+| Penny Pingleton | Jennifer Gambatese | Understudy/Swing |
+| Penny Pingleton, Prudy Pingleton, Gym Teacher, Matron | Lindsay Nicole Chambers | Understudy/Swing |
+| Principal, Mr. Pinky, Harriman F. Spritzer | Kenny Morris | Understudy/Swing |
 | Seaweed J. Stubbs | Eric Dysart | Understudy/Swing |
+| Seaweed J. Stubbs | Arbender J Robinson | Understudy/Swing |
 | Seaweed J. Stubbs | Eric Anthony | Understudy/Swing |
+| Seaweed J. Stubbs | Steven Cutts | Understudy/Swing |
+| Seaweed J. Stubbs, One of The Dynamites | Travis Robertson | Understudy/Swing |
 | Swing | Brooke Tansley | Understudy/Swing |
 | Swing | Greg Graham | Understudy/Swing |
 | Swing | Joshua Bergasse | Understudy/Swing |
+| Tracy Turnblad | Kathy Brier | Understudy/Swing |
 | Tracy Turnblad | Katy Grenfell | Understudy/Swing |
+| Tracy Turnblad | Lori Eve Marinacci | Understudy/Swing |
+| Tracy Turnblad | Annie Funke | Understudy/Swing |
+| Tracy Turnblad | Michelle Dowdy | Understudy/Swing |
+| Tracy Turnblad | Shannon Durig | Understudy/Swing |
+| Tracy Turnblad, Velma Von Tussle, Prudy Pingleton, Gym Teacher, Matron | Donna Vivino | Understudy/Swing |
 | Tracy Turnblad; Velma Von Tussle | Shoshana Bean | Understudy/Swing |
+| Understudy/Swing | Tommar Wilson | Understudy/Swing |
+| Understudy/Swing | Tracee Beazer | Understudy/Swing |
+| Understudy/Swing | Willis White | Understudy/Swing |
+| Understudy/Swing | Brooke Engen | Understudy/Swing |
+| Understudy/Swing | Cameron Adams | Understudy/Swing |
+| Understudy/Swing | Clyde Alves | Understudy/Swing |
+| Understudy/Swing | Jacqui Polk | Understudy/Swing |
+| Understudy/Swing | Jason Snow | Understudy/Swing |
+| Understudy/Swing | Jennie Ford | Understudy/Swing |
+| Understudy/Swing | Leslie McDonel | Understudy/Swing |
+| Understudy/Swing | Lindsay Thomas | Understudy/Swing |
+| Understudy/Swing | Michael Longoria | Understudy/Swing |
+| Understudy/Swing | Michelle Kittrell | Understudy/Swing |
+| Understudy/Swing | Nicole Powell | Understudy/Swing |
+| Understudy/Swing | Rusty Mowery | Understudy/Swing |
+| Understudy/Swing | Cjay Hardy Philip | Understudy/Swing |
+| Understudy/Swing | Matthew S. Morgan | Understudy/Swing |
+| Understudy/Swing | Abdul Latif | Understudy/Swing |
+| Understudy/Swing | Denosh Bennett | Understudy/Swing |
+| Understudy/Swing | Gretchen Bieber | Understudy/Swing |
+| Understudy/Swing | Joe Abraham | Understudy/Swing |
+| Understudy/Swing | Lauren Kling | Understudy/Swing |
+| Understudy/Swing | Leslie Goddard | Understudy/Swing |
+| Understudy/Swing | Robbie Roby | Understudy/Swing |
+| Understudy/Swing | Ryan Christopher Chotto | Understudy/Swing |
+| Understudy/Swing | Summer Broyhill | Understudy/Swing |
 | Velma Von Tussle | Jackie Hoffman | Understudy/Swing |
+| Velma Von Tussle | Julie Halston | Understudy/Swing |
+| Velma Von Tussle | Lisa Jolley | Understudy/Swing |
+| Velma Von Tussle | Susan Mosher | Understudy/Swing |
+| Velma Von Tussle, Prudy Pingleton, Gym Teacher, Matron | Liz Larsen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -4581,9 +5203,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Seth Farber |
 | Associate Conductor | Keith Cotton |
+| Composer | Marc Shaiman |
 | Conductor | Lon Hoyt |
+| Lyricist | Marc Shaiman, Scott Wittman |
 | Musical Director | Lon Hoyt |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | assistant conductor | Seth Farber |
 | composer | Marc Shaiman |
 | lyricist | Scott Wittman |
@@ -4608,19 +5233,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laura Oppenheimer |
 | Assistant Costume Designer | Laura Oppenheimer |
+| Assistant Lighting Design | Paul Miller |
 | Assistant Lighting Designer | Paul Miller |
+| Assistant Scenic Design | Emily Beck, Robert Bissinger, Ted LeFevre |
 | Assistant Set Designer | Emily Beck, Robert Bissinger, Ted LeFevre |
+| Associate Costume Design | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
+| Associate Hair and Wig Design | Amy Solomon |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Richard Jaris |
 | Associate Set Designer | Richard Jaris |
 | Associate Sound Design | John Shivers |
 | Associate Wig and Hair Designer | Amy Solomon |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve C Kennedy |
+| The world premiere of HAIRSPRAY was produced with | The 5th Avenue Theatre |
 | Wig and Hair Design | Paul Huntley |
 | assistant costume designer | Laura Oppenheimer |
 | assistant lighting designer | Paul Miller |
@@ -4641,8 +5280,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Aspen Group, Daniel C Staton, Rhoda Mayerson |
-| Producer | Adam Epstein, Douglas L. Meyer, Elan McAllister, Frederic H Mayerson, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, Sports and Entertainment Limited, The Gordon/Frost Organization, The RFBV Group |
+| Associate Producer | Aspen Group, Daniel C Staton, Rhoda Mayerson, The Aspen Group |
+| Producer | Adam Epstein, Douglas L. Meyer, Elan McAllister, Frederic H Mayerson, GFO, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, SEL, Sports and Entertainment Limited, The Baruch-Viertel-Routh-Frankel Group, The Gordon/Frost Organization, The RFBV Group |
 | associate producer | Daniel C Staton |
 | producer | Tom Viertel |
 | producer (in association with) | Morton Swinsky |
@@ -4651,11 +5290,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Tracy Geltman |
 | Assistant Stage Manager | Jason Brouillard, Marisha Ploski, Thomas J Gates |
 | Associate Company Manager | Aliza Wassner, Tracy Geltman |
-| Casting | Bernard Telsey, Craig Burns |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc., Craig Burns |
 | Company Manager | Aliza Wassner, Marc Borsak, Sammy Ledbetter |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Richard Kornberg &amp; Associates |
@@ -4679,8 +5318,14 @@ No guest appearances recorded.
 | --- | --- |
 | Cello | Sarah Hewitt Roth |
 | Drums | Clint de Ganon |
+| Drums/Synth drums/Percussion | Clint de Ganon |
 | Electric Bass | Francisco Centeno |
+| Guitar 1 | David Spinozza |
+| Guitar 2 | Peter Calo |
 | Guitars | David Spinozza, Jon Herington, Peter Calo |
+| Keyboard 1 | Lon Hoyt |
+| Keyboard 2 | Keith Cotton |
+| Keyboard 3 | Seth Farber |
 | Keyboards | Keith Cotton, Lon Hoyt, Seth Farber |
 | Onstage Guitar | Ashley Parker Angel, Constantine Rousouli, Matthew Morrison |
 | Onstage Harmonica | Kerry Butler, Niki Scalera |
@@ -4688,7 +5333,9 @@ No guest appearances recorded.
 | Percussion | Walter "Wally" Usiatynski |
 | Reeds | Dave Riekenberg, David Mann |
 | Trombone | Birch Johnson |
+| Trombone/Bass Trombone | Birch Johnson |
 | Trumpet | Danny Cahn, Robert Millikan |
+| Trumpet/Flugelhorn/Piccolo Trumpet | Danny Cahn |
 | Violin | Carol Pool, Robert Shaw |
 | cello | Sarah Hewitt Roth |
 | drums | Clint de Ganon |
@@ -4840,6 +5487,7 @@ After the march, most of the women are locked up in a women's penitentiary ("The
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hairspray (musical)](https://en.wikipedia.org/wiki/Hairspray_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hairspray-13371): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

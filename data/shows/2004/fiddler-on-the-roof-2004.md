@@ -655,6 +655,120 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fyedka"
+      performer: "Stephen Ward Billeisen"
+      person_id: "101432"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Shane Braddock"
+      person_id: "99472"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kristin Carbone"
+      person_id: "64150"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rachel Coloff"
+      person_id: "90834"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leah Horowitz"
+      person_id: "65497"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Moreau"
+      person_id: "74737"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava, Shprintze, Bielke"
+      performer: "Jennifer Babiak"
+      person_id: "pbp-jenniferbabiak"
+      covers: null
+      start: null
+      end: null
+    - character: "Constable, Lazar Wolf, Tevye"
+      performer: "Neal Benari"
+      person_id: "84002"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy"
+      performer: "David Best"
+      person_id: "pbp-davidbest"
+      covers: null
+      start: null
+      end: null
+    - character: "Tzeitel, Hodel"
+      performer: "Dana Lynn Caruso"
+      person_id: "ibdbp-danalynncaruso"
+      covers: null
+      start: null
+      end: null
+    - character: "Motel, Perchik"
+      performer: "Mitchell Jarvis"
+      person_id: "81197"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy"
+      performer: "Alphonse Paolillo"
+      person_id: "pbp-alphonsepaolillo"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy"
+      performer: "Daniel Rudin"
+      person_id: "pbp-danielrudin"
+      covers: null
+      start: null
+      end: null
+    - character: "Hodel"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      covers: null
+      start: null
+      end: null
+    - character: "The Fiddler"
+      performer: "Entcho Todorov"
+      person_id: "31068"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde"
+      performer: "Ann Van Cleave"
+      person_id: "5450"
+      covers: null
+      start: null
+      end: null
+    - character: "Chava"
+      performer: "Alison Walla"
+      person_id: "3614"
+      covers: null
+      start: null
+      end: null
+    - character: "Fyedka"
+      performer: "Robert Wersinger"
+      person_id: "94984"
+      covers: null
+      start: null
+      end: null
+    - character: "Golde, Yente"
+      performer: "Lori Wilner"
+      person_id: "68659"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -706,6 +820,22 @@ people:
       role: "Incidental Music Arrangements"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -714,6 +844,10 @@ people:
       role: "source material (based on stories)"
       name: "Sholom Aleichem"
       person_id: "99985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -750,6 +884,10 @@ people:
       role: "Choreographic Consultant"
       name: "Newton Cole"
       person_id: "84499"
+    - department: "direction"
+      role: "Choreography by and Original New York Stage Production Directed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -874,6 +1012,74 @@ people:
       role: "Assistant Sound Designer"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Deegan"
+      person_id: "pbp-johndeegan"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amy Smith"
+      person_id: "4437"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Clark"
+      person_id: "4171"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anne E. McMills"
+      person_id: "ibdbp-anneemcmills"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer"
       name: "James L Nederlander"
@@ -902,6 +1108,12 @@ people:
     - role: "Original Producer"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -981,6 +1193,18 @@ people:
     - role: "Company Manager"
       name: "Gregg Arst"
       person_id: "41927"
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Stage Manager"
+      name: "David John O'Brien"
+      person_id: "21889"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "trombone/euphonium"
       performer: "Ben Harrington"
@@ -1158,6 +1382,26 @@ people:
       performer: "Entcho Todorov"
       person_id: "31068"
       chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt"
+      person_id: "22745"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Timothy Schadt"
+      person_id: "105097"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne duMaine"
+      person_id: "109633"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Matthew Dine"
+      person_id: "76682"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Larry DiBello"
+      person_id: "64681"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Anne Letscher"
@@ -1205,7 +1449,7 @@ people:
       character: "Constable; Lazar Wolf; Tevye"
     - role: "Replacement Performer"
       name: "Dana Lynn Caruso"
-      person_id: "pbp-danalynncaruso"
+      person_id: "ibdbp-danalynncaruso"
       character: "Fredel; Hodel; Tzeitel"
     - role: "Replacement Performer"
       name: "Janet Metz"
@@ -2075,10 +2319,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2196,22 +2440,41 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bielke; Chava; Shprintze | Melissa Bohon | Understudy/Swing |
 | Bielke; Hodel; Shprintze | Haviland Stillwell | Understudy/Swing |
 | Boy | Sean Curley | Understudy/Swing |
+| Boy | Alphonse Paolillo | Understudy/Swing |
+| Boy | Daniel Rudin | Understudy/Swing |
+| Boy | David Best | Understudy/Swing |
+| Chava | Alison Walla | Understudy/Swing |
 | Chava | Lea Michele | Understudy/Swing |
+| Chava, Shprintze, Bielke | Jennifer Babiak | Understudy/Swing |
+| Constable, Lazar Wolf, Tevye | Neal Benari | Understudy/Swing |
 | Constable; Lazar Wolf; Tevye | Mark Lotito | Understudy/Swing |
 | Constable; Mordcha; Rabbi | Bruce Winant | Understudy/Swing |
+| Fyedka | Stephen Ward Billeisen | Understudy/Swing |
 | Fyedka | Ward Billeisen | Understudy/Swing |
 | Fyedka | Jonathan Sharp | Understudy/Swing |
+| Fyedka | Robert Wersinger | Understudy/Swing |
+| Fyedka | Shane Braddock | Understudy/Swing |
+| Golde | Ann Van Cleave | Understudy/Swing |
 | Golde | Marsha Waterbury | Understudy/Swing |
+| Golde, Yente | Lori Wilner | Understudy/Swing |
 | Golde; Yente | Barbara Tirrell | Understudy/Swing |
+| Hodel | Elena Shaddow | Understudy/Swing |
 | Hodel; Tzeitel | Rita Harvey | Understudy/Swing |
 | Lazar Wolf; Tevye | Philip Hoffman | Understudy/Swing |
 | Mendel; Perchik | Randy Bobish | Understudy/Swing |
 | Motel | Jeff Lewis | Understudy/Swing |
+| Motel, Perchik | Mitchell Jarvis | Understudy/Swing |
 | Motel; Perchik; The Fiddler | David Rossmer | Understudy/Swing |
 | Swing | Gustavo Wons | Understudy/Swing |
 | Swing; Avram; Mendel | Roger Rosen | Understudy/Swing |
 | Swing; Fruma-Sarah; Grandma Tzeitel; Tzeitel | Gina Lamparella | Understudy/Swing |
+| The Fiddler | Entcho Todorov | Understudy/Swing |
 | The Fiddler | Antoine Silverman | Understudy/Swing |
+| Tzeitel, Hodel | Dana Lynn Caruso | Understudy/Swing |
+| Understudy/Swing | Kristin Carbone | Understudy/Swing |
+| Understudy/Swing | Leah Horowitz | Understudy/Swing |
+| Understudy/Swing | Mark Moreau | Understudy/Swing |
+| Understudy/Swing | Rachel Coloff | Understudy/Swing |
 | Yente | Joy Hermalyn | Understudy/Swing |
 
 ## Cast Replacements
@@ -2255,9 +2518,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Larry Hochman |
+| Additional orchestrations by | Larry Hochman |
 | Associate Conductor | Charles duChateau |
+| Composer | Jerry Bock |
 | Conductor | Kevin Stites |
 | Incidental Music Arrangements | Kevin Stites |
+| Lyricist | Sheldon Harnick |
+| Music orchestrated by | Don Walker |
 | Musical Director | Kevin Stites |
 | Orchestrations | Don Walker |
 | associate conductor | Charles duChateau |
@@ -2275,6 +2542,7 @@ No guest appearances recorded.
 | Associate Musical Staging | Gustavo Zajac |
 | Choreographer/Original Director | Jerome Robbins |
 | Choreographic Consultant | Newton Cole |
+| Choreography by and Original New York Stage Production Directed by | Jerome Robbins |
 | Director | David Leveaux |
 | Musical Staging | Jonathan Butterell |
 | assistant director | Eli Gonda |
@@ -2285,19 +2553,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Clark, Brian J Bustos |
 | Assistant Costume Designer | Amanda Clark, Brian J Bustos, Lynette Mauro |
+| Assistant Lighting Design | Anne E. McMills, Charles Pennebaker |
 | Assistant Lighting Designer | Anne McMills, Charles Pennebaker |
+| Assistant Scenic Design | Amy Smith, John Deegan, Todd Potter |
 | Assistant Scenic Designer | Amy Smith, John Deegan, Todd Potter |
+| Assistant Sound Design | Jeffrey Yoshi Lee |
 | Assistant Sound Designer | Jeffrey Yoshi Lee |
+| Associate Costume Design | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Design | Jason Lyons |
+| Associate Scenic Design | Larry Gruber |
 | Associate Scenic Designer | Larry Gruber |
 | Costume Design | Vicki Mortimer |
+| Costume Designer | Vicki Mortimer |
 | First Assistant Scenic Designer | Dawn Robyn Petrilk |
 | Hair and Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
 | Scenic Design | Tom Pye |
+| Scenic Designer | Tom Pye |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | assistant costume designer | Amanda Clark |
 | assistant lighting designer | Charles Pennebaker |
 | assistant scenic designer | Amy Smith |
@@ -2317,23 +2598,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Harold Prince |
-| Producer | Bob Boyett, Clear Channel Entertainment, Harbor Entertainment, James L Nederlander, Lawrence Horowitz, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
+| Producer | Bob Boyett, Bonnie Comley, Clear Channel Entertainment, Harbor Entertainment, James L Nederlander, Lawrence Horowitz, Stewart F Lane, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer |
 | producer | James L Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Jon Krause, Matthew Aaron Stern |
 | Associate Company Manager | Gregg Arst |
 | Casting | Jim Carnahan |
 | Company Manager | Bruce Klinger, Gregg Arst |
 | General Manager | 101 Productions, Ltd. |
-| General Press Representative | Barlow Hartman |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations |
 | Marketing | Wade Kirby |
 | Press Representative | Candi Adams, John Barlow, Michael Hartman, Wayne Wolfe |
-| Production Stage Manager | David O'Brien |
+| Production Manager | Gene O'Donovan |
+| Production Stage Manager | David John O'Brien, David O'Brien |
 | Stage Manager | Jenny Dewar |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Matthew Aaron Stern |
@@ -2358,14 +2640,14 @@ No guest appearances recorded.
 | Concertmaster | Martin Agee |
 | Drums/Percussion | Billy Miller |
 | Flute | Brian Miller |
-| French Horn | Lawrence DiBello, Peter Schoettler |
+| French Horn | Larry DiBello, Lawrence DiBello, Peter Schoettler |
 | Guitar/Mandolin/Lute | Greg Utzig |
-| Lead Trumpet | Wayne duMaine |
-| Oboe | Matt Dine |
+| Lead Trumpet | Timothy Schadt, Wayne duMaine |
+| Oboe | Matt Dine, Matthew Dine |
 | Onstage Clarinet Solo | Andrew Sterman, Jonathan Levine |
 | Trombone/Euphonium | Ben Harrington, Lisa Albrecht |
-| Trumpet | Joseph Reardon, Timothy Schadt |
-| Viola | Debra Shufelt Dine, Maxine Roach |
+| Trumpet | Joseph Reardon, Timothy Schadt, Wayne duMaine |
+| Viola | Debra Shufelt, Debra Shufelt Dine, Maxine Roach |
 | Violin | Antoine Silverman, Cenovia Cummins, Conrad Harris, Entcho Todorov, Heidi Stubner |
 | accordion/celeste | Elaine Lord |
 | bass | Peter Donovan |
@@ -2478,6 +2760,7 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fiddler-on-the-roof-13483): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -254,6 +254,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Will Parker, Jud Fry, Ali Hakim, Mike"
+      performer: "Luke Marinkovich"
+      person_id: "70169"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -293,6 +299,30 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Nathan Koci"
       person_id: "83927"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "music"
+      role: "Additional vocal arrangements by"
+      name: "Nathan Koci"
+      person_id: "83927"
+    - department: "music"
+      role: "Musical Director"
+      name: "Nathan Koci"
+      person_id: "83927"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Daniel Kluger"
+      person_id: "20970"
     - department: "writing"
       role: "source material (based on play)"
       name: "Lynn Riggs"
@@ -301,6 +331,10 @@ people:
       role: "Source Material"
       name: "Lynn Riggs"
       person_id: "70467"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director"
       name: "Daniel Fish"
@@ -329,6 +363,10 @@ people:
       role: "Artistic Director, Circle in the Square Theatre and Theatre School"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Original choreography by"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "sound designer"
       name: "Drew Levy"
@@ -405,6 +443,62 @@ people:
       role: "Original Props Designer"
       name: "Noah Mease"
       person_id: "pbp-noahmease"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Laura Jellinek"
+      person_id: "64939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Terese Wadden"
+      person_id: "103464"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Scott Zielinski"
+      person_id: "99093"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Joshua Thorson"
+      person_id: "60377"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank J. Oliva"
+      person_id: "pbp-frankjoliva"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Sam Lerner"
+      person_id: "pbp-samlerner"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Nick Graci"
+      person_id: "pbp-nickgraci"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
   producers:
     - role: "producer"
       name: "Summerscape"
@@ -469,6 +563,30 @@ people:
     - role: "Associate Producer"
       name: "Tanninger Entertainment"
       person_id: "pbp-tanningerentertainment"
+    - role: "Producer"
+      name: "Barbara Manocherian & Carl Moellenberg"
+      person_id: "ibdbp-barbaramanocheriancarlmoellenberg"
+    - role: "Producer"
+      name: "Mickey Liddell & Robert Ahrens"
+      person_id: "ibdbp-mickeyliddellrobertahrens"
+    - role: "Producer"
+      name: "BSL Enterprises & MagicSpace Entertainment"
+      person_id: "ibdbp-bslenterprisesmagicspaceentertainment"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "T. Narang/ZKM Media"
+      person_id: "ibdbp-tnarangzkmmedia"
+    - role: "Producer"
+      name: "Tamar Climan"
+      person_id: "102973"
+    - role: "Producer"
+      name: "Bard Summerscape"
+      person_id: "ibdbp-bardsummerscape"
+    - role: "Associate Producer"
+      name: "Square+1+Theatrics"
+      person_id: "100717"
   crew:
     - role: "Casting"
       name: "Telsey + Company"
@@ -518,6 +636,21 @@ people:
     - role: "General Manager, Circle in the Square"
       name: "Susan Frankel"
       person_id: "pbp-susanfrankel"
+    - role: "Circle in the Square Theatre General Manager"
+      name: "Cheryl Dennis"
+      person_id: "17497"
+    - role: "Production Stage Manager"
+      name: "James D Latus"
+      person_id: "51382"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Casting"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra:
     - instrument: "Accordian/Drums"
       performer: "Nathan Koci"
@@ -546,6 +679,14 @@ people:
     - instrument: "Bass"
       performer: "Eleonore Oppenheim"
       person_id: "pbp-eleonoreoppenheim"
+      chair: null
+    - instrument: "Additional Guitar Arrangements"
+      performer: "Damon Daunno"
+      person_id: "20586"
+      chair: null
+    - instrument: "Accordion/Drums"
+      performer: "Nathan Koci"
+      person_id: "83927"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1222,6 +1363,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Laurey Williams; Ado Annie; Gertie Cummings | Chelsea Lee Williams | Understudy/Swing |
 | Laurey Williams; Ado Annie; Lead Dancer | Sasha Hutchings | Understudy/Swing |
 | Lead Dancer | Demetia Hopkins Greene | Understudy/Swing |
+| Will Parker, Jud Fry, Ali Hakim, Mike | Luke Marinkovich | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1239,10 +1381,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Nathan Koci |
+| Additional vocal arrangements by | Nathan Koci |
 | Assistant Conductor | Michael Bellar |
+| Composer | Richard Rodgers |
 | Conductor | Nathan Koci |
+| Lyricist | Oscar Hammerstein II |
 | Music Director | Nathan Koci |
+| Musical Director | Nathan Koci |
+| Musical Supervisor | Daniel Kluger |
 | Orchestrations | Daniel Kluger |
+| Orchestrator | Daniel Kluger |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | music director | Nathan Koci |
@@ -1257,6 +1405,7 @@ No guest appearances recorded.
 | Choreographer | John Heginbotham |
 | Director | Daniel Fish |
 | Original Choreographer | Agnes de+Mille |
+| Original choreography by | Agnes de+Mille |
 | choreographer | John Heginbotham |
 | director | Daniel Fish |
 
@@ -1264,18 +1413,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rachel Townsend |
 | Assistant Costume Designer | Rachel Townsend |
+| Associate Costume Design | Justin Hall |
 | Associate Costume Designer | Justin Hall |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Projection Design | Nick Graci |
 | Associate Projection Designer | Nick Graci |
+| Associate Scenic Design | Frank J. Oliva, Grace Laubacher |
 | Associate Scenic Designer | Frank J. Oliva, Grace Laubacher |
+| Associate Sound Design | Sam Lerner |
 | Associate Sound Designer | Sam Lerner |
 | Costume Design | Terese Wadden |
+| Costume Designer | Terese Wadden |
 | Lighting Design | Scott Zielinski |
+| Lighting Designer | Scott Zielinski |
+| Make-up Designer | Anne Ford Coates |
 | Original Props Designer | Noah Mease |
 | Projection Design | Joshua Thorson |
+| Projection Designer | Joshua Thorson |
 | Scenic Design | Lee Jellinek |
+| Scenic Designer | Laura Jellinek |
 | Sound Design | Drew Levy |
+| Sound Designer | Drew Levy |
+| Wig Designer | Anne Ford Coates |
 | Wig and Makeup Designer | Anne Ford Coates |
 | costume designer | Terese Wadden |
 | lighting designer | Scott Zielinski |
@@ -1287,9 +1449,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Tanninger Entertainment |
+| Associate Producer | Square+1+Theatrics, Tanninger Entertainment |
 | Consulting Producer | Tamar Climan |
-| Producer | Abigail Disney, Araca/IPN, BSL Enterprises &amp; Magicspace Entertainment, Barbara Manocherian &amp; Carl Moellenberg, Bard Fisher/R. Gold, Berlind Productions, Cornice Productions, David Mirvish, Eva Price, James L Nederlander, John Gore Organization, LAMF/J. Geller, Level Forward, Mickey Liddell &amp; Robert Ahrens, St. Ann's Warehouse, T. Narang &amp; ZKM Media, The RFBV Group |
+| Producer | Abigail Disney, Araca/IPN, BSL Enterprises & MagicSpace Entertainment, BSL Enterprises &amp; Magicspace Entertainment, Barbara Manocherian & Carl Moellenberg, Barbara Manocherian &amp; Carl Moellenberg, Bard Fisher/R. Gold, Bard Summerscape, Berlind Productions, Cornice Productions, David Mirvish, Eva Price, James L Nederlander, John Gore Organization, LAMF/J. Geller, Level Forward, Mickey Liddell & Robert Ahrens, Mickey Liddell &amp; Robert Ahrens, St. Ann's Warehouse, T. Narang &amp; ZKM Media, T. Narang/ZKM Media, Tamar Climan, The John Gore Organization, The RFBV Group |
 | associate producer | Square+1+Theatrics |
 | producer | Summerscape |
 
@@ -1300,14 +1462,15 @@ No guest appearances recorded.
 | Advertising | RPM |
 | Assistant Company Manager | Christine O'Connell |
 | Assistant Stage Manager | Veronica Lee |
-| Casting | Adam Caldwell, Telsey + Company, William Cantler |
+| Casting | Adam Caldwell, Adam Caldwell, CSA, Telsey + Company, William Cantler, William Cantler CSA |
+| Circle in the Square Theatre General Manager | Cheryl Dennis |
 | Company Manager | Jason Haft |
 | General Manager | RCI Theatricals |
 | General Manager, Circle in the Square | Susan Frankel |
 | General Press Representative | DKC/O&amp;M |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alana Karpoff, Pete Sanders, Rick Miramontez |
-| Production Stage Manager | James Latus |
+| Press Representative | Alana Karpoff, DKC/O&M, Pete Sanders, Rick Miramontez |
+| Production Stage Manager | James D Latus, James Latus |
 | Stage Manager | Jason Kaiser |
 
 ## Orchestra
@@ -1315,6 +1478,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Accordian/Drums | Nathan Koci |
+| Accordion/Drums | Nathan Koci |
+| Additional Guitar Arrangements | Damon Daunno |
 | Banjo | Hilary Hawke |
 | Bass | Eleonore Oppenheim |
 | Cello | Leah Coloff |
@@ -1413,5 +1578,6 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oklahoma-520829): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -597,6 +597,14 @@ people:
       role: "Incidental Music"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "Writer"
       name: "Robert E Sherwood"
@@ -691,6 +699,38 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Make-Up Design"
+      name: "Edward Jackson"
+      person_id: "28016"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Guy Sherman"
+      person_id: "42374"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Edward Jackson"
       person_id: "28016"
   producers:
@@ -946,10 +986,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1086,7 +1126,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Robert Waldman |
+| Incidental music by | Robert Waldman |
 | Music Orchestrations | Robert Waldman |
+| Music orchestrated by | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
@@ -1106,12 +1148,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Make-Up Design | Edward Jackson |
+| Make-up Designer | Edward Jackson |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation, Guy Sherman |
+| Sound Designer | Aural Fixation, Guy Sherman |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | hair designer | Angela Gari |
 | lighting designer | Beverly Emmons |
@@ -1219,6 +1268,7 @@ Abraham Lincoln's journey from unremarkable Illinois businessman to president of
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Abe Lincoln in Illinois (play)](https://en.wikipedia.org/wiki/Abe_Lincoln_in_Illinois_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/abe-lincoln-in-illinois-vivian-beaumont-theatre-vault-0000011244): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/abe-lincoln-in-illinois-4589): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

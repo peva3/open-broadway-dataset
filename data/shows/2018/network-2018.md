@@ -281,6 +281,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Eric Sleichim"
+      person_id: "31255"
     - department: "direction"
       role: "director"
       name: "Ivo van Hove"
@@ -303,6 +307,10 @@ people:
       person_id: "104739"
     - department: "direction"
       role: "Marketing Director/Associate Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - department: "direction"
+      role: "Marketing Director"
       name: "Eric Schnall"
       person_id: "31247"
     - department: "design"
@@ -367,6 +375,50 @@ people:
       person_id: "pbp-alextwiselton"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Costume Designer"
+      name: "An D'Huys"
+      person_id: "4462"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jan Versweyveld"
+      person_id: "52437"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Eric Sleichim"
+      person_id: "31255"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Atkinson"
+      person_id: "87436"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Twiselton"
+      person_id: "pbp-alextwiselton"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Heather Neil"
+      person_id: "pbp-heatherneil"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Josh Samuels"
       person_id: "60325"
   producers:
@@ -478,6 +530,27 @@ people:
     - role: "Executive Producer"
       name: "Tim Levy"
       person_id: "104963"
+    - role: "Producer"
+      name: "The National Theatre"
+      person_id: "ibdbp-thenationaltheatre"
+    - role: "Producer"
+      name: "Falkenstein-Grant"
+      person_id: "ibdbp-falkensteingrant"
+    - role: "Producer"
+      name: "GHF Productions"
+      person_id: "ibdbp-ghfproductions"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Moellenberg-Hornos"
+      person_id: "ibdbp-moellenberghornos"
+    - role: "Producer NT America"
+      name: "Franki De La Vega"
+      person_id: "36123"
+    - role: "Associate Producer"
+      name: "Eric Schnall"
+      person_id: "31247"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -521,6 +594,15 @@ people:
     - role: "Press Representative"
       name: "Lauren Duffy"
       person_id: "pbp-laurenduffy"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -900,10 +982,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -996,7 +1078,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Eric Sleichim |
 
 ## Direction and Choreography
 
@@ -1005,6 +1089,7 @@ No music credits recorded.
 | Associate Director | Daniel Raggett |
 | Director | Ivo van Hove |
 | Fight Director | Thomas Schall |
+| Marketing Director | Eric Schnall |
 | Marketing Director/Associate Producer | Eric Schnall |
 | Resident Director | David Ruttura |
 | director | Ivo van Hove |
@@ -1013,16 +1098,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Heather Neil |
 | Assistant Costume Designer | Heather Neil |
+| Assistant Sound Design | Josh Samuels |
 | Assistant Sound Designer | Josh Samuels |
 | Assistant Video Designer | Christine Franzen |
+| Associate Costume Design | Rachel Townsend |
 | Associate Costume Designer | Rachel Townsend |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Paul Atkinson |
 | Associate Scenic Designer | Paul Atkinson |
+| Associate Sound Design | Alex Twiselton, Chris Cronin |
 | Associate Sound Designer | Alex Twiselton, Christopher Cronin |
 | Associate Video Designer | Christopher Ash |
 | Costume Design | An D'Huys |
+| Costume Designer | An D'Huys |
+| Lighting Designer | Jan Versweyveld |
 | Scenic & Lighting Design | Jan Versweyveld |
+| Scenic Designer | Jan Versweyveld |
+| Sound Designer | Eric Sleichim |
 | U.K. Production Associate Lighting Designer | Marc Williams |
 | costume designer | An D'Huys |
 | scenic and lighting designer | Jan Versweyveld |
@@ -1033,8 +1128,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Eric Schnall |
 | Executive Producer | Tim Levy |
-| Producer | Alexander "Sandy" Marshall, Annapurna Theatre, Blanshay-Yonover, Catherine Schreiber, Catwenjam Productions, Cynthia Stroum, David Binder, David Luff, David Mirvish, Delman Whitney, Diana DiMenna, Eric Falkenstein/Suzanne Grant, Glass Half Full Productions, Hagemann Rosenthal Associates, Harris Rubin Productions, Hornos • Moellenberg, Jayne Baron Sherman, John Gore Organization, Ken Schur, Koenigsberg-Fan, Kors Le Pere Theatricals LLC, Lee Menzies, National Theatre, Patrick Catullo, Patrick Myles, R.H.M.-Jonathan Reinis, Ros Povey, Sharon Karmazin, Stephanie P McClelland, The Shubert Organization, TulchinBartner Productions, Zeilinger Productions |
+| Producer | Alexander "Sandy" Marshall, Annapurna Theatre, Blanshay-Yonover, Catherine Schreiber, Catwenjam Productions, Cynthia Stroum, David Binder, David Luff, David Mirvish, Delman Whitney, Diana DiMenna, Eric Falkenstein/Suzanne Grant, Falkenstein-Grant, GHF Productions, Glass Half Full Productions, Hagemann Rosenthal Associates, Harris Rubin Productions, Hornos • Moellenberg, Jayne Baron Sherman, John Gore Organization, Ken Schur, Koenigsberg-Fan, Kors Le Pere Theatricals LLC, Lee Menzies, Moellenberg-Hornos, National Theatre, Patrick Catullo, Patrick Myles, R.H.M.-Jonathan Reinis, Ros Povey, Sharon Karmazin, Stephanie P McClelland, The John Gore Organization, The National Theatre, The Shubert Organization, TulchinBartner Productions, Zeilinger Productions |
+| Producer NT America | Franki De La Vega |
 | Producer, NT America | Franki De La Vega |
 | associate producer | Dean Stolber |
 | producer | "i" Theatre |
@@ -1048,8 +1145,10 @@ No music credits recorded.
 | Assistant Stage Manager | Raynelle Wright, Sherry Cohen |
 | Casting | Telsey + Company |
 | Company Manager | Eduardo Castro |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Timothy R Semon |
 | general manager | Bespoke Theatricals |
 
@@ -1126,6 +1225,7 @@ The plot closely follows that of the 1976 film but uses stage devices and audio 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Network (play)](https://en.wikipedia.org/wiki/Network_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/network-519334): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

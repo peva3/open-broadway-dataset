@@ -295,6 +295,18 @@ people:
       role: "Lighting Design"
       name: "Albert Alloy"
       person_id: "1997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jacques Noel"
+      person_id: "51032"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jacques Noel"
+      person_id: "51032"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Albert Alloy"
+      person_id: "1997"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -324,6 +336,12 @@ people:
     - role: "Press Representative"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Production Stage Manager"
+      name: "Neil Hartley"
+      person_id: "84128"
+    - role: "Press Representative"
+      name: "James D Proctor"
+      person_id: "51383"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,8 +488,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jacques Noel |
+| Costume Designer | Jacques Noel |
 | Lighting Design | Albert Alloy |
+| Lighting Designer | Albert Alloy |
 | Scenic Design | Jacques Noel |
+| Scenic Designer | Jacques Noel |
 | costume designer | Jacques Noel |
 | lighting designer | Albert Alloy |
 
@@ -487,8 +508,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press | James D Proctor |
-| Press Representative | Merle Debuskey |
-| Production Stage Manager | Neil C Hartley |
+| Press Representative | James D Proctor, Merle Debuskey |
+| Production Stage Manager | Neil C Hartley, Neil Hartley |
 | Stage Manager | Ben Janney |
 | press representative | James D Proctor |
 | production stage manager | Neil Hartley |
@@ -537,3 +558,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-good-soup-2191): opening-night credits, orchestra and understudies.

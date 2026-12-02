@@ -98,6 +98,10 @@ people:
       role: "Writer"
       name: "AR Gurney"
       person_id: "429"
+    - department: "writing"
+      role: "Writer"
+      name: "A. R. Gurney, Jr."
+      person_id: "ibdbp-argurneyjr"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -133,7 +137,23 @@ people:
     - department: "design"
       role: "Ms. Worth's Hair Design"
       name: "Paul Huntley Productions, Inc."
-      person_id: "pbp-paulhuntleyproductionsinc"
+      person_id: "ibdbp-paulhuntleyproductionsinc"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Ms. Worth's hair designed by"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "ibdbp-paulhuntleyproductionsinc"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -363,9 +383,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Ms. Worth's Hair Design | Paul Huntley Productions, Inc. |
+| Ms. Worth's hair designed by | Paul Huntley Productions, Inc. |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Jane Greenwood |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Oliver Smith |
@@ -449,4 +473,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Golden Age (Nowra play)](https://en.wikipedia.org/wiki/The_Golden_Age_%28Nowra_play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-golden-age-4461): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

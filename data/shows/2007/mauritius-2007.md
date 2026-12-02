@@ -120,6 +120,10 @@ people:
       role: "Playwright"
       name: "Theresa Rebeck"
       person_id: "104260"
+    - department: "writing"
+      role: "Writer"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "mtc acting artistic director (2007-08 season)"
       name: "Daniel Sullivan"
@@ -192,6 +196,18 @@ people:
       role: "Associate Artistic Director/Production"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Associate Art Director of Programming"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -272,6 +288,30 @@ people:
       role: "Assistant Sound Design"
       name: "Matthew O'Hare"
       person_id: "76746"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Make-Up Design by"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -349,6 +389,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "MTC General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -558,6 +604,9 @@ No guest appearances recorded.
 | Huntington Theatre Company Managing Director | Michael Maso |
 | MTC Acting Artistic Director 2007-08 Season | Daniel Sullivan |
 | MTC Artistic Director | Lynne Meadow |
+| MTC Associate Art Director of Programming | Paige Evans |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jill Turner Lloyd |
 | associate director | Mark Schneider |
 | director | Doug Hughes |
 | fight director | Rick Sordelet |
@@ -574,12 +623,17 @@ No guest appearances recorded.
 | Assistant Lighting Design | Paul Hackenmueller |
 | Assistant Scenic Design | Yoshinori Tanokura |
 | Assistant Sound Design | Matthew O'Hare |
-| Associate Lighting Design | Philip S Rosenberg |
+| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
 | Associate Sound Design | Jill Bc Du Boff |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
+| Hair and Make-Up Design by | Randy Houston Mercer |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-up Design | Randy Houston Mercer |
+| Original Music and Sound Design by | David Van+Tieghem |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | David Van+Tieghem |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Court Watson |
@@ -607,7 +661,8 @@ No guest appearances recorded.
 | Company Manager | Seth Shepsle |
 | General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz, Steven Padla |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Heath Schwartz, Steven Padla |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
@@ -684,5 +739,6 @@ Following their mother's death, two half-sisters inherit a stamp collection that
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mauritius (play)](https://en.wikipedia.org/wiki/Mauritius_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mauritius-biltmore-theatre-vault-0000001513): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mauritius-462265): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

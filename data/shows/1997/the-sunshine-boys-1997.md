@@ -136,6 +136,10 @@ people:
       role: "Playwright"
       name: "Neil Simon"
       person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
@@ -188,6 +192,22 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -268,6 +288,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Press Representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -578,9 +607,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Kirk Bookman |
+| Lighting Designer | Kirk Bookman |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Noel Taylor |
 | lighting designer | Kirk Bookman |
 | scenic designer | James Noone |
@@ -601,13 +634,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Mitchell Erickson |
 | Casting | Deborah Brown |
 | Company Manager | Rick Shulman |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | SpringerChicoine Public Relations |
-| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Shameka Lawrence, Susan Chicoine |
+| Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Shameka Lawrence, SpringerChicoine Public Relations, Susan Chicoine |
 | Production Stage Manager | Anita Ross |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mitchell Erickson |
@@ -680,5 +713,6 @@ Neil Simon was inspired by two venerable vaudeville teams. The longevity of "Lew
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sunshine Boys](https://en.wikipedia.org/wiki/The_Sunshine_Boys) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sunshine-boys-lyceum-theatre-vault-0000007098): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-sunshine-boys-4765): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

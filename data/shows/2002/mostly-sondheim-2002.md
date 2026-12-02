@@ -130,6 +130,12 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "LCT General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
   orchestra:
     - instrument: "bass"
       performer: "Jon Burr"
@@ -382,12 +388,13 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Assistant Company Manager | Josh Lowenthal |
 | Company Manager | Gillian Roth |
 | LCT Associate General Manager | Adam Siegel |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
+| LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Evan Ensign |
 | assistant company manager | Josh Lowenthal |
@@ -465,5 +472,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/mostly-sondheim-vivian-beaumont-theatre-vault-0000011226): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mostly-sondheim-13311): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

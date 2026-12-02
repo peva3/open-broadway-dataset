@@ -451,6 +451,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Charles Condomine"
+      performer: "Lawrence Keith"
+      person_id: "65329"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -486,10 +492,42 @@ people:
       role: "Dance Music"
       name: "Billy Goldenberg"
       person_id: "11523"
+    - department: "music"
+      role: "Composer"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Composer"
+      name: "Timothy Gray"
+      person_id: "105059"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Lyricist"
+      name: "Timothy Gray"
+      person_id: "105059"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harry Zimmerman"
+      person_id: "44532"
+    - department: "music"
+      role: "Dance music by"
+      name: "William Goldenberg"
+      person_id: "110690"
     - department: "writing"
       role: "source material (based on play)"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Timothy Gray"
+      person_id: "105059"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Danny Daniels"
@@ -506,6 +544,10 @@ people:
       role: "Musical Staging"
       name: "Danny Daniels"
       person_id: "21155"
+    - department: "direction"
+      role: "Managing Director of Alvin Theatre"
+      name: "Lester Osterman"
+      person_id: "66856"
     - department: "design"
       role: "wig designer"
       name: "Ira Senz"
@@ -550,6 +592,30 @@ people:
       role: "Wig Design"
       name: "Ira Senz"
       person_id: "48371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Ira Senz"
+      person_id: "48371"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Tolbutt"
+      person_id: "50708"
   producers:
     - role: "producer"
       name: "Lester Osterman"
@@ -566,6 +632,9 @@ people:
     - role: "Original Producer"
       name: "On-Stage"
       person_id: "pbp-onstage"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "stage manager"
       name: "Bruce Laffey"
@@ -625,6 +694,9 @@ people:
       name: "George Spelvin"
       person_id: "39424"
     - role: "General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "General Manager of Alvin Theatre"
       name: "Richard Horner"
       person_id: "92828"
   orchestra: []
@@ -925,6 +997,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Charles Condomine | Larry Keith | Understudy/Swing |
+| Charles Condomine | Lawrence Keith | Understudy/Swing |
 | Dr. Bradman | Robert Lenn | Understudy/Swing |
 | Edith | Jacqueline Maria | Understudy/Swing |
 | Elvira | Iva Withers | Understudy/Swing |
@@ -952,7 +1025,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Rudolph Bennett |
+| Composer | Hugh Martin, Timothy Gray |
 | Dance Music | Billy Goldenberg |
+| Dance music by | William Goldenberg |
+| Lyricist | Hugh Martin, Timothy Gray |
+| Music orchestrated by | Harry Zimmerman |
 | Musical Director | Fred Werner |
 | Orchestrator | Harry Zimmerman |
 | assistant conductor | Rudolph Bennett |
@@ -965,6 +1042,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Noel Coward |
+| Managing Director of Alvin Theatre | Lester Osterman |
 | Musical Staging | Danny Daniels |
 | choreographer (musical staging) | Danny Daniels |
 | director | Noel Coward |
@@ -974,11 +1052,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Hair Stylist | Phil Leto |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robert Fletcher |
+| Scenic Designer | Robert Fletcher |
 | Sound Design | Jack Tolbutt |
+| Sound Designer | Jack Tolbutt |
 | Wig Design | Bob Kelly, Ira Senz |
+| Wig Designer | Bob Kelly, Ira Senz |
 | costume designer | Robert Fletcher |
 | lighting designer | Jules Fisher |
 | sound designer | Jack Tolbutt |
@@ -989,7 +1072,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | On-Stage |
-| Producer | Lester Osterman Jr., Richard Horner, Robert Fletcher |
+| Producer | Lester Osterman, Lester Osterman Jr., Richard Horner, Robert Fletcher |
 | producer | Lester Osterman |
 
 ## Stage Crew
@@ -1001,6 +1084,7 @@ No guest appearances recorded.
 | Associate Stage Manager | Bruce Laffey |
 | Casting | Nicholas Gray |
 | General Manager | Richard Horner |
+| General Manager of Alvin Theatre | Richard Horner |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press Representative | Leo Stern |
 | Production Manager | Jose Véga |
@@ -1088,4 +1172,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Spirits (musical)](https://en.wikipedia.org/wiki/High_Spirits_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/high-spirits-alvin-theatre-vault-0000000895): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/high-spirits-3061): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

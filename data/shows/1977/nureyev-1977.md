@@ -148,6 +148,18 @@ people:
       role: "Conductor"
       name: "Stanley Sussman"
       person_id: "100966"
+    - department: "music"
+      role: "Composer"
+      name: "Arnold Schoenberg"
+      person_id: "6742"
+    - department: "music"
+      role: "Composer"
+      name: "Gustav Mahler"
+      person_id: "pbp-gustavmahler"
+    - department: "music"
+      role: "Composer"
+      name: "George Delerue"
+      person_id: "pbp-georgedelerue"
     - department: "direction"
       role: "choreographer (act iii - \"the lesson\")"
       name: "Flemming Flindt"
@@ -172,6 +184,10 @@ people:
       role: "Choreographer (Act III - \"The Lesson\")"
       name: "Flemming Flindt"
       person_id: "33805"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Glen Tetley"
+      person_id: "40937"
     - department: "design"
       role: "costume designer (act iii - \"the lesson\")"
       name: "Bernard Dayde"
@@ -225,6 +241,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Sheila Porter"
+      person_id: "99650"
   orchestra:
     - instrument: "cello"
       performer: "George Koutzen"
@@ -397,6 +416,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arnold Schoenberg, George Delerue, Gustav Mahler |
 | Conductor | Stanley Sussman |
 | composer | Arnold Schoenberg |
 | conductor | Stanley Sussman |
@@ -405,6 +425,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Glen Tetley |
 | Choreographer (Act I - "Pierrot Lunaire") | Glen Tetley |
 | Choreographer (Act II - "Songs of a Wayfarer") | Maurice Béjart |
 | Choreographer (Act III - "The Lesson") | Flemming Flindt |
@@ -435,6 +456,7 @@ No guest appearances recorded.
 | Advertising | Lawrence Weiner And Associates, Norman Weiner |
 | Company Manager | Jerry Livengood |
 | Press | Sheila Porter |
+| Press Representative | Sheila Porter |
 | Production Manager | TAG Foundation, Ltd. |
 | advertising | Norman Weiner |
 | company manager | Jerry Livengood |
@@ -509,3 +531,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/nureyev-13287): opening-night credits, orchestra and understudies.

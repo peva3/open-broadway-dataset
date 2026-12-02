@@ -224,6 +224,18 @@ people:
       role: "Lighting Design"
       name: "Ron Wallace"
       person_id: "95705"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ron Wallace"
+      person_id: "95705"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -241,6 +253,12 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -530,10 +548,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -623,8 +641,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Gunter |
+| Costume Designer | John Gunter |
 | Lighting Design | Ron Wallace |
+| Lighting Designer | Ron Wallace |
 | Scenic Design | John Gunter |
+| Scenic Designer | John Gunter |
 | lighting designer | Ron Wallace |
 | scenic designer | John Gunter |
 
@@ -633,7 +654,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Hildy Parks, Roy A Somlyo |
-| Producer | Alexander H Cohen |
+| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
 | producer | Alexander H Cohen |
 | producer (co-producer) | Roy A Somlyo |
 | producer (in association with) | Edward L Schuman |
@@ -724,5 +745,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Comedians (play)](https://en.wikipedia.org/wiki/Comedians_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/comedians-3875): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

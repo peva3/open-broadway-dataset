@@ -232,6 +232,30 @@ people:
       role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Hudson"
+      person_id: "92832"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Richard Hudson"
+      person_id: "92832"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Juliet Polcsa"
+      person_id: "61284"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Scott Zelinski"
+      person_id: "ibdbp-scottzelinski"
   producers:
     - role: "producer"
       name: "Stuart Ostrow"
@@ -285,6 +309,18 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -561,10 +597,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -653,10 +689,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Juliet Polcsa |
+| Assistant Lighting Design | Scott Zelinski |
 | Costume Design | Richard Hudson |
+| Costume Designer | Richard Hudson |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Richard Hudson |
+| Scenic Designer | Richard Hudson |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Richard Hudson |
 | lighting designer | Jennifer Tipton |
 | sound designer | Peter Fitzgerald |
@@ -673,11 +715,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Grey Entertainment, Inc. |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Wendy Orshan |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Springer Associates PR |
-| Production Stage Manager | Robert L Borod |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
+| Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Glen Gardali |
 | advertising | Grey Entertainment & Media |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -759,6 +801,7 @@ A vulgar street performer and a high-minded playwright compete for favors in the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Bête (play)](https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-bete-eugene-oneill-theatre-vault-0000004703): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-bete-4629): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

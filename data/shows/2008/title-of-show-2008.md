@@ -108,8 +108,20 @@ people:
       role: "Vocal Arrangements"
       name: "Larry Pressgrove"
       person_id: "64775"
+    - department: "music"
+      role: "Composer"
+      name: "Jeff Bowen"
+      person_id: "54144"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jeff Bowen"
+      person_id: "54144"
     - department: "writing"
       role: "bookwriter"
+      name: "Hunter Bell"
+      person_id: "47801"
+    - department: "writing"
+      role: "Book Writer"
       name: "Hunter Bell"
       person_id: "47801"
     - department: "direction"
@@ -184,6 +196,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Craig Stelzenmuller"
       person_id: "19997"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Chase Tyler"
+      person_id: "17436"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Barber"
+      person_id: "21519"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nick Borisjuk"
+      person_id: "84646"
   producers:
     - role: "associate producer"
       name: "Tom Smedes"
@@ -227,6 +275,12 @@ people:
     - role: "Associate Producer"
       name: "Tom Smedes"
       person_id: "105618"
+    - role: "Associate Producer"
+      name: "Sara Katz"
+      person_id: "ibdbp-sarakatz"
+    - role: "Associate Producer"
+      name: "LAMS Productions"
+      person_id: "ibdbp-lamsproductions"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -285,6 +339,15 @@ people:
     - role: "Advertising/Website Design"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Company Manager"
+      name: "Alexandra Gushin Agosta"
+      person_id: "2749"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Piano"
       performer: "Larry Pressgrove"
@@ -490,6 +553,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jeff Bowen |
+| Lyricist | Jeff Bowen |
 | Musical Director | Larry Pressgrove |
 | Vocal Arrangements | Jeff Bowen, Larry Pressgrove |
 | composer | Jeff Bowen |
@@ -507,13 +572,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Craig Stelzenmuller |
 | Assistant Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Design | David Barber |
 | Associate Scenic Designer | David Barber |
+| Associate Sound Design | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Co-Lighting Design | Jason Kantrowitz, Ken Billington |
 | Costume Design | Chase Tyler |
+| Costume Designer | Chase Tyler |
+| Lighting Designer | Jason Kantrowitz, Ken Billington |
 | Scenic Design | Neil Patel |
+| Scenic Designer | Neil Patel |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant lighting designer | Craig Stelzenmuller |
 | associate scenic designer | David Barber |
 | associate sound designer | Nick Borisjuk |
@@ -526,7 +598,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Heather Provost, Jaimie Mayer, LAMS Productions, Inc., Rachel Helson, Sara Mercer, Tom Smedes |
+| Associate Producer | Heather Provost, Jaimie Mayer, LAMS Productions, LAMS Productions, Inc., Rachel Helson, Sara Katz, Sara Mercer, Tom Smedes |
 | Producer | Jeffrey Seller, Kevin McCollum, Kris Stewart, Laura Camien, Roy Miller, Vineyard Theatre |
 | associate producer | Tom Smedes |
 | producer | Vineyard Theatre |
@@ -535,13 +607,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising/Website Design | SpotCo |
 | Casting | Telsey + Company |
-| Company Manager | Alexandra Agosta |
+| Company Manager | Alexandra Agosta, Alexandra Gushin Agosta |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Sam+Rudy+Media+Relations |
 | Marketing | Scott A Moore |
-| Press Representative | Dale R. Heller, Robert Lasko, Sam Rudy |
+| Press Representative | Dale R. Heller, Robert Lasko, Sam Rudy, Sam+Rudy+Media+Relations |
 | Production Stage Manager | Martha Donaldson |
 | Stage Manager | Tom Reynolds |
 | advertising | Inc. Spotco |
@@ -624,5 +697,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/title-of-show-478457): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

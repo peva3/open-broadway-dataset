@@ -122,6 +122,10 @@ people:
       role: "Playwright"
       name: "Martin McDonagh"
       person_id: "75316"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "director"
       name: "John Crowley"
@@ -210,6 +214,46 @@ people:
       role: "Assistant Scenic Designer"
       name: "Lauren Alvarez"
       person_id: "65057"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Original Music & Sound Design by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
   producers:
     - role: "associate producer"
       name: "Erich Jungwirth"
@@ -250,6 +294,9 @@ people:
     - role: "Associate Producer"
       name: "Richard Jordan"
       person_id: "92859"
+    - role: "Producer"
+      name: "Ostar"
+      person_id: "ibdbp-ostar"
   crew:
     - role: "company manager"
       name: "Beverly Edwards"
@@ -311,6 +358,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Maggie Brohn"
+      person_id: "71617"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra:
     - instrument: "Guitarist"
       performer: "Brien Brannigan"
@@ -510,10 +572,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -592,16 +654,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
+| Associate Costume Design | Valerie Marcus Ramshur |
 | Associate Costume Designer | Valerie Marcus Ramshur |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Design | Antje Ellermann |
 | Associate Scenic Designer | Antje Ellermann |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Scott Pask |
+| Costume Designer | Scott Pask |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Original Music & Sound Design | David Van+Tieghem |
+| Original Music & Sound Design by | David Van+Tieghem |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | assistant scenic designer | Lauren Alvarez |
 | associate costume designer | Valerie Marcus Ramshur |
 | associate lighting designer | Jennifer Schriever |
@@ -617,7 +689,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Erich Jungwirth, Richard Jordan |
-| Producer | Carole Shorenstein Hays, Debra Black, Ostar Productions, Robert Fox, Roger Berlind, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
+| Producer | Carole Shorenstein Hays, Debra Black, Ostar, Ostar Productions, Robert Fox, Roger Berlind, Scott Rudin, Stephanie P McClelland, The Shubert Organization |
 | associate producer | Erich Jungwirth |
 | producer | Scott Rudin |
 | producer (in association with) | Jamie deRoyRachel Neuburger |
@@ -626,11 +698,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Company Manager | Steve Dow |
 | Casting | Jim Carnahan |
 | Company Manager | Beverly Edwards |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Maggie Brohn, Nina Lannan Associates |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Press Associate | Christine Olver |
 | Press Representative | Chris Boneau, Christine Olver, Susanne Tighe |
 | Production Stage Manager | Frank Lombardi |
 | Properties Coordinator | Kathy FabianPropstar |
@@ -715,6 +789,7 @@ The hapless, volatile Carmichael has searched tirelessly for his missing hand, s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Behanding in Spokane](https://en.wikipedia.org/wiki/A_Behanding_in_Spokane) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-behanding-in-spokane-gerald-schoenfeld-theatre-vault-0000009536): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-behanding-in-spokane-485319): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

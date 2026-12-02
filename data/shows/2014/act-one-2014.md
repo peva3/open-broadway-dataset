@@ -366,6 +366,10 @@ people:
       role: "Playwright"
       name: "James Lapine"
       person_id: "51785"
+    - department: "writing"
+      role: "Writer"
+      name: "James Lapine"
+      person_id: "51785"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -410,6 +414,10 @@ people:
       role: "LCT Managing Director"
       name: "Adam Siegel"
       person_id: "824"
+    - department: "direction"
+      role: "LCT Director of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "scenic designer"
       name: "Beowulf Boritt"
@@ -462,6 +470,42 @@ people:
       role: "Associate Sound Designer"
       name: "Joshua Reid"
       person_id: "60369"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joshua Reid"
+      person_id: "60369"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -512,6 +556,24 @@ people:
     - role: "Advertising, Marketing, Digital"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Jessica Niebanck"
+      person_id: "55188"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Assistant Stage Manager"
+      name: "Christopher R Munnell"
+      person_id: "18137"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -784,10 +846,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -899,6 +961,7 @@ No guest appearances recorded.
 | Choreographer | Mimi Lieber |
 | Director | James Lapine |
 | Fight Director | Thomas Schall |
+| LCT Director of Casting | Daniel Swee |
 | LCT Director of Marketing | Linda Mason Ross |
 | LCT Executive Director of Development & Planning | Hattie K Jutagir |
 | LCT Managing Director | Adam Siegel |
@@ -911,15 +974,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Scenic Design | Alexis Distler |
 | Associate Set Designer | Alexis Distler |
+| Associate Sound Design | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
+| Hair and Wig Design by | Tom Watson |
 | Hair and Wig Designer | Tom Watson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-up Designer | Jon Carter |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume designer | Jane Greenwood |
 | lighting designer | Ken Billington |
 | scenic designer | Beowulf Boritt |
@@ -935,16 +1007,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising, Marketing, Digital | SpotCo |
 | Assistant Company Manager | Jessica Fried |
-| Assistant Stage Manager | Christopher Munnell, Janet Takami |
+| Assistant Stage Manager | Christopher Munnell, Christopher R Munnell, Janet Takami |
 | Casting | Daniel Swee |
 | Company Manager | Matthew Markoff |
-| General Press Representative | Philip+Rinaldi+Publicity |
+| General Manager | Jessica Niebanck |
+| General Press Representative | Philip Rinaldi, Philip+Rinaldi+Publicity |
 | LCT Associate General Manager | Meghan Lantzy |
 | LCT General Manager | Jessica Niebanck |
 | LCT Production Manager | Jeff Hamlin |
+| Marketing | SPOTCo, Inc. |
 | Press Representative | Amanda Kaus, Philip Rinaldi |
+| Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rick Steiger |
 | general manager | Jessica Niebanck |
 | general press representative | Philip Rinaldi |
@@ -1020,6 +1096,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Act One (play)](https://en.wikipedia.org/wiki/Act_One_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/act-one-494913): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

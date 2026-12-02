@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "Richard Alfieri"
       person_id: "92465"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Alfieri"
+      person_id: "92465"
     - department: "direction"
       role: "director"
       name: "Arthur Allan Seidelman"
@@ -102,6 +106,18 @@ people:
       role: "Choreographer"
       name: "Kay Cole"
       person_id: "62820"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Allan Seidelman"
+      person_id: "6817"
+    - department: "direction"
+      role: "Dances choreographed by"
+      name: "Kay Cole"
+      person_id: "62820"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jared Coseglia"
+      person_id: "53061"
     - department: "design"
       role: "costume designer"
       name: "Helen Butler"
@@ -152,6 +168,34 @@ people:
       person_id: "93587"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roy Christopher"
+      person_id: "96499"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helen Butler"
+      person_id: "45043"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tom Ruzika"
+      person_id: "105596"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Philip G Allen"
+      person_id: "89719"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Jim O'Donnell"
+      person_id: "55530"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rob Bevenger"
+      person_id: "93587"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Stephen Boulmetis"
       person_id: "101207"
   producers:
@@ -206,6 +250,9 @@ people:
     - role: "Original Producer"
       name: "The Coconut Grove Playhouse"
       person_id: "pbp-thecoconutgroveplayhouse"
+    - role: "Producer"
+      name: "Sight, Sound, and Action"
+      person_id: "ibdbp-sightsoundandaction"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -270,6 +317,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Additional casting by"
+      name: "Cindi Rush Casting"
+      person_id: "18260"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -424,8 +480,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jared Coseglia |
 | Choreographer | Kay Cole |
-| Director | Arthur A Seidelman |
+| Dances choreographed by | Kay Cole |
+| Director | Arthur A Seidelman, Arthur Allan Seidelman |
 | assistant to the director | Jared Coseglia |
 | choreographer | Kay Cole |
 | director | Arthur Allan Seidelman |
@@ -434,12 +492,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rob Bevenger |
 | Assistant Costume Designer | Rob Bevenger |
+| Assistant Lighting Design | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant to the Set Designer | Jim O'Donnell |
 | Costume Design | Helen Butler |
+| Costume Designer | Helen Butler |
 | Lighting Design | Tom Ruzika |
+| Lighting Designer | Tom Ruzika |
 | Scenic Design | Roy Christopher |
+| Scenic Designer | Roy Christopher |
 | Sound Design | Philip G Allen |
+| Sound Designer | Philip G Allen |
 | assistant costume designer | Rob Bevenger |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant to the set designer | Jim O'Donnell |
@@ -454,7 +519,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Etelvina Hutchins, Joseph M. Eastwood, Marilyn Gilbert, Nathan Rundlett, Scottie Held |
 | Original Producer | Geffen Playhouse, The Coconut Grove Playhouse |
-| Producer | Brantley M. Dunaway, Carolyn S. Chambers, Entpro Plays, Inc., Judy Arnold, Marcia Seligson, Patricia Greenwald, Rodger Hess, Sight, Sound, And Action, Ltd. |
+| Producer | Brantley M. Dunaway, Carolyn S. Chambers, Entpro Plays, Inc., Judy Arnold, Marcia Seligson, Patricia Greenwald, Rodger Hess, Sight, Sound, And Action, Ltd., Sight, Sound, and Action |
 | associate producer | Nathan Rundlett |
 | producer | Marcia Seligson |
 
@@ -462,13 +527,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Additional casting by | Cindi Rush Casting |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Cindi Rush Casting |
 | Company Manager | Laura Janik Cronin |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Juliana Hannett, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Juliana Hannett, Susanne Tighe |
 | Production Stage Manager | Jim Semmelman |
 | Stage Manager | Marci Glotzer |
 | advertising | Inc. Spotco |
@@ -536,4 +602,5 @@ Lily Harrison is a self-described "tight-arsed old biddy" living alone in St Pet
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Six Dance Lessons in Six Weeks](https://en.wikipedia.org/wiki/Six_Dance_Lessons_in_Six_Weeks) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/six-dance-lessons-in-six-weeks-13521): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

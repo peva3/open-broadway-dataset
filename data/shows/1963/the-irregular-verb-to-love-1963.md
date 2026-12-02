@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lucy Beckett"
+      performer: "Kathryn Hays"
+      person_id: "62632"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -130,6 +137,10 @@ people:
       role: "Costume Design"
       name: "Frank Thompson"
       person_id: "36014"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -156,6 +167,9 @@ people:
     - role: "Press Representative"
       name: "Phillip Bloom"
       person_id: "89896"
+    - role: "Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -247,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Felix Rankin | Cyril Ritchard |
 | Hedda Rankin | Claudette Colbert |
 | Lucy Beckett | Katherine Hays |
+| Lucy Beckett | Kathryn Hays |
 | Michael Vickers | William Kinsolving |
 | Mr. Andrikos | Roger C Carmel |
 | Mrs. Couter | Hilda Haynes |
@@ -283,6 +298,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Designer | Donald Oenslager |
 | Scenic Designer | Donald Oenslager |
 | costume designer | Frank Thompson |
@@ -300,7 +316,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Ben Washer, Phillip Bloom |
+| Press Representative | Ben Washer, Philip Bloom, Phillip Bloom |
 | Stage Manager | Ben Janney |
 | press representative | Ben Washer |
 | stage manager | Ben Janney |
@@ -348,3 +364,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-irregular-verb-to-love-ethel-barrymore-theatre-vault-0000004366): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-irregular-verb-to-love-3015): opening-night credits, orchestra and understudies.

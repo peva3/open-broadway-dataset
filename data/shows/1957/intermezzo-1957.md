@@ -137,6 +137,10 @@ people:
       role: "Incidental Music"
       name: "Francis Poulenc"
       person_id: "35064"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Francis Poulenc"
+      person_id: "35064"
     - department: "writing"
       role: "playwright"
       name: "Jean Giraudoux"
@@ -163,6 +167,14 @@ people:
       person_id: "77107"
     - department: "design"
       role: "Costume Design"
+      name: "Maurice Brianchon"
+      person_id: "77107"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Maurice Brianchon"
+      person_id: "77107"
+    - department: "design"
+      role: "Costume Designer"
       name: "Maurice Brianchon"
       person_id: "77107"
   producers:
@@ -212,6 +224,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Stage Manager"
+      name: "Marvin Krauss"
+      person_id: "ibdbp-marvinkrauss"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -338,6 +353,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Pierre Boulez |
 | Incidental Music | Francis Poulenc |
+| Incidental music by | Francis Poulenc |
 | composer (incidental music) | Francis Poulenc |
 
 ## Direction and Choreography
@@ -352,7 +368,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Maurice Brianchon |
+| Costume Designer | Maurice Brianchon |
 | Scenic Design | Maurice Brianchon |
+| Scenic Designer | Maurice Brianchon |
 | costume designer | Maurice Brianchon |
 
 ## Producing and Management
@@ -372,7 +390,7 @@ No guest appearances recorded.
 | Company Manager | James S Miller |
 | General Manager of Compagnie Renaud - Barrault | C. Leonard |
 | General Press Representative | Martin Feinstein |
-| Production Stage Manager | Marvin A Krauss |
+| Production Stage Manager | Marvin A Krauss, Marvin Krauss |
 | Stage Manager for Compagnie Renaud - Barrault | Jean Salerno |
 | advertising | Lawrence Weiner |
 | associate press representative | Michael Sweeley |
@@ -428,3 +446,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Intermezzo](https://en.wikipedia.org/wiki/Intermezzo) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/intermezzo-2615): opening-night credits, orchestra and understudies.

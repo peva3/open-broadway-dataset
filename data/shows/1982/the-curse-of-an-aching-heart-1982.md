@@ -206,6 +206,14 @@ people:
       role: "Incidental Music"
       name: "Claibe Richardson"
       person_id: "18307"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Claibe Richardson"
+      person_id: "18307"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bruce Pomahac"
+      person_id: "13234"
     - department: "writing"
       role: "playwright"
       name: "William Alfred"
@@ -262,6 +270,30 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Ms. Dunaway's wigs created by"
+      name: "Suga"
+      person_id: "ibdbp-suga"
   producers:
     - role: "producer"
       name: "David Weil"
@@ -330,6 +362,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "pbp-dorothyolimassociatesinc"
+    - role: "Assistant to the Company Manager"
+      name: "George Elmer"
+      person_id: "38675"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,7 +499,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Claibe Richardson |
+| Incidental music by | Claibe Richardson |
 | Music Orchestrations | Bruce Pomahac |
+| Music orchestrated by | Bruce Pomahac |
 | composer (incidental music) | Claibe Richardson |
 | orchestrator | Bruce Pomahac |
 
@@ -471,10 +517,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
+| Ms. Dunaway's wigs created by | Suga |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | David Rapkin |
+| Sound Designer | David Rapkin |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Nancy Potts |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -494,11 +546,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Mary E Baird |
+| Assistant to the Company Manager | George Elmer |
 | Casting | Johnson Liff Associates |
-| General Manager | Dorothy Olim |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Franklin Keysar |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Mary E Baird |
@@ -552,3 +605,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-curse-of-an-aching-heart-4157): opening-night credits, orchestra and understudies.

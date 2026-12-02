@@ -414,6 +414,42 @@ people:
       role: "Assistant Sound Design"
       name: "Robert Kaplowitz"
       person_id: "94328"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Frank Champa"
+      person_id: "35295"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (by special arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -475,6 +511,9 @@ people:
     - role: "Associate Producer"
       name: "Debbie Bisno"
       person_id: "22628"
+    - role: "Producer"
+      name: "Manocherian / Leve / Boyett"
+      person_id: "ibdbp-manocherianleveboyett"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -530,6 +569,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -885,10 +930,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1002,16 +1047,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Frank Champa |
 | Assistant Costume Designer | Frank Champa |
 | Assistant Sound Design | Robert Kaplowitz |
+| Associate Costume Design | Ilona Somogyi |
 | Associate Costume Designer | Ilona Somogyi |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Michael Brown |
 | Associate Scenic Designer | Michael Brown |
 | Costume Design | Tim Hatley |
+| Costume Designer | Tim Hatley |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tim Hatley |
+| Scenic Designer | Tim Hatley |
 | Sound Design | Scott Myers |
+| Sound Designer | Scott Myers |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Frank Champa |
 | assistant sound designer | Robert Kaplowitz |
 | associate costume designer | Ilona Somogyi |
@@ -1027,7 +1081,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Debbie Bisno, Eric Falkenstein, Toby Simkin |
-| Producer | Adam Epstein, Allan S. Gordon, Bob Boyett, David Richenthal, Elan McAllister, Harriet Newman Leve, Jennifer Manocherian, Margo Lion, Max Cooper, Nick Starr, Roy Furman, Us Productions, Vida Ulemek |
+| Producer | Adam Epstein, Allan S. Gordon, Bob Boyett, David Richenthal, Elan McAllister, Harriet Newman Leve, Jennifer Manocherian, Manocherian / Leve / Boyett, Margo Lion, Max Cooper, Nick Starr, Roy Furman, Us Productions, Vida Ulemek |
 | associate producer | Toby Simkin |
 | producer | David Richenthal |
 | producer (by special arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1037,13 +1091,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Cole Productions, Inc. |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | The Walton Group |
-| Press Representative | Don Summa, Richard Kornberg |
+| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg +Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura Brown MacKinnon |
 | advertising | Inc. Spotco |
@@ -1138,6 +1192,7 @@ Hale arrives at the …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-crucible-13135): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

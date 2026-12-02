@@ -232,6 +232,14 @@ people:
       role: "Technical Director"
       name: "Gene O'Donovan"
       person_id: "38003"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Irving Davies"
+      person_id: "48737"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Heather Cornell"
+      person_id: "pbp-heathercornell"
     - department: "design"
       role: "scenic designer"
       name: "Alice Powers"
@@ -282,6 +290,38 @@ people:
       person_id: "108228"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alice Powers"
+      person_id: "3432"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alice Powers"
+      person_id: "3432"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tim Mitchell"
+      person_id: "104974"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
   producers:
@@ -379,6 +419,21 @@ people:
     - role: "Stage Manager"
       name: "Stephen R Gruse"
       person_id: "101378"
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Stephen Gruse"
+      person_id: "101282"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -623,6 +678,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Heather Cornell, Irving Davies |
 | Choreography | Heather Cornell |
 | Director | Kenneth Branagh |
 | Original Choreography | Irving Davies |
@@ -634,12 +690,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Nancy Thun |
 | Associate Set Designer | Nancy Thun |
+| Associate Sound Design | Jeffrey Yoshi Lee |
 | Associate Sound Designer | Jeffrey Yoshi Lee |
 | Costume Design | Alice Power |
+| Costume Designer | Alice Powers |
 | Lighting Design | Tim Mitchell |
+| Lighting Designer | Tim Mitchell |
+| Scenic Designer | Alice Powers |
 | Sound Design | Autograph, Simon Baker |
+| Sound Designer | Autograph, Simon Baker |
 | assistant lighting designer | Vivien Leone |
 | associate scenic designer | Nancy Thun |
 | associate sound designer | Jeffrey Yoshi Lee |
@@ -661,14 +724,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Ellen Lewis, Juliet Taylor, Patricia Kerrigan |
 | Company Manager | Kimberly Kelley |
 | General Manager | Stuart Thompson Productions |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Press Representative | Adrian Bryan Brown, Adriana Douzos, Jackie Green |
+| Production Manager | Aurora Productions, Gene O'Donovan |
 | Production Stage Manager | Nancy Harrington |
-| Stage Manager | Julie Baldauff, Stephen R Gruse |
+| Stage Manager | Julie Baldauff, Stephen Gruse, Stephen R Gruse |
 | advertising | Inc. Serino Coyne |
 | casting | Juliet Taylor |
 | company manager | Kimberly Kelley |
@@ -745,5 +809,6 @@ Its title is drawn from one of Morecambe and Wise's catchphrases, as is "A Tight
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play What I Wrote](https://en.wikipedia.org/wiki/The_Play_What_I_Wrote) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-play-what-i-wrote-3542): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

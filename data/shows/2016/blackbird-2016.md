@@ -85,6 +85,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Girl"
+      performer: "Annabelle Zasowski"
+      person_id: "ibdbp-annabellezasowski"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +100,10 @@ people:
       person_id: "21821"
     - department: "writing"
       role: "Playwright"
+      name: "David Harrower"
+      person_id: "21821"
+    - department: "writing"
+      role: "Writer"
       name: "David Harrower"
       person_id: "21821"
     - department: "direction"
@@ -112,6 +122,10 @@ people:
       role: "Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Perlow"
+      person_id: "ibdbp-davidperlow"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -162,6 +176,42 @@ people:
       person_id: "pbp-robertdenton"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rob Denton"
+      person_id: "ibdbp-robdenton"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Patrick LaChance"
       person_id: "87216"
   producers:
@@ -219,6 +269,9 @@ people:
     - role: "Executive Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "Production Manager"
       name: "Aurora Productions"
@@ -255,7 +308,7 @@ people:
       person_id: "pbp-amandakaus"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
@@ -283,6 +336,18 @@ people:
     - role: "Press Representative"
       name: "Rick Miramontez"
       person_id: "93343"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Representative"
+      name: "Chris Pineda"
+      person_id: "ibdbp-chrispineda"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,10 +589,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -577,6 +642,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ray | Tony Ward | Understudy/Swing |
+| The Girl | Annabelle Zasowski | Understudy/Swing |
 | Una | Jo Armeniox | Understudy/Swing |
 
 ## Cast Replacements
@@ -595,7 +661,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | David Nathan Perlow |
+| Associate Director | David Nathan Perlow, David Perlow |
 | Director | Joe Mantello |
 | Fight Director | Thomas Schall |
 | director | Joe Mantello |
@@ -604,14 +670,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Patrick LaChance |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Rob Denton |
 | Associate Lighting Designer | Robert Denton |
+| Associate Scenic Design | Evan Adamson, Orit Jacoby Carroll |
 | Associate Scenic Designer | Evan Adamson, Orit Jacoby Carroll |
 | Associate Sound Designer | Patrick LaChance |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Scott Pask |
@@ -622,7 +696,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Eli Bush, Heni Koenigsberg, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Scott M. Delman, Scott Rudin, Stacey Mindich, TulchinBartner Productions, Wendy Federman, William Berlind |
+| Producer | Eli Bush, Heni Koenigsberg, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, Jon B Platt, Len Blavatnik, Peter May, Roger Berlind, Scott M. Delman, Scott Rudin, Stacey Mindich, TulchinBartner Productions, Wendy Federman, William Berlind |
 | executive producer | Sue Wagner |
 | producer | Scott Rudin |
 
@@ -630,12 +704,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate Company Manager | Holli Campbell |
 | Casting | Caparelliotis Casting |
 | Company Manager | Megan Curren |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M, Philip+Rinaldi+Publicity |
-| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Rick Miramontez, Scott Braun, Thomas Raynor |
+| Press Representative | Amanda Kaus, Andy Snyder, Ashley Downey, Chris Pineda, Christopher Pineda, Jim Byk, Juliana Hannett, Maddy Ransom, Meghan Keating, Philip Rinaldi, Philip+Rinaldi+Publicity, Rick Miramontez, Scott Braun, Thomas Raynor |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
@@ -703,6 +778,7 @@ Ray takes Una to the office break room, where the two engage in a long and diffi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blackbird (play)](https://en.wikipedia.org/wiki/Blackbird_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blackbird-belasco-theatre-vault-0000014145): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blackbird-502795): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

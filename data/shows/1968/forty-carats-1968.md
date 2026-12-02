@@ -235,6 +235,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Billy Boylan"
+      performer: "Alan Manson"
+      person_id: "1875"
+      covers: null
+      start: null
+      end: null
+    - character: "Maud Hayes"
+      performer: "Eleanor Phelps"
+      person_id: "29131"
+      covers: null
+      start: null
+      end: null
+    - character: "Maud Hayes, Mrs. Adams, Mrs. Margolin"
+      performer: "Violet Dunn"
+      person_id: "107646"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -266,6 +284,14 @@ people:
       role: "Morosco Theatre Managing Director"
       name: "Lester Osterman Jr."
       person_id: "66858"
+    - department: "direction"
+      role: "Morosco Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Evelyn Greene"
+      person_id: "32893"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -296,6 +322,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William McHone"
+      person_id: "111154"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ernest Adler"
       person_id: "31438"
   producers:
@@ -543,7 +585,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ann Stanley | Iva Withers | Understudy/Swing |
+| Billy Boylan | Alan Manson | Understudy/Swing |
 | Billy Boylan; Eddy Edwards | David Baker | Understudy/Swing |
+| Maud Hayes | Eleanor Phelps | Understudy/Swing |
+| Maud Hayes, Mrs. Adams, Mrs. Margolin | Violet Dunn | Understudy/Swing |
 | Maud Hayes; Mrs. Adams; Mrs. Margolin | Cele McLaughlin | Understudy/Swing |
 | Pat | Jeff Chambers | Understudy/Swing |
 | Peter Latham | Michael Nouri | Understudy/Swing |
@@ -570,8 +615,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Evelyn Greene |
 | Director | Abe Burrows |
-| Morosco Theatre Managing Director | Lester Osterman Jr. |
+| Morosco Theatre Managing Director | Lester Osterman, Lester Osterman Jr. |
 | assistant to the director | Evelyn Greene |
 | director | Abe Burrows |
 
@@ -580,9 +626,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William McHone |
+| Costume Designer | William McHone |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | William McHone |
 | hair designer | Ernest Adler |
 | lighting designer | Martin Aronstein |
@@ -675,4 +725,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Forty Carats](https://en.wikipedia.org/wiki/Forty_Carats) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forty-carats-3445): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -147,6 +147,10 @@ people:
       role: "Lighting Designer"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hutchinson Scott"
+      person_id: "47824"
   producers:
     - role: "producer (by arrangement with)"
       name: "Hal Wallis"
@@ -308,7 +312,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Designer | Lloyd Burlingame |
-| Scenic Designer | J Hutchinson Scott |
+| Scenic Designer | Hutchinson Scott, J Hutchinson Scott |
 | lighting designer | Lloyd Burlingame |
 | scenic designer | Hutchinson Scott |
 
@@ -370,3 +374,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Boeing-Boeing (play)](https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/boeing-boeing-3224): opening-night credits, orchestra and understudies.

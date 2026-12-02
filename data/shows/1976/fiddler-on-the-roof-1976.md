@@ -560,6 +560,22 @@ people:
       role: "Vocal Arrangements"
       name: "Milton Greene"
       person_id: "80080"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Milton Greene"
+      person_id: "80080"
     - department: "writing"
       role: "bookwriter"
       name: "Joseph Stein"
@@ -568,6 +584,10 @@ people:
       role: "source material (based on stories)"
       name: "Sholom Aleichem"
       person_id: "99985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
     - department: "direction"
       role: "director"
       name: "Jerome Robbins"
@@ -592,6 +612,10 @@ people:
       role: "Choreography reproduced"
       name: "Tom Abbott"
       person_id: "105270"
+    - department: "direction"
+      role: "Choreography reproduced by"
+      name: "Tom Abbott"
+      person_id: "105270"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -614,6 +638,18 @@ people:
       person_id: "87134"
     - department: "design"
       role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ken Billington"
       person_id: "63139"
   producers:
@@ -868,9 +904,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Danny Rocks |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrations | Don Walker |
 | Musical Director | Milton Rosenstock |
+| Orchestrator | Don Walker |
 | Vocal Arrangements | Milton Greene |
+| Vocal arrangements by | Milton Greene |
 | assistant conductor | Danny Rocks |
 | composer | Jerry Bock |
 | dance music arranger | Betty Walberg |
@@ -885,6 +925,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Jerome Robbins |
 | Choreography reproduced | Tom Abbott |
+| Choreography reproduced by | Tom Abbott |
 | Director | Jerome Robbins |
 | choreographer (recreation) | Tom Abbott |
 | director | Jerome Robbins |
@@ -895,8 +936,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Ken Billington |
 | scenic designer | Boris Aronson |
@@ -988,3 +1032,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiddler-on-the-roof-winter-garden-theatre-vault-0000011538): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fiddler-on-the-roof-3885): opening-night credits, orchestra and understudies.

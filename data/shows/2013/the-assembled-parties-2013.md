@@ -171,6 +171,10 @@ people:
       role: "Playwright"
       name: "Richard Greenberg"
       person_id: "92776"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "Lynne Meadow"
@@ -263,6 +267,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Nick Flinn"
       person_id: "pbp-nickflinn"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Nick Flinn"
+      person_id: "pbp-nickflinn"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -331,6 +371,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -617,10 +672,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -711,16 +766,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Nick Flinn |
 | Assistant Lighting Designer | Nick Flinn |
+| Associate Costume Design | Daniel Urlie |
 | Associate Costume Designer | Daniel Urlie |
+| Associate Scenic Design | Jisun Kim |
 | Associate Scenic Designer | Jisun Kim |
+| Associate Sound Design | Jessica Paz |
 | Associate Sound Designer | Jessica Paz |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair & Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Designer | Angelina Avallone |
 | Original Music & Sound Design | Obadiah Eaves |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
+| Sound Designer | Obadiah Eaves |
 | costume designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
 | lighting designer | Peter Kaczorowski |
@@ -744,13 +808,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Erin Moeller |
+| General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Beaulieu |
 | production stage manager | Barclay Stiff |
@@ -821,6 +888,7 @@ In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Assembled Parties](https://en.wikipedia.org/wiki/The_Assembled_Parties) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-assembled-parties-493256): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

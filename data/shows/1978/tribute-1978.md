@@ -190,6 +190,22 @@ people:
       role: "Hair Design"
       name: "Angela Gari"
       person_id: "4952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lowell Detweiler"
+      person_id: "69691"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Morton Gottlieb"
@@ -249,6 +265,15 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "General Press Representative"
+      name: "Milly Schoenbaum"
+      person_id: "80027"
+    - role: "Advertising"
+      name: "Matthew Serino & Associates"
+      person_id: "ibdbp-matthewserinoassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -330,10 +355,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -412,9 +437,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lowell Detweiler |
+| Costume Designer | Lowell Detweiler |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Lowell Detweiler |
 | hair designer | Angela Gari |
 | lighting designer | Tharon Musser |
@@ -434,11 +463,11 @@ No music credits recorded.
 | --- | --- |
 | 2nd Assistant Stage Manager | Laura Beattie |
 | 2nd assistant stage manager | Laura Beattie |
-| Advertising | Matthew Serino |
+| Advertising | Matthew Serino, Matthew Serino & Associates |
 | Assistant Stage Manager | Tom Capps |
 | Company Manager | Martin Cohen |
 | General Manager | Ben Rosenberg |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| General Press Representative | Milly Schoenbaum, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Press Representative | Fred Nathan |
 | Production Stage Manager | Warren Crane |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -499,5 +528,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/tribute-brooks-atkinson-theatre-vault-0000008032): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tribute-4063): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

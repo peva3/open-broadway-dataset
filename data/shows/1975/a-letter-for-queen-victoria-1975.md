@@ -137,10 +137,22 @@ people:
       role: "Collaborating Lyricist"
       name: "Michael Galasso"
       person_id: "78684"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Lloyd"
+      person_id: "1867"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Lloyd"
+      person_id: "1867"
     - department: "writing"
       role: "bookwriter"
       name: "Robert Wilson"
       person_id: "95005"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Wilson"
+      person_id: "95006"
     - department: "direction"
       role: "choreographer"
       name: "Andrew De Groat"
@@ -185,10 +197,25 @@ people:
       role: "Assistant Lighting Design"
       name: "Carol Mullins"
       person_id: "14786"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Byrd Hoffman Foundation, Inc."
+      person_id: "ibdbp-byrdhoffmanfoundationinc"
   crew:
     - role: "stage manager"
       name: "Robert W Chambers"
@@ -208,6 +235,9 @@ people:
     - role: "Press Representative"
       name: "Sandra Manley"
       person_id: "98497"
+    - role: "Stage Manager"
+      name: "Terrence Chambers"
+      person_id: "ibdbp-terrencechambers"
   orchestra:
     - instrument: "flute"
       performer: "Kathryn Cation"
@@ -388,6 +418,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Collaborating Lyricist | Michael Galasso |
+| Composer | Alan Lloyd |
+| Lyricist | Alan Lloyd |
 | Musical Director | Michael Galasso |
 | composer | Alan Lloyd |
 
@@ -406,8 +438,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Carol Mullins |
 | Costume Design | Peter Harvey |
+| Costume Designer | Peter Harvey |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Peter Harvey |
+| Scenic Designer | Peter Harvey |
 | assistant lighting designer | Carol Mullins |
 | lighting designer | Beverly Emmons |
 | scenic designer | Peter Harvey |
@@ -416,6 +451,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Byrd Hoffman Foundation, Inc. |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -423,7 +459,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Sandra Manley, The Merlin Group, Ltd. |
-| Stage Manager | Francis Brooks, Robert W Chambers |
+| Stage Manager | Francis Brooks, Robert W Chambers, Terrence Chambers |
 | press representative | Sandra Manley |
 | stage manager | Robert W Chambers |
 
@@ -491,4 +527,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Letter for Queen Victoria](https://en.wikipedia.org/wiki/A_Letter_for_Queen_Victoria) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-letter-for-queen-victoria-3739): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

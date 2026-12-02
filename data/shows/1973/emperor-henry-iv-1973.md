@@ -135,7 +135,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Countess Matilda Spina, Frida"
+      performer: "Ruth Hunt"
+      person_id: "97231"
+      covers: null
+      start: null
+      end: null
+    - character: "Berthold, Landolph, Harold, Ordulph, Giovanni, 1st Guard, 2d Guard"
+      performer: "George Boyd"
+      person_id: "38409"
+      covers: null
+      start: null
+      end: null
+    - character: "Marquis Carlo Di Nolli, Berthold, Landolph"
+      performer: "Thom Christopher"
+      person_id: "104302"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Dionysius Genoni, Harold, Ordulph"
+      performer: "Michael Diamond"
+      person_id: "78604"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Tito Belcredi"
+      performer: "Stephen D Newman"
+      person_id: "101235"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Dionysius Genoni"
+      performer: "Douglas Seale"
+      person_id: "25744"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,12 +179,28 @@ people:
       role: "playwright"
       name: "Luigi Pirandello"
       person_id: "70114"
+    - department: "writing"
+      role: "Writer"
+      name: "Luigi Pirandello"
+      person_id: "70114"
     - department: "direction"
       role: "director"
       name: "Clifford Williams"
       person_id: "19124"
+    - department: "direction"
+      role: "Director"
+      name: "Clifford Williams"
+      person_id: "19124"
     - department: "design"
       role: "costume designer"
+      name: "Abd'el Farrah"
+      person_id: "545"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Abd'el Farrah"
+      person_id: "545"
+    - department: "design"
+      role: "Costume Designer"
       name: "Abd'el Farrah"
       person_id: "545"
   producers:
@@ -156,6 +208,9 @@ people:
       name: "Elliot Martin"
       person_id: "30057"
     - role: "producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
       name: "S Hurok"
       person_id: "97617"
   crew:
@@ -168,6 +223,18 @@ people:
     - role: "production stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "Production Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Stage Manager"
+      name: "George Boyd"
+      person_id: "38409"
+    - role: "Press Representative"
+      name: "Ben Washer"
+      person_id: "9332"
+    - role: "Press Representative"
+      name: "Rogers, Cowan & Brenner"
+      person_id: "ibdbp-rogerscowanbrenner"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -204,12 +271,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -272,7 +337,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baron Tito Belcredi | Stephen D Newman | Understudy/Swing |
+| Berthold, Landolph, Harold, Ordulph, Giovanni, 1st Guard, 2d Guard | George Boyd | Understudy/Swing |
+| Countess Matilda Spina, Frida | Ruth Hunt | Understudy/Swing |
+| Dr. Dionysius Genoni | Douglas Seale | Understudy/Swing |
+| Dr. Dionysius Genoni, Harold, Ordulph | Michael Diamond | Understudy/Swing |
+| Marquis Carlo Di Nolli, Berthold, Landolph | Thom Christopher | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -290,18 +362,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clifford Williams |
 | director | Clifford Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Abd'el Farrah |
+| Scenic Designer | Abd'el Farrah |
 | costume designer | Abd'el Farrah |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | S Hurok |
 | producer | S Hurok |
 | producer (original producer) | Elliot Martin |
 
@@ -309,6 +385,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Rogers, Cowan & Brenner |
+| Production Stage Manager | William Weaver |
+| Stage Manager | George Boyd |
 | press representative | Ben Washer |
 | production stage manager | William Weaver |
 | stage manager | George Boyd |
@@ -340,7 +419,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -348,8 +426,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/emperor-henry-iv-3186): opening-night credits, orchestra and understudies.

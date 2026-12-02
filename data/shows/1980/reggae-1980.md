@@ -331,10 +331,78 @@ people:
       role: "Associate Musical Director"
       name: "Michael Tschudin"
       person_id: "79242"
+    - department: "music"
+      role: "Composer"
+      name: "Ras Karbi"
+      person_id: "91431"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Kamen"
+      person_id: "78830"
+    - department: "music"
+      role: "Composer"
+      name: "Kendrew Lascelles"
+      person_id: "63263"
+    - department: "music"
+      role: "Composer"
+      name: "Max Romeo"
+      person_id: "77396"
+    - department: "music"
+      role: "Composer"
+      name: "Stafford Harrison"
+      person_id: "pbp-staffordharrison"
+    - department: "music"
+      role: "Composer"
+      name: "Randy Bishop"
+      person_id: "pbp-randybishop"
+    - department: "music"
+      role: "Composer"
+      name: "Jackie Mittoo"
+      person_id: "50823"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ras Karbi"
+      person_id: "91431"
+    - department: "music"
+      role: "Lyricist"
+      name: "Michael Kamen"
+      person_id: "78830"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kendrew Lascelles"
+      person_id: "63263"
+    - department: "music"
+      role: "Lyricist"
+      name: "Max Romeo"
+      person_id: "77396"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stafford Harrison"
+      person_id: "pbp-staffordharrison"
+    - department: "music"
+      role: "Lyricist"
+      name: "Randy Bishop"
+      person_id: "pbp-randybishop"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jackie Mittoo"
+      person_id: "50823"
+    - department: "music"
+      role: "Conductor"
+      name: "Jackie Mittoo"
+      person_id: "50823"
     - department: "writing"
       role: "bookwriter"
       name: "Melvin Van Peebles"
       person_id: "78184"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Melvin Van Peebles"
+      person_id: "78184"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Stafford Harrison"
+      person_id: "pbp-staffordharrison"
     - department: "direction"
       role: "director (additional)"
       name: "Gin Andrisano"
@@ -391,6 +459,22 @@ people:
       role: "Hair and Wig Design"
       name: "Eric Turner"
       person_id: "31272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lou Gonzalez"
+      person_id: "68890"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Eric Turner"
+      person_id: "31272"
   producers:
     - role: "producer"
       name: "Eric Nezhad"
@@ -410,6 +494,9 @@ people:
     - role: "Executive Producer"
       name: "Woodie King"
       person_id: "112102"
+    - role: "Executive Producer"
+      name: "Woodie King Jr."
+      person_id: "112103"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -471,6 +558,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "J. Walter Thompson Co."
+      person_id: "ibdbp-jwalterthompsonco"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jackie Mittoo"
@@ -479,6 +569,10 @@ people:
     - instrument: "Rhythm Guitar"
       performer: "Bryan Montiro"
       person_id: "pbp-bryanmontiro"
+      chair: null
+    - instrument: "Rhythm guitar"
+      performer: "Bryant Montiro"
+      person_id: "ibdbp-bryantmontiro"
       chair: null
   replacements: []
   guest_appearances: []
@@ -620,6 +714,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Musical Director | Michael Tschudin |
+| Composer | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
+| Conductor | Jackie Mittoo |
+| Lyricist | Jackie Mittoo, Kendrew Lascelles, Max Romeo, Michael Kamen, Randy Bishop, Ras Karbi, Stafford Harrison |
 | Musical Director | Michael Kamen |
 | associate musical director | Michael Tschudin |
 | composer/lyricist | Max Romeo |
@@ -642,9 +739,13 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Hair and Wig Design | Eric Turner |
+| Hair and Wig Design by | Eric Turner |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | Sound Design | Lou Gonzales |
+| Sound Designer | Lou Gonzalez |
 | hair and wig designer | Eric Turner |
 | lighting designer | Beverly Emmons |
 | scenic designer | Ed Burbridge |
@@ -654,7 +755,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Woodie King |
+| Executive Producer | Woodie King, Woodie King Jr. |
 | Producer | David J Cogan, Eric Nezhad, Michael Butler |
 | executive producer | Woodie King Jr. |
 | producer | Eric Nezhad |
@@ -663,7 +764,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | J. Walter Thompson Co., The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Breeha Clarke |
 | Casting | Mae Washington |
 | Company Manager | Dennis Purcell |
@@ -688,6 +789,7 @@ No guest appearances recorded.
 | --- | --- |
 | Keyboards | Jackie Mittoo |
 | Rhythm Guitar | Bryan Montiro |
+| Rhythm guitar | Bryant Montiro |
 
 ## Other Credits
 
@@ -741,3 +843,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/reggae-3693): opening-night credits, orchestra and understudies.

@@ -604,6 +604,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kassim - ?"
+      performer: "Mike Longo"
+      person_id: "ibdbp-mikelongo"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Jafar; Sultan"
       performer: "Merwin Foard"
@@ -713,6 +720,186 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Aleks Pevec"
+      person_id: "2420"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Malik Akil"
+      person_id: "71800"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gaby Gamache"
+      person_id: "pbp-gabygamache"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ariel Reid"
+      person_id: "6540"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Angelo Soriano"
+      person_id: "pbp-angelosoriano"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Travis Ward Osborne"
+      person_id: "106110"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak"
+      performer: "Juwan Crawley"
+      person_id: "pbp-juwancrawley"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Sultan"
+      performer: "Deonté L. Warren"
+      person_id: "pbp-deontelwarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Kassim"
+      performer: "Jacob Dickey"
+      person_id: "pbp-jacobdickey"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar, Sultan"
+      performer: "Mark DiConzo"
+      person_id: "pbp-markdiconzo"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim"
+      performer: "Josh Drake"
+      person_id: "pbp-joshdrake"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Omar"
+      performer: "Jacob Gutierrez"
+      person_id: "pbp-jacobgutierrez"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim"
+      performer: "Nathan Lucrezio"
+      person_id: "83933"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie"
+      performer: "Alfie Parker, Jr."
+      person_id: "pbp-alfieparkerjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Babkak"
+      performer: "Charles South"
+      person_id: "pbp-charlessouth"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Katie Terza"
+      person_id: "pbp-katieterza"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Damian Chambers"
+      person_id: "pbp-damianchambers"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mathew de Guzman"
+      person_id: "76521"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeffrey C Sousa"
+      person_id: "54278"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kathryn Terza"
+      person_id: "ibdbp-kathrynterza"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Sultan"
+      performer: "Major Attaway"
+      person_id: "pbp-majorattaway"
+      covers: null
+      start: null
+      end: null
+    - character: "Babkak"
+      performer: "Ben Jeffrey"
+      person_id: "pbp-benjeffrey"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar, Sultan"
+      performer: "James Moye"
+      person_id: "51948"
+      covers: null
+      start: null
+      end: null
+    - character: "Genie, Babkak, Sultan"
+      performer: "Trevor Dion Nicholas"
+      person_id: "pbp-trevordionnicholas"
+      covers: null
+      start: null
+      end: null
+    - character: "Jafar"
+      performer: "Wes Hart"
+      person_id: "109734"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Aladdin"
+      performer: "Rodney Ingram"
+      person_id: "pbp-rodneyingram"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Aladdin"
+      performer: "Ethan Le Phong"
+      person_id: "pbp-ethanlephong"
+      covers: null
+      start: null
+      end: null
+    - character: "Aladdin, Kassim"
+      performer: "Mike Longo"
+      person_id: "ibdbp-mikelongo"
+      covers: null
+      start: null
+      end: null
+    - character: "Jasmine"
+      performer: "Heather Makalani"
+      person_id: "pbp-heathermakalani"
+      covers: null
+      start: null
+      end: null
+    - character: "Kassim"
+      performer: "Manny Stark"
+      person_id: "pbp-mannystark"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -804,8 +991,56 @@ people:
       role: "Dance Music Arrangements"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Ashman"
+      person_id: "47350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Dance music arrangements by"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "writing"
       role: "bookwriter (new book)"
+      name: "Chad Beguelin"
+      person_id: "15762"
+    - department: "writing"
+      role: "Book Writer"
       name: "Chad Beguelin"
       person_id: "15762"
     - department: "direction"
@@ -964,6 +1199,70 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Jamie Roderick"
       person_id: "pbp-jamieroderick"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ros Coombes"
+      person_id: "ibdbp-roscoombes"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Amy Porter"
+      person_id: "pbp-amyporter"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Dana Burkart"
+      person_id: "20778"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Stephen Stratton"
+      person_id: "pbp-stephenstratton"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
   producers:
     - role: "associate producer"
       name: "Anne Quart"
@@ -983,6 +1282,9 @@ people:
     - role: "Co-Producer"
       name: "Anne Quart"
       person_id: "5897"
+    - role: "Producer"
+      name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
+      person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
   crew:
     - role: "casting"
       name: "Tara Rubin Casting"
@@ -1113,6 +1415,18 @@ people:
     - role: "Associate Company Manager"
       name: "Amy Gahm"
       person_id: "pbp-amygahm"
+    - role: "Production Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "Eric Woodall, CSA"
+      person_id: "ibdbp-ericwoodallcsa"
+    - role: "Press Representative"
+      name: "Disney on Broadway Publicity"
+      person_id: "ibdbp-disneyonbroadwaypublicity"
   orchestra:
     - instrument: "Keyboards"
       performer: "Aron Accurso"
@@ -1221,6 +1535,14 @@ people:
     - instrument: "Trumpet"
       performer: "August Haas"
       person_id: "pbp-augusthaas"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Violins"
+      performer: "Mineko Yajima"
+      person_id: "80233"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -5048,10 +5370,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -5114,6 +5436,7 @@ No pre-Broadway engagement recorded.
 | Jafar | Merwin Foard |
 | Jasmine | Courtney Reed |
 | Kassim | Brandon O'Neill |
+| Kassim - ? | Mike Longo |
 | Kassim; Spooky Voice; Voice of the Cave | Brandon O'Neill |
 | Omar | Jonathan Schwartz |
 | Performer | Aleks Pevec |
@@ -5174,14 +5497,34 @@ Roles are alphabetical; the source does not preserve billing order.
 | Aladdin | Trent Saunders | Understudy/Swing |
 | Aladdin | Bud Weber | Understudy/Swing |
 | Aladdin | Joshua Dela Cruz | Understudy/Swing |
+| Aladdin, Aladdin | Ethan Le Phong | Understudy/Swing |
+| Aladdin, Aladdin | Rodney Ingram | Understudy/Swing |
+| Aladdin, Kassim | Mike Longo | Understudy/Swing |
+| Aladdin, Kassim | Jacob Dickey | Understudy/Swing |
+| Aladdin, Omar | Jacob Gutierrez | Understudy/Swing |
 | Babkak | Marisha Wallace | Understudy/Swing |
+| Babkak | Ben Jeffrey | Understudy/Swing |
+| Babkak | Charles South | Understudy/Swing |
 | Genie | Donald Jones Jr. | Understudy/Swing |
+| Genie | Alfie Parker, Jr. | Understudy/Swing |
+| Genie, Babkak | Juwan Crawley | Understudy/Swing |
+| Genie, Babkak, Sultan | Deonté L. Warren | Understudy/Swing |
+| Genie, Babkak, Sultan | Major Attaway | Understudy/Swing |
+| Genie, Babkak, Sultan | Trevor Dion Nicholas | Understudy/Swing |
 | Genie; Babkak | Michael James Scott | Understudy/Swing |
 | Iago | Adam Kaokept | Understudy/Swing |
+| Jafar | Wes Hart | Understudy/Swing |
+| Jafar, Sultan | James Moye | Understudy/Swing |
+| Jafar, Sultan | Mark DiConzo | Understudy/Swing |
 | Jafar; Sultan | Dennis Stowe | Understudy/Swing |
 | Jafar; Sultan | Merwin Foard | Understudy/Swing |
 | Jasmine | Tia Altinay | Understudy/Swing |
+| Jasmine | Heather Makalani | Understudy/Swing |
+| Jasmine | Katie Terza | Understudy/Swing |
 | Kassim | Jaz Sealey | Understudy/Swing |
+| Kassim | Nathan Lucrezio | Understudy/Swing |
+| Kassim | Josh Drake | Understudy/Swing |
+| Kassim | Manny Stark | Understudy/Swing |
 | Kassim | Yurel Echezarreta | Understudy/Swing |
 | Omar | Andrew Cao | Understudy/Swing |
 | Swing | Jennifer Rias | Understudy/Swing |
@@ -5189,6 +5532,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Aleksandr Ivan Pevec | Understudy/Swing |
 | Swing; Jasmine | Lauryn Ciardullo | Understudy/Swing |
 | Swing; Omar; Iago | Michael Mindlin | Understudy/Swing |
+| Understudy/Swing | Travis Ward Osborne | Understudy/Swing |
+| Understudy/Swing | Aleks Pevec | Understudy/Swing |
+| Understudy/Swing | Jeffrey C Sousa | Understudy/Swing |
+| Understudy/Swing | Ariel Reid | Understudy/Swing |
+| Understudy/Swing | Malik Akil | Understudy/Swing |
+| Understudy/Swing | Mathew de Guzman | Understudy/Swing |
+| Understudy/Swing | Kathryn Terza | Understudy/Swing |
+| Understudy/Swing | Angelo Soriano | Understudy/Swing |
+| Understudy/Swing | Damian Chambers | Understudy/Swing |
+| Understudy/Swing | Gaby Gamache | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -5315,16 +5668,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Doug Besterman, Larry Hochman, Ned Ginsburg |
+| Additional Orchestrations by | Doug Besterman, Larry Hochman, Ned Ginsburg |
 | Assistant Conductor | Annbritt duChateau |
 | Assistant Music Director | Annbritt duChateau |
 | Associate Conductor | Annbritt duChateau, Aron Accurso |
 | Associate Music Director | Aron Accurso |
 | Co-Associate Conductor | Annbritt duChateau, David Kreppel, Jamie Schmidt |
+| Composer | Alan Menken |
 | Conductor | Michael Kosarin |
 | Dance Music Arrangements | Glen Kelly |
+| Dance music arrangements by | Glen Kelly |
 | Incidental Music and Vocal Arrangements | Michael Kosarin |
+| Incidental music by | Michael Kosarin |
+| Lyricist | Howard Ashman, Tim Rice |
+| Music Supervisor | Michael Kosarin |
+| Music orchestrated by | Danny Troob |
 | Musical Director | Michael Kosarin |
 | Orchestrations | Danny Troob |
+| Vocal arrangements by | Michael Kosarin |
 | associate music director | Aron Accurso |
 | composer | Alan Menken |
 | dance music arranger | Glen Kelly |
@@ -5353,21 +5714,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Dana Burkart, Rachel Attridge, Stephen Stratton |
 | Assistant Costume Designer | Dana Burkart, Rachel Attridge, Stephen Stratton |
+| Assistant Lighting Design | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
 | Assistant to the Lighting Designer | Jamie Roderick |
+| Associate Costume Design | Sky Switser |
 | Associate Costume Designer | Sky Switser |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Make-Up Design | Amy Porter |
 | Associate Make-up Designer | Amy Porter |
+| Associate Scenic Design | Bryan Johnson, Ros Coombes |
 | Associate Scenic Designer | Bryan Johnson, Rosalind Coombes |
+| Associate Sound Design | Alex Hawthorn |
 | Associate Sound Designer | Alex Hawthorn |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-up Design | Milagros Medina Cerdeira |
+| Make-up Designer | Milagros Medina Cerdeira |
 | Projection Consultant | Daniel Brodie |
 | Scenic Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Ken Travis |
+| Sound Designer | Ken Travis |
 | costume designer | Gregg Barnes |
 | hair designer | Josh Marquette |
 | illusion designer | Jim Steinmeyer |
@@ -5383,7 +5757,7 @@ No guest appearances recorded.
 | Associate Producer | Anne Quart |
 | Co-Producer | Anne Quart |
 | Disney Theatrical Productions President & Producer | Thomas Schumacher |
-| Producer | Disney Theatrical Productions |
+| Producer | Disney Theatrical Productions, Disney Theatrical Productions (under the direction of Thomas Schumacher) |
 | associate producer | Anne Quart |
 | producer | Thomas Schumacher |
 
@@ -5396,11 +5770,12 @@ No guest appearances recorded.
 | Assistant Stage Manager | Alexis Shorter, Amy Steinman, Ana M Garcia, Bernadette Schoenborn, Holly R. Coombs, Jason Trubitt, Joshua Pilote, Kalen Sierra Hughes, Matthew Kurtis Lutz, Monica Cuoco, Terrence J Witter, Vanessa Dodgson-Thomas |
 | Associate Company Manager | Alex Reyes, Alyssa Gomez, Amy Gahm, Christopher Taggart, Kristin Stewart |
 | Associate General Manager | Alex Reyes |
-| Casting | Eric Woodall, Felcia Rudolph, Kevin Metzger-Timson, The TRC Company |
+| Casting | Eric Woodall, Eric Woodall, CSA, Felcia Rudolph, Kevin Metzger-Timson, Tara Rubin Casting, The TRC Company |
 | Company Manager | Andrew Hollenbeck, Michael Bolgar |
 | General Manager | Eduardo Castro, Myriah Bash |
+| Press Representative | Disney on Broadway Publicity |
 | Production Manager | Eduardo Castro, Myriah Bash |
-| Production Stage Manager | Alexis Shorter, Jason Trubitt, Jimmie Lee Smith, Kathleen E Purvis, Kim Vernace |
+| Production Stage Manager | Alexis Shorter, Clifford Schwartz, Jason Trubitt, Jimmie Lee Smith, Kathleen E Purvis, Kim Vernace |
 | Resident Stage Manager | Jimmie Lee Smith |
 | Stage Manager | Alexis Shorter, Holly R. Coombs, Jason Trubitt, Jimmie Lee Smith, Monica Cuoco |
 | casting | Tara Rubin Casting |
@@ -5421,8 +5796,9 @@ No guest appearances recorded.
 | Percussion | Michael Englander |
 | Reeds | Charles Pillow, John DiSanto, Mark Thrasher, Matt Lepek, Todd Groves |
 | Trombone | Gary Grimaldi |
-| Trumpet | August Haas, Scott Harrell, Tony Kadleck |
+| Trumpet | August Haas, Don Downs, Scott Harrell, Tony Kadleck |
 | Violin | Mineko Yajima, Robert Zubrycki |
+| Violins | Mineko Yajima |
 
 ## Other Credits
 
@@ -5546,6 +5922,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aladdin-495244): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -90,6 +90,14 @@ people:
       role: "Lighting Design"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
       name: "Paul Gregory"
@@ -134,6 +142,9 @@ people:
     - role: "Stage Manager"
       name: "Grant Gordon"
       person_id: "41811"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -294,7 +305,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | lighting designer | Donald Oenslager |
 
 ## Producing and Management
@@ -310,7 +323,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Paul Ashley |
 | Company Manager | Helen Hoerle |
-| General Press Representative | Karl N Bernstein |
+| General Press Representative | Karl Bernstein, Karl N Bernstein |
 | Press Representative | Ben Kornzweig, Robert E Feinberg |
 | Stage Manager | Bill Ross, Grant Gordon |
 | assistant stage manager | Paul Ashley |
@@ -369,4 +382,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Marriage-Go-Round](https://en.wikipedia.org/wiki/The_Marriage-Go-Round) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-marriage-go-round-2708): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

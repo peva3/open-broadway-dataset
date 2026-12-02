@@ -367,6 +367,22 @@ people:
       role: "Vocal Arrangements"
       name: "John Kroner"
       person_id: "57911"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Hill"
+      person_id: "92821"
+    - department: "music"
+      role: "Composer"
+      name: "John Hawkins"
+      person_id: "57675"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nevill Coghill"
+      person_id: "84468"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "John Kroner"
+      person_id: "57911"
     - department: "writing"
       role: "source material (based on books)"
       name: "Geoffrey Chaucer"
@@ -375,6 +391,14 @@ people:
       role: "bookwriter"
       name: "Martin Starkie"
       person_id: "75372"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Martin Starkie"
+      person_id: "75372"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nevill Coghill"
+      person_id: "84468"
     - department: "direction"
       role: "choreographer"
       name: "Randy Hugill"
@@ -413,6 +437,18 @@ people:
       person_id: "100236"
     - department: "design"
       role: "Lighting Design"
+      name: "Gregg Marriner"
+      person_id: "41937"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sigrid Insull"
+      person_id: "100236"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Gregg Marriner"
       person_id: "41937"
   producers:
@@ -488,6 +524,14 @@ people:
       person_id: "pbp-robertsayer"
       chair: null
     - instrument: "Trumpet"
+      performer: "Joseph Shufle"
+      person_id: "pbp-josephshufle"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Robert Sayer"
+      person_id: "pbp-robertsayer"
+      chair: null
+    - instrument: "Trumpets"
       performer: "Joseph Shufle"
       person_id: "pbp-josephshufle"
       chair: null
@@ -644,8 +688,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Hawkins, Richard Hill |
+| Lyricist | Nevill Coghill |
 | Musical Director | John Kroner |
 | Vocal Arrangements | John Kroner |
+| Vocal arrangements by | John Kroner |
 | composer | Richard Hill |
 | lyricist | Nevill Coghill |
 | musical director | John Kroner |
@@ -664,8 +711,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sigrid Insull |
+| Costume Designer | Sigrid Insull |
 | Lighting Design | Gregg Marriner |
+| Lighting Designer | Gregg Marriner |
 | Scenic Design | Michael Anania |
+| Scenic Designer | Michael Anania |
 | costume designer | Sigrid Insull |
 | lighting designer | Gregg Marriner |
 | scenic designer | Michael Anania |
@@ -701,6 +751,7 @@ No guest appearances recorded.
 | Percussion | William Strauss |
 | Trombone | Steven Calia |
 | Trumpet | Joseph Shufle, Robert Sayer |
+| Trumpets | Joseph Shufle, Robert Sayer |
 
 ## Other Credits
 
@@ -750,3 +801,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Canterbury Tales (musical)](https://en.wikipedia.org/wiki/Canterbury_Tales_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/canterbury-tales-4854): opening-night credits, orchestra and understudies.

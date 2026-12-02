@@ -416,6 +416,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prince Prologue"
+      performer: "Jim Maher"
+      person_id: "55510"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "The King Sextimus"
       performer: "Will Lee"
@@ -456,6 +463,72 @@ people:
     - character: "Minstrel"
       performer: "Jim Stevenson"
       person_id: "55568"
+      covers: null
+      start: null
+      end: null
+    - character: "The Queen Aggravain"
+      performer: "Luce Ennis"
+      person_id: "69748"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Winnifred"
+      performer: "Patti Karr"
+      person_id: "87352"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Harry"
+      performer: "Casper Roos"
+      person_id: "15258"
+      covers: null
+      start: null
+      end: null
+    - character: "Minstrel"
+      performer: "Anthony Rossi"
+      person_id: "pbp-anthonyrossi"
+      covers: null
+      start: null
+      end: null
+    - character: "The King Sextimus, Wizard"
+      performer: "Jack Sydow"
+      person_id: "50695"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Larken"
+      performer: "Anne Fielding"
+      person_id: "5816"
+      covers: null
+      start: null
+      end: null
+    - character: "Jester"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      covers: null
+      start: null
+      end: null
+    - character: "Minstrel"
+      performer: "Paul Richards"
+      person_id: "87940"
+      covers: null
+      start: null
+      end: null
+    - character: "The Queen Aggravain"
+      performer: "Gina Viglione"
+      person_id: "40608"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Dauntless"
+      performer: "John Baylis"
+      person_id: "56867"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Larken"
+      performer: "Carla Huston"
+      person_id: "14427"
       covers: null
       start: null
       end: null
@@ -518,6 +591,30 @@ people:
       role: "Orchestrator"
       name: "Carroll Huxley"
       person_id: "pbp-carrollhuxley"
+    - department: "music"
+      role: "Composer"
+      name: "Mary Rodgers"
+      person_id: "76222"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Arthur Beck"
+      person_id: "pbp-arthurbeck"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Carroll Huxley"
+      person_id: "pbp-carrollhuxley"
     - department: "writing"
       role: "source material (based on story)"
       name: "Hans Christian Andersen"
@@ -526,6 +623,18 @@ people:
       role: "bookwriter"
       name: "Jay Thompson"
       person_id: "53360"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jay Thompson"
+      person_id: "53360"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marshall Barer"
+      person_id: "74970"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dean Fuller"
+      person_id: "22570"
     - department: "direction"
       role: "publicity director"
       name: "Ben Kornzweig"
@@ -562,6 +671,18 @@ people:
       role: "Publicity Director"
       name: "Karl N Bernstein"
       person_id: "61920"
+    - department: "direction"
+      role: "Assistant to the director"
+      name: "Jack Sydow"
+      person_id: "50695"
+    - department: "direction"
+      role: "Assistant to the choreographer"
+      name: "John Smolko"
+      person_id: "58572"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Karl Bernstein"
+      person_id: "61881"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -576,6 +697,18 @@ people:
       person_id: "pbp-williamandjeaneckart"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -594,6 +727,12 @@ people:
     - role: "Producer"
       name: "Norris Houghton"
       person_id: "85540"
+    - role: "Assistant to the producers"
+      name: "Pete Feller"
+      person_id: "88970"
+    - role: "Assistant to the producers"
+      name: "Katie Feller"
+      person_id: "ibdbp-katiefeller"
   crew:
     - role: "general manager"
       name: "Carl Fisher"
@@ -854,10 +993,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -918,6 +1057,7 @@ No pre-Broadway engagement recorded.
 | Prince | James Maher |
 | Prince Dauntless | Joe Bova |
 | Prince Dauntless | Joseph Bova |
+| Prince Prologue | Jim Maher |
 | Princess | Chris Karner |
 | Princess Number Twelve | Mary Stanton |
 | Princess Winnifred | Carol Burnett |
@@ -955,13 +1095,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Jester | Stuart Hodes | Understudy/Swing |
 | Jester; Wizard | Jerry Newby | Understudy/Swing |
+| Lady Larken | Carla Huston | Understudy/Swing |
+| Lady Larken | Anne Fielding | Understudy/Swing |
 | Lady Larken | Mary Stanton | Understudy/Swing |
 | Minstrel | Jim Stevenson | Understudy/Swing |
+| Minstrel | Paul Richards | Understudy/Swing |
+| Minstrel | Anthony Rossi | Understudy/Swing |
 | Prince Dauntless | Tom Mixon | Understudy/Swing |
+| Prince Dauntless | John Baylis | Understudy/Swing |
 | Princess Winnifred | Dorothy Aull | Understudy/Swing |
+| Princess Winnifred | Patti Karr | Understudy/Swing |
 | Queen | Patsi King | Understudy/Swing |
+| Sir Harry | Casper Roos | Understudy/Swing |
 | The King Sextimus | Will Lee | Understudy/Swing |
+| The King Sextimus, Wizard | Jack Sydow | Understudy/Swing |
+| The Queen Aggravain | Gina Viglione | Understudy/Swing |
+| The Queen Aggravain | Luce Ennis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1003,8 +1154,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Jacques Rabiroff, Joseph Lewis |
+| Composer | Mary Rodgers |
 | Conductor | Don Plumby |
-| Musical Director | Arthur Wagner, Harold Hastings |
+| Lyricist | Marshall Barer |
+| Music orchestrated by | Arthur Beck, Carroll Huxley, Hershy Kay |
+| Musical Director | Arthur Wagner, Hal Hastings, Harold Hastings |
 | Orchestrator | Arthur Beck, Carroll Huxley, Hershy Kay |
 | assistant conductor | Jacques Rabiroff |
 | composer | Mary Rodgers |
@@ -1017,9 +1171,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the choreographer | John Smolko |
+| Assistant to the director | Jack Sydow |
 | Director | George Abbott |
 | Musical Staging | Joe Layton |
-| Publicity Director | Ben Kornzweig, Karl N Bernstein |
+| Publicity Director | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | assistant to the choreographer | John Smolko |
 | assistant to the director | Jack Sydow |
 | choreographer (musical staging) | Joe Layton |
@@ -1031,14 +1187,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William and Jean Eckart |
+| Costume Designer | William and Jean Eckart |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | lighting designer | Tharon Musser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the producers | Katie Feller, Pete Feller |
 | Producer | Norris Houghton, T Edward Hambleton, William and Jean Eckart |
 | assistant to the producer | Pete Feller |
 | producer | Norris Houghton |
@@ -1126,5 +1286,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once Upon a Mattress](https://en.wikipedia.org/wiki/Once_Upon_a_Mattress) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/once-upon-a-mattress-phoenix-theatre-vault-0000000904): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/once-upon-a-mattress-2799): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

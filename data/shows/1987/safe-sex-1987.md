@@ -165,6 +165,10 @@ people:
       role: "Incidental Music"
       name: "Ada Janik"
       person_id: "690"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Ada Janik"
+      person_id: "690"
     - department: "writing"
       role: "playwright"
       name: "Harvey Fierstein"
@@ -213,6 +217,26 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nanzi Adzima"
+      person_id: "83654"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Make-Up / Hair Consultant"
+      name: "John Quaglia"
+      person_id: "58371"
   producers:
     - role: "producer"
       name: "MTM Entertainment Ltd"
@@ -226,6 +250,9 @@ people:
     - role: "Associate Producer"
       name: "Scott Robbe"
       person_id: "99045"
+    - role: "Producer"
+      name: "MTM Entertainment Ltd"
+      person_id: "70901"
   crew:
     - role: "production stage manager"
       name: "Bob Borod"
@@ -269,6 +296,9 @@ people:
     - role: "Advertising"
       name: "Spier  BBDO"
       person_id: "100699"
+    - role: "Production Stage Manager"
+      name: "Bob Borod"
+      person_id: "11940"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -410,6 +440,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Ada Janik |
+| Incidental music by | Ada Janik |
 | composer (incidental music) | Ada Janik |
 
 ## Direction and Choreography
@@ -424,9 +455,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nanzi Adzima |
+| Costume Designer | Nanzi Adzima |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
+| Make-Up / Hair Consultant | John Quaglia |
 | Scenic Design | John Falabella |
+| Scenic Designer | John Falabella |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Nanzi Adzima |
 | lighting designer | Craig Miller |
 | scenic designer | John Falabella |
@@ -437,7 +473,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Scott Robbe |
-| Producer | The Shubert Organization |
+| Producer | MTM Entertainment Ltd, The Shubert Organization |
 | associate producer | Scott Robbe |
 | producer | MTM Entertainment Ltd |
 
@@ -449,7 +485,7 @@ No guest appearances recorded.
 | Casting | Jimmy Bohr |
 | General Manager | Leonard Soloway |
 | General Press Representative | Jim Baldassare |
-| Production Stage Manager | Robert L Borod |
+| Production Stage Manager | Bob Borod, Robert L Borod |
 | Stage Manager | Glen Gardali |
 | advertising | Spier  BBDO |
 | assistant company manager | Sammy Ledbetter |
@@ -518,4 +554,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/safe-sex-4450): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

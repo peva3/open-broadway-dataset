@@ -294,6 +294,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eleanor Roosevelt"
+      performer: "Grace Albertson"
+      person_id: "41392"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Roosevelt, Marie"
+      performer: "Jill André"
+      person_id: "55363"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Roosevelt, Marie"
+      performer: "Joanna Brown"
+      person_id: "56078"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward, Daly"
+      performer: "Floyd Curtis"
+      person_id: "34385"
+      covers: null
+      start: null
+      end: null
+    - character: "John Roosevelt, Franklin D. Roosevelt, Jr."
+      performer: "Bert Harris"
+      person_id: "9869"
+      covers: null
+      start: null
+      end: null
+    - character: "Eleanor Roosevelt"
+      performer: "Michaele Myers"
+      person_id: "79321"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -333,6 +369,18 @@ people:
       role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -392,6 +440,12 @@ people:
     - role: "Press Representative"
       name: "Dick Weaver"
       person_id: "23542"
+    - role: "Assistant Stage Manager"
+      name: "Jerry Crews"
+      person_id: "54909"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -613,10 +667,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -687,12 +741,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anna Roosevelt, Marie | Jill André | Understudy/Swing |
+| Anna Roosevelt, Marie | Joanna Brown | Understudy/Swing |
 | Anna Roosevelt; Marie | Linda Seff | Understudy/Swing |
+| Edward, Daly | Floyd Curtis | Understudy/Swing |
+| Eleanor Roosevelt | Grace Albertson | Understudy/Swing |
 | Eleanor Roosevelt | Mary Welch | Understudy/Swing |
+| Eleanor Roosevelt | Michaele Myers | Understudy/Swing |
 | Elliott Roosevelt; Franklin D. Roosevelt, Jr. | James Bayer | Understudy/Swing |
 | Franklin Delano Roosevelt | Richard Robbins | Understudy/Swing |
 | Governor Alfred E. Smith; Mr. Lassiter | Vincent Dowling | Understudy/Swing |
 | James Roosevelt | Perry Skaar | Understudy/Swing |
+| John Roosevelt, Franklin D. Roosevelt, Jr. | Bert Harris | Understudy/Swing |
 | John Roosevelt; Elliott Roosevelt | Kenneth Kakos | Understudy/Swing |
 | Louis McHenry Howe | Clifford Carpenter | Understudy/Swing |
 | Miss Marguerite (Missy) LeHand; Mrs. Sara Delano Roosevelt | Ethel Everett | Understudy/Swing |
@@ -738,8 +798,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Virginia Volland |
 | scenic designer | Ralph Alswang |
 
@@ -754,8 +817,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerry Crews |
 | Company Manager | Jesse Long |
 | General Manager | Peter Davis |
+| General Press Representative | Nat Dorfman |
 | Press Representative | Dick Weaver, Irvin Dorfman, Jane Randall, Marjorie Barkentin |
 | Production Stage Manager | Jean Barrere |
 | Stage Manager | Harry Young, Kenneth Mays |
@@ -822,5 +887,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunrise at Campobello (play)](https://en.wikipedia.org/wiki/Sunrise_at_Campobello_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunrise-at-campobello-2670): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

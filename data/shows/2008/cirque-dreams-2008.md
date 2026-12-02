@@ -343,6 +343,14 @@ people:
       role: "composer"
       name: "Jill Winters"
       person_id: "55419"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jill Winters"
+      person_id: "55419"
+    - department: "music"
+      role: "Composer"
+      name: "Jill Winters"
+      person_id: "55419"
     - department: "direction"
       role: "director"
       name: "Neil Goldberg"
@@ -411,6 +419,30 @@ people:
       role: "Sound Design"
       name: "Craig Cassidy"
       person_id: "19959"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jon Craine"
+      person_id: "59018"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lenora Taylor"
+      person_id: "65996"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santiago Rojo"
+      person_id: "pbp-santiagorojo"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Cirque Productions"
+      person_id: "pbp-cirqueproductions"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kate Johnston"
+      person_id: "62058"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Craig Cassidy"
+      person_id: "19959"
   producers:
     - role: "producer"
       name: "A+ Theatricals"
@@ -454,6 +486,9 @@ people:
     - role: "Producer"
       name: "Theatre League"
       person_id: "pbp-theatreleague"
+    - role: "Producer"
+      name: "Albert Nocciolino"
+      person_id: "ibdbp-albertnocciolino"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -512,6 +547,18 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Company Manager"
+      name: "Jake Hirzel"
+      person_id: "51094"
+    - role: "General Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -708,6 +755,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jill Winters |
+| Lyricist | Jill Winters |
 | composer | Jill Winters |
 | composer (additional music) | Billy Paul Williams |
 
@@ -725,9 +774,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Cirque Productions, Lenora Taylor, Santiago Rojo |
+| Costume Designer | Cirque Productions, Lenora Taylor, Santiago Rojo |
 | Lighting Design | Kate Johnston |
+| Lighting Designer | Kate Johnston |
 | Scenic Design | Jon Craine |
+| Scenic Designer | Jon Craine |
 | Sound Design | Craig Cassidy |
+| Sound Designer | Craig Cassidy |
 | act designer | Iouri Klepatsky |
 | animal sculpture designer | William Olson |
 | costume designer | Lenora Taylor |
@@ -741,7 +794,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alan Wasser, Allan Williams, James Geisler |
-| Producer | A+ Theatricals, Adam Troy Epstein, Al Nocciolino, Broadway+Across+America, Cirque Productions, Fox Associates, NewSpace Entertainment, Providence Performing Arts Center, Theatre League |
+| Producer | A+ Theatricals, Adam Troy Epstein, Al Nocciolino, Albert Nocciolino, Broadway+Across+America, Cirque Productions, Fox Associates, NewSpace Entertainment, Providence Performing Arts Center, Theatre League |
 | executive producer | Allan Williams |
 | producer | A+ Theatricals |
 
@@ -749,10 +802,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Jake Hirzel |
-| Company Manager | Lane Marsh |
-| General Manager | Alan Wasser, Allan Williams |
+| Company Manager | Jake Hirzel, Lane Marsh |
+| General Manager | Alan Wasser, Alan Wasser Associates, Allan Williams |
+| General Press Representative | The Publicity Office |
 | Marketing | Type A Marketing |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Juniper Street Productions |
@@ -827,4 +881,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cirque-dreams-478310): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

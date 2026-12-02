@@ -460,6 +460,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Chip Abbott"
+      person_id: "17629"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Halli Toland"
+      person_id: "42990"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cody Williams"
+      person_id: "19255"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -503,6 +521,34 @@ people:
       role: "Additional Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Composer"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Lyricist"
+      name: "Scott Wittman"
+      person_id: "99090"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marc Shaiman"
+      person_id: "72057"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Musical Director"
+      name: "Nicholas Skilbeck"
+      person_id: "pbp-nicholasskilbeck"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Nicholas Skilbeck"
+      person_id: "pbp-nicholasskilbeck"
     - department: "writing"
       role: "bookwriter"
       name: "David Greig"
@@ -511,6 +557,10 @@ people:
       role: "author (source material)"
       name: "Roald Dahl"
       person_id: "93575"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Greig"
+      person_id: "21795"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -539,6 +589,10 @@ people:
       role: "Associate Choreographer"
       name: "Alison Solomon"
       person_id: "3610"
+    - department: "direction"
+      role: "Original Stage Production Choreographed by"
+      name: "Peter Darling"
+      person_id: "89096"
     - department: "design"
       role: "sound design"
       name: "Andrew Keister"
@@ -627,6 +681,70 @@ people:
       role: "Assistant Sound Designer"
       name: "Tracy Cowit"
       person_id: "pbp-tracycowit"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Simon Harding"
+      person_id: "pbp-simonharding"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rob Sambrato"
+      person_id: "93625"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tracy Cowit"
+      person_id: "pbp-tracycowit"
   producers:
     - role: "producer"
       name: "Warner Bros. Theatre Ventures Inc."
@@ -649,6 +767,12 @@ people:
     - role: "Executive Producer"
       name: "Caro Newling"
       person_id: "pbp-caronewling"
+    - role: "Producer"
+      name: "Warner Bros. Theatre Ventures"
+      person_id: "ibdbp-warnerbrostheatreventures"
+    - role: "Producer"
+      name: "Langley Park Productions"
+      person_id: "ibdbp-langleyparkproductions"
   crew:
     - role: "production properties supervisor"
       name: "Buist Bickley"
@@ -731,6 +855,15 @@ people:
     - role: "Marketing Direction"
       name: "The GROner Group"
       person_id: "pbp-thegronergroup"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "Keyboard"
       performer: "Nate Patten"
@@ -750,7 +883,7 @@ people:
       chair: null
     - instrument: "Reeds"
       performer: "Ron Janelli"
-      person_id: "pbp-ronjanelli"
+      person_id: "ibdbp-ronjanelli"
       chair: null
     - instrument: "Reeds"
       performer: "Giuseppe Fusco"
@@ -807,6 +940,26 @@ people:
     - instrument: "Reeds"
       performer: "David Young"
       person_id: "22448"
+      chair: null
+    - instrument: "Trumpet/Piccolo Trumpet"
+      performer: "Trevor D. Neumann"
+      person_id: "ibdbp-trevordneumann"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Nate Mayland"
+      person_id: "ibdbp-natemayland"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Nate Patten"
+      person_id: "pbp-natepatten"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mat Eisenstein"
+      person_id: "76504"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Andy Ezrin"
+      person_id: "4863"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1250,6 +1403,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Augustus Gloop; Mike Teavee | Mikey Winslow | Understudy/Swing |
 | Swing; Mr. Salt | Stephen Carrasco | Understudy/Swing |
 | Swing; Mrs. Bucket | Amy Quanbeck | Understudy/Swing |
+| Understudy/Swing | Chip Abbott | Understudy/Swing |
+| Understudy/Swing | Cody Williams | Understudy/Swing |
+| Understudy/Swing | Halli Toland | Understudy/Swing |
 | Veruca Salt | Yesenia Ayala | Understudy/Swing |
 | Veruca Salt | Paloma Garcia Lee | Understudy/Swing |
 | Violet Beauregarde | Talya Groves | Understudy/Swing |
@@ -1275,9 +1431,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Michael Starobin |
+| Additional Orchestrations by | Michael Starobin |
 | Assistant Conductor | Mat Eisenstein, Sue Anschutz |
 | Associate Conductor | Mat Eisenstein, Nate Patten |
+| Composer | Marc Shaiman |
 | Conductor | Nate Patten, Nicholas Skilbeck |
+| Lyricist | Marc Shaiman, Scott Wittman |
+| Music orchestrated by | Doug Besterman |
+| Musical Director | Nicholas Skilbeck |
+| Musical Supervisor | Nicholas Skilbeck |
 | Orchestrations | Doug Besterman |
 | composer | Scott Wittman |
 | orchestrator | Doug Besterman |
@@ -1290,6 +1452,7 @@ No guest appearances recorded.
 | Associate Director | Matt Lenz |
 | Choreographer | Joshua Bergasse |
 | Director | Jack O'Brien |
+| Original Stage Production Choreographed by | Peter Darling |
 | Resident Director | Stephen Kaliski |
 | choreographer | Joshua Bergasse |
 | director | Jack O'Brien |
@@ -1298,18 +1461,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
+| Assistant Lighting Design | Ken Elliott, Ken Wills, Rob Sambrato |
 | Assistant Lighting Designer | Ken Elliott, Ken Wills, Robert Sambrato |
+| Assistant Sound Design | Tracy Cowit |
 | Assistant Sound Designer | Tracy Cowit |
+| Associate Costume Design | Rory Powers |
 | Associate Costume Designer | Rory Powers |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Projection Design | Simon Harding |
 | Associate Projection Designer | Simon Harding |
+| Associate Scenic Design | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
+| Associate Sound Design | Josh Liebert |
 | Associate Sound Designer | Josh Liebert |
+| Costume Designer | Mark Thompson |
+| Hair and Wig Design by | Campbell Young Associates |
 | Hair, Wigs and Makeup | Campbell Young Associates |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Make-up Designer | Campbell Young Associates |
+| Scenic Designer | Mark Thompson |
 | Scenic and Costume Design | Mark Thompson |
 | Sound Design | Andrew Keister |
+| Sound Designer | Andrew Keister |
 | UK Associate Scenic Designer | Ben Davies |
 | Video and Projection Design | Jeff Sugg |
 | lighting designer | Japhy Weideman |
@@ -1324,7 +1501,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Caro Newling, Kevin McCormick, Mark Kaufman |
-| Producer | Langley Park Pictures, Neal Street Productions, Warner Brothers Theatre Ventures |
+| Producer | Langley Park Pictures, Langley Park Productions, Neal Street Productions, Warner Bros. Theatre Ventures, Warner Brothers Theatre Ventures |
 | producer | Warner Bros. Theatre Ventures Inc. |
 
 ## Stage Crew
@@ -1336,13 +1513,14 @@ No guest appearances recorded.
 | Assistant Stage Manager | Derek Michael DiGregorio, Hollace Jeffords, Julie Baldauff |
 | Associate Company Manager | Jason Haft |
 | Associate General Manager | Jalaina Ross |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Jason Haft, Marc Borsak |
 | Digital Marketing | Situation Interactive |
 | General Manager | Foresight Theatrical, Mark Shacket |
 | General Press Representative | Polk &amp; Co. |
 | Marketing Direction | On the Rialto, The GROner Group |
-| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Wayne Wolfe |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co, Wayne Wolfe |
+| Production Manager | Juniper Street Productions |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Michael J Passaro |
 | Stage Manager | Pat Sosnow |
@@ -1360,10 +1538,11 @@ No guest appearances recorded.
 | French Horn | Kyle Hoyt |
 | Guitar | Larry Saltzman |
 | Keyboard | Andy Ezrin, Mat Eisenstein, Nate Patten, Sue Anschutz |
+| Keyboards | Andy Ezrin, Mat Eisenstein, Nate Patten |
 | Percussion | Charles Descarfino |
 | Reeds | Dave Noland, David Young, Giuseppe Fusco, Lynne Cohen, Ron Janelli |
-| Trombone | Nathan Mayland |
-| Trumpet/Piccolo Trumpet | Trevor Neumann |
+| Trombone | Nate Mayland, Nathan Mayland |
+| Trumpet/Piccolo Trumpet | Trevor D. Neumann, Trevor Neumann |
 | Violin | Maxim Moston |
 
 ## Other Credits
@@ -1444,5 +1623,6 @@ With Augustus gone, Wonka is more concerned about the possible contamination of 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charlie and the Chocolate Factory (musical)](https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/charlie-and-the-chocolate-factory-509567): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

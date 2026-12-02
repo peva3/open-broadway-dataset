@@ -535,6 +535,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Chris Callan"
+      person_id: "ibdbp-chriscallan"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Solomon; Yoni"
       performer: "Alfred Toigo"
@@ -601,6 +608,22 @@ people:
       role: "Vocal Arrangements"
       name: "Gershon Kingsley"
       person_id: "40131"
+    - department: "music"
+      role: "Composer"
+      name: "Ernest Gold"
+      person_id: "31498"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anne Croswell"
+      person_id: "5796"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Gershon Kingsley"
+      person_id: "40131"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "writing"
       role: "bookwriter"
       name: "Erich Segal"
@@ -609,6 +632,14 @@ people:
       role: "source material (based on play)"
       name: "Sammy Gronemann"
       person_id: "98278"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Anne Croswell"
+      person_id: "5796"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dan Almagor"
+      person_id: "20596"
     - department: "direction"
       role: "choreographer"
       name: "Donald McKayle"
@@ -647,6 +678,18 @@ people:
       person_id: "52592"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -705,6 +748,9 @@ people:
     - role: "Press Representative"
       name: "Cheryl Sue Dolby"
       person_id: "17516"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -841,6 +887,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Renee Rose |
 | Ensemble | Rodney Griffin |
 | Ensemble | Sherry Lambert |
+| Ensemble | Chris Callan |
 | Ensemble | Al Cohen |
 | Ensemble; Issac | John Dorrin |
 | Ensemble; Lemech | Ed Ericksen |
@@ -891,9 +938,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Ernest Gold |
+| Lyricist | Anne Croswell |
 | Music Orchestrations | Hershy Kay |
+| Music orchestrated by | Hershy Kay |
 | Musical Director | Gershon Kingsley |
 | Vocal Arrangements | Gershon Kingsley |
+| Vocal arrangements by | Gershon Kingsley |
 | composer | Ernest Gold |
 | dance music arranger | Dorothea Freitag |
 | lyricist | Anne Croswell |
@@ -914,8 +965,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Jane Greenwood |
 | lighting designer | Martin Aronstein |
 | scenic designer | Rouben Ter Arutunian |
@@ -936,7 +990,7 @@ No guest appearances recorded.
 | Company Manager | Oscar Berlin |
 | General Manager | Al Goldin |
 | Press Representative | Carl Samrock, Cheryl Sue Dolby, Max Eisen |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Bert Wood, Norman Shelly |
 | press representative | Max Eisen |
 | production stage manager | Mortimer Halpern |
@@ -987,3 +1041,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I'm Solomon](https://en.wikipedia.org/wiki/I%27m_Solomon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/im-solomon-3390): opening-night credits, orchestra and understudies.

@@ -428,6 +428,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "A Painter, First Senator, Representative of Isidore's"
+      performer: "Richard Holmes"
+      person_id: "92826"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -437,6 +443,10 @@ people:
       person_id: "25902"
     - department: "music"
       role: "Incidental Music"
+      name: "Duke Ellington"
+      person_id: "pbp-dukeellington"
+    - department: "music"
+      role: "Incidental music by"
       name: "Duke Ellington"
       person_id: "pbp-dukeellington"
     - department: "writing"
@@ -487,6 +497,14 @@ people:
       role: "Managing Director"
       name: "Fred Walker"
       person_id: "36696"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mark Vietor"
+      person_id: "74832"
+    - department: "direction"
+      role: "Fight Staging by"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -521,6 +539,22 @@ people:
       person_id: "93005"
     - department: "design"
       role: "Sound Design"
+      name: "Keith Handegord"
+      person_id: "62983"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
       name: "Keith Handegord"
       person_id: "62983"
   producers:
@@ -576,6 +610,12 @@ people:
     - role: "General Press Representative"
       name: "Springer Associates PR"
       person_id: "pbp-springerassociatespr"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -772,10 +812,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -864,6 +904,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | A Jeweller; A Merchant; Bandit; Hortensius | Blake Robison | Understudy/Swing |
+| A Painter, First Senator, Representative of Isidore's | Richard Holmes | Understudy/Swing |
 | A Painter; First Senator; Representative of Isidore's | Rick Holmes | Understudy/Swing |
 | A Photographer; Cupid; Soldier | Alec Mapa | Understudy/Swing |
 | A Poet; Representative of Varro's | Alec Phoenix | Understudy/Swing |
@@ -893,16 +934,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Duke Ellington |
+| Incidental music by | Duke Ellington |
 | composer (incidental music) | Ellington |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Marc Vietor |
+| Assistant Director | Marc Vietor, Mark Vietor |
 | Choreographer | George Faison |
 | Director | Michael Langham |
 | Fight Staging | BH Barry |
+| Fight Staging by | BH Barry |
 | Managing Director | Fred Walker |
 | Technical Director | Robert Parks Johnson |
 | assistant director | Mark Vietor |
@@ -915,9 +958,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Keith Handegord |
+| Sound Designer | Keith Handegord |
 | costume designer | Ann Hould Ward |
 | lighting designer | Richard Nelson |
 | scenic designer | Douglas Stein |
@@ -939,8 +986,8 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Elizabeth R Woodman |
 | Company Manager | Brig Berney |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Springer Associates PR |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Manager | John H. Paull, III, Rhys Williams |
 | Production Stage Manager | Michael Ritchie |
 | casting | Elizabeth R Woodman |
@@ -1026,6 +1073,7 @@ Flavius arrives. Flavius asks …
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Timon of Athens](https://en.wikipedia.org/wiki/Timon_of_Athens) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/timon-of-athens-4579): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

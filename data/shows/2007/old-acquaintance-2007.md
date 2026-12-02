@@ -133,6 +133,10 @@ people:
       role: "Playwright"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "writing"
+      role: "Writer"
+      name: "John Van+Druten"
+      person_id: "58724"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -205,6 +209,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Director/Dramaturg"
+      name: "Ben West"
+      person_id: "9337"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -305,6 +317,26 @@ people:
       role: "Assistant Sound Design"
       name: "David S Baker"
       person_id: "22233"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexander Dodge"
+      person_id: "2608"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -367,6 +399,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -557,10 +595,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Ben West, Max Williams |
+| Assistant Director/Dramaturg | Ben West |
 | Director | Michael Wilson |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
@@ -587,8 +627,13 @@ No guest appearances recorded.
 | Assistant to the Lighting Designer | Jake DeGroot |
 | Associate Scenic Design | Kevin Judge |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
+| Original Music and Sound Design by | John Gromada |
+| Scenic Designer | Alexander Dodge |
 | Sound Design | John Gromada |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Daniele Hollywood |
@@ -613,11 +658,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Nichole Jennino |
 | General Press Representative | Aperture Public Relations |
 | Marketing/Publications Manager | Margaret Casagrande |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Roy Harris |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -697,4 +742,5 @@ Act III
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Old Acquaintance (play)](https://en.wikipedia.org/wiki/Old_Acquaintance_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/old-acquaintance-458197): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

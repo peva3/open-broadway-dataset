@@ -119,6 +119,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Four-Eyed Moe, No Moe, Little Moe"
+      performer: "W Ellis Porter"
+      person_id: "108398"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Moe, No Moe, Little Moe"
+      performer: "Jeffrey Polk"
+      person_id: "pbp-jeffreypolk"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Moe, No Moe, Eat Moe"
+      performer: "David Andrew White"
+      person_id: "pbp-davidandrewwhite"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -162,6 +180,22 @@ people:
       role: "Musical Supervisor"
       name: "Reginald Royal"
       person_id: "92060"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Chapman Roberts"
+      person_id: "15817"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Neil McArthur"
+      person_id: "84145"
+    - department: "music"
+      role: "Composer"
+      name: "Louis Jordan"
+      person_id: "pbp-louisjordan"
+    - department: "music"
+      role: "Lyricist"
+      name: "Louis Jordan"
+      person_id: "pbp-louisjordan"
     - department: "writing"
       role: "playwright"
       name: "Clarke Peters"
@@ -270,6 +304,26 @@ people:
       role: "Associate Sound Design"
       name: "Marie Renee Foucher"
       person_id: "73672"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Goodchild"
+      person_id: "104946"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Howard"
+      person_id: "85099"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -350,6 +404,12 @@ people:
     - role: "Stage Manager"
       name: "Beverly Jenkins"
       person_id: "10941"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums"
       performer: "Brian Kirk"
@@ -702,10 +762,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -757,8 +817,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Big Moe, No Moe, Eat Moe | David Andrew White | Understudy/Swing |
+| Big Moe, No Moe, Little Moe | Jeffrey Polk | Understudy/Swing |
 | Big Moe; Eat Moe | Michael Leon Wooley | Understudy/Swing |
 | Eat Moe; Four-Eyed Moe; Nomax | Phillip Gilmore | Understudy/Swing |
+| Four-Eyed Moe, No Moe, Little Moe | W Ellis Porter | Understudy/Swing |
 | Four-Eyed Moe; Little Moe; No Moe | Billy Porter | Understudy/Swing |
 
 ## Cast Replacements
@@ -777,10 +840,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Gordon Twist, Joseph Joubert |
+| Composer | Louis Jordan |
+| Lyricist | Louis Jordan |
 | Music Orchestrator | Neil McArthur |
+| Music orchestrated by | Neil McArthur |
 | Musical Director | Reginald Royal |
 | Musical Supervisor | Chapman Roberts, Reginald Royal |
 | Vocal Arrangements | Chapman Roberts |
+| Vocal arrangements by | Chapman Roberts |
 | assistant musical director | Joseph Joubert |
 | lyricist | Larry Wynn |
 | orchestrator | Neil McArthur |
@@ -807,9 +874,13 @@ No guest appearances recorded.
 | Associate Scenic Design | Paul Weimer |
 | Associate Sound Design | Marie Renee Foucher |
 | Costume Design | Noel Howard |
+| Costume Designer | Noel Howard |
 | Lighting Design | Andrew Bridge |
+| Lighting Designer | Andrew Bridge |
 | Scenic Design | Tim Goodchild |
+| Scenic Designer | Tim Goodchild |
 | Sound Design | Autograph, Tony Meola |
+| Sound Designer | Autograph, Tony Meola |
 | associate costume designer | Richard Schurkamp |
 | associate lighting designer | Vivian Leone |
 | associate scenic designer | Paul Weimer |
@@ -833,9 +904,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | Allan Williams |
-| Casting | Johnson Liff Associates |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Michael Sanfilippo |
 | General Manager | Alan Wasser |
 | General Press Representative | The Publicity Office |
@@ -971,6 +1042,7 @@ Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Fo
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Five Guys Named Moe](https://en.wikipedia.org/wiki/Five_Guys_Named_Moe) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/five-guys-named-moe-eugene-oneill-theatre-vault-0000004700): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/five-guys-named-moe-4671): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

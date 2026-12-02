@@ -137,6 +137,10 @@ people:
       role: "Playwright"
       name: "Eric Simonson"
       person_id: "31253"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Simonson"
+      person_id: "31253"
     - department: "direction"
       role: "director"
       name: "Thomas Kail"
@@ -241,6 +245,66 @@ people:
       role: "Assistant Sound Designer"
       name: "David Thomas"
       person_id: "pbp-davidthomas"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Media Designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Kara Harmon"
+      person_id: "pbp-karaharmon"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "James Weinman"
+      person_id: "ibdbp-jamesweinman"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joe Doran"
+      person_id: "pbp-joedoran"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janie Bullard"
+      person_id: "pbp-janiebullard"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
   producers:
     - role: "producer (in association with)"
       name: "Basketball Association"
@@ -281,6 +345,12 @@ people:
     - role: "Associate Producer"
       name: "William Bloom"
       person_id: "pbp-williambloom"
+    - role: "Producer"
+      name: "Tamara Tunie/Jeffrey Donovan"
+      person_id: "ibdbp-tamaratuniejeffreydonovan"
+    - role: "Associate Producer"
+      name: "Richard Redmond & William Bloom"
+      person_id: "ibdbp-richardredmondwilliambloom"
   crew:
     - role: "Production Stage Manager"
       name: "J Philip Bassett"
@@ -306,6 +376,27 @@ people:
     - role: "Marketing Outreach"
       name: "Walk Tall Girl Productions"
       person_id: "108793"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "Production Manager"
+      name: "Martin Pavloff"
+      person_id: "pbp-martinpavloff"
+    - role: "General Press Representative"
+      name: "Kirmser Ponturo Group"
+      person_id: "pbp-kirmserponturogroup"
+    - role: "Marketing"
+      name: "Kirmser Ponturo Group"
+      person_id: "pbp-kirmserponturogroup"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -482,20 +573,33 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Joe Doran |
 | Assistant Lighting Designer | Joe Doran |
+| Assistant Scenic Design | Amanda Stephens, James Weinman |
 | Assistant Scenic Designer | Amanda Stephens |
+| Assistant Sound Design | David Thomas, Janie Bullard |
 | Assistant Sound Designer | David Thomas, Janie Bullard |
 | Assistant to the Scenic Designer | Emily Inglis, Sarah Wreede |
+| Associate Costume Design | Kara Harmon |
 | Associate Costume Designer | Kara Harmon |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
 | Associate Media Designer | Daniel Brodie |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
+| Media Designer | Jeff Sugg |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | associate projection designer | Daniel Brodie |
 | associate sound designer | Jason Crystal |
 | costume designer | Paul Tazewell |
@@ -508,8 +612,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Rachel Weinstein, Richard Redmond, William Bloom |
-| Producer | Fran Kirmser, Friends of Magic/Bird, Jeffrey Donovan, John Mara, Jr., Tamara Tunie, Tony Ponturo, W. Scott McGraw |
+| Associate Producer | Rachel Weinstein, Richard Redmond, Richard Redmond & William Bloom, William Bloom |
+| Producer | Fran Kirmser, Friends of Magic/Bird, Jeffrey Donovan, John Mara, Jr., Tamara Tunie, Tamara Tunie/Jeffrey Donovan, Tony Ponturo, W. Scott McGraw |
 | associate producer | Rachel Weinstein |
 | producer | Tony Ponturo |
 | producer (in association with) | Basketball Association |
@@ -518,12 +622,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Telsey + Company |
 | Company Manager | Doug Gaeta |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Kirmser Ponturo Group |
+| Marketing | Kirmser Ponturo Group |
 | Marketing Outreach | Walk Tall Girl Productions |
 | Press Representative | Fran Kirmser |
 | Press and Marketing | Kirmser Ponturo Group |
+| Production Manager | David Benken, Martin Pavloff, Rose Palombo |
 | Production Stage Manager | J Philip Bassett |
 | Stage Manager | Gregory T. Livoti |
 
@@ -585,4 +693,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Magic/Bird](https://en.wikipedia.org/wiki/Magic/Bird) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/magic-bird-491567): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

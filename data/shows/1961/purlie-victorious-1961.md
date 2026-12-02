@@ -186,6 +186,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Purlie Victorious Judson, Gitlow Judson"
+      performer: "Mel Stewart"
+      person_id: "78025"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -225,6 +231,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -399,6 +417,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Idella Landy; Missy Judson | Gloria Foster | Understudy/Swing |
 | Lutiebell Gussie Mae Jenkins | Gail Fisher | Understudy/Swing |
 | Ol' Cap'n Cotchipee | Mervyn Williams | Understudy/Swing |
+| Purlie Victorious Judson, Gitlow Judson | Mel Stewart | Understudy/Swing |
 | The Sheriff | John Sillings | Understudy/Swing |
 
 ## Cast Replacements
@@ -425,8 +444,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ann Roth |
 | lighting designer | Ben Edwards |
 
@@ -508,4 +530,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Purlie Victorious](https://en.wikipedia.org/wiki/Purlie_Victorious) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/purlie-victorious-cort-theatre-vault-0000003535): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/purlie-victorious-2877): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

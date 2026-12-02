@@ -249,6 +249,10 @@ people:
       role: "Incidental Music"
       name: "Maurice Jarre"
       person_id: "77171"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Maurice Jarre"
+      person_id: "77171"
     - department: "writing"
       role: "playwright"
       name: "Alfred De Musset"
@@ -285,12 +289,20 @@ people:
       role: "Director of Theatre National Populaire"
       name: "Jean Villar"
       person_id: "pbp-jeanvillar"
+    - department: "direction"
+      role: "Director"
+      name: "Gerard Philipe"
+      person_id: "40046"
     - department: "design"
       role: "scenic designer"
       name: "Leon Gischia"
       person_id: "66211"
     - department: "design"
       role: "Scenic Design"
+      name: "Leon Gischia"
+      person_id: "66211"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Leon Gischia"
       person_id: "66211"
   producers:
@@ -488,6 +500,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Maurice Jarre |
+| Incidental music by | Maurice Jarre |
 | Music Director of Theatre National Populaire | Maurice Jarre |
 | composer (incidental music) | Maurice Jarre |
 
@@ -495,6 +508,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerard Philipe |
 | Director of Lighting of Theatre National Populaire | Pierre Saveron |
 | Director of Scenic Construction of Theatre National Populaire | Andre Bataille, Jacques Le Marquet |
 | Director of Theatre National Populaire | Jean Vilar, Jean Villar |
@@ -506,6 +520,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Leon Gischia |
+| Scenic Designer | Leon Gischia |
 | scenic designer | Leon Gischia |
 
 ## Producing and Management
@@ -577,4 +592,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lorenzaccio](https://en.wikipedia.org/wiki/Lorenzaccio) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lorenzaccio-2698): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

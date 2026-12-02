@@ -257,6 +257,14 @@ people:
       role: "Playwright"
       name: "Bill Steinkellner"
       person_id: "11292"
+    - department: "writing"
+      role: "Writer"
+      name: "Paul Reubens"
+      person_id: "87937"
+    - department: "writing"
+      role: "Writer"
+      name: "Bill Steinkellner"
+      person_id: "11292"
     - department: "direction"
       role: "director"
       name: "Alex Timbers"
@@ -381,6 +389,62 @@ people:
       role: "Assistant Projection Designer"
       name: "Micah Stieglitz"
       person_id: "pbp-micahstieglitz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Closs Farley"
+      person_id: "5219"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ML Dogg"
+      person_id: "70879"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Ve Neill"
+      person_id: "106767"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ve Neill"
+      person_id: "106767"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jake Pinholster"
+      person_id: "51100"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Grant WS Yeager"
+      person_id: "41834"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kharen Zeunert"
+      person_id: "63747"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Price Johnston"
+      person_id: "90398"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
@@ -433,6 +497,9 @@ people:
     - role: "Associate Producer"
       name: "Anne Caruso"
       person_id: "pbp-annecaruso"
+    - role: "Producer"
+      name: "Scott Sanders Productions"
+      person_id: "ibdbp-scottsandersproductions"
   crew:
     - role: "casting (ny)"
       name: "Carrie Gardner C.S.A."
@@ -497,6 +564,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Stage Manager"
+      name: "Lois L Griffing"
+      person_id: "68347"
+    - role: "Stage Manager"
+      name: "James D Latus"
+      person_id: "51382"
+    - role: "NY Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing and Promotions"
+      name: "TEAM Services"
+      person_id: "102912"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -702,17 +784,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Kharen Zeunert |
 | Assistant Costume Designer | Kharen Zeunert |
+| Assistant Projection Design | Price Johnston |
 | Assistant Projection Designer | Micah Stieglitz, Price Johnston |
+| Associate Lighting Design | Grant WS Yeager |
 | Associate Lighting Designer | Grant WS Yeager |
+| Associate Projection Design | Daniel Brodie |
 | Associate Projection Designer | Daniel Brodie |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
 | Costume Design | Ann Closs Farley |
+| Costume Designer | Ann Closs Farley |
+| Hair and Wig Design by | Cookie Jordan, Ve Neill |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
+| Make-up Designer | Cookie Jordan, Ve Neill |
 | Mr. Reubens' Make-Up/Hair/Wig Design | Ve Neill |
 | Projection Design | Jacob Daniel Pinholster |
+| Projection Designer | Jake Pinholster |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | ML Dogg |
+| Sound Designer | ML Dogg |
 | assistant costume designer | Kharen Zeunert |
 | assistant projection designer | Price Johnston |
 | associate lighting designer | Grant Yaeger |
@@ -732,7 +826,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Anne Caruso, David J Foster, Jared Geller, Kelly Bush |
 | Lead Producer | Scott Sanders |
-| Producer | Adam S. Gordon, Allan S. Gordon, Carol R Fineman, Elan McAllister, Radio Mouse Entertainment, Randy Donaldson, Roy Miller, StylesFour Productions, Timothy Laczynski, Zeilinger Productions |
+| Producer | Adam S. Gordon, Allan S. Gordon, Carol R Fineman, Elan McAllister, Radio Mouse Entertainment, Randy Donaldson, Roy Miller, Scott Sanders Productions, StylesFour Productions, Timothy Laczynski, Zeilinger Productions |
 | associate producer | Jared Geller |
 | producer | Brian Zeilinger |
 
@@ -740,15 +834,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Doug Gaeta |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | ID, The Hartman Group |
+| Marketing and Promotions | TEAM Services |
 | Marketing/Promotions | TEAM Services |
-| NY Casting | Carrie Gardner |
+| NY Casting | Carrie Gardner, Carrie Gardner C.S.A. |
 | Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
-| Production Stage Manager | Lois Griffing |
-| Stage Manager | James Latus |
+| Production Stage Manager | Lois Griffing, Lois L Griffing |
+| Stage Manager | James D Latus, James Latus |
 | advertising | Inc. Spotco |
 | casting (ny) | Carrie Gardner C.S.A. |
 | company manager | Doug Gaeta |
@@ -830,4 +925,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pee-wee-herman-show-stephen-sondheim-theatre-vault-0000013672): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pee-wee-herman-show-488097): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

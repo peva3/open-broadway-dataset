@@ -646,6 +646,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ellen, Gigi"
+      performer: "Ericka Hunter"
+      person_id: "31330"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alexander Aguilar"
+      person_id: "2572"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brett Thiele"
+      person_id: "12785"
+      covers: null
+      start: null
+      end: null
+    - character: "The Engineer"
+      performer: "Marcus Choi"
+      person_id: "72220"
+      covers: null
+      start: null
+      end: null
+    - character: "Thuy"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -685,6 +715,26 @@ people:
       role: "Orchestrations"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Maltby Jr."
+      person_id: "92949"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alain Boublil"
+      person_id: "1729"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stephen Brooker"
+      person_id: "101213"
     - department: "direction"
       role: "musical staging"
       name: "Bob Avian"
@@ -729,6 +779,14 @@ people:
       role: "Fight Director"
       name: "Joe Bostick"
       person_id: "56244"
+    - department: "direction"
+      role: "Musical Staging and Choreography by"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Additional Choreography by"
+      name: "Geoffrey Garratt"
+      person_id: "38195"
     - department: "design"
       role: "costume designer"
       name: "Andreane Neofitou"
@@ -785,6 +843,42 @@ people:
       role: "Associate Sound Designer"
       name: "Adam Fisher"
       person_id: "pbp-adamfisher"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Bruno Poet"
+      person_id: "13281"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Luke Halls"
+      person_id: "70164"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Tyler M. Perry"
+      person_id: "pbp-tylermperry"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Tommy Hague"
+      person_id: "105728"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -853,6 +947,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Cate Agis"
       person_id: "pbp-cateagis"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "U.K. Production Manager"
+      name: "Jerry Donaldson"
+      person_id: "ibdbp-jerrydonaldson"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "Merri Sugarman, CSA"
+      person_id: "ibdbp-merrisugarmancsa"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
   orchestra:
     - instrument: "Keyboard"
       performer: "Danny Percefull"
@@ -933,6 +1045,22 @@ people:
     - instrument: "Violin"
       performer: "Rachel Handman Robison"
       person_id: "pbp-rachelhandmanrobison"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Dan Urness"
+      person_id: "20761"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Chris Kong"
+      person_id: "pbp-chriskong"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1383,10 +1511,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1508,6 +1636,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chris | Colby Dezelick | Understudy/Swing |
 | Chris | Graham Scott Fleming | Understudy/Swing |
 | Ellen | Paige Faure | Understudy/Swing |
+| Ellen, Gigi | Ericka Hunter | Understudy/Swing |
 | Ellen; Gigi | Ericka Hunter Yang | Understudy/Swing |
 | Gigi | Kimberly Ann Truong | Understudy/Swing |
 | John | Antoine L Smith | Understudy/Swing |
@@ -1518,8 +1647,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Julius Sermonia | Understudy/Swing |
 | Swing | Mike Baerga | Understudy/Swing |
 | The Engineer | Billy Bustamante | Understudy/Swing |
+| The Engineer | Marcus Choi | Understudy/Swing |
 | The Engineer; Thuy | Adam Kaokept | Understudy/Swing |
 | Thuy | Julian DeGuzman | Understudy/Swing |
+| Thuy | Paul HeeSang Miller | Understudy/Swing |
+| Understudy/Swing | Brett Thiele | Understudy/Swing |
+| Understudy/Swing | Alexander Aguilar | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1548,6 +1681,10 @@ No guest appearances recorded.
 | Assistant Conductor | Will Curry |
 | Associate Conductor | Danny Percefull |
 | Conductor | James Moore |
+| Lyricist | Alain Boublil, Richard Maltby Jr. |
+| Music orchestrated by | William David Brohn |
+| Musical Director | James Moore |
+| Musical Supervisor | Stephen Brooker |
 | Orchestrations | William David Brohn |
 | composer | Claude Michel Schönberg |
 | lyricist | Richard Maltby Jr. |
@@ -1560,11 +1697,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Geoffrey Garratt |
+| Additional Choreography by | Geoffrey Garratt |
 | Associate Choreographer | Benjamin Osborne, Jesse Robb |
 | Associate Director | Seth Sklar Heyn |
 | Director | Laurence Connor |
 | Fight Director | Joe Bostick |
 | Musical Staging and Choreography | Bob Avian |
+| Musical Staging and Choreography by | Bob Avian |
 | Resident Director | Mark Schneider |
 | additional choreography | Geoffrey Garratt |
 | director | Laurence Connor |
@@ -1574,14 +1713,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Tyler M. Perry |
 | Assistant Lighting Designer | Tyler M. Perry |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
+| Associate Sound Design | Adam Fisher |
 | Associate Sound Designer | Adam Fisher |
 | Costume Design | Andreane Neofitou |
+| Costume Designer | Andreane Neofitou |
 | Lighting Design | Bruno Poet |
+| Lighting Designer | Bruno Poet |
+| Projection Designer | Luke Halls |
+| Projection Programmer | Tommy Hague |
 | Projections | Luke Halls |
 | Sound Design | Mick Potter |
+| Sound Designer | Mick Potter |
 | costume designer | Andreane Neofitou |
 | lighting designer | Bruno Poet |
 | production designer | Totie Driver |
@@ -1606,14 +1754,16 @@ No guest appearances recorded.
 | Assistant Production Manager | Andrea Torres |
 | Assistant Stage Manager | Cate Agis, Raynelle Wright |
 | Associate General Manager | Matt Eastaugh |
-| Casting | Merri Sugarman, The TRC Company |
+| Casting | Merri Sugarman, Merri Sugarman, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Cathy Kwon |
 | Digital Marketing | Situation Interactive |
+| General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | The Publicity Office |
-| Press Representative | Marc Thibodeau, Michael S Borowski |
+| Press Representative | Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Manager | Kevin Broomell |
 | Production Stage Manager | Davin De Santis |
 | Stage Manager | Michelle Heller |
+| U.K. Production Manager | Jerry Donaldson |
 | casting | Merri Sugarman |
 
 ## Orchestra
@@ -1628,10 +1778,11 @@ No guest appearances recorded.
 | Flute/Piccolo/Asian Flutes | Andrew Rehrig |
 | French Horn | Chris Komer, Patrick Pridemore, Rheagan Osteen |
 | Keyboard | Chris Kong, Danny Percefull |
+| Keyboards | Chris Kong, Danny Percefull |
 | Oboe/English Horn | Alexandra Knoll |
 | Percussion | Chihiro Shibayama |
-| Trombone/Bass Trombone | Jeffrey Nelson |
-| Trumpet/Flugel | Daniel Urness |
+| Trombone/Bass Trombone | Jeff Nelson, Jeffrey Nelson |
+| Trumpet/Flugel | Dan Urness, Daniel Urness |
 | Viola | Will Curry |
 | Violin | Bryan Hernandez-Luch, Orlando Wells, Rachel Handman Robison, Rieko Kawabata |
 
@@ -1721,6 +1872,7 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Saigon](https://en.wikipedia.org/wiki/Miss_Saigon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/miss-saigon-broadway-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-saigon-509511): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

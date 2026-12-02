@@ -208,8 +208,24 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -276,6 +292,34 @@ people:
       role: "Friends In Deed Chairman"
       name: "Mike Nichols"
       person_id: "79625"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mitchell Greenberg"
+      person_id: "81192"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gregory Cohen"
+      person_id: "41955"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Funk"
+      person_id: "4700"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "David C Paulin"
+      person_id: "21583"
   producers:
     - role: "producer"
       name: "\"iii\" David Wood"
@@ -311,6 +355,9 @@ people:
     - role: "Press Representative"
       name: "Michael S Borowski"
       person_id: "79137"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -444,6 +491,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
 | composer | Stephen Sondheim |
@@ -462,12 +512,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | David C Paulin |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Friends In Deed Chairman | Mike Nichols |
 | Lighting Design | Gregory Cohen, Ted Mather |
+| Lighting Designer | Gregory Cohen, Ted Mather |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Mitchell Greenberg |
+| Scenic Designer | Mitchell Greenberg |
 | Sound Design | Andrew Funk |
+| Sound Designer | Andrew Funk |
 | assistant to the costume designer | David C Paulin |
 | costume designer | Ann Hould Ward |
 | lighting designer | Ted Mather |
@@ -487,7 +543,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | General Press Representative | The Publicity Office |
-| Press Representative | Marc Thibodeau, Michael S Borowski |
+| Press Representative | Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Stage Manager | Mark Dobrow, Sherry Cohen |
 | press representative | Marc Thibodeau |
 | stage manager | Mark Dobrow |
@@ -545,3 +601,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/into-the-woodsbroadway-broadway-theatre-1997): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/into-the-woods-13360): opening-night credits, orchestra and understudies.

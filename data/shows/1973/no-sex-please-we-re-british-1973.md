@@ -202,6 +202,22 @@ people:
       role: "Lighting Design"
       name: "John Harvey"
       person_id: "57667"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer (by arrangement with)"
       name: "John Gale"
@@ -365,8 +381,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeffrey B Moss |
+| Costume Designer | Jeffrey B Moss |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | costume designer | Jeffrey B Moss |
 | lighting designer | John Harvey |
 | scenic designer | Herbert Senn |
@@ -431,3 +450,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-sex-please-were-british-3175): opening-night credits, orchestra and understudies.

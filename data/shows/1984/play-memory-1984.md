@@ -175,6 +175,10 @@ people:
       role: "Incidental Music"
       name: "Larry Grossman"
       person_id: "64709"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Larry Grossman"
+      person_id: "64709"
     - department: "writing"
       role: "playwright"
       name: "Joanna M Glass"
@@ -223,6 +227,22 @@ people:
       role: "Hair Design"
       name: "Richard Allen"
       person_id: "92466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "producer (co-producer)"
       name: "Bernard Gersten"
@@ -243,6 +263,9 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co-Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Producer"
       name: "Bernard Gersten"
       person_id: "9601"
   crew:
@@ -391,10 +414,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -466,6 +489,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Larry Grossman |
+| Incidental music by | Larry Grossman |
 | composer (incidental music) | Larry Grossman |
 
 ## Direction and Choreography
@@ -480,9 +504,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | costume designer | William Ivey Long |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |
@@ -493,7 +521,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Bernard Gersten |
-| Producer | Alexander H Cohen, Hildy Parks |
+| Producer | Alexander H Cohen, Bernard Gersten, Hildy Parks |
 | producer | Hildy Parks |
 | producer (co-producer) | Bernard Gersten |
 | producer (in association with) | Samuel Klutznick |
@@ -576,5 +604,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/play-memory-4464): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

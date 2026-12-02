@@ -174,6 +174,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Uncle Ben, Charley, Stanley"
+      performer: "Clifford A. Pellow"
+      person_id: "ibdbp-cliffordapellow"
+      covers: null
+      start: null
+      end: null
+    - character: "Happy, Biff"
+      performer: "John Turturro"
+      person_id: "58704"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -237,6 +249,26 @@ people:
       role: "Make-Up Design"
       name: "Ann Belsky"
       person_id: "5196"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ann Belsky"
+      person_id: "5196"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Alan D'Angerio"
+      person_id: "1795"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
@@ -299,6 +331,9 @@ people:
     - role: "Stage Manager"
       name: "Patricia Fay"
       person_id: "86976"
+    - role: "Advertising"
+      name: "Hy Jacobs"
+      person_id: "47829"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,10 +494,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -524,7 +559,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bernard; Howard Wagner | Michael Quinlan | Understudy/Swing |
 | Biff; Happy | Andrew Bloch | Understudy/Swing |
 | Charley; Stanley; Uncle Ben; Willy Loman | Bruce Kirby | Understudy/Swing |
+| Happy, Biff | John Turturro | Understudy/Swing |
 | Letta; Miss Forsythe; Secretary | Anne McIntosh | Understudy/Swing |
+| Uncle Ben, Charley, Stanley | Clifford A. Pellow | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -552,10 +589,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Hair Design | Alan D'Angerio |
+| Hair Designer | Alan D'Angerio |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Make-Up Design | Ann Belsky |
+| Make-up Designer | Ann Belsky |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ruth Morley |
 | hair designer | Alan D'Angerio |
 | lighting designer | Thomas Skelton |
@@ -573,7 +615,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
+| Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Assistant Company Manager | Bruce Klinger |
 | Assistant Stage Manager | Patricia Fay |
 | Casting | Terry Fay |
@@ -646,5 +688,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-of-a-salesman-4459): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

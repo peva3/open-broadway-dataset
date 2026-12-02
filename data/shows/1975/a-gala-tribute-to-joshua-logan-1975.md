@@ -94,6 +94,14 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Reisman"
+      person_id: "52726"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -101,6 +109,9 @@ people:
     - role: "Producer"
       name: "Friends of the Theatre &amp; Music Collection of the Museum of the City of New York"
       person_id: "pbp-friendsofthetheatreampmusiccollectionofthemuseumofthecityofn"
+    - role: "Producer"
+      name: "Friends of the Theatre & Music Collection of the Museum of the City of New York"
+      person_id: "ibdbp-friendsofthetheatremusiccollectionofthemuseumofthecityofnewy"
   crew: []
   orchestra: []
   replacements: []
@@ -224,7 +235,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jane Reisman |
+| Lighting Designer | Jane Reisman |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | lighting designer | Jane Reisman |
 | sound designer | Abe Jacob |
 
@@ -232,7 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
+| Producer | Friends of the Theatre & Music Collection of the Museum of the City of New York, Friends of the Theatre &amp; Music Collection of the Museum of the City of New York |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -280,3 +293,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-gala-tribute-to-joshua-logan-3730): opening-night credits, orchestra and understudies.

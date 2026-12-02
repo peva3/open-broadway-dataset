@@ -119,6 +119,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Major Bartley"
+      performer: "John Holm"
+      person_id: "57741"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -146,6 +152,14 @@ people:
       role: "Staging"
       name: "Joshua Logan"
       person_id: "60363"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joseph Curtis"
+      person_id: "59518"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -168,6 +182,18 @@ people:
       person_id: "4089"
     - department: "design"
       role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Charles Elson"
       person_id: "16252"
   producers:
@@ -217,6 +243,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -309,10 +338,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -368,6 +397,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Arthur Bartley; Ernie Lacey | Edward Royce | Understudy/Swing |
 | Janet Willard; Lillian Bartley | Freda Holloway | Understudy/Swing |
 | Jessie Bartley | Virgilia Chew | Understudy/Swing |
+| Major Bartley | John Holm | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -385,6 +415,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Joseph Curtis |
+| Director | Joshua Logan |
 | Staging | Joshua Logan |
 | assistant to the director | Joseph Curtis |
 | director (staging) | Joshua Logan |
@@ -394,8 +426,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Alvin Colt |
 | lighting designer | Charles Elson |
 | scenic designer | Peter Larkin |
@@ -411,7 +446,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
+| Advertising | Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Edward Royce |
 | General Manager | Richard Horner |
 | Press Representative | Helen Hoerle, Lewis Harmon, Sol Jacobson |
@@ -472,5 +507,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blue Denim](https://en.wikipedia.org/wiki/Blue_Denim) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blue-denim-2678): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

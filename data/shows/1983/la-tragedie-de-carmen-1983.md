@@ -359,6 +359,14 @@ people:
       role: "Conductor"
       name: "Roger Cantrell"
       person_id: "95363"
+    - department: "music"
+      role: "Composer"
+      name: "Georges Bizet"
+      person_id: "39646"
+    - department: "music"
+      role: "Lyricist"
+      name: "Georges Bizet"
+      person_id: "39646"
     - department: "writing"
       role: "Book Adaptation"
       name: "Marius Constant"
@@ -399,6 +407,10 @@ people:
       role: "Costume Design"
       name: "Chloé Obolensky"
       person_id: "17652"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Guy Lecat"
+      person_id: "53826"
   producers:
     - role: "producer (in association with)"
       name: "Arthur Rubin"
@@ -416,6 +428,9 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -467,6 +482,18 @@ people:
     - role: "Stage Manager"
       name: "Christopher Gregory"
       person_id: "18083"
+    - role: "Stage Manager"
+      name: "Christopher A Cohen"
+      person_id: "17997"
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
+    - role: "Casting Consultant"
+      name: "Columbia Artists Management"
+      person_id: "ibdbp-columbiaartistsmanagement"
+    - role: "Special Casting Services"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,7 +656,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Georges Bizet |
 | Conductor | Randall Behr, Roger Cantrell |
+| Lyricist | Georges Bizet |
 | Musical Director | Marius Constant |
 | composer | Georges Bizet |
 | conductor | Roger Cantrell |
@@ -651,6 +680,7 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Chloé Obolensky |
 | Scenic Design | Jean Guy Lecat |
+| Scenic Designer | Jean Guy Lecat |
 | costume designer | Chloé Obolensky |
 | scenic designer | Jean Guy Lecat |
 
@@ -659,7 +689,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Roy A Somlyo |
-| Producer | Alexander H Cohen, Hildy Parks |
+| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
 | producer | Hildy Parks |
 | producer (co-producer) | Roy A Somlyo |
 | producer (in association with) | Arthur Rubin |
@@ -668,13 +698,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
-| Casting Consultant | The Columbia Concerts Corporation |
+| Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
+| Casting Consultant | Columbia Artists Management, The Columbia Concerts Corporation |
 | Company Manager | Jodi Moss |
 | Press Representative | David Roggensack, Merle Debuskey Associates |
 | Production Stage Manager | Robert L Borod |
-| Special Casting Services | Simon &amp; Kumin Casting, Inc. |
-| Stage Manager | Christopher Cohen, Christopher Gregory |
+| Special Casting Services | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
+| Stage Manager | Christopher A Cohen, Christopher Cohen, Christopher Gregory |
 | advertising | Scott Mauro |
 | casting consultant | Inc. Columbia Artist Theatricals |
 | company manager | Jodi Moss |
@@ -735,4 +765,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-tragedie-de-carmen-4238): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

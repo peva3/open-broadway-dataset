@@ -152,6 +152,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Glenn Merwede"
+      person_id: "40983"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "lighting designer"
       name: "David Weiner"
@@ -192,10 +200,41 @@ people:
       role: "Assistant Lighting Designer"
       name: "Steve Brady"
       person_id: "101488"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Donald DiNicola"
+      person_id: "24222"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Bobby Pearce"
+      person_id: "12318"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Steve Brady"
+      person_id: "101488"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -242,6 +281,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Kel Christofferson"
+      person_id: "ibdbp-kelchristofferson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -468,10 +522,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -544,11 +598,13 @@ No music credits recorded.
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Development | Jim Carnahan |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Ellen Richard |
 | Roundabout Technical Director | Glenn Merwede |
+| Technical Director | Glenn Merwede |
 | director | David Leveaux |
 | roundabout associate artistic director | Scott Ellis |
 | roundabout director of casting and artistic development | Jim Carnahan |
@@ -558,13 +614,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Steve Brady |
 | Assistant Lighting Designer | Steve Brady |
+| Associate Costume Design | Bobby Pearce |
 | Associate Costume Designer | Bobby Pearce |
+| Associate Scenic Design | Antje Ellermann |
 | Associate Set Designer | Antje Ellermann |
 | Costume Design | Rob Howell |
+| Costume Designer | Rob Howell |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Scenic Design | Rob Howell |
+| Scenic Designer | Rob Howell |
 | Sound Design | Donald DiNicola |
+| Sound Designer | Donald DiNicola |
 | lighting designer | David Weiner |
 | scenic designer | Rob Howell |
 | sound designer | Donald DiNicola |
@@ -573,18 +636,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Jean Haring |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs |
+| Press Associate | Amy Jacobs, Kel Christofferson |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown |
 | Production Stage Manager | Arthur Gaffin |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Bradley McCormick |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jean Haring |
@@ -685,6 +749,7 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/betrayal-12552): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

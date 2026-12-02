@@ -238,6 +238,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Gerry Leddy"
+      person_id: "40115"
   producers:
     - role: "producer"
       name: "Jerry Sherlock"
@@ -294,6 +310,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Advertising"
+      name: "Jon Wilner"
+      person_id: "59077"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,9 +459,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Hair Design | Gerry Leddy |
+| Hair Designer | Gerry Leddy |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | assistant lighting designer | Susan A White |
 | costume designer | Nancy Potts |
 | hair designer | Gerry Leddy |
@@ -464,7 +487,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne |
+| Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Stage Manager | Norman Abrams |
 | General Manager | Soloway  Francis |
 | General Press Representative | Henry Luhrman Associates |
@@ -523,3 +546,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lolita (play)](https://en.wikipedia.org/wiki/Lolita_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lolita-4102): opening-night credits, orchestra and understudies.

@@ -155,6 +155,18 @@ people:
       role: "Musical Supervisor"
       name: "Keith Herrmann"
       person_id: "62985"
+    - department: "music"
+      role: "Composer"
+      name: "Andy Roberts"
+      person_id: "pbp-andyroberts"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Schuman"
+      person_id: "47532"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Schuman"
+      person_id: "47532"
     - department: "direction"
       role: "director"
       name: "Colin Bucksey"
@@ -209,6 +221,30 @@ people:
       person_id: "16654"
     - department: "design"
       role: "Make-Up Design"
+      name: "Esther Teller"
+      person_id: "31897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mike Porter"
+      person_id: "79631"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Esther Teller"
       person_id: "31897"
   producers:
@@ -384,6 +420,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Andy Roberts |
+| Lyricist | Howard Schuman |
 | Musical Supervisor | Keith Herrmann |
 | bookwriter/lyricist | Howard Schuman |
 | musical supervisor | Keith Herrmann |
@@ -402,11 +440,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Make-Up Design | Esther Teller |
+| Make-up Designer | Esther Teller |
 | Scenic Design | Mike Porter |
+| Scenic Designer | Mike Porter |
 | Sound Design | Robert Kerzman |
+| Sound Designer | Robert Kerzman |
 | Wig Design | Charles LoPresto |
+| Wig Designer | Charles LoPresto |
 | make-up designer | Esther Teller |
 | scenic designer | Mike Porter |
 | sound designer | Robert Kerzman |
@@ -486,3 +530,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/censored-scenes-from-king-kong-3690): opening-night credits, orchestra and understudies.

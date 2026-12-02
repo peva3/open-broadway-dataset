@@ -53,6 +53,10 @@ people:
       role: "Musical Director"
       name: "Raymond Bernard"
       person_id: "91672"
+    - department: "music"
+      role: "Composer"
+      name: "Gilbert Becaud"
+      person_id: "40458"
     - department: "design"
       role: "scenic designer"
       name: "Ralph Alswang"
@@ -63,6 +67,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -225,6 +237,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gilbert Becaud |
 | Musical Director | Raymond Bernard |
 | composer | Gilbert Becaud |
 | musical director | Raymond Bernard |
@@ -238,7 +251,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
@@ -317,3 +332,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gilbert-becaud-on-broadway-3342): opening-night credits, orchestra and understudies.

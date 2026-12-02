@@ -241,8 +241,24 @@ people:
       role: "Orchestrations"
       name: "Lewis Flinn"
       person_id: "67019"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lewis Flinn"
+      person_id: "67019"
+    - department: "music"
+      role: "Composer"
+      name: "Lewis Flinn"
+      person_id: "67019"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brad Simmons"
+      person_id: "12585"
     - department: "writing"
       role: "bookwriter"
+      name: "Douglas Carter Beane"
+      person_id: "25646"
+    - department: "writing"
+      role: "Book Writer"
       name: "Douglas Carter Beane"
       person_id: "25646"
     - department: "direction"
@@ -269,6 +285,10 @@ people:
       role: "Assistant Director"
       name: "Nick Eilerman"
       person_id: "84662"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Jessica Hartman"
+      person_id: "55165"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -325,6 +345,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jeremy Cunningham"
       person_id: "54722"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thomas Charles LeGalley"
+      person_id: "pbp-thomascharleslegalley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gottlieb"
+      person_id: "78717"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Mark Adam Rampmeyer"
+      person_id: "74553"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Zach Williamson"
+      person_id: "112465"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Media Designer"
+      name: "Howard Werner"
+      person_id: "47564"
   producers:
     - role: "producer"
       name: "Hilary A Williams"
@@ -365,6 +433,9 @@ people:
     - role: "New York Premiere Producer"
       name: "Transport Group Theatre Company"
       person_id: "pbp-transportgrouptheatrecompany"
+    - role: "Producer"
+      name: "Takonkiet Viravan/Scenario Thailand"
+      person_id: "ibdbp-takonkietviravanscenariothailand"
   crew:
     - role: "Production Stage Manager"
       name: "Lois Griffing"
@@ -405,6 +476,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Alan Wasser Associates"
+      person_id: "1954"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Lois L Griffing"
+      person_id: "68347"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Marketing"
+      name: "Anne Rippey"
+      person_id: "5904"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Brad Simmons"
@@ -597,10 +683,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -683,8 +769,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Chris Haberl |
+| Composer | Lewis Flinn |
 | Conductor | Brad Simmons |
+| Lyricist | Lewis Flinn |
 | Music Director | Brad Simmons |
+| Musical Director | Brad Simmons |
 | Orchestrations | Lewis Flinn |
 | composer | Lewis Flinn |
 | musical director | Brad Simmons |
@@ -694,6 +783,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Nick Eilerman |
+| Associate Choreographer | Jessica Hartman |
 | Associate Choreographer/Resident Choreographer | Jessica Hartman |
 | Choreographer | Dan Knechtges |
 | Director | Dan Knechtges |
@@ -704,16 +794,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jeremy Cunningham |
 | Assistant Lighting Designer | Jeremy Cunningham |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Craig Stelzenmuller |
 | Associate Lighting Designer | Craig Stelzenmuller |
+| Associate Scenic Design | Jonathan Collins |
 | Associate Scenic Designer | Jonathan Collins |
+| Associate Sound Design | Zach Williamson |
 | Associate Sound Designer | Zach Williamson |
 | Co-Costume Design | David C Woolard, Thomas Charles LeGalley |
+| Costume Designer | David C Woolard, Thomas Charles LeGalley |
+| Hair Designer | Mark Adam Rampmeyer |
 | Hair and Wig Design | Mark Adam Rampmeyer |
 | Lighting Design | Michael Gottlieb |
+| Lighting Designer | Michael Gottlieb |
+| Media Designer | Howard Werner |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | David C Woolard |
 | lighting designer | Michael Gottlieb |
 | scenic designer | Allen Moyer |
@@ -724,7 +825,7 @@ No guest appearances recorded.
 | --- | --- |
 | New York Premiere Producer | Transport Group Theatre Company |
 | Original Producer | Dallas Theater Center |
-| Producer | Alan Wasser, Broadway+Across+America, Hilary A Williams, James G. Robinson, John Breglio, Joseph Smith, Michael McCabe, Paula Herold, Takonkiet Viravan |
+| Producer | Alan Wasser, Broadway+Across+America, Hilary A Williams, James G. Robinson, John Breglio, Joseph Smith, Michael McCabe, Paula Herold, Takonkiet Viravan, Takonkiet Viravan/Scenario Thailand |
 | producer | Hilary A Williams |
 | producer` | Takonkiet Viravan |
 
@@ -737,10 +838,13 @@ No guest appearances recorded.
 | Assistant Stage Manager | Neveen Mahmoud |
 | Casting | Cindy Tolan |
 | Company Manager | John E Gendron |
+| General Manager | Alan Wasser Associates |
 | General Press Representative | The Hartman Group |
+| Marketing | Anne Rippey, Type A Marketing |
 | Marketing Direction | Anne Rippey, Type A Marketing |
 | Press Representative | Frances White, Michael Hartman, Tom D'Ambrosio |
-| Production Stage Manager | Lois Griffing |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Lois Griffing, Lois L Griffing |
 | Stage Manager | Thomas Recktenwald |
 
 ## Orchestra
@@ -822,6 +926,7 @@ The plot of the musical is inspired by the plot of the ancient Greek play Lysist
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lysistrata Jones](https://en.wikipedia.org/wiki/Lysistrata_Jones) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lysistrata-jones-walter-kerr-theatre-vault-0000013755): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lysistrata-jones-490623): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

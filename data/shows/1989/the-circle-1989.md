@@ -175,6 +175,22 @@ people:
       role: "Lighting Design"
       name: "John Michael Deegan"
       person_id: "58155"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Michael Deegan"
+      person_id: "58155"
+    - department: "design"
+      role: "Production Wig Supervisor"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -231,6 +247,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -382,8 +404,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | John Michael Deegan |
+| Lighting Designer | John Michael Deegan |
+| Production Wig Supervisor | David H Lawrence |
 | Scenic Design | Desmond Heeley |
+| Scenic Designer | Desmond Heeley |
 | costume designer | Jane Greenwood |
 | lighting designer | John Michael Deegan |
 | scenic designer | Desmond Heeley |
@@ -399,11 +425,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Hugh A Rose |
 | Casting | Marjorie Martin |
 | General Manager | Ralph Roseman |
 | General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy |
 | Production Stage Manager | Mitchell Erickson |
 | Stage Manager | Wally Peterson |
 | advertising | Inc. Serino Coyne |
@@ -473,5 +500,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-circle-4257): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

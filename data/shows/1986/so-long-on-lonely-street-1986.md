@@ -84,6 +84,10 @@ people:
       role: "Incidental Music"
       name: "Hal Lanier"
       person_id: "42908"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Hal Lanier"
+      person_id: "42908"
     - department: "writing"
       role: "playwright"
       name: "Sandra Deer"
@@ -134,6 +138,18 @@ people:
       person_id: "52592"
     - department: "design"
       role: "Lighting Design"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Morton"
+      person_id: "74740"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Allen Lee Hughes"
       person_id: "3786"
   producers:
@@ -198,6 +214,24 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Press Associate"
+      name: "C George Willard"
+      person_id: "13742"
+    - role: "Press Associate"
+      name: "Ben Morse"
+      person_id: "9261"
+    - role: "Press Associate"
+      name: "Marie-Louise Silva"
+      person_id: "ibdbp-marielouisesilva"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Assistant"
+      name: "L Glenn Poppleton"
+      person_id: "64344"
+    - role: "Press Assistant"
+      name: "Ken Mandlebaum"
+      person_id: "63191"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -348,6 +382,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Hal Lanier |
+| Incidental music by | Hal Lanier |
 | composer (incidental music) | Hal Lanier |
 
 ## Direction and Choreography
@@ -364,8 +399,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Mark Morton |
+| Scenic Designer | Mark Morton |
 | costume designer | Jane Greenwood |
 | lighting designer | Allen Lee Hughes |
 | poster designer | Bob Lyons |
@@ -384,12 +422,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, Serino, Coyne &amp; Nappi |
+| Advertising | Mike Mones, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Michael Hartman |
 | Casting | Jay Binder |
 | Company Manager | Richard Seader |
 | General Manager | Paul B Berkowsky |
 | General Press Representative | Jeffrey Richards Associates |
+| Press Assistant | Ken Mandlebaum, L Glenn Poppleton |
+| Press Associate | Ben Morse, C George Willard, Marie-Louise Silva |
 | advertising | Mike Mones |
 | assistant stage manager | Michael Hartman |
 | casting | Jay Binder |
@@ -460,4 +500,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/so-long-on-lonely-street-4404): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -289,6 +289,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Seán Curran"
+      person_id: "99396"
     - department: "design"
       role: "assistant costume designer"
       name: "Anne Kenney"
@@ -365,6 +369,38 @@ people:
       role: "Assistant Lighting Design"
       name: "Chris Akins"
       person_id: "17668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Stauffer"
+      person_id: "99066"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshi Tanokura"
+      person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
@@ -424,6 +460,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "LCT General Press Agent"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Cello"
       performer: "Richard Locker"
@@ -673,6 +712,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Evan Cabnet |
+| Choreographer | Seán Curran |
 | Choreography | Seán Curran |
 | Director | Mark Lamos |
 | LCT Artistic Director | Andre Bishop |
@@ -692,13 +732,21 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Anne Kenney |
 | Assistant Lighting Design | Chris Akins |
+| Assistant Scenic Design | Yoshi Tanokura |
 | Associate Lighting Design | Mick Smith |
+| Associate Scenic Design | Eric Renschler |
 | Associate Sound Design | Josh Bender Dubiel |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Stauffer |
+| Sound Designer | Scott Stauffer |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles LaPointe |
 | assistant costume designer | Anne Kenney |
 | assistant lighting designer | Chris Akins |
 | associate lighting designer | Mick Smith |
@@ -728,7 +776,7 @@ No music credits recorded.
 | LCT Assistant General Manager | Melanie Weinraub |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Adam Siegel |
-| LCT General Press Agent | Philip Rinaldi |
+| LCT General Press Agent | Philip Rinaldi, Serino Coyne, Inc. |
 | LCT Production Manager | Jeff Hamlin |
 | Stage Manager | Michael McGoff |
 | assistant stage manager | Claudia Lynch |
@@ -826,5 +874,6 @@ David informs Mrs Malaprop, Lydia, Julia and Sir Anthony of the duel and they al
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rivals](https://en.wikipedia.org/wiki/The_Rivals) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rivals-390696): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

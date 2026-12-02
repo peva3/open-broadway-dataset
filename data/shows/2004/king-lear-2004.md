@@ -497,6 +497,42 @@ people:
       role: "Assistant Lighting Designer"
       name: "Sharon Reid"
       person_id: "99546"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Funicello"
+      person_id: "91065"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clare Mitchell"
+      person_id: "18580"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Thomson"
+      person_id: "94896"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Anderson"
+      person_id: "ibdbp-scottanderson"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Jerry Altenburg"
+      person_id: "54879"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Michael Sharpe"
+      person_id: "79166"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sharon Reid"
+      person_id: "99546"
+    - department: "design"
+      role: "Scenic design based on the design of the Stratford Fest. of Canada's Festival Theatre stage by"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -565,6 +601,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Advertising"
+      name: "James Russek"
+      person_id: "52107"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -716,10 +758,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -850,14 +892,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Dale Knoth, Sharon Reid |
 | Assistant Lighting Designer | Dale Knoth, Sharon Reid |
+| Associate Costume Design | Michael Sharpe |
 | Associate Costume Designer | Michael Sharpe |
 | Costume Design | Clare Mitchell |
+| Costume Designer | Clare Mitchell |
 | Lighting Design | Robert Thomson |
+| Lighting Designer | Robert Thomson |
 | Scenic Design | Ralph Funicello |
+| Scenic Designer | Ralph Funicello |
+| Scenic design based on the design of the Stratford Fest. of Canada's Festival Theatre stage by | Tanya Moiseiwitsch |
 | Scenic design based on the design of the Stratford Festival of Canada's Festival Theatre stage by | Tanya Moiseiwitsch |
 | Sound Design | Scott T Anderson |
+| Sound Designer | Scott Anderson |
 | Wig Design | Jerry Altenburg |
+| Wig Designer | Jerry Altenburg |
 | assistant lighting designer | Sharon Reid |
 | associate costume designer | Michael Sharpe |
 | costume designer | Clare Mitchell |
@@ -879,7 +929,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | James Russek, Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Josh Lowenthal |
 | Assistant Stage Manager | Julie Baldauff |
 | Company Manager | Gillian Roth |
@@ -966,6 +1016,7 @@ Regan declares she will marry Edmund, not knowing she has been poisoned by Goner
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King Lear](https://en.wikipedia.org/wiki/King_Lear) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/king-lear-vivian-beaumont-theatre-vault-0000011222): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-lear-13531): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

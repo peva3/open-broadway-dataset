@@ -133,6 +133,18 @@ people:
       role: "Lighting Design"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Bridgeman"
+      person_id: "63295"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kenneth Bridgeman"
+      person_id: "63295"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer (in association with)"
       name: "Jerome E Rosenfeld"
@@ -303,8 +315,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kenneth Bridgeman |
+| Costume Designer | Kenneth Bridgeman |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Kenneth Bridgeman |
+| Scenic Designer | Kenneth Bridgeman |
 | costume designer | Kenneth Bridgeman |
 | lighting designer | Will Steven Armstrong |
 
@@ -372,3 +387,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Semi-Detached (play)](https://en.wikipedia.org/wiki/Semi-Detached_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/semi-detached-3025): opening-night credits, orchestra and understudies.

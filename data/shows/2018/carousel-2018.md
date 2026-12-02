@@ -520,6 +520,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Billy Bigelow"
+      performer: "Derrick Davis"
+      person_id: "pbp-derrickdavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Enoch Snow, Jr."
+      performer: "Matt Meigs"
+      person_id: "76611"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -555,6 +567,30 @@ people:
       role: "Original Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Andy Einhorn"
+      person_id: "4862"
     - department: "writing"
       role: "source material (translation)"
       name: "Benjamin F Glazer"
@@ -563,6 +599,10 @@ people:
       role: "source material (based on play)"
       name: "Ferenc Molnár"
       person_id: "33674"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -595,6 +635,10 @@ people:
       role: "Fight Director"
       name: "Steve Rankin"
       person_id: "101574"
+    - department: "direction"
+      role: "The original Broadway production of 'Carousel' was choreographed by"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -667,6 +711,66 @@ people:
       role: "Associate Sound Designer"
       name: "Alex Neumann"
       person_id: "2527"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Benjamin C. Travis"
+      person_id: "ibdbp-benjaminctravis"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Clare Wasserman"
+      person_id: "ibdbp-clarewasserman"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Catherine Girardi"
+      person_id: "pbp-catherinegirardi"
   producers:
     - role: "producer"
       name: "Edward Walson"
@@ -785,6 +889,36 @@ people:
     - role: "Associate Producer"
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Ronnie Lee"
+      person_id: "95868"
+    - role: "Producer"
+      name: "Sid & Ruth Lapidus"
+      person_id: "ibdbp-sidruthlapidus"
+    - role: "Producer"
+      name: "Sandy Robertson"
+      person_id: "ibdbp-sandyrobertson"
+    - role: "Producer"
+      name: "Julie Boardman & Marc David Levine"
+      person_id: "ibdbp-julieboardmanmarcdavidlevine"
+    - role: "Producer"
+      name: "Jennifer Fischer & Olympus Theatricals"
+      person_id: "ibdbp-jenniferfischerolympustheatricals"
+    - role: "Producer"
+      name: "Candia Fisher & Allen L. Stevens"
+      person_id: "ibdbp-candiafisherallenlstevens"
+    - role: "Producer"
+      name: "Jon Jashni & Matthew Baer"
+      person_id: "ibdbp-jonjashnimatthewbaer"
+    - role: "Producer"
+      name: "Thomas S. Perakos & Jim Fantaci"
+      person_id: "ibdbp-thomassperakosjimfantaci"
+    - role: "Producer"
+      name: "Wendy Federman & Heni Koenigsberg"
+      person_id: "ibdbp-wendyfedermanhenikoenigsberg"
   crew:
     - role: "general manager"
       name: "Joey+Parnes+Productions"
@@ -818,7 +952,7 @@ people:
       person_id: "pbp-dkcoampm"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Marie Bshara"
       person_id: "pbp-mariebshara"
@@ -843,6 +977,21 @@ people:
     - role: "Assistant Company Manager"
       name: "Dylan Glen"
       person_id: "pbp-dylanglen"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Cello"
       performer: "Charles duChateau"
@@ -939,6 +1088,34 @@ people:
     - instrument: "Bass"
       performer: "Raymond Kilday"
       person_id: "91742"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kristina Musser"
+      person_id: "64176"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rachel Handman"
+      person_id: "ibdbp-rachelhandman"
+      chair: null
+    - instrument: "Viola"
+      performer: "Chris Cardona"
+      person_id: "ibdbp-chriscardona"
+      chair: null
+    - instrument: "Bassoon/Bass Clarinet"
+      performer: "Ron Jannelli"
+      person_id: "ibdbp-ronjannelli"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tim Schadt"
+      person_id: "ibdbp-timschadt"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Lawrence DiBello Jr."
+      person_id: "ibdbp-lawrencedibellojr"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1687,9 +1864,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Billy Bigelow | Antoine L Smith | Understudy/Swing |
 | Billy Bigelow | Nicholas Belton | Understudy/Swing |
+| Billy Bigelow | Derrick Davis | Understudy/Swing |
 | Carrie Pipperidge | Scarlett Walker | Understudy/Swing |
 | Enoch Snow | Jacob Keith Watson | Understudy/Swing |
 | Enoch Snow, Jr. | Jess LeProtto | Understudy/Swing |
+| Enoch Snow, Jr. | Matt Meigs | Understudy/Swing |
 | Jigger Craigin | Ahmad Simmons | Understudy/Swing |
 | Jigger Craigin; Fairground Boy | David Prottas | Understudy/Swing |
 | Jigger Craigin; Fairground Boy | Ryan Steele | Understudy/Swing |
@@ -1726,10 +1905,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Charles duChateau |
+| Composer | Richard Rodgers |
 | Conductor | Andy Einhorn |
+| Lyricist | Oscar Hammerstein II |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | Andy Einhorn |
+| Musical Supervisor | Andy Einhorn |
 | Orchestrations | Jonathan Tunick |
 | Original Orchestrations | Don Walker |
 | Vocal Arrangements | Andy Einhorn |
+| Vocal arrangements by | Andy Einhorn |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | orchestrations | Jonathan Tunick |
@@ -1744,6 +1929,7 @@ No guest appearances recorded.
 | Director | Jack O'Brien |
 | Fight Director | Steve Rankin |
 | Original Broadway production of Carousel choreographed by | Agnes de+Mille |
+| The original Broadway production of 'Carousel' was choreographed by | Agnes de+Mille |
 | choreographer | Justin Peck |
 | director | Jack O'Brien |
 
@@ -1751,18 +1937,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Jenks, Clare Wasserman |
 | Assistant Costume Designer | Adrienne Clare Wasserman, Amanda Jenks |
+| Assistant Lighting Design | Catherine Girardi |
 | Assistant Lighting Designer | Catherine Girardi |
+| Assistant Scenic Design | Jisun Kim |
 | Assistant Scenic Designer | Jisun Kim |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Benjamin C. Travis, Joel Silver |
 | Associate Lighting Designer | Benjamin Travis, Joel Silver |
+| Associate Scenic Design | Evan Adamson |
 | Associate Scenic Designer | Evan Adamson |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
+| Hair and Wig Design by | Campbell Young Associates |
 | Hair, Wigs & Makeup Design | Campbell Young Associates |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Make-up Designer | Campbell Young Associates |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume design | Ann Roth |
 | lighting design | Jules Fisher |
 | scenic design | Santo Loquasto |
@@ -1774,7 +1973,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Barry Diller, Benjamin Lowy, Bruce Robert Harris and Jack W. Batman, Caiola Productions, Candia Fisher &amp; Allen L. Stevens, Candy Spelling, Darlene Marcos Shiley, Dominion Ventures, Edward Walson, Eli Bush, James L Nederlander, Jennifer Fischer &amp; Olympus Theatricals, John Gore Organization, John Thomas, Jon Jashni &amp; Matthew Baer, Julie Boardman &amp; Marc David Levine, Len Blavatnik, Patty Baker, Peter May, Ronald S Lee, Roy Furman, SHN Theatres, Sanford Robertson, Scott Rudin, Sid &amp; Ruth Lapidus, Stephanie P McClelland, The Araca Group, Thomas S. Perakos &amp; Jim Fantaci, Universal Theatrical Group, Wendy Federman &amp; Heni Koenigsberg |
+| Producer | Al Nocciolino, Barry Diller, Benjamin Lowy, Bruce Robert Harris and Jack W. Batman, Caiola Productions, Candia Fisher & Allen L. Stevens, Candia Fisher &amp; Allen L. Stevens, Candy Spelling, Darlene Marcos Shiley, Dominion Ventures, Edward Walson, Eli Bush, James L Nederlander, Jennifer Fischer & Olympus Theatricals, Jennifer Fischer &amp; Olympus Theatricals, John Gore Organization, John Thomas, Jon Jashni & Matthew Baer, Jon Jashni &amp; Matthew Baer, Julie Boardman & Marc David Levine, Julie Boardman &amp; Marc David Levine, Len Blavatnik, Patty Baker, Peter May, Ronald S Lee, Ronnie Lee, Roy Furman, SHN Theatres, Sandy Robertson, Sanford Robertson, Scott Rudin, Sid & Ruth Lapidus, Sid &amp; Ruth Lapidus, Stephanie P McClelland, The Araca Group, The John Gore Organization, Thomas S. Perakos & Jim Fantaci, Thomas S. Perakos &amp; Jim Fantaci, Universal Theatrical Group, Wendy Federman & Heni Koenigsberg, Wendy Federman &amp; Heni Koenigsberg |
 | associate producer | Jillian Robbins |
 | executive producer | Sue Wagner |
 | producer | Edward Walson |
@@ -1783,14 +1982,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Dylan Glen |
 | Assistant Stage Manager | Benjamin E.C. Pfister, Rachel Zack |
 | Associate Company Manager | Kendall Booher |
-| Casting | Telsey + Company |
+| Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Christopher Taggart, Kendall Booher |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez |
+| Press Representative | Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez |
 | Production Manager | Aurora Productions |
 | Production Properties | Ray Wetmore |
 | Production Stage Manager | Tripp Phillips |
@@ -1802,20 +2002,20 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Accordion/Celeste | William Schimmel |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Bass Trombone/Tuba | Chris Olness |
-| Bassoon/Bass Clarinet | Ronald Jannelli |
+| Bassoon/Bass Clarinet | Ron Jannelli, Ronald Jannelli |
 | Cello | Alon Bisk, Charles duChateau |
 | Clarinet/Flute | James Ercole, Mark Lopeman |
 | Drums/Percussion | Paul Pizzuti |
 | Flute/Piccolo | John Romeri |
-| French Horn | David Byrd Marrow, Lawrence DiBello |
+| French Horn | David Byrd Marrow, Lawrence DiBello, Lawrence DiBello Jr. |
 | Harp | Kathryn Andrews |
 | Oboe/English Horn | Keve Wilson |
 | Trombone | Jason Jackson |
-| Trumpet | John Dent, Timothy Schadt |
-| Viola | Carla Fabiani, Christopher Cardona |
-| Violin | Kristina Musser Gitterman, Martin Agee, Ming Yeh, Rachel Handman Robison, Robert Zubrycki |
+| Trumpet | John Dent, Tim Schadt, Timothy Schadt |
+| Viola | Carla Fabiani, Chris Cardona, Christopher Cardona |
+| Violin | Kristina Musser, Kristina Musser Gitterman, Martin Agee, Ming Yeh, Rachel Handman, Rachel Handman Robison, Robert Zubrycki |
 
 ## Other Credits
 
@@ -1922,5 +2122,6 @@ As they wait, Jigger and Billy gamble with cards. They stake their shares of the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carousel (musical)](https://en.wikipedia.org/wiki/Carousel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/carousel-imperial-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/carousel-515791): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

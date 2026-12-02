@@ -328,6 +328,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Katrina Yaukey"
+      person_id: "62791"
+      covers: null
+      start: null
+      end: null
+    - character: "Max"
+      performer: "Evan D. Siegel"
+      person_id: "pbp-evandsiegel"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -375,6 +387,26 @@ people:
       role: "Vocal Arranger"
       name: "Patrick Vaccariello"
       person_id: "87266"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Dance and Incidental Music arranged by"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "source material (based on stories)"
       name: "Christopher Isherwood"
@@ -387,6 +419,10 @@ people:
       role: "source material (based on play)"
       name: "John Van+Druten"
       person_id: "58724"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -477,6 +513,18 @@ people:
       person_id: "41875"
     - department: "direction"
       role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Associate Choreographer/Choreography Re-created By"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Founding Director"
       name: "Gene Feist"
       person_id: "37932"
     - department: "design"
@@ -575,6 +623,70 @@ people:
       role: "Assistant Sound Designer"
       name: "Mike Tracey"
       person_id: "pbp-miketracey"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Steven C Kemp"
+      person_id: "101634"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Robert Amodeo"
+      person_id: "93692"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Julia Lee"
+      person_id: "pbp-julialee"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Mike Tracey"
+      person_id: "pbp-miketracey"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Benedetta Celada"
+      person_id: "pbp-benedettacelada"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -634,6 +746,21 @@ people:
     - role: "Press Representative"
       name: "Alexandra Cutler"
       person_id: "pbp-alexandracutler"
+    - role: "Company Manager"
+      name: "Roseanna M Sharrow"
+      person_id: "96254"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Jillian Cimini, C.S.A."
+      person_id: "ibdbp-jillianciminicsa"
   orchestra:
     - instrument: "Piano"
       performer: "Patrick Vaccariello"
@@ -714,6 +841,70 @@ people:
     - instrument: "Clarinet/Alto Sax/Tenor Sax/Piano"
       performer: "Katrina Yaukey"
       person_id: "62791"
+      chair: null
+    - instrument: "Kit Kat Band - Piano"
+      performer: "Patrick Vaccariello"
+      person_id: "87266"
+      chair: null
+    - instrument: "Kit Kat Band - Drums"
+      performer: "Eric Poland"
+      person_id: "31226"
+      chair: null
+    - instrument: "Kit Kat Band - Bass"
+      performer: "Billy Sloat"
+      person_id: "ibdbp-billysloat"
+      chair: null
+    - instrument: "Kit Kat Band - Trumpet"
+      performer: "Garrett Schmidt"
+      person_id: "pbp-garrettschmidt"
+      chair: null
+    - instrument: "Kit Kat Band - Trumpet/Euphonium"
+      performer: "Stacey Sipowicz"
+      person_id: "100749"
+      chair: null
+    - instrument: "Kit Kat Band - Trombone"
+      performer: "Dylan Paul"
+      person_id: "26005"
+      chair: null
+    - instrument: "Kit Kat Band - Clarinet/Soprano Sax/Alto Sax"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      chair: null
+    - instrument: "Kit Kat Band - Clarinet/Tenor Sax"
+      performer: "Jessica Pariseau"
+      person_id: "55190"
+      chair: null
+    - instrument: "Kit Kat Band - Clarinet/Tenor Sax"
+      performer: "Kristin Olness"
+      person_id: "64165"
+      chair: null
+    - instrument: "Kit Kat Band - Cello"
+      performer: "Will Carlyon"
+      person_id: "109933"
+      chair: null
+    - instrument: "Kit Kat Band - Violin/Piano"
+      performer: "Andrea Goss"
+      person_id: "4579"
+      chair: null
+    - instrument: "Kit Kat Band - Violin/Clarinet"
+      performer: "Leeds Hill"
+      person_id: "65776"
+      chair: null
+    - instrument: "Kit Kat Band - Violin/Viola"
+      performer: "Kelly Paredes"
+      person_id: "63101"
+      chair: null
+    - instrument: "Kit Kat Band - Accordion"
+      performer: "Gayle Rankin"
+      person_id: "37850"
+      chair: null
+    - instrument: "Kit Kat Band - Banjo/Bassoon"
+      performer: "Caleb Damschroder"
+      person_id: "13991"
+      chair: null
+    - instrument: "Kit Kat Band - Banjo"
+      performer: "Aaron Krohn"
+      person_id: "486"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1171,10 +1362,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1256,12 +1447,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ernst Ludwig; Clifford Bradshaw | Dylan Paul | Understudy/Swing |
 | Fräulein Schneider | Kristie Dale Sanders | Understudy/Swing |
 | Herr Schultz | Philip Hoffman | Understudy/Swing |
+| Max | Evan D. Siegel | Understudy/Swing |
 | Sally Bowles | Andrea Goss | Understudy/Swing |
 | Sally Bowles; Fräulein Kost | Kaleigh Cronin | Understudy/Swing |
 | Swing | Will Carlyon | Understudy/Swing |
 | Swing | Kelly Paredes | Understudy/Swing |
 | Swing; Emcee | Caleb Damschroder | Understudy/Swing |
 | Swing; Fräulein Kost | Stacey Sipowicz | Understudy/Swing |
+| Understudy/Swing | Katrina Yaukey | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1281,10 +1474,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Maggie Torre |
 | Associate Conductor | Maggie Torre |
+| Composer | John Kander |
 | Dance and Incidental Music | David Krane |
+| Dance and Incidental Music arranged by | David Krane |
+| Lyricist | Fred Ebb |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Michael Gibson |
 | Vocal Arranger | Patrick Vaccariello |
+| Vocal arrangements by | Patrick Vaccariello |
 | composer | John Kander |
 | dance and incidental music | David Krane |
 | lyricist | Fred Ebb |
@@ -1297,11 +1495,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Paul Dobie |
 | Associate Choreographer | Cynthia Onrubia |
+| Associate Choreographer/Choreography Re-created By | Cynthia Onrubia |
 | Associate Director | BT McNicholl |
 | Choreographer | Rob Marshall |
 | Choreography Re-created By | Cynthia Onrubia |
 | Co-Director | Rob Marshall |
-| Director | Sam Mendes |
+| Director | Rob Marshall, Sam Mendes |
+| Founding Director | Gene Feist |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Managing Director | Greg Backstrom |
@@ -1323,22 +1523,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tina McCartney |
 | Assistant Costume Designer | Tina McCartney |
+| Assistant Lighting Design | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Make-Up Design | Benedetta Celada |
 | Assistant Make-up Designer | Benedetta Celada |
+| Assistant Scenic Design | Julia Lee |
 | Assistant Set Designer | Julia Lee |
+| Assistant Sound Design | Mike Tracey |
 | Assistant Sound Designer | Mike Tracey |
+| Associate Costume Design | David Kaley |
 | Associate Costume Designer | David Kaley |
 | Associate Hair and Wig Designer | Carrie Rohm, Giovanna Calabretta |
+| Associate Lighting Design | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
+| Associate Make-Up Design | Robert Amodeo |
 | Associate Make-up Designer | Robert Amodeo |
+| Associate Scenic Design | Steven C Kemp |
 | Associate Set Designer | Steven Kemp |
+| Associate Sound Design | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Mike Baldassari, Peggy Eisenhauer |
+| Lighting Designer | Mike Baldassari, Peggy Eisenhauer |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Peggy Eisenhauer |
@@ -1359,13 +1574,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jeff Siebert |
-| Casting | Jillian Cimini |
-| Company Manager | Roseanna Sharrow |
+| Casting | Jillian Cimini, Jillian Cimini, C.S.A., Jim Carnahan C.S.A. |
+| Company Manager | Roseanna M Sharrow, Roseanna Sharrow |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
 | Production Stage Manager | Arthur Gaffin |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Lee Micklin |
@@ -1384,6 +1599,21 @@ No guest appearances recorded.
 | Clarinet/Tenor Sax | Jessica Pariseau, Kristin Olness |
 | Drums | Eric Poland |
 | Keyboard Programmer | Randy Cohen |
+| Kit Kat Band - Accordion | Gayle Rankin |
+| Kit Kat Band - Banjo | Aaron Krohn |
+| Kit Kat Band - Banjo/Bassoon | Caleb Damschroder |
+| Kit Kat Band - Bass | Billy Sloat |
+| Kit Kat Band - Cello | Will Carlyon |
+| Kit Kat Band - Clarinet/Soprano Sax/Alto Sax | Benjamin Eakeley |
+| Kit Kat Band - Clarinet/Tenor Sax | Jessica Pariseau, Kristin Olness |
+| Kit Kat Band - Drums | Eric Poland |
+| Kit Kat Band - Piano | Patrick Vaccariello |
+| Kit Kat Band - Trombone | Dylan Paul |
+| Kit Kat Band - Trumpet | Garrett Schmidt |
+| Kit Kat Band - Trumpet/Euphonium | Stacey Sipowicz |
+| Kit Kat Band - Violin/Clarinet | Leeds Hill |
+| Kit Kat Band - Violin/Piano | Andrea Goss |
+| Kit Kat Band - Violin/Viola | Kelly Paredes |
 | Piano | Patrick Vaccariello |
 | Trombone | Dylan Paul |
 | Trumpet | Garrett Schmidt, Jeremy Miloszewicz, Stacey Sipowicz |
@@ -1474,6 +1704,7 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cabaret-studio-54-vault-0000014038): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cabaret-495251): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

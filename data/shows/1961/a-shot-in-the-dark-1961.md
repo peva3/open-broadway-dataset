@@ -134,6 +134,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Benjamin Beaurevers, Lablache"
+      performer: "Joel Thomas"
+      person_id: "56623"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Sevigne, Morestan"
+      performer: "Robert Burr"
+      person_id: "93825"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Beaurevers"
+      performer: "Sam Lloyd"
+      person_id: "98146"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -177,6 +195,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Leland Hayward"
@@ -230,6 +260,9 @@ people:
     - role: "Press Assistant"
       name: "Fred Weterick"
       person_id: "36711"
+    - role: "Press Assistant"
+      name: "David Rothenberg"
+      person_id: "22220"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -365,7 +398,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Antoinette Sevigne; Dominique Beaurevers; Josefa Lantenay | Jeanne Jerrems | Understudy/Swing |
+| Benjamin Beaurevers | Sam Lloyd | Understudy/Swing |
+| Benjamin Beaurevers, Lablache | Joel Thomas | Understudy/Swing |
 | Morestan; Paul Sevigne | JD Cannon | Understudy/Swing |
+| Paul Sevigne, Morestan | Robert Burr | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -396,8 +432,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Noel Taylor |
 | lighting designer | Ben Edwards |
 
@@ -414,7 +453,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Richard Skinner |
 | General Manager | Herman Bernstein |
-| Press Assistant | David P Rothenberg, Fred Weterick |
+| Press Assistant | David P Rothenberg, David Rothenberg, Fred Weterick |
 | Press Representative | Ben Washer, Frank Goodman |
 | Production Stage Manager | David Gray Jr. |
 | Stage Manager | Pierre Epstein, Thomas Ruisinger |
@@ -473,4 +512,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-shot-in-the-dark-2887): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

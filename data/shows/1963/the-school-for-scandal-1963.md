@@ -229,6 +229,18 @@ people:
       role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -297,6 +309,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "General Press Representative"
+      name: "David Rothenberg"
+      person_id: "22220"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,8 +505,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anthony Powell |
+| Costume Designer | Anthony Powell |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Anthony Powell |
+| Scenic Designer | Anthony Powell |
 | costume designer | Anthony Powell |
 | lighting designer | Ralph Alswang |
 
@@ -514,7 +532,7 @@ No guest appearances recorded.
 | Business Manager | Seymour Herscher |
 | Company Manager | Harold Kusell |
 | General Manager | Roy A Somlyo |
-| General Press Representative | David P Rothenberg |
+| General Press Representative | David P Rothenberg, David Rothenberg |
 | Press Assistant | Michael Alpert |
 | Production Stage Manager | Anthony Chardet |
 | advertising | Ingram Ash |
@@ -588,4 +606,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Scandal](https://en.wikipedia.org/wiki/The_School_for_Scandal) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-school-for-scandal-majestic-theatre-vault-0000007847): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-school-for-scandal-2979): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

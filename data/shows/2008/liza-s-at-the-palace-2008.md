@@ -117,6 +117,46 @@ people:
       role: "Vocal Arrangements"
       name: "Kay Thompson"
       person_id: "62890"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Kay Thompson"
+      person_id: "62890"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sonny Kompanek"
+      person_id: "pbp-sonnykompanek"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Artie Schroek"
+      person_id: "pbp-artieschroek"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Torrie Zito"
+      person_id: "106016"
     - department: "direction"
       role: "director"
       name: "Ron Lewis"
@@ -173,6 +213,26 @@ people:
       role: "Assistant Sound Designer"
       name: "Bob Hanlon"
       person_id: "pbp-bobhanlon"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Matt Berman"
+      person_id: "76551"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt Kraus"
+      person_id: "76594"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Bob Hanlon"
+      person_id: "pbp-bobhanlon"
   producers:
     - role: "executive producer"
       name: "Gary Labriola"
@@ -214,6 +274,12 @@ people:
     - role: "Marketing"
       name: "HHC Marketing"
       person_id: "pbp-hhcmarketing"
+    - role: "General Manager"
+      name: "Niko Companies, Ltd."
+      person_id: "pbp-nikocompaniesltd"
+    - role: "Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
   orchestra:
     - instrument: "Drums"
       performer: "Michael Berkowitz"
@@ -452,9 +518,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Michael Berkowitz |
+| Music orchestrated by | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
 | Musical Supervisor | Billy Stritch |
 | Orchestrations | Artie Schroek, Billy Stritch, Don Sebesky, Marvin Hamlisch, Ned Ginsburg, Ralph Burns, Sonny Kompanek, Torrie Zito |
 | Vocal Arrangements | Billy Stritch, Kay Thompson |
+| Vocal arrangements by | Billy Stritch, Kay Thompson |
 
 ## Direction and Choreography
 
@@ -469,11 +537,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Robert F Wolin |
 | Assistant Scenic Designer | Robert F Wolin |
+| Assistant Sound Design | Bob Hanlon |
 | Assistant Sound Designer | Bob Hanlon |
 | Lighting Design | Matt Berman |
+| Lighting Designer | Matt Berman |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | Matt Kraus |
+| Sound Designer | Matt Kraus |
 | assistant scenic designer | Robert F Wolin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Matthew Berman |
@@ -496,8 +569,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Rocky Noel |
 | Company Manager | Petrina Moritz |
+| General Manager | Niko Companies, Ltd. |
 | Marketing | HHC Marketing |
-| Press Representative | Alice Cromarty, Peter Cromarty |
+| Press Representative | Alice Cromarty, Cromarty and Company, Peter Cromarty |
 | Production Stage Manager | Matt Berman |
 
 ## Orchestra
@@ -579,5 +653,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Liza's at The Palace....](https://en.wikipedia.org/wiki/Liza%27s_at_The_Palace....) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lizas-at-the-palace-481625): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

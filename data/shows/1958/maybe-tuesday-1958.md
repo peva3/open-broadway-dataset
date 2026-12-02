@@ -190,6 +190,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
@@ -200,6 +212,9 @@ people:
     - role: "Producer"
       name: "Jack Lawrence"
       person_id: "50406"
+    - role: "Producer"
+      name: "Ethel Linder Reiner"
+      person_id: "32100"
   crew:
     - role: "press representative"
       name: "Ben Washer"
@@ -356,8 +371,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Paul Morrison |
+| Lighting Designer | Paul Morrison |
 | Scenic Design | Paul Morrison |
+| Scenic Designer | Paul Morrison |
 | costume designer | Ann Roth |
 | scenic designer | Paul Morrison |
 
@@ -365,7 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ethel Reiner, Jack Lawrence |
+| Producer | Ethel Linder Reiner, Ethel Reiner, Jack Lawrence |
 | producer | Ethel Linder Reiner |
 
 ## Stage Crew
@@ -420,3 +438,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/maybe-tuesday-2669): opening-night credits, orchestra and understudies.

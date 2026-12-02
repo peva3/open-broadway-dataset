@@ -339,6 +339,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Daisy Hilton, Violet Hilton"
+      performer: "Megan McGinnis"
+      person_id: "77965"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -370,8 +376,24 @@ people:
       role: "Orchestrations"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bill Russell"
+      person_id: "11261"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "bookwriter"
+      name: "Bill Russell"
+      person_id: "11261"
+    - department: "writing"
+      role: "Book Writer"
       name: "Bill Russell"
       person_id: "11261"
     - department: "direction"
@@ -510,6 +532,74 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jennifer Reiser"
       person_id: "pbp-jenniferreiser"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Special Make-Up Effects Design"
+      name: "Dave Elsey"
+      person_id: "pbp-daveelsey"
+    - department: "design"
+      role: "Special Make-Up Effects Design"
+      name: "Lou Elsey"
+      person_id: "pbp-louelsey"
+    - department: "design"
+      role: "Wig and Hair Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Associate Wig & Hair Design"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jennifer Reiser"
+      person_id: "pbp-jenniferreiser"
   producers:
     - role: "producer (senior vice president, jujamcyn theaters)"
       name: "Jack Viertel"
@@ -595,6 +685,30 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
+    - role: "Producer"
+      name: "Universal Stage Productions"
+      person_id: "106440"
+    - role: "Producer"
+      name: "Joined At The Hip Productions"
+      person_id: "ibdbp-joinedatthehipproductions"
+    - role: "Producer"
+      name: "CJ E&M/Mike Coolik"
+      person_id: "ibdbp-cjemmikecoolik"
+    - role: "Producer"
+      name: "Catherine & Fred Adler"
+      person_id: "ibdbp-catherinefredadler"
+    - role: "Producer"
+      name: "Bredeweg & Carlberg"
+      person_id: "ibdbp-bredewegcarlberg"
+    - role: "Producer"
+      name: "Highbrow & Nahem"
+      person_id: "ibdbp-highbrownahem"
+    - role: "Producer"
+      name: "Weatherby & Fishman Theatrical"
+      person_id: "ibdbp-weatherbyfishmantheatrical"
   crew:
     - role: "general manager"
       name: "Foresight Theatrical"
@@ -647,6 +761,18 @@ people:
     - role: "Marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "Casting"
+      name: "Laura Stanczyk Casting, CSA"
+      person_id: "ibdbp-laurastanczykcastingcsa"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website and Interactive Marketing"
+      name: "87AM"
+      person_id: "pbp-87am"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Greg Jarrett"
@@ -719,6 +845,10 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Tim Cook"
       person_id: "pbp-timcook"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Nate Mayland"
+      person_id: "ibdbp-natemayland"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1026,6 +1156,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Buddy | Brandon Bieber | Understudy/Swing |
+| Daisy Hilton, Violet Hilton | Megan McGinnis | Understudy/Swing |
 | Sir | Don Richard | Understudy/Swing |
 | Swing | Michaeljon Slinger | Understudy/Swing |
 | Swing; Jake | Isaiah Johnson | Understudy/Swing |
@@ -1047,7 +1178,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | David Gardos |
 | Associate Conductor | Greg Jarrett |
+| Composer | Henry Krieger |
 | Conductor | Sam Davis |
+| Lyricist | Bill Russell |
+| Music orchestrated by | Harold Wheeler |
 | Musical Director | Sam Davis |
 | Orchestrations | Harold Wheeler |
 | composer | Henry Krieger |
@@ -1071,21 +1205,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Justin Hall |
 | Assistant Costume Designer | Justin Hall |
+| Assistant Lighting Design | Jennifer Reiser |
 | Assistant Lighting Designer | Jennifer Reiser |
+| Assistant Scenic Design | TJ Greenway |
 | Assistant Scenic Designer | TJ Greenway |
+| Associate Costume Design | Sky Switser |
 | Associate Costume Designer | Sky Switser |
+| Associate Lighting Design | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
+| Associate Scenic Design | Dick Jaris |
 | Associate Scenic Designer | Richard Jaris |
+| Associate Sound Design | Justin Stasiw |
 | Associate Sound Designer | Justin Stasiw |
+| Associate Wig & Hair Design | Liz Printz |
 | Associate Wig & Hair Designer | Liz Printz |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-up Design | Cookie Jordan |
+| Make-up Designer | Cookie Jordan |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | Special F/X Makeup | Dave Elsey, Lou Elsey |
+| Special Make-Up Effects Design | Dave Elsey, Lou Elsey |
+| Wig and Hair Design by | Charles G LaPointe |
 | costume designer | Paul Tazewell |
 | hari and wig designer | Charles LaPointe |
 | illusion designer | Paul Kieve |
@@ -1099,7 +1248,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bredeweg &amp; Carlberg, CJ E&amp;M/Mike Coolik, Catherine &amp; Fred Adler, Clear Channel Spectacolor, Curtis Forsythe, Darren Bagert, Gloken, Highbrow &amp; Nahem, Jayne Baron Sherman, Jim Kierstead, Joan Raffe &amp; Jhett Tolentino, Joined At The Hip, Jujamcyn Theaters, Marc David Levine, Martin Massman, Matthew Masten, Michael M. Kaiser, Nobile Lehner Shea Productions, Pretty Freaks, ShadowCatcher Entertainment, Universal Theatrical Group, Weatherby &amp; Fishman Theatrical |
+| Producer | Bredeweg & Carlberg, Bredeweg &amp; Carlberg, CJ E&M/Mike Coolik, CJ E&amp;M/Mike Coolik, Catherine & Fred Adler, Catherine &amp; Fred Adler, Clear Channel Spectacolor, Curtis Forsythe, Darren Bagert, Gloken, Highbrow & Nahem, Highbrow &amp; Nahem, Jayne Baron Sherman, Jim Kierstead, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Joined At The Hip, Joined At The Hip Productions, Jujamcyn Theaters, Marc David Levine, Martin Massman, Matthew Masten, Michael M. Kaiser, Nobile Lehner Shea Productions, Pretty Freaks, ShadowCatcher Entertainment, Universal Stage Productions, Universal Theatrical Group, Weatherby & Fishman Theatrical, Weatherby &amp; Fishman Theatrical |
 | producer | Justin Weatherby |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
 | producer (in association with) | La Jolla Playhouse |
@@ -1111,18 +1260,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Margaret Skoglund |
 | Assistant Stage Manager | CJ LaRoche |
-| Casting | Laura Stanczyk |
+| Casting | Laura Stanczyk, Laura Stanczyk Casting, CSA |
 | Company Manager | Thom Clay |
 | General Manager | Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Type A Marketing |
-| Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, Philip Carrubba, Rick Miramontez |
+| Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, O+M Co, Philip Carrubba, Rick Miramontez |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Linda Marvel |
 | Stage Manager | Matthew Aaron Stern |
+| Website and Interactive Marketing | 87AM |
 | general manager | Foresight Theatrical |
 
 ## Orchestra
@@ -1139,7 +1289,7 @@ No guest appearances recorded.
 | Keyboard 2 | David Gardos |
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Billy Miller |
-| Trombone/Tuba | Nathan Mayland |
+| Trombone/Tuba | Nate Mayland, Nathan Mayland |
 | Trumpet/Flugelhorn | Alex Bender |
 | Viola | Todd Low |
 | Violin | Keats Dieffenbach |
@@ -1232,5 +1382,6 @@ The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a We
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side Show (musical)](https://en.wikipedia.org/wiki/Side_Show_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/side-show-st-james-theatre-vault-0000014077): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/side-show-497803): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

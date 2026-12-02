@@ -102,6 +102,10 @@ people:
       role: "Playwright"
       name: "Michael Frayn"
       person_id: "78673"
+    - department: "writing"
+      role: "Writer"
+      name: "Michael Frayn"
+      person_id: "78673"
     - department: "direction"
       role: "director"
       name: "Michael Blakemore"
@@ -162,6 +166,26 @@ people:
       role: "Assistant Sound Design"
       name: "Jordan Pankin"
       person_id: "pbp-jordanpankin"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -196,6 +220,9 @@ people:
     - role: "Producer"
       name: "Scott Nederlander"
       person_id: "99031"
+    - role: "Producer"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -239,6 +266,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -665,10 +698,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -750,9 +783,13 @@ No music credits recorded.
 | Assistant Sound Design | Jordan Pankin |
 | Costume Design | Charlotte Bird |
 | Lighting Design | Mark Henderson, Michael Lincoln |
+| Lighting Designer | Mark Henderson, Michael Lincoln |
 | Scenic Design | Peter J Davison |
+| Scenic Designer | Peter J Davison |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | lighting designer | Michael Lincoln |
 | scenic designer | Peter J Davison |
 | sound designer | Tony Meola |
@@ -762,7 +799,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Byron Goldman, Elizabeth I McCann, James M Nederlander, Jon B Platt, Ray Larsen, Roger Berlind, Scott Nederlander, Scott Rudin |
+| Producer | Byron Goldman, Elizabeth I McCann, Elizabeth Ireland McCann, James M Nederlander, Jon B Platt, Ray Larsen, Roger Berlind, Scott Nederlander, Scott Rudin |
 | producer | Scott Rudin |
 | producer (by arrangement with) | Lee Dean, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -770,12 +807,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan |
 | Company Manager | Elizabeth M Blitzer |
 | General Manager | Joey Parnes |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Dennis Crowley |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Dennis Crowley |
 | Production Stage Manager | R Wade Jackson |
 | Stage Manager | Deirdre McCrane |
 | company manager | Elizabeth M Blitzer |
@@ -855,6 +892,7 @@ The Royal National Theatre production was presented in London by Michael Codron 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Copenhagen (play)](https://en.wikipedia.org/wiki/Copenhagen_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/copenhagen-12519): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

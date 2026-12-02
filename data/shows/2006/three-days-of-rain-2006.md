@@ -114,6 +114,10 @@ people:
       role: "Playwright"
       name: "Richard Greenberg"
       person_id: "92776"
+    - department: "writing"
+      role: "Writer"
+      name: "Richard Greenberg"
+      person_id: "92776"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -194,6 +198,46 @@ people:
       role: "Ms. Roberts' Make-up Design"
       name: "Richard Dean"
       person_id: "pbp-richarddean"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyndell Quiyou"
+      person_id: "70385"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Wilson Chin"
+      person_id: "111878"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
   producers:
     - role: "Producer"
       name: "Marc Platt"
@@ -253,6 +297,27 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Timothy Semon"
+      person_id: "105099"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,10 +479,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -497,16 +562,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Matthew Pachtman |
 | Assistant Costume Designer | Matthew Pachtman |
+| Assistant Scenic Design | Wilson Chin |
 | Assistant Set Designer | Wilson Chin |
+| Associate Lighting Design | Paul Miller |
 | Associate Lighting Designer | Paul Miller |
+| Associate Scenic Design | Jenny B Sawyers |
 | Associate Set Designer | Jenny Sawyers |
+| Associate Sound Design | Jill Bc Du Boff |
 | Associate Sound Designer | Jill Bc Du Boff |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Lyndell Quiyou |
+| Hair Designer | Lyndell Quiyou |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Ms. Roberts' Make-up Design | Richard Dean |
 | Original Music and Sound Design | David Van+Tieghem |
+| Original Music and Sound Design by | David Van+Tieghem |
+| Scenic Designer | Santo Loquasto |
 | assistant costume designer | Matthew Pachtman |
 | assistant scenic designer | Wilson Chin |
 | associate lighting designer | Paul Miller |
@@ -524,12 +599,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Bernard Telsey |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
+| General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | William Joseph Barnes |
-| Stage Manager | Timothy R Semon |
+| Stage Manager | Timothy R Semon, Timothy Semon |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | general manager | James Triner |
@@ -608,6 +685,7 @@ A few days later, Ned runs into Lina during a rainstorm, and they return to the 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Days of Rain](https://en.wikipedia.org/wiki/Three_Days_of_Rain) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/three-days-of-rain-bernard-b-jacobs-theatre-vault-0000010175): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/three-days-of-rain-403589): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

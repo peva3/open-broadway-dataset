@@ -209,6 +209,10 @@ people:
       role: "Playwright"
       name: "Tom Stoppard"
       person_id: "105628"
+    - department: "writing"
+      role: "Writer"
+      name: "Tom Stoppard"
+      person_id: "105628"
     - department: "direction"
       role: "director"
       name: "David Leveaux"
@@ -317,6 +321,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Michael Jones"
       person_id: "78820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Sanderson"
+      person_id: "22248"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "US Assistant Scenic Designer"
+      name: "Evan F Adamson"
+      person_id: "32704"
   producers:
     - role: "producer (in association with)"
       name: "Janine Safer Whitney"
@@ -354,6 +406,12 @@ people:
     - role: "Associate Producer"
       name: "Janine Safer Whitney"
       person_id: "53025"
+    - role: "Producer"
+      name: "Disney Theatrical Group"
+      person_id: "ibdbp-disneytheatricalgroup"
+    - role: "Producer"
+      name: "Douglas G Smith"
+      person_id: "25668"
   crew:
     - role: "general manager (us)"
       name: "Ltd. 101 Productions"
@@ -395,6 +453,18 @@ people:
       name: "Emily Meagher"
       person_id: "pbp-emilymeagher"
     - role: "Advertising & Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
       name: "AKA"
       person_id: "pbp-aka"
   orchestra: []
@@ -613,10 +683,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -712,16 +782,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Caroline Chao, Michael Jones |
 | Assistant Lighting Designer | Caroline Chao, Michael Jones |
+| Associate Costume Design | Colleen Kesterson |
 | Associate Costume Designer | Colleen Kesterson |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Sound Design | David Sanderson |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | Gregory Gale |
+| Costume Designer | Gregory Gale |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Naomi Donne |
+| Make-up Designer | Naomi Donne |
+| Scenic Designer | Hildegard Bechtler |
 | Sound Design | David Van+Tieghem |
-| US Assistant Scenic Designer | Evan Adamson, Frank McCullough |
+| Sound Designer | David Van+Tieghem |
+| US Assistant Scenic Designer | Evan Adamson, Evan F Adamson, Frank McCullough |
 | assistant lighting designer | John Viesta |
 | associate costume designer | Colleen Kesterson |
 | associate sound designer | David Sanderson |
@@ -737,7 +817,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Janine Safer Whitney |
-| Producer | Disney Theatrical Productions, Douglas Smith, Nicholas Quinn Rosenkranz, Olympus Theatricals, Robert G Bartner, Roger Berlind, Scott M. Delman, Sonia Friedman Productions, Stephanie P McClelland |
+| Producer | Disney Theatrical Group, Disney Theatrical Productions, Douglas G Smith, Douglas Smith, Nicholas Quinn Rosenkranz, Olympus Theatricals, Robert G Bartner, Roger Berlind, Scott M. Delman, Sonia Friedman Productions, Stephanie P McClelland |
 | producer | Olympus Theatricals |
 | producer (in association with) | Janine Safer Whitney |
 
@@ -745,10 +825,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising & Marketing | AKA |
-| Casting | Jim Carnahan |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | David Van+Zyll+de+Jong |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Marketing | AKA |
 | Press Representative | Aaron Meier, Adrian Bryan Brown, Emily Meagher |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Matthew Lacey |
@@ -829,6 +911,7 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arcadia (play)](https://en.wikipedia.org/wiki/Arcadia_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/arcadia-ethel-barrymore-theatre-vault-0000013712): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/arcadia-489559): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

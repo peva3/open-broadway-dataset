@@ -416,6 +416,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Kathey Carlson"
+      person_id: "ibdbp-katheycarlson"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvester, Pooch Kearney"
+      performer: "Jimmy Brennan"
+      person_id: "55644"
+      covers: null
+      start: null
+      end: null
+    - character: "Babe O'Day"
+      performer: "Rebecca Urich"
+      person_id: "91906"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -459,10 +477,66 @@ people:
       role: "Vocal Arrangements"
       name: "Timothy Gray"
       person_id: "105059"
+    - department: "music"
+      role: "Composer"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Composer"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Composer"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Lyricist"
+      name: "BG DeSylva"
+      person_id: "7993"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lew Brown"
+      person_id: "66922"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ray Henderson"
+      person_id: "91535"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Timothy Gray"
+      person_id: "105059"
+    - department: "music"
+      role: "Dance and incidental music composed and arranged by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Timothy Gray"
+      person_id: "105059"
     - department: "writing"
       role: "bookwriter"
       name: "Laurence Schwab"
       person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "writing"
+      role: "Book Writer"
+      name: "BG DeSylva"
+      person_id: "7993"
     - department: "direction"
       role: "assistant choreographer"
       name: "Arthur Faria"
@@ -515,6 +589,22 @@ people:
       role: "Sound Design"
       name: "Anthony Alloy"
       person_id: "6115"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Alloy"
+      person_id: "105832"
   producers:
     - role: "associate producer"
       name: "Frank Montalvo"
@@ -534,6 +624,9 @@ people:
     - role: "Associate Producer"
       name: "Frank Montalvo"
       person_id: "35785"
+    - role: "Associate Producer"
+      name: "Stan Hurwitz"
+      person_id: "ibdbp-stanhurwitz"
   crew:
     - role: "stage manager"
       name: "Craig Jacobs"
@@ -742,6 +835,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Babe O'Day | Rebecca Urich | Understudy/Swing |
 | Babe O'Day | Rebecca York | Understudy/Swing |
 | Beef Saunders | Ernie Pysher | Understudy/Swing |
 | Bill Johnson | Randall Robbins | Understudy/Swing |
@@ -754,7 +848,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Slats | Tim Cassidy | Understudy/Swing |
 | Swing | David Fredericks | Understudy/Swing |
 | Swing | Kathel Carson | Understudy/Swing |
+| Sylvester, Pooch Kearney | Jimmy Brennan | Understudy/Swing |
 | Tom Marlowe | Terry Eno | Understudy/Swing |
+| Understudy/Swing | Kathey Carlson | Understudy/Swing |
 | Windy | David Thomé | Understudy/Swing |
 
 ## Cast Replacements
@@ -769,11 +865,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | BG DeSylva, Lew Brown, Ray Henderson |
 | Dance and incidental music composed and arranged | Luther Henderson |
+| Dance and incidental music composed and arranged by | Luther Henderson |
+| Lyricist | BG DeSylva, Lew Brown, Ray Henderson |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Liza Redfield |
-| Musical Supervisor | Hugh Martin |
+| Musical Supervisor | Hugh Martin, Timothy Gray |
 | Vocal Arrangements | Hugh Martin, Timothy Gray |
+| Vocal arrangements by | Hugh Martin, Timothy Gray |
 | dance/incidental music | Luther Henderson |
 | musical director | Liza Redfield |
 | orchestrator | Philip J Lang |
@@ -794,9 +895,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Brooks |
+| Costume Designer | Donald Brooks |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | Sound Design | Anthony Alloy |
+| Sound Designer | Tony Alloy |
 | costume designer | Donald Brooks |
 | lighting designer | Tharon Musser |
 | scenic designer | Donald Oenslager |
@@ -806,7 +911,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Frank Montalvo, Robert Anglund, Stan Hurwit |
+| Associate Producer | Frank Montalvo, Robert Anglund, Stan Hurwit, Stan Hurwitz |
 | Producer | Harry Rigby, Terry Allen Kramer |
 | associate producer | Frank Montalvo |
 
@@ -882,4 +987,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Good News (musical)](https://en.wikipedia.org/wiki/Good_News_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/good-news-3712): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

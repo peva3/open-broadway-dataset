@@ -78,8 +78,16 @@ people:
       role: "musical supervisor"
       name: "Tom Helm"
       person_id: "105437"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Tom Helm"
+      person_id: "105437"
     - department: "writing"
       role: "bookwriter"
+      name: "Stephen Temperley"
+      person_id: "101414"
+    - department: "writing"
+      role: "Writer"
       name: "Stephen Temperley"
       person_id: "101414"
     - department: "direction"
@@ -162,6 +170,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Phillip Peglow"
       person_id: "89928"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "R Michael Miller"
+      person_id: "90719"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ann G Wrightson"
+      person_id: "5272"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Monaco"
+      person_id: "94560"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Phillip Peglow"
+      person_id: "89928"
+    - department: "design"
+      role: "Wig Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -236,6 +280,12 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,10 +427,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -441,6 +491,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Tom Helm |
 | musical supervisor | Tom Helm |
 
 ## Direction and Choreography
@@ -454,15 +505,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Colleen Kesterson |
 | Assistant Costume Designer | Colleen Kesterson |
+| Assistant Lighting Design | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
+| Assistant Scenic Design | Robert Monaco |
 | Assistant Set Designer | Robert Monaco |
+| Assistant Sound Design | Phillip Peglow |
 | Assistant Sound Designer | Phillip Peglow |
 | Costume Design | Tracy Christensen |
+| Costume Designer | Tracy Christensen |
 | Lighting Design | Ann G Wrightson |
+| Lighting Designer | Ann G Wrightson |
 | Scenic Design | R Michael Miller |
+| Scenic Designer | R Michael Miller |
 | Sound Design | David Budries |
+| Sound Designer | David Budries |
 | Wig Design | David H Lawrence |
+| Wig Designer | David H Lawrence |
 | assistant costume designer | Colleen Kesterson |
 | assistant lighting designer | Aaron Spivey |
 | assistant scenic designer | Robert Monaco |
@@ -487,13 +547,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Casting | Barry Moss, Bob Kale |
 | Company Manager | Bruce Klinger |
 | General Manager | Roy Gabay |
 | General Press Representative | Richard Kornberg &amp; Associates |
 | Marketing | HHC Marketing |
-| Press Representative | Laura Kaplow-Goldman, Tom D'Ambrosio |
+| Press Representative | Laura Kaplow-Goldman, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Manager | Showman Fabricators |
 | Production Stage Manager | Jack Gianino |
 | Stage Manager | Alex Finch |
@@ -573,6 +633,7 @@ The bizarre career of Florence Foster Jenkins — a socialite who fancied hersel
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Souvenir (play)](https://en.wikipedia.org/wiki/Souvenir_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/souvenir-lyceum-theatre-vault-0000007086): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/souvenir-401923): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -137,6 +137,10 @@ people:
       role: "Director"
       name: "Arvin Brown"
       person_id: "7444"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Peter Jon Ballenger"
+      person_id: "ibdbp-peterjonballenger"
     - department: "design"
       role: "costume designer"
       name: "Jeanne Button"
@@ -169,6 +173,26 @@ people:
       role: "Sound Design"
       name: "Jonathan Deans"
       person_id: "59116"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Iacovelli"
+      person_id: "57778"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Lawrence Metzler"
+      person_id: "65355"
   producers:
     - role: "producer"
       name: "Fox Theatricals"
@@ -240,6 +264,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Additional casting by"
+      name: "Deborah Brown Casting"
+      person_id: "22666"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -398,16 +431,22 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Arvin Brown |
+| Technical Director | Peter Jon Ballenger |
 | director | Arvin Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Lawrence Metzler |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | John Iacovelli |
+| Scenic Designer | John Iacovelli |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | costume designer | Jeanne Button |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Iacovelli |
@@ -425,10 +464,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Casting | Deborah Brown |
-| Advertising | Serino Coyne |
+| Additional casting by | Deborah Brown Casting |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Tracy Lilienfield |
 | Company Manager | Nina Skriloff |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Press Representative | The Pete Sanders Group |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Daniel Munson |
@@ -494,4 +534,5 @@ The controversial dramedy tackles the issue of fictional genetic testing that wo
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Twilight of the Golds](https://en.wikipedia.org/wiki/The_Twilight_of_the_Golds) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-twilight-of-the-golds-4577): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

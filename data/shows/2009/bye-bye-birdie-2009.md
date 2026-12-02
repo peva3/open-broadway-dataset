@@ -594,8 +594,32 @@ people:
       role: "Music Supervisor"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Adams"
+      person_id: "65547"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Chase"
+      person_id: "21615"
     - department: "writing"
       role: "bookwriter"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
       name: "Michael Stewart"
       person_id: "79207"
     - department: "direction"
@@ -674,6 +698,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Chad Schiro"
+      person_id: "15776"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -786,6 +814,74 @@ people:
       role: "Assistant Lighting Designer"
       name: "Anthony Pearson"
       person_id: "6235"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Melissa Shakun"
+      person_id: "78116"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Jason Lindahl"
+      person_id: "53150"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sia Balabanova"
+      person_id: "pbp-siabalabanova"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Veronica Kimmel"
+      person_id: "pbp-veronicakimmel"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sean Tribble"
+      person_id: "99177"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -863,6 +959,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Bauder"
+      person_id: "pbp-rachelbauder"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Kate Boka, CSA"
+      person_id: "ibdbp-katebokacsa"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "keyboard"
       performer: "David Holcenberg"
@@ -963,6 +1074,26 @@ people:
     - instrument: "Cello"
       performer: "Summer Boggess"
       person_id: "101984"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Thomas Christensen"
+      person_id: "ibdbp-thomaschristensen"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Donald Downs"
+      person_id: "ibdbp-donalddowns"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Barry Danielian"
+      person_id: "8521"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1250,9 +1381,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Mat Eisenstein |
+| Composer | Charles Strouse |
 | Conductor | David Holcenberg |
+| Lyricist | Lee Adams |
 | Music Director | David Holcenberg |
 | Music Supervisor | David Chase |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | David Holcenberg |
+| Musical Supervisor | David Chase |
 | Orchestrations | Jonathan Tunick |
 | associate conductor | Mat Eisenstein |
 | composer | Charles Strouse |
@@ -1264,7 +1400,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Chad L Schiro |
+| Assistant Choreographer | Chad L Schiro, Chad Schiro |
 | Associate Choreographer | Pamela Remler |
 | Associate Director | Tom Kosis |
 | Choreographer | Robert Longbottom |
@@ -1288,19 +1424,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Design | Sean Tribble, Sia Balabanova, Veronica Kimmel |
 | Assistant Set Designer | Sean Tribble, Sia Balabanova, Veronica Kimmel |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Paul Toben |
 | Associate Lighting Designer | Paul Toben |
+| Associate Projection Design | Jason Lindahl |
 | Associate Projection Designer | Jason Lindahl |
+| Associate Scenic Design | Melissa Shakun |
 | Associate Set Designer | Melissa Shakun |
+| Associate Sound Design | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair & Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | Howard Werner |
+| Projection Designer | Howard Werner |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant lighting designer | Anthony Pearson |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Paul Toben |
@@ -1328,9 +1478,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Rachel Bauder |
+| Casting | Jim Carnahan C.S.A., Kate Boka, CSA |
 | Company Manager | Denise Cooper |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Peter Hanson |
@@ -1350,14 +1502,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Cello | Mairi Dorman Phaneuf, Sarah Seiver, Summer Boggess |
 | Drums | Paul Pizzuti |
 | Guitar | Scott Kuney |
 | Keyboard | David Holcenberg |
-| Reeds | Les Scott, Mark Thrasher, Ralph Olsen, Tom Christensen |
+| Reeds | Les Scott, Mark Thrasher, Ralph Olsen, Thomas Christensen, Tom Christensen |
 | Trombone | Vincent Fanuele |
 | Trumpet | Barry Danielian, Don Downs, Stu Satalof |
+| Trumpets | Barry Danielian, Donald Downs, Stu Satalof |
 | Viola | Kenneth Burward Hoy, Liuh Wen Ting |
 | bass | Ray Kilday |
 | cello | Sarah J Seiver |
@@ -1440,4 +1593,5 @@ Despite plans to re-film the broadcast, Rosie and Kim resolve to leave Albert an
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bye Bye Birdie](https://en.wikipedia.org/wiki/Bye_Bye_Birdie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bye-bye-birdie-henry-millers-theatre-vault-0000013042): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bye-bye-birdie-483899): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

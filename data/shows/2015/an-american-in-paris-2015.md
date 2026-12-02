@@ -456,6 +456,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Megan Dickinson"
+      person_id: "pbp-megandickinson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Leslie Donna Flesner"
+      person_id: "66677"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dustin Layton"
+      person_id: "25954"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bradley Schlagheck"
+      person_id: "pbp-bradleyschlagheck"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeffrey C Sousa"
+      person_id: "54278"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tory Trowbridge"
+      person_id: "106021"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mindy Wallace"
+      person_id: "80232"
+      covers: null
+      start: null
+      end: null
+    - character: "Henri Baurel"
+      performer: "Kyle Brown"
+      person_id: "64253"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsieur Baurel"
+      performer: "Stephen Hanna"
+      person_id: "101290"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsieur Baurel"
+      performer: "Derek Hanson"
+      person_id: "23119"
+      covers: null
+      start: null
+      end: null
+    - character: "Adam Hochberg"
+      performer: "Cory Lingner"
+      person_id: "19856"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Baurel, Milo Davenport"
+      performer: "Christy Morton"
+      person_id: "pbp-christymorton"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsieur Baurel"
+      performer: "Victor J. Wisehart"
+      person_id: "pbp-victorjwisehart"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -527,6 +605,34 @@ people:
       role: "Additional Orchestrations"
       name: "Bill Elliott"
       person_id: "11116"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Christopher Austin"
+      person_id: "18006"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Craig Lucas"
+      person_id: "19977"
     - department: "direction"
       role: "director and choreographer"
       name: "Christopher Wheeldon"
@@ -651,6 +757,70 @@ people:
       role: "Assistant Costume Designer"
       name: "Amanda Jenks"
       person_id: "pbp-amandajenks"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Projection Designer"
+      name: "59+Productions"
+      person_id: "92"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Lynette Mauro"
+      person_id: "70399"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jaimie Todd"
+      person_id: "pbp-jaimietodd"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Senior Assistant Projection Design by"
+      name: "Akhila Krishnan"
+      person_id: "ibdbp-akhilakrishnan"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Betsy Dodd"
+      person_id: "pbp-betsydodd"
   producers:
     - role: "producer"
       name: "Adam Zotovich"
@@ -739,6 +909,9 @@ people:
     - role: "Associate Producer"
       name: "Ivy Zhong/Sean Hsu"
       person_id: "pbp-ivyzhongseanhsu"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -830,6 +1003,18 @@ people:
     - role: "Press Representative"
       name: "Melissa Cohen"
       person_id: "pbp-melissacohen"
+    - role: "Assistant Stage Manager"
+      name: "Christopher R Munnell"
+      person_id: "18137"
+    - role: "Casting"
+      name: "Rachel Hoffman CSA"
+      person_id: "90847"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing and Insights"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Piano"
       performer: "Greg Anthony Rassen"
@@ -914,6 +1099,10 @@ people:
     - instrument: "Piano"
       performer: "Jihwan Kim"
       person_id: "pbp-jihwankim"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russ Rizner"
+      person_id: "96907"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2116,10 +2305,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2209,14 +2398,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Adam Hochberg | Cory Lingner | Understudy/Swing |
 | Adam Hochberg; Henri Baurel | Will Burton | Understudy/Swing |
+| Henri Baurel | Kyle Brown | Understudy/Swing |
 | Jerry Mulligan | Garen Scribner | Understudy/Swing |
 | Jerry Mulligan; Henri Baurel | Nathan Madden | Understudy/Swing |
 | Lise Dassin | Allison Walsh | Understudy/Swing |
 | Lise Dassin | Sara Esty | Understudy/Swing |
 | Madame Baurel | Rebecca Eichenberger | Understudy/Swing |
+| Madame Baurel, Milo Davenport | Christy Morton | Understudy/Swing |
 | Milo Davenport | Rebecca Riker | Understudy/Swing |
 | Milo Davenport | Sarrah Strimel | Understudy/Swing |
+| Monsieur Baurel | Stephen Hanna | Understudy/Swing |
+| Monsieur Baurel | Derek Hanson | Understudy/Swing |
+| Monsieur Baurel | Victor J. Wisehart | Understudy/Swing |
 | Swing | Gia Mongell | Understudy/Swing |
 | Swing | Kurt Froman | Understudy/Swing |
 | Swing | Ashlee Dupre | Understudy/Swing |
@@ -2225,6 +2420,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Madame Baurel; Olga | Jennie Ford | Understudy/Swing |
 | Swing; Mr. Z | Sam Rogers | Understudy/Swing |
 | Swing; Olga | Caitlin Abraham | Understudy/Swing |
+| Understudy/Swing | Tory Trowbridge | Understudy/Swing |
+| Understudy/Swing | Dustin Layton | Understudy/Swing |
+| Understudy/Swing | Jeffrey C Sousa | Understudy/Swing |
+| Understudy/Swing | Leslie Donna Flesner | Understudy/Swing |
+| Understudy/Swing | Mindy Wallace | Understudy/Swing |
+| Understudy/Swing | Bradley Schlagheck | Understudy/Swing |
+| Understudy/Swing | Megan Dickinson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2270,10 +2472,16 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Bill Elliott, Don Sebesky |
 | Assistant Conductor | Andrew Blanco |
+| Associate Conductor | Greg Anthony Rassen |
 | Associate Music Director | Andrew Blanco, Greg Anthony Rassen, Joey Chancey |
+| Composer | George Gershwin |
 | Conductor | Brad Haak, Todd Ellison |
+| Lyricist | Ira Gershwin |
 | Music Director | Brad Haak |
 | Music Supervisor | Todd Ellison |
+| Music orchestrated by | Christopher Austin |
+| Musical Director | Brad Haak |
+| Musical Supervisor | Todd Ellison |
 | Orchestrations | Christopher Austin |
 | additional orchestrations | Don Sebesky |
 | associate musical director | Greg Anthony Rassen |
@@ -2302,19 +2510,33 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Designer | Amanda Jenks |
+| Assistant Lighting Design | Jon Goldman |
 | Assistant Lighting Designer | Jon Goldman |
+| Assistant Projection Design | Betsy Dodd |
 | Assistant Projection Designer | Betsy Dodd |
+| Assistant Scenic Design | Jaimie Todd, Jeffrey Hinchee |
 | Assistant Scenic Designer | Jaimie Todd, Jeffrey Hinchee |
-| Associate Costume Designer | Lynette Mauro |
+| Associate Costume Design | Lynette Mauro |
+| Associate Costume Designer | Lisa Zinni, Lynette Mauro |
 | Associate Costume Designer (U.S.) | Lisa Zinni |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Design | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design | Josh Millican |
 | Associate Sound Designer | Josh Millican |
+| Costume Designer | Bob Crowley |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Make-up Designer | Ashley Ryan |
 | Makeup | Ashley Ryan |
 | Projection Design | 59 Studio |
+| Projection Designer | 59+Productions |
+| Scenic Designer | Bob Crowley |
+| Senior Assistant Projection Design by | Akhila Krishnan |
 | Set and Costume Design | Bob Crowley |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | lighting design | Natasha Katz |
 | projection design | 59+Productions |
 | set and costume design | Bob Crowley |
@@ -2325,7 +2547,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Amuse Inc, Gloria Gracia Alanis, Ivy Zhong/Sean Hsu, Lun-Yun Chang |
-| Producer | Adam Zotovich/Celia Atkin, Apples and Oranges Studios/Dominion Pictures, Caiola Productions/Jennifer Isaacson/Raise the Curtain, Carole L. Haber, Darren Bagert, Ed Walson/Peter May, Eugene Beard/Julie Boardman/Kallish-Weinstein, Five Cent Productions, Harriet Newman Leve/Jane Dubin/Sarahbeth Grossman, James Nederlander, Michael Leavitt, Roger Berlind/Arch Road, Roy Furman, Simone Genatt Haft/Marc Routh, Stephanie P McClelland, Stuart Ditsky/Jim Herbert/Sandy Robertson, Stuart Oken, Suzanne Friedman/Independent Presenters Network/Wonderful Productions, The Leonore S. Gershwin 1987 Trust/Jenkins-Taylor/Proctors, Triptyk Studios/Spencer Ross, Van Kaplan |
+| Producer | Adam Zotovich/Celia Atkin, Apples and Oranges Studios/Dominion Pictures, Caiola Productions/Jennifer Isaacson/Raise the Curtain, Carole L. Haber, Darren Bagert, Ed Walson/Peter May, Eugene Beard/Julie Boardman/Kallish-Weinstein, Five Cent Productions, Harriet Newman Leve/Jane Dubin/Sarahbeth Grossman, James L Nederlander, James Nederlander, Michael Leavitt, Roger Berlind/Arch Road, Roy Furman, Simone Genatt Haft/Marc Routh, Stephanie P McClelland, Stuart Ditsky/Jim Herbert/Sandy Robertson, Stuart Oken, Suzanne Friedman/Independent Presenters Network/Wonderful Productions, The Leonore S. Gershwin 1987 Trust/Jenkins-Taylor/Proctors, Triptyk Studios/Spencer Ross, Van Kaplan |
 | associate producer | Ivy Zhong |
 | producer | Adam Zotovich |
 | producer (as a member of kallish-weinstein) | Jan Kallish |
@@ -2336,16 +2558,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Assistant Stage Manager | Christopher Munnell |
+| Assistant Stage Manager | Christopher Munnell, Christopher R Munnell |
 | Associate Company Manager | Katie Pope, Michael Altbaum |
 | Associate General Manager | Chris Morey |
 | Associate Props Supervisor | Eric Reynolds, John Estep |
 | Ballet Casting Consultant | Laurie Kanyok |
-| Casting | Rachel Hoffman, Telsey + Company |
+| Casting | Rachel Hoffman, Rachel Hoffman CSA, Telsey + Company |
 | Company Manager | Katie Pope, Rina L Saltzman |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Emily Meagher, Jennie Mamary, Melissa Cohen, Susanne Tighe |
+| Marketing and Insights | Serino Coyne |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Emily Meagher, Jennie Mamary, Melissa Cohen, Susanne Tighe |
 | Production Props Supervisor | Kathy FabianPropstar |
 | Production Stage Manager | Rick Steiger |
 | Stage Manager | Julia P Jones, Kenneth J McGee, Kim Vernace |
@@ -2365,7 +2588,7 @@ No guest appearances recorded.
 | Cello | Alisa Horn, Stephanie Cummins |
 | Drums | Warren Odze |
 | Flute | Kathleen Nester |
-| French Horn | Russell Rizner |
+| French Horn | Russ Rizner, Russell Rizner |
 | Percussion | Andrew Blanco |
 | Piano | Greg Anthony Rassen, Jihwan Kim, Joey Chancey |
 | Trombone | Bruce Eidem, Jeff Caswell |
@@ -2490,6 +2713,7 @@ At the Baurel home, Henri attempts to write a letter proposing to his girlfriend
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An American in Paris (musical)](https://en.wikipedia.org/wiki/An_American_in_Paris_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-american-in-paris-497695): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

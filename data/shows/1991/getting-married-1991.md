@@ -199,6 +199,10 @@ people:
       role: "Writer"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Writer"
+      name: "G. B. Shaw"
+      person_id: "ibdbp-gbshaw"
     - department: "direction"
       role: "circle in the square director of development"
       name: "Douglas Gerlach"
@@ -227,6 +231,10 @@ people:
       role: "Managing Director"
       name: "Robert A Buckley"
       person_id: "93662"
+    - department: "direction"
+      role: "Circle in the Square Assoc. Managing Director for Operations"
+      name: "William Schaeffer"
+      person_id: "111456"
     - department: "design"
       role: "costume designer"
       name: "Holly Hynes"
@@ -257,6 +265,22 @@ people:
       person_id: "75923"
     - department: "design"
       role: "Hair Design"
+      name: "Linda Rice"
+      person_id: "67813"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Morgan"
+      person_id: "51938"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Holly Hynes"
+      person_id: "47151"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mary Jo Dondlinger"
+      person_id: "75923"
+    - department: "design"
+      role: "Hair Designer"
       name: "Linda Rice"
       person_id: "67813"
   producers:
@@ -306,6 +330,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Properties Consultant"
+      name: "Lou Ann Gilleland"
+      person_id: "ibdbp-louanngilleland"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -442,6 +469,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Assoc. Managing Director for Operations | William Schaeffer |
 | Circle in the Square Director of Development | Douglas Gerlach |
 | Director | Stephen Porter |
 | Managing Director | Robert A Buckley |
@@ -454,9 +482,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Holly Hynes |
+| Costume Designer | Holly Hynes |
 | Hair Design | Linda Rice |
+| Hair Designer | Linda Rice |
 | Lighting Design | Mary Jo Dondlinger |
+| Lighting Designer | Mary Jo Dondlinger |
 | Scenic Design | James Morgan |
+| Scenic Designer | James Morgan |
 | costume designer | Holly Hynes |
 | hair designer | Linda Rice |
 | lighting designer | Mary Jo Dondlinger |
@@ -479,6 +511,7 @@ No music credits recorded.
 | Company Manager | Susan Elrod |
 | Press Representative | Maria Somma |
 | Production Stage Manager | Wm. Hare |
+| Properties Consultant | Lou Ann Gilleland |
 | advertising | The Golden Group |
 | assistant stage manager | Jack Gianino |
 | casting | Judy Henderson |
@@ -528,3 +561,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Getting Married (play)](https://en.wikipedia.org/wiki/Getting_Married_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/getting-married-4644): opening-night credits, orchestra and understudies.

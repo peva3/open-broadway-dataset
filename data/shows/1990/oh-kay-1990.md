@@ -361,6 +361,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Kay Jones"
+      performer: "Tamara Tunie Bouquett"
+      person_id: "102999"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -392,12 +398,36 @@ people:
       role: "Vocal Arrangements"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Composer"
+      name: "George Gershwin"
+      person_id: "38779"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ira Gershwin"
+      person_id: "48353"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Tom Fay"
+      person_id: "105383"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arnold Goland"
+      person_id: "6709"
     - department: "writing"
       role: "adaptation"
       name: "James Racheff"
       person_id: "52059"
     - department: "writing"
       role: "bookwriter"
+      name: "P G Wodehouse"
+      person_id: "86454"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Guy Bolton"
+      person_id: "42312"
+    - department: "writing"
+      role: "Book Writer"
       name: "P G Wodehouse"
       person_id: "86454"
     - department: "direction"
@@ -458,6 +488,26 @@ people:
       person_id: "52422"
     - department: "design"
       role: "Hair Design"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Hair Designer"
       name: "Robert DiNiro"
       person_id: "93984"
   producers:
@@ -525,6 +575,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "violin iii"
       performer: "Andy Stein"
@@ -665,6 +718,10 @@ people:
     - instrument: "Drums"
       performer: "Ted Sommer"
       person_id: "103284"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Marty Grupp"
+      person_id: "75413"
       chair: null
   replacements: []
   guest_appearances: []
@@ -850,10 +907,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -942,6 +999,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Constance DuGrasse | Karen E Fraction | Understudy/Swing |
 | Dolly Greene | Sharon Moore | Understudy/Swing |
 | Kay Jones | Tamara Tunie | Understudy/Swing |
+| Kay Jones | Tamara Tunie Bouquett | Understudy/Swing |
 | Swing | Ken Leigh Rogers | Understudy/Swing |
 | Swing | Melissa Haizlip | Understudy/Swing |
 
@@ -957,9 +1015,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Gershwin |
+| Lyricist | Ira Gershwin |
 | Music Orchestrations | Arnold Goland |
 | Musical Director | Tom Fay |
+| Orchestrator | Arnold Goland |
 | Vocal Arrangements | Tom Fay |
+| Vocal arrangements by | Tom Fay |
 | composer | George Gershwin |
 | dance music arranger | Donald Johnston |
 | orchestrator | Arnold Goland |
@@ -980,10 +1042,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Robert DiNiro |
+| Hair Designer | Robert DiNiro |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | Kenneth Foy |
+| Scenic Designer | Kenneth Foy |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | costume designer | Theoni V Aldredge |
 | hair designer | Robert DiNiro |
 | lighting designer | Craig Miller |
@@ -1004,7 +1071,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Stage Manager | Jim Semmelman |
 | Casting | Warren Pincus |
 | General Manager | Leo K Cohen |
@@ -1032,7 +1099,7 @@ No guest appearances recorded.
 | Guitar, Banjo | Rick Loewus |
 | Horn I | Anthony Cecere |
 | Horn II | Virginia Benz |
-| Percussion | Martin Grupp |
+| Percussion | Martin Grupp, Marty Grupp |
 | Trombone | Morty Bullman |
 | Trumpet I | Wilmer Wise |
 | Trumpet II | Jeffrey Kievit |
@@ -1142,6 +1209,7 @@ Wedding photographs of the "Bride and Groom" are being taken, and Kay, still dis
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh, Kay!](https://en.wikipedia.org/wiki/Oh%2C_Kay%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oh-kay-richard-rodgers-theatre-vault-0000003083): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/oh-kay-4618): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

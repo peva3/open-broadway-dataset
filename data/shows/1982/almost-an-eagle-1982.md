@@ -171,6 +171,18 @@ people:
       role: "Lighting Design"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "associate producer"
       name: "Barbara Livitz"
@@ -205,6 +217,9 @@ people:
     - role: "Associate Producer"
       name: "Barbara Livitz"
       person_id: "8294"
+    - role: "Producer"
+      name: "Frederick M Zollo"
+      person_id: "36981"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -248,6 +263,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Casting"
+      name: "Jane Iredale Associates"
+      person_id: "52628"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,8 +397,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Karl Eigsti |
+| Costume Designer | Karl Eigsti |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Karl Eigsti |
 | lighting designer | Roger Morgan |
 
@@ -386,7 +410,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Barbara Livitz, Paul D'Addario |
-| Producer | Frederick Zollo, Gail Berman, Melvyn J. Estrin, Nicholas Paleologos, Sidney Shlenker, Susan R. Rose, William P Suter |
+| Producer | Frederick M Zollo, Frederick Zollo, Gail Berman, Melvyn J. Estrin, Nicholas Paleologos, Sidney Shlenker, Susan R. Rose, William P Suter |
 | associate producer | Barbara Livitz |
 | producer | Frederick M Zollo |
 
@@ -395,11 +419,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Casting | Jane Iredale |
+| Casting | Jane Iredale, Jane Iredale Associates |
 | Company Manager | Robb Lady |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Jacksina and Freedman |
-| Production Stage Manager | Steven Beckler |
+| Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Deborah Clelland |
 | advertising | Ash  LeDonne |
 | casting | Jane Iredale Associates |
@@ -452,3 +476,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/almost-an-eagle-4199): opening-night credits, orchestra and understudies.

@@ -191,6 +191,14 @@ people:
       role: "Incidental Music Arrangements"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Waldman"
+      person_id: "94954"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "playwright"
       name: "Ruth Goetz"
@@ -239,6 +247,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Phil Shneidman"
+      person_id: "ibdbp-philshneidman"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -303,6 +315,26 @@ people:
       role: "Assistant Lighting Designer"
       name: "Katy Orrick"
       person_id: "62796"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -374,6 +406,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Stage Manager"
+      name: "Christopher Wigle"
+      person_id: "18176"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -739,10 +774,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -823,13 +858,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music Arrangements | Robert Waldman |
+| Incidental music arranged by | Robert Waldman |
+| Incidental music by | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant to the Director | Philip Shneidman |
+| Assistant to the Director | Phil Shneidman, Philip Shneidman |
 | Director | Gerald Gutierrez |
 | LCT Artistic Director | Andre Bishop |
 | LCT Director of Development | Hattie K Jutagir |
@@ -847,10 +884,15 @@ No guest appearances recorded.
 | Assistant Lighting Designer | Damond Gallagher, Katy Orrick |
 | Assistant Set Designer | Eric Renschler, Shelley Barclay |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | costume designer | Jane Greenwood |
 | hair designer | Angela Gari |
 | lighting designer | Beverly Emmons |
@@ -880,7 +922,7 @@ No guest appearances recorded.
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
 | Production Stage Manager | Michael Brunner |
-| Stage Manager | Christopher C Wigle |
+| Stage Manager | Christopher C Wigle, Christopher Wigle |
 | advertising | Russek Advertising |
 | company manager | Florie Seery |
 | lct casting | Daniel Swee |
@@ -971,6 +1013,7 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heiress-4287): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

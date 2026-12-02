@@ -257,6 +257,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Headmaster, Hector"
+      performer: "Bill Buell"
+      person_id: "11058"
+      covers: null
+      start: null
+      end: null
+    - character: "Dakin, Rudge, Akthar"
+      performer: "LeRoy McClain"
+      person_id: "65458"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lintott"
+      performer: "Pippa Pearthree"
+      person_id: "90233"
+      covers: null
+      start: null
+      end: null
+    - character: "Other Boy, TV Director"
+      performer: "Seth Sklar Heyn"
+      person_id: "99351"
+      covers: null
+      start: null
+      end: null
+    - character: "Posner, Scripps, Timms, TV Director"
+      performer: "Alex Tonetta"
+      person_id: "pbp-alextonetta"
+      covers: null
+      start: null
+      end: null
+    - character: "Irwin, Crowther, Lockwood"
+      performer: "Jeffrey Withers"
+      person_id: "pbp-jeffreywithers"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -272,12 +308,20 @@ people:
       role: "U.K. Musical Director"
       name: "Tom Attwood"
       person_id: "105281"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Sisson"
+      person_id: "93154"
     - department: "writing"
       role: "playwright"
       name: "Alan Bennett"
       person_id: "1761"
     - department: "writing"
       role: "Playwright"
+      name: "Alan Bennett"
+      person_id: "1761"
+    - department: "writing"
+      role: "Writer"
       name: "Alan Bennett"
       person_id: "1761"
     - department: "direction"
@@ -340,6 +384,22 @@ people:
       role: "Associate Lighting Designer"
       name: "Daniel L. Walker"
       person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Colin Pink"
+      person_id: "19334"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -392,6 +452,15 @@ people:
     - role: "Original Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
+    - role: "Producer"
+      name: "Mort Swinsky"
+      person_id: "ibdbp-mortswinsky"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -465,6 +534,30 @@ people:
     - role: "Stage Manager"
       name: "David M Beris"
       person_id: "22014"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Stage Manager"
+      name: "Charlie Underhill"
+      person_id: "17244"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "U.K Casting"
+      name: "Toby Whale"
+      person_id: "105202"
+    - role: "U.S. Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1000,10 +1093,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1076,9 +1169,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Akthar; Crowther; Dakin | Rudi Dharmalingam | Understudy/Swing |
 | Crowther; Posner; Scripps | Tom Attwood | Understudy/Swing |
+| Dakin, Rudge, Akthar | LeRoy McClain | Understudy/Swing |
+| Headmaster, Hector | Bill Buell | Understudy/Swing |
 | Headmaster; Hector | Colin Haigh | Understudy/Swing |
+| Irwin, Crowther, Lockwood | Jeffrey Withers | Understudy/Swing |
 | Lockwood; Rudge; Timms; TV Director | Joseph Attenborough | Understudy/Swing |
 | Mrs. Lintott | Pamela Merrick | Understudy/Swing |
+| Mrs. Lintott | Pippa Pearthree | Understudy/Swing |
+| Other Boy, TV Director | Seth Sklar Heyn | Understudy/Swing |
+| Posner, Scripps, Timms, TV Director | Alex Tonetta | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1099,6 +1198,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Sisson |
 | U.K. Musical Director | Tom Attwood |
 | composer (original music) | Richard Sisson |
 | musical director (uk) | Tom Attwood |
@@ -1118,11 +1218,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
 | Costume Design | Bob Crowley |
+| Designer | Bob Crowley |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | Bob Crowley |
 | Sound Design | Colin Pink |
+| Sound Designer | Colin Pink |
 | lighting designer | Mark Henderson |
 | scenic designer | Bob Crowley |
 | sound designer | Colin Pink |
@@ -1133,7 +1237,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | National Theatre |
-| Producer | Bob Boyett, Debra Black, Dede Harris, Eric Falkenstein, JAM Theatricals, Jon Avnet, Judith Resnick, Morton Swinsky, Ostar Productions, Ralph Guild, Roger Berlind, Roy Furman, Scott Rudin, Stephanie P McClelland |
+| Producer | Bob Boyett, Boyett Ostar Productions, Debra Black, Dede Harris, Eric Falkenstein, JAM Theatricals, Jon Avnet, Judith Resnick, Mort Swinsky, Morton Swinsky, Ostar Productions, Ralph Guild, Roger Berlind, Roy Furman, Scott Rudin, Stephanie McClelland, Stephanie P McClelland |
 | producer | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1141,17 +1245,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Gregg Arst |
+| General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
 | Press Assistant | Matt Ross |
-| Press Representative | Adrian Bryan Brown, Jim Byk, Juliana Hannett |
+| Press Associate | Jim Byk, Juliana Hannett |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Byk, Juliana Hannett |
 | Production Stage Manager | Michael J Passaro |
-| Stage Manager | Charles Underhill, David M Beris |
+| Stage Manager | Charles Underhill, Charlie Underhill, David M Beris |
+| U.K Casting | Toby Whale |
 | U.K. Associate Production Manager | Andy Ward |
 | U.K. Casting | Toby Whale |
-| U.S. Casting | The TRC Company |
+| U.S. Casting | Tara Rubin Casting, The TRC Company |
 | advertising | Inc. Spotco |
 | associate production manager (uk) | Andy Ward |
 | casting (uk) | Toby Whale |
@@ -1249,6 +1356,7 @@ Hector, an eccentric teacher, delights in knowledge for its own sake but his amb
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The History Boys](https://en.wikipedia.org/wiki/The_History_Boys) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-history-boys-400540): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

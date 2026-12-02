@@ -362,7 +362,7 @@ people:
       note: null
     - character: "Unnamed role"
       performer: "Christopher Coucill"
-      person_id: "pbp-christophercoucill"
+      person_id: "ibdbp-christophercoucill"
       billing: null
       start: null
       end: null
@@ -530,6 +530,132 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bill Calhoun / Lucentio"
+      performer: "Kevin Neil McCready"
+      person_id: "63685"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tripp Hanson"
+      person_id: "106181"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Derric Harris"
+      person_id: "23151"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John MacInnis"
+      person_id: "58035"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lisa A. Mayer"
+      person_id: "pbp-lisaamayer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Morgan"
+      person_id: "ibdbp-christophermorgan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marisa Rozek"
+      person_id: "pbp-marisarozek"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Laura Schutter"
+      person_id: "65005"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Calhoun / Lucentio"
+      performer: "Brad Anderson"
+      person_id: "12556"
+      covers: null
+      start: null
+      end: null
+    - character: "First Man, Gremio (First Suitor"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Calhoun / Lucentio"
+      performer: "Jeffrey Broadhurst"
+      person_id: "54275"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie"
+      performer: "Joan Hess"
+      person_id: "55928"
+      covers: null
+      start: null
+      end: null
+    - character: "Second Man"
+      performer: "Harrison Howell"
+      person_id: "pbp-harrisonhowell"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
+      performer: "Ashley Hull"
+      person_id: "7480"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
+      performer: "Lorin Latarro"
+      person_id: "68668"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Calhoun / Lucentio"
+      performer: "Darren Lee"
+      person_id: "21328"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Trevor / Baptista, First Man, Second Man"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lane / Bianca"
+      performer: "Carol Lee Meadows"
+      person_id: "14763"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie"
+      performer: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      covers: null
+      start: null
+      end: null
+    - character: "Lilli Vanessi / Katharine, Hattie"
+      performer: "Linda Mugleston"
+      person_id: "67801"
+      covers: null
+      start: null
+      end: null
+    - character: "Gremio (First Suitor"
+      performer: "Lee A Wilkins"
+      person_id: "65545"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -573,6 +699,22 @@ people:
       role: "Orchestrations"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Annbritt Gemmer"
+      person_id: "ibdbp-annbrittgemmer"
     - department: "writing"
       role: "bookwriter"
       name: "Sam Spewack"
@@ -581,6 +723,14 @@ people:
       role: "source material (based on play)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bella Spewack"
+      person_id: "9052"
     - department: "direction"
       role: "fight director"
       name: "B H Barry"
@@ -701,6 +851,46 @@ people:
       role: "Assistant Lighting Designer"
       name: "Michael Jones"
       person_id: "78820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Marion Williams"
+      person_id: "74245"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Eden Miller"
+      person_id: "26862"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kristian Kraai"
+      person_id: "pbp-kristiankraai"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "associate producer"
       name: "Edwin W Schloss"
@@ -720,6 +910,9 @@ people:
     - role: "Associate Producer"
       name: "Edwin W Schloss"
       person_id: "28604"
+    - role: "Associate Producer"
+      name: "Richard Goodwin"
+      person_id: "ibdbp-richardgoodwin"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -808,6 +1001,18 @@ people:
     - role: "Press Associate"
       name: "Amy Jacobs"
       person_id: "4379"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "TMG Marketing & Publicity"
+      person_id: "ibdbp-tmgmarketingpublicity"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Eidem"
@@ -920,6 +1125,14 @@ people:
     - instrument: "Woodwind #4"
       performer: "Don McGeen"
       person_id: "24038"
+      chair: null
+    - instrument: "Cello"
+      performer: "Igor Scedrov"
+      person_id: "ibdbp-igorscedrov"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2107,10 +2320,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2213,19 +2426,40 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bill Calhoun / Lucentio | Brad Anderson | Understudy/Swing |
+| Bill Calhoun / Lucentio | Darren Lee | Understudy/Swing |
+| Bill Calhoun / Lucentio | Jeffrey Broadhurst | Understudy/Swing |
 | Bill Calhoun / Lucentio | Kevin McCready | Understudy/Swing |
+| Bill Calhoun / Lucentio | Kevin Neil McCready | Understudy/Swing |
+| First Man, Gremio (First Suitor | Michael Arnold | Understudy/Swing |
 | First Man; Second Man | Blake Hammond | Understudy/Swing |
 | Fred Graham / Petruchio; Harrison Howell; Petruchio | Merwin Foard | Understudy/Swing |
 | Fred Graham / Petruchio; Harrison Howell; Second Man | Michael X Martin | Understudy/Swing |
+| Gremio (First Suitor | Lee A Wilkins | Understudy/Swing |
 | Gremio (First Suitor) | Jerome Vivona | Understudy/Swing |
 | Harry Trevor / Baptista | Robert Ousley | Understudy/Swing |
+| Harry Trevor / Baptista, First Man, Second Man | Kevin Ligon | Understudy/Swing |
 | Hattie | Cynthia Sophiea | Understudy/Swing |
+| Hattie | Joan Hess | Understudy/Swing |
+| Hattie | Corinne Melançon | Understudy/Swing |
 | Hortensio (Second Suitor) | Vince Pesce | Understudy/Swing |
 | Lilli Vanessi / Katharine | Patty Goble | Understudy/Swing |
+| Lilli Vanessi / Katharine, Hattie | Linda Mugleston | Understudy/Swing |
+| Lois Lane / Bianca | Carol Lee Meadows | Understudy/Swing |
 | Lois Lane / Bianca | JoAnn M Hunter | Understudy/Swing |
+| Lois Lane / Bianca | Lorin Latarro | Understudy/Swing |
+| Lois Lane / Bianca | Ashley Hull | Understudy/Swing |
 | Lois Lane / Bianca | Nancy Lemenager | Understudy/Swing |
+| Second Man | Harrison Howell | Understudy/Swing |
 | Swing | Paula Leggett Chase | Understudy/Swing |
 | Swing; Gremio (First Suitor); Hortensio (Second Suitor); Paul | T+Oliver Reid | Understudy/Swing |
+| Understudy/Swing | Tripp Hanson | Understudy/Swing |
+| Understudy/Swing | Derric Harris | Understudy/Swing |
+| Understudy/Swing | John MacInnis | Understudy/Swing |
+| Understudy/Swing | Laura Schutter | Understudy/Swing |
+| Understudy/Swing | Christopher Morgan | Understudy/Swing |
+| Understudy/Swing | Lisa A. Mayer | Understudy/Swing |
+| Understudy/Swing | Marisa Rozek | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2264,9 +2498,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Annbritt duChateau |
+| Assistant Conductor | Annbritt Gemmer, Annbritt duChateau |
 | Associate Conductor | Mark Mitchell |
+| Composer | Cole Porter |
 | Conductor | Paul Gemignani |
+| Lyricist | Cole Porter |
+| Music orchestrated by | Don Sebesky |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Don Sebesky |
 | associate conductor | Mark Mitchell |
@@ -2292,17 +2529,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Eden Miller, Kristian Kraai |
 | Assistant Costume Designer | Eden Miller, Kristian Kraai |
-| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Design | Michael P Jones, Traci Klainer |
 | Assistant Lighting Designer | Michael Jones |
+| Associate Costume Design | Marion Williams |
 | Associate Costume Designer | Marion Williams |
+| Associate Scenic Design | David Peterson |
 | Associate Scenic Designer | David Peterson |
 | Associate Sound Designer | Kai Harada |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Eden Miller |
 | assistant lighting designer | Traci Klainer |
 | associate costume designer | Marion Williams |
@@ -2318,7 +2563,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Edwin W Schloss, Richard Godwin |
+| Associate Producer | Edwin W Schloss, Richard Godwin, Richard Goodwin |
 | Producer | Roger Berlind, Roger Horchow |
 | associate producer | Edwin W Schloss |
 | producer | Roger Horchow |
@@ -2327,17 +2572,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Elaine Bayless, Pat Sosnow |
 | Associate Company Manager | Elie Landau |
 | Casting | Johnson Liff Associates |
 | Company Manager | Bruce Klinger, Ron Gubin |
 | General Manager | 101 Productions, Ltd., Jeffrey M Wilson, Wendy Orshan |
 | General Press Representative | Aperture Public Relations |
-| Marketing | TMG - The Marketing Group |
+| Marketing | TMG - The Marketing Group, TMG Marketing & Publicity |
 | Press Associate | Amy Jacobs, Juliana Hannett |
-| Press Representative | Amy Jacobs, Chris Boneau, Matt Polk |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Amy Jacobs, Boneau  Bryan Brown, Chris Boneau, Matt Polk |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Stage Manager | Àra Marx |
 | assistant stage manager | Pat Sosnow |
 | associate company manager | Elie Landau |
@@ -2355,7 +2600,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | John Beal |
-| Cello | Igor Seedrov |
+| Cello | Igor Scedrov, Igor Seedrov |
+| Drums/Percussion | Paul Pizzuti |
 | Drums/Percussion/Rehearsal Drummer | Paul Pizzuti |
 | French Horn | Ronald Sell |
 | Keyboard | Mark Mitchell |
@@ -2495,6 +2741,7 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kiss-me-kate-9686): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

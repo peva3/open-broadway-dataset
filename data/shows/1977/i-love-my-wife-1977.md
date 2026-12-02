@@ -389,7 +389,7 @@ people:
       person_id: "7455"
     - role: "Advertising"
       name: "Richard Kagey"
-      person_id: "pbp-richardkagey"
+      person_id: "ibdbp-richardkagey"
     - role: "Press"
       name: "Anne Obert Weinberg"
       person_id: "5892"
@@ -742,10 +742,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

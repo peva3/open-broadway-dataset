@@ -324,8 +324,32 @@ people:
       role: "Dance Music Arrangements"
       name: "Alex Lacamoire"
       person_id: "2509"
+    - department: "music"
+      role: "Composer"
+      name: "Mike Stoller"
+      person_id: "79646"
+    - department: "music"
+      role: "Composer"
+      name: "Artie Butler"
+      person_id: "pbp-artiebutler"
+    - department: "music"
+      role: "Lyricist"
+      name: "Iris Rainer Dart"
+      person_id: "48632"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Doug Besterman"
+      person_id: "25574"
     - department: "writing"
       role: "bookwriter"
+      name: "Iris Rainer Dart"
+      person_id: "48632"
+    - department: "writing"
+      role: "Book Writer"
       name: "Iris Rainer Dart"
       person_id: "48632"
     - department: "direction"
@@ -408,6 +432,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -556,6 +584,98 @@ people:
       role: "Assistant Make-Up Designer"
       name: "Jorge Vargas"
       person_id: "59289"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter West"
+      person_id: "89473"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Shawn E Boyle"
+      person_id: "99586"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Andrew Boyce"
+      person_id: "pbp-andrewboyce"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christopher Vergara"
+      person_id: "18167"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Stephen Terry"
+      person_id: "101416"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sooyeon Hong"
+      person_id: "pbp-sooyeonhong"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Jorge Vargas"
+      person_id: "59289"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Richard Latta"
+      person_id: "pbp-richardlatta"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Caitlin O'Connor"
+      person_id: "pbp-caitlinoconnor"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Vita Tzykun"
+      person_id: "108096"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -657,6 +777,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "cello"
       performer: "Deborah Assael"
@@ -745,6 +880,30 @@ people:
     - instrument: "Drummer, Small Percussion"
       performer: "Don Peretz"
       person_id: "pbp-donperetz"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Assael"
+      person_id: "22662"
+      chair: null
+    - instrument: "Oboe, EH, FL, Clarinet, Tenor"
+      performer: "Steve Lyon"
+      person_id: "pbp-stevelyon"
+      chair: null
+    - instrument: "Flute, Piccolo, Alto Sax, Soprano Sax"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Trumpet 1, Flugal Horn, Cornet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Trumpet 2, Flugal Horn, Librarian"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Synthesizer, Accordion"
+      performer: "Randy Cohen"
+      person_id: "91355"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -971,10 +1130,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1068,8 +1227,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 2nd Associate Conductor | Larry Lelli, Randy Cohen |
+| Additional Orchestrations by | Doug Besterman |
 | Associate Conductor | Mark Mitchell |
+| Composer | Artie Butler, Mike Stoller |
 | Dance Music Arrangements | Alex Lacamoire |
+| Lyricist | Iris Rainer Dart |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Michael Starobin |
 | composer | Mike Stoller |
@@ -1093,6 +1256,7 @@ No guest appearances recorded.
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -1108,21 +1272,37 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christopher Vergara |
 | Assistant Costume Designer | Christopher Vergara |
+| Assistant Lighting Design | Sooyeon Hong, Stephen Terry |
 | Assistant Lighting Designer | Anthony Stephen Terry, Sooyeon Hong |
+| Assistant Make-Up Design | Jorge Vargas |
 | Assistant Make-Up Designer | Jorge Vargas |
+| Assistant Projection Design | Austin Switser, Caitlin O'Connor, Richard Latta, Vita Tzykun |
 | Assistant Projection Designer | Austin Switser, Caitlin O'Connor, Richard Latta, Vita Tzykun |
+| Assistant Scenic Design | Andrew Boyce, Jenny B Sawyers, Maruti Evans |
 | Assistant Set Designer | Andrew Boyce, Jenny Sawyers, Maruti Evans |
+| Assistant Sound Design | David Bullard |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Lighting Design | Peter West |
 | Associate Lighting Designer | Peter West |
+| Associate Projection Design | Shawn E Boyle |
 | Associate Projection Designer | Shawn E Boyle |
 | Associate Sound Designer | David Bullard |
 | Associate Wig and Hair Designer | Giovanna Calabretta |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | Howell Binkley, James F Ingalls |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine J McCarthy |
+| Projection Programmer | Paul Vershbow |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | Christopher Vergara |
 | assistant lighting designer | Stephen Terry |
 | assistant make-up designer | Jorge Vargas |
@@ -1154,14 +1334,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Laura Wilson |
-| Casting | Stephen Kopel |
+| Casting | Jim Carnahan C.S.A., Stephen Kopel |
 | Company Manager | Karl Baudendistel |
 | General Manager | Rebecca Habel |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Jessica Johnson, Matt Polk, Seena Hodges, Susanne Tighe |
+| Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amanda De Souza, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk, Seena Hodges, Susanne Tighe |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Peter Wolf |
 | Roundabout General Manager | Sydney Beers |
@@ -1183,15 +1365,20 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Violin | Sylvia D'Avanzo |
 | Bass | John Beal |
-| Cello | Deborah Assael Migliore |
+| Cello | Deborah Assael, Deborah Assael Migliore |
 | Clarinet, Bass Clarinet, Bassoon, Baritone | Don McGeen |
 | Clarinet, Flute, Piccolo, Alto Sax, Soprano Sax | Greg Thymius |
 | Concertmaster | Sylvia D'Avanzo |
 | Drummer, Small Percussion | Don Peretz, Larry Lelli |
+| Flute, Piccolo, Alto Sax, Soprano Sax | Greg Thymius |
 | Oboe, EH, FL Clarinet, Tenor | Steve Lyon |
+| Oboe, EH, FL, Clarinet, Tenor | Steve Lyon |
 | Synth, Accordion | Randy Cohen |
+| Synthesizer, Accordion | Randy Cohen |
 | Trombone, Euphonium | Bruce Eidem |
+| Trumpet 1, Flugal Horn, Cornet | Dominic Derasse |
 | Trumpet 1, Piccolo Trumpet, Flugel Horn, Cornet | Dominic Derasse |
+| Trumpet 2, Flugal Horn, Librarian | Phil Granger |
 | Trumpet 2, Flugel Horn | Phil Granger |
 | bass | John Beal |
 | cello | Deborah Assael |
@@ -1286,6 +1473,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The People in the Picture](https://en.wikipedia.org/wiki/The_People_in_the_Picture) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-people-in-the-picture-489215): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

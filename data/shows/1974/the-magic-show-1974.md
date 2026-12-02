@@ -282,10 +282,89 @@ people:
       start: null
       end: null
       note: null
+    - character: "Steve"
+      performer: "Loyd Sannes"
+      person_id: "ibdbp-loydsannes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mike; Steve"
       performer: "Justin Ross"
       person_id: "61597"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal, Donna"
+      performer: "Baillie Gerstein"
+      person_id: "pbp-bailliegerstein"
+      covers: null
+      start: null
+      end: null
+    - character: "Charmin, Dina"
+      performer: "Sharron Miller"
+      person_id: "99567"
+      covers: null
+      start: null
+      end: null
+    - character: "Doug"
+      performer: "Jeff Mylett"
+      person_id: "pbp-jeffmylett"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Steven Peterman"
+      person_id: "pbp-stevenpeterman"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike, Steve"
+      performer: "Richard Balestrino"
+      person_id: "92490"
+      covers: null
+      start: null
+      end: null
+    - character: "Manny"
+      performer: "Jay Fox"
+      person_id: "53273"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike, Steve"
+      performer: "T Michael Reed"
+      person_id: "102819"
+      covers: null
+      start: null
+      end: null
+    - character: "Charmin, Dina"
+      performer: "Rita Rudner"
+      person_id: "93539"
+      covers: null
+      start: null
+      end: null
+    - character: "Cal, Donna"
+      performer: "Nancy Sheehy"
+      person_id: "pbp-nancysheehy"
+      covers: null
+      start: null
+      end: null
+    - character: "Feldman, Goldfarb"
+      performer: "Garnett Smith"
+      person_id: "37620"
+      covers: null
+      start: null
+      end: null
+    - character: "Manny"
+      performer: "Timothy Wahrer"
+      person_id: "pbp-timothywahrer"
+      covers: null
+      start: null
+      end: null
+    - character: "Feldman, Goldfarb"
+      performer: "Nicholas Wyman"
+      person_id: "84630"
       covers: null
       start: null
       end: null
@@ -308,8 +387,20 @@ people:
       role: "Conductor"
       name: "Stephen Reinhardt"
       person_id: "101386"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Schwartz"
+      person_id: "101397"
     - department: "writing"
       role: "bookwriter"
+      name: "Bob Randall"
+      person_id: "12120"
+    - department: "writing"
+      role: "Book Writer"
       name: "Bob Randall"
       person_id: "12120"
     - department: "direction"
@@ -364,6 +455,18 @@ people:
       role: "Assistant to the Audio Designer"
       name: "Hank Cattaneo"
       person_id: "43046"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ivan Reitman"
@@ -386,6 +489,18 @@ people:
     - role: "Associate Producer"
       name: "Nan Pearlman"
       person_id: "83374"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Producer"
+      name: "Ivan Reitman"
+      person_id: "49127"
+    - role: "Assistant to the Producer"
+      name: "Jo Marie Wakefield"
+      person_id: "55767"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -438,6 +553,15 @@ people:
     - role: "Advertising Representative"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Casting"
+      name: "Otto  Windsor"
+      person_id: "86337"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Birch"
@@ -672,6 +796,7 @@ No pre-Broadway engagement recorded.
 | Mike | Ronald Stafford |
 | Performer | Dara Norman |
 | Steve | Lloyd Sannes |
+| Steve | Loyd Sannes |
 | Unnamed role | Steve Vinovich |
 | Unnamed role | Tom Mardirosian |
 | Unnamed role | Valerie Williams |
@@ -703,6 +828,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Cal, Donna | Baillie Gerstein | Understudy/Swing |
+| Cal, Donna | Nancy Sheehy | Understudy/Swing |
+| Charmin, Dina | Rita Rudner | Understudy/Swing |
+| Charmin, Dina | Sharron Miller | Understudy/Swing |
+| Doug | Jeff Mylett | Understudy/Swing |
+| Feldman, Goldfarb | Garnett Smith | Understudy/Swing |
+| Feldman, Goldfarb | Nicholas Wyman | Understudy/Swing |
+| Joe | Steven Peterman | Understudy/Swing |
+| Manny | Jay Fox | Understudy/Swing |
+| Manny | Timothy Wahrer | Understudy/Swing |
+| Mike, Steve | T Michael Reed | Understudy/Swing |
+| Mike, Steve | Richard Balestrino | Understudy/Swing |
 | Mike; Steve | Justin Ross | Understudy/Swing |
 
 ## Cast Replacements
@@ -730,7 +867,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Schwartz |
 | Conductor | Stephen Reinhardt |
+| Lyricist | Stephen Schwartz |
 | Musical Director | Stephen Reinhardt |
 | dance music arranger | David Sheridan Spangler |
 | lyricist | Stephen Schwartz |
@@ -752,8 +891,11 @@ No guest appearances recorded.
 | Assistant to the Lighting Designer | Jim Harrison |
 | Assistant to the Scenic Designer | Frank J Boros |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | costume designer | Randy Barcelo |
 | scenic designer | David Chapman |
 | sound designer | Phil Ramone |
@@ -762,8 +904,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Jo Marie Wakefield |
 | Associate Producer | Nan Pearlman |
 | Co-Producer | Edgar Lansbury, Ivan Reitman, Joseph Beruh |
+| Producer | Edgar Lansbury, Ivan Reitman, Joseph Beruh |
 | assistant to the producer | Jo Marie Wakefield |
 | associate producer | Nan Pearlman |
 | producer | Ivan Reitman |
@@ -772,12 +916,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Advertising Representative | Mike Mones |
 | Assistant Stage Manager | Jay Fox |
-| Casting | Otto &amp; Windsor |
+| Casting | Otto  Windsor, Otto &amp; Windsor |
 | Company Manager | Gary Gunas |
-| General Manager | Marvin A Krauss |
+| General Manager | Marvin A Krauss, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Herb Vogler |
 | Stage Manager | John Actman |
@@ -864,4 +1008,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Magic Show](https://en.wikipedia.org/wiki/The_Magic_Show) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-magic-show-3468): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

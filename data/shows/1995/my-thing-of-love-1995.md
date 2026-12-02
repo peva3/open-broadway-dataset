@@ -108,6 +108,14 @@ people:
       role: "Incidental Music"
       name: "Michael Bodeen"
       person_id: "pbp-michaelbodeen"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
     - department: "writing"
       role: "playwright"
       name: "Alexandra Gersten"
@@ -160,6 +168,26 @@ people:
       role: "Ms. Metcalf's Wig"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Erin Quigley"
+      person_id: "31388"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Ms. Metcalf's wig by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -176,6 +204,9 @@ people:
     - role: "Associate Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -225,6 +256,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -357,6 +394,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michael Bodeen, Rob Milburn |
+| Incidental music by | Michael Bodeen, Rob Milburn |
 | composer (incidental music) | Rob Milburn |
 
 ## Direction and Choreography
@@ -371,10 +409,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Erin Quigley |
+| Costume Designer | Erin Quigley |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Ms. Metcalf's Wig | Paul Huntley |
+| Ms. Metcalf's wig by | Paul Huntley |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Erin Quigley |
 | lighting designer | Howell Binkley |
 | scenic designer | John Lee Beatty |
@@ -385,7 +428,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler, Jujamcyn Theaters |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Jujamcyn Theaters |
 | associate producer | Alecia Parker |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -393,11 +436,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Terrence J Witter |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Judith Drasner |
 | General Manager | Barbara Darwall |
+| Press Associate | Glenna Freedman |
 | Press Representative | Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Jane E Neufeld |
 | advertising | Inc. Serino Coyne |
@@ -464,4 +508,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-thing-of-love-4300): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

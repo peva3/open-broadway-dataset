@@ -231,6 +231,10 @@ people:
       role: "Musical Supervisor"
       name: "Tom Fay"
       person_id: "105383"
+    - department: "music"
+      role: "Composer"
+      name: "Francis Poulenc"
+      person_id: "35064"
     - department: "writing"
       role: "playwright"
       name: "Jean Anouilh"
@@ -299,6 +303,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -359,6 +367,26 @@ people:
       role: "Assistant Sound Designer"
       name: "Gail Malatesta"
       person_id: "pbp-gailmalatesta"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -421,6 +449,9 @@ people:
     - role: "Advertising"
       name: "James Russek"
       person_id: "52107"
+    - role: "LCT General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra:
     - instrument: "Clarinet"
       performer: "John J Moses"
@@ -648,10 +679,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -734,6 +765,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Francis Poulenc |
 | Musical Supervisor | Tom Fay |
 | musical supervisor | Tom Fay |
 
@@ -748,6 +780,7 @@ No guest appearances recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing and Special Projects | Thomas Cott |
 | associate choreographer | Rob Ashford |
 | choreographer | Kathleen Marshall |
@@ -765,9 +798,14 @@ No guest appearances recorded.
 | Assistant Sound Designer | Gail Malatesta |
 | Associate Costume Designer | Wade Laboissonniere |
 | Costume Design | John David Ridge |
+| Costume Designer | John David Ridge |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Angelina Avallone |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | Wig and Hair Design | Paul Huntley |
 | costume designer | John David Ridge |
 | hair and wig designer | Paul Huntley |
@@ -795,6 +833,7 @@ No guest appearances recorded.
 | Company Manager | Susan Sampliner |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
+| LCT General Press Representative | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
 | Production Supervisor, Props | George G. Green, III |
 | Stage Manager | Frank Hartenstein |
@@ -878,6 +917,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ring Round the Moon](https://en.wikipedia.org/wiki/Ring_Round_the_Moon) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ring-round-the-moon-7298): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -156,6 +156,10 @@ people:
       role: "Playwright"
       name: "John Steinbeck"
       person_id: "58604"
+    - department: "writing"
+      role: "Writer"
+      name: "John Steinbeck"
+      person_id: "58604"
     - department: "direction"
       role: "director"
       name: "Anna D Shapiro"
@@ -244,6 +248,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "JAX Messenger"
       person_id: "pbp-jaxmessenger"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Todd Rosenthal"
+      person_id: "105249"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Suttirat Larlarb"
+      person_id: "102287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "John McNulty"
+      person_id: "58132"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kevin Depinet"
+      person_id: "pbp-kevindepinet"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Moria Clinton"
+      person_id: "81821"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gary Slootskiy"
+      person_id: "37769"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Courtney O’Neill"
+      person_id: "pbp-courtneyoneill"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "JAX Messenger"
+      person_id: "pbp-jaxmessenger"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -323,6 +379,18 @@ people:
     - role: "Associate Producer"
       name: "Matthew Masten"
       person_id: "pbp-matthewmasten"
+    - role: "Producer"
+      name: "Latitude Link/Piedmont Productions"
+      person_id: "ibdbp-latitudelinkpiedmontproductions"
+    - role: "Producer"
+      name: "Ruth Hendel/Barbara Whitman"
+      person_id: "pbp-ruthhendelbarbarawhitman"
+    - role: "Producer"
+      name: "Marianne Mills/Jayne Baron Sherman"
+      person_id: "ibdbp-mariannemillsjaynebaronsherman"
+    - role: "Producer"
+      name: "Judy Kent/Wendy Knudsen"
+      person_id: "ibdbp-judykentwendyknudsen"
   crew:
     - role: "Production Stage Manager"
       name: "Jane Grey-Jones"
@@ -369,6 +437,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Casting"
+      name: "Calleri Casting"
+      person_id: "14007"
+    - role: "Casting"
+      name: "Erica Jensen"
+      person_id: "pbp-ericajensen"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -617,10 +697,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -706,18 +786,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | JAX Messenger |
 | Assistant Lighting Designer | JAX Messenger |
+| Assistant Scenic Design | Courtney O’Neill |
 | Assistant Scenic Designer | Courtney O’Neill |
+| Associate Costume Design | Moria Clinton |
 | Associate Costume Designer | Moria Sine Clinton |
+| Associate Lighting Design | Gary Slootskiy |
 | Associate Lighting Designer | Gary Slootskiy |
+| Associate Scenic Design | Kevin Depinet |
 | Associate Scenic Designer | Kevin Depinet |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Suttirat Larlarb |
+| Costume Designer | Suttirat Larlarb |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Designer | Charles G LaPointe |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
 | Make-up Design | John McNulty |
+| Make-up Designer | John McNulty |
 | Scenic Design | Todd Rosenthal |
+| Scenic Designer | Todd Rosenthal |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | costume design | Suttirat Larlarb |
 | lighting design | Japhy Weideman |
 | sound design | Rob Millburn |
@@ -728,7 +820,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Eric Schnall, Mark Berger, Matthew Masten |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Adam Zotovich, Barbara Whitman, Darren Bagert, David Binder, Jayne Baron Sherman, Judy Kent, Kate Lear, Kevin Niu, Latitude Link, Marc Turtletaub, Marianne Mills, Martin Massman, Michael Watt, Paula Marie Black, Piedmont Productions, Raise the Roof, Ruth Hendel, The Shubert Organization, Wendy Knudsen |
+| Producer | Adam Zotovich, Barbara Whitman, Darren Bagert, David Binder, Jayne Baron Sherman, Judy Kent, Judy Kent/Wendy Knudsen, Kate Lear, Kevin Niu, Latitude Link, Latitude Link/Piedmont Productions, Marc Turtletaub, Marianne Mills, Marianne Mills/Jayne Baron Sherman, Martin Massman, Michael Watt, Paula Marie Black, Piedmont Productions, Raise the Roof, Ruth Hendel, Ruth Hendel/Barbara Whitman, The Shubert Organization, Wendy Knudsen |
 | associate producer | Eric Schnall |
 | executive producer | Ltd. 101 Productions |
 | producer | Adam Zotovich |
@@ -740,12 +832,12 @@ No music credits recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Katie Pope |
 | Assistant Stage Manager | Howard Tilkin, Sara J. Grady |
-| Casting | James Calleri |
+| Casting | Calleri Casting, Erica Jensen, James Calleri |
 | Company Manager | Bobby Driggers |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Colgan McNeil, Matt Polk, Sasha Pensanti, Wayne Wolfe |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Representative | Colgan McNeil, Matt Polk, Polk  Co, Sasha Pensanti, Wayne Wolfe |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Cambra Overend, Sara J. Grady |
 
 ## Orchestra
@@ -819,6 +911,7 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/of-mice-and-men-longacre-theatre-vault-0000014046): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/of-mice-and-men-495843): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -72,10 +72,28 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jason"
+      performer: "David Anderson"
+      person_id: "21493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Son"
+      performer: "Stephen Casko"
+      person_id: "ibdbp-stephencasko"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Alban Berg"
+      person_id: "ibdbp-albanberg"
     - department: "writing"
       role: "playwright"
       name: "Sarah Burgess"
@@ -88,6 +106,30 @@ people:
       role: "Director"
       name: "Emily Frankel"
       person_id: "30700"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Norman Walker"
+      person_id: "ibdbp-normanwalker"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lynne Taylor"
+      person_id: "pbp-lynnetaylor"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ben Benson"
+      person_id: "9138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Grayson Wideman"
+      person_id: "41860"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -98,7 +140,25 @@ people:
     - role: "Producer"
       name: "Philip Rose"
       person_id: "89832"
-  crew: []
+    - role: "Producer"
+      name: "Dancehouse Inc."
+      person_id: "ibdbp-dancehouseinc"
+  crew:
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "General Manager"
+      name: "Steven Suskin"
+      person_id: "101717"
+    - role: "Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -142,7 +202,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -184,12 +243,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Jason | David Anderson |
 | Performer | William Duell |
 | Performer | Casper Roos |
 | Performer | Emily Frankel |
 | Performer | John Cullum |
 | Performer | John David Cullum |
 | Performer | Paul Myrvold |
+| Son | Stephen Casko |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -207,29 +268,42 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Alban Berg |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lynne Taylor |
+| Choreographer | Norman Walker |
 | Director | Emily Frankel |
 | director | Emily Frankel |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Ben Benson |
+| Lighting Designer | Thomas Skelton |
+| Scenic Designer | John Falabella |
+| Sound Designer | Grayson Wideman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Dancehouse, Philip Rose |
+| Producer | Dancehouse, Dancehouse Inc., Philip Rose |
 | producer | Philip Rose |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| General Manager | Helen Richards, Steven Suskin |
+| Press Representative | Merle Debuskey, Susan L Schulman |
+| Stage Manager | Steve Zweigbaum |
 
 ## Orchestra
 
@@ -263,7 +337,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -275,3 +348,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/kings-525745): opening-night credits, orchestra and understudies.

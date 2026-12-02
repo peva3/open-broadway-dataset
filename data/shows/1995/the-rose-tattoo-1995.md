@@ -292,6 +292,10 @@ people:
       role: "Managing Director"
       name: "Robert Bennett"
       person_id: "93759"
+    - department: "direction"
+      role: "Circle in the Square Director of Marketing and Developement"
+      name: "Stephen R Adler"
+      person_id: "101376"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -344,6 +348,34 @@ people:
       role: "Wig Design"
       name: "John Aitchison"
       person_id: "56750"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Claus Lulla"
+      person_id: "18886"
+    - department: "design"
+      role: "Wig Designer"
+      name: "John Aitchison"
+      person_id: "56750"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -394,6 +426,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Circle in the Square General Manager"
+      name: "Don Roe"
+      person_id: "24090"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -565,10 +603,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -661,6 +699,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Director of Marketing and Developement | Stephen R Adler |
 | Co-Artistic Director | Josephine Abady, Theodore Mann |
 | Director | Robert Falls |
 | Director of Marketing and Development | Stephen R Adler |
@@ -673,12 +712,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | Claus Lulla |
+| Hair Designer | Claus Lulla |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Claus Lulla |
+| Make-up Designer | Claus Lulla |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | John Kilgore |
+| Sound Designer | John Kilgore |
 | Wig Design | John Aitchison |
+| Wig Designer | John Aitchison |
 | costume designer | Catherine Zuber |
 | lighting designer | Kenneth Posner |
 | make-up designer | Claus Lulla |
@@ -698,9 +744,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Wm. Hare |
 | Casting | Amy Schecter, Stuart Howard |
+| Circle in the Square General Manager | Don Roe |
 | General Manager | Don Roe |
 | General Press Representative | Jeffrey Richards Associates |
 | Stage Manager | Peggy Peterson |
@@ -776,6 +823,7 @@ A Sicilian seamstress mourning her husband's death finds love again with a passi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rose-tattoo-circle-in-the-square-theatre-vault-0000003234): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rose-tattoo-4297): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Gabe Gabriel"
+      performer: "Philip Thomas"
+      person_id: "ibdbp-philipthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,6 +185,14 @@ people:
       role: "Lighting Design"
       name: "Conrad Penrod"
       person_id: "19506"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Retsek"
+      person_id: "58428"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Conrad Penrod"
+      person_id: "19506"
   producers:
     - role: "producer"
       name: "Jeanne Warner"
@@ -210,6 +225,9 @@ people:
     - role: "Press Representative"
       name: "Howard Attlee"
       person_id: "pbp-howardattlee"
+    - role: "Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,6 +320,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Broadway debut Gabe Gabriel | Philip Thomas |
 | Cora Beasley | Mary Alice |
 | Dee Jacobson | E Katherine Kerr |
 | Dee Jacobson | Elaine Kerr |
@@ -349,7 +368,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Conrad Penrod |
+| Lighting Designer | Conrad Penrod |
 | Scenic Design | John Retsek |
+| Scenic Designer | John Retsek |
 | lighting designer | Conrad Penrod |
 | scenic designer | John Retsek |
 
@@ -364,7 +385,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | David Roggensack, Ellen Levene, Howard Attlee |
+| Press Representative | David Roggensack, Ellen Levene, Howard Atlee, Howard Attlee |
 | Stage Manager | Garland Lee Thompson, Malcolm Hurd |
 | press representative | David Roggensack |
 | stage manager | Garland Lee Thompson |
@@ -411,3 +432,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Place to Be Somebody](https://en.wikipedia.org/wiki/No_Place_to_Be_Somebody) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/no-place-to-be-somebody-morosco-theatre-vault-0000002401): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-place-to-be-somebody-3611): opening-night credits, orchestra and understudies.

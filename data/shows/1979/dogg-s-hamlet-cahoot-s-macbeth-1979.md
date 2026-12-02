@@ -220,6 +220,10 @@ people:
       role: "Lighting Design"
       name: "Howard Eaton"
       person_id: "47395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Eaton"
+      person_id: "47395"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -282,6 +286,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -428,6 +435,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Howard Eaton |
+| Lighting Designer | Howard Eaton |
 | lighting designer | Howard Eaton |
 | production designer | Norman Coates |
 
@@ -447,7 +455,7 @@ No music credits recorded.
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Company Manager | Johanna Pool |
 | General Manager | Ralph Roseman, Theatre Now, Inc. |
-| Press Representative | Patricia Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | George Allison Elmer |
 | Stage Manager | David Millard, Jennifer Smith, Richard Delahanty |
 | advertising | Hy Jacobs |
@@ -504,3 +512,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dogg's Hamlet, Cahoot's Macbeth](https://en.wikipedia.org/wiki/Dogg%27s_Hamlet%2C_Cahoot%27s_Macbeth) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/doggs-hamlet-cahoots-macbeth-3810): opening-night credits, orchestra and understudies.

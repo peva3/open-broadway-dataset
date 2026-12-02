@@ -109,6 +109,18 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
@@ -268,8 +280,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ray Diffen |
+| Costume Designer | Ray Diffen |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ray Diffen |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -333,3 +348,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Under the Yum Yum Tree](https://en.wikipedia.org/wiki/Under_the_Yum_Yum_Tree) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/under-the-yum-yum-tree-2271): opening-night credits, orchestra and understudies.

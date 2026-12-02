@@ -153,6 +153,10 @@ people:
       role: "Playwright"
       name: "Ernest Thompson"
       person_id: "31595"
+    - department: "writing"
+      role: "Writer"
+      name: "Ernest Thompson"
+      person_id: "31595"
     - department: "direction"
       role: "director"
       name: "Leonard Foglia"
@@ -165,6 +169,10 @@ people:
       role: "Director"
       name: "Leonard Foglia"
       person_id: "66372"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Tyler Marchant"
+      person_id: "106347"
     - department: "design"
       role: "lighting designer"
       name: "Brian Nason"
@@ -233,6 +241,22 @@ people:
       role: "Assistant Sound Design"
       name: "Phillip Peglow"
       person_id: "89928"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ray Klausen"
+      person_id: "91556"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
   producers:
     - role: "associate producer"
       name: "Andy Sawyer"
@@ -313,6 +337,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -484,10 +514,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -565,6 +595,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Tyler Marchant |
 | Director | Leonard Foglia |
 | assistant to the director | Tyler Marchant |
 | director | Leonard Foglia |
@@ -578,8 +609,12 @@ No guest appearances recorded.
 | Assistant Scenic Design | Randall Parsons |
 | Assistant Sound Design | Jeremy Lee, Phillip Peglow |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Brian Nason |
+| Lighting Designer | Brian Nason |
+| Original Music and Sound Design | Dan Moses Schreier |
 | Scenic Design | Ray Klausen |
+| Scenic Designer | Ray Klausen |
 | Sound Design | Dan Moses Schreier |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | John Burkland |
@@ -603,12 +638,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Julie Crosby |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | The Publicity Office |
 | Marketing | TMG - The Marketing Group |
+| Press Representative | The Publicity Office |
 | Production Stage Manager | Kelley Kirkpatrick |
 | Stage Manager | Marti McIntosh |
 | advertising | Inc. Spotco |
@@ -698,6 +734,7 @@ Norman and Ethel are packing to leave for the winter. Chelsea calls, and they ag
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Golden Pond (play)](https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-golden-pond-cort-theatre-vault-0000003470): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-golden-pond-391510): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

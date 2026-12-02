@@ -235,6 +235,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Captain Blakely"
+      performer: "Chad Burton"
+      person_id: "15764"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -270,6 +276,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "costume designer"
       name: "David Murin"
@@ -292,6 +302,18 @@ people:
       person_id: "22088"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Murin"
+      person_id: "22088"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Nelson"
       person_id: "93005"
   producers:
@@ -347,6 +369,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+    - role: "Circle in the Square Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -512,10 +540,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -583,6 +611,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Captain Blakely | Chad Burton | Understudy/Swing |
 | Captain Randolph Southard; Dr. Forrest Lundeen | Sam Coppola | Understudy/Swing |
 | Dr. Bird | Tom Paliferro | Understudy/Swing |
 | Lt. (Jr. Grade) Willis Seward Keith; Lt. Thomas Keefer | Clinton Allmon | Understudy/Swing |
@@ -613,6 +642,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Arthur Sherman |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -624,8 +654,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Murin |
+| Costume Designer | David Murin |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | John Falabella |
+| Scenic Designer | John Falabella |
 | costume designer | David Murin |
 | lighting designer | Richard Nelson |
 | scenic designer | John Falabella |
@@ -645,9 +678,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Jace Alexander |
 | advertising | Ash  LeDonne |
 | casting | Lynn Kressel |
@@ -706,5 +740,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-caine-mutiny-court-martial-4224): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

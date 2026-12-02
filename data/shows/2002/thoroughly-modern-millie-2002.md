@@ -1232,7 +1232,7 @@ people:
       character: "Ensemble; One of Muzzy's Boys; Speed Tappist; The Letch"
     - role: "Replacement Performer"
       name: "David Spangenthal"
-      person_id: "pbp-davidspangenthal"
+      person_id: "ibdbp-davidspangenthal"
       character: "Ensemble; One of Muzzy's Boys; Swing"
     - role: "Replacement Performer"
       name: "Shannon Hammons"
@@ -2420,10 +2420,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

@@ -156,6 +156,10 @@ people:
       role: "Incidental Music"
       name: "Michael Ward"
       person_id: "79275"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael Ward"
+      person_id: "79275"
     - department: "writing"
       role: "playwright"
       name: "Charles Marowitz"
@@ -212,6 +216,26 @@ people:
       role: "Make-Up Design"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Hair and Make up Design by"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
   producers:
     - role: "producer"
       name: "Alfie Productions"
@@ -234,6 +258,9 @@ people:
     - role: "Producer"
       name: "The Landmark Entertainment Group"
       person_id: "pbp-thelandmarkentertainmentgroup"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,6 +304,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -486,6 +516,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michael Ward |
+| Incidental music by | Michael Ward |
 | composer (incidental music) | Michael Ward |
 
 ## Direction and Choreography
@@ -500,11 +531,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Morgan |
+| Costume Designer | Robert Morgan |
 | Hair Design | Steve Atha |
+| Hair and Make up Design by | Steve Atha |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Steve Atha |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Robert Morgan |
 | lighting designer | Pat Collins |
 | scenic designer | David Jenkins |
@@ -514,7 +550,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Alfie Productions, Ray Larsen, The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts, The Landmark Entertainment Group |
+| Producer | ANTA, Alfie Productions, Ray Larsen, The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts, The Landmark Entertainment Group |
 | producer | Alfie Productions |
 | producer (by arrangement with) | Gerry Roberts |
 
@@ -522,7 +558,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Jodi Moss |
 | General Manager | Roy A Somlyo |
@@ -594,4 +630,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/sherlocks-last-case-nederlander-theatre-vault-0000002713): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sherlocks-last-case-4475): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

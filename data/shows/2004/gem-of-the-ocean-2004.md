@@ -159,12 +159,20 @@ people:
       role: "Composer"
       name: "Kathryn Bostic"
       person_id: "62585"
+    - department: "music"
+      role: "Original music composition and vocal arrangements by"
+      name: "Kathryn Bostic"
+      person_id: "62585"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
       person_id: "7678"
     - department: "writing"
       role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Writer"
       name: "August Wilson"
       person_id: "7678"
     - department: "direction"
@@ -291,6 +299,70 @@ people:
       role: "Assistant Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Asaki Oda"
+      person_id: "7452"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Blair Mielnick"
+      person_id: "pbp-blairmielnick"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michelle Habeck"
+      person_id: "79423"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Carole Shorenstein Hays"
@@ -307,6 +379,9 @@ people:
     - role: "Associate Producer"
       name: "Robert G Bartner"
       person_id: "94129"
+    - role: "Producer"
+      name: "Huntington Theatre Company"
+      person_id: "pbp-huntingtontheatrecompany"
   crew:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
@@ -374,6 +449,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -605,10 +686,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -682,6 +763,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Kathryn Bostic |
+| Original music composition and vocal arrangements by | Kathryn Bostic |
 
 ## Direction and Choreography
 
@@ -698,17 +780,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
 | Assistant Costume Designer | MaryAnn D Smith |
+| Assistant Lighting Design | Carolyn Wong, Hilary Manners, Michelle Habeck |
 | Assistant Lighting Designer | Carolyn Wong, Hilary Manners, Michelle Habeck |
+| Assistant Scenic Design | Asaki Oda, Blair Mielnick, Emily Beck |
 | Assistant Scenic Designer | Asaki Oda, Blair Mielnick, Emily Beck |
+| Assistant Sound Design | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Charlie Smith, Robert John Andrusko |
 | Associate Scenic Designer | Charlie Smith, Robert John Andrusko |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Constanza Romero |
+| Costume Designer | Constanza Romero |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Carolyn Wong |
 | assistant scenic designer | Asaki Oda |
@@ -724,7 +817,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Robert G Bartner |
-| Producer | Carole Shorenstein Hays, Jujamcyn Theaters |
+| Producer | Carole Shorenstein Hays, Huntington Theatre Company, Jujamcyn Theaters |
 | associate producer | Robert G Bartner |
 | producer | Carole Shorenstein Hays |
 
@@ -732,12 +825,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Harriet Bass |
 | Company Manager | Chris Morey |
 | General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, Carol R Fineman, John Barlow, Leslie Papa, Michael Hartman |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Neveen Mahmoud |
@@ -824,6 +917,7 @@ The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gem of the Ocean](https://en.wikipedia.org/wiki/Gem_of_the_Ocean) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/gem-of-the-ocean-386366): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

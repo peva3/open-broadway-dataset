@@ -109,8 +109,24 @@ people:
       role: "Conductor"
       name: "Keith Thompson"
       person_id: "63029"
+    - department: "music"
+      role: "Composer"
+      name: "Buddy Sheffield"
+      person_id: "13441"
+    - department: "music"
+      role: "Lyricist"
+      name: "Buddy Sheffield"
+      person_id: "13441"
     - department: "writing"
       role: "bookwriter"
+      name: "David Sheffield"
+      person_id: "22274"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Buddy Sheffield"
+      person_id: "13441"
+    - department: "writing"
+      role: "Book Writer"
       name: "David Sheffield"
       person_id: "22274"
     - department: "direction"
@@ -153,6 +169,26 @@ people:
       role: "Lighting Design"
       name: "Paul dePass"
       person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Morris Taylor"
+      person_id: "81888"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James M Miller"
+      person_id: "51838"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Norman Coates"
+      person_id: "85378"
   producers:
     - role: "producer"
       name: "Up Front Prods"
@@ -218,6 +254,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "General Manager"
+      name: "Eddie Davis"
+      person_id: "26719"
   orchestra:
     - instrument: "Keyboards"
       performer: "Keith Thompson"
@@ -344,7 +383,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Buddy Sheffield |
 | Conductor | Keith Thompson |
+| Lyricist | Buddy Sheffield |
 | composer | Buddy Sheffield |
 | conductor | Keith Thompson |
 
@@ -359,9 +400,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Lighting Designer | Norman Coates |
 | Costume Design | James M Miller |
+| Costume Designer | James M Miller |
 | Lighting Design | Michael J Hotopp, Paul dePass |
+| Lighting Designer | Michael J Hotopp, Paul dePass |
 | Scenic Design | Morris Taylor |
+| Scenic Designer | Morris Taylor |
 | assistant to the lighting designer | Norman Coates |
 | costume designer | James M Miller |
 | lighting designer | Michael J Hotopp |
@@ -381,7 +426,7 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Company Manager | Kathryn Frawley |
 | Associate General Manager | Charlotte W Wilcox |
-| General Manager | Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
+| General Manager | Eddie Davis, Edward H Davis, Norman E Rothstein, Ralph Roseman, Theatre Now, Inc., William C. Cohen |
 | General Press Representative | Susan L Schulman |
 | Production Stage Manager | Gary Ware |
 | Stage Manager | Arlene Grayson |
@@ -446,3 +491,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cleavage-4177): opening-night credits, orchestra and understudies.

@@ -275,6 +275,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Brother Boxer"
+      performer: "Jeffrey V Thompson"
+      person_id: "54362"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -322,10 +328,38 @@ people:
       role: "Music Orchestrations"
       name: "Dunn Pearson"
       person_id: "pbp-dunnpearson"
+    - department: "music"
+      role: "Composer"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Dunn Pearson"
+      person_id: "pbp-dunnpearson"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Garry Sherman"
+      person_id: "37658"
     - department: "writing"
       role: "source material (based on play)"
       name: "James Baldwin"
       person_id: "51193"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Udell"
+      person_id: "89451"
     - department: "direction"
       role: "choreographer"
       name: "Al Perryman"
@@ -394,6 +428,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Felix E Cochren"
+      person_id: "33609"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Shirley Prendergast"
+      person_id: "99946"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Breelun Daniels"
+      person_id: "12698"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "associate producer"
       name: "Philip Rose"
@@ -468,6 +522,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -609,6 +669,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Brother Boxer | Jeffery V Thompson | Understudy/Swing |
+| Brother Boxer | Jeffrey V Thompson | Understudy/Swing |
 | David | Lewis Robinson | Understudy/Swing |
 | Luke | Gene Lewis | Understudy/Swing |
 | Margaret Alexander | Denise Morgan | Understudy/Swing |
@@ -630,9 +691,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Joseph Joubert |
+| Composer | Garry Sherman |
+| Lyricist | Peter Udell |
 | Music Orchestrations | Dunn Pearson, Garry Sherman |
+| Music orchestrated by | Dunn Pearson, Garry Sherman |
 | Musical Director | Margaret Harris |
 | Vocal Arrangements | Garry Sherman |
+| Vocal arrangements by | Garry Sherman |
 | assistant musical director | Joseph Joubert |
 | composer | Garry Sherman |
 | dance music arranger | George Butcher |
@@ -655,10 +720,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Felix E Cochren |
+| Costume Designer | Felix E Cochren |
 | Hair Design | Breelun Daniels |
+| Hair Designer | Breelun Daniels |
 | Lighting Design | Shirley Prendergast |
+| Lighting Designer | Shirley Prendergast |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant lighting designer | Susan A White |
 | costume designer | Felix E Cochren |
 | hair designer | Breelun Daniels |
@@ -679,12 +749,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Associate General Manager | Charlotte W Wilcox |
 | Casting | Lynda Watson |
 | Company Manager | Helen V Meier |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Manager | Mortimer V Halpern |
 | Stage Manager | Dwight R. B. Cook, Sherry Lambert |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -751,4 +821,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amen Corner (musical)](https://en.wikipedia.org/wiki/Amen_Corner_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amen-corner-4237): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

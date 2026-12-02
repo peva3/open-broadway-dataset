@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Christopher Demos Brown"
       person_id: "18056"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Demos Brown"
+      person_id: "18056"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -179,6 +183,46 @@ people:
       person_id: "40603"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Daniel Baker"
+      person_id: "pbp-danielbaker"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Abby J. Smith"
+      person_id: "pbp-abbyjsmith"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brandon McNeel"
+      person_id: "pbp-brandonmcneel"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christina Cocchiara"
+      person_id: "pbp-christinacocchiara"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Daniel Baker"
       person_id: "pbp-danielbaker"
   producers:
@@ -275,6 +319,27 @@ people:
     - role: "Originating Producer"
       name: "Barrington Stage Company"
       person_id: "pbp-barringtonstagecompany"
+    - role: "Producer"
+      name: "Dominick LaRuffa, Jr. & Co."
+      person_id: "ibdbp-dominicklaruffajrco"
+    - role: "Producer"
+      name: "Willette & Manuel Klausner"
+      person_id: "ibdbp-willettemanuelklausner"
+    - role: "Producer"
+      name: "Lu-Shawn M. Thompson"
+      person_id: "ibdbp-lushawnmthompson"
+    - role: "Producer"
+      name: "Carl & Robin Washington"
+      person_id: "ibdbp-carlrobinwashington"
+    - role: "Producer"
+      name: "Salmira & Son"
+      person_id: "ibdbp-salmirason"
+    - role: "Producer"
+      name: "Steve Stoute for UnitedMasters"
+      person_id: "ibdbp-stevestouteforunitedmasters"
+    - role: "Producer"
+      name: "Dwayne Wade"
+      person_id: "ibdbp-dwaynewade"
   crew:
     - role: "general manager"
       name: "RCI Theatricals"
@@ -327,6 +392,15 @@ people:
     - role: "Press Representative"
       name: "Alex Seeley"
       person_id: "pbp-alexseeley"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -566,15 +640,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christina Cocchiara |
 | Assistant Costume Designer | Christina Cocchiara |
+| Assistant Scenic Design | Abby J. Smith, Brandon McNeel |
 | Assistant Scenic Designer | Abby J. Smith, Brandon McNeel |
+| Assistant Sound Design | Daniel Baker |
 | Assistant Sound Designer | Daniel Baker |
+| Associate Lighting Design | Gina Scherr |
 | Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
 | Costume Design | Dede Ayite |
+| Costume Designer | Dede Ayite |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Dede Ayite |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | Derek McLane |
@@ -586,7 +669,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Jacob Soroken Porter |
 | Originating Producer | Barrington Stage Company |
-| Producer | Act 4 Entertainment, Alia Jones-Harvey, Bellanca Smigel Rutter, Bruce Robert Harris and Jack W. Batman, Carl &amp; Robin Washington, Dominick LaRuffa, Jr. &amp; Co., Dwyane Wade, Gabrielle Palitz, Gabrielle Union-Wade, Greenleaf Productions, Jada Pinkett Smith, Jayne Baron Sherman, Jeffrey Richards, Lu-Shawn Thompson, Nnamdi Asomugha, Rebecca Gold, Salmira &amp; Son, Shonda Rhimes, Simpson Street, Stephen C. Byrd, Steven Toll, The Miami Group, The Shubert Organization, UnitedMasters, Van Kaplan, Will Trice, Willette &amp; Manny Klausner |
+| Producer | Act 4 Entertainment, Alia Jones-Harvey, Bellanca Smigel Rutter, Bruce Robert Harris and Jack W. Batman, Carl & Robin Washington, Carl &amp; Robin Washington, Dominick LaRuffa, Jr. & Co., Dominick LaRuffa, Jr. &amp; Co., Dwayne Wade, Dwyane Wade, Gabrielle Palitz, Gabrielle Union-Wade, Greenleaf Productions, Jada Pinkett Smith, Jayne Baron Sherman, Jeffrey Richards, Lu-Shawn M. Thompson, Lu-Shawn Thompson, Nnamdi Asomugha, Rebecca Gold, Salmira & Son, Salmira &amp; Son, Shonda Rhimes, Simpson Street, Stephen C. Byrd, Steve Stoute for UnitedMasters, Steven Toll, The Miami Group, The Shubert Organization, UnitedMasters, Van Kaplan, Will Trice, Willette & Manuel Klausner, Willette &amp; Manny Klausner |
 | associate producer | Jacob Soroken Porter |
 | producer | Robin Washington |
 
@@ -597,12 +680,12 @@ No music credits recorded.
 | Advertising | AKA |
 | Assistant Company Manager | Kimberly Jack |
 | Associate Props Supervisor | John Estep |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Bruce Klinger |
 | General Manager | RCI Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Alex Seeley, Alexander Kaufman, Jessica Johnson, Lauren Murphy, Matt Polk |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Representative | Alex Seeley, Alexander Kaufman, Jessica Johnson, Lauren Murphy, Matt Polk, Polk  Co |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Props Supervisor | Kathy FabianPropstar |
 | Stage Manager | Kamra A. Jacobs |
 | general manager | RCI Theatricals |
@@ -672,5 +755,6 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/american-sonbooth-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/american-son-518736): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

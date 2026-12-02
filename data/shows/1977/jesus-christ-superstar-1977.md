@@ -276,6 +276,18 @@ people:
       role: "Musical Director"
       name: "Donald Rebic"
       person_id: "24357"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Rebic"
+      person_id: "24078"
     - department: "writing"
       role: "bookwriter"
       name: "Tom O'Horgan"
@@ -300,12 +312,20 @@ people:
       role: "Choreography and Movement"
       name: "Kelly Carrol"
       person_id: "63076"
+    - department: "direction"
+      role: "Choreography and Movement by"
+      name: "Kelly Carrol"
+      person_id: "63076"
     - department: "design"
       role: "sound designer"
       name: "John Cevetello"
       person_id: "57105"
     - department: "design"
       role: "Sound Design"
+      name: "John Cevetello"
+      person_id: "57105"
+    - department: "design"
+      role: "Sound Designer"
       name: "John Cevetello"
       person_id: "57105"
   producers:
@@ -346,6 +366,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Alan Blair"
       person_id: "1767"
+    - role: "Press Representative"
+      name: "Hal Zeiger"
+      person_id: "42949"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -489,7 +512,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Donald Rebic |
+| Composer | Andrew Lloyd+Webber |
+| Lyricist | Tim Rice |
+| Musical Director | Don Rebic, Donald Rebic |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Tim Rice |
 | musical director | Don Rebic |
@@ -499,6 +524,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography and Movement | Kelly Carrol |
+| Choreography and Movement by | Kelly Carrol |
 | Director | William Daniel Grey |
 | Original Broadway Director | Tom O'Horgan |
 | choreographer | Kelly Carrol |
@@ -509,6 +535,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Sound Design | John Cevetello |
+| Sound Designer | John Cevetello |
 | sound designer | John Cevetello |
 
 ## Producing and Management
@@ -525,6 +552,7 @@ No guest appearances recorded.
 | Advertising | Artists Associates |
 | Assistant Stage Manager | Alan Blair |
 | Company Manager | Manuel L Levine |
+| Press Representative | Hal Zeiger |
 | Production Stage Manager | Chuck Linker |
 | Stage Manager | Rick Ralston |
 | advertising | Artists Associates |
@@ -589,3 +617,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jesus Christ Superstar](https://en.wikipedia.org/wiki/Jesus_Christ_Superstar) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jesus-christ-superstar-longacre-theatre-vault-0000006888): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jesus-christ-superstar-4030): opening-night credits, orchestra and understudies.

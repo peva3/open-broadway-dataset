@@ -116,6 +116,10 @@ people:
       role: "Playwright"
       name: "Pam Gems"
       person_id: "86595"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Pam Gems"
+      person_id: "86595"
     - department: "direction"
       role: "director"
       name: "Sean Mathias"
@@ -188,6 +192,30 @@ people:
       role: "Associate Sound Designer"
       name: "Janet Smith"
       person_id: "52948"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Jonathan"
+      person_id: "74678"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "associate producer"
       name: "Alice Chebba Walsh"
@@ -222,6 +250,12 @@ people:
     - role: "Associate Producer"
       name: "Herbert Goldsmith"
       person_id: "pbp-herbertgoldsmith"
+    - role: "Associate Producer"
+      name: "Mary Ellen Ashley"
+      person_id: "75733"
+    - role: "Associate Producer"
+      name: "Herbert Goldsmith Productions, Inc."
+      person_id: "ibdbp-herbertgoldsmithproductionsinc"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -277,6 +311,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Press Representative"
+      name: "James LL Morrison & Associates"
+      person_id: "ibdbp-jamesllmorrisonassociates"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra:
     - instrument: "Piano"
       performer: "Kevin Amos"
@@ -410,10 +453,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -493,12 +536,18 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Sound Designer | Janet Smith, Randy Hanson |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | Paul Huntley |
 | Lighting Design | Mark Jonathan |
+| Lighting Designer | Mark Jonathan |
 | Projection Design | Shana Lee Anderson |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | David C Woolard |
 | lighting designer | Mark Jonathan |
 | scenic designer | John Arnone |
@@ -509,7 +558,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alice Chebba Walsh, Anne L. Bernstein, Herbert Goldsmith, Jennifer Lee, Kimberly Vaughn, Mary Ellen Glass, Richard Samson |
+| Associate Producer | Alice Chebba Walsh, Anne L. Bernstein, Herbert Goldsmith, Herbert Goldsmith Productions, Inc., Jennifer Lee, Kimberly Vaughn, Mary Ellen Ashley, Mary Ellen Glass, Richard Samson |
 | Producer | Frederic B. Vogel, Ric Wanetik |
 | associate producer | Alice Chebba Walsh |
 | producer | Ric Wanetik |
@@ -518,13 +567,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Casting | Ilene Starger |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Frank Lott |
 | General Manager | Albert Poland |
 | General Press Representative | James LL Morrison |
 | Marketing | The Karpel Group |
-| Press Representative | Faith Wilson, James LL Morrison |
+| Press Representative | Faith Wilson, James LL Morrison, James LL Morrison & Associates |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | David Sugarman |
 | advertising | Grey Entertainment & Media |
@@ -609,6 +658,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/marlene-cort-theatre-vault-0000003479): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/marlene-7297): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

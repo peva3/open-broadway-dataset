@@ -254,7 +254,92 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "People of the Southside"
+      performer: "Renee Rose"
+      person_id: "92224"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Travis Younger"
+      performer: "Paul Carrington"
+      person_id: "87501"
+      covers: null
+      start: null
+      end: null
+    - character: "Joseph Asagai, Walter Lee Younger"
+      performer: "Herb Downer"
+      person_id: "46487"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobo Jones, Pastor, Willie Harris"
+      performer: "Don Jay"
+      person_id: "23996"
+      covers: null
+      start: null
+      end: null
+    - character: "Karl Linder"
+      performer: "Will Mott"
+      person_id: "ibdbp-willmott"
+      covers: null
+      start: null
+      end: null
+    - character: "Lena Younger, Mrs. Johnson"
+      performer: "Marenda Perry"
+      person_id: "72257"
+      covers: null
+      start: null
+      end: null
+    - character: "Beneatha Younger"
+      performer: "Renee Rose"
+      person_id: "92224"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Younger"
+      performer: "Gloria Turner"
+      person_id: "41148"
+      covers: null
+      start: null
+      end: null
+    - character: "Lena Younger"
+      performer: "Barbara Montgomery"
+      person_id: "8331"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter Lee Younger, Joseph Asagai, Willie Harris, Bobo Jones, Pastor"
+      performer: "Autris Paige"
+      person_id: "7814"
+      covers: null
+      start: null
+      end: null
+    - character: "Bar Girl"
+      performer: "Zelda Pulliam"
+      person_id: "112543"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Younger"
+      performer: "Vanessa Shaw"
+      person_id: "106715"
+      covers: null
+      start: null
+      end: null
+    - character: "Travis Younger"
+      performer: "Eric Townsley"
+      person_id: "ibdbp-erictownsley"
+      covers: null
+      start: null
+      end: null
+    - character: "Lena Younger, Mrs. Johnson"
+      performer: "Alyce Elizabeth Webb"
+      person_id: "4130"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -306,6 +391,34 @@ people:
       role: "Vocal Arrangements"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "music"
+      role: "Composer"
+      name: "Judd Woldin"
+      person_id: "60647"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Al Cohn"
+      person_id: "1552"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert M Freedman"
+      person_id: "94468"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard A Roberts"
+      person_id: "47344"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Howard A Roberts"
+      person_id: "47344"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Conductor"
+      name: "Howard A Roberts"
+      person_id: "47344"
     - department: "writing"
       role: "bookwriter"
       name: "Charlotte Zaltzberg"
@@ -314,6 +427,14 @@ people:
       role: "source material (based on play)"
       name: "Lorraine Hansberry"
       person_id: "68732"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charlotte Zaltzberg"
+      person_id: "17404"
     - department: "direction"
       role: "director/choreographer"
       name: "Donald McKayle"
@@ -344,6 +465,18 @@ people:
       person_id: "9623"
     - department: "design"
       role: "Lighting Design"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert U Taylor"
+      person_id: "94914"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Designer"
       name: "William Mintzer"
       person_id: "111188"
   producers:
@@ -606,11 +739,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -628,10 +759,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -691,6 +822,7 @@ No pre-Broadway engagement recorded.
 | People of the Southside | Marenda Perry |
 | People of the Southside | Marilyn Hamilton |
 | People of the Southside | Paul Carrington |
+| People of the Southside | Renee Rose |
 | People of the Southside | Renne Rose |
 | Pusher | Al Perryman |
 | Ruth Younger | Ernestine Jackson |
@@ -704,7 +836,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bar Girl | Zelda Pulliam | Understudy/Swing |
+| Beneatha Younger | Renee Rose | Understudy/Swing |
+| Bobo Jones, Pastor, Willie Harris | Don Jay | Understudy/Swing |
+| Joseph Asagai, Walter Lee Younger | Herb Downer | Understudy/Swing |
+| Karl Linder | Will Mott | Understudy/Swing |
+| Lena Younger | Barbara Montgomery | Understudy/Swing |
+| Lena Younger, Mrs. Johnson | Alyce Elizabeth Webb | Understudy/Swing |
+| Lena Younger, Mrs. Johnson | Marenda Perry | Understudy/Swing |
+| Ruth Younger | Vanessa Shaw | Understudy/Swing |
+| Ruth Younger | Gloria Turner | Understudy/Swing |
+| Travis Younger | Paul Carrington | Understudy/Swing |
+| Travis Younger | Eric Townsley | Understudy/Swing |
+| Walter Lee Younger, Joseph Asagai, Willie Harris, Bobo Jones, Pastor | Autris Paige | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -718,9 +864,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Judd Woldin |
+| Conductor | Howard A Roberts |
 | Lyricist | Robert Brittan |
+| Music orchestrated by | Al Cohn, Robert M Freedman |
+| Musical Director | Howard A Roberts |
 | Orchestrator | Al Cohn, Robert M Freedman |
 | Vocal Arrangements | Howard A Roberts, Joyce Brown |
+| Vocal arrangements by | Howard A Roberts, Joyce Brown |
 | composer | Judd Woldin |
 | composer (incidental music) | Dorothea Freitag |
 | dance music arranger | Judd Woldin |
@@ -742,8 +893,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bernard Johnson |
+| Costume Designer | Bernard Johnson |
 | Lighting Design | William Mintzer |
+| Lighting Designer | William Mintzer |
 | Scenic Design | Robert U Taylor |
+| Scenic Designer | Robert U Taylor |
 | lighting designer | William Mintzer |
 | scenic designer | Robert U Taylor |
 
@@ -820,17 +974,17 @@ When Lindner arrives, Walter announces that the family will, after all, move to 
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Raisin (musical)](https://en.wikipedia.org/wiki/Raisin_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/raisin-3650): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

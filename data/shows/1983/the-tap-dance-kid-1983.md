@@ -426,6 +426,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "William"
+      performer: "Donny Burks"
+      person_id: "24502"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Byron Easley"
+      person_id: "13632"
+      covers: null
+      start: null
+      end: null
+    - character: "Ginnie"
+      performer: "Vanessa Shaw"
+      person_id: "106715"
+      covers: null
+      start: null
+      end: null
+    - character: "Dipsey"
+      performer: "Eugene Fleming"
+      person_id: "32350"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie"
+      performer: "Savion Glover"
+      person_id: "98884"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie"
+      performer: "Dulé Hill"
+      person_id: "25919"
+      covers: null
+      start: null
+      end: null
+    - character: "Winslow"
+      performer: "JJ Jepson"
+      person_id: "49931"
+      covers: null
+      start: null
+      end: null
+    - character: "Ginnie"
+      performer: "Gail Nelson"
+      person_id: "37530"
+      covers: null
+      start: null
+      end: null
+    - character: "Willie"
+      performer: "Hassoun Tatum"
+      person_id: "ibdbp-hassountatum"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -461,10 +515,26 @@ people:
       role: "Vocal Arrangements"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Lorick"
+      person_id: "94449"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Louise Fitzhugh"
       person_id: "69444"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Blackwell"
+      person_id: "15985"
     - department: "direction"
       role: "associate choreographer"
       name: "D J Giagni"
@@ -493,6 +563,10 @@ people:
       role: "Associate Choreographer"
       name: "D J Giagni"
       person_id: "20337"
+    - department: "direction"
+      role: "Musical Staging and Dances by"
+      name: "Danny Daniels"
+      person_id: "21155"
     - department: "design"
       role: "scenic designer"
       name: "Michael Hotopp"
@@ -519,6 +593,22 @@ people:
       person_id: "50460"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -601,6 +691,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -847,10 +940,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -941,15 +1034,24 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Carole; Dulcie | Leah Bass | Understudy/Swing |
 | Daddy Bates; Dipsey | Jackie Patterson | Understudy/Swing |
+| Dipsey | Eugene Fleming | Understudy/Swing |
 | Emma | Tracy Mitchem | Understudy/Swing |
 | Ginnie | Suzzanne Douglas | Understudy/Swing |
+| Ginnie | Vanessa Shaw | Understudy/Swing |
+| Ginnie | Gail Nelson | Understudy/Swing |
 | Mona | Jamie M Pisano | Understudy/Swing |
 | Swing | Linda Von Germer | Understudy/Swing |
 | Swing | Lloyd Culbreath | Understudy/Swing |
+| Understudy/Swing | Byron Easley | Understudy/Swing |
 | William | Donnie Burks | Understudy/Swing |
+| William | Donny Burks | Understudy/Swing |
 | Willie | David Calloway | Understudy/Swing |
+| Willie | Dulé Hill | Understudy/Swing |
 | Willie | Jimmy Tate | Understudy/Swing |
+| Willie | Savion Glover | Understudy/Swing |
+| Willie | Hassoun Tatum | Understudy/Swing |
 | Winslow | D J Giagni | Understudy/Swing |
+| Winslow | JJ Jepson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -966,8 +1068,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Jerry Sternbach |
+| Composer | Henry Krieger |
+| Lyricist | Robert Lorick |
 | Musical Supervisor | Harold Wheeler |
 | Vocal Arrangements | Harold Wheeler |
+| Vocal arrangements by | Harold Wheeler |
 | assistant conductor | Jerry Sternbach |
 | composer | Henry Krieger |
 | dance music arranger | Peter Howard |
@@ -981,6 +1086,7 @@ No guest appearances recorded.
 | Associate Choreographer | D J Giagni |
 | Director | Vivian Matalon |
 | Musical Staging and Dances | Danny Daniels |
+| Musical Staging and Dances by | Danny Daniels |
 | Musical and Vocal Director | Don Jones |
 | associate choreographer | D J Giagni |
 | choreographer | Danny Daniels |
@@ -991,9 +1097,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | William Ivey Long |
 | scenic designer | Michael Hotopp |
 | wig designer | Paul Huntley |
@@ -1012,7 +1122,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ed Fitzgerald |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Mark A Schweppe |
@@ -1119,6 +1229,7 @@ Ginnie comes to Dipsey's loft, confused and upset, not knowing how to cheer up W
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tap Dance Kid](https://en.wikipedia.org/wiki/The_Tap_Dance_Kid) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-tap-dance-kid-4329): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

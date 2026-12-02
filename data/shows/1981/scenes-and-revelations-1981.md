@@ -136,6 +136,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "scenic designer"
       name: "Jane Thurn"
@@ -158,6 +162,18 @@ people:
       person_id: "pbp-jeanetteoleksa"
     - department: "design"
       role: "Lighting Design"
+      name: "William Armstrong"
+      person_id: "110189"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jane Thurn"
+      person_id: "52777"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oleksa"
+      person_id: "85712"
+    - department: "design"
+      role: "Lighting Designer"
       name: "William Armstrong"
       person_id: "110189"
   producers:
@@ -196,6 +212,9 @@ people:
       name: "William Conn"
       person_id: "110412"
     - role: "Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Circle in the Square Press Representative"
       name: "David Roggensack"
       person_id: "22206"
   orchestra: []
@@ -316,6 +335,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Sheldon Epps |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -327,8 +347,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanette Oleksa |
+| Costume Designer | Oleksa |
 | Lighting Design | William Armstrong |
+| Lighting Designer | William Armstrong |
 | Scenic Design | Jane Thurn |
+| Scenic Designer | Jane Thurn |
 | costume designer | Oleksa |
 | lighting designer | William Armstrong |
 | scenic designer | Jane Thurn |
@@ -345,6 +368,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Casting | Lynn Kressel |
+| Circle in the Square Press Representative | David Roggensack |
 | Company Manager | William Conn |
 | Press Representative | David Roggensack |
 | Production Stage Manager | Rick Ralston |
@@ -396,3 +420,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/scenes-and-revelations-4126): opening-night credits, orchestra and understudies.

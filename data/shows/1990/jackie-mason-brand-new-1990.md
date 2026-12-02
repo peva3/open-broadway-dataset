@@ -69,6 +69,14 @@ people:
       role: "Sound Design"
       name: "Bruce D Cameron"
       person_id: "13148"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bruce Cameron"
+      person_id: "13138"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -113,6 +121,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Kathleen M Lowe"
+      person_id: "62511"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -418,7 +432,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Sound Design | Bruce D Cameron |
+| Sound Designer | Bruce Cameron |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Bruce Cameron |
 
@@ -435,8 +451,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Kathy Lowe |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Company Manager | Kathleen M Lowe, Kathy Lowe |
 | General Manager | Joseph Harris |
 | General Press Representative | Zarem Inc. |
 | Production Stage Manager | Don Myers |
@@ -502,4 +518,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jackie-mason-brand-new-4615): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

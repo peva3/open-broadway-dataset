@@ -231,6 +231,26 @@ people:
       role: "Music Orchestrations"
       name: "Abba Bogin"
       person_id: "513"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Valenti"
+      person_id: "79256"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Lewin"
+      person_id: "57983"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Abba Bogin"
+      person_id: "513"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Lewin"
+      person_id: "57983"
     - department: "direction"
       role: "director"
       name: "Alan Schneider"
@@ -263,6 +283,14 @@ people:
       role: "Musical Staging"
       name: "Larry Fuller"
       person_id: "64698"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Rhoda Grauer"
+      person_id: "92379"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Merry Lynn Katis"
+      person_id: "78305"
     - department: "design"
       role: "costume designer"
       name: "Deirdre Cartier"
@@ -285,6 +313,18 @@ people:
       person_id: "22798"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Deirdre Cartier"
+      person_id: "22798"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -343,6 +383,9 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "General Press Representative"
+      name: "Abby Hirsch"
+      person_id: "535"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -470,7 +513,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Michael Valenti |
+| Lyricist | John Lewin |
 | Music Orchestrations | Abba Bogin, Julian Stein |
+| Music orchestrated by | Abba Bogin, Julian Stein |
 | Musical Director | Milton Setzer |
 | composer | Michael Valenti |
 | lyricist | John Lewin |
@@ -482,6 +528,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Joan Thorne |
+| Assistant to the Director | Rhoda Grauer |
+| Assistant. to the Choreographer | Merry Lynn Katis |
 | Director | Alan Schneider |
 | Musical Staging | Larry Fuller |
 | assistant director | Joan Thorne |
@@ -495,8 +543,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Deirdre Cartier |
+| Costume Designer | Deirdre Cartier |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Ed Wittstein |
+| Scenic Designer | Ed Wittstein |
 | costume designer | Deirdre Cartier |
 | lighting designer | Tharon Musser |
 | scenic designer | Ed Wittstein |
@@ -517,7 +568,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Louis Pulvino |
 | Company Manager | Paul Groll |
 | General Manager | Diana Shumlin |
-| General Press Representative | Abby Quinn Hirsch |
+| General Press Representative | Abby Hirsch, Abby Quinn Hirsch |
 | Press Representative | Ellen Rosenberg |
 | Production Stage Manager | Richard Thayer |
 | advertising | Mike Mones |
@@ -577,3 +628,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blood-red-roses-3516): opening-night credits, orchestra and understudies.

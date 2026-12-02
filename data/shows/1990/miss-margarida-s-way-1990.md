@@ -87,6 +87,14 @@ people:
       role: "Lighting Design"
       name: "Jason Sturm"
       person_id: "53196"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Sturm"
+      person_id: "53196"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
   producers:
     - role: "producer"
       name: "Bernard Nussbaum"
@@ -140,6 +148,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Consultant"
+      name: "Richard Kornberg"
+      person_id: "92887"
+    - role: "Press Representative"
+      name: "Marc Thibodeau"
+      person_id: "72062"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -284,7 +307,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Jason Sturm |
+| Lighting Designer | Jason Sturm |
 | costume designer | Santo Loquasto |
 | lighting designer | Jason Sturm |
 
@@ -301,11 +326,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Koji Okamura |
-| Company Manager | Daniel F Kearns |
+| Company Manager | Daniel F Kearns, Daniel Kearns |
 | General Manager | L. A. Wilson Management |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
+| Press Consultant | Richard Kornberg |
+| Press Representative | Marc Thibodeau |
 | Stage Manager | Lisa Ledwich |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Koji Okamura |
@@ -371,4 +398,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Margarida's Way](https://en.wikipedia.org/wiki/Miss_Margarida%27s_Way) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/miss-margaridas-way-4554): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

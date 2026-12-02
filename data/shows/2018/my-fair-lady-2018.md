@@ -615,6 +615,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Lauralyn Mcclelland"
+      person_id: "65044"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Shepard"
+      person_id: "12951"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah Quinn Taylor"
+      person_id: "pbp-sarahquinntaylor"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Richard Riaz Yoder"
+      person_id: "93083"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza Doolittle"
+      performer: "Shereen Ahmed"
+      person_id: "99758"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Zoltan Karpathy"
+      performer: "Mark Aldrich"
+      person_id: "74559"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Pearce"
+      performer: "Becca Ayers"
+      person_id: "8961"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Pearce, Mrs. Hopkins"
+      performer: "Barbara Jo Bednarczuk"
+      person_id: "8267"
+      covers: null
+      start: null
+      end: null
+    - character: "Zoltan Karpathy"
+      performer: "Todd A Horman"
+      person_id: "105211"
+      covers: null
+      start: null
+      end: null
+    - character: "Colonel Pickering, Harry, The \"Loverly\" Quartet"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Henry Higgins"
+      performer: "Clarke Thorell"
+      person_id: "18741"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -654,10 +720,26 @@ people:
       role: "Assistant Conductor"
       name: "Keisuke Ikuma"
       person_id: "pbp-keisukeikuma"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "writing"
       role: "source material (based on play)"
       name: "George Bernard Shaw"
       person_id: "38378"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -714,6 +796,10 @@ people:
       role: "Assistant Director"
       name: "Sari Ketter"
       person_id: "pbp-sariketter"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
     - department: "design"
       role: "costume design"
       name: "Catherine Zuber"
@@ -790,6 +876,78 @@ people:
       role: "Mindich Chair Musical Theater Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Christopher Thompson"
+      person_id: "pbp-christopherthompson"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Libby Stadstad"
+      person_id: "pbp-libbystadstad"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "G. Warren Stiles"
+      person_id: "pbp-gwarrenstiles"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "AC Gottlieb"
+      person_id: "pbp-acgottlieb"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paige Seber"
+      person_id: "pbp-paigeseber"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
   producers:
     - role: "producer (in association with)"
       name: "Nederlander Presentations Inc"
@@ -849,6 +1007,12 @@ people:
     - role: "Press Associate"
       name: "Rachael Singer"
       person_id: "pbp-rachaelsinger"
+    - role: "General Press Agent"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising, Marketing, Digital"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Viola"
       performer: "Will Curry"
@@ -981,6 +1145,30 @@ people:
     - instrument: "Viola"
       performer: "Bradley Bosenbeck"
       person_id: "pbp-bradleybosenbeck"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lisa Stokes"
+      person_id: "ibdbp-lisastokes"
+      chair: null
+    - instrument: "Flute/Piccolo"
+      performer: "Elizabeth Mann"
+      person_id: "ibdbp-elizabethmann"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Todd Palmer"
+      person_id: "105245"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Shari Hoffman"
+      person_id: "pbp-sharihoffman"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Zohar Schondorf"
+      person_id: "112623"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Lee"
+      person_id: "ibdbp-judylee"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1883,10 +2071,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1997,9 +2185,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alfred P. Doolittle | Joe Hart | Understudy/Swing |
+| Colonel Pickering, Harry, The "Loverly" Quartet | Michael X Martin | Understudy/Swing |
 | Colonel Pickering; Alfred P. Doolittle | Adam Grupper | Understudy/Swing |
 | Colonel Pickering; The "Loverly" Quartet; Harry | Paul Slade Smith | Understudy/Swing |
 | Eliza Doolittle | Kerstin Anderson | Understudy/Swing |
+| Eliza Doolittle | Shereen Ahmed | Understudy/Swing |
 | Freddy Eynsford-Hill | Christopher Faison | Understudy/Swing |
 | Freddy Eynsford-Hill; Professor Henry Higgins | Michael Halling | Understudy/Swing |
 | Higgins' Butler | Rommel Pierre O'Choa | Understudy/Swing |
@@ -2007,14 +2197,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mrs. Higgins; Mrs. Eynsford-Hill | Blair Ross | Understudy/Swing |
 | Mrs. Hopkins; Hostess | Rebecca Eichenberger | Understudy/Swing |
 | Mrs. Pearce | Liz McCartney | Understudy/Swing |
+| Mrs. Pearce | Becca Ayers | Understudy/Swing |
+| Mrs. Pearce, Mrs. Hopkins | Barbara Jo Bednarczuk | Understudy/Swing |
 | Mrs. Pearce; Mrs. Hopkins | Kate Marilley | Understudy/Swing |
+| Professor Henry Higgins | Clarke Thorell | Understudy/Swing |
 | Professor Zoltan Karpathy | John Treacy Egan | Understudy/Swing |
+| Professor Zoltan Karpathy | Mark Aldrich | Understudy/Swing |
 | Professor Zoltan Karpathy; Jamie | Lee Zarrett | Understudy/Swing |
 | Swing; Eliza Doolittle; Mrs. Eynsford-Hill; Ms. Clara Eynsford-Hill; Flower Girl; Higgins' Maid; Lady Boxington; Hostess; Queen of Transylvania | Heather Botts | Understudy/Swing |
 | Swing; Ms. Clara Eynsford-Hill; Flower Girl; Higgins' Maid; Lady Boxington; Queen of Transylvania | Minami Yusui | Understudy/Swing |
 | Swing; Professor Henry Higgins; Selsey Man; Hoxton Man; The "Loverly" Quartet; Frank, The Bartender; Harry; Jamie; Higgins' Butler; Charles; Constable; Footman; Lord Boxington | Tony Roach | Understudy/Swing |
 | Swing; Selsey Man; Hoxton Man; The "Loverly" Quartet; Charles; Constable; Footman | Michael Williams | Understudy/Swing |
 | The "Loverly" Quartet | Keven Quillon | Understudy/Swing |
+| Understudy/Swing | Brian Shepard | Understudy/Swing |
+| Understudy/Swing | Lauralyn Mcclelland | Understudy/Swing |
+| Understudy/Swing | Richard Riaz Yoder | Understudy/Swing |
+| Understudy/Swing | Sarah Quinn Taylor | Understudy/Swing |
+| Zoltan Karpathy | Todd A Horman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2045,7 +2244,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Keisuke Ikuma, Will Curry |
 | Associate Conductor | John Bell, Paul Staroba |
+| Composer | Frederick Loewe |
 | Conductor | Paul Staroba, Ted Sperling |
+| Lyricist | Alan Jay Lerner |
+| Musical Director | Ted Sperling |
 | composer | Frederick Loewe |
 | lyricist | Alan Jay Lerner |
 | musical director | Ted Sperling |
@@ -2062,6 +2264,7 @@ No guest appearances recorded.
 | Director of Marketing | Linda Mason Ross |
 | Executive Director of Development & Planning, Lincoln Center Theater | Hattie K Jutagir |
 | Fight Director | Thomas Schall |
+| LCT Director of Marketing | Linda Mason Ross |
 | Managing Director, Lincoln Center Theater | Adam Siegel |
 | Producing Artistic Director, Lincoln Center Theater | Andre Bishop |
 | choreographer | Christopher Gattelli |
@@ -2073,15 +2276,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | AC Gottlieb, Patrick Bevilacqua, Ryan Park, Wilberth Gonzalez |
 | Assistant Costume Designer | AC Gottlieb, Patrick Bevilacqua, Ryan Park, Wilberth Gonzalez |
+| Assistant Hair and Wig Design | Tommy Kurzman |
 | Assistant Hair and Wig Designer | Tommy Kurzman |
+| Assistant Lighting Design | Paige Seber |
 | Assistant Lighting Designer | Paige Seber |
+| Assistant Scenic Design | Christopher Thompson, G. Warren Stiles, Libby Stadstad |
 | Assistant Set Designer | Christopher Thompson, G. Warren Stiles, Libby Stadstad |
+| Associate Lighting Design | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
+| Associate Scenic Design | Mikiko Suzuki MacAdams |
 | Associate Set Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Design | Beth Lake |
 | Associate Sound Designer | Beth Lake |
+| Costume Designer | Catherine Zuber |
 | Hair & Wigs | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
+| Lighting Designer | Donald Holder |
+| Make-up Designer | Tommy Kurzman |
 | Mindich Chair Musical Theater Associate Producer | Ira Weitzman |
+| Scenic Designer | Michael Yeargan |
+| Sound Designer | Marc Salzberg |
 | costume design | Catherine Zuber |
 | hair & wig designer | Tom Watson |
 | lighting design | Donald Holder |
@@ -2102,11 +2318,13 @@ No guest appearances recorded.
 | 1st Assistant Stage Manager | Lisa Ann Chernoff |
 | 2nd Assistant Stage Manager | Anne McPherson, Katie Stevens |
 | Advertising | SpotCo |
+| Advertising, Marketing, Digital | SPOTCo, Inc. |
 | Assistant Company Manager | Wes Haskell |
 | Associate General Manager | Meghan Lantzy |
 | Casting | Telsey + Company |
 | Company Manager | Matthew Markoff |
 | General Manager | Jessica Niebanck |
+| General Press Agent | Philip Rinaldi |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Press Assistant | Nicholas Buchholz |
 | Press Associate | Amanda Kaus, Rachael Singer |
@@ -2119,12 +2337,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Lisa Stokes Chin |
+| Bass | Lisa Stokes, Lisa Stokes Chin |
 | Bassoon | Damian Primis |
 | Cello | Mairi Dorman Phaneuf, Peter Sachon |
+| Clarinet | Shari Hoffman, Todd Palmer |
 | Clarinets | Shari Hoffman, Todd Palmer |
 | Drums/Percussion | Kory Grossman |
-| Flute/Piccolo | Liz Mann |
+| Flute/Piccolo | Elizabeth Mann, Liz Mann |
+| French Horn | Judy Lee, Zohar Schondorf |
 | French Horns | Judy Yin-Chi Lee, Michael Atkinson, Zohar Schondorf |
 | Harp | Grace Paradise |
 | Oboe/English Horn | Keisuke Ikuma |
@@ -2247,6 +2467,7 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-fair-lady-513966): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

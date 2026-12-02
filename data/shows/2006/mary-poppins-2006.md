@@ -961,6 +961,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Corry"
+      performer: "Janelle A. Robinson"
+      person_id: "ibdbp-janellearobinson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Samuel Yee"
+      person_id: "ibdbp-kevinsamuelyee"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Pam Bradley"
@@ -1058,6 +1072,240 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Julie Barnes"
+      person_id: "61139"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kathy Calahan"
+      person_id: "pbp-kathycalahan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Geoffrey Goldberg"
+      person_id: "pbp-geoffreygoldberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kelly Jacobs"
+      person_id: "pbp-kellyjacobs"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Regan Kays"
+      person_id: "pbp-regankays"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeff Metzler"
+      person_id: "54204"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jonathan Richard Sandler"
+      person_id: "59183"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Chad Seib"
+      person_id: "15777"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jesse Swimm"
+      person_id: "55131"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Tabeek"
+      person_id: "52210"
+      covers: null
+      start: null
+      end: null
+    - character: "Robertson Ay"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Corry, Mrs. Corry"
+      performer: "Tia Altinay"
+      person_id: "104873"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Poppins"
+      performer: "Sarah Bakker"
+      person_id: "pbp-sarahbakker"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Poppins, Mrs. Corry"
+      performer: "Catherine Brunell"
+      person_id: "15319"
+      covers: null
+      start: null
+      end: null
+    - character: "Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe"
+      performer: "Kate Chapman"
+      person_id: "62007"
+      covers: null
+      start: null
+      end: null
+    - character: "Admiral Boom, Bank Chairman"
+      performer: "Nick Corley"
+      person_id: "84657"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Brill, Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe"
+      performer: "Emily Cramer"
+      person_id: "30682"
+      covers: null
+      start: null
+      end: null
+    - character: "Neleus, Valentine, Robertson Ay"
+      performer: "Barrett Davis"
+      person_id: "pbp-barrettdavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Poppins"
+      performer: "Elizabeth DeRosa"
+      person_id: "pbp-elizabethderosa"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert"
+      performer: "Case Dillard"
+      person_id: "15229"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Victoria, Miss Smythe, Miss Andrew, Mrs. Brill, Winifred Banks"
+      performer: "Emily Harvey"
+      person_id: "pbp-emilyharvey"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert, Neleus, Valentine, Robertson Ay"
+      performer: "Eric Hatch"
+      person_id: "31162"
+      covers: null
+      start: null
+      end: null
+    - character: "Valentine"
+      performer: "Nick Kepley"
+      person_id: "pbp-nickkepley"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert"
+      performer: "Mark Ledbetter"
+      person_id: "74704"
+      covers: null
+      start: null
+      end: null
+    - character: "Winifred Banks"
+      performer: "Melissa Lone"
+      person_id: "pbp-melissalone"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert, Park Keeper"
+      performer: "Tony Mansker"
+      person_id: "105923"
+      covers: null
+      start: null
+      end: null
+    - character: "Robertson Ay"
+      performer: "Dennis Moench"
+      person_id: "23056"
+      covers: null
+      start: null
+      end: null
+    - character: "Valentine, Robertson Ay, Bert, Valentine"
+      performer: "Brian Ogilvie"
+      person_id: "12926"
+      covers: null
+      start: null
+      end: null
+    - character: "Winifred Banks, Winifred Banks"
+      performer: "Jayne Paterson"
+      person_id: "53393"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert, Park Keeper"
+      performer: "Chuck Rea"
+      person_id: "pbp-chuckrea"
+      covers: null
+      start: null
+      end: null
+    - character: "Von Hussler"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe, Mrs. Brill"
+      performer: "Janelle A. Robinson"
+      person_id: "ibdbp-janellearobinson"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Lark, Winifred Banks"
+      performer: "Laura Schutter"
+      person_id: "65005"
+      covers: null
+      start: null
+      end: null
+    - character: "Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe"
+      performer: "Jessica Sheridan"
+      person_id: "55204"
+      covers: null
+      start: null
+      end: null
+    - character: "Admiral Boom, Bank Chairman, Von Hussler, Jack-In-A-Box, Northbrook, Park Keeper, George Banks"
+      performer: "Corey Skaggs"
+      person_id: "pbp-coreyskaggs"
+      covers: null
+      start: null
+      end: null
+    - character: "Policeman, Admiral Boom, George Banks, Bank Chairman"
+      performer: "Tom Souhrada"
+      person_id: "pbp-tomsouhrada"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert"
+      performer: "Sam Strasfeld"
+      person_id: "98211"
+      covers: null
+      start: null
+      end: null
+    - character: "Neleus, Robertson Ay, Valentine"
+      performer: "Kevin Samuel Yee"
+      person_id: "ibdbp-kevinsamuelyee"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1121,6 +1369,26 @@ people:
       role: "Music Supervisor"
       name: "David Caddick"
       person_id: "21587"
+    - department: "music"
+      role: "Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "George Stiles"
+      person_id: "39443"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
     - department: "writing"
       role: "source material (based on stories)"
       name: "PL Travers"
@@ -1129,6 +1397,10 @@ people:
       role: "source material (based on film)"
       name: "Walt Disney"
       person_id: "108890"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Julian Fellowes"
+      person_id: "61071"
     - department: "direction"
       role: "associate director"
       name: "Anthony Lyn"
@@ -1197,6 +1469,10 @@ people:
       role: "Resident Director"
       name: "Shaun Kerrison"
       person_id: "99572"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Bourne"
+      person_id: "76666"
     - department: "design"
       role: "wig designer"
       name: "Angela Cobbin"
@@ -1309,6 +1585,38 @@ people:
       role: "Illusions Designer"
       name: "Jim Steinmeyer"
       person_id: "55566"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rick Kelly"
+      person_id: "93334"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
   producers:
     - role: "associate producer"
       name: "James Thane"
@@ -1440,6 +1748,27 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Production Manager"
+      name: "Jason Juenker"
+      person_id: "ibdbp-jasonjuenker"
+    - role: "Assistant Stage Manager"
+      name: "Valerie Lau Kee Lai"
+      person_id: "106606"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Alexandra Knoll"
@@ -1596,6 +1925,38 @@ people:
     - instrument: "Trumpet"
       performer: "Jason Covey"
       person_id: "pbp-jasoncovey"
+      chair: null
+    - instrument: "2nd Keyboard"
+      performer: "Kristen Blodgette"
+      person_id: "64130"
+      chair: null
+    - instrument: "Horn 1"
+      performer: "Russ Rizner"
+      person_id: "96907"
+      chair: null
+    - instrument: "Horn 2"
+      performer: "Larry DiBello"
+      person_id: "64681"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "John Sheppard"
+      person_id: "pbp-johnsheppard"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Louis Hanzlik"
+      person_id: "69110"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Randy Andos"
+      person_id: "91347"
+      chair: null
+    - instrument: "Clarinet, Bass clarinet, Eb clarinet"
+      performer: "Paul Garment"
+      person_id: "87622"
+      chair: null
+    - instrument: "Flute, Piccolo, Recorder"
+      performer: "Brian Miller"
+      person_id: "12914"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -4037,10 +4398,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -4101,6 +4462,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Gottschall |
 | Ensemble | Sean McCourt |
 | Ensemble | Shekitra Starke |
+| Ensemble | Kevin Samuel Yee |
 | Ensemble | Kevin Yee |
 | Ensemble | Michelle Lookadoo |
 | Ensemble; Fannie | Vasthy Mompoint |
@@ -4133,6 +4495,7 @@ No pre-Broadway engagement recorded.
 | Michael Banks [at certain performances] | Matthew Gumley |
 | Mrs. Brill | Jane Carr |
 | Mrs. Corry | Janelle Anne Robinson |
+| Mrs. Corry | Janelle A. Robinson |
 | Park Keeper | Nick Corley |
 | Performer | Stephanie Kurtzuba |
 | Performer | Suzanne Hylenski |
@@ -4217,22 +4580,61 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Admiral Boom, Bank Chairman | Nick Corley | Understudy/Swing |
+| Admiral Boom, Bank Chairman, Von Hussler, Jack-In-A-Box, Northbrook, Park Keeper, George Banks | Corey Skaggs | Understudy/Swing |
+| Bert | Case Dillard | Understudy/Swing |
+| Bert | Mark Ledbetter | Understudy/Swing |
 | Bert | Matt Loehr | Understudy/Swing |
+| Bert | Sam Strasfeld | Understudy/Swing |
 | Bert | Eric Anthony | Understudy/Swing |
+| Bert, Neleus, Valentine, Robertson Ay | Eric Hatch | Understudy/Swing |
+| Bert, Park Keeper | Tony Mansker | Understudy/Swing |
+| Bert, Park Keeper | Chuck Rea | Understudy/Swing |
+| Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe | Jessica Sheridan | Understudy/Swing |
+| Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe | Kate Chapman | Understudy/Swing |
+| Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe, Mrs. Brill | Janelle A. Robinson | Understudy/Swing |
 | George Banks | James Hindman | Understudy/Swing |
 | George Banks | Sean McCourt | Understudy/Swing |
 | Mary Poppins | Catherine Walker | Understudy/Swing |
+| Mary Poppins | Elizabeth DeRosa | Understudy/Swing |
+| Mary Poppins | Sarah Bakker | Understudy/Swing |
+| Mary Poppins, Mrs. Corry | Catherine Brunell | Understudy/Swing |
 | Mary Poppins; Winifred Banks | Kristin Carbone | Understudy/Swing |
+| Miss Lark, Winifred Banks | Laura Schutter | Understudy/Swing |
 | Mrs. Brill | Ann Arvia | Understudy/Swing |
+| Mrs. Brill, Bird Woman, Miss Andrew, Queen Victoria, Miss Smythe | Emily Cramer | Understudy/Swing |
+| Mrs. Corry, Mrs. Corry | Tia Altinay | Understudy/Swing |
 | Mrs. Corry; Winifred Banks | Megan Osterhaus | Understudy/Swing |
+| Neleus, Robertson Ay, Valentine | Kevin Samuel Yee | Understudy/Swing |
+| Neleus, Valentine, Robertson Ay | Barrett Davis | Understudy/Swing |
+| Policeman, Admiral Boom, George Banks, Bank Chairman | Tom Souhrada | Understudy/Swing |
+| Queen Victoria, Miss Smythe, Miss Andrew, Mrs. Brill, Winifred Banks | Emily Harvey | Understudy/Swing |
 | Robertson Ay | Tyler Maynard | Understudy/Swing |
+| Robertson Ay | Dennis Moench | Understudy/Swing |
 | Robertson Ay | Dominic Roberts | Understudy/Swing |
+| Robertson Ay | Aaron J Albano | Understudy/Swing |
 | Swing | Suzanne Hylenski | Understudy/Swing |
 | Swing | Brian Collier | Understudy/Swing |
 | Swing | Pam Bradley | Understudy/Swing |
 | Swing | Rommy Sandhu | Understudy/Swing |
 | Swing; Mrs. Brill | Stephanie Kurtzuba | Understudy/Swing |
 | Swing; Northbrook; Von Hussler | Nicolas Dromard | Understudy/Swing |
+| Understudy/Swing | Chad Seib | Understudy/Swing |
+| Understudy/Swing | James Tabeek | Understudy/Swing |
+| Understudy/Swing | Jeff Metzler | Understudy/Swing |
+| Understudy/Swing | Jesse Swimm | Understudy/Swing |
+| Understudy/Swing | Jonathan Richard Sandler | Understudy/Swing |
+| Understudy/Swing | Julie Barnes | Understudy/Swing |
+| Understudy/Swing | Sarah Solie | Understudy/Swing |
+| Understudy/Swing | Geoffrey Goldberg | Understudy/Swing |
+| Understudy/Swing | Kathy Calahan | Understudy/Swing |
+| Understudy/Swing | Kelly Jacobs | Understudy/Swing |
+| Understudy/Swing | Regan Kays | Understudy/Swing |
+| Valentine | Nick Kepley | Understudy/Swing |
+| Valentine, Robertson Ay, Bert, Valentine | Brian Ogilvie | Understudy/Swing |
+| Von Hussler | T+Oliver Reid | Understudy/Swing |
+| Winifred Banks | Melissa Lone | Understudy/Swing |
+| Winifred Banks, Winifred Banks | Jayne Paterson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -4318,12 +4720,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Milton Granger |
-| Associate Conductor | Dale Rieling, Kristen Allen Blodgette |
+| Associate Conductor | Dale Rieling, Kristen Allen Blodgette, Kristen Blodgette |
 | Conductor | Annbritt duChateau, Brad Haak |
 | Dance & Vocal Arrangements | George Stiles |
 | Music Director | Annbritt duChateau, Brad Haak |
 | Music Supervisor | David Caddick |
+| Musical Director | Brad Haak |
+| Musical Supervisor | David Caddick |
 | Orchestrations | William David Brohn |
+| Orchestrator | William David Brohn |
+| Vocal arrangements by | George Stiles |
 | composer (additional music) | George Stiles |
 | musical director | Brad Haak |
 | musical supervisor | David Caddick |
@@ -4339,7 +4745,7 @@ No guest appearances recorded.
 | Choreographer | Matthew Bourne |
 | Co-Choreographer | Stephen Mear |
 | Co-Director | Matthew Bourne |
-| Director | Richard Eyre |
+| Director | Matthew Bourne, Richard Eyre |
 | Resident Choreographer | Tom Kosis |
 | Resident Director | Shaun Kerrison |
 | Technical Director | David Benken |
@@ -4356,10 +4762,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Wiley, Rick Kelly |
 | Assistant Costume Designer | Patrick Wiley, Rick Kelly |
+| Assistant Lighting Design | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
+| Associate Costume Design | Christine Rowland, Mitchell Bloom |
 | Associate Costume Designer | Christine Rowland, Mitchell Bloom |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Design | Bryan Johnson |
 | Associate Scenic Designer | Bryan Johnson |
 | Associate Sound Design | John Shivers |
 | Broadway Sound Design | Steve Canyon Kennedy |
@@ -4369,6 +4780,7 @@ No guest appearances recorded.
 | Make-Up Designer | Naomi Donne |
 | Scenic Design Associate | Rosalind Coombes |
 | Scenic Designer | Bob Crowley |
+| Sound Designer | Steve Canyon Kennedy |
 | Wig Creator | Angela Cobbin |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Kristina Kloss |
@@ -4396,15 +4808,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Laura Eichholz |
-| Assistant Stage Manager | Alexis R. Prussack, Jason Trubitt, Michael Wilhoite, Nancy Elizabeth Vest, Terence Orleans Alexander, Valerie Lau Kee |
+| Assistant Stage Manager | Alexis R. Prussack, Jason Trubitt, Michael Wilhoite, Nancy Elizabeth Vest, Terence Orleans Alexander, Valerie Lau Kee, Valerie Lau Kee Lai |
 | Associate General Manager | Alan Wasser |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Dave Ehle |
 | General Press Representative | Aperture Public Relations |
-| Interactive Marketing | Situation Interactive |
-| Press Representative | Aaron Meier, Adriana Douzos, Chris Boneau, Christine Olver, Jackie Green, Matt Polk, Matt Ross |
+| Interactive Marketing | Situation Interactive, Situation Marketing |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Adriana Douzos, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Jackie Green, Matt Polk, Matt Ross |
+| Production Manager | Jason Juenker |
 | Production Stage Manager | Clifford Schwartz, Jimmie Lee Smith, Mark Dobrow, Tom Capps |
 | Stage Manager | David Sugarman, Jason Trubitt, Mark Dobrow |
 | advertising | Inc. Serino Coyne |
@@ -4422,22 +4836,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 2nd Keyboard | Dale Rieling, Kristen Allen Blodgette |
+| 2nd Keyboard | Dale Rieling, Kristen Allen Blodgette, Kristen Blodgette |
 | 2nd keyboard | Dale Rieling |
 | Bass | Peter Donovan |
-| Bass Trombone/Tuba | Jeff Caswell, Randall Andos |
+| Bass Trombone/Tuba | Jeff Caswell, Randall Andos, Randy Andos |
 | Cello | Stephanie Cummins |
 | Clarinet | Paul Garment |
+| Clarinet, Bass clarinet, Eb clarinet | Paul Garment |
 | Drums | Dave Ratajczak |
+| Flute, Piccolo, Recorder | Brian Miller |
 | Flutes | Brian Miller |
 | Guitar/Banjo/E-Bow | Nate Brown |
 | Horn | Lawrence DiBello, Russell Rizner, Shelagh Abate |
+| Horn 1 | Russ Rizner |
+| Horn 2 | Larry DiBello |
 | Keyboard Programming | Stuart Andrews |
 | Oboe/English Horn | Alexandra Knoll |
 | Percussion | Daniel Haskins |
 | Piano | Milton Granger |
 | Trombone/Euphonium | Marc Donatelle |
 | Trumpet | Jason Covey, Jon Sheppard, Louis Hanzlik |
+| Trumpet 1 | John Sheppard |
+| Trumpet 2 | Louis Hanzlik |
 | bass | Peter Donovan |
 | bass trombone/tuba | Jeff Caswell |
 | cello | Stephanie Cummins |
@@ -4577,6 +4997,7 @@ The children return home in high spirits, unaware that things have gone wrong fo
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mary Poppins (musical)](https://en.wikipedia.org/wiki/Mary_Poppins_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mary-poppins-408494): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

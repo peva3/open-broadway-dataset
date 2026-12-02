@@ -193,6 +193,42 @@ people:
       role: "Music Arranger"
       name: "Lon Hoyt"
       person_id: "68464"
+    - department: "music"
+      role: "Composer"
+      name: "John Lennon"
+      person_id: "57971"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Lennon"
+      person_id: "57971"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Music Supervisor/Arranger"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Conductor"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dave Keyes"
+      person_id: "21413"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Scardino"
+      person_id: "24099"
     - department: "direction"
       role: "assistant choreographer"
       name: "Allison Leo"
@@ -225,6 +261,10 @@ people:
       role: "Assistant Choreographer"
       name: "Allison Leo"
       person_id: "3872"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joseph Malone"
+      person_id: "ibdbp-josephmalone"
     - department: "design"
       role: "associate scenic designer"
       name: "Brian Webb"
@@ -329,6 +369,74 @@ people:
       role: "Make-Up Consultant"
       name: "Angelina Avallone"
       person_id: "5008"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "Projection Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jessica Ford"
+      person_id: "55161"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Jennifer Kievit"
+      person_id: "54553"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Jason Thompson"
+      person_id: "53202"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - department: "design"
+      role: "Projection Illustrator"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
   producers:
     - role: "producer"
       name: "Jeffrey Sine"
@@ -357,6 +465,9 @@ people:
     - role: "Associate Producer"
       name: "Louise Forlenza"
       person_id: "69446"
+    - role: "Producer"
+      name: "Jeffrey Sine"
+      person_id: "54351"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -436,6 +547,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Maggie Edelman"
+      person_id: "71623"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Web Design and Online Marketing Strategy"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Web Design and Online Marketing Strategy"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Web Design and Online Marketing Strategy"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
+    - role: "Web Design and Online Marketing Strategy"
+      name: "Sara Fitzpatrick"
+      person_id: "ibdbp-sarafitzpatrick"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Yee"
@@ -500,6 +635,14 @@ people:
     - instrument: "Trumpet"
       performer: "Tony Kadleck"
       person_id: "105910"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Yee"
+      person_id: "21460"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Dean Farrell"
+      person_id: "64677"
       chair: null
   replacements: []
   guest_appearances: []
@@ -688,11 +831,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Dave Keyes |
 | Associate Music Director | Dave Keyes |
+| Composer | John Lennon |
+| Conductor | Jeffrey Klitz |
+| Lyricist | John Lennon |
 | Music Arranger | Lon Hoyt |
 | Music Director | Jeffrey Klitz |
 | Music Supervisor | Lon Hoyt |
+| Music Supervisor/Arranger | Lon Hoyt |
+| Musical Director | Jeffrey Klitz |
+| Musical Supervisor | Lon Hoyt |
 | Orchestrations | Harold Wheeler |
+| Orchestrator | Harold Wheeler |
 | associate conductor | Dave Keyes |
 | composer | John Lennon |
 | composer (additional music) | Herbert Russell |
@@ -704,7 +855,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Allison Leo |
 | Associate Director | Dianne Trulock |
-| Choreographer | Joe Malone |
+| Choreographer | Joe Malone, Joseph Malone |
 | Director | Don Scardino |
 | assistant choreographer | Allison Leo |
 | associate director | Dianne Trulock |
@@ -715,19 +866,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jessica Ford |
 | Assistant Costume Designer | Jessica Ford |
+| Assistant Lighting Design | Daniel Walker |
 | Assistant Lighting Designer | Daniel L. Walker |
+| Assistant Projection Design | Jason Thompson, Jennifer Kievit |
 | Assistant Projection Designer | Jason Thompson, Jennifer Kievit |
+| Associate Costume Design | MaryAnn D Smith, Wade Laboissonniere |
 | Associate Costume Designer | MaryAnn D Smith, Wade Laboissonniere |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Projection Design | Michael Clark |
 | Associate Projection Designer | Michael Clark |
+| Associate Scenic Design | Brian Webb |
+| Associate Sound Design | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Consultant | Angelina Avallone |
 | Projection Design | John Arnone |
+| Projection Designer | John Arnone |
+| Projection Illustrator | Jesse Poleshuck |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Bobby Aitken |
+| Sound Designer | Bobby Aitken |
 | assistant costume designer | Jessica Ford |
 | assistant projection designer | Jason Thompson |
 | associate costume designer | MaryAnn D Smith |
@@ -746,7 +912,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Louise Forlenza |
 | Executive Producer | Nina Lannan |
-| Producer | Allan McKeown, Clear Channel Entertainment, Edgar Lansbury, Jeffrey A. Sine |
+| Producer | Allan McKeown, Clear Channel Entertainment, Edgar Lansbury, Jeffrey A. Sine, Jeffrey Sine |
 | associate producer | Louise Forlenza |
 | executive producer | Nina Lannan |
 | producer | Jeffrey Sine |
@@ -755,18 +921,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Justin Scribner |
 | Associate Company Manager | Shaun Moorman |
 | Casting | Janet Foster |
 | Company Manager | Chris Morey |
+| General Manager | Maggie Edelman |
 | General Press Representative | Aperture Public Relations |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | Chris Boneau, Juliana Hannett, Susanne Tighe |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Juliana Hannett, Susanne Tighe |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Laurie Goldfeder |
-| Web Design and Online Marketing Strategy | Situation Interactive |
+| Web Design and Online Marketing Strategy | Damian Bazadona, Ian Bennett, Sara Fitzpatrick, Situation Interactive, Situation Marketing |
 | advertising | Inc. Spotco |
 | assistant stage manager | Justin Scribner |
 | associate company manager | Shaun W Moorman |
@@ -788,9 +955,9 @@ No guest appearances recorded.
 | Drums | Warren Odze |
 | Guitar | Jack Cavari, John Benthal |
 | Keyboards | Dave Keyes, Jeffrey Klitz |
-| Percussion | David Yee |
+| Percussion | Dave Yee, David Yee |
 | Reeds | Tom Murray |
-| Trombone | Larry Farrell |
+| Trombone | Larry Dean Farrell, Larry Farrell |
 | Trumpet | Tony Kadleck |
 | drums | Warren Odze |
 | guitar | Jack Cavari |
@@ -873,4 +1040,5 @@ John Lennon's life and songs after his Beatles heyday are explored in this jukeb
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lennon (musical)](https://en.wikipedia.org/wiki/Lennon_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lennon-broadhurst-theatre-vault-0000001993): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lennon-392133): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

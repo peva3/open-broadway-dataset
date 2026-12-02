@@ -149,6 +149,10 @@ people:
       role: "Technical Director"
       name: "Jeremiah J Harris"
       person_id: "54704"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - department: "design"
       role: "costume designer"
       name: "Jacques Schmidt"
@@ -163,6 +167,14 @@ people:
       person_id: "51039"
     - department: "design"
       role: "Hair Design"
+      name: "Michael Kriston"
+      person_id: "78864"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jacques Schmidt"
+      person_id: "51039"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michael Kriston"
       person_id: "78864"
   producers:
@@ -224,6 +236,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -417,10 +432,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -492,7 +507,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Steven Berkoff |
-| Technical Director | Jeremiah J Harris |
+| Technical Director | Jeremiah Harris, Jeremiah J Harris |
 | director | Steven Berkoff |
 | technical director | Jeremiah Harris |
 
@@ -501,7 +516,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jacques Schmidt |
+| Costume Designer | Jacques Schmidt |
 | Hair Design | Michael Kriston |
+| Hair Designer | Michael Kriston |
 | costume designer | Jacques Schmidt |
 | hair designer | Michael Kriston |
 
@@ -516,7 +533,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Press Representative | David Roggensack |
 | Casting | Pat McCorkle |
 | Company Manager | Michael Lonergan |
@@ -607,6 +624,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/metamorphosis-4536): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

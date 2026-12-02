@@ -220,6 +220,46 @@ people:
       role: "Music Orchestrator"
       name: "Peter Larson"
       person_id: "89288"
+    - department: "music"
+      role: "Composer"
+      name: "James McDonald"
+      person_id: "51890"
+    - department: "music"
+      role: "Composer"
+      name: "David Vos"
+      person_id: "22385"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Gerlach"
+      person_id: "pbp-robertgerlach"
+    - department: "music"
+      role: "Lyricist"
+      name: "James McDonald"
+      person_id: "51890"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Vos"
+      person_id: "22385"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robert Gerlach"
+      person_id: "pbp-robertgerlach"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Peter M Larson"
+      person_id: "89307"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James McDonald"
+      person_id: "51890"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Vos"
+      person_id: "22385"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robert Gerlach"
+      person_id: "pbp-robertgerlach"
     - department: "direction"
       role: "director"
       name: "Tony Tanner"
@@ -258,6 +298,22 @@ people:
       person_id: "19063"
     - department: "design"
       role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Seger"
+      person_id: "93137"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Walter Watson"
+      person_id: "109362"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Richard Winkler"
       person_id: "93268"
   producers:
@@ -328,6 +384,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -461,7 +520,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | David Vos, James McDonald, Robert Gerlach |
+| Lyricist | David Vos, James McDonald, Robert Gerlach |
 | Music Orchestrator | Peter Larson |
+| Music orchestrated by | Peter M Larson |
 | Musical Director | Buster Davis |
 | bookwriter/composer/lyricist | David Vos |
 | composer | Davis Vos |
@@ -484,8 +546,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Clifford Capone, Walter Watson |
+| Costume Designer | Clifford Capone, Walter Watson |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | Richard Seger |
+| Scenic Designer | Richard Seger |
 | costume designer | Walter Watson |
 | lighting designer | Richard Winkler |
 | scenic designer | Richard Seger |
@@ -503,7 +568,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | Robert Frissell |
 | General Manager | Marvin A Krauss |
 | General Press Representative | The Merlin Group, Ltd. |
@@ -578,3 +643,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something's Afoot](https://en.wikipedia.org/wiki/Something%27s_Afoot) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/somethings-afoot-3842): opening-night credits, orchestra and understudies.

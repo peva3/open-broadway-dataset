@@ -256,6 +256,66 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Rhonda Farer"
+      person_id: "pbp-rhondafarer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andrea Green"
+      person_id: "4580"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hal Shane"
+      person_id: "42936"
+      covers: null
+      start: null
+      end: null
+    - character: "Vernon Gersch"
+      performer: "Orrin Reiley"
+      person_id: "86172"
+      covers: null
+      start: null
+      end: null
+    - character: "Vernon Gersch"
+      performer: "John Hillner"
+      person_id: "57727"
+      covers: null
+      start: null
+      end: null
+    - character: "Voice of Phil the Engineer"
+      performer: "Wayne Mattson"
+      person_id: "109610"
+      covers: null
+      start: null
+      end: null
+    - character: "Voice of Phil the Engineer"
+      performer: "Michael William Schaefer"
+      person_id: "pbp-michaelwilliamschaefer"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonia Walsk"
+      performer: "Marsha Skaggs"
+      person_id: "74957"
+      covers: null
+      start: null
+      end: null
+    - character: "Voice of Phil the Engineer"
+      performer: "Greg Zadikov"
+      person_id: "41923"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -307,8 +367,32 @@ people:
       role: "Musical Supervisor"
       name: "Fran Liebergall"
       person_id: "34496"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Richard Hazard"
+      person_id: "pbp-richardhazard"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Gene Page"
+      person_id: "38008"
+    - department: "music"
+      role: "Assistant to Mr. Hamlisch & Associate Conductor"
+      name: "Fran Liebergall"
+      person_id: "34496"
     - department: "writing"
       role: "bookwriter"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Book Writer"
       name: "Neil Simon"
       person_id: "84165"
     - department: "direction"
@@ -327,6 +411,10 @@ people:
       role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "George Rondo"
+      person_id: "39327"
     - department: "design"
       role: "hair and wig designer"
       name: "Cinema Hair Designs"
@@ -399,6 +487,34 @@ people:
       role: "Assistant Costume Design"
       name: "Mary Malin"
       person_id: "76047"
+    - department: "design"
+      role: "Scenery and Projections by"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Kathryn Blondell"
+      person_id: "pbp-kathrynblondell"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Cinema Hair Designs"
+      person_id: "18272"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Darrell Keister"
+      person_id: "21316"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -412,6 +528,9 @@ people:
     - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
+    - role: "Assistant to the Producer"
+      name: "Leslie Butler"
+      person_id: "66662"
   crew:
     - role: "casting"
       name: "Barry Moss"
@@ -503,6 +622,12 @@ people:
     - role: "Assistant Company Manager"
       name: "Linda Cohen"
       person_id: "67729"
+    - role: "Advertising"
+      name: "The Entertainment Group of J.W.T."
+      person_id: "ibdbp-theentertainmentgroupofjwt"
+    - role: "Advertising"
+      name: "Gene Secunda"
+      person_id: "ibdbp-genesecunda"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -760,10 +885,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -834,12 +959,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Sonia Walsk | Debbie Gravitte | Understudy/Swing |
+| Sonia Walsk | Marsha Skaggs | Understudy/Swing |
 | Sonia Walsk | Pat Gorman | Understudy/Swing |
 | Swing | Lani Sundsten | Understudy/Swing |
 | Swing | Max Stone | Understudy/Swing |
+| Understudy/Swing | Donna Murphy | Understudy/Swing |
+| Understudy/Swing | Hal Shane | Understudy/Swing |
+| Understudy/Swing | Andrea Green | Understudy/Swing |
+| Understudy/Swing | Rhonda Farer | Understudy/Swing |
 | Vernon Gersch | John Getz | Understudy/Swing |
 | Vernon Gersch | John Hammil | Understudy/Swing |
+| Vernon Gersch | John Hillner | Understudy/Swing |
+| Vernon Gersch | Orrin Reiley | Understudy/Swing |
 | Vernon Gersch | Ray Gill | Understudy/Swing |
+| Voice of Phil the Engineer | Wayne Mattson | Understudy/Swing |
+| Voice of Phil the Engineer | Greg Zadikov | Understudy/Swing |
+| Voice of Phil the Engineer | Michael William Schaefer | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -863,11 +998,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Hamlisch & Associate Conductor | Fran Liebergall |
 | Associate Conductor | Fran Liebergall |
+| Composer | Marvin Hamlisch |
 | Lyricist | Carole Bayer Sager |
 | Music Orchestrations | Gene Page, Ralph Burns, Richard Hazard |
 | Musical Director | Larry Blank, Richard Parrinello |
 | Musical Supervisor | Fran Liebergall |
+| Orchestrator | Gene Page, Ralph Burns, Richard Hazard |
 | assistant to mr. hamlisch & associate conductor | Fran Liebergall |
 | composer | Marvin Hamlisch |
 | musical director | Richard Parrinello |
@@ -877,6 +1015,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | George Rondo |
 | Choreographer | Patricia Birch |
 | Director | Robert Moore |
 | assistant to the director | George Rondo |
@@ -888,13 +1027,18 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Mary Malin |
 | Assistant Lighting Design | Rick Belzer |
-| Assistant Scenic Design | Nancy Winters, Woods Mackintosh |
+| Assistant Scenic Design | Darrell Keister, Nancy Winters, Woods Mackintosh |
 | Assistant Scenic Designer | Darrell Keister |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair and Wig Design | Cinema Hair Designs, Kathryn Blondell |
+| Hair and Wig Designer | Cinema Hair Designs, Kathryn Blondell |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenery and Projections | Douglas W Schmidt |
+| Scenery and Projections by | Douglas W Schmidt |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | assistant costume designer | Mary Malin |
 | assistant lighting designer | Rick Belzer |
 | assistant scenic designer | Nancy Winters |
@@ -907,6 +1051,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Leslie Butler |
 | Multi-Image Producer | Wendall K Harrington |
 | Producer | Emanuel Azenberg |
 | assistant to the producer | Leslie Butler |
@@ -916,7 +1061,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Dick Pell, Eugene Secunda, Regis Albrecht, The Entertainment Group of J. W. Thompson |
+| Advertising | Dick Pell, Eugene Secunda, Gene Secunda, Regis Albrecht, The Entertainment Group of J. W. Thompson, The Entertainment Group of J.W.T. |
 | Assistant Company Manager | Linda Cohen |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Maurice Schaded, Susan Bell |
@@ -1008,5 +1153,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [They're Playing Our Song](https://en.wikipedia.org/wiki/They%27re_Playing_Our_Song) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/theyre-playing-our-song-3919): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

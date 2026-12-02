@@ -569,10 +569,38 @@ people:
       role: "Choral Arrangements"
       name: "Theodore Saidenberg"
       person_id: "104191"
+    - department: "music"
+      role: "Composer"
+      name: "Stan Freeman"
+      person_id: "100787"
+    - department: "music"
+      role: "Composer"
+      name: "Franklin Underwood"
+      person_id: "36201"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stan Freeman"
+      person_id: "100787"
+    - department: "music"
+      role: "Lyricist"
+      name: "Franklin Underwood"
+      person_id: "36201"
+    - department: "music"
+      role: "Musical Direction and Choral Arrangements"
+      name: "Theodore Saidenberg"
+      person_id: "104191"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Vernon J Sneider"
       person_id: "107005"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Patrick"
+      person_id: "58308"
     - department: "direction"
       role: "associate choreographer"
       name: "Gary Menteer"
@@ -623,6 +651,22 @@ people:
       person_id: "50496"
     - department: "design"
       role: "Make-Up Design"
+      name: "Robert O'Bradovich"
+      person_id: "94606"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Robert O'Bradovich"
       person_id: "94606"
   producers:
@@ -875,7 +919,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choral Arrangements | Theodore Saidenberg |
+| Composer | Franklin Underwood, Stan Freeman |
+| Lyricist | Franklin Underwood, Stan Freeman |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
+| Musical Direction and Choral Arrangements | Theodore Saidenberg |
 | Musical Director | Julian Stein |
 | composer | Franklin Underwood |
 | dance music arranger | Albert Mello |
@@ -898,10 +946,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Hair Stylist | Jack Mei Ling |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Make-Up Design | Robert O'Bradovich |
+| Make-up Designer | Robert O'Bradovich |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Freddy Wittop |
 | lighting designer | Thomas Skelton |
 | make-up designer | Robert O'Bradovich |
@@ -982,4 +1034,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lovely Ladies, Kind Gentlemen](https://en.wikipedia.org/wiki/Lovely_Ladies%2C_Kind_Gentlemen) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lovely-ladies-kind-gentlemen-3574): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

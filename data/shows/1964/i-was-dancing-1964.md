@@ -132,6 +132,10 @@ people:
       role: "Writer"
       name: "Edwin O'Conner"
       person_id: "28557"
+    - department: "writing"
+      role: "Writer"
+      name: "Edwin O'Connor"
+      person_id: "ibdbp-edwinoconnor"
     - department: "direction"
       role: "director"
       name: "Garson Kanin"
@@ -144,6 +148,10 @@ people:
       role: "Associate Director"
       name: "David M Pardoll"
       person_id: "22017"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Pardoll"
+      person_id: "22121"
     - department: "design"
       role: "costume designer"
       name: "J Michael Travis"
@@ -166,6 +174,18 @@ people:
       person_id: "49640"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -323,7 +343,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Director | David M Pardoll |
+| Associate Director | David M Pardoll, David Pardoll |
 | Director | Garson Kanin |
 | director | Garson Kanin |
 
@@ -332,8 +352,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | J Michael Travis |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -395,3 +418,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Was Dancing](https://en.wikipedia.org/wiki/I_Was_Dancing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-was-dancing-2829): opening-night credits, orchestra and understudies.

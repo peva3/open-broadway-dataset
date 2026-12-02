@@ -375,6 +375,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Ashford"
+      person_id: "93704"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -414,8 +420,40 @@ people:
       role: "Bow Music Orchestration"
       name: "Michael Gibson"
       person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Orchestration for \"Manhattan\" by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Bow Music Orchestration by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Conductor"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jan Rosenberg"
+      person_id: "52429"
     - department: "writing"
       role: "bookwriter"
+      name: "Joseph Dougherty"
+      person_id: "59551"
+    - department: "writing"
+      role: "Book Writer"
       name: "Joseph Dougherty"
       person_id: "59551"
     - department: "direction"
@@ -478,6 +516,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Thommie Walsh"
+      person_id: "104833"
     - department: "design"
       role: "hair designer"
       name: "Angela Gari"
@@ -562,6 +604,26 @@ people:
       role: "Assistant Sound Design"
       name: "Thom Mohrman"
       person_id: "104312"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Angela Gari"
+      person_id: "4952"
   producers:
     - role: "producer (in association with)"
       name: "ATT: OnStage ®"
@@ -720,7 +782,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Susan Lorentsen"
-      person_id: "pbp-susanlorentsen"
+      person_id: "ibdbp-susanlorentsen"
       chair: null
     - instrument: "Violin"
       performer: "Janine Kam-Lal"
@@ -745,6 +807,14 @@ people:
     - instrument: "Woodwinds"
       performer: "Ken Hitchcock"
       person_id: "63166"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lawrence Lunetta"
+      person_id: "ibdbp-lawrencelunetta"
+      chair: null
+    - instrument: "Violin"
+      performer: "Belinda Whitney Barratt"
+      person_id: "9026"
       chair: null
   replacements: []
   guest_appearances: []
@@ -976,10 +1046,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1072,6 +1142,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Rookie Carroca | Alan Muraoka | Understudy/Swing |
 | Swing | Amiee Turner | Understudy/Swing |
 | Swing | Rob Ashford | Understudy/Swing |
+| Understudy/Swing | Robert Ashford | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1085,10 +1156,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jan Rosenberg |
 | Bow Music Orchestration | Michael Gibson |
+| Bow Music Orchestration by | Michael Gibson |
+| Composer | Stephen Flaherty |
+| Conductor | Ted Sperling |
+| Lyricist | Lynn Ahrens |
 | Music Orchestrations | Michael Starobin |
 | Musical Director | Ted Sperling |
 | Orchestration for "Manhattan" | Danny Troob |
+| Orchestration for "Manhattan" by | Danny Troob |
+| Orchestrator | Michael Starobin |
 | composer | Stephen Flaherty |
 | dance music arranger | Wally Harper |
 | lyricist | Lynn Ahrens |
@@ -1106,6 +1184,7 @@ No guest appearances recorded.
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Thomas Cott |
 | LCT Director of Musical Theater | Ira Weitzman |
+| Musical Staging | Thommie Walsh |
 | associate choreographer | Robin Black |
 | choreographer (musical staging) | Thommie Walsh |
 | director | Ron Lagomarsino |
@@ -1124,10 +1203,15 @@ No guest appearances recorded.
 | Assistant Sound Design | Thom Mohrman |
 | Associate Lighting Design | Peggy Eisenhauer |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant costume designer | Lauren Press |
 | assistant scenic designer | Larry Gruber |
 | assistant sound designer | Thom Mohrman |
@@ -1179,9 +1263,9 @@ No guest appearances recorded.
 | Keyboard | Jan Rosenberg, Joseph Thalken |
 | Percussion | Larry Spivack |
 | Trombone | Jack Schatz, Sonny Russo |
-| Trumpet | Darryl Shaw, Larry Lunetta, Phil Granger |
+| Trumpet | Darryl Shaw, Larry Lunetta, Lawrence Lunetta, Phil Granger |
 | Viola | Ruth Siegler |
-| Violin | Belinda Whitney, Janine Kam-Lal, Susan Lorentsen |
+| Violin | Belinda Whitney, Belinda Whitney Barratt, Janine Kam-Lal, Susan Lorentsen |
 | Woodwinds | Alva Hunt, Eugene Scholtens, Ken Hitchcock, Rick Heckman |
 | bass | John Babich |
 | cello | Matthias Naegele |
@@ -1269,6 +1353,7 @@ In the 1950s, Benjy Stone (a Mel Brooks-type) is a sketch writer for a live tele
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Favorite Year (musical)](https://en.wikipedia.org/wiki/My_Favorite_Year_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/my-favorite-year-4699): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

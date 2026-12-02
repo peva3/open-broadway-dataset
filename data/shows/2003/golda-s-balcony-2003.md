@@ -49,6 +49,10 @@ people:
       role: "Playwright"
       name: "William Gibson"
       person_id: "110677"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "manhattan ensemble theater creative director"
       name: "Kevin J Gillespie"
@@ -67,6 +71,10 @@ people:
       person_id: "84194"
     - department: "direction"
       role: "MET Creative Director"
+      name: "Kevin J Gillespie"
+      person_id: "63648"
+    - department: "direction"
+      role: "Manhattan Ensemble Theater Creative Director"
       name: "Kevin J Gillespie"
       person_id: "63648"
     - department: "design"
@@ -165,6 +173,58 @@ people:
       role: "Assistant Set Designer"
       name: "Heather Dunbar"
       person_id: "44852"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Batwin & Robin Productions, Inc."
+      person_id: "ibdbp-batwinrobinproductionsinc"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Robert Etter"
+      person_id: "94068"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rob White"
+      person_id: "93632"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Scenic Designer and Backdrop Photo"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Trevor McGinness"
+      person_id: "106144"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Eric Suquet"
+      person_id: "31261"
   producers:
     - role: "associate producer"
       name: "Morton Swinsky"
@@ -238,6 +298,9 @@ people:
     - role: "Original Producer"
       name: "Shakespeare &amp; Company"
       person_id: "pbp-shakespeareampcompany"
+    - role: "Producer"
+      name: "Manhattan Ensemble Theatre (David Fishelson, Producer)"
+      person_id: "ibdbp-manhattanensembletheatredavidfishelsonproducer"
   crew:
     - role: "production stage manager"
       name: "Charles M. Turner III"
@@ -309,6 +372,30 @@ people:
       name: "Manhattan Ensemble Theater"
       person_id: "pbp-manhattanensembletheater"
     - role: "MET Marketing Associate"
+      name: "Perrie Samotin"
+      person_id: "88920"
+    - role: "General Manager"
+      name: "Roy Gabay+Theatrical Management"
+      person_id: "96535"
+    - role: "Manhattan Ensemble Theater General Manager"
+      name: "Laura K. von Holt"
+      person_id: "pbp-laurakvonholt"
+    - role: "Manhattan Ensemble Theater Business Manager"
+      name: "Sara S Sahin"
+      person_id: "98659"
+    - role: "Production Manager"
+      name: "Gene O'Donovan"
+      person_id: "38003"
+    - role: "Properties Artisan"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising & Marketing"
+      name: "Manhattan Ensemble Theatre (David Fishelson, Producer)"
+      person_id: "ibdbp-manhattanensembletheatredavidfishelsonproducer"
+    - role: "Manhattan Ensemble Theater Marketing Associate"
       name: "Perrie Samotin"
       person_id: "88920"
   orchestra: []
@@ -769,10 +856,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -834,6 +921,7 @@ No music credits recorded.
 | Assistant Director | Nell Balaban |
 | Director | Scott Schwartz |
 | MET Creative Director | Kevin J Gillespie |
+| Manhattan Ensemble Theater Creative Director | Kevin J Gillespie |
 | assistant director | Nell Balaban |
 | manhattan ensemble theater creative director | Kevin J Gillespie |
 
@@ -841,20 +929,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Trevor McGinness |
 | Assistant Costume Designer | Trevor McGinness |
+| Assistant Scenic Design | Heather Dunbar |
+| Assistant Scenic Designer and Backdrop Photo | Donyale Werle |
 | Assistant Set Designer | Heather Dunbar |
 | Assistant Set Designer and Backdrop Photo | Donyale Werle |
+| Associate Lighting Design | Rob White |
 | Associate Lighting Designer | Rob White |
+| Associate Projection Design | Eric Suquet |
 | Associate Projection Designer | Eric Suquet |
+| Associate Scenic Design | Todd Potter |
 | Associate Set Designer | Todd Potter |
-| Associate Sound Design | Robert Kaplowitz |
+| Associate Sound Design | Robert Etter, Robert Kaplowitz |
 | Associate Sound Designer | Robert Etter |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Golda Meir Makeup | John Caglione Jr. |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
+| Projection Designer | Batwin & Robin Productions, Inc. |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | Video and Projection Design | batwin + robin productions |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant scenic designer | Donyale Werle |
 | associate lighting designer | Rob White |
 | associate projection designer | Eric Suquet |
@@ -873,7 +973,7 @@ No music credits recorded.
 | Associate Producer | Dede Harris, James E. Sparnon, Lynne Peyser, Morton Swinsky, Ruth Hendel, Sandra Garner, Sharon Karmazin, Stephen Herman, Zev Guber |
 | MET Producer | David Fishelson |
 | Original Producer | Shakespeare &amp; Company |
-| Producer | Cheryl Milstein, Cindy Benjamin, David Steiner, Jerome L. Stern, Jerry Benjamin, Manhattan Ensemble Theater, Philip Milstein, Randall L Wreghitt, Roy Gabay, Sylvia Steiner |
+| Producer | Cheryl Milstein, Cindy Benjamin, David Steiner, Jerome L. Stern, Jerry Benjamin, Manhattan Ensemble Theater, Manhattan Ensemble Theatre (David Fishelson, Producer), Philip Milstein, Randall L Wreghitt, Roy Gabay, Sylvia Steiner |
 | associate producer | Morton Swinsky |
 | producer | Randall L Wreghitt |
 | producer (original producer) | Shakespeare  Company |
@@ -882,15 +982,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | Manhattan Ensemble Theater |
+| Advertising & Marketing | Manhattan Ensemble Theater, Manhattan Ensemble Theatre (David Fishelson, Producer) |
 | Company Manager | Cheryl Dennis |
-| General Manager | Roy Gabay |
+| General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
 | MET Business Manager | Sara S Sahin |
 | MET General Manager | Laura K. von Holt |
 | MET Marketing Associate | Perrie Samotin |
-| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Rick Miramontez, Tom D'Ambrosio |
+| Manhattan Ensemble Theater Business Manager | Sara S Sahin |
+| Manhattan Ensemble Theater General Manager | Laura K. von Holt |
+| Manhattan Ensemble Theater Marketing Associate | Perrie Samotin |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez, Tom D'Ambrosio |
+| Production Manager | Gene O'Donovan |
 | Production Stage Manager | Charles M. Turner III |
-| Properties Artisan | Kathy FabianPropstar |
+| Properties Artisan | Kathy Fabian, Kathy FabianPropstar |
 | Wardrobe Supervisor | Trevor McGinness |
 | advertising & marketing | Manhattan Ensemble Theatre |
 | company manager | Cheryl Dennis |
@@ -977,6 +1081,7 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Golda's Balcony](https://en.wikipedia.org/wiki/Golda%27s_Balcony) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/goldas-balcony-13535): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

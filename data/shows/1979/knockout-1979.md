@@ -222,6 +222,22 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
   producers:
     - role: "producer"
       name: "Bill Sargent"
@@ -284,6 +300,15 @@ people:
     - role: "Advertising"
       name: "Diener / Hauser / Bates &amp; Co., Inc."
       person_id: "pbp-dienerhauserbatesampcoinc"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Advertising"
+      name: "Diener / Hauser / Bates & Co., Inc."
+      person_id: "ibdbp-dienerhauserbatescoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -435,9 +460,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Jane Greenwood |
 | hair designer | Phyllis Della |
 | lighting designer | Neil Peter Jampolis |
@@ -456,12 +485,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
+| Advertising | Diener / Hauser / Bates & Co., Inc., Diener / Hauser / Bates &amp; Co., Inc. |
 | Assistant Stage Manager | Brad Gordon, Shyler Nepveux |
 | Company Manager | Steven Suskin |
 | General Manager | Soloway  Francis |
 | General Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Press | Louise Weiner Ment |
+| Press Representative | Louise Weiner Ment, Patricia McLean Krawitz |
 | Production Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Shyler Nepveux |
@@ -520,4 +550,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/knockout-3943): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

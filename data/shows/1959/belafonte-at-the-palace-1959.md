@@ -37,16 +37,64 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vocal Quartet"
+      performer: "Sherman Sneed"
+      person_id: "99799"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Quartet"
+      performer: "Billy Stewart"
+      person_id: "ibdbp-billystewart"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Quartet"
+      performer: "Roy Thompson"
+      person_id: "96639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocal Quartet"
+      performer: "Ned Wright"
+      person_id: "84073"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Robert Corman"
+      person_id: "ibdbp-robertcorman"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Corman"
+      person_id: "ibdbp-robertcorman"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Corman"
+      person_id: "ibdbp-robertcorman"
+    - department: "direction"
+      role: "Director"
+      name: "Ralph Alswang"
+      person_id: "90994"
     - department: "design"
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -56,7 +104,13 @@ people:
     - role: "Producer"
       name: "Harry Belafonte"
       person_id: "43752"
-  crew: []
+  crew:
+    - role: "Company Manager"
+      name: "Carson Harris"
+      person_id: "ibdbp-carsonharris"
+    - role: "Production Stage Manager"
+      name: "Charles Colman"
+      person_id: "16102"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -100,7 +154,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -143,6 +196,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Harry Belafonte |
+| Vocal Quartet | Ned Wright |
+| Vocal Quartet | Roy Thompson |
+| Vocal Quartet | Sherman Sneed |
+| Vocal Quartet | Billy Stewart |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -160,17 +217,24 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Music orchestrated by | Robert Corman |
+| Musical Director | Robert Corman |
+| Vocal arrangements by | Robert Corman |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Ralph Alswang |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -182,7 +246,10 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | Carson Harris |
+| Production Stage Manager | Charles Colman |
 
 ## Orchestra
 
@@ -213,7 +280,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -225,3 +291,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/belafonte-at-the-palace-2826): opening-night credits, orchestra and understudies.

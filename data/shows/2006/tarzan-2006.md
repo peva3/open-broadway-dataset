@@ -359,6 +359,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Terk"
+      performer: "Chester Gregory II"
+      person_id: "ibdbp-chestergregoryii"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Kerchak; Professor Porter"
       performer: "Darrin Baker"
@@ -450,6 +457,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Angela Phillips"
+      person_id: "4980"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane Porter"
+      performer: "Celina Carvajal"
+      person_id: "15742"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ven Daniel"
+      person_id: "pbp-vendaniel"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alayna Gallo"
+      person_id: "pbp-alaynagallo"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeslyn Kelly"
+      person_id: "55065"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Allison Thomas Lee"
+      person_id: "pbp-allisonthomaslee"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marlyn Ortiz"
+      person_id: "74897"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael James Scott"
+      person_id: "78809"
+      covers: null
+      start: null
+      end: null
+    - character: "Kerchak, Professor Porter"
+      performer: "Christopher Carl"
+      person_id: "pbp-christophercarl"
+      covers: null
+      start: null
+      end: null
+    - character: "Kala"
+      performer: "Andrea Dora"
+      person_id: "4573"
+      covers: null
+      start: null
+      end: null
+    - character: "Tarzan"
+      performer: "Nicholas Rodriguez"
+      person_id: "pbp-nicholasrodriguez"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -485,6 +558,22 @@ people:
       role: "Vocal Arrangements"
       name: "Paul Bogaev"
       person_id: "87468"
+    - department: "music"
+      role: "Composer"
+      name: "Phil Collins"
+      person_id: "89557"
+    - department: "music"
+      role: "Lyricist"
+      name: "Phil Collins"
+      person_id: "89557"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Paul Bogaev"
+      person_id: "87468"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jim Abbott"
+      person_id: "55429"
     - department: "writing"
       role: "bookwriter"
       name: "David Henry Hwang"
@@ -497,6 +586,10 @@ people:
       role: "source material (based on screenplay)"
       name: "Noni White"
       person_id: "85159"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "director"
       name: "Bob Crowley"
@@ -665,6 +758,66 @@ people:
       role: "Assistant Sound Designer"
       name: "Jeremy Lee"
       person_id: "54741"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mary Nemecek Peterson"
+      person_id: "76142"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Make-Up Design Assistant"
+      name: "Angela Johnson"
+      person_id: "4961"
   producers:
     - role: "associate producer"
       name: "Marshall B Purdy"
@@ -684,6 +837,9 @@ people:
     - role: "Associate Producer"
       name: "Marshall B Purdy"
       person_id: "74969"
+    - role: "Producer"
+      name: "Disney Theatrical Productions (under the direction of Thomas Schumacher)"
+      person_id: "ibdbp-disneytheatricalproductionsunderthedirectionofthomasschumach"
   crew:
     - role: "assistant stage manager"
       name: "Allison A Lee"
@@ -760,6 +916,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Allison A Lee"
       person_id: "3856"
+    - role: "Automation by"
+      name: "Foy Inventerprise, Inc"
+      person_id: "ibdbp-foyinventerpriseinc"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "flutes"
       performer: "Anders Bostrom"
@@ -868,6 +1036,14 @@ people:
     - instrument: "Trumpet"
       performer: "Tony Kadleck"
       person_id: "105910"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "James Abbott"
+      person_id: "51145"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Anthony Kadleck"
+      person_id: "6193"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1439,6 +1615,7 @@ No pre-Broadway engagement recorded.
 | Snipes; Ensemble | Horace V Rogers |
 | Tarzan | Josh Strickland |
 | Terk | Chester Gregory |
+| Terk | Chester Gregory II |
 | Unnamed role | Donnie R Keshawarz |
 | Unnamed role | Alex Rutherford |
 | Unnamed role | Dwayne Clark |
@@ -1457,10 +1634,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Jane Porter | Celina Carvajal | Understudy/Swing |
 | Jane Porter | Lena Hall | Understudy/Swing |
 | Jane Porter | Niki Scalera | Understudy/Swing |
+| Kala | Andrea Dora | Understudy/Swing |
 | Kala | Kearran Giovanni | Understudy/Swing |
 | Kerchak | Horace V Rogers | Understudy/Swing |
+| Kerchak, Professor Porter | Christopher Carl | Understudy/Swing |
 | Kerchak; Mr. Clayton; Professor Porter | Michael Hollick | Understudy/Swing |
 | Kerchak; Professor Porter | Darrin Baker | Understudy/Swing |
 | Swing | Veronica deSoyza | Understudy/Swing |
@@ -1471,7 +1651,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Tarzan; Mr. Clayton | Joshua Kobak | Understudy/Swing |
 | Swing; Terk | Nick Sanchez | Understudy/Swing |
 | Tarzan | Kevin Massey | Understudy/Swing |
+| Tarzan | Nicholas Rodriguez | Understudy/Swing |
 | Terk | Dwayne Clark | Understudy/Swing |
+| Understudy/Swing | Angela Phillips | Understudy/Swing |
+| Understudy/Swing | Jeslyn Kelly | Understudy/Swing |
+| Understudy/Swing | Marlyn Ortiz | Understudy/Swing |
+| Understudy/Swing | Michael James Scott | Understudy/Swing |
+| Understudy/Swing | Alayna Gallo | Understudy/Swing |
+| Understudy/Swing | Allison Thomas Lee | Understudy/Swing |
+| Understudy/Swing | Ven Daniel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1509,10 +1697,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Ethan Popp |
+| Composer | Phil Collins |
 | Conductor | Jim Abbott |
+| Lyricist | Phil Collins |
 | Music Director | Jim Abbott |
+| Musical Director | Jim Abbott |
 | Orchestrator | Doug Besterman |
 | Vocal Arrangements | Paul Bogaev |
+| Vocal arrangements by | Paul Bogaev |
 | conductor | Jim Abbott |
 | lyricist | Phil Collins |
 | orchestrator | Doug Besterman |
@@ -1537,21 +1729,36 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Aerial Designer | Angela Phillips |
+| Assistant Costume Design | Daryl Stone |
 | Assistant Costume Designer | Daryl A Stone |
+| Assistant Lighting Design | Aaron Spivey |
 | Assistant Lighting Designer | Aaron Spivey |
+| Assistant Scenic Design | Frank McCullough |
 | Assistant Scenic Designer | Frank McCullough |
+| Assistant Sound Design | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
+| Associate Costume Design | Mary Nemecek Peterson |
 | Associate Costume Designer | Mary Nemecek Peterson |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design | Brian Webb |
 | Associate Scenic Designer | Brian Webb |
+| Associate Sound Design | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | Naomi Donne |
+| Make-Up Design Assistant | Angela Johnson |
+| Make-up Designer | Naomi Donne |
 | Scenic Design | Bob Crowley |
 | Scenic Design Associate | Rosalind Coombes |
+| Scenic Designer | Bob Crowley |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | aerial designer | Pichón Baldinu |
 | assistant aerial designer | Angela Phillips |
 | assistant costume designer | Daryl Stone |
@@ -1575,7 +1782,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Marshall B Purdy |
 | Music Producer | Paul Bogaev |
-| Producer | Disney Theatrical Productions |
+| Producer | Disney Theatrical Productions, Disney Theatrical Productions (under the direction of Thomas Schumacher) |
 | associate producer | Marshall B Purdy |
 | music producer | Paul Bogaev |
 | producer and president, disney theatrical group | Thomas Schumacher |
@@ -1584,14 +1791,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Allison A Lee, Julia P Jones, Robert M Armitage, Tanya Gillette |
 | Associate Company Manager | Eduardo Castro |
-| Casting | Bernard Telsey |
+| Automation by | Foy Inventerprise, Inc |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Randy Meyer |
 | General Press Representative | Aperture Public Relations |
 | Press Assistant | Matt Ross |
-| Press Representative | Chris Boneau, Jim Byk, Juliana Hannett, Matt Polk |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Juliana Hannett, Matt Polk |
 | Production Stage Manager | Clifford Schwartz, Frank Lombardi |
 | Stage Manager | Frank Lombardi, Kenneth J McGee |
 | advertising | Inc. Serino Coyne |
@@ -1612,13 +1820,13 @@ No guest appearances recorded.
 | Flutes | Anders Bostrom |
 | French Horn | Theresa MacDonnell |
 | Guitar | JJ McGeehan |
-| Keyboard 1 | Jim Abbott |
+| Keyboard 1 | James Abbott, Jim Abbott |
 | Keyboard 2 | Ethan Popp |
 | Keyboard 3 | Martyn Axe |
 | Percussion | Javier Diaz, Roger Squitero |
 | Reeds | Charles Pillow |
 | Trombone | Bruce Eidem |
-| Trumpet | Tony Kadleck |
+| Trumpet | Anthony Kadleck, Tony Kadleck |
 | bass | Hugh Mason |
 | cello | Jeanne LeBlanc |
 | drums | Gary Seligson |
@@ -1728,5 +1936,6 @@ Tarzan approaches Jane and Porter, announcing his intention to leave the jungle 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tarzan (musical)](https://en.wikipedia.org/wiki/Tarzan_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tarzan-richard-rodgers-theatre-vault-0000003066): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tarzan-405840): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

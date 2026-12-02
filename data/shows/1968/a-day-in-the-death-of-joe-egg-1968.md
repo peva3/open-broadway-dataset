@@ -157,6 +157,14 @@ people:
       role: "Incidental Music"
       name: "Andy Park"
       person_id: "pbp-andypark"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Andy Park"
+      person_id: "pbp-andypark"
+    - department: "music"
+      role: "Conductor"
+      name: "Billy Dennison"
+      person_id: "11502"
     - department: "writing"
       role: "playwright"
       name: "Peter Nichols"
@@ -185,6 +193,10 @@ people:
       role: "Lighting Design"
       name: "Lloyd Burlingame"
       person_id: "68218"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
   producers:
     - role: "producer"
       name: "Memorial Ltd"
@@ -204,6 +216,9 @@ people:
     - role: "Original Producer"
       name: "The+Glasgow+Citizens'+Theatre"
       person_id: "103776"
+    - role: "Producer"
+      name: "Memorial Ltd. (Michael Medwin, founder)"
+      person_id: "ibdbp-memorialltdmichaelmedwinfounder"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -256,6 +271,15 @@ people:
     - role: "General Manager"
       name: "George Thorn"
       person_id: "39476"
+    - role: "Company Manager"
+      name: "Leonard Mulhern"
+      person_id: "66424"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Press Assistant"
+      name: "Cheryl Sue Dolby"
+      person_id: "17516"
   orchestra:
     - instrument: "Piano"
       performer: "Billy Dennison"
@@ -396,7 +420,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Billy Dennison |
 | Incidental Music | Andy Park |
+| Incidental music by | Andy Park |
 | conductor | Billy Dennison |
 
 ## Direction and Choreography
@@ -411,6 +437,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lloyd Burlingame |
+| Lighting Designer | Lloyd Burlingame |
 | lighting designer | Lloyd Burlingame |
 | production designer | Robin Pidcock |
 
@@ -419,7 +446,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The+Glasgow+Citizens'+Theatre |
-| Producer | Henry Fownes, Joseph Cates, Memorial Ltd |
+| Producer | Henry Fownes, Joseph Cates, Memorial Ltd, Memorial Ltd. (Michael Medwin, founder) |
 | producer | Memorial Ltd |
 | producer (original producer) | The+Glasgow+Citizens'+Theatre |
 
@@ -427,10 +454,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Company Manager | Leonard A Mulhern |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Company Manager | Leonard A Mulhern, Leonard Mulhern |
 | General Manager | Bill Levine, George Thorn, Robert Weiner |
 | General Press Representative | Carl Samrock, Max Eisen |
+| Press Assistant | Cheryl Sue Dolby |
 | Press Representative | Jeanne Gibson Merrick |
 | Production Stage Manager | Ben Janney |
 | Stage Manager | Nelle Nugent |
@@ -491,3 +519,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in the Death of Joe Egg](https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-day-in-the-death-of-joe-egg-brooks-atkinson-theatre-vault-0000008049): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-day-in-the-death-of-joe-egg-3120): opening-night credits, orchestra and understudies.

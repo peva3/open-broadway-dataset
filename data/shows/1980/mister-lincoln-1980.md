@@ -77,6 +77,18 @@ people:
       role: "Lighting Design"
       name: "Allan Stichbury"
       person_id: "3718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David L Lovett"
+      person_id: "21945"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David L Lovett"
+      person_id: "21945"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allan Stichbury"
+      person_id: "3718"
   producers:
     - role: "producer"
       name: "David Susskind"
@@ -90,6 +102,9 @@ people:
     - role: "Producer"
       name: "The Citadel Theatre"
       person_id: "pbp-thecitadeltheatre"
+    - role: "Producer"
+      name: "The Citadel Theatre (Joseph Shoctor, Founder)"
+      person_id: "ibdbp-thecitadeltheatrejosephshoctorfounder"
   crew:
     - role: "press representative"
       name: "Frank Goodman"
@@ -233,8 +248,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David L Lovett |
+| Costume Designer | David L Lovett |
 | Lighting Design | Allan Stichbury |
+| Lighting Designer | Allan Stichbury |
 | Scenic Design | David L Lovett |
+| Scenic Designer | David L Lovett |
 | lighting designer | Allan Stichbury |
 | scenic designer | David L Lovett |
 
@@ -242,7 +260,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | David Susskind, Isobel Robins, The Citadel Theatre |
+| Producer | David Susskind, Isobel Robins, The Citadel Theatre, The Citadel Theatre (Joseph Shoctor, Founder) |
 | producer | David Susskind |
 
 ## Stage Crew
@@ -302,3 +320,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mister-lincoln-3687): opening-night credits, orchestra and understudies.

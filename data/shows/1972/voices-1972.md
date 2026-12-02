@@ -158,6 +158,30 @@ people:
       role: "Make-Up Design"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Teiji Ito"
+      person_id: "103375"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "Jerry Schlossberg"
@@ -219,7 +243,7 @@ people:
       person_id: "78696"
     - role: "Advertising"
       name: "Willson / Frissora, Inc."
-      person_id: "pbp-willsonfrissorainc"
+      person_id: "ibdbp-willsonfrissorainc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,11 +367,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Make-Up Design | Ted Azar |
+| Make-up Designer | Ted Azar |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | Sound Design | Teiji Ito |
+| Sound Designer | Teiji Ito |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jo Mielziner |
 | make-up designer | Ted Azar |
@@ -423,3 +453,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/voices-3526): opening-night credits, orchestra and understudies.

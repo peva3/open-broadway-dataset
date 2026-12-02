@@ -92,6 +92,10 @@ people:
       role: "Playwright"
       name: "Martin McDonagh"
       person_id: "75316"
+    - department: "writing"
+      role: "Writer"
+      name: "Martin McDonagh"
+      person_id: "75316"
     - department: "direction"
       role: "director"
       name: "Garry Hynes"
@@ -100,6 +104,10 @@ people:
       role: "Director"
       name: "Garry Hynes"
       person_id: "37653"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Maureen Hughes"
+      person_id: "77070"
     - department: "design"
       role: "costume designer"
       name: "Francis O'Connor"
@@ -146,6 +154,30 @@ people:
       person_id: "73870"
     - department: "design"
       role: "Assistant Set Designer"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Assistant Scenic Design"
       name: "Peter R Feuchtwanger"
       person_id: "89389"
   producers:
@@ -272,13 +304,31 @@ people:
       person_id: "1156"
     - role: "Press Representative"
       name: "James Sapp"
-      person_id: "pbp-jamessapp"
+      person_id: "ibdbp-jamessapp"
     - role: "Marketing"
       name: "Pro-Marketing"
       person_id: "pbp-promarketing"
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Stage Manager"
+      name: "Dan da Silva"
+      person_id: "20776"
+    - role: "U.S. Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "U.S. Casting by"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Advertising"
+      name: "Grey Advertising"
+      person_id: "42108"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -450,10 +500,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -521,6 +571,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Maureen Hughes |
 | Director | Garry Hynes |
 | director | Garry Hynes |
 
@@ -528,12 +579,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Peter R Feuchtwanger |
 | Assistant Set Designer | Peter R Feuchtwanger |
+| Associate Lighting Design | Marilyn Rennagel |
 | Associate Lighting Designer | Marilyn Rennagel |
 | Costume Design | Francis O'Connor |
+| Costume Designer | Francis O'Connor |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Francis O'Connor |
+| Scenic Designer | Francis O'Connor |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | assistant scenic designer | Peter R Feuchtwanger |
 | associate lighting designer | Marilyn Rennagel |
 | costume designer | Francis O'Connor |
@@ -557,16 +614,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Advertising, Grey Entertainment, Inc. |
 | Casting | Maureen Hughes |
 | General Manager | Steven M Levy, Victoria Stevenson |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Pro-Marketing |
-| Press Representative | Adrian Bryan Brown, Chris Boneau, James Sapp, Susanne Tighe |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Chris Boneau, James Sapp, Susanne Tighe |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Matthew Silver |
-| Stage Manager | Daniel Da Silva |
-| U.S. Casting | Telsey + Company |
+| Stage Manager | Dan da Silva, Daniel Da Silva |
+| U.S. Casting | Bernard Telsey Casting, Inc., Telsey + Company |
+| U.S. Casting by | Bernard Telsey Casting, Inc. |
 | advertising | Grey Advertising |
 | casting | Maureen Hughes |
 | general manager | Victoria Stevenson |
@@ -642,6 +700,7 @@ Girleen, a young lady who briefly appears earlier in the story to sell poteen to
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lonesome West](https://en.wikipedia.org/wiki/The_Lonesome_West) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-lonesome-west-7303): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

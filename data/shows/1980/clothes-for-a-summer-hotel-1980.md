@@ -271,6 +271,10 @@ people:
       role: "Incidental Music"
       name: "Michael Valenti"
       person_id: "79256"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael Valenti"
+      person_id: "79256"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -321,6 +325,26 @@ people:
       person_id: "1804"
     - department: "design"
       role: "Miss Page's Hairstyles"
+      name: "Michael Heller"
+      person_id: "pbp-michaelheller"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Alan Schubert"
+      person_id: "1927"
+    - department: "design"
+      role: "Miss Page's Hairstyles by"
       name: "Michael Heller"
       person_id: "pbp-michaelheller"
   producers:
@@ -388,6 +412,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "James Sapp"
+      person_id: "ibdbp-jamessapp"
+    - role: "Press Representative"
+      name: "Clarence Allsopp"
+      person_id: "ibdbp-clarenceallsopp"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -533,6 +566,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Michael Valenti |
+| Incidental music by | Michael Valenti |
 | composer (incidental music) | Michael Valenti |
 
 ## Direction and Choreography
@@ -547,10 +581,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Alan E Schubert |
+| Hair Designer | Alan Schubert |
 | Lighting Design | Marilyn Rennagel |
+| Lighting Designer | Marilyn Rennagel |
 | Miss Page's Hairstyles | Michael Heller |
+| Miss Page's Hairstyles by | Michael Heller |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Theoni V Aldredge |
 | hair designer | Alan Schubert |
 | lighting designer | Marilyn Rennagel |
@@ -568,13 +607,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Scott Palmer |
 | Casting | Marjorie Martin |
 | Company Manager | John Larson |
 | General Manager | Victor Samrock |
 | General Press Representative | Betty Lee Hunt, Maria Cristina Pucci |
-| Press Representative | Jim Sapp |
+| Press Representative | Clarence Allsopp, James Sapp, Jim Sapp |
 | Production Stage Manager | Robert L Borod |
 | Stage Manager | John Handy |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -630,3 +669,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Clothes for a Summer Hotel](https://en.wikipedia.org/wiki/Clothes_for_a_Summer_Hotel) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/clothes-for-a-summer-hotel-3692): opening-night credits, orchestra and understudies.

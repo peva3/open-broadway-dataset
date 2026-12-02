@@ -330,6 +330,10 @@ people:
       role: "Playwright"
       name: "Sophie Treadwell"
       person_id: "100630"
+    - department: "writing"
+      role: "Writer"
+      name: "Sophie Treadwell"
+      person_id: "100630"
     - department: "direction"
       role: "producer (managing director, roundabout theatre company)"
       name: "Harold Wolpert"
@@ -396,6 +400,14 @@ people:
       person_id: "41875"
     - department: "direction"
       role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sam Pinkleton"
+      person_id: "98172"
+    - department: "direction"
+      role: "Founding Director"
       name: "Gene Feist"
       person_id: "37932"
     - department: "design"
@@ -466,6 +478,46 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Alex Mannix"
       person_id: "pbp-alexmannix"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Matt Tierney"
+      person_id: "76635"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tiffany Hicks"
+      person_id: "104887"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan F Adamson"
+      person_id: "32704"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -528,6 +580,27 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "\"Machinal\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Assistant Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -804,10 +877,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -911,8 +984,10 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Osheen Jones |
 | Assistant to the Choreographer | Amanda Chambers |
+| Choreographer | Sam Pinkleton |
 | Choreography | Sam Pinkleton |
 | Director | Lyndsey Turner |
+| Founding Director | Gene Feist |
 | Roundabout Adams Associate Artistic Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Managing Director | Greg Backstrom |
@@ -933,14 +1008,24 @@ No music credits recorded.
 | --- | --- |
 | Assistant to the Costume Designer | Isabelle Coler, Lillian Kingery, Robert Croghan |
 | Assistant to the Lighting Designer | Alex Mannix |
+| Associate Costume Design | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Design | Tess James |
 | Associate Lighting Designer | Tess James |
+| Associate Scenic Design | Evan F Adamson |
 | Associate Set Designer | Evan Adamson |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
 | Make-up Design | Tiffany Hicks |
+| Make-up Designer | Tiffany Hicks |
+| Scenic Designer | Es Devlin |
 | Sound Design | Matt Tierney |
+| Sound Designer | Matt Tierney |
 | Wig and Hair Design | Paul Huntley |
 | costume designer | Michael Krass |
 | lighting designer | Jane Cox |
@@ -959,14 +1044,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Machinal" General Manager | Denise Cooper |
 | <i>Machinal</i> General Manager | Denise Cooper |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Mark Dobrow |
 | Associate General Manager | Maggie Cantrick |
-| Casting | Carrie Gardner, Jim Carnahan |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Carly DiFulvio Allen |
 | General Press Representative | Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann |
+| Press Representative | Jessica Johnson, Layne McNish, Matt Polk, Michelle Bergmann, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Beverly Jenkins |
 | Props Supervisor | Buist Bickley |
 | Roundabout General Manager | Sydney Beers |
@@ -1045,6 +1133,7 @@ A young woman works as a low-level stenographer and lives with her mother. She f
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Machinal](https://en.wikipedia.org/wiki/Machinal) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/machinal-american-airlines-theatre-vault-0000014018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/machinal-494821): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

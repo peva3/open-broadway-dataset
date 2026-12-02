@@ -394,6 +394,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Marcello Gamboa"
+      person_id: "ibdbp-marcellogamboa"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Comrade Charlotte"
       performer: "Elaine Cancilla"
@@ -482,12 +489,32 @@ people:
       role: "Music Orchestrator"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Lester Atwell"
       person_id: "66805"
     - department: "writing"
       role: "bookwriter"
+      name: "Robert Russell"
+      person_id: "94762"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "Robert Russell"
       person_id: "94762"
     - department: "direction"
@@ -681,6 +708,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Neil J Schwartz |
 | Dancer | Phyllis Wallach |
 | Dancer | Robert Fitch |
+| Dancer | Marcello Gamboa |
 | Dancer; Maggie | Elaine Cancilla |
 | Dancer; Seventh man | Robert Fitch |
 | Elsa | Stephanie Hill |
@@ -736,7 +764,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Kander |
+| Lyricist | Fred Ebb |
 | Music Orchestrator | Don Walker |
+| Music orchestrated by | Don Walker |
 | Musical Director | Harold Hastings |
 | composer | John Kander |
 | lyricist | Fred Ebb |
@@ -834,4 +865,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/flora-the-red-menace-alvin-theatre-vault-0000000893): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/flora-the-red-menace-3242): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -527,6 +527,22 @@ people:
       role: "Vocal Arrangements"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Composer"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "music"
+      role: "Lyricist"
+      name: "Walter Marks"
+      person_id: "109190"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Mort Lindsey"
+      person_id: "81902"
     - department: "writing"
       role: "bookwriter"
       name: "Ernest Kinoy"
@@ -535,6 +551,10 @@ people:
       role: "source material (based on stories)"
       name: "Joseph Mitchell"
       person_id: "59860"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ernest Kinoy"
+      person_id: "31524"
     - department: "direction"
       role: "choreographer"
       name: "Peter Gennaro"
@@ -551,6 +571,10 @@ people:
       role: "Assistant Choreographer"
       name: "Wallace Seibert"
       person_id: "108849"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Wally Seibert"
+      person_id: "108882"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -569,6 +593,18 @@ people:
       person_id: "36774"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -873,9 +909,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Walter Marks |
+| Lyricist | Walter Marks |
 | Music Orchestrations | Mort Lindsey |
+| Music orchestrated by | Mort Lindsey |
 | Musical Director | Lehman Engel |
 | Vocal Arrangements | Lehman Engel |
+| Vocal arrangements by | Lehman Engel |
 | composer | Walter Marks |
 | dance music arranger | Richard De+Benidictis |
 | orchestrator | Mort Lindsey |
@@ -885,7 +925,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Wallace Seibert |
+| Assistant Choreographer | Wallace Seibert, Wally Seibert |
 | Director | Lawrence Kasha |
 | assistant choreographer | Wally Seibert |
 | choreographer | Peter Gennaro |
@@ -895,8 +935,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Freddy Wittop |
 | lighting designer | Peggy Clark |
 
@@ -983,4 +1026,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bajour (musical)](https://en.wikipedia.org/wiki/Bajour_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bajour-2838): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

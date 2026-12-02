@@ -537,6 +537,26 @@ people:
       role: "Music Continuity and Additional Orchestrations"
       name: "John Mauceri"
       person_id: "58079"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Wilbur"
+      person_id: "93263"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music continuity and additional orchestrations by"
+      name: "John Mauceri"
+      person_id: "58079"
+    - department: "music"
+      role: "Livent Senior Music Supervisor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -577,6 +597,18 @@ people:
       role: "Production & Technical Director"
       name: "Don Finlayson"
       person_id: "23960"
+    - department: "direction"
+      role: "Production and Technical Director"
+      name: "Don Finlayson"
+      person_id: "23960"
+    - department: "direction"
+      role: "Livent Senior Resident Director"
+      name: "Anne Allan"
+      person_id: "pbp-anneallan"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Arthur Masella"
+      person_id: "7174"
     - department: "design"
       role: "hair designer"
       name: "Bobby H Grayson"
@@ -637,6 +669,26 @@ people:
       role: "Assistant Hair Design"
       name: "Jean Block"
       person_id: "53445"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "producer"
       name: "Inc. Livent"
@@ -702,6 +754,15 @@ people:
     - role: "Stage Manager"
       name: "Andrew Fenton"
       person_id: "4696"
+    - role: "General Manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "Casting"
+      name: "Arnold Mungioli"
+      person_id: "ibdbp-arnoldmungioli"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "flute"
       performer: "Brian Miller"
@@ -1162,10 +1223,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1287,7 +1348,11 @@ No guest appearances recorded.
 | Associate Conductor | Paul Hostetter |
 | Composer | Leonard Bernstein |
 | Conductor | Eric Stern |
+| Livent Senior Music Supervisor | Jeffrey Huard |
+| Lyricist | Richard Wilbur |
 | Music Continuity and Additional Orchestrations | John Mauceri |
+| Music continuity and additional orchestrations by | John Mauceri |
+| Music orchestrated by | Hershy Kay, Leonard Bernstein |
 | Musical Director | Eric Stern |
 | Musical Supervisor | Eric Stern |
 | Orchestrations | Hershy Kay, Leonard Bernstein |
@@ -1304,9 +1369,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Sherry Gilpin |
+| Assistant to the Director | Arthur Masella |
 | Choreographer | Patricia Birch |
 | Director | Harold Prince |
+| Livent Senior Resident Director | Anne Allan |
 | Production & Technical Director | Don Finlayson |
+| Production and Technical Director | Don Finlayson |
 | assistant to the director | Arthur Masella |
 | choreographer | Patricia Birch |
 | director | Harold Prince |
@@ -1322,9 +1390,14 @@ No guest appearances recorded.
 | Associate Lighting Design | Benjamin Pearcy |
 | Associate Sound Design | Ron Sinko |
 | Costume Design | Judith Dolan |
+| Costume Designer | Judith Dolan |
 | Hair Design | Bobby H Grayson |
+| Hair Designer | Bobby H Grayson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
+| Scenic Designer | Clarke Dunham |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | costume designer | Judith Dolan |
 | hair designer | Bobby H Grayson |
 | lighting designer | Ken Billington |
@@ -1342,13 +1415,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Matthew Aibel, Robbie Young |
 | Associate Company Manager | Ken Davenport |
 | Associate Press Representative | Wayne Wolfe |
-| Casting | Arnold J. Mungioli, Beth Russell |
+| Casting | Arnold J. Mungioli, Arnold Mungioli, Beth Russell |
 | Company Manager | Jim Brandeberry |
-| General Manager | Frank Scardino |
+| General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant |
 | Stage Manager | Andrew Fenton, Bonnie Panson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1470,6 +1543,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candide-4751): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

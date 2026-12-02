@@ -254,6 +254,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Duke of Venice, Montano"
+      performer: "Edwin J McDonough"
+      person_id: "28512"
+      covers: null
+      start: null
+      end: null
+    - character: "Bianca"
+      performer: "Jana Schneider"
+      person_id: "52446"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -263,6 +275,10 @@ people:
       person_id: "100953"
     - department: "music"
       role: "Incidental Music"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
       name: "Stanley Silverman"
       person_id: "100953"
     - department: "writing"
@@ -289,6 +305,10 @@ people:
       role: "Fight Staging"
       name: "BH Barry"
       person_id: "7994"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Elliott Woodruff"
+      person_id: "30093"
     - department: "design"
       role: "scenic designer"
       name: "David Chapman"
@@ -321,6 +341,22 @@ people:
       role: "Hair Design"
       name: "Patrik D Moreton"
       person_id: "87283"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -340,6 +376,9 @@ people:
     - role: "Original Producer"
       name: "The American Shakespeare Theatre"
       person_id: "pbp-theamericanshakespearetheatre"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "stage manager"
       name: "Dianne Trulock"
@@ -401,6 +440,21 @@ people:
     - role: "Advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "General Manager"
+      name: "NAMCO"
+      person_id: "ibdbp-namco"
+    - role: "Production Stage Manager"
+      name: "Thomas Kelly"
+      person_id: "104583"
+    - role: "Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Assistant Stage Manager"
+      name: "Randy Kovitz"
+      person_id: "91377"
+    - role: "Press Representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -551,10 +605,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -622,9 +676,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bianca | Jana Schneider | Understudy/Swing |
 | Brabantio | Harry S Murphy | Understudy/Swing |
 | Cassio; Herald; Roderigo | Bern Sundstedt | Understudy/Swing |
 | Desdemona; Emilia | Ellen Newman | Understudy/Swing |
+| Duke of Venice, Montano | Edwin J McDonough | Understudy/Swing |
 | Duke of Venice; Montano | Robert Ousley | Understudy/Swing |
 | Gentleman of Cyprus; Montano | Randy Kovitz | Understudy/Swing |
 | Gratiano; Lodovico | Kim Bemis | Understudy/Swing |
@@ -650,12 +706,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stanley Silverman |
+| Incidental music by | Stanley Silverman |
 | composer (incidental music) | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Elliott Woodruff |
 | Director | Peter Coe |
 | Fight Staging | BH Barry |
 | assistant to the director | Elliott Woodruff |
@@ -666,9 +724,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Hair Design | Patrik D Moreton |
+| Hair Designer | Patrik D Moreton |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | costume designer | Robert Fletcher |
 | hair designer | Patrik D Moreton |
 | lighting designer | Marc B Weiss |
@@ -679,7 +741,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The American Shakespeare Theatre |
-| Producer | Barry &amp; Fran Weissler |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Don Gregory |
 | producer (in association with) | CBS Video Enterprises |
@@ -690,14 +752,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
-| Assistant Stage Manager | Neil Einleger |
+| Assistant Stage Manager | Neil Einleger, Randy Kovitz |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | James A Gerald |
-| General Manager | National Artists Management Company |
+| General Manager | NAMCO, National Artists Management Company |
 | General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz, Robert Larkin |
-| Production Stage Manager | Thomas A Kelly |
-| Stage Manager | Dianne Trulock |
+| Press Representative | Patricia Krawitz, Robert Larkin, Robert W Larkin |
+| Production Stage Manager | Thomas A Kelly, Thomas Kelly |
+| Stage Manager | Dianne Trulock, Frank Hartenstein |
 | advertising | Hy Jacobs |
 | assistant stage manager | Neil Einleger |
 | casting | Meg Simon |
@@ -779,5 +841,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Othello](https://en.wikipedia.org/wiki/Othello) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/othellobroadway-winter-garden-theatre-1982): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/othello-4160): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

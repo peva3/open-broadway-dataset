@@ -129,6 +129,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Schultz"
+      performer: "Tony Shultz"
+      person_id: "ibdbp-tonyshultz"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Jeff Leff"
       performer: "Ronnie B Baker"
@@ -151,6 +158,12 @@ people:
     - character: "Dan Danger"
       performer: "Tony Schultz"
       person_id: "105963"
+      covers: null
+      start: null
+      end: null
+    - character: "Dan Danger"
+      performer: "Tony Shultz"
+      person_id: "ibdbp-tonyshultz"
       covers: null
       start: null
       end: null
@@ -177,8 +190,32 @@ people:
       role: "Music Orchestrations"
       name: "Fred Thaler"
       person_id: "36664"
+    - department: "music"
+      role: "Composer"
+      name: "Gary William Friedman"
+      person_id: "37785"
+    - department: "music"
+      role: "Lyricist"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Fred Thaler"
+      person_id: "36664"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jimmie Haskell"
+      person_id: "55615"
     - department: "writing"
       role: "bookwriter"
+      name: "Bruce Vilanch"
+      person_id: "13256"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "writing"
+      role: "Book Writer"
       name: "Bruce Vilanch"
       person_id: "13256"
     - department: "direction"
@@ -245,6 +282,30 @@ people:
       role: "Hair Design"
       name: "Joe Tubens"
       person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paramount Sound"
+      person_id: "pbp-paramountsound"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Woolley"
+      person_id: "101610"
   producers:
     - role: "producer"
       name: "Gladys Rackmil"
@@ -261,6 +322,9 @@ people:
     - role: "Producer"
       name: "Barry M Brown"
       person_id: "8562"
+    - role: "Producer"
+      name: "Gladys Rackmil"
+      person_id: "40857"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -310,6 +374,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,10 +497,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -478,6 +548,7 @@ No pre-Broadway engagement recorded.
 | Lila Halliday | Alexis Smith |
 | Robin | Robin Grean |
 | Schultz | Tony Schultz |
+| Schultz | Tony Shultz |
 | Snake | Ronnie B Baker |
 | Wenndy | Wenndy Leigh Mackenzie |
 
@@ -489,6 +560,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Avery; Crystal Mason; Damita; Robin | Wenndy Leigh Mackenzie | Understudy/Swing |
 | Dan Danger | Tony Schultz | Understudy/Swing |
+| Dan Danger | Tony Shultz | Understudy/Swing |
 | Jeff Leff | Ronnie B Baker | Understudy/Swing |
 | Schultz | Jonathan Freeman | Understudy/Swing |
 
@@ -504,7 +576,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Gary William Friedman |
+| Lyricist | Will Holt |
 | Music Orchestrations | Fred Thaler, Jimmie Haskell |
+| Music orchestrated by | Fred Thaler, Jimmie Haskell |
 | Musical Director | Fred Thaler |
 | composer | Gary William Friedman |
 | music arranger | Fred Thaler |
@@ -524,10 +599,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bob Mackie |
+| Costume Designer | Bob Mackie |
 | Hair Design | Joe Tubens |
+| Hair Designer | Joe Tubens |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | Sound Design | Paramount Sound, Steve Woolley |
+| Sound Designer | Paramount Sound, Steve Woolley |
 | costume designer | Bob Mackie |
 | hair designer | Joe Tubens |
 | lighting designer | John Gleason |
@@ -538,7 +618,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry M Brown, Fritz Holt, Gladys Nederlander |
+| Producer | Barry M Brown, Fritz Holt, Gladys Nederlander, Gladys Rackmil |
 | Producers' Associate | Amos Abrams |
 | producer | Gladys Rackmil |
 
@@ -546,11 +626,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Bonnie Walker |
 | Casting | Amos Abrams |
 | Company Manager | Sam Pagliaro |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | General Press Representative | Jan Greenberg, Shirley Herz |
 | Production Stage Manager | Frank Hartenstein |
 | Stage Manager | Charles Collins |
@@ -624,5 +704,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Platinum (musical)](https://en.wikipedia.org/wiki/Platinum_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/platinum-3831): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

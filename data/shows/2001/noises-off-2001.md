@@ -201,6 +201,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Belinda Blair, Dotty Otley, Brooke Ashton"
+      performer: "Kate Gleason"
+      person_id: "62039"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Fellowes, Lloyd Dallas"
+      performer: "James Riordan"
+      person_id: "52091"
+      covers: null
+      start: null
+      end: null
+    - character: "Tim Allgood, Garry Lejeune"
+      performer: "Matthew Schmidt"
+      person_id: "pbp-matthewschmidt"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -286,8 +304,8 @@ people:
       person_id: "33675"
     - department: "design"
       role: "Sound Design"
-      name: "Aura Sound Design, Ltd"
-      person_id: "pbp-aurasounddesignltd"
+      name: "Aura Sound Design, Ltd."
+      person_id: "ibdbp-aurasounddesignltd"
     - department: "design"
       role: "Associate Scenic Designer"
       name: "Paul Weimer"
@@ -308,6 +326,46 @@ people:
       role: "Assistant Costume Designer"
       name: "Robert J Martin"
       person_id: "94291"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Jones"
+      person_id: "94315"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Jones"
+      person_id: "94315"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tim Mitchell"
+      person_id: "104974"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fergus O'Hare"
+      person_id: "33675"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aura Sound Design, Ltd."
+      person_id: "ibdbp-aurasounddesignltd"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,6 +406,12 @@ people:
     - role: "Original Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Associate Producer"
+      name: "Curtis / Johnson"
+      person_id: "ibdbp-curtisjohnson"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -415,6 +479,15 @@ people:
     - role: "Associate Company Manager"
       name: "Stuart Levy"
       person_id: "101849"
+    - role: "Assistant Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -848,10 +921,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -915,11 +988,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Belinda Blair, Dotty Otley, Brooke Ashton | Kate Gleason | Understudy/Swing |
 | Belinda Blair; Dotty Otley | Barbara Sims | Understudy/Swing |
 | Brooke Ashton; Poppy Norton-Taylor | Virginia Louise Smith | Understudy/Swing |
+| Frederick Fellowes, Lloyd Dallas | James Riordan | Understudy/Swing |
 | Frederick Fellowes; Lloyd Dallas | Doug Stender | Understudy/Swing |
 | Frederick Fellowes; Selsdon Mowbray | Ross Bickell | Understudy/Swing |
 | Garry Lejeune; Tim Allgood | Michael Bakkensen | Understudy/Swing |
+| Tim Allgood, Garry Lejeune | Matthew Schmidt | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -957,15 +1033,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert J Martin |
 | Assistant Costume Designer | Robert J Martin |
+| Assistant Scenic Design | Rachel Nemec |
 | Assistant Scenic Designer | Rachel Nemec |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Alexandra Pontone |
 | Associate Lighting Designer | Alexandra Pontone |
+| Associate Scenic Design | Paul Weimer |
 | Associate Scenic Designer | Paul Weimer |
 | Costume Design | Robert Jones |
+| Costume Designer | Robert Jones |
 | Lighting Design | Tim Mitchell |
+| Lighting Designer | Tim Mitchell |
 | Scenic Design | Robert Jones |
-| Sound Design | Aura Sound Design, Ltd, Fergus O'Hare |
+| Scenic Designer | Robert Jones |
+| Sound Design | Aura Sound Design, Ltd., Fergus O'Hare |
+| Sound Designer | Aura Sound Design, Ltd., Fergus O'Hare |
 | assistant costume designer | Robert J Martin |
 | assistant scenic designer | Rachel Nemec |
 | associate costume designer | Scott Traugott |
@@ -979,9 +1064,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | ICT Productions, Pre-Eminence Ltd. |
+| Associate Producer | Curtis / Johnson, ICT Productions, Pre-Eminence Ltd. |
 | Original Producer | National Theatre |
-| Producer | ACT Productions, ATG Entertainment, Dede Harris, Morton Swinsky, Nederlander Presentations Inc, USA OSTAR Theatricals, Waxman Williams Entertainment |
+| Producer | ACT Productions, ATG Entertainment, Ambassador Theatre Group, Dede Harris, Morton Swinsky, Nederlander Presentations Inc, USA OSTAR Theatricals, Waxman Williams Entertainment |
 | associate producer | ICT Productions |
 | producer | USA OSTAR Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -990,7 +1075,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Thomas J Gates |
 | Associate Company Manager | Stuart Levy |
 | Associate General Manager | David Auster |
 | Casting | Jim Carnahan |
@@ -998,7 +1084,7 @@ No music credits recorded.
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | TMG - The Marketing Group |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Stage Manager | David O'Brien |
 | Stage Manager | Allison Sommers |
 | advertising | Inc. Spotco |
@@ -1087,6 +1173,7 @@ Much of the comedy emerges from the subtle variations in each version as charact
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/noises-off-13061): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

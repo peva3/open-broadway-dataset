@@ -53,6 +53,10 @@ people:
       role: "Musical Director"
       name: "Henri Byrs"
       person_id: "45895"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Aznavour"
+      person_id: "15919"
     - department: "writing"
       role: "Writer"
       name: "Charles Aznavour"
@@ -67,6 +71,14 @@ people:
       person_id: "90994"
     - department: "design"
       role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -223,6 +235,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Charles Aznavour |
 | Musical Director | Henri Byrs |
 | composer | Charles Aznavour |
 | musical director | Henri Byrs |
@@ -236,7 +249,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | lighting designer | Ralph Alswang |
 
 ## Producing and Management
@@ -305,3 +320,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-world-of-charles-aznavour-3254): opening-night credits, orchestra and understudies.

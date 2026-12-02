@@ -109,6 +109,10 @@ people:
       role: "Incidental Music"
       name: "Robert Dennis"
       person_id: "93980"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Dennis"
+      person_id: "93980"
     - department: "writing"
       role: "playwright"
       name: "Marguerite Duras"
@@ -153,6 +157,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -303,6 +319,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Robert Dennis |
+| Incidental music by | Robert Dennis |
 | composer (incidental music) | Robert Dennis |
 
 ## Direction and Choreography
@@ -319,8 +336,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | lighting designer | Thomas Skelton |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -387,3 +407,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/days-in-the-trees-3861): opening-night credits, orchestra and understudies.

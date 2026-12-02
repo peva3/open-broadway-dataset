@@ -301,12 +301,20 @@ people:
       role: "composer (incidental music)"
       name: "Bob James"
       person_id: "12039"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Bob James"
+      person_id: "12039"
     - department: "writing"
       role: "playwright"
       name: "Tom Stoppard"
       person_id: "105628"
     - department: "writing"
       role: "Playwright"
+      name: "Tom Stoppard"
+      person_id: "105628"
+    - department: "writing"
+      role: "Writer"
       name: "Tom Stoppard"
       person_id: "105628"
     - department: "direction"
@@ -353,6 +361,10 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
     - department: "design"
       role: "costume designer"
       name: "Bob Crowley"
@@ -417,6 +429,26 @@ people:
       role: "Assistant Costume Design"
       name: "Lynette Mauro"
       person_id: "70399"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -488,6 +520,9 @@ people:
     - role: "Advertising"
       name: "Frank Verlizzo"
       person_id: "36044"
+    - role: "LCT Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -904,10 +939,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1002,6 +1037,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Bob James |
 | composer (incidental music) | Bob James |
 
 ## Direction and Choreography
@@ -1014,6 +1050,7 @@ No guest appearances recorded.
 | LCT Associate Director of Development | Rachel Norton |
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | LCT Director of Marketing & Special Projects | Thomas Cott |
 | assistant director | Mathew August |
 | director | Jack O'Brien |
@@ -1031,9 +1068,14 @@ No guest appearances recorded.
 | Associate Scenic Design | Ted LeFevre |
 | Associate Sound Design | Marc Salzberg |
 | Costume Design | Bob Crowley |
+| Costume Designer | Bob Crowley |
 | Hair Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | Wig Design | David Brian Brown |
 | associate scenic designer | Edmund A. Lefevre Jr. |
 | costume designer | Bob Crowley |
@@ -1059,6 +1101,7 @@ No guest appearances recorded.
 | Company Manager | Gillian Roth |
 | LCT Assistant Production Manager | Paul Smithyman |
 | LCT Associate General Manager | Mala Yee Mosher |
+| LCT Casting | Daniel Swee |
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
@@ -1150,6 +1193,7 @@ The play begins with A. E. Housman, dead at age 77, standing on the bank of the 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Invention of Love](https://en.wikipedia.org/wiki/The_Invention_of_Love) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-invention-of-love-lyceum-theatre-vault-0000007094): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-invention-of-love-12821): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

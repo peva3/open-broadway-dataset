@@ -262,6 +262,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eugene Gant"
+      performer: "Jonathan Bolt"
+      person_id: "59099"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Elizabeth, Mrs. Marie \"Fatty\" Pert"
+      performer: "Nancy Cushman"
+      person_id: "83450"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ann Shropshire"
+      person_id: "ibdbp-annshropshire"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Gant"
+      performer: "Jeremy Slate"
+      person_id: "pbp-jeremyslate"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Pentland"
+      performer: "Eugene R Wood"
+      person_id: "32423"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -271,6 +301,10 @@ people:
       person_id: "63574"
     - department: "writing"
       role: "Playwright"
+      name: "Ketti Frings"
+      person_id: "63574"
+    - department: "writing"
+      role: "Writer"
       name: "Ketti Frings"
       person_id: "63574"
     - department: "direction"
@@ -321,6 +355,22 @@ people:
       role: "Assistant Scenic Design"
       name: "Ming Cho Lee"
       person_id: "80250"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "Inc. Theatre 200"
@@ -378,6 +428,9 @@ people:
       name: "Merle Debuskey"
       person_id: "78261"
     - role: "Press Representative"
+      name: "Sheldon Secunda"
+      person_id: "pbp-sheldonsecunda"
+    - role: "Assistant Press Representative"
       name: "Sheldon Secunda"
       person_id: "pbp-sheldonsecunda"
   orchestra: []
@@ -627,10 +680,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -696,12 +749,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ben Gant | Leonard Stone | Understudy/Swing |
+| Ben Gant | Jeremy Slate | Understudy/Swing |
 | Eliza Gant | Mary Farrell | Understudy/Swing |
+| Eugene Gant | Jonathan Bolt | Understudy/Swing |
 | Eugene Gant | Lionel Kranitz | Understudy/Swing |
 | Helen Gant Barton; Laura James | Elizabeth Lawrence | Understudy/Swing |
+| Madame Elizabeth, Mrs. Marie "Fatty" Pert | Nancy Cushman | Understudy/Swing |
 | Madame Elizabeth; Mrs. Marie "Fatty" Pert | Julia Johnston | Understudy/Swing |
 | Understudy | Anne Shropshire | Understudy/Swing |
+| Understudy/Swing | Ann Shropshire | Understudy/Swing |
 | W.O. Gant | Victor Kilian | Understudy/Swing |
+| Will Pentland | Eugene R Wood | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -737,9 +795,13 @@ No music credits recorded.
 | Assistant Scenic Design | Ming Cho Lee |
 | Associate Designer to Mr. Melziner | John Harvey |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | assistant scenic designer | Ming Cho Lee |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Ernest Adler |
@@ -756,6 +818,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Sheldon Secunda |
 | Assistant Stage Manager | Lionel Kranitz |
 | Casting | Vaughan Bellaver |
 | Company Manager | Chandos Sweet |
@@ -828,5 +891,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/look-homeward-angel-2660): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

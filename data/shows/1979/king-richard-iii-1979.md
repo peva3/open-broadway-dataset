@@ -219,7 +219,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Elizabeth, Duchess of York"
+      performer: "Nada Rowand"
+      person_id: "83288"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -227,8 +233,16 @@ people:
       role: "composer (incidental music)"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "writing"
       role: "playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -239,6 +253,10 @@ people:
       role: "fight director"
       name: "Jake Turner"
       person_id: "51107"
+    - department: "direction"
+      role: "Director"
+      name: "David Wheeler"
+      person_id: "22416"
     - department: "design"
       role: "wig designer"
       name: "Bob Kelly"
@@ -259,11 +277,43 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer"
       name: "Moe Septee"
       person_id: "81460"
     - role: "associate producer"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Victor Potamkin"
+      person_id: "107219"
+    - role: "Producer"
+      name: "Moe Septee"
+      person_id: "81460"
+    - role: "Associate Producer"
       name: "Porter Van Zandt"
       person_id: "90351"
   crew:
@@ -283,6 +333,24 @@ people:
       name: "Nicholas Russiyan"
       person_id: "84610"
     - role: "press representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
+    - role: "General Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Company Manager"
+      name: "Mary Ellyn Devery"
+      person_id: "75748"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Stage Manager"
+      name: "Bigelow Green"
+      person_id: "11015"
+    - role: "General Press Representative"
+      name: "Max Eisen"
+      person_id: "77319"
+    - role: "Press Representative"
       name: "Robert Ganshaw"
       person_id: "94139"
   orchestra: []
@@ -321,12 +389,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -401,7 +467,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Elizabeth, Duchess of York | Nada Rowand | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -415,12 +483,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Charles Gross |
 | composer (incidental music) | Charles Gross |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | David Wheeler |
 | director | David Wheeler |
 | fight director | Jake Turner |
 
@@ -428,6 +498,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Jeanne Button |
+| Hair Designer | Steve Atha |
+| Lighting Designer | Thomas Skelton |
+| Scenic Designer | Tony Straiges |
+| Wig Designer | Bob Kelly |
 | costume designer | Jeanne Button |
 | hair designer | Steve Atha |
 | lighting designer | Thomas Skelton |
@@ -438,6 +513,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Porter Van Zandt |
+| Producer | Moe Septee, The Shubert Organization, Victor Potamkin |
 | associate producer | Porter Van Zandt |
 | producer | Moe Septee |
 
@@ -445,6 +522,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Mary Ellyn Devery |
+| General Manager | Marvin A Krauss |
+| General Press Representative | Max Eisen |
+| Press Representative | Robert Ganshaw |
+| Production Stage Manager | Nicholas Russiyan |
+| Stage Manager | Bigelow Green |
 | company manager | Mary Ellyn Devery |
 | general manager | Marvin A Krauss |
 | general press representative | Max Eisen |
@@ -481,7 +564,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -489,8 +571,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/king-richard-iii-3798): opening-night credits, orchestra and understudies.

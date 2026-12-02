@@ -186,6 +186,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Howard Wagner, Stanley, Second Waiter"
+      performer: "Tom Hammond"
+      person_id: "105427"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -197,12 +203,20 @@ people:
       role: "Music Supervisor"
       name: "Glen Kelly"
       person_id: "40925"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Glen Kelly"
+      person_id: "40925"
     - department: "writing"
       role: "playwright"
       name: "Arthur Miller"
       person_id: "7189"
     - department: "writing"
       role: "Playwright"
+      name: "Arthur Miller"
+      person_id: "7189"
+    - department: "writing"
+      role: "Writer"
       name: "Arthur Miller"
       person_id: "7189"
     - department: "direction"
@@ -281,6 +295,46 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Jacob Chasman-Beck"
       person_id: "pbp-jacobchasmanbeck"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ivana Primorac"
+      person_id: "49142"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Scenic design prepared by"
+      name: "Brian Webb"
+      person_id: "12969"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
@@ -324,6 +378,9 @@ people:
     - role: "Producer"
       name: "Eli Bush"
       person_id: "pbp-elibush"
+    - role: "Producer"
+      name: "Scott and Brian Zeilinger"
+      person_id: "ibdbp-scottandbrianzeilinger"
   crew:
     - role: "Production Stage Manager"
       name: "Jill Cordle"
@@ -355,6 +412,27 @@ people:
     - role: "Advertising & Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "Patrick Gracey"
+      person_id: "pbp-patrickgracey"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra:
     - instrument: "Cello"
       performer: "Sarah Seiver"
@@ -371,6 +449,18 @@ people:
     - instrument: "Trumpet, Flugelhorn"
       performer: "Don Downs"
       person_id: "23949"
+      chair: null
+    - instrument: "Flute/Alto Flute"
+      performer: "Katherine Fink"
+      person_id: "62253"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Clarinet/Bass Clarinet"
+      performer: "Mark Thrasher"
+      person_id: "74822"
       chair: null
   replacements: []
   guest_appearances: []
@@ -791,10 +881,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -855,6 +945,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ben; Charley | Julian Gamble | Understudy/Swing |
 | Biff Loman; Happy Loman; Bernard | Brad Koed | Understudy/Swing |
+| Howard Wagner, Stanley, Second Waiter | Tom Hammond | Understudy/Swing |
 | Howard Wagner; Stanley; Second Waiter | Thomas Michael Hammond | Understudy/Swing |
 | Linda Loman | Kathleen McNenny | Understudy/Swing |
 | The Woman; Jenny; Miss Forsythe; Letta | Meredith Holzman | Understudy/Swing |
@@ -874,6 +965,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | David Loud |
 | Music Supervisor | Glen Kelly |
+| Musical Supervisor | Glen Kelly |
 
 ## Direction and Choreography
 
@@ -889,16 +981,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Lighting Designer | Jacob Chasman-Beck |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Sound Design | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair & Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up Design | Ivana Primorac |
+| Make-up Designer | Ivana Primorac |
 | Scenic Design | Jo Mielziner |
 | Scenic Design Preparation | Brian Webb |
+| Scenic Designer | Jo Mielziner |
+| Scenic design prepared by | Brian Webb |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Jo Mielziner |
@@ -908,17 +1010,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carl Moellenberg, Columbia Pictures, Eli Bush, Jean Doumanian, Jon B Platt, Merritt Forrest Baer, Roger Berlind, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stuart Thompson, Zeilinger Productions |
+| Producer | Carl Moellenberg, Columbia Pictures, Eli Bush, Jean Doumanian, Jon B Platt, Merritt Forrest Baer, Roger Berlind, Ruth Hendel, Scott M. Delman, Scott Rudin, Scott and Brian Zeilinger, Sonia Friedman Productions, Stuart Thompson, Zeilinger Productions |
 | producer | Brian Zeilinger |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Casting | Melcap Casting, Mele Nagler |
 | Company Manager | Jennifer Hindman Kemp |
-| Press Representative | Aperture Public Relations, Chris Boneau, Jim Byk, Kelly Guiod |
+| General Manager | Patrick Gracey, Stuart Thompson Productions |
+| Marketing | Serino Coyne |
+| Press Associate | Jim Byk |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Jim Byk, Kelly Guiod |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Matthew Aaron Stern |
 
@@ -928,8 +1035,11 @@ No guest appearances recorded.
 | --- | --- |
 | Cello | Sarah Seiver |
 | Clarinet, Bass Clarinet | Mark Thrasher |
+| Clarinet/Bass Clarinet | Mark Thrasher |
 | Flute, Alto Flute | Katherine Fink |
+| Flute/Alto Flute | Katherine Fink |
 | Trumpet, Flugelhorn | Don Downs |
+| Trumpet/Flugelhorn | Don Downs |
 
 ## Other Credits
 
@@ -1003,6 +1113,7 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/death-of-a-salesman-491286): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

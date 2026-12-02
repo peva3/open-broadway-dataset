@@ -408,10 +408,34 @@ people:
       role: "Orchestration Associate"
       name: "Ben Krauss"
       person_id: "pbp-benkrauss"
+    - department: "music"
+      role: "Composer"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Rupert Holmes"
+      person_id: "96883"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Tony Geralis"
+      person_id: "ibdbp-tonygeralis"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rupert Holmes"
+      person_id: "96883"
     - department: "direction"
       role: "producer (founding director, roundabout theatre company)"
       name: "Gene Feist"
@@ -588,6 +612,62 @@ people:
       role: "Assistant Make-up Designer"
       name: "Robert Amodeo"
       person_id: "93692"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeremy W Foil"
+      person_id: "54761"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Aimee Dombo"
+      person_id: "ibdbp-aimeedombo"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Adair Mallory"
+      person_id: "pbp-adairmallory"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Carrie Rohm"
+      person_id: "pbp-carrierohm"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Robert Amodeo"
+      person_id: "93692"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -601,6 +681,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Executive Producer"
+      name: "Sydney Beers"
+      person_id: "102516"
   crew:
     - role: "Production Stage Manager"
       name: "Lori M Doyle"
@@ -653,6 +736,21 @@ people:
     - role: "Press Representative"
       name: "Steven Pipps"
       person_id: "pbp-stevenpipps"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Brass"
       performer: "Dominic Derasse"
@@ -697,6 +795,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Don McGeen"
       person_id: "24038"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Julie Ferrara"
+      person_id: "ibdbp-julieferrara"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1116,10 +1218,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1227,9 +1329,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Antony Geralis |
+| Assistant Conductor | Antony Geralis, Tony Geralis |
 | Associate Conductor | Mark Mitchell |
+| Composer | Rupert Holmes |
 | Conductor | Paul Gemignani |
+| Lyricist | Rupert Holmes |
+| Music orchestrated by | Rupert Holmes |
+| Musical Director | Paul Gemignani |
 | Orchestration Associate | Ben Krauss |
 | Orchestrations | Rupert Holmes |
 | lyricist | Rupert Holmes |
@@ -1265,22 +1371,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Design | Carrie Rohm |
+| Assistant Lighting Design | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
+| Assistant Make-Up Design | Robert Amodeo |
 | Assistant Make-up Designer | Robert Amodeo |
+| Assistant Scenic Design | Aimee Dombo |
 | Assistant Scenic Designer | Aimee B Dombo |
+| Assistant Sound Design | Adair Mallory |
 | Assistant Sound Designer | Adair Mallory, David Gotwald, Reece Nunez |
 | Assistant Wig/Hair Designer | Carrie Rohm |
 | Assistant to the Costume Designer | Jennifer Raskopf |
 | Assistant to the Lighting Designer | Luamar Cervejeira |
 | Assistant to the Scenic Designer | Aaron Sheckler, Deborah Wheatley |
+| Associate Costume Design | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
+| Associate Hair and Wig Design | Giovanna Calabretta |
+| Associate Scenic Design | Jeremy W Foil |
 | Associate Scenic Designer | Jeremy W Foil |
 | Associate Wig/Hair Designer | Giovanna Calabretta |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Brian Nason |
+| Lighting Designer | Brian Nason |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant scenic designer | Aimee B Dombo |
 | costumes designer | William Ivey Long |
 | lighting designer | Brian Nason |
@@ -1291,6 +1411,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Sydney Beers |
 | Producer | Roundabout Theatre Company |
 | Roundabout Executive Producer | Sydney Beers |
 | executive producer | Sydney Beers |
@@ -1300,13 +1421,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Zac Chandler |
-| Casting | Carrie Gardner, Jim Carnahan, Stephen Kopel |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | James Lawson |
 | General Press Representative | Aperture Public Relations, Polk &amp; Co. |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Layne McNish, Matt Polk, Steven Pipps |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Scott Taylor Rollison |
 
@@ -1316,7 +1437,7 @@ No guest appearances recorded.
 | --- | --- |
 | Brass | Bruce Eidem, Dean Plank, Dominic Derasse, Michael Atkinson |
 | Strings | Louise Owen, Mary Whitaker, Roger Shell, Sylvia D'Avanzo |
-| Woodwinds | Don McGeen, Eric Weidman, Julia Ferrara |
+| Woodwinds | Don McGeen, Eric Weidman, Julia Ferrara, Julie Ferrara |
 
 ## Other Credits
 
@@ -1402,6 +1523,7 @@ The following synopsis represents one particular version of the plot, though lic
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mystery of Edwin Drood (musical)](https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mystery-of-edwin-drood-493101): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

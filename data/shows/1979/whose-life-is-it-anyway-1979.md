@@ -222,6 +222,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -302,6 +314,12 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. Walter Thompson"
+      person_id: "ibdbp-theentertainmentgroupofjwalterthompson"
+    - role: "For her effort and support, Emanuel Azenberg & Iron Mountain Prods express special thanks to"
+      name: "Dasha Epstein"
+      person_id: "21373"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -429,10 +447,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -530,8 +548,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | costume designer | Pearl Somner |
 | lighting designer | Tharon Musser |
 | scenic designer | Alan Tagg |
@@ -548,10 +569,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | The Entertainment Group of J. W. Thompson, The Entertainment Group of J. Walter Thompson |
 | Assistant Stage Manager | Dianne Trulock |
 | Casting | Barry Moss, Julie Hughes, Theatre Now, Inc. |
 | Company Manager | Laurel Ann Wilson |
+| For her effort and support, Emanuel Azenberg & Iron Mountain Prods express special thanks to | Dasha Epstein |
 | General Manager | Jose Véga |
 | Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
 | Production Stage Manager | Martin Herzer |
@@ -625,5 +647,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whose Life Is It Anyway?](https://en.wikipedia.org/wiki/Whose_Life_Is_It_Anyway%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whose-life-is-it-anyway-trafalgar-theatre-vault-0000002726): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/whose-life-is-it-anyway-3936): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

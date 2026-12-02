@@ -229,6 +229,30 @@ people:
       role: "Associate Sound Design"
       name: "Jason Strangfeld"
       person_id: "53194"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
   producers:
     - role: "producer"
       name: "Bill Kenwright"
@@ -294,6 +318,18 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+    - role: "Marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -523,14 +559,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Larry Gruber |
 | Associate Costume Design | Brian J Bustos |
 | Associate Lighting Design | Josh Epstein, Kristina Kloss |
 | Associate Sound Design | Jason Strangfeld |
 | Costume Design | Tom Pye |
+| Costume Designer | Tom Pye |
 | Hair Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Tom Pye |
+| Scenic Designer | Tom Pye |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | Wig Design | David Brian Brown |
 | assistant scenic designer | Larry Gruber |
 | associate costume designer | Brian J Bustos |
@@ -552,13 +594,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Bonnie Grisan, Pat McCorkle |
 | Company Manager | Kimberly Kelley |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Philip Rinaldi |
-| Marketing | HHC Marketing |
-| Press Representative | Barbara Carroll |
+| Marketing | HHC Marketing, Hugh Hysell Communications |
+| Press Representative | Barbara Carroll, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Bonnie L Becker |
 | Stage Manager | J Philip Bassett |
 | advertising | Jon Bierman |
@@ -639,4 +681,5 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-ethel-barrymore-theatre-vault-0000004294): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-glass-menagerie-390256): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

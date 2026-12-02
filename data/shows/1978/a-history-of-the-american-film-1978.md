@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Contract player # 7"
+      performer: "Bryan E Clark"
+      person_id: "13294"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Contract player # 1; Hank"
       performer: "Stephen James"
@@ -177,6 +184,18 @@ people:
       role: "Orchestrator"
       name: "Robert M Freedman"
       person_id: "94468"
+    - department: "music"
+      role: "Composer"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Durang"
+      person_id: "18060"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Christopher Durang"
+      person_id: "18060"
     - department: "direction"
       role: "Director"
       name: "David Chambers"
@@ -213,6 +232,30 @@ people:
       role: "Make-Up Design"
       name: "Charles LoPresto"
       person_id: "16654"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Mintzer"
+      person_id: "111188"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lou Shapiro"
+      person_id: "68935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "Producer"
       name: "Judy Gordon"
@@ -235,6 +278,9 @@ people:
     - role: "Original Producer"
       name: "Arena Stage"
       person_id: "pbp-arenastage"
+    - role: "Producer"
+      name: "Judith Gordon"
+      person_id: "ibdbp-judithgordon"
   crew:
     - role: "Production Stage Manager"
       name: "Ron Abbott"
@@ -257,6 +303,12 @@ people:
     - role: "Advertising"
       name: "Matthew Serino &amp; Associates"
       person_id: "pbp-matthewserinoampassociates"
+    - role: "Advertising"
+      name: "Matthew Serino & Associates"
+      person_id: "ibdbp-matthewserinoassociates"
+    - role: "Casting"
+      name: "Feuer  Ritzer"
+      person_id: "33737"
   orchestra:
     - instrument: "Drums"
       performer: "Ted Sommer"
@@ -358,10 +410,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -401,6 +453,7 @@ No pre-Broadway engagement recorded.
 | Contract player # 5 | Jeff Brooks |
 | Contract player # 6 | Kate McGregor Stewart |
 | Contract Player # 7 | Bryan Clark |
+| Contract player # 7 | Bryan E Clark |
 | Contract player # 8 | Maureen Anderman |
 | Contract player # 9 | Eric Weitz |
 | Eve | Joan Pape |
@@ -430,6 +483,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mel Marvin |
+| Lyricist | Christopher Durang |
 | Musical Director | Clay Fullum |
 | Orchestrator | Robert M Freedman |
 | bookwriter/lyricist | Christopher Durang |
@@ -449,11 +504,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Marjorie Slaiman |
+| Costume Designer | Marjorie Slaiman |
 | Hair Design | Charles LoPresto |
+| Hair Designer | Charles LoPresto |
 | Lighting Design | William Mintzer |
+| Lighting Designer | William Mintzer |
 | Make-Up Design | Charles LoPresto |
+| Make-up Designer | Charles LoPresto |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Louis Shapiro |
+| Sound Designer | Lou Shapiro |
 
 ## Producing and Management
 
@@ -461,14 +522,14 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Marc Howard, Sheila-Barbara-Dinah Productions |
 | Original Producer | Arena Stage, Center Theatre Group, Hartford Stage |
-| Producer | Judy Gordon, Richard S. Bright |
+| Producer | Judith Gordon, Judy Gordon, Richard S. Bright |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino &amp; Associates |
-| Casting | Feuer &amp; Ritzer |
+| Advertising | Matthew Serino & Associates, Matthew Serino &amp; Associates |
+| Casting | Feuer  Ritzer, Feuer &amp; Ritzer |
 | Company Manager | Gail Bell |
 | General Manager | Dorothy Olim Associates, Inc. |
 | General Press Representative | David Powers |
@@ -529,5 +590,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-history-of-the-american-film-4052): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -116,6 +116,10 @@ people:
       role: "Playwright"
       name: "Brian Friel"
       person_id: "12854"
+    - department: "writing"
+      role: "Writer"
+      name: "Brian Friel"
+      person_id: "12854"
     - department: "direction"
       role: "director"
       name: "Jonathan Kent"
@@ -168,6 +172,26 @@ people:
       role: "Associate Lighting Designer"
       name: "Kristina Kloss"
       person_id: "64173"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Fensom"
+      person_id: "59128"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
   producers:
     - role: "producer"
       name: "Dublin Gate Theatre"
@@ -199,6 +223,9 @@ people:
     - role: "Associate Producer"
       name: "Lauren Doll"
       person_id: "65066"
+    - role: "Producer"
+      name: "Michael Coglan"
+      person_id: "ibdbp-michaelcoglan"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -251,6 +278,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "James Triner"
+      person_id: "52228"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -512,10 +557,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -593,11 +638,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Kristina Kloss |
 | Associate Lighting Designer | Kristina Kloss |
 | Costume Design | Jonathan Fensom |
+| Costume Designer | Jonathan Fensom |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
 | Scenic Design | Jonathan Fensom |
+| Scenic Designer | Jonathan Fensom |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | Video Projection Design | Sven Ortel |
 | associate lighting designer | Kristina Kloss |
 | lighting designer | Mark Henderson |
@@ -610,7 +660,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Lauren Doll |
-| Producer | Michael Colgan, Robert G Bartner, Roger Berlind, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, The Shubert Organization |
+| Producer | Michael Coglan, Michael Colgan, Robert G Bartner, Roger Berlind, Scott Rudin, Sonia Friedman Productions, Spring Sirkin, The Shubert Organization |
 | associate producer | Lauren Doll |
 | producer | Dublin Gate Theatre |
 
@@ -618,11 +668,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Shawn M Fertitta |
+| General Manager | James Triner, Stuart Thompson Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Sid King |
 | U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
@@ -705,6 +757,7 @@ The monologues tell the story of Hardy, including an incident in a Welsh village
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Faith Healer](https://en.wikipedia.org/wiki/Faith_Healer) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/faith-healer-412515): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dancer"
+      performer: "Zumo Leguizamón"
+      person_id: "ibdbp-zumoleguizamon"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -257,6 +264,10 @@ people:
       person_id: "107197"
     - department: "music"
       role: "Arrangements & Orchestrations"
+      name: "Lisandro Adrover"
+      person_id: "68071"
+    - department: "music"
+      role: "Music orchestrated by"
       name: "Lisandro Adrover"
       person_id: "68071"
     - department: "direction"
@@ -315,6 +326,26 @@ people:
       role: "Choreography"
       name: "Sebastián Ripoll &amp; Mariana Bojanich"
       person_id: "pbp-sebastianripollampmarianabojanich"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Victor Lavallén"
+      person_id: "107197"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Victoria Galoto"
+      person_id: "107284"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Juan Paulo Horvath"
+      person_id: "60594"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Marcela Durán"
+      person_id: "72100"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gaspar Godoy"
+      person_id: "37792"
     - department: "design"
       role: "Lighting Design"
       name: "Luis Bravo"
@@ -329,6 +360,14 @@ people:
       person_id: "pbp-rolandoobregon"
     - department: "design"
       role: "Make-up and Hair Design"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Argemira Affonso"
+      person_id: "6507"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Jean Luc Don Vito"
       person_id: "53833"
   producers:
@@ -362,6 +401,12 @@ people:
     - role: "Associate Producer"
       name: "Christine L Barkley"
       person_id: "17935"
+    - role: "Producer"
+      name: "Luis Bravo Productions"
+      person_id: "70122"
+    - role: "Associate Producer"
+      name: "Christine L. Barkley/CBA"
+      person_id: "ibdbp-christinelbarkleycba"
   crew:
     - role: "press agent"
       name: "O+M Co"
@@ -393,6 +438,21 @@ people:
     - role: "Hispanic Marketing & Press Consultant"
       name: "Publi-City"
       person_id: "pbp-publicity"
+    - role: "General Manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "General Manager"
+      name: "Joe Watson"
+      person_id: "56537"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra:
     - instrument: "Bass"
       performer: "Hector Pineda"
@@ -570,6 +630,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Natalia Turelli |
 | Dancer | Belen Bartolome |
 | Dancer | Sebastian Ripoll |
+| Dancer | Zumo Leguizamón |
 | Dancers | Ariel Manzanares &amp; Natalia Turelli |
 | Dancers | Diego Ortega &amp; Aldana Silveyra |
 | Dancers | Sebastián Ripoll &amp; Mariana Bojanich |
@@ -604,6 +665,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arrangements & Orchestrations | Lisandro Adrover |
+| Music orchestrated by | Lisandro Adrover |
 | Orchestra Conductor | Victor Lavallén |
 
 ## Direction and Choreography
@@ -611,8 +673,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Marcela Durán |
+| Choreographer | Gaspar Godoy, Juan Paulo Horvath, Marcela Durán, Victoria Galoto |
 | Choreography | Ariel Manzanares &amp; Natalia Turelli, Diego Ortega &amp; Aldana Silveyra, Florencia Blanco, Gaspar Godoy, Hernan Lazart, Juan Paulo Horvath, Marcela Durán, Sebastián Ripoll &amp; Mariana Bojanich, Soledad Buss &amp; César Peral, Victoria Galoto, “Zumo Leguizamón &amp; Belén Bartolomé |
 | Director | Luis Bravo |
+| Orchestra Director | Victor Lavallén |
 | creator and director | Luis Bravo |
 
 ## Design
@@ -620,7 +684,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miro Affonso |
+| Costume Designer | Argemira Affonso |
 | Lighting Design | Luis Bravo |
+| Make-up Designer | Jean Luc Don Vito |
 | Make-up and Hair Design | Jean Luc Don Vito |
 | Sound Design | Rolando Obregón |
 
@@ -628,9 +694,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Christine L Barkley |
+| Associate Producer | Christine L Barkley, Christine L. Barkley/CBA |
 | Executive Producer | Red Awning |
-| Producer | Jujamcyn Theaters, Luis Bravo |
+| Producer | Jujamcyn Theaters, Luis Bravo, Luis Bravo Productions |
 | associate producer | Christine L Barkley |
 | producer | Luis Bravo Productions |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -642,12 +708,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Company Manager | Oscar Leguizamón |
+| General Manager | Frankel Green Theatrical Management, Joe Watson |
 | General Press Representative | DKC/O&amp;M |
 | Hispanic Marketing & Press Consultant | Publi-City |
+| Marketing | Serino Coyne |
 | New York Company Manager | Sammy Ledbetter |
-| Press Representative | Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Press Representative | Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
 | Production Manager | Carlos Diaz |
 | press agent | O+M Co |
 
@@ -718,4 +787,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000014017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/forever-tango-494813): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

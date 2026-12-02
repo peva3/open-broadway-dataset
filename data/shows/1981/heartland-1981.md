@@ -105,6 +105,18 @@ people:
       role: "Costume Design"
       name: "Kiki Smith"
       person_id: "63770"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bill Ballou"
+      person_id: "11031"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kiki Smith"
+      person_id: "63770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Bill Ballou"
+      person_id: "11031"
   producers:
     - role: "producer (in association with)"
       name: "Boyd Ralph"
@@ -274,8 +286,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kiki Smith |
+| Costume Designer | Kiki Smith |
 | Lighting Design | Bill Ballou |
+| Lighting Designer | Bill Ballou |
 | Scenic Design | Bill Ballou |
+| Scenic Designer | Bill Ballou |
 | costume designer | Kiki Smith |
 | scenic designer | Bill Ballou |
 
@@ -348,3 +363,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/heartland-4097): opening-night credits, orchestra and understudies.

@@ -444,6 +444,34 @@ people:
       role: "Choral Arrangements"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Lyricist"
+      name: "Frank Loesser"
+      person_id: "35685"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Danny Holgate"
+      person_id: "21177"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Horace Ott"
+      person_id: "47298"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Roberts"
+      person_id: "47522"
+    - department: "music"
+      role: "Choral arrangements by"
+      name: "Howard Roberts"
+      person_id: "47522"
+    - department: "music"
+      role: "Conductor"
+      name: "Howard Roberts"
+      person_id: "47522"
     - department: "writing"
       role: "source material (based on material)"
       name: "Damon Runyon"
@@ -452,6 +480,14 @@ people:
       role: "bookwriter"
       name: "Jo Swerling"
       person_id: "55783"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jo Swerling"
+      person_id: "55783"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Abe Burrows"
+      person_id: "554"
     - department: "direction"
       role: "director"
       name: "Billy Wilson"
@@ -498,6 +534,26 @@ people:
       person_id: "98445"
     - department: "design"
       role: "Hair Design"
+      name: "Irvin Dett"
+      person_id: "48703"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom H John"
+      person_id: "105423"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bernard Johnson"
+      person_id: "9623"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "Hair Designer"
       name: "Irvin Dett"
       person_id: "48703"
   producers:
@@ -589,6 +645,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -734,10 +793,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -852,8 +911,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Lea Richardson |
 | Choral Arrangements | Howard A Roberts |
+| Choral arrangements by | Howard Roberts |
+| Composer | Frank Loesser |
+| Conductor | Howard Roberts |
+| Lyricist | Frank Loesser |
 | Music Orchestrations | Danny Holgate, Horace Ott |
-| Musical Director | Howard A Roberts |
+| Musical Director | Howard A Roberts, Howard Roberts |
+| Orchestrator | Danny Holgate, Horace Ott |
 | assistant conductor | Lea Richardson |
 | composer | Frank Loesser |
 | conductor | Howard Roberts |
@@ -872,10 +936,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bernard Johnson |
+| Costume Designer | Bernard Johnson |
 | Hair Design | Irvin Dett |
+| Hair Designer | Irvin Dett |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Tom H John |
+| Scenic Designer | Tom H John |
 | Sound Design | Sander Hacker |
+| Sound Designer | Sander Hacker |
 | hair designer | Irvin Dett |
 | lighting designer | Thomas Skelton |
 | scenic designer | Tom H John |
@@ -895,7 +964,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Agency |
+| Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Bonnie Sue Schloss |
 | Casting | Mikki Powell |
 | Company Manager | Donald Tirabassi |
@@ -986,5 +1055,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/guys-and-dolls-broadway-theatre-vault-0000012267): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/guys-and-dolls-3850): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

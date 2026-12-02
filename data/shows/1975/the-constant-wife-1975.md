@@ -203,6 +203,22 @@ people:
       role: "Hair Design"
       name: "Joseph Osofsky"
       person_id: "59897"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beatrice Dawson"
+      person_id: "8770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joseph Osofsky"
+      person_id: "59897"
   producers:
     - role: "producer"
       name: "Arthur Cantor"
@@ -413,9 +429,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beatrice Dawson |
+| Costume Designer | Beatrice Dawson |
 | Hair Design | Joseph Osofsky |
+| Hair Designer | Joseph Osofsky |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | costume designer | Beatrice Dawson |
 | hair designer | Joseph Osofsky |
 | lighting designer | H R Poindexter |
@@ -497,4 +517,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-constant-wife-3743): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

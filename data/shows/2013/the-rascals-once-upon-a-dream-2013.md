@@ -86,6 +86,132 @@ people:
       start: null
       end: null
       note: null
+    - character: "Singer"
+      performer: "Sharon Bryant"
+      person_id: "pbp-sharonbryant"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Angela Clemmons"
+      person_id: "pbp-angelaclemmons"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Dennis Collins"
+      person_id: "pbp-denniscollins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lori Burton Appeared in film sequence only"
+      performer: "Crystal Arnette"
+      person_id: "ibdbp-crystalarnette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arif Mardin Appeared in film sequence only"
+      performer: "Penny Bittone"
+      person_id: "ibdbp-pennybittone"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teenage Flower Child Appeared in film sequence only"
+      performer: "Gabrielle Lund Blom"
+      person_id: "ibdbp-gabriellelundblom"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dino Appeared in film sequence only"
+      performer: "Ryan Boudreau"
+      person_id: "ibdbp-ryanboudreau"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Flower Child Appeared in film sequence only"
+      performer: "Isabella Carter"
+      person_id: "ibdbp-isabellacarter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruby Appeared in film sequence only"
+      performer: "Annie Chang"
+      person_id: "ibdbp-anniechang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Dowd Appeared in film sequence only"
+      performer: "Allen Enlow"
+      person_id: "ibdbp-allenenlow"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddie Appeared in film sequence only"
+      performer: "Peter Evangelista"
+      person_id: "ibdbp-peterevangelista"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Eddie Appeared in film sequence only"
+      performer: "Chase Longordo"
+      person_id: "ibdbp-chaselongordo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Billy Appeared in film sequence only"
+      performer: "Sean Martin"
+      person_id: "ibdbp-seanmartin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Appeared in film sequence only"
+      performer: "Alexander Neil Miller"
+      person_id: "ibdbp-alexanderneilmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Narrator / Fat Frankie Appeared in film sequence only"
+      performer: "Vinny Pastore"
+      person_id: "ibdbp-vinnypastore"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pam Sawyer Appeared in film sequence only"
+      performer: "Maureen Van Zandt"
+      person_id: "pbp-maureenvanzandt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gene Appeared in film sequence only"
+      performer: "Brandon Wood"
+      person_id: "ibdbp-brandonwood"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Once Upon a Dream\" singer Appeared in film sequence only"
+      performer: "Sofie Zamchick"
+      person_id: "ibdbp-sofiezamchick"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -96,6 +222,26 @@ people:
       person_id: "33605"
     - department: "music"
       role: "Music Director"
+      name: "Mark Prentice"
+      person_id: "pbp-markprentice"
+    - department: "music"
+      role: "Composer"
+      name: "Felix Cavaliere"
+      person_id: "33605"
+    - department: "music"
+      role: "Composer"
+      name: "Eddie Brigati"
+      person_id: "26697"
+    - department: "music"
+      role: "Lyricist"
+      name: "Felix Cavaliere"
+      person_id: "33605"
+    - department: "music"
+      role: "Lyricist"
+      name: "Eddie Brigati"
+      person_id: "26697"
+    - department: "music"
+      role: "Musical Director"
       name: "Mark Prentice"
       person_id: "pbp-markprentice"
     - department: "writing"
@@ -128,6 +274,14 @@ people:
       person_id: "pbp-lorisantoro"
     - department: "design"
       role: "Costume Design"
+      name: "Darryl DeAngelo"
+      person_id: "pbp-darryldeangelo"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lori Santoro"
+      person_id: "pbp-lorisantoro"
+    - department: "design"
+      role: "Costume Designer"
       name: "Darryl DeAngelo"
       person_id: "pbp-darryldeangelo"
   producers:
@@ -195,6 +349,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra:
     - instrument: "Bass"
       performer: "Mark Prentice"
@@ -301,14 +461,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| "Once Upon a Dream" singer Appeared in film sequence only | Sofie Zamchick |
+| Arif Mardin Appeared in film sequence only | Penny Bittone |
+| Dino Appeared in film sequence only | Ryan Boudreau |
 | Drummer | Dino Danelli |
 | Drums | Dino Danelli |
+| Eddie Appeared in film sequence only | Peter Evangelista |
+| Felix Appeared in film sequence only | Alexander Neil Miller |
+| Gene Appeared in film sequence only | Brandon Wood |
 | Guitar | Gene Cornish |
 | Guitarist | Gene Cornish |
 | Keyboard/Vocals | Felix Cavaliere |
 | Keyboardist & Vocalist | Felix Cavaliere |
+| Lori Burton Appeared in film sequence only | Crystal Arnette |
+| Narrator / Fat Frankie Appeared in film sequence only | Vinny Pastore |
+| Pam Sawyer Appeared in film sequence only | Maureen Van Zandt |
+| Ruby Appeared in film sequence only | Annie Chang |
+| Singer | Angela Clemmons |
+| Singer | Dennis Collins |
+| Singer | Sharon Bryant |
+| Teenage Flower Child Appeared in film sequence only | Gabrielle Lund Blom |
+| Tom Dowd Appeared in film sequence only | Allen Enlow |
 | Vocalist | Eddie Brigati |
 | Vocals | Eddie Brigati |
+| Young Billy Appeared in film sequence only | Sean Martin |
+| Young Eddie Appeared in film sequence only | Chase Longordo |
+| Young Flower Child Appeared in film sequence only | Isabella Carter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -328,7 +506,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Eddie Brigati, Felix Cavaliere |
+| Lyricist | Eddie Brigati, Felix Cavaliere |
 | Music Director | Mark Prentice |
+| Musical Director | Mark Prentice |
 | co-lyricist & co-composer | Felix Cavaliere |
 
 ## Direction and Choreography
@@ -344,6 +525,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Darryl DeAngelo, Lori Santoro |
+| Costume Designer | Darryl DeAngelo, Lori Santoro |
 | Production Designer | Marc Brickman |
 
 ## Producing and Management
@@ -363,8 +545,9 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Casting | Meredith Tucker |
 | Company Manager | Carol M. Oune |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
-| Press Representative | Emily McGill, Michael Hartman, Wayne Wolfe, Whitney Holden Gore |
+| Press Representative | Emily McGill, Michael Hartman, The Hartman Group, Wayne Wolfe, Whitney Holden Gore |
 | Production Manager | Elisha L. Griego |
 | general manager | Bespoke Theatricals |
 
@@ -427,4 +610,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-rascals-once-upon-a-dream-494144): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

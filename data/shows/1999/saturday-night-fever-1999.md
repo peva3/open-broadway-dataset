@@ -520,6 +520,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Vocals"
+      performer: "Solomon"
+      person_id: "82535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Anne Nicole Biancofiore"
@@ -647,6 +654,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Wes Pope"
+      person_id: "109735"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rod Weber"
+      person_id: "95273"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony Manero"
+      performer: "Andy Karl"
+      person_id: "4877"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephanie Mangano, Annette"
+      performer: "Rebecca Kupka"
+      person_id: "pbp-rebeccakupka"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby C"
+      performer: "Josh Prince"
+      person_id: "60320"
+      covers: null
+      start: null
+      end: null
+    - character: "Chester"
+      performer: "Jody Reynard"
+      person_id: "56210"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -706,6 +749,18 @@ people:
       role: "Dance and Vocal Arrangements"
       name: "Phil Edwards"
       person_id: "89565"
+    - department: "music"
+      role: "Composer"
+      name: "The Bee Gees"
+      person_id: "103681"
+    - department: "music"
+      role: "Dance and vocal arrangements by"
+      name: "Phil Edwards"
+      person_id: "89565"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Nigel Wright"
+      person_id: "84829"
     - department: "writing"
       role: "bookwriter"
       name: "Nan Knighton"
@@ -742,6 +797,10 @@ people:
       role: "Adaptation in Collaboration with"
       name: "Robert Stigwood"
       person_id: "94850"
+    - department: "writing"
+      role: "Stage adaptation by"
+      name: "Nan Knighton"
+      person_id: "83363"
     - department: "direction"
       role: "choreographer"
       name: "Arlene Phillips"
@@ -886,6 +945,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "Paul Miller"
       person_id: "87847"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andy Edwards"
+      person_id: "4861"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Leon Gagliardi"
+      person_id: "66207"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul D Miller"
+      person_id: "87533"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "John Gibson"
+      person_id: "57550"
   producers:
     - role: "associate producer"
       name: "David Rocksavage"
@@ -908,6 +1019,9 @@ people:
     - role: "Associate Producer"
       name: "David Rocksavage"
       person_id: "22203"
+    - role: "Producer"
+      name: "Patrick Bywalski"
+      person_id: "87153"
   crew:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
@@ -1032,6 +1146,15 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jill Gounder"
       person_id: "pbp-jillgounder"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
   orchestra:
     - instrument: "drums"
       performer: "Christopher Aaron Parker"
@@ -1164,6 +1287,54 @@ people:
     - instrument: "Trumpets"
       performer: "Earl Gardner"
       person_id: "26380"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Earl Gardner"
+      person_id: "26380"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Johan Nilson"
+      person_id: "56676"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jeffrey Lee Campbell"
+      person_id: "54321"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Henry Aronson"
+      person_id: "45987"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Eddie Rabin"
+      person_id: "pbp-eddierabin"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+    - instrument: "Piano / Vocals"
+      performer: "Julie Danao"
+      person_id: "61161"
+      chair: null
+    - instrument: "Piano / Vocals"
+      performer: "Solomon"
+      person_id: "82535"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1667,6 +1838,7 @@ No pre-Broadway engagement recorded.
 | Becker | David Coburn |
 | Becker; Jay Langhart | David Coburn |
 | Bobby C | Paul Castree |
+| Broadway debut Vocals | Solomon |
 | Cesar | Michael Balderrama |
 | Chester | Andre Ward |
 | Connie | Jeanine Meyers |
@@ -1739,14 +1911,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Al; Frank Junior; Fusco | Brian J Marcum | Understudy/Swing |
 | Al; Frank Manero; Fusco; Monty | David Coburn | Understudy/Swing |
 | Annette; Stephanie Mangano | Jeanine Meyers | Understudy/Swing |
+| Bobby C | Josh Prince | Understudy/Swing |
 | Bobby C; Gus | Miles Alden | Understudy/Swing |
 | Bobby C; Joey | Rick Spaans | Understudy/Swing |
+| Chester | Jody Reynard | Understudy/Swing |
 | Double J; Gus | Danial Jerod Brown | Understudy/Swing |
 | Double J; Joey | Chris Ghelfi | Understudy/Swing |
 | Flo Manero; Lucille | Deanna Dys | Understudy/Swing |
 | Flo Manero; Lucille; Stephanie Mangano | Angela Pupello | Understudy/Swing |
 | Frank Manero | Frank Mastrone | Understudy/Swing |
 | Monty | Jerry Tellier | Understudy/Swing |
+| Stephanie Mangano, Annette | Rebecca Kupka | Understudy/Swing |
 | Swing | Amanda Plesa | Understudy/Swing |
 | Swing | Anne Nicole Biancofiore | Understudy/Swing |
 | Swing | Marcia Urani | Understudy/Swing |
@@ -1755,8 +1930,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Annette | Gina Philistine | Understudy/Swing |
 | Swing; Becker; Frank Junior; Jay Langhart | Karl duHoffmann | Understudy/Swing |
 | Swing; Gus | Kristoffer Cusick | Understudy/Swing |
+| Tony Manero | Andy Karl | Understudy/Swing |
 | Tony Manero | Richard H Blake | Understudy/Swing |
 | Tony Manero | Sean Palmer | Understudy/Swing |
+| Understudy/Swing | Wes Pope | Understudy/Swing |
+| Understudy/Swing | Rod Weber | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1783,9 +1961,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Henry Aronson |
+| Composer | The Bee Gees |
 | Conductor | Martyn Axe |
 | Dance and Vocal Arrangements | Phil Edwards |
+| Dance and vocal arrangements by | Phil Edwards |
 | Music Orchestrator | Nigel Wright |
+| Music orchestrated by | Nigel Wright |
 | Musical Director | Martyn Axe |
 | Musical Supervisor | Phil Edwards |
 | associate conductor | Henry Aronson |
@@ -1816,18 +1997,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Wiley |
 | Assistant Costume Designer | Patrick Wiley |
+| Assistant Lighting Design | Paul D Miller, Philip Rosenberg |
 | Assistant Lighting Designer | Paul Miller, Philip S Rosenberg |
+| Assistant Scenic Design | Atkin Pace, David Peterson |
 | Assistant Scenic Designer | Atkin Pace, David Peterson |
+| Assistant Sound Design | John Gibson |
+| Associate Costume Design | Patrick Chevillot |
 | Associate Costume Designer | Patrick Chevillot |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Associate Sound Designer | John Gibson |
 | Costume Design | Andy Edwards |
+| Costume Designer | Andy Edwards |
 | Hair Design | Leon Gagliardi |
+| Hair Designer | Leon Gagliardi |
 | Lighting Design | Andrew Bridge |
+| Lighting Designer | Andrew Bridge |
 | Projection Consultant | Paul Vershbow |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Mick Potter |
+| Sound Designer | Mick Potter |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Philip S Rosenberg |
 | assistant scenic designer | David Peterson |
@@ -1847,7 +2039,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | David Rocksavage, Manny Kladitis |
 | Executive Producer | Patrick Bywalski |
-| Producer | Robert Stigwood |
+| Producer | Patrick Bywalski, Robert Stigwood |
 | associate producer | David Rocksavage |
 | executive producer | Patrick Bywalski |
 | producer | Robert Stigwood |
@@ -1858,12 +2050,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Wilner Advertising |
 | Assistant Stage Manager | Dana Williams, Eric Insko, Jill Gounder, Rebecca C Monroe |
-| Casting | Bernard Telsey, David Vaccari, Heidi Marshall, Lori Saposnick, Telsey + Company, William Cantler |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc., David Vaccari, Heidi Marshall, Lori Saposnick, Telsey + Company, William Cantler |
 | Company Manager | Dan Swartz, James Lawson |
-| General Manager | Carl Pasbjerg, Erich Hamner, Jeffrey Chrzczon, Keith Lepan, Niko Companies, Ltd. |
+| General Manager | Carl Pasbjerg, Erich Hamner, Jeffrey Chrzczon, Keith Lepan, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Craig Karpel, Evan James Schapiro, Kristin Kopp, Scott B. Rosen, The Karpel Group |
-| Press Representative | Bill Evans, Jim Randolph, Jonathan Schwartz, Terry Lilly |
+| Press Representative | Bill Evans, Bill Evans +Associates, Jim Randolph, Jonathan Schwartz, Terry Lilly |
 | Production Stage Manager | David Lober, Jimmie Lee Smith, Perry Cline |
 | Stage Manager | Jimmie Lee Smith, Maximo Torres |
 | assistant stage manager | Rebecca C Monroe |
@@ -1882,13 +2074,17 @@ No guest appearances recorded.
 | Bass | Ian Stewart |
 | Drums | Chris Parker |
 | French Horn | Will Parker |
+| Guitar | Jeffrey Lee Campbell, Johan Nilson |
 | Guitars | Jeffrey Lee Campbell, Johan Nilson |
+| Keyboard | Eddie Rabin, Henry Aronson, John Samorian, Philip Fortenberry |
 | Keyboards | Eddie Rabin, Henry Aronson, John Samorian, Philip Fortenberry |
 | Percussion | James Musto, Jon Berger |
-| Piano / Vocals | Alan Souza, Donna Vivino, Farah Alvin, Julie Danao Salkin, Scott Beck |
+| Piano / Vocals | Alan Souza, Donna Vivino, Farah Alvin, Julie Danao, Julie Danao Salkin, Scott Beck, Solomon |
 | Piano/Vocals | Solomon |
 | Reeds | Lawrence Feldman, William Meade |
+| Trombone | Larry Farrell, Randall Andos |
 | Trombones | Larry Farrell, Randall Andos |
+| Trumpet | David Stahl, Earl Gardner |
 | Trumpets | David Stahl, Earl Gardner |
 | bass | Ian Stewart |
 | drums | Christopher Aaron Parker |
@@ -1986,5 +2182,6 @@ A young, working-class Italian-American man finds escape on the disco dance floo
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saturday Night Fever (musical)](https://en.wikipedia.org/wiki/Saturday_Night_Fever_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/saturday-night-fever-9684): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

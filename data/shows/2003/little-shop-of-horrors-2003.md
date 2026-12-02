@@ -286,6 +286,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Seymour, Orin"
+      performer: "James Ludwig"
+      person_id: "51827"
+      covers: null
+      start: null
+      end: null
+    - character: "Ronnette, Chiffon, Crystal"
+      performer: "Dana Dawson"
+      person_id: "pbp-danadawson"
+      covers: null
+      start: null
+      end: null
+    - character: "Audrey"
+      performer: "Mylinda Hull"
+      person_id: "83108"
+      covers: null
+      start: null
+      end: null
+    - character: "Seymour, Orin, Bernstein, Snip, Luce and Everyone Else"
+      performer: "Darren Ritchie"
+      person_id: "21333"
+      covers: null
+      start: null
+      end: null
+    - character: "The Voice of Audrey II"
+      performer: "Michael A. Shepperd"
+      person_id: "ibdbp-michaelashepperd"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -333,6 +363,30 @@ people:
       role: "Original Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Ashman"
+      person_id: "47350"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Original Orchestrations by"
+      name: "Robby Merkin"
+      person_id: "93654"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Georgia Stitt"
+      person_id: "39759"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "Charles Griffith"
@@ -341,6 +395,10 @@ people:
       role: "source material (based on film)"
       name: "Roger Corman"
       person_id: "95369"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Ashman"
+      person_id: "47350"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -501,6 +559,82 @@ people:
       role: "Assistant Lighting Designer"
       name: "Carolyn Wong"
       person_id: "15072"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nicholas Keslake"
+      person_id: "pbp-nicholaskeslake"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Heesoo Kim"
+      person_id: "44923"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matt Schultz"
+      person_id: "76627"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Paul Spadone"
+      person_id: "88006"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Jones"
+      person_id: "78820"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Domonic Sack"
+      person_id: "23896"
   producers:
     - role: "producer (in association with)"
       name: "Frederic H Mayerson"
@@ -589,6 +723,21 @@ people:
     - role: "Original Producer at the Orpheum Theatre, NYC"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Rick Steiner/John & Bonnie Osher"
+      person_id: "ibdbp-ricksteinerjohnbonnieosher"
+    - role: "Associate Producer"
+      name: "HoriPro/Tokyo Broadcasting System"
+      person_id: "ibdbp-horiprotokyobroadcastingsystem"
+    - role: "Associate Producer"
+      name: "Zemiro"
+      person_id: "ibdbp-zemiro"
+    - role: "Associate Producer"
+      name: "M. Swinsky/M. Fuchs"
+      person_id: "ibdbp-mswinskymfuchs"
+    - role: "Associate Producer"
+      name: "Judith Marinoff Cohn"
+      person_id: "ibdbp-judithmarinoffcohn"
   crew:
     - role: "stage manager"
       name: "Adam John Hunter"
@@ -665,6 +814,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Promotions / Marketing"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
   orchestra:
     - instrument: "percussion"
       performer: "David Yee"
@@ -733,6 +894,14 @@ people:
     - instrument: "Woodwinds"
       performer: "Tom Murray"
       person_id: "105529"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Tony Kadleck"
+      person_id: "105910"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "David Spier"
+      person_id: "22304"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1150,10 +1319,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1229,10 +1398,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Audrey | Jessica Snow Wilson | Understudy/Swing |
+| Audrey | Mylinda Hull | Understudy/Swing |
 | Chiffon; Crystal; Ronnette | Ta’Rea Campbell | Understudy/Swing |
 | Mushnik | Ray DeMattis | Understudy/Swing |
 | Orin, Bernstein, Luce, Snip and Everyone Else; Seymour | Jonathan Rayson | Understudy/Swing |
+| Ronnette, Chiffon, Crystal | Dana Dawson | Understudy/Swing |
+| Seymour, Orin | James Ludwig | Understudy/Swing |
+| Seymour, Orin, Bernstein, Snip, Luce and Everyone Else | Darren Ritchie | Understudy/Swing |
 | The Voice of Audrey II | Michael James Leslie | Understudy/Swing |
+| The Voice of Audrey II | Michael A. Shepperd | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1250,12 +1424,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Georgia Stitt |
 | Associate Conductor | John Samorian |
+| Composer | Alan Menken |
 | Conductor | Henry Aronson |
+| Lyricist | Howard Ashman |
+| Music Supervisor | Michael Kosarin |
+| Music orchestrated by | Danny Troob |
 | Musical Director | Henry Aronson |
 | Musical Supervisor | Michael Kosarin |
 | Orchestrations | Danny Troob |
 | Original Orchestrations | Robby Merkin |
+| Original Orchestrations by | Robby Merkin |
 | Original Vocal Arrangements | Robert Billig |
 | assistant conductor | Georgia Stitt |
 | musical director | Henry Aronson |
@@ -1279,17 +1459,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Chevillot, Paul Spadone |
 | Assistant Costume Designer | Patrick Chevillot, Paul Spadone |
+| Assistant Lighting Design | Carolyn Wong, Michael Jones |
 | Assistant Lighting Designer | Carolyn Wong, Michael Jones |
+| Assistant Scenic Design | Heesoo Kim, Matt Schultz, Nicholas Keslake, Tobin Ost |
 | Assistant Set Designer | Heesoo Kim, Matt Schultz, Nicholas Keslake, Tobin Ost |
+| Associate Costume Design | Tom Beall |
 | Associate Costume Designer | Thomas M Beall |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Orit Jacoby Carroll |
 | Associate Set Designer | Orit Jacoby Carroll |
+| Associate Sound Design | Carl Casella, Domonic Sack |
 | Associate Sound Designer | Carl Casella, Domonic Sack |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair and Wig Design by | Robert Charles Vallance |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Scott Pask |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | Wig and Hair Design | Robert Charles Vallance |
 | assistant costume designer | Paul Spadone |
 | assistant lighting designer | Carolyn Wong |
@@ -1310,10 +1503,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Clear Channel Entertainment, Endgame Entertainment, HoriPro, Inc., Judith Marinoff, Michael Fuchs, Morton Swinsky, Rhoda Mayerson, Tokyo Broadcasting System Intl., Inc., Zemiro/RiseOn Inc. |
+| Associate Producer | Clear Channel Entertainment, Endgame Entertainment, HoriPro, Inc., HoriPro/Tokyo Broadcasting System, Judith Marinoff, Judith Marinoff Cohn, M. Swinsky/M. Fuchs, Michael Fuchs, Morton Swinsky, Rhoda Mayerson, Tokyo Broadcasting System Intl., Inc., Zemiro, Zemiro/RiseOn Inc. |
 | Original Producer | WPA Theatre |
 | Original Producer at the Orpheum Theatre, NYC | Cameron Mackintosh, The Shubert Organization |
-| Producer | Amy Danis, Bonnie Osher, Douglas L. Meyer, Frederic H Mayerson, James D Stern, John Osher, Marc Routh, Mark Johannes, Richard Frankel, Rick Steiner, Simone Genatt Haft, Steven Baruch, Tom Viertel |
+| Producer | Amy Danis, Bonnie Osher, Douglas L. Meyer, Frederic H Mayerson, James D Stern, John Osher, Marc Routh, Mark Johannes, Richard Frankel, Rick Steiner, Rick Steiner/John & Bonnie Osher, Simone Genatt Haft, Steven Baruch, Tom Viertel |
 | associate producer | Morton Swinsky |
 | producer | Thomas Viertel |
 | producer (in association with) | Frederic H Mayerson |
@@ -1323,16 +1516,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Claudia Lynch |
 | Associate Company Manager | Grant A Rice |
-| Casting | Bernard Telsey |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Sammy Ledbetter |
 | General Manager | Jo Porter, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Jeremy Shaffer, John Barlow, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, Jeremy Shaffer, John Barlow, Michael Hartman |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Karen Armstrong |
+| Promotions / Marketing | TMG - The Marketing Group |
 | Promotions/Marketing | TMG - The Marketing Group |
 | Stage Manager | Adam John Hunter |
 | advertising | Inc. Serino Coyne |
@@ -1356,6 +1550,7 @@ No guest appearances recorded.
 | Keyboard | Henry Aronson, John Samorian |
 | Percussion | David Yee |
 | Trumpet | David Spier, Tony Kadleck |
+| Trumpets | David Spier, Tony Kadleck |
 | Woodwinds | Matt Hong, Tom Murray |
 | bass | Steve Gelfand |
 | drums | Rich Mercurio |
@@ -1447,6 +1642,7 @@ Before they can go, Mushnik confronts Seymour about Orin's death. Seymour denies
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Shop of Horrors (musical)](https://en.wikipedia.org/wiki/Little_Shop_of_Horrors_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/little-shop-of-horrors-virginia-theatre-vault-0000005228): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-shop-of-horrors-13538): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

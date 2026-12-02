@@ -310,6 +310,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Joe Gillis"
+      performer: "Sean Thompson"
+      person_id: "99176"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Schaeffer"
+      performer: "Stephanie Martignetti"
+      person_id: "101155"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Gillis"
+      performer: "Matt Wall"
+      person_id: "76639"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -349,10 +367,62 @@ people:
       role: "Associate Music Director"
       name: "Dale Rieling"
       person_id: "20539"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Vocal and Incidental Music Arrangements"
+      name: "David Cullen"
+      person_id: "21650"
+    - department: "music"
+      role: "Vocal and Incidental Music Arrangements"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "music"
+      role: "Conductor"
+      name: "Kristen Blodgette"
+      person_id: "64130"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Dale Rieling"
+      person_id: "20539"
     - department: "writing"
       role: "source material (based on film)"
       name: "Billy Wilder"
       person_id: "11635"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "director"
       name: "Lonny Price"
@@ -465,6 +535,74 @@ people:
       role: "Associate Wig Designer"
       name: "Brittany Hartman"
       person_id: "13025"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Original Glenn Close Costume Designs"
+      name: "Anthony Powell"
+      person_id: "6241"
+    - department: "design"
+      role: "Glenn Close Wig Design"
+      name: "Andrew Simonin"
+      person_id: "pbp-andrewsimonin"
+    - department: "design"
+      role: "Glenn Close's Makeup Design"
+      name: "Charlotte Hayward"
+      person_id: "ibdbp-charlottehayward"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Abby Hahn"
+      person_id: "pbp-abbyhahn"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
   producers:
     - role: "executive producer"
       name: "Johnny Hon"
@@ -529,6 +667,18 @@ people:
     - role: "Executive Producer"
       name: "Johnny Hon"
       person_id: "58938"
+    - role: "Producer"
+      name: "Paul Blake & Mike Bosner"
+      person_id: "ibdbp-paulblakemikebosner"
+    - role: "Producer"
+      name: "Stewart Lane/Bonnie Comley"
+      person_id: "ibdbp-stewartlanebonniecomley"
+    - role: "Producer"
+      name: "AC Orange Entertainment LTD"
+      person_id: "ibdbp-acorangeentertainmentltd"
+    - role: "The producer gratefully acknowledges the contributions in lyric development of"
+      name: "Amy Powers"
+      person_id: "4417"
   crew:
     - role: "general manager"
       name: "Matthew W Krawiec"
@@ -581,6 +731,24 @@ people:
     - role: "Advertising, Marketing, Insights and Content and Community"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Penny Daulton"
+      person_id: "88773"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "David Grindrod CDG"
+      person_id: "ibdbp-davidgrindrodcdg"
+    - role: "Casting"
+      name: "Tara Rubin, C.S.A."
+      person_id: "ibdbp-tararubincsa"
+    - role: "Casting"
+      name: "Eric Woodall, CSA"
+      person_id: "ibdbp-ericwoodallcsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Dale Rieling"
@@ -765,6 +933,26 @@ people:
     - instrument: "Second Violin"
       performer: "Martin Agee"
       person_id: "75206"
+      chair: null
+    - instrument: "First Violin"
+      performer: "Victoria Paterson"
+      person_id: "107309"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jennifer Herman"
+      person_id: "ibdbp-jenniferherman"
+      chair: null
+    - instrument: "Bass"
+      performer: "Lisa Stokes"
+      person_id: "ibdbp-lisastokes"
+      chair: null
+    - instrument: "Horn 1"
+      performer: "Mike Atkinson"
+      person_id: "ibdbp-mikeatkinson"
+      chair: null
+    - instrument: "Horn 2"
+      performer: "Will de Vos"
+      person_id: "ibdbp-willdevos"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1068,8 +1256,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Betty Schaeffer | Stephanie Martignetti | Understudy/Swing |
 | Betty Schaeffer | Britney Coleman | Understudy/Swing |
 | Cecil B. DeMille | David Hess | Understudy/Swing |
+| Joe Gillis | Matt Wall | Understudy/Swing |
+| Joe Gillis | Sean Thompson | Understudy/Swing |
 | Joe Gillis | Sean Seamus Thompson | Understudy/Swing |
 | Max von Mayerling | Paul Schoeffler | Understudy/Swing |
 | Norma Desmond | Nancy Anderson | Understudy/Swing |
@@ -1093,11 +1284,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Michael Patrick Walker |
+| Assistant Conductor | Dale Rieling, Michael Patrick Walker |
 | Associate Conductor | Dale Rieling |
 | Associate Music Director | Dale Rieling |
-| Conductor | Kristen Allen Blodgette |
+| Composer | Andrew Lloyd+Webber |
+| Conductor | Kristen Allen Blodgette, Kristen Blodgette |
+| Lyricist | Christopher Hampton, Don Black |
+| Music orchestrated by | Andrew Lloyd+Webber, David Cullen |
+| Musical Director | Kristen Blodgette |
+| Musical Supervisor | Kristen Blodgette |
 | Orchestrations, Vocal and Incidental Music Arrangements | Andrew Lloyd+Webber, David Cullen |
+| Vocal and Incidental Music Arrangements | Andrew Lloyd+Webber, David Cullen |
 | composer | Andrew Lloyd+Webber |
 | lyricist | Christopher Hampton |
 | music director/conductor | Kristen Blodgette |
@@ -1120,17 +1317,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mike Kaukl |
 | Assistant Costume Designer | Mike Kaukl |
+| Assistant Scenic Design | Vicki Davis |
 | Assistant Set Designer | Vicki Davis |
+| Associate Costume Design | Abby Hahn |
 | Associate Costume Designer | Abby Hahn |
+| Associate Lighting Design | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
+| Associate Sound Design | Adam Fisher |
 | Associate Sound Designer | Adam Fisher |
+| Associate Wig Design | Brittany Hartman |
 | Associate Wig Designer | Brittany Hartman |
 | Costume Design | Tracy Christensen |
+| Costume Designer | Tracy Christensen |
 | Glenn Close Costume Designs | Anthony Powell |
+| Glenn Close Wig Design | Andrew Simonin |
+| Glenn Close's Makeup Design | Charlotte Hayward |
+| Hair and Wig Design by | Dave Bova, J Jared Janas |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
+| Make-up Designer | Dave Bova, J Jared Janas |
 | Ms. Close's Wig Designer | Andrew Simonin |
+| Original Glenn Close Costume Designs | Anthony Powell |
+| Scenic Designer | James Noone |
 | Sound Design | Mick Potter |
+| Sound Designer | Mick Potter |
 | Wig, Hair & Makeup Design | Dave Bova, Jared Janus |
 | costume designer | Tracy Christensen |
 | glenn close costume designer | Anthony Powell |
@@ -1144,7 +1356,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Johnny Hon |
-| Producer | 42nd.Club/Marc Levine, A.C. Orange International, Daryl Roth, Gate Ventures PLC, James L Nederlander, Jeffrey A. Sine, Len Blavatnik, Matthew C. Blank, Michael Grade, Michael Linnit, Paul Blake &amp; Mike Bosner, Richard A Smith, Shorenstein Hays Nederlander, Stewart F. Lane/Bonnie Comley, Terry Schnuck, Tim Hogue / Walter Schmidt |
+| Producer | 42nd.Club/Marc Levine, A.C. Orange International, AC Orange Entertainment LTD, Daryl Roth, Gate Ventures PLC, James L Nederlander, Jeffrey A. Sine, Len Blavatnik, Matthew C. Blank, Michael Grade, Michael Linnit, Paul Blake & Mike Bosner, Paul Blake &amp; Mike Bosner, Richard A Smith, Shorenstein Hays Nederlander, Stewart F. Lane/Bonnie Comley, Stewart Lane/Bonnie Comley, Terry Schnuck, Tim Hogue / Walter Schmidt |
+| The producer gratefully acknowledges the contributions in lyric development of | Amy Powers |
 | executive producer | Johnny Hon |
 | producer | Richard A Smith |
 | producer (originally produced by) | Opera |
@@ -1157,11 +1370,12 @@ No guest appearances recorded.
 | Advertising, Marketing, Insights and Content and Community | Serino Coyne |
 | Assistant Company Manager | Justin Gleiberman |
 | Assistant Stage Manager | McKenzie Murphy |
-| Casting | David Grindrod, Eric Woodall, Tara Rubin |
-| Company Manager | Penelope Daulton |
+| Casting | David Grindrod, David Grindrod CDG, Eric Woodall, Eric Woodall, CSA, Tara Rubin, Tara Rubin, C.S.A. |
+| Company Manager | Penelope Daulton, Penny Daulton |
 | General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Brendan Charles, Rick Miramontez, Ryan Ratelle |
+| Press Representative | Brendan Charles, DKC/O&M, Rick Miramontez, Ryan Ratelle |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Timothy R Semon |
 | Stage Manager | Matthew Lacey |
 | company manager | Penny Daulton |
@@ -1171,7 +1385,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Lisa Stokes Chin |
+| Bass | Lisa Stokes, Lisa Stokes Chin |
 | Bass Clarinet/Alto Saxophone 1 | Andrew Sterman, Rob Jacoby |
 | Bass Trombone | Jeremy Morrow |
 | Bass/Electric Bass | Peter Donovan |
@@ -1181,14 +1395,14 @@ No guest appearances recorded.
 | Clarinet | Todd Palmer |
 | Clarinet 2/Tenor Saxophone | John Winder, Rob Jacoby |
 | Drums | Michael Croiter |
-| First Violin | Karl Kawahara, Katherine Livolsi-Landau, Sebu Sirinian, Svetlana Tsoneva, Victoria Patterson |
+| First Violin | Karl Kawahara, Katherine Livolsi-Landau, Sebu Sirinian, Svetlana Tsoneva, Victoria Paterson, Victoria Patterson |
 | First Violin (Concertmaster) | Kelly Hall-Tompkins |
 | Flute/Alto Flute | Liz Mann |
 | Flute/Piccolo | Kathleen Nester |
 | Guitar | Nate Brown |
 | Harp | Grace Paradise |
-| Horn 1 | Michael Atkinson |
-| Horn 2 | William De Vos |
+| Horn 1 | Michael Atkinson, Mike Atkinson |
+| Horn 2 | Will de Vos, William De Vos |
 | Keyboard 1 | Michael Patrick Walker |
 | Keyboard 2 | Dale Rieling |
 | Oboe/Cor Anglais | Julia DeRosa |
@@ -1197,7 +1411,7 @@ No guest appearances recorded.
 | Trombone | Mark Patterson |
 | Trumpet 2 | Alex Holton, Dylan Schwab |
 | Trumpet/Piccolo | Alex Holton, CJ Camerieri, John Chudoba |
-| Viola | David Creswell, Jen Herman, Mark Holloway, Richard Brice |
+| Viola | David Creswell, Jen Herman, Jennifer Herman, Mark Holloway, Richard Brice |
 
 ## Other Credits
 
@@ -1276,5 +1490,6 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunset Boulevard (musical)](https://en.wikipedia.org/wiki/Sunset_Boulevard_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sunset-boulevard-511108): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

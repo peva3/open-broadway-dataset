@@ -102,6 +102,10 @@ people:
       role: "Playwright"
       name: "Sharr White"
       person_id: "99565"
+    - department: "writing"
+      role: "Writer"
+      name: "Sharr White"
+      person_id: "99565"
     - department: "direction"
       role: "producer (artistic director, mcc theater)"
       name: "Bernard Telsey"
@@ -226,6 +230,54 @@ people:
       role: "Assistant Projection Designer"
       name: "Kathleen Donnelly"
       person_id: "pbp-kathleendonnelly"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Projection Designer"
+      name: "William Cusick"
+      person_id: "110456"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Jonathan Weiss"
+      person_id: "59220"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Chris Thielking"
+      person_id: "pbp-christhielking"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Kathleen Donnelly"
+      person_id: "pbp-kathleendonnelly"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -303,6 +355,18 @@ people:
     - role: "Stage Manager"
       name: "Catherine Lynch"
       person_id: "pbp-catherinelynch"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -520,16 +584,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Laux |
 | Assistant Costume Designer | Jacob A Climer, Sarah Laux |
+| Assistant Lighting Design | Chris Thielking |
 | Assistant Lighting Designer | Chris Thielking |
+| Assistant Projection Design | Kathleen Donnelly |
 | Assistant Projection Designer | Kathleen Donnelly |
+| Associate Costume Design | Jacob A Climer |
+| Associate Projection Design | Jonathan Weiss |
 | Associate Projection Designer | Jonathan Weiss |
+| Associate Sound Design | Joshua Reid |
 | Associate Sound Designer | Joshua Reid |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Lighting Design | Justin Townsend |
+| Lighting Designer | Justin Townsend |
 | Make-Up Designer | Angelina Avallone |
 | Original Music & Sound Design | Fitz Patton |
+| Projection Designer | William Cusick |
 | Scenic Design | Edward Pierce, Eugene Lee |
+| Scenic Designer | Edward Pierce, Eugene Lee |
+| Sound Designer | Fitz Patton |
 | Video & Projection Design | William Cusick |
 | costume designer | David Zinn |
 | lighting designer | Justin Townsend |
@@ -555,7 +630,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Caparelliotis Casting, Telsey + Company |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
@@ -563,7 +638,9 @@ No music credits recorded.
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Joshua Helman |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Catherine Lynch, Kelly Beaulieu |
 
@@ -628,5 +705,6 @@ Eventually Juliana actually visits the other place and encounters the current ow
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Other Place (play)](https://en.wikipedia.org/wiki/The_Other_Place_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-other-place-samuel-j-friedman-theatre-vault-0000013967): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-other-place-493079): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

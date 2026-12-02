@@ -308,6 +308,10 @@ people:
       role: "Incidental Music"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Morris"
+      person_id: "58197"
     - department: "writing"
       role: "playwright"
       name: "Lillian Hellman"
@@ -322,6 +326,10 @@ people:
       person_id: "41384"
     - department: "direction"
       role: "Staging"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Director"
       name: "Gower Champion"
       person_id: "41384"
     - department: "design"
@@ -344,6 +352,18 @@ people:
       role: "Costume Design"
       name: "Dorothy Jeakins"
       person_id: "25169"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dorothy Jeakins"
+      person_id: "25169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -511,11 +531,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Morris |
+| Incidental music by | John Morris |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gower Champion |
 | Staging | Gower Champion |
 | director (staging) | Gower Champion |
 
@@ -524,8 +546,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Dorothy Jeakins |
+| Costume Designer | Dorothy Jeakins |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Dorothy Jeakins |
 | scenic designer | Howard Bay |
 
@@ -586,3 +611,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-mother-my-father-and-me-2998): opening-night credits, orchestra and understudies.

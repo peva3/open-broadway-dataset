@@ -269,6 +269,10 @@ people:
       role: "Writer's Assistant"
       name: "Margaret McCloskey"
       person_id: "72560"
+    - department: "writing"
+      role: "Writer's Assistant"
+      name: "Laura Rohrman"
+      person_id: "pbp-laurarohrman"
     - department: "direction"
       role: "assistant director (\"the blizzard\")"
       name: "Allison Talis"
@@ -389,6 +393,54 @@ people:
       role: "Director"
       name: "Sarah Tuft"
       person_id: "98819"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Moira Boag"
+      person_id: "81473"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Charlotte Rahn Lee"
+      person_id: "17366"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David T. Little"
+      person_id: "pbp-davidtlittle"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarah Ries"
+      person_id: "98790"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sarah Tuft"
+      person_id: "98819"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ryan Mekenian"
+      person_id: "97549"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Diana Basmajian"
+      person_id: "pbp-dianabasmajian"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Bree Eley"
+      person_id: "12696"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Katharina Drechsner"
+      person_id: "pbp-katharinadrechsner"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Allison Talis"
+      person_id: "3887"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Melissa Attebery"
+      person_id: "78086"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Stephanie Parsons"
+      person_id: "101161"
     - department: "design"
       role: "lighting designer"
       name: "Josh Bradford"
@@ -405,6 +457,10 @@ people:
       role: "Assistant Lighting Design"
       name: "Lily Fossner"
       person_id: "67646"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Josh Bradford"
+      person_id: "60289"
   producers:
     - role: "producer (in association with)"
       name: "Gran Centenario Tequila"
@@ -424,6 +480,9 @@ people:
     - role: "Associated Producer"
       name: "Gran Centenario Tequila"
       person_id: "41796"
+    - role: "Producer"
+      name: "24 Hour Company"
+      person_id: "83"
   crew:
     - role: "stage manager"
       name: "Jennifer Marik"
@@ -573,6 +632,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Allison Talis, Bree Eley, Charlotte Rahn Lee, David T. Little, Diana Basmajian, Katharina Drechsner, Melissa Attebery, Moira Boag, Ryan Mekenian, Sarah Ries, Sarah Tuft, Stephanie Parsons |
 | Director | Allison Talis, Andrew McCarthy, Bennett Miller, Bree Eley, Charlotte Rahn Lee, David T. Little, Diana Basmajian, Elinor Renfield, Ian Morgan, Josie Rourke, Katharina Drechsner, Melissa Attebery, Miguel Arteta, Moira Boag, Ryan Mekenian, Sarah Ries, Sarah Tuft, Stephanie Parsons |
 | assistant director ("jack on film") | Sarah Tuft |
 | assistant director ("the blizzard") | Allison Talis |
@@ -593,6 +653,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Lily Fossner |
 | Lighting Design | Josh Bradford |
+| Lighting Designer | Josh Bradford |
 | assistant lighting designer | Lily Fossner |
 | lighting designer | Josh Bradford |
 
@@ -601,7 +662,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associated Producer | Gran Centenario Tequila |
-| Producer | The 24 Hour Plays, Working Playground, moxie pictures |
+| Producer | 24 Hour Company, The 24 Hour Plays, Working Playground, moxie pictures |
 | producer | Working Playground |
 | producer (in association with) | Gran Centenario Tequila |
 
@@ -663,3 +724,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-24-hour-plays-2006-453090): opening-night credits, orchestra and understudies.

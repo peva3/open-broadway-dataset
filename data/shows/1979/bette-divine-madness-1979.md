@@ -131,6 +131,10 @@ people:
       role: "Vocal Arrangements"
       name: "Marc Shaiman"
       person_id: "72057"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Marc Shaiman"
+      person_id: "72057"
     - department: "writing"
       role: "playwright"
       name: "Bruce Vilanch"
@@ -163,12 +167,28 @@ people:
       role: "Additional Choreography"
       name: "Toni Basil"
       person_id: "105785"
+    - department: "direction"
+      role: "Director"
+      name: "Bette Midler"
+      person_id: "10420"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Blatt"
+      person_id: "54889"
+    - department: "direction"
+      role: "Additional Choreography by"
+      name: "Toni Basil"
+      person_id: "105785"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - department: "design"
       role: "Lighting Design"
+      name: "Chipmonck"
+      person_id: "pbp-chipmonck"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Chipmonck"
       person_id: "pbp-chipmonck"
   producers:
@@ -197,6 +217,9 @@ people:
     - role: "Advertising"
       name: "Concerts on the Green Advertising"
       person_id: "19419"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
   orchestra:
     - instrument: "drums"
       performer: "Art Wood"
@@ -384,6 +407,7 @@ No guest appearances recorded.
 | --- | --- |
 | Musical Director | Randy Kerber, Tony Berg |
 | Vocal Arrangements | Marc Shaiman |
+| Vocal arrangements by | Marc Shaiman |
 | musical director | Randy Kerber |
 | vocal music arranger | Marc Shaiman |
 
@@ -392,7 +416,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Toni Basil |
+| Additional Choreography by | Toni Basil |
 | Choreographer | Marla Blakely |
+| Director | Bette Midler, Jerry Blatt |
 | Staging | Bette Midler, Jerry Blatt |
 | choreographer | Marla Blakely |
 | choreographer (additional choreography) | Toni Basil |
@@ -403,6 +429,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Chipmonck |
+| Lighting Designer | Chipmonck |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
@@ -417,7 +444,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Concerts on the Green Advertising |
-| General Manager | Marvin A. Krauss Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
 | Stage Manager | David Baca |
 | advertising | Concerts on the Green Advertising |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -495,3 +522,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bette-divine-madness-3824): opening-night credits, orchestra and understudies.

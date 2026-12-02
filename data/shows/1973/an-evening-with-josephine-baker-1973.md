@@ -37,6 +37,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "M. C."
+      performer: "G. Keith Alexander"
+      person_id: "ibdbp-gkeithalexander"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Worlds Greatest Tap Percussionist"
+      performer: "Baby Laurence"
+      person_id: "ibdbp-babylaurence"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -49,6 +63,10 @@ people:
       role: "Director"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Maria Rosa Merced"
+      person_id: "ibdbp-mariarosamerced"
   producers:
     - role: "producer"
       name: "The Messrs Nederlander"
@@ -56,8 +74,15 @@ people:
     - role: "Producer"
       name: "The Messrs Nederlander"
       person_id: "103841"
-  crew: []
-  orchestra: []
+  crew:
+    - role: "Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+  orchestra:
+    - instrument: "Guitarist"
+      performer: "Paco Juanas"
+      person_id: "ibdbp-pacojuanas"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -99,8 +124,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -142,7 +165,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| M. C. | G. Keith Alexander |
 | Performer | Josephine Baker |
+| The Worlds Greatest Tap Percussionist | Baby Laurence |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -166,6 +191,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Maria Rosa Merced |
 | Director | Patrick Horrigan |
 | director | Patrick Horrigan |
 
@@ -182,11 +208,15 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Gifford / Wallace, Inc. |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitarist | Paco Juanas |
 
 ## Other Credits
 
@@ -212,8 +242,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -225,3 +253,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-evening-with-josephine-baker-3672): opening-night credits, orchestra and understudies.

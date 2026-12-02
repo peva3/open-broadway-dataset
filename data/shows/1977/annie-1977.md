@@ -752,6 +752,162 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Roy Meachum"
+      person_id: "pbp-roymeachum"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Aileen Quinn"
+      person_id: "1465"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Tiffany Blake"
+      person_id: "pbp-tiffanyblake"
+      covers: null
+      start: null
+      end: null
+    - character: "Drake"
+      performer: "David Brummel"
+      person_id: "21567"
+      covers: null
+      start: null
+      end: null
+    - character: "F.D.R."
+      performer: "Dick Ensslen"
+      person_id: "23462"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepper, Duffy, July, Tessie, Kate"
+      performer: "Kim Fedena"
+      person_id: "pbp-kimfedena"
+      covers: null
+      start: null
+      end: null
+    - character: "Drake"
+      performer: "Timothy Jecko"
+      person_id: "pbp-timothyjecko"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly"
+      performer: "Tara Kennedy"
+      person_id: "103082"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepper, Duffy, July, Tessie, Kate"
+      performer: "Laura Kerr"
+      person_id: "pbp-laurakerr"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily St. Regis"
+      performer: "Beth McVey"
+      person_id: "10320"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandy"
+      performer: "O'Malley"
+      person_id: "ibdbp-omalley"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Lola Powers"
+      person_id: "pbp-lolapowers"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily St. Regis, Ensemble"
+      performer: "Jane Robertson"
+      person_id: "52732"
+      covers: null
+      start: null
+      end: null
+    - character: "Rooster Hannigan"
+      performer: "Larry Ross"
+      person_id: "64789"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Farrell"
+      performer: "Donna Thomason"
+      person_id: "pbp-donnathomason"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Ann Ungar"
+      person_id: "pbp-annungar"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Hannigan"
+      performer: "Henrietta Valor"
+      person_id: "45964"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Healy"
+      performer: "Richard Walker"
+      person_id: "93235"
+      covers: null
+      start: null
+      end: null
+    - character: "Ensemble"
+      performer: "Mimi Wallace"
+      person_id: "80199"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joy Merri"
+      person_id: "pbp-joymerri"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Loren Kaufman"
+      person_id: "pbp-lorenkaufman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephanie Vine"
+      person_id: "pbp-stephanievine"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily St. Regis"
+      performer: "Susan Hartley"
+      person_id: "102106"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Alyson Kirk"
+      person_id: "4152"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie"
+      performer: "Becky Snyder"
+      person_id: "pbp-beckysnyder"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Farrell"
+      performer: "Lynne Wintersteller"
+      person_id: "70522"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -795,6 +951,18 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on the comic strip \"little orphan annie\")"
       name: "Harold Gray"
@@ -807,6 +975,10 @@ people:
       role: "source material (\"annie\" and \"little orphan annie\" rightsholder)"
       name: "Tribune Media Services"
       person_id: "106161"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
     - department: "direction"
       role: "director"
       name: "Martin Charnin"
@@ -823,6 +995,10 @@ people:
       role: "Choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mary Jane Houdina"
+      person_id: "75904"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -853,6 +1029,22 @@ people:
       person_id: "60809"
     - department: "design"
       role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Judy Rasmuson"
+      person_id: "60809"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ted Azar"
       person_id: "103171"
   producers:
@@ -956,6 +1148,9 @@ people:
     - role: "Assistant Company Manager"
       name: "Steven H David"
       person_id: "101655"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1525,10 +1720,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1661,20 +1856,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Annie | Alyson Kirk | Understudy/Swing |
 | Annie | Kristen Vigard | Understudy/Swing |
+| Annie | Becky Snyder | Understudy/Swing |
+| Annie | Tiffany Blake | Understudy/Swing |
+| Bert Healy | Richard Walker | Understudy/Swing |
 | Bert Healy; Drake | Bob Freschi | Understudy/Swing |
+| Drake | David Brummel | Understudy/Swing |
+| Drake | Timothy Jecko | Understudy/Swing |
 | Duffy; Kate; Pepper; Tessie | Janine Ruane | Understudy/Swing |
 | Ensemble | Mimi B Wallace | Understudy/Swing |
+| Ensemble | Mimi Wallace | Understudy/Swing |
+| F.D.R. | Dick Ensslen | Understudy/Swing |
 | F.D.R.; Harry | Donald Craig | Understudy/Swing |
+| Grace Farrell | Lynne Wintersteller | Understudy/Swing |
 | Grace Farrell | Mari McMinn | Understudy/Swing |
+| Grace Farrell | Donna Thomason | Understudy/Swing |
 | July | Donna Graham | Understudy/Swing |
+| Lily St. Regis | Susan Hartley | Understudy/Swing |
+| Lily St. Regis | Beth McVey | Understudy/Swing |
 | Lily St. Regis | Edie Cowan | Understudy/Swing |
+| Lily St. Regis, Ensemble | Jane Robertson | Understudy/Swing |
+| Miss Hannigan | Henrietta Valor | Understudy/Swing |
 | Miss Hannigan | Penny Worth | Understudy/Swing |
+| Miss Hannigan | Ann Ungar | Understudy/Swing |
+| Miss Hannigan | Lola Powers | Understudy/Swing |
+| Molly | Tara Kennedy | Understudy/Swing |
 | Molly | Shelley Bruce | Understudy/Swing |
 | Oliver Warbucks | Raymond Thorne | Understudy/Swing |
+| Pepper, Duffy, July, Tessie, Kate | Kim Fedena | Understudy/Swing |
+| Pepper, Duffy, July, Tessie, Kate | Laura Kerr | Understudy/Swing |
 | Rooster Hannigan | Steven Boockvor | Understudy/Swing |
+| Rooster Hannigan | Larry Ross | Understudy/Swing |
+| Sandy | O'Malley | Understudy/Swing |
 | Sandy | Arf | Understudy/Swing |
 | Swing | Don Bonnell | Understudy/Swing |
+| Understudy/Swing | Aileen Quinn | Understudy/Swing |
+| Understudy/Swing | Joy Merri | Understudy/Swing |
+| Understudy/Swing | Loren Kaufman | Understudy/Swing |
+| Understudy/Swing | Roy Meachum | Understudy/Swing |
+| Understudy/Swing | Stephanie Vine | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1717,7 +1938,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Arthur Wagner, Robert Billig |
+| Composer | Charles Strouse |
+| Lyricist | Martin Charnin |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Arnold Gross, Peter Howard |
 | assistant conductor | Arthur Wagner |
 | composer | Charles Strouse |
@@ -1729,6 +1953,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Mary Jane Houdina |
 | Choreographer | Peter Gennaro |
 | Director | Martin Charnin |
 | choreographer | Peter Gennaro |
@@ -1739,9 +1964,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Judy Rasmuson |
+| Lighting Designer | Judy Rasmuson |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Judy Rasmuson |
@@ -1766,7 +1995,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Patrick O'Leary, Roy Meachum, Sally Hassenfelt |
 | Casting | Peter Cereghetti |
 | Company Manager | Douglas C Baker, Drew Murphy |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | David Powers |
 | Production Stage Manager | Janet Beroza |
 | Stage Manager | Jack Timmers, Patrick O'Leary |
@@ -1884,5 +2113,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/annie-alvin-theatre-vault-0000000878): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/annie-3996): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

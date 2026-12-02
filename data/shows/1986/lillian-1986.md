@@ -77,6 +77,10 @@ people:
       role: "Incidental Music"
       name: "David Gooding"
       person_id: "21782"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Gooding"
+      person_id: "21782"
     - department: "writing"
       role: "playwright"
       name: "William Luce"
@@ -133,6 +137,26 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Gooding"
+      person_id: "21782"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ann Shanks"
@@ -153,6 +177,12 @@ people:
       name: "Bob Shanks"
       person_id: "12145"
     - role: "Co - Producer"
+      name: "Kenneth Feld"
+      person_id: "pbp-kennethfeld"
+    - role: "Producer"
+      name: "Bob Shanks"
+      person_id: "12145"
+    - role: "Producer"
       name: "Kenneth Feld"
       person_id: "pbp-kennethfeld"
   crew:
@@ -192,6 +222,12 @@ people:
     - role: "Advertising"
       name: "Norman Weiner"
       person_id: "85517"
+    - role: "General Manager"
+      name: "Alan C Wasser"
+      person_id: "1777"
+    - role: "Assistant to the General Managers"
+      name: "Beth Riedmann"
+      person_id: "10337"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -336,6 +372,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Gooding |
+| Incidental music by | David Gooding |
 | composer (incidental music) | David Gooding |
 
 ## Direction and Choreography
@@ -351,10 +388,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | David Gooding |
+| Sound Designer | David Gooding |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jane Greenwood |
 | lighting designer | Thomas Skelton |
 | scenic designer | Ben Edwards |
@@ -365,7 +407,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Bob Shanks, Kenneth Feld |
-| Producer | Ann Shanks, Ronald S Lee, The John F. Kennedy Center for the Performing Arts |
+| Producer | Ann Shanks, Bob Shanks, Kenneth Feld, Ronald S Lee, The John F. Kennedy Center for the Performing Arts |
 | producer | Ann Shanks |
 | producer (co-producer) | Bob Shanks |
 
@@ -374,7 +416,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Norman Weiner |
-| General Manager | Alan Wasser, Douglas C Baker |
+| Assistant to the General Managers | Beth Riedmann |
+| General Manager | Alan C Wasser, Alan Wasser, Douglas C Baker |
 | General Press Representative | David Powers |
 | Production Stage Manager | Dianne Trulock |
 | Stage Manager | David Malvin |
@@ -443,4 +486,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lillian-4394): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -242,6 +242,22 @@ people:
       role: "Assistant Sound Design"
       name: "Serge Ossorguine"
       person_id: "99288"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -298,6 +314,12 @@ people:
     - role: "Advertising"
       name: "Neil Turton"
       person_id: "84172"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -579,10 +601,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -675,9 +697,13 @@ No music credits recorded.
 | Assistant Sound Design | Serge Ossorguine |
 | Associate Costume Design | Claudia Stephens |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Santo Loquasto |
 | lighting designer | Tharon Musser |
 | sound designer | Tom Morse |
@@ -693,12 +719,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Neil Turton, Serino Coyne |
+| Advertising | Neil Turton, Serino Coyne, Serino Coyne, Inc. |
 | Assistant General Manager | Laura Green |
 | Casting | Jay Binder |
 | Company Manager | Sammy Ledbetter |
 | General Manager | Leonard Soloway |
-| Press Representative | Bill Evans &amp; Associates |
+| Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | John Brigleb |
 | Stage Manager | Greta Minsky |
 | advertising | Inc. Serino Coyne |
@@ -779,6 +805,7 @@ Suddenly, Jake hears the voice of his late mother. She informs him of her forgiv
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jake's Women](https://en.wikipedia.org/wiki/Jake%27s_Women) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jakes-women-4668): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

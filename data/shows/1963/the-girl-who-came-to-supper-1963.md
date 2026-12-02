@@ -489,6 +489,14 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "writing"
       role: "bookwriter"
       name: "Harry Kurnitz"
@@ -497,12 +505,20 @@ people:
       role: "source material (based on play)"
       name: "Terence Rattigan"
       person_id: "103426"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harry Kurnitz"
+      person_id: "44137"
     - department: "direction"
       role: "director (staging)"
       name: "Joe Layton"
       person_id: "56380"
     - department: "direction"
       role: "Staging"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Director"
       name: "Joe Layton"
       person_id: "56380"
     - department: "design"
@@ -519,6 +535,18 @@ people:
       person_id: "48549"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -769,8 +797,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Robert Russell Bennett |
+| Music orchestrated by | Robert Russell Bennett |
 | Musical Director | Jay Blackton |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | composer | Noel Coward |
 | dance music arranger | Genevieve Pitot |
 | orchestrator | Robert Russell Bennett |
@@ -780,6 +810,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Layton |
 | Staging | Joe Layton |
 | director (staging) | Joe Layton |
 
@@ -788,8 +819,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
@@ -864,4 +898,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Girl Who Came to Supper](https://en.wikipedia.org/wiki/The_Girl_Who_Came_to_Supper) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-girl-who-came-to-supper-3048): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

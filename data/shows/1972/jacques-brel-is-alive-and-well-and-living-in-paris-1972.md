@@ -92,6 +92,14 @@ people:
       role: "Musical Director"
       name: "Mort Shuman"
       person_id: "81906"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Brel"
+      person_id: "51005"
+    - department: "music"
+      role: "Conductor"
+      name: "Wolfgang Knittel"
+      person_id: "112082"
     - department: "direction"
       role: "director"
       name: "Moni Yakim"
@@ -120,6 +128,9 @@ people:
     - role: "Press Representative"
       name: "Ivan Black"
       person_id: "49096"
+    - role: "Production Stage Manager"
+      name: "Phillip Price"
+      person_id: "ibdbp-phillipprice"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -238,6 +249,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jacques Brel |
+| Conductor | Wolfgang Knittel |
 | Musical Director | Mort Shuman |
 | composer | Jacques Brel |
 | conductor | Wolfgang Knittel |
@@ -266,7 +279,7 @@ No design credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Ivan Black |
-| Production Stage Manager | Philip Price |
+| Production Stage Manager | Philip Price, Phillip Price |
 | press representative | Ivan Black |
 | production stage manager | Philip Price |
 
@@ -321,3 +334,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jacques Brel is Alive and Well and Living in Paris](https://en.wikipedia.org/wiki/Jacques_Brel_is_Alive_and_Well_and_Living_in_Paris) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jacques-brel-is-alive-and-well-and-living-in-paris-3550): opening-night credits, orchestra and understudies.

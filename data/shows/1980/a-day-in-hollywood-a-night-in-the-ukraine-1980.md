@@ -209,6 +209,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "\"A Day in Hollywood\" Ensemble, Carlo, Serge B. Samovar"
+      performer: "Brooks Baldwin"
+      person_id: "13087"
+      covers: null
+      start: null
+      end: null
+    - character: "\"A Day in Hollywood\" Ensemble, Serge B. Samovar"
+      performer: "Mark Fotopoulos"
+      person_id: "74632"
+      covers: null
+      start: null
+      end: null
+    - character: "\"A Day in Hollywood\" Ensemble, Serge B. Samovar"
+      performer: "Brad Moranz"
+      person_id: "ibdbp-bradmoranz"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -236,8 +254,28 @@ people:
       role: "Vocal Arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Lazarus"
+      person_id: "35670"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dick Vosburgh"
+      person_id: "23538"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Wally Harper"
+      person_id: "108876"
+    - department: "music"
+      role: "Conductor"
+      name: "Allen Cohen"
+      person_id: "3749"
     - department: "writing"
       role: "bookwriter"
+      name: "Dick Vosburgh"
+      person_id: "23538"
+    - department: "writing"
+      role: "Book Writer"
       name: "Dick Vosburgh"
       person_id: "23538"
     - department: "direction"
@@ -258,6 +296,10 @@ people:
       person_id: "105772"
     - department: "direction"
       role: "Co-Choreographer"
+      name: "Thommie Walsh"
+      person_id: "104833"
+    - department: "direction"
+      role: "Choreographer"
       name: "Thommie Walsh"
       person_id: "104833"
     - department: "design"
@@ -312,6 +354,30 @@ people:
       role: "Assistant Scenic Design"
       name: "William Sohmer"
       person_id: "111519"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michel Stuart"
+      person_id: "79367"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Joseph Dal Corso"
+      person_id: "59522"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer"
       name: "Hildy Parks"
@@ -398,7 +464,17 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Thomas Kelly"
+      person_id: "104583"
+    - role: "Stage Manager"
+      name: "Christopher A Cohen"
+      person_id: "17997"
+  orchestra:
+    - instrument: "Kawai Pianos provided by"
+      performer: "The Jack Kahn Piano Corp."
+      person_id: "ibdbp-thejackkahnpianocorp"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Brooks Baldwin"
@@ -640,7 +716,6 @@ flags:
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -658,10 +733,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -724,6 +799,9 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| "A Day in Hollywood" Ensemble, Carlo, Serge B. Samovar | Brooks Baldwin | Understudy/Swing |
+| "A Day in Hollywood" Ensemble, Serge B. Samovar | Mark Fotopoulos | Understudy/Swing |
+| "A Day in Hollywood" Ensemble, Serge B. Samovar | Brad Moranz | Understudy/Swing |
 | "A Day in Hollywood" Ensemble; Carlo; Serge B. Samovar | Mitchell Greenberg | Understudy/Swing |
 | "A Day in Hollywood" Ensemble; Constantine; Sascha | Jack Magradey | Understudy/Swing |
 | "A Day in Hollywood" Ensemble; Gino; Nina | Tudi Roach | Understudy/Swing |
@@ -745,10 +823,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Composer | Hoagy Carmichael |
-| Lyricist | Joseph R. Alden |
+| Composer | Frank Lazarus, Hoagy Carmichael |
+| Conductor | Allen Cohen |
+| Lyricist | Dick Vosburgh, Joseph R. Alden |
 | Musical Director | Wally Harper |
 | Vocal Arrangements | Wally Harper |
+| Vocal arrangements by | Wally Harper |
 | composer | Frank Lazarus |
 | vocal music arranger | Wally Harper |
 
@@ -756,7 +836,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Tommy Tune |
+| Choreographer | Thommie Walsh, Tommy Tune |
 | Co-Choreographer | Thommie Walsh |
 | Director | Tommy Tune |
 | choreographer | Tommy Tune |
@@ -768,11 +848,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Scenic Design | William Sohmer |
 | Costume Design | Michel Stuart |
+| Costume Designer | Michel Stuart |
 | Hair Design | Joseph Dal Corso |
+| Hair Designer | Joseph Dal Corso |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Make-Up Design | Joe Cranzano |
+| Make-up Designer | Joe Cranzano |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | assistant scenic designer | William Sohmer |
 | costume designer | Michel Stuart |
 | lighting designer | Beverly Emmons |
@@ -802,8 +888,8 @@ No guest appearances recorded.
 | General Manager | Roy A Somlyo |
 | Press Associate | Mark Goldstaub |
 | Press Representative | Alpert  LeVine |
-| Production Stage Manager | Thomas A Kelly |
-| Stage Manager | Christopher Cohen |
+| Production Stage Manager | Thomas A Kelly, Thomas Kelly |
+| Stage Manager | Christopher A Cohen, Christopher Cohen |
 | advertising | Ash  LeDonne |
 | assistant company manager | Jodi Moss |
 | assistant stage manager | Jack Magradey |
@@ -817,7 +903,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Kawai Pianos provided by | The Jack Kahn Piano Corp. |
 
 ## Other Credits
 
@@ -889,7 +977,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
@@ -901,5 +988,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in Hollywood / A Night in the Ukraine](https://en.wikipedia.org/wiki/A_Day_in_Hollywood_/_A_Night_in_the_Ukraine) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-day-in-hollywood-a-night-in-the-ukraine-3950): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

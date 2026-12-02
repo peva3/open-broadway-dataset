@@ -107,6 +107,10 @@ people:
       role: "Playwright"
       name: "Donald Margulies"
       person_id: "24317"
+    - department: "writing"
+      role: "Writer"
+      name: "Donald Margulies"
+      person_id: "24317"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -179,6 +183,10 @@ people:
       role: "Geffen Playhouse Artistic Director"
       name: "Randall Arney"
       person_id: "91285"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - department: "design"
       role: "website designer/new media marketing"
       name: "Art Meets Commerce"
@@ -255,6 +263,38 @@ people:
       role: "Make-Up Design"
       name: "Mindy Hall"
       person_id: "80230"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rita Ryack"
+      person_id: "93540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer (originally commissioned & produced by)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -368,6 +408,18 @@ people:
     - role: "Website Design/New Media Marketing"
       name: "Art Meets Commerce"
       person_id: "6792"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -628,6 +680,7 @@ No guest appearances recorded.
 | MTC Artistic Director | Lynne Meadow |
 | MTC Associate Artistic Director | Mandy Greenfield |
 | MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jill Turner Lloyd |
 | MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Mia Rovegno |
@@ -643,16 +696,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Richard Schurkamp |
 | Assistant Costume Designer | Richard Schurkamp |
+| Assistant Lighting Design | Jake DeGroot |
 | Assistant Lighting Designer | Jake DeGroot |
+| Assistant Scenic Design | Kacie Hultgren |
 | Assistant Scenic Designer | Kacie Hultgren |
+| Assistant Sound Design | Charles Coes |
 | Assistant Sound Designer | Charles Coes |
 | Costume Design | Rita Ryack |
+| Costume Designer | Rita Ryack |
 | Laura Linney's Make-Up Design | Mindy Hall |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Mindy Hall |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | assistant costume designer | Richard Shurkamp |
 | assistant lighting designer | Jake DeGroot |
 | assistant scenic designer | Kacie Hultgren |
@@ -677,16 +738,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Nancy Piccione |
 | Company Manager | Chris Morey, Seth Shepsle |
 | General Manager | Peter Bogyo |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | MTC Associate General Manager | Lindsey Sag |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Kurt Gardner |
 | Marketing | AKA |
+| Press Associate | Christine Olver |
 | Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Kurt Gardner |
 | Production Stage Manager | Robert Bennett |
 | Stage Manager | Denise Yaney, Shanna Spinello |
 | Website Design/New Media Marketing | Art Meets Commerce |
@@ -765,5 +828,6 @@ Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journali
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time Stands Still (play)](https://en.wikipedia.org/wiki/Time_Stands_Still_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/time-stands-still-484342): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

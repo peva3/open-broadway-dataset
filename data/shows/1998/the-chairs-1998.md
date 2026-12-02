@@ -76,6 +76,10 @@ people:
       role: "Playwright"
       name: "Eugene Ionesco"
       person_id: "32366"
+    - department: "writing"
+      role: "Writer"
+      name: "Eugene Ionesco"
+      person_id: "32366"
     - department: "direction"
       role: "director"
       name: "Simon McBurney"
@@ -108,6 +112,22 @@ people:
       role: "Assistant Sound Design"
       name: "Tom Lishman"
       person_id: "pbp-tomlishman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Quay Brothers"
+      person_id: "90563"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Quay Brothers"
+      person_id: "90563"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Anderson"
+      person_id: "87424"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -136,6 +156,18 @@ people:
     - role: "Original Producer"
       name: "The Royal Court Theatre"
       person_id: "pbp-theroyalcourttheatre"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
   crew:
     - role: "production stage manager"
       name: "Cath Binks"
@@ -176,6 +208,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,10 +528,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -562,8 +603,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Sound Design | Tom Lishman |
+| Costume Designer | Quay Brothers |
 | Lighting Design | Paul Anderson |
+| Lighting Designer | Paul Anderson |
+| Scenic Designer | Quay Brothers |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | costume designer | Quay Brothers |
 | lighting designer | Paul Anderson |
 | sound designer | Paul Arditti |
@@ -574,6 +619,7 @@ No music credits recorded.
 | --- | --- |
 | Co-Producer | Bill Kenwright, Carole Shorenstein Hays, Scott Rudin, Stuart Thompson |
 | Original Producer | Complicite, The Royal Court Theatre |
+| Producer | Bill Kenwright, Carole Shorenstein Hays, Scott Rudin, Stuart Thompson |
 | Producer for Theatre de Complicite | Judith Dimant |
 | producer | Stuart Thompson |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -582,10 +628,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Company Manager | Edward J Nelson |
-| General Manager | Stuart Thompson |
-| General Press Representative | Philip Rinaldi |
+| General Manager | Stuart Thompson, Stuart Thompson Productions |
+| General Press Representative | Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Manager, Royal Court Theatre | Ed Wilson, Front Row Productions |
 | Production Stage Manager | Cath Binks, Patrick Ballard |
 | advertising | Grey Entertainment & Media |
@@ -669,6 +715,7 @@ An old married couple are alone waiting for guests to arrive. The Old Man tells 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chairs](https://en.wikipedia.org/wiki/The_Chairs) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-chairs-john-golden-theatre-vault-0000008386): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-chairs-4863): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

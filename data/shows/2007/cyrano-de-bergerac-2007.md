@@ -414,6 +414,18 @@ people:
       role: "Vocal Arrangements"
       name: "Leenya Rideout"
       person_id: "65778"
+    - department: "music"
+      role: "Musical arrangements and incidental musical by"
+      name: "Lucas Papaelias"
+      person_id: "69744"
+    - department: "music"
+      role: "Musical arrangements and incidental musical by"
+      name: "Alexander Sovronsky"
+      person_id: "2704"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Leenya Rideout"
+      person_id: "65778"
     - department: "writing"
       role: "playwright"
       name: "Edmond Rostand"
@@ -570,6 +582,38 @@ people:
       role: "Assistant Sound Design"
       name: "David Stollings"
       person_id: "22320"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make Up & Prosthetics Designer"
+      name: "Todd Kleitsch"
+      person_id: "105236"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Associate Lighting Designer/ Moving Lights"
+      name: "Warren Flynn"
+      person_id: "109503"
   producers:
     - role: "producer"
       name: "Jon B Platt"
@@ -598,6 +642,12 @@ people:
     - role: "Producer"
       name: "Barbara Manocherian"
       person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -653,6 +703,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "violin, mandolin, tin whistle, fife player, drums"
       performer: "Alexander Sovronsky"
@@ -667,6 +723,14 @@ people:
       person_id: "69744"
       chair: null
     - instrument: "Violin/Mandolin/Tin Whistle/Fife Player/Drums"
+      performer: "Alexander Sovronsky"
+      person_id: "2704"
+      chair: null
+    - instrument: "Guitar Player and Drums"
+      performer: "Lucas Papaelias"
+      person_id: "69744"
+      chair: null
+    - instrument: "Violin, Mandolin, Tin Whistle, Fife Player, Drums"
       performer: "Alexander Sovronsky"
       person_id: "2704"
       chair: null
@@ -849,10 +913,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -963,7 +1027,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Musical Arrangements and Incidental Music | Alexander Sovronsky, Lucas Papaelias |
+| Musical arrangements and incidental musical by | Alexander Sovronsky, Lucas Papaelias |
 | Vocal Arrangements | Leenya Rideout |
+| Vocal arrangements by | Leenya Rideout |
 | vocal music arranger | Leenya Rideout |
 
 ## Direction and Choreography
@@ -984,14 +1050,21 @@ No guest appearances recorded.
 | Assistant Costume Design | Abby Taylor Redmond, Colleen Kesterson, Sky Switser |
 | Assistant Scenic Design | Christine Peters, Lauren Alvarez, Robert Jay Braun |
 | Assistant Sound Design | David Stollings |
-| Associate Lighting Design | Hilary Manners, Michael Jones |
+| Associate Lighting Design | Hilary Manners, Michael Jones, Michael P Jones |
 | Associate Lighting Design/Moving Lights | Warren Flynn |
+| Associate Lighting Designer/ Moving Lights | Warren Flynn |
 | Associate Scenic Design | Frank McCullough |
 | Costume Design | Gregory Gale |
+| Costume Designer | Gregory Gale |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Make Up & Prosthetics Designer | Todd Kleitsch |
 | Scenic Design | Tom Pye |
+| Scenic Designer | Tom Pye |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | Wig Design | Tom Watson |
 | assistant costume designer | Sky Switser |
 | assistant scenic designer | Christine Peters |
@@ -1011,19 +1084,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barbara Manocherian, Bonnie Comley, James L Nederlander, Jon B Platt, Stephanie P McClelland, Stewart F Lane, Susan Bristow LLC, Terry Allen Kramer |
+| Producer | Barbara Manocherian, Bonnie Comley, James L Nederlander, Jon B Platt, Stephanie McClelland, Stephanie P McClelland, Stewart F Lane, Stewart F. Lane/Bonnie Comley, Susan Bristow LLC, Terry Allen Kramer |
 | producer | Jon B Platt |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | JV Mercanti |
 | Company Manager | Alexandra Gushin |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Barlow Hartman |
-| Press Representative | John Barlow, Kevin Robak, Leslie Papa, Michael Hartman |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Kevin Robak, Leslie Papa, Michael Hartman |
 | Production Stage Manager | Marybeth Abel |
 | Stage Manager | Andrew Neal |
 | advertising | Inc. Spotco |
@@ -1038,7 +1111,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitar Player and Drums | Lucas Papaelias |
 | Guitar/Drums | Lucas Papaelias |
+| Violin, Mandolin, Tin Whistle, Fife Player, Drums | Alexander Sovronsky |
 | Violin/Mandolin/Tin Whistle/Fife Player/Drums | Alexander Sovronsky |
 | guitar player and drums | Lucas Papaelias |
 | violin, mandolin, tin whistle, fife player, drums | Alexander Sovronsky |
@@ -1112,6 +1187,7 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-richard-rodgers-theatre-vault-0000003065): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cyrano-de-bergerac-467708): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

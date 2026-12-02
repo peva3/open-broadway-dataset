@@ -80,6 +80,14 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "Tate Entertainment Group"
@@ -87,6 +95,9 @@ people:
     - role: "Producer"
       name: "Tate Entertainment Group"
       person_id: "103110"
+    - role: "Producer"
+      name: "Tate Entertainment Group, Inc."
+      person_id: "ibdbp-tateentertainmentgroupinc"
   crew:
     - role: "production stage manager"
       name: "Arabella Powell"
@@ -124,6 +135,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "General Manager"
+      name: "Paul Morer Productions, Ltd."
+      person_id: "pbp-paulmorerproductionsltd"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -261,7 +278,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | lighting designer | Kevin Adams |
 | sound designer | T Richard Fitzgerald |
 
@@ -269,7 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Tate Entertainment Group |
+| Producer | Tate Entertainment Group, Tate Entertainment Group, Inc. |
 | producer | Tate Entertainment Group |
 
 ## Stage Crew
@@ -278,10 +297,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Jim Weiner, Lawrence Weiner And Associates |
 | Company Manager | Jill Bowman |
-| General Manager | Paul Morer |
+| General Manager | Paul Morer, Paul Morer Productions, Ltd. |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | The Karpel Group |
-| Press Representative | Jim Randolph |
+| Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Stage Manager | Arabella Powell |
 | Stage Manager | Arabella Powell |
 | advertising | Jim Weiner |
@@ -348,4 +367,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/sexaholix-broadway-theatre-vault-0000012252): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sexaholix-13581): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

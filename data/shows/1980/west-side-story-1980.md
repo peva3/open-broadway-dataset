@@ -456,6 +456,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Riff, Action"
+      performer: "Will Mead"
+      person_id: "110014"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Pamela Khoury"
+      person_id: "86654"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Randall Easterbrook"
+      person_id: "91291"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Brent Barrett"
+      person_id: "12752"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff, Big Deal"
+      performer: "Jerry Colker"
+      person_id: "54905"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Mary Mastrantonio"
+      person_id: "76071"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Nancy Ticotin"
+      person_id: "83601"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -503,6 +545,34 @@ people:
       role: "Music Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Musical Director"
+      name: "John DeMain"
+      person_id: "57250"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald Jennings"
+      person_id: "24284"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -511,6 +581,10 @@ people:
       role: "source material (based on concept)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director (book)"
       name: "Gerald Freedman"
@@ -551,6 +625,14 @@ people:
       role: "Choreography Reproduced with the Assistance of"
       name: "Lee Theodore"
       person_id: "65748"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Choreography reproduced with the assistance of"
+      name: "Lee Becker Theodore"
+      person_id: "ibdbp-leebeckertheodore"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
@@ -581,6 +663,22 @@ people:
       person_id: "53730"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Mann"
       person_id: "50460"
   producers:
@@ -617,6 +715,9 @@ people:
     - role: "Executive Producer"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Gladys Rackmil"
+      person_id: "40857"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -684,7 +785,29 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
-  orchestra: []
+    - role: "Press Associate"
+      name: "Clarence Allsopp"
+      person_id: "ibdbp-clarenceallsopp"
+    - role: "Press Assistant"
+      name: "James Sapp"
+      person_id: "ibdbp-jamessapp"
+  orchestra:
+    - instrument: "Trumpet"
+      performer: "Gino Bozzacco"
+      person_id: "ibdbp-ginobozzacco"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Richard Brown"
+      person_id: "92557"
+      chair: null
+    - instrument: "Drums"
+      performer: "Nick Cerrato"
+      person_id: "84651"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Scott Kuney"
+      person_id: "99009"
+      chair: null
   replacements:
     - role: "Replacement Performer"
       name: "Mary Elizabeth Mastrantonio"
@@ -790,7 +913,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -807,10 +929,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -903,6 +1025,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | A-Rab | Mark Fotopoulos | Understudy/Swing |
 | Action; Gladhand | Reed Jones | Understudy/Swing |
 | Action; Riff | William Mead | Understudy/Swing |
+| Anita | Nancy Ticotin | Understudy/Swing |
 | Anita; Rosalia | Marlène Danielle | Understudy/Swing |
 | Anybodys | Nancy Louise Chismar | Understudy/Swing |
 | Bernardo | Michael Rivera | Understudy/Swing |
@@ -913,10 +1036,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Krupke | Jake Turner | Understudy/Swing |
 | Maria | Chris Wheeler | Understudy/Swing |
 | Maria | Harolyn Blackwell | Understudy/Swing |
+| Maria | Mary Mastrantonio | Understudy/Swing |
+| Riff, Action | Will Mead | Understudy/Swing |
+| Riff, Big Deal | Jerry Colker | Understudy/Swing |
 | Swing | Nancy Butchko | Understudy/Swing |
 | Swing; Baby John; Mouth Piece; Snowboy | Tim O'Keefe | Understudy/Swing |
 | Swing; Snowboy | Richard Caceres | Understudy/Swing |
 | Tony | Stephen Bogardus | Understudy/Swing |
+| Tony | Brent Barrett | Understudy/Swing |
+| Tony | Randall Easterbrook | Understudy/Swing |
+| Understudy/Swing | Pamela Khoury | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -934,8 +1063,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | James Stenborg |
+| Composer | Leonard Bernstein |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Irwin Kostal, Leonard Bernstein, Sid Ramin |
-| Musical Director | Don Jennings, John L DeMain |
+| Musical Director | Don Jennings, Donald Jennings, John DeMain, John L DeMain |
+| Orchestrator | Irwin Kostal, Leonard Bernstein, Sid Ramin |
 | assistant musical director | Jim Stenborg |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
@@ -947,8 +1079,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Book Co-Director | Gerald Freedman |
-| Choreographer | Jerome Robbins |
+| Choreographer | Jerome Robbins, Peter Gennaro |
 | Choreography Reproduced with the Assistance of | Lee Theodore, Tom Abbott |
+| Choreography reproduced with the assistance of | Lee Becker Theodore |
 | Co-Choreographer | Peter Gennaro |
 | Director | Jerome Robbins |
 | choreographer | Jerome Robbins |
@@ -961,9 +1094,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -975,7 +1112,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Allan Tessler, Steven Jacobson, Stewart F Lane |
 | Executive Producer | Ruth Mitchell |
-| Producer | Gladys Nederlander, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
+| Producer | Gladys Nederlander, Gladys Rackmil, James M Nederlander, The John F. Kennedy Center for the Performing Arts |
 | associate producer | Allan Tessler |
 | executive producer | Ruth Mitchell |
 | producer | Gladys Rackmil |
@@ -991,6 +1128,8 @@ No guest appearances recorded.
 | Company Manager | Michael Lonergan |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
+| Press Assistant | James Sapp |
+| Press Associate | Clarence Allsopp |
 | Press Representative | Clarence Alsopp, Jim Sapp |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brenna Krupa |
@@ -1005,7 +1144,12 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Drums | Nick Cerrato |
+| Guitar | Scott Kuney |
+| Percussion | Richard Brown |
+| Trumpet | Gino Bozzacco |
 
 ## Other Credits
 
@@ -1062,7 +1206,6 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -1074,5 +1217,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/west-side-story-minskoff-theatre-vault-0000002351): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/west-side-story-3684): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

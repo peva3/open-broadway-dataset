@@ -62,6 +62,10 @@ people:
       role: "Costume Design"
       name: "Lyubov Silich"
       person_id: "70540"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lyubov Silich"
+      person_id: "70540"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -215,6 +219,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Lyubov Silich |
+| Costume Designer | Lyubov Silich |
 | costume designer | Lyubov Silich |
 
 ## Producing and Management
@@ -277,3 +282,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beryozka-russian-dance-company-2711): opening-night credits, orchestra and understudies.

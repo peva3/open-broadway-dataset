@@ -168,6 +168,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jill Tanner"
+      performer: "Kathleen Miller"
+      person_id: "62528"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Baker"
+      performer: "Lynn Archer"
+      person_id: "70403"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Baker, Ralph Austin"
+      performer: "Richard Backus"
+      person_id: "92486"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill Tanner"
+      performer: "Kristina Callahan"
+      person_id: "64172"
+      covers: null
+      start: null
+      end: null
+    - character: "Jill Tanner"
+      performer: "Karen Grassle"
+      person_id: "61785"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Baker, Ralph Austin"
+      performer: "Will Sharpe Marshall"
+      person_id: "110046"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Baker"
+      performer: "Patricia Wheel"
+      person_id: "87124"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -181,6 +223,10 @@ people:
       person_id: "66376"
     - department: "writing"
       role: "Playwright"
+      name: "Leonard Gershe"
+      person_id: "66376"
+    - department: "writing"
+      role: "Writer"
       name: "Leonard Gershe"
       person_id: "66376"
     - department: "direction"
@@ -221,6 +267,22 @@ people:
       person_id: "60857"
     - department: "design"
       role: "Hair Stylist"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Seger"
+      person_id: "93137"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Designer"
       name: "Joe Tubens"
       person_id: "56528"
   producers:
@@ -294,6 +356,9 @@ people:
     - role: "Press Representative"
       name: "Warren Pincus"
       person_id: "109544"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -438,10 +503,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -502,9 +567,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Don Baker, Ralph Austin | Will Sharpe Marshall | Understudy/Swing |
+| Don Baker, Ralph Austin | Richard Backus | Understudy/Swing |
 | Don Baker; Ralph Austin | Kipp Osborne | Understudy/Swing |
+| Jill Tanner | Karen Grassle | Understudy/Swing |
+| Jill Tanner | Kathleen Miller | Understudy/Swing |
+| Jill Tanner | Kristina Callahan | Understudy/Swing |
 | Jill Tanner | Pamela Kingsley | Understudy/Swing |
 | Mrs. Baker | Jan Miner | Understudy/Swing |
+| Mrs. Baker | Lynn Archer | Understudy/Swing |
+| Mrs. Baker | Patricia Wheel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -540,9 +612,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
+| Hair Designer | Joe Tubens |
 | Hair Stylist | Joe Tubens |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Richard Seger |
+| Scenic Designer | Richard Seger |
 | costume designer | "ii" Robert Mackintosh |
 | hair designer | Joe Tubens |
 | lighting designer | Jules Fisher |
@@ -561,7 +637,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Preston Fischer |
 | Company Manager | David Wyler, John Corkill |
 | General Manager | Marvin A Krauss |
@@ -636,5 +712,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Butterflies Are Free](https://en.wikipedia.org/wiki/Butterflies_Are_Free) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/butterflies-are-free-booth-theatre-vault-0000001705): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/butterflies-are-free-3299): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

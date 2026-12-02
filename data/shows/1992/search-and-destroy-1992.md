@@ -246,6 +246,26 @@ people:
       role: "Hair Design"
       name: "Linda Rice"
       person_id: "67813"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Chris Barreca"
+      person_id: "17673"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Candice Donnelly"
+      person_id: "14129"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Linda Rice"
+      person_id: "67813"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -526,10 +546,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Candice Donnelly |
+| Costume Designer | Candice Donnelly |
 | Hair Design | Linda Rice |
+| Hair Designer | Linda Rice |
 | Lighting Design | Chris Parry |
+| Lighting Designer | Chris Parry |
 | Scenic Design | Chris Barreca |
+| Scenic Designer | Chris Barreca |
 | Sound Design | David Budries |
+| Sound Designer | David Budries |
 | costume designer | Candice Donnelly |
 | hair designer | Linda Rice |
 | lighting designer | Chris Parry |
@@ -619,5 +644,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Search and Destroy (1995 film)](https://en.wikipedia.org/wiki/Search_and_Destroy_%281995_film%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/search-and-destroy-4664): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

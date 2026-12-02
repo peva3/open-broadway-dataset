@@ -352,6 +352,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Court Clerk"
+      performer: "James Ray Weeks"
+      person_id: "52072"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -387,6 +393,18 @@ people:
       role: "Lincoln Center Public Relations Director"
       name: "Susan Bloch"
       person_id: "102039"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joan Houseman"
+      person_id: "55932"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jerry Glover"
+      person_id: "54930"
+    - department: "direction"
+      role: "Lincoln Center Casting Director"
+      name: "Frederick Brahms"
+      person_id: "36877"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -423,10 +441,37 @@ people:
       role: "Make-Up Design"
       name: "Jim Sullivan"
       person_id: "55570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Projection Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "general manager"
       name: "Alan Mandell"
@@ -464,6 +509,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -613,6 +664,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Antonio; Stephano | Casper Roos | Understudy/Swing |
 | Bassanio | Everett McGill | Understudy/Swing |
+| Court Clerk | James Ray Weeks | Understudy/Swing |
 | Court Clerk | Jimmie Ray Weeks | Understudy/Swing |
 | Duke of Venice; Prince of Aragon | Michael Clarke Laurence | Understudy/Swing |
 | Gratiano | Richard Council | Understudy/Swing |
@@ -646,7 +698,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jerry Glover, Joan Houseman |
 | Director | Ellis Rabb |
+| Lincoln Center Casting Director | Frederick Brahms |
 | Lincoln Center Public Relations Director | Susan Bloch |
 | assistant to the director | Joan Houseman |
 | director | Ellis Rabb |
@@ -656,11 +710,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Jim Sullivan |
+| Hair Designer | Jim Sullivan |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Make-Up Design | Jim Sullivan |
+| Make-up Designer | Jim Sullivan |
 | Projection Design | James Tilton |
+| Projection Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Ann Roth |
 | hair designer | Jim Sullivan |
 | lighting designer | James Tilton |
@@ -669,16 +729,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
+| Advertising | Hy Jacobs, Lawrence Weiner, Lawrence Weiner And Associates |
 | Casting | Frederick Brahms |
 | General Manager | Alan Mandell |
-| Production Manager | Bruce A Hoover |
+| Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | Patrick Horrigan |
 | advertising | Hy Jacobs |
@@ -746,4 +806,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-merchant-of-venice-3177): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

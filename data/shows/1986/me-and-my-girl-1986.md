@@ -716,6 +716,114 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Gregory Garrison"
+      person_id: "41969"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Graham"
+      person_id: "pbp-michaelgraham"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kimberly Kalember"
+      person_id: "pbp-kimberlykalember"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Jaqueline Carstone"
+      performer: "Gail Benedict"
+      person_id: "37504"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Jasper Tring, Pub Pianist"
+      performer: "JB Adams"
+      person_id: "49851"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Smith"
+      performer: "Jane Bodle"
+      person_id: "52485"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Battersby"
+      performer: "Stanley Bojarski"
+      person_id: "pbp-stanleybojarski"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir John Tremayne"
+      performer: "Herb Foster"
+      person_id: "46490"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria, Lady Battersby"
+      performer: "Eleanor Glockner"
+      person_id: "29054"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir John Tremayne"
+      performer: "Merwin Goldsmith"
+      person_id: "78323"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Jaqueline Carstone"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Battersby"
+      performer: "Gloria Hodes"
+      person_id: "41078"
+      covers: null
+      start: null
+      end: null
+    - character: "Herbert Parchester"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Heathersett"
+      performer: "Eric Johnson"
+      person_id: "31176"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Battersby"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Battersby"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Mary Stout"
+      person_id: "76275"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Smith"
+      performer: "Peggy Taphorn"
+      person_id: "pbp-peggytaphorn"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -755,6 +863,30 @@ people:
       role: "Music Orchestrations"
       name: "Chris Walker"
       person_id: "17780"
+    - department: "music"
+      role: "Lyricist"
+      name: "L Arthur Rose"
+      person_id: "64301"
+    - department: "music"
+      role: "Lyricist"
+      name: "Douglas Furber"
+      person_id: "25665"
+    - department: "music"
+      role: "Composer"
+      name: "Noel Gay"
+      person_id: "85093"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Chris Walker"
+      person_id: "17780"
+    - department: "writing"
+      role: "Book Writer"
+      name: "L Arthur Rose"
+      person_id: "64301"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Douglas Furber"
+      person_id: "25665"
     - department: "direction"
       role: "choreographer"
       name: "Gillian Gregory"
@@ -779,6 +911,10 @@ people:
       role: "Technical Director"
       name: "Jeremiah J Harris"
       person_id: "54704"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah Harris"
+      person_id: "54702"
     - department: "design"
       role: "costume designer"
       name: "Ann Curtis"
@@ -827,6 +963,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Tina Charney"
       person_id: "105122"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Martin Johns"
+      person_id: "75286"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Curtis"
+      person_id: "5232"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Ellis"
+      person_id: "pbp-chrisellis"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "assistant to the producer"
       name: "Jenny Montefiore"
@@ -843,6 +1003,15 @@ people:
     - role: "Producer"
       name: "Stage Promotions Ltd. &amp; Co."
       person_id: "pbp-stagepromotionsltdampco"
+    - role: "Producer"
+      name: "Stage Promotions Ltd. & Co."
+      person_id: "ibdbp-stagepromotionsltdco"
+    - role: "Assistant to the Producer"
+      name: "Jenny Montefiore"
+      person_id: "54666"
+    - role: "Assistant to the Producer"
+      name: "Robert Neal Marshall"
+      person_id: "ibdbp-robertnealmarshall"
   crew:
     - role: "stage manager"
       name: "Arturo E Porazzi"
@@ -909,7 +1078,7 @@ people:
       person_id: "13742"
     - role: "General Press Representative"
       name: "Marie-Louise Silva"
-      person_id: "pbp-marielouisesilva"
+      person_id: "ibdbp-marielouisesilva"
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
@@ -928,6 +1097,24 @@ people:
     - role: "General Press Representative"
       name: "Susan Chicoine"
       person_id: "102057"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "General Press Representative"
+      name: "Susan Lee"
+      person_id: "ibdbp-susanlee"
+    - role: "Press Assistant"
+      name: "Jillana Devine"
+      person_id: "ibdbp-jillanadevine"
+    - role: "Press Assistant"
+      name: "Roger Lane"
+      person_id: "95408"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra:
     - instrument: "Trombone"
       performer: "Larry Farrell"
@@ -2544,10 +2731,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2678,19 +2865,37 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Bill Snibson; The Hon. Gerald Bolingbroke | James Brennan | Understudy/Swing |
 | Bob Barking | Jonathan Brody | Understudy/Swing |
+| Charles Heathersett | Eric Johnson | Understudy/Swing |
 | Charles Heathersett; Lord Battersby; Sir Jasper Tring | Kenneth H Waller | Understudy/Swing |
 | Constable | Michael Hayward Jones | Understudy/Swing |
+| Herbert Parchester | John Jellison | Understudy/Swing |
 | Herbert Parchester | John Spalla | Understudy/Swing |
 | Lady Battersby | Elizabeth Larner | Understudy/Swing |
+| Lady Battersby | Gloria Hodes | Understudy/Swing |
 | Lady Brighton; Lady Diss | Barbara Moroz | Understudy/Swing |
 | Lady Jaqueline Carstone | Susan Cella | Understudy/Swing |
+| Lady Jaqueline Carstone | Gail Benedict | Understudy/Swing |
+| Lady Jaqueline Carstone | Nancy Hess | Understudy/Swing |
+| Lord Battersby | Bill Nolte | Understudy/Swing |
+| Lord Battersby | Kenneth Kantor | Understudy/Swing |
+| Lord Battersby | Stanley Bojarski | Understudy/Swing |
 | Maria | Justine Johnston | Understudy/Swing |
+| Maria | Mary Stout | Understudy/Swing |
+| Maria, Lady Battersby | Eleanor Glockner | Understudy/Swing |
 | Mrs. Brown | Donna Monroe | Understudy/Swing |
+| Sally Smith | Jane Bodle | Understudy/Swing |
 | Sally Smith | Sheri Cowart | Understudy/Swing |
+| Sally Smith | Peggy Taphorn | Understudy/Swing |
+| Sir Jasper Tring, Pub Pianist | JB Adams | Understudy/Swing |
 | Sir John Tremayne | Eric Hutson | Understudy/Swing |
+| Sir John Tremayne | Herb Foster | Understudy/Swing |
+| Sir John Tremayne | Merwin Goldsmith | Understudy/Swing |
 | Swing | Tony Parise | Understudy/Swing |
 | Swing | Corinne Melançon | Understudy/Swing |
 | The Hon. Gerald Bolingbroke | Larry Hansen | Understudy/Swing |
+| Understudy/Swing | Gregory Garrison | Understudy/Swing |
+| Understudy/Swing | Kimberly Kalember | Understudy/Swing |
+| Understudy/Swing | Michael Graham | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2740,8 +2945,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Sue Anderson |
+| Composer | Noel Gay |
+| Lyricist | Douglas Furber, L Arthur Rose |
 | Music Orchestrations | Chris Walker |
 | Musical Director | Stanley Lebowsky, Thomas Helm |
+| Orchestrator | Chris Walker |
 | assistant conductor | Sue Anderson |
 | composer | Noel Gay |
 | lyricist | L Arthur Rose |
@@ -2754,7 +2962,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Gillian Gregory |
 | Director | Mike Ockrent |
-| Technical Director | Jeremiah J Harris |
+| Technical Director | Jeremiah Harris, Jeremiah J Harris |
 | choreographer | Gillian Gregory |
 | director | Mike Ockrent |
 | technical director | Jeremiah Harris |
@@ -2765,10 +2973,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Tina Charney |
 | Costume Design | Ann Curtis |
+| Costume Designer | Ann Curtis |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Chris Ellis, Roger Morgan |
+| Lighting Designer | Chris Ellis, Roger Morgan |
 | Scenic Design | Martin Johns |
+| Scenic Designer | Martin Johns |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | assistant lighting designer | Tina Charney |
 | costume designer | Ann Curtis |
 | hair designer | Paul Huntley |
@@ -2779,19 +2992,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | James M Nederlander, Richard Armitage, Stage Promotions Ltd. &amp; Co., Terry Allen Kramer |
+| Assistant to the Producer | Jenny Montefiore, Robert Neal Marshall |
+| Producer | James M Nederlander, Richard Armitage, Stage Promotions Ltd. & Co., Stage Promotions Ltd. &amp; Co., Terry Allen Kramer |
 | assistant to the producer | Jenny Montefiore |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner |
+| Advertising | Lawrence Weiner, Lawrence Weiner And Associates |
 | Assistant Stage Manager | Cheryl Mintz, John J Bonanni, Tracy Crum |
-| Casting | Howard Feuer, Johnson Liff Associates |
+| Casting | Howard Feuer, Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Robb Lady |
 | General Manager | Ralph Roseman |
-| General Press Representative | Ben Morse, C George Willard, Diane Judge, Irene Gandy, Jeffrey Richards, Ken Mandlebaum, Marie-Louise Silva, Susan Chicoine, Susan E. Lee |
+| General Press Representative | Ben Morse, C George Willard, Diane Judge, Irene Gandy, Jeffrey Richards, Jeffrey Richards Associates, Ken Mandlebaum, Marie-Louise Silva, Susan Chicoine, Susan E. Lee, Susan Lee |
+| Press Assistant | Jillana Devine, Roger Lane |
 | Production Stage Manager | Steven Zweigbaum |
 | Stage Manager | Arturo E Porazzi |
 | advertising | Lawrence Weiner And Associates |
@@ -2923,6 +3138,7 @@ Bill constantly bemoans his separation from Sally.  Preparing another party for 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Me and My Girl](https://en.wikipedia.org/wiki/Me_and_My_Girl) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/me-and-my-girl-4419): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

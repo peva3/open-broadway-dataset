@@ -168,6 +168,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Bonnie Bartlett"
+      person_id: "12390"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carolyn Brenner"
+      person_id: "14987"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,8 +195,16 @@ people:
       role: "Writer"
       name: "Joseph A Fields"
       person_id: "59363"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Fields"
+      person_id: "59590"
     - department: "direction"
       role: "director"
+      name: "Joseph Fields"
+      person_id: "59590"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Fields"
       person_id: "59590"
     - department: "design"
@@ -207,6 +227,18 @@ people:
       role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -257,6 +289,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -399,6 +434,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Understudy | Elsa Walden | Understudy/Swing |
 | Understudy | J Richard Jones | Understudy/Swing |
 | Understudy | Barbara Foley | Understudy/Swing |
+| Understudy/Swing | Bonnie Bartlett | Understudy/Swing |
+| Understudy/Swing | Carolyn Brenner | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -419,6 +456,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Fields |
 | director | Joseph Fields |
 
 ## Design
@@ -426,8 +464,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Virginia Volland |
 | scenic designer | Ralph Alswang |
 
@@ -447,7 +488,7 @@ No music credits recorded.
 | Casting | Ruth Frankenstein |
 | Company Manager | Ira Bernstein |
 | General Manager | Peter Davis |
-| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Karl Nielsen |
 | assistant stage manager | Elsa Walden |
 | casting | Ruth Frankenstein |
@@ -511,4 +552,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tunnel of Love (play)](https://en.wikipedia.org/wiki/The_Tunnel_of_Love_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-tunnel-of-love-2613): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

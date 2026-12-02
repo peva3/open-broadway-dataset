@@ -531,6 +531,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Old Max"
+      performer: "Martin Van Treuren"
+      person_id: "75383"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -594,10 +600,30 @@ people:
       role: "Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Composer"
+      name: "Mel Marvin"
+      person_id: "78018"
+    - department: "music"
+      role: "Lyricist"
+      name: "Timothy Mason"
+      person_id: "105082"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
     - department: "writing"
       role: "source material (based on book)"
       name: "Seuss"
       person_id: "25795"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Timothy Mason"
+      person_id: "105082"
     - department: "direction"
       role: "choreographer"
       name: "Bob Richard"
@@ -646,6 +672,18 @@ people:
       role: "Executive Director, Old Globe Theatre"
       name: "Louis G. Spisto"
       person_id: "pbp-louisgspisto"
+    - department: "direction"
+      role: "Director"
+      name: "Matt August"
+      person_id: "76545"
+    - department: "direction"
+      role: "Original Choreography by"
+      name: "John DeLuca"
+      person_id: "57249"
+    - department: "direction"
+      role: "Choreography Re-Staged by"
+      name: "Bob Richard"
+      person_id: "12130"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -762,6 +800,66 @@ people:
       role: "Assistant Sound Designer"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Gregory Meeh"
+      person_id: "41991"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Thomas Augustine"
+      person_id: "104342"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshinori Tanakura"
+      person_id: "112316"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Chris Meyers"
+      person_id: "17741"
+    - department: "design"
+      role: "Assistant Special Effects Designer"
+      name: "Jeremy Chernick"
+      person_id: "54717"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "executive producer"
       name: "James Sanna"
@@ -808,6 +906,12 @@ people:
     - role: "Original Producer"
       name: "The Children's Theatre Company"
       person_id: "pbp-thechildrenstheatrecompany"
+    - role: "Producer"
+      name: "Bernie Abrams"
+      person_id: "ibdbp-bernieabrams"
+    - role: "Producer"
+      name: "Spark Productions/Maximum Entertainment/Jonathan Reinis"
+      person_id: "ibdbp-sparkproductionsmaximumentertainmentjonathanreinis"
   crew:
     - role: "press representative"
       name: "Alison Brod Public"
@@ -890,6 +994,9 @@ people:
     - role: "Advertising"
       name: "Margeotes Fertitta Powell"
       person_id: "72759"
+    - role: "Press Representative"
+      name: "Alison Brod Public Relations"
+      person_id: "pbp-alisonbrodpublicrelations"
   orchestra:
     - instrument: "trumpet"
       performer: "Christian Jaudes"
@@ -978,6 +1085,14 @@ people:
     - instrument: "Woodwinds"
       performer: "John Winder"
       person_id: "58848"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne J. du Maine"
+      person_id: "ibdbp-waynejdumaine"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Phil Granger"
+      person_id: "89578"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1218,6 +1333,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Grandma Who | Janet Dickinson | Understudy/Swing |
 | Grandpa Seth Who; JP Who | Jeff Skowron | Understudy/Swing |
 | Mama Who | Pearl Sun | Understudy/Swing |
+| Old Max | Martin Van Treuren | Understudy/Swing |
 | Old Max; The Grinch | William Ryall | Understudy/Swing |
 | Swing | Amy Griffin | Understudy/Swing |
 | Swing | Kurt Kelly | Understudy/Swing |
@@ -1241,13 +1357,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Mark Mitchell |
 | Associate Conductor | Sue Anschutz |
+| Composer | Mel Marvin |
 | Conductor | Joshua Rosenblum |
 | Dance Music Arrangements | David Krane |
 | Incidental Music | Joshua Rosenblum |
+| Lyricist | Timothy Mason |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Joshua Rosenblum |
 | Orchestrations | Michael Starobin |
 | Original Composer of "You're a Mean One, Mr. Grinch" and "Welcome, Christmas" | Albert Hague |
 | Vocal Arrangements | Joshua Rosenblum |
+| Vocal arrangements by | Joshua Rosenblum |
 | composer | Mel Marvin |
 | composer (additional music) | Albert Hague |
 | composer (additional) | Albert Hague |
@@ -1263,9 +1383,11 @@ No guest appearances recorded.
 | Assistant Choreographer | Shane Rhoades |
 | Assistant Director | West Hyler |
 | Associate Technical Director | Bradley Thompson |
-| Director | Mathew August |
+| Choreography Re-Staged by | Bob Richard |
+| Director | Mathew August, Matt August |
 | Executive Director, Old Globe Theatre | Louis G. Spisto |
 | Original Choreographer | John DeLuca |
+| Original Choreography by | John DeLuca |
 | Recreating Choreographer | Bob Richard |
 | assistant choreographer | Shane Rhoades |
 | associate technical director | Bradley Thompson |
@@ -1280,19 +1402,33 @@ No guest appearances recorded.
 | 1st assistant lighting designer | Benjamin Travis |
 | 2nd Assistant Lighting Designer | Keri Thibodeau |
 | 2nd assistant lighting designer | Keri Thibodeau |
+| Assistant Costume Design | Chris Meyers |
 | Assistant Costume Designer | Christine Meyers |
+| Assistant Scenic Design | Yoshinori Tanakura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Design | Jeffrey Yoshi Lee |
 | Assistant Sound Designer | Jeffrey Yoshi Lee |
+| Assistant Special Effects Designer | Jeremy Chernick |
+| Associate Costume Design | Nancy Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
+| Associate Lighting Design | D M Wood |
 | Associate Lighting Designer | D M Wood |
+| Associate Scenic Design | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Associate Wig Designer | Carmel Varygas |
 | Costume Design | Robert Morgan |
+| Costume Designer | Robert Morgan |
 | Hair Design | Thomas Augustine |
+| Hair and Wig Design by | Thomas Augustine |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
+| Special Effects Designer | Gregory Meeh |
 | Wig Design | Thomas Augustine |
 | assistant costume designer | Chris Meyers |
 | assistant scenic designer | Yoshinori Tanakura |
@@ -1313,7 +1449,7 @@ No guest appearances recorded.
 | Associate Producer | Audrey Geisel, Joshua Rosenblum |
 | Executive Producer | James Sanna |
 | Original Producer | The Children's Theatre Company |
-| Producer | Allen Spivak, Bernard Abrams, EMI Music Publishing, Janet Pailet, Jonathan Reinis, MEP, Michael Speyer, Running Subway, Spark Productions |
+| Producer | Allen Spivak, Bernard Abrams, Bernie Abrams, EMI Music Publishing, Janet Pailet, Jonathan Reinis, MEP, Michael Speyer, Running Subway, Spark Productions, Spark Productions/Maximum Entertainment/Jonathan Reinis |
 | executive producer | James Sanna |
 | producer | Running Subway |
 
@@ -1333,6 +1469,7 @@ No guest appearances recorded.
 | General Manager | David Waggett, Running Subway |
 | General Press Representative | Alison Brod, Alison Brod Public Relations, Jodi Hassan, Robin Edlow |
 | Marketing | Tomm Miller |
+| Press Representative | Alison Brod Public Relations |
 | Production Stage Manager | Michael Brunner |
 | advertising | Margeotes Fertitta Powell |
 | assistant company manager | Alyssa Mann |
@@ -1353,7 +1490,8 @@ No guest appearances recorded.
 | Keyboards | Mark Mitchell, Sue Anschutz |
 | Percussion | Dave Roth |
 | Trombone | Robert Fournier, Wayne Goodman |
-| Trumpet | Christian Jaudes, Phil Granger, Wayne duMaine |
+| Trumpet | Christian Jaudes, Phil Granger, Wayne J. du Maine, Wayne duMaine |
+| Trumpets | Phil Granger |
 | Woodwinds | John Winder, Robert DeBellis, Steven Kenyon, Terrence Cook |
 | bass | Louis Bruno |
 | drums | Gregory Landes |
@@ -1440,5 +1578,6 @@ Dr. Seuss’s How the Grinch Stole Christmas! is a wonderful, whimsical musical 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dr. Seuss' How the Grinch Stole Christmas! The Musical](https://en.wikipedia.org/wiki/Dr._Seuss%27_How_the_Grinch_Stole_Christmas%21_The_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dr-seuss-how-the-grinch-stole-christmas-hilton-theatre-vault-0000004678): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dr-seuss-how-the-grinch-stole-christmas-438379): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

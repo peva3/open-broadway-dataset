@@ -137,7 +137,7 @@ people:
       note: null
     - character: "Joe"
       performer: "Frankie Faison"
-      person_id: "pbp-frankiefaison"
+      person_id: "ibdbp-frankiefaison"
       billing: null
       start: null
       end: null
@@ -249,6 +249,14 @@ people:
       role: "Executive Director"
       name: "M. Edgar Rosenblum"
       person_id: "pbp-medgarrosenblum"
+    - department: "direction"
+      role: "Dance Sequence Choreographed by"
+      name: "Nora Kasarda"
+      person_id: "pbp-norakasarda"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Stephen Adler"
+      person_id: "101186"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -291,6 +299,30 @@ people:
       person_id: "101220"
     - department: "design"
       role: "Make-Up Design"
+      name: "Jay Pearlman"
+      person_id: "pbp-jaypearlman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie Robbins"
+      person_id: "15138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Stephen Carter Hicks"
+      person_id: "101220"
+    - department: "design"
+      role: "Special Make-Up by"
       name: "Jay Pearlman"
       person_id: "pbp-jaypearlman"
   producers:
@@ -340,6 +372,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Stage Manager"
+      name: "William Hare"
+      person_id: "110807"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,8 +579,9 @@ No music credits recorded.
 | Artistic Director | Arvin Brown, Gordon Davidson |
 | Choreographer | Nora Kasarda |
 | Co-Artistic Director | Josephine Abady, Theodore Mann |
+| Dance Sequence Choreographed by | Nora Kasarda |
 | Director | Jack Hofsiss |
-| Director of Marketing | Stephen R Adler |
+| Director of Marketing | Stephen Adler, Stephen R Adler |
 | Executive Director | M. Edgar Rosenblum |
 | Fight Director | BH Barry |
 | Managing Director | Robert Bennett |
@@ -555,11 +594,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie Robbins |
 | Hair Design | Stephen Carter Hicks |
+| Hair Designer | Stephen Carter Hicks |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Make-Up Design | Jay Pearlman |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
+| Special Make-Up by | Jay Pearlman |
 | costume designer | Carrie Robbins |
 | hair designer | Stephen Carter Hicks |
 | lighting designer | Richard Nelson |
@@ -580,11 +625,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Barbara Hipkiss |
 | Company Manager | Gordon G Forbes |
 | General Press Representative | Jeffrey Richards Associates |
-| Stage Manager | Wm. Hare |
+| Stage Manager | William Hare, Wm. Hare |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barbara Hipkiss |
 | company manager | Gordon G Forbes |
@@ -656,5 +701,6 @@ It is nearing evening. Joe is still coaxing Maggie to come into the cabin, Brian
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shadow Box](https://en.wikipedia.org/wiki/The_Shadow_Box) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-shadow-box-4277): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

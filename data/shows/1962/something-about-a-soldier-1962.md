@@ -206,6 +206,18 @@ people:
       role: "Lighting Design"
       name: "Klaus Holm"
       person_id: "64071"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Pitkin"
+      person_id: "111320"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Klaus Holm"
+      person_id: "64071"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -232,6 +244,9 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -372,8 +387,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Pitkin |
+| Costume Designer | William Pitkin |
 | Lighting Design | Klaus Holm |
+| Lighting Designer | Klaus Holm |
 | Scenic Design | William Pitkin |
+| Scenic Designer | William Pitkin |
 | costume designer | William Pitkin |
 | lighting designer | Klaus Holm |
 
@@ -389,7 +407,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Harry Young |
 | press representative | Nat Dorfman |
 | stage manager | Harry Young |
@@ -436,3 +454,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something About a Soldier](https://en.wikipedia.org/wiki/Something_About_a_Soldier) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-about-a-soldier-2914): opening-night credits, orchestra and understudies.

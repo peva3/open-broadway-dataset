@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "Marsha Norman"
       person_id: "74954"
+    - department: "writing"
+      role: "Writer"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "director"
       name: "Michael Mayer"
@@ -162,6 +166,46 @@ people:
       role: "Associate Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Barber"
+      person_id: "21519"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Timothy R Mackabee"
+      person_id: "105092"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Cheryl Wiesenfeld"
@@ -196,6 +240,9 @@ people:
     - role: "Producer"
       name: "Jerry Meyer"
       person_id: "54990"
+    - role: "Producer"
+      name: "Terry E Schnuck"
+      person_id: "103533"
   crew:
     - role: "press associate"
       name: "Amy Jacobs"
@@ -257,6 +304,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Juliana Hannett"
+      person_id: "61120"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -444,15 +503,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Tracy Christensen |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Design | Charles Pennebaker |
 | Associate Lighting Designer | Charles Pennebaker |
+| Associate Scenic Design | David Barber, Timothy R Mackabee |
 | Associate Set Designer | David Barber, Timothy R Mackabee |
+| Associate Sound Design | Tony Smolenski IV |
 | Associate Sound Designer | Tony Smolenski IV |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Neil Patel |
+| Scenic Designer | Neil Patel |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | associate costume designer | Tracy Christensen |
 | associate lighting designer | Charles Pennebaker |
 | associate scenic designer | Timothy R Mackabee |
@@ -466,19 +534,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Amanda Dubois, Cheryl Wiesenfeld, East of Doheny, Fox Theatricals, Hal Goldberg, Harbor Entertainment, Jerry Meyer, Ruth Hendel, Terry Schnuck, The Araca Group |
+| Producer | Amanda Dubois, Cheryl Wiesenfeld, East of Doheny, Fox Theatricals, Hal Goldberg, Harbor Entertainment, Jerry Meyer, Ruth Hendel, Terry E Schnuck, Terry Schnuck, The Araca Group |
 | producer | Cheryl Wiesenfeld |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jim Carnahan |
 | Company Manager | Cheryl Dennis |
 | General Manager | Roy Gabay |
 | Marketing | The Araca Group |
-| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Juliana Hannett |
+| Press Associate | Amy Jacobs, Juliana Hannett |
+| Press Representative | Amy Jacobs, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Juliana Hannett |
 | Production Manager | Kai Brothers |
 | Production Stage Manager | James Harker |
 | Stage Manager | Heather Cousens |
@@ -547,4 +616,5 @@ By the end of the evening, Thelma concludes that she has never really known her 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — ['night, Mother](https://en.wikipedia.org/wiki/%27night%2C_Mother) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/night-mother-382879): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

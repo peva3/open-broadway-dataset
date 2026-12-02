@@ -109,6 +109,10 @@ people:
       role: "Playwright"
       name: "Arthur Miller"
       person_id: "7189"
+    - department: "writing"
+      role: "Writer"
+      name: "Arthur Miller"
+      person_id: "7189"
     - department: "direction"
       role: "director"
       name: "James Naughton"
@@ -165,6 +169,26 @@ people:
       role: "Associate Sound Design"
       name: "Kurt Kellenberger"
       person_id: "64223"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul D Miller"
+      person_id: "87533"
   producers:
     - role: "producer"
       name: "David Richenthal"
@@ -184,6 +208,9 @@ people:
     - role: "Williamstown Theatre Festival Associate Producer"
       name: "Jenny Gersten"
       person_id: "54652"
+    - role: "Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
   crew:
     - role: "casting"
       name: "Amy Christopher"
@@ -245,6 +272,9 @@ people:
     - role: "Stage Manager"
       name: "Laura Brown MacKinnon"
       person_id: "64867"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -466,10 +496,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -547,12 +577,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Eric Justian |
-| Associate Lighting Design | Paul Miller |
+| Associate Lighting Design | Paul D Miller, Paul Miller |
 | Associate Sound Design | Kurt Kellenberger |
 | Costume Design | Laurie A Churba |
+| Costume Designer | Laurie A Churba |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
 | Scenic Design | Michael Brown |
+| Scenic Designer | Michael Brown |
 | Sound Design | Jerry M Yager |
+| Sound Designer | Jerry M Yager |
 | associate lighting designer | Paul D Miller |
 | costume designer | Laurie A Churba |
 | lighting designer | Rui Rita |
@@ -564,7 +598,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Robert Cole |
-| Producer | David Richenthal |
+| Producer | David Richenthal, Robert Cole |
 | Williamstown Theatre Festival Associate Producer | Jenny Gersten |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
 | executive producer | "i" Robert Cole |
@@ -578,7 +612,7 @@ No music credits recorded.
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Cole Productions, Inc., Steven Chaikelson |
 | Marketing | Scott Walton Communications |
-| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
+| Press Representative | Don Summa, Jim Byk, John Wimbs, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Tom D'Ambrosio |
 | Production Stage Manager | Grayson Meritt |
 | Stage Manager | Kelley Kirkpatrick, Laura Brown MacKinnon |
 | casting | Amy Christopher |
@@ -655,6 +689,7 @@ When the Great Depression cost his family their fortune, Victor Franz gave up hi
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-price-royale-theatre-vault-0000010188): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-price-12481): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

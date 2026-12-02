@@ -167,6 +167,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Oscar Madison"
+      performer: "Alfred Sandor"
+      person_id: "3050"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -202,6 +208,14 @@ people:
       role: "Lighting Design"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer (original producer)"
       name: "Inc. Nancy Enterprises"
@@ -218,6 +232,9 @@ people:
     - role: "Original Producer"
       name: "David J Cogan"
       person_id: "21877"
+    - role: "Producer"
+      name: "Saint Subber"
+      person_id: "ibdbp-saintsubber"
   crew:
     - role: "stage manager"
       name: "Bernard Pollock"
@@ -267,6 +284,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Representative"
+      name: "Harry Nigro"
+      person_id: "44273"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -420,10 +440,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -483,6 +503,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Cecily Pigeon; Gwendolyn Pigeon | Carol Gustafson | Understudy/Swing |
 | Felix Ungar | Paul Dooley | Understudy/Swing |
+| Oscar Madison | Alfred Sandor | Understudy/Swing |
 | Oscar Madison | Louis Zorich | Understudy/Swing |
 | Roy; Vinnie | Bernard Pollock | Understudy/Swing |
 
@@ -512,7 +533,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Designer | Oliver Smith |
 | lighting designer | Jean Rosenthal |
 
@@ -521,7 +544,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | Arnold Saint Subber, David J Cogan, Nancy Enterprises, Inc. |
-| Producer | Arnold Saint Subber |
+| Producer | Arnold Saint Subber, Saint Subber |
 | producer (original producer) | Inc. Nancy Enterprises |
 
 ## Stage Crew
@@ -533,6 +556,7 @@ No music credits recorded.
 | General Manager | C Edwin Knill |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press | Harry Nigro |
+| Press Representative | Harry Nigro |
 | Production Stage Manager | Harvey Medlinsky |
 | Stage Manager | Bernard Pollack, Bernard Pollock |
 | advertising | Ingram Ash |
@@ -599,5 +623,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Odd Couple (play)](https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-odd-couple-plymouth-theatre-vault-0000009599): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-odd-couple-3230): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

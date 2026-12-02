@@ -112,12 +112,20 @@ people:
       role: "composer (incidental music)"
       name: "Dominic Muldowney"
       person_id: "23875"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dominic Muldowney"
+      person_id: "23875"
     - department: "writing"
       role: "playwright"
       name: "Nicholas Wright"
       person_id: "84629"
     - department: "writing"
       role: "Playwright"
+      name: "Nicholas Wright"
+      person_id: "84629"
+    - department: "writing"
+      role: "Writer"
       name: "Nicholas Wright"
       person_id: "84629"
     - department: "direction"
@@ -224,6 +232,30 @@ people:
       role: "Assistant Projection Design"
       name: "Paul Vershbow"
       person_id: "88064"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Neil Alexander"
+      person_id: "84095"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Supervisor"
+      name: "Lazaro Arencibia"
+      person_id: "65430"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,6 +318,15 @@ people:
     - role: "Advertising"
       name: "Rave Advertising"
       person_id: "pbp-raveadvertising"
+    - role: "Production Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Advertising"
+      name: "rave!"
+      person_id: "ibdbp-rave"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -553,10 +594,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -624,6 +665,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Dominic Muldowney |
 | composer (incidental music) | Dominic Muldowney |
 
 ## Direction and Choreography
@@ -649,10 +691,16 @@ No guest appearances recorded.
 | Associate Lighting Design | Bobby Harrell |
 | Associate Sound Design | Marc Salzberg |
 | Costume Design | Tim Hatley |
+| Costume Designer | Tim Hatley |
+| Hair Supervisor | Lazaro Arencibia |
 | Lighting Design | Peter Mumford |
+| Lighting Designer | Peter Mumford |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Tim Hatley |
+| Scenic Designer | Tim Hatley |
 | Sound Design | Neil Alexander |
+| Sound Designer | Neil Alexander |
 | associate costume designer | Ilona Somogyi |
 | associate lighting designer | Bobby Harrell |
 | associate projection designer | Paul Vbrshbow |
@@ -676,7 +724,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Rave Advertising |
+| Advertising | Rave Advertising, rave! |
 | Assistant Stage Manager | Megan Barry |
 | Company Manager | LA Glassburn |
 | LCT Assistant General Manager | Melanie Weinraub |
@@ -684,6 +732,8 @@ No guest appearances recorded.
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Press Representative | Philip+Rinaldi+Publicity |
+| Production Stage Manager | Michael Brunner |
 | Stage Manager | Michael Brunner |
 | assistant stage manager | Megan Barry |
 | company manager | LA Glassburn |
@@ -768,6 +818,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vincent in Brixton](https://en.wikipedia.org/wiki/Vincent_in_Brixton) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/vincent-in-brixton-13480): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

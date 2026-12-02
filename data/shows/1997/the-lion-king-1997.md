@@ -2774,7 +2774,7 @@ people:
       chair: null
     - instrument: "Cello"
       performer: "Eliana Mendoza"
-      person_id: "pbp-elianamendoza"
+      person_id: "ibdbp-elianamendoza"
       chair: null
     - instrument: "Drums"
       performer: "Tommy Igoe"
@@ -11786,10 +11786,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

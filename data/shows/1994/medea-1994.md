@@ -178,6 +178,10 @@ people:
       role: "Incidental Music"
       name: "Jonathan Dove"
       person_id: "59122"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jonathan Dove"
+      person_id: "59122"
     - department: "writing"
       role: "Writer"
       name: "Euripides"
@@ -234,6 +238,26 @@ people:
       role: "Associate Lighting Design"
       name: "Rui Rita"
       person_id: "96857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter J Davison"
+      person_id: "89239"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Brown"
+      person_id: "87481"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Wayne Dowdeswell"
+      person_id: "109595"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John A Leonard"
+      person_id: "56723"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Giles Cadle"
+      person_id: "40539"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -281,6 +305,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -537,10 +564,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -618,6 +645,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jonathan Dove |
+| Incidental music by | Jonathan Dove |
 | composer (incidental music) | Jonathan Dove |
 
 ## Direction and Choreography
@@ -632,11 +660,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Designer | Giles Cadle |
 | Associate Lighting Design | Rui Rita |
 | Costume Design | Paul Brown |
+| Costume Designer | Paul Brown |
 | Lighting Design | Wayne Dowdeswell |
+| Lighting Designer | Wayne Dowdeswell |
 | Scenic Design | Peter J Davison |
+| Scenic Designer | Peter J Davison |
 | Sound Design | John Leonard |
+| Sound Designer | John A Leonard |
 | associate lighting designer | Rui Rita |
 | costume designer | Paul Brown |
 | lighting designer | Wayne Dowdeswell |
@@ -657,7 +690,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Terrence J Witter |
 | General Manager | Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
@@ -744,6 +777,7 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/medea-4600): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -220,12 +220,20 @@ people:
       role: "Incidental Music"
       name: "Robert Waldman"
       person_id: "94954"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Robert Waldman"
+      person_id: "94954"
     - department: "writing"
       role: "playwright"
       name: "Alfred Uhry"
       person_id: "3070"
     - department: "writing"
       role: "Playwright"
+      name: "Alfred Uhry"
+      person_id: "3070"
+    - department: "writing"
+      role: "Writer"
       name: "Alfred Uhry"
       person_id: "3070"
     - department: "direction"
@@ -244,6 +252,10 @@ people:
       role: "Assistant Director"
       name: "Christopher C Wigle"
       person_id: "18032"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Christopher Wigle"
+      person_id: "18176"
     - department: "design"
       role: "associate costume designer"
       name: "Ilona Somogyi"
@@ -308,6 +320,34 @@ people:
       role: "Assistant Lighting Designer"
       name: "Kenneth L Schutz"
       person_id: "63381"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kenneth L Schutz"
+      person_id: "63381"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
   producers:
     - role: "producer"
       name: "Liz Oliver"
@@ -379,6 +419,12 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "Company Manager"
+      name: "Peter Bogyo"
+      person_id: "89032"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1040,10 +1086,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1125,13 +1171,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Robert Waldman |
+| Incidental music by | Robert Waldman |
 | composer (incidental music) | Robert Waldman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Christopher C Wigle |
+| Assistant Director | Christopher C Wigle, Christopher Wigle |
 | Director | Ron Lagomarsino |
 | assistant director | Christopher Wigle |
 | director | Ron Lagomarsino |
@@ -1140,13 +1187,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Kenneth L Schutz |
 | Assistant Lighting Designer | Kenneth L Schutz |
 | Assistant Set Designer | Rob Odorisio, Shelley Barclay |
+| Associate Costume Design | Ilona Somogyi |
 | Associate Costume Designer | Ilona Somogyi |
+| Associate Sound Design | Marie Renee Foucher |
 | Associate Sound Designer | Marie Renee Foucher |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | Wig and Hair Design | Paul Huntley |
 | assistant lighting designer | Kenneth L Schutz |
 | associate costume designer | Ilona Somogyi |
@@ -1172,8 +1226,9 @@ No guest appearances recorded.
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Assistant Company Manager | Cheryl Rizzo |
 | Casting | Jay Binder |
-| Company Manager | Peter Boygo |
+| Company Manager | Peter Bogyo, Peter Boygo |
 | General Manager | Albert Poland |
+| General Press Representative | Boneau  Bryan Brown |
 | Press Representative | Aperture Public Relations |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Bob E Gasper |
@@ -1264,6 +1319,7 @@ The play is set in the upper class German-Jewish community living in Atlanta, Ge
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last Night of Ballyhoo](https://en.wikipedia.org/wiki/The_Last_Night_of_Ballyhoo) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-last-night-of-ballyhoo-4736): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -202,6 +202,30 @@ people:
       role: "Assistant Costume Design"
       name: "Donna Tomas"
       person_id: "24486"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael H Yeargan"
+      person_id: "78740"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael H Yeargan"
+      person_id: "78740"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "B Ursula Belden"
+      person_id: "7976"
   producers:
     - role: "producer"
       name: "Adela Holzer"
@@ -267,6 +291,9 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -396,10 +423,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Donna Tomas |
-| Assistant Scenic Design | Ursula Belden |
+| Assistant Scenic Design | B Ursula Belden, Ursula Belden |
 | Costume Design | Lawrence S King, Michael Yeargan |
+| Costume Designer | Lawrence S King, Michael H Yeargan |
 | Lighting Design | Clarke Dunham |
+| Lighting Designer | Clarke Dunham |
 | Scenic Design | Lawrence S King, Michael Yeargan |
+| Scenic Designer | Lawrence S King, Michael H Yeargan |
 | assistant costume designer | Donna Tomas |
 | assistant scenic designer | B Ursula Belden |
 | costume designer | Michael H Yeargan |
@@ -416,7 +446,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Ken Sherber |
 | Casting | Leonard Finger |
 | Company Manager | James Mennen |
@@ -473,3 +503,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/something-old-something-new-3886): opening-night credits, orchestra and understudies.

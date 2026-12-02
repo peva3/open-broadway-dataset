@@ -160,6 +160,10 @@ people:
       role: "composer"
       name: "\"n\" Mel Dee"
       person_id: "77997"
+    - department: "music"
+      role: "Composer"
+      name: "Mel 'n' Dee"
+      person_id: "pbp-melndee"
     - department: "writing"
       role: "playwright"
       name: "Edgar Rosenberg"
@@ -208,6 +212,18 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -224,6 +240,9 @@ people:
     - role: "Associate Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
+    - role: "Associate Producer"
+      name: "Roy Somlyo"
+      person_id: "96634"
   crew:
     - role: "stage manager"
       name: "Gene Varrone"
@@ -365,6 +384,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Mel 'n' Dee |
 | composer | "n" Mel Dee |
 
 ## Direction and Choreography
@@ -379,8 +399,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
 | scenic designer | Ralph Alswang |
@@ -389,7 +412,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Roy A Somlyo |
+| Associate Producer | Roy A Somlyo, Roy Somlyo |
 | Producer | Alexander H Cohen, Rocky A. Aoki |
 | associate producer | Roy Somlyo |
 | producer | Alexander H Cohen |
@@ -447,3 +470,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fun-city-3632): opening-night credits, orchestra and understudies.

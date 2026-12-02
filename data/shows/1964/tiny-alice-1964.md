@@ -167,6 +167,14 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -174,6 +182,9 @@ people:
     - role: "Producer"
       name: "Theater 1965"
       person_id: "pbp-theater1965"
+    - role: "Producer"
+      name: "Theater 1965 (Richard Barr, Clinton Wilder)"
+      person_id: "ibdbp-theater1965richardbarrclintonwilder"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -226,6 +237,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -453,7 +467,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | lighting designer | Martin Aronstein |
 | scenic designer | William Ritman |
 
@@ -461,14 +477,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Theater 1965 |
+| Producer | Theater 1965, Theater 1965 (Richard Barr, Clinton Wilder) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Joseph Cali |
 | Company Manager | Michael Kasdan |
 | General Manager | Michael Goldreyer |
@@ -538,4 +554,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tiny Alice](https://en.wikipedia.org/wiki/Tiny_Alice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tiny-alice-3221): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

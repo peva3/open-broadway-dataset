@@ -139,8 +139,32 @@ people:
       role: "Vocal Arrangements"
       name: "Jesse C Vargas"
       person_id: "55097"
+    - department: "music"
+      role: "Composer"
+      name: "Nick Blaemire"
+      person_id: "84645"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nick Blaemire"
+      person_id: "84645"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Nick Blaemire"
+      person_id: "84645"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jesse C Vargas"
+      person_id: "55097"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jesse C Vargas"
+      person_id: "55097"
     - department: "writing"
       role: "bookwriter"
+      name: "James Gardiner"
+      person_id: "51549"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Gardiner"
       person_id: "51549"
     - department: "direction"
@@ -159,6 +183,14 @@ people:
       role: "Assistant Director"
       name: "Matthew Gardiner"
       person_id: "76694"
+    - department: "direction"
+      role: "Director"
+      name: "Eric D Schaeffer"
+      person_id: "31138"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Matt Gardnier"
+      person_id: "ibdbp-mattgardnier"
     - department: "design"
       role: "scenic designer"
       name: "James Kronzer"
@@ -215,6 +247,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Nick Houfek"
       person_id: "84672"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Kronzer"
+      person_id: "51764"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sasha Ludwig Siegel"
+      person_id: "98855"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Lanks"
+      person_id: "74699"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Brown"
+      person_id: "64655"
   producers:
     - role: "producer (in association with)"
       name: "Signature Theatre"
@@ -307,6 +359,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "Marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "drums/djembe/orchestra bells"
       performer: "Damien Bassman"
@@ -331,6 +398,22 @@ people:
     - instrument: "Drums"
       performer: "Damien Bassman"
       person_id: "20582"
+      chair: null
+    - instrument: "Guitar/Steel-string acoustic guitar/12-string acoustic guitar"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Drums/Djembe/Orchestra bells"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Bass/Guitar"
+      performer: "Gary Bristol"
+      person_id: "37679"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
       chair: null
   replacements: []
   guest_appearances: []
@@ -464,11 +547,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Alec Berlin |
+| Composer | Nick Blaemire |
 | Conductor | Ethan Popp |
+| Lyricist | Nick Blaemire |
 | Musical Director | Ethan Popp |
 | Musical Supervisor | Jesse C Vargas |
 | Orchestrations | Jesse C Vargas |
+| Orchestrator | Jesse C Vargas |
 | Vocal Arrangements | Jesse C Vargas, Nick Blaemire |
+| Vocal arrangements by | Jesse C Vargas, Nick Blaemire |
 | associate conductor | Alec Berlin |
 | composer | Nick Blaemire |
 | music arranger | Jesse C Vargas |
@@ -478,8 +565,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Matthew Gardiner |
-| Director | Eric Schaeffer |
+| Assistant Director | Matt Gardnier, Matthew Gardiner |
+| Director | Eric D Schaeffer, Eric Schaeffer |
 | assistant director | Matthew Gardiner |
 | director | Eric D Schaeffer |
 
@@ -488,12 +575,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Nick Houfek |
+| Assistant Scenic Design | Larry Brown |
 | Assistant to the Set Designer | Jeremy W Foil |
 | Associate Sound Design | Keith Caggiano |
 | Costume Design | Sasha Ludwig Siegel |
+| Costume Designer | Sasha Ludwig Siegel |
 | Lighting Design | Mark Lanks |
+| Lighting Designer | Mark Lanks |
 | Scenic Design | James Kronzer |
+| Scenic Designer | James Kronzer |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | assistant lighting designer | Nick Houfek |
 | assistant scenic designer | Larry Brown |
 | associate sound designer | Keith Caggiano |
@@ -513,12 +605,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | The TRC Company |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Lauren P Yates |
 | General Manager | Carl D White, Ricky Stevens |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Jim Byk, Matt Ross |
+| Marketing | Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Boneau  Bryan Brown, Jim Byk, Matt Ross |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Gregg N Kirsopp |
 | Stage Manager | Jess W. Speaker, III |
@@ -537,8 +630,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Gary Bristol |
+| Bass/Guitar | Gary Bristol |
 | Drums | Damien Bassman |
+| Drums/Djembe/Orchestra bells | Damien Bassman |
 | Electric Guitar | Alec Berlin |
+| Guitar/Steel-string acoustic guitar/12-string acoustic guitar | Alec Berlin |
+| Keyboard Programmer | Randy Cohen |
 | Keyboards | Ethan Popp |
 | bass/guitar | Gary Bristol |
 | drums/djembe/orchestra bells | Damien Bassman |
@@ -605,4 +702,5 @@ Further complications arise in the direct aftermath of Will and Jack's conferenc
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Glory Days (musical)](https://en.wikipedia.org/wiki/Glory_Days_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/glory-days-478270): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

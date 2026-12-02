@@ -488,6 +488,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eva Perón"
+      performer: "Susan Cella"
+      person_id: "102054"
+      covers: null
+      start: null
+      end: null
+    - character: "Che"
+      performer: "Al De Cristo"
+      person_id: "1558"
+      covers: null
+      start: null
+      end: null
+    - character: "Perón"
+      performer: "Robert Frisch"
+      person_id: "ibdbp-robertfrisch"
+      covers: null
+      start: null
+      end: null
+    - character: "Che"
+      performer: "John Herrera"
+      person_id: "57712"
+      covers: null
+      start: null
+      end: null
+    - character: "Magaldi"
+      performer: "Jack Neubeck"
+      person_id: "50530"
+      covers: null
+      start: null
+      end: null
+    - character: "Perón's Mistress"
+      performer: "Amy Niles"
+      person_id: "pbp-amyniles"
+      covers: null
+      start: null
+      end: null
+    - character: "Che"
+      performer: "James Sbano"
+      person_id: "52133"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -531,8 +573,28 @@ people:
       role: "Music Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Andrew Lloyd+Webber"
+      person_id: "4750"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "writing"
       role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tim Rice"
       person_id: "104990"
     - department: "direction"
@@ -605,6 +667,46 @@ people:
       person_id: "92466"
     - department: "design"
       role: "Make-Up Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Timothy O'Brien"
+      person_id: "105087"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Tazeena Firth"
+      person_id: "pbp-tazeenafirth"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Hair Designer"
       name: "Richard Allen"
       person_id: "92466"
   producers:
@@ -708,6 +810,15 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Assistant Stage Manager"
+      name: "Andy Cadiff"
+      person_id: "ibdbp-andycadiff"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Patt Dale"
+      person_id: "87326"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1263,10 +1374,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1372,10 +1483,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Che | Tom Carder | Understudy/Swing |
+| Che | Al De Cristo | Understudy/Swing |
+| Che | James Sbano | Understudy/Swing |
+| Che | John Herrera | Understudy/Swing |
 | Eva Peron | Nancy Opel | Understudy/Swing |
+| Eva Perón | Susan Cella | Understudy/Swing |
+| Magaldi | Jack Neubeck | Understudy/Swing |
 | Magaldi | Sal Mistretta | Understudy/Swing |
 | Peron | Rex David Hays | Understudy/Swing |
 | Peron's Mistress | Nancy Wood | Understudy/Swing |
+| Perón | Robert Frisch | Understudy/Swing |
+| Perón's Mistress | Amy Niles | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1422,8 +1540,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Edward Strauss |
+| Composer | Andrew Lloyd+Webber |
+| Lyricist | Tim Rice |
 | Music Orchestrations | Andrew Lloyd+Webber, Hershy Kay |
 | Musical Director | Jack Gaughan, Paul Gemignani, Rene Wiegert |
+| Orchestrator | Andrew Lloyd+Webber, Hershy Kay |
 | assistant musical director | Edward Strauss |
 | composer | Andrew Lloyd+Webber |
 | musical director | Rene Wiegert |
@@ -1443,12 +1564,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tazeena Firth, Timothy O'Brien |
+| Costume Designer | Tazeena Firth, Timothy O'Brien |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Make-Up Design | Richard Allen |
+| Make-up Designer | Richard Allen |
 | Projection Design | Tazeena Firth, Timothy O'Brien |
+| Projection Designer | Tazeena Firth, Timothy O'Brien |
 | Scenic Design | Tazeena Firth, Timothy O'Brien |
+| Scenic Designer | Tazeena Firth, Timothy O'Brien |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Timothy O'Brien |
 | lighting designer | David Hersey |
 | make-up designer | Richard Allen |
@@ -1468,13 +1596,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Jon Wilner, Serino, Coyne &amp; Nappi |
-| Assistant Stage Manager | Andrew Cadiff, Carlos Gorbea, John David Wilder, Kenneth Urmston |
+| Advertising | Ash  LeDonne, Jon Wilner, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Assistant Stage Manager | Andrew Cadiff, Andy Cadiff, Carlos Gorbea, John David Wilder, Kenneth Urmston |
 | Casting | Joanna Merlin |
 | Company Manager | John Caruso |
 | General Manager | Howard Haines |
 | General Press Representative | Mary Bryant, Patt Dale |
 | Press Assistant | Philip Rinaldi |
+| Press Representative | Patt Dale |
 | Production Stage Manager | George Martin, John Grigas |
 | Stage Manager | Beverley Randolph, Brenna Krupa, John Grigas |
 | advertising | Jon Wilner |
@@ -1586,5 +1715,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/evita-broadway-theatre-vault-0000012263): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/evita-3809): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

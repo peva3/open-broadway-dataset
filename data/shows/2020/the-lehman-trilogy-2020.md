@@ -136,6 +136,14 @@ people:
       role: "Composer & Sound Design"
       name: "Nick Powell"
       person_id: "84699"
+    - department: "music"
+      role: "Composer"
+      name: "Nick Powell"
+      person_id: "84699"
+    - department: "music"
+      role: "Musical Director"
+      name: "Candida Caldicot"
+      person_id: "14133"
     - department: "writing"
       role: "playwright"
       name: "Stefano Massini"
@@ -148,6 +156,10 @@ people:
       role: "Adaptation"
       name: "Ben Power"
       person_id: "9273"
+    - department: "writing"
+      role: "Writer"
+      name: "Stefano Massini"
+      person_id: "101021"
     - department: "direction"
       role: "director"
       name: "Sam Mendes"
@@ -224,6 +236,26 @@ people:
       role: "Associate Lighting Designer"
       name: "Rob Casey"
       person_id: "pbp-robcasey"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Katrina Lindsay"
+      person_id: "62786"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jon Clark"
+      person_id: "59016"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nick Powell"
+      person_id: "84699"
+    - department: "design"
+      role: "Co-Sound Design by"
+      name: "Dominic Bilkey"
+      person_id: "23867"
   producers:
     - role: "Producer"
       name: "National Theatre"
@@ -342,6 +374,9 @@ people:
     - role: "Producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "The National Theatre"
+      person_id: "ibdbp-thenationaltheatre"
   crew:
     - role: "Casting"
       name: "Wendy Spon"
@@ -415,6 +450,9 @@ people:
     - role: "Associate General Manager"
       name: "Lizbeth Cone"
       person_id: "68165"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -838,8 +876,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Nick Powell |
 | Composer & Sound Design | Nick Powell |
 | Music Director | Candida Caldicot |
+| Musical Director | Candida Caldicot |
 | composer and sound design | Nick Powell |
 
 ## Direction and Choreography
@@ -863,9 +903,14 @@ No guest appearances recorded.
 | Associate Scenic Designer | Machiko Weston |
 | Associate Video Designer | Lianne Arnold |
 | Co-Sound Design | Dominic Bilkey |
+| Co-Sound Design by | Dominic Bilkey |
 | Costume Design | Katrina Lindsay |
+| Costume Designer | Katrina Lindsay |
 | Lighting Design | Jon Clark |
+| Lighting Designer | Jon Clark |
 | Scenic Design | Es Devlin |
+| Scenic Designer | Es Devlin |
+| Sound Designer | Nick Powell |
 | co-sound design | Dominic Bilkey |
 | costume design | Katrina Lindsay |
 | lighting design | Jon Clark |
@@ -876,7 +921,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Jillian Robbins, John Johnson, Sue Wagner |
-| Producer | 42nd.Club/Phil &amp; Claire Kenny, ATG Entertainment, Adam Rodner, Amanda Dubois, Annapurna Theatre, Barry Diller, Caro Newling, Catherine Schreiber/Adam Zell, Catwenjam Productions, Craig Balsam/Heni Koenigsberg/John Yonover, David Geffen, Delman Whitney, Eli Bush, Fiery Angel/Seth A. Goldstein, Gavin Kalin Productions, Glass Half Full Productions, Harris Rubin Productions, Independent Presenters Network, James L Nederlander, John Gore Organization, Kallish Weinstein Creative, Kash Bennett, Kors Le Pere Theatricals LLC, Lisa Burger, Mark Pigott KBE. KStJ, National Theatre, Neal Street Productions, No Guarantees Productions, Paul &amp; Selina Burdell/Bill Damaschke, Playing Field, Richard Winkler/Alan Shorr/Dawn Smalberg, Scott Rudin, Starry Night Entertainment, Stephanie P McClelland, The Shubert Organization, TulchinBartner Productions |
+| Producer | 42nd.Club/Phil &amp; Claire Kenny, ATG Entertainment, Adam Rodner, Amanda Dubois, Annapurna Theatre, Barry Diller, Caro Newling, Catherine Schreiber/Adam Zell, Catwenjam Productions, Craig Balsam/Heni Koenigsberg/John Yonover, David Geffen, Delman Whitney, Eli Bush, Fiery Angel/Seth A. Goldstein, Gavin Kalin Productions, Glass Half Full Productions, Harris Rubin Productions, Independent Presenters Network, James L Nederlander, John Gore Organization, Kallish Weinstein Creative, Kash Bennett, Kors Le Pere Theatricals LLC, Lisa Burger, Mark Pigott KBE. KStJ, National Theatre, Neal Street Productions, No Guarantees Productions, Paul &amp; Selina Burdell/Bill Damaschke, Playing Field, Richard Winkler/Alan Shorr/Dawn Smalberg, Scott Rudin, Starry Night Entertainment, Stephanie P McClelland, The National Theatre, The Shubert Organization, TulchinBartner Productions |
 
 ## Stage Crew
 
@@ -890,7 +935,7 @@ No guest appearances recorded.
 | Company Manager | Deirdre Murphy |
 | General Manager | Wagner Johnson Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Amanda Meyer, Caroline Weber, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
+| Press Representative | Amanda Meyer, Caroline Weber, DKC/O&M, Gerilyn Shur, Kendall Edwards, Marie Bshara, Rick Miramontez |
 | Production Manager | Aurora Productions, Jim Leaver |
 | Production Stage Manager | David Lober |
 | Stage Manager | Cynthia Cahill, Danielle Ranno, Melissa M Spengler |
@@ -980,5 +1025,6 @@ Experience this epic tale of one family’s passionate pursuit of the American D
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lehman Trilogy](https://en.wikipedia.org/wiki/The_Lehman_Trilogy) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lehman-trilogy-524011): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -219,6 +219,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -281,6 +293,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -455,8 +470,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | H R Poindexter |
+| Scenic Designer | H R Poindexter |
 | costume designer | Noel Taylor |
 | scenic designer | H R Poindexter |
 
@@ -471,7 +489,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Cathy Perry, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Cathy Perry, The Blaine Thompson Agency |
 | Assistant Stage Manager | Martin Rabbett |
 | Casting | Deborah Brown, Lynn Kressel |
 | Circle in the Square General Press Representative | Merle Debuskey |
@@ -538,4 +556,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-night-of-the-iguana-circle-in-the-square-theatre-vault-0000013059): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-night-of-the-iguana-3881): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

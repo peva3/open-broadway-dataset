@@ -251,6 +251,10 @@ people:
       role: "Incidental Music"
       name: "Paul Gemignani"
       person_id: "87628"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paul Gemignani"
+      person_id: "87628"
     - department: "writing"
       role: "playwright"
       name: "William Congreve"
@@ -331,6 +335,22 @@ people:
       role: "Hair Design"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -375,6 +395,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative for The Phoenix Theatre"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,6 +558,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Paul Gemignani |
+| Incidental music by | Paul Gemignani |
 | composer (incidental music) | Paul Gemignani |
 
 ## Direction and Choreography
@@ -552,9 +579,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franne Lee |
+| Costume Designer | Franne Lee |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Douglas Higgins |
+| Scenic Designer | Douglas Higgins |
 | costume designer | Franne Lee |
 | hair designer | Lyn Quiyou |
 | lighting designer | Ken Billington |
@@ -571,11 +602,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant General Manager for The Phoenix Theatre | Greg Taylor |
 | Assistant Press Representative | Bill Evans |
 | General Manager for The Phoenix Theatre | Marilyn S Miller |
 | Press Representative | Mary Bryant |
+| Press Representative for The Phoenix Theatre | Mary Bryant |
 | Production Stage Manager | Robert Beard |
 | Stage Manager | Elisabeth Seley, Jonathan Penzner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -633,4 +665,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love for Love](https://en.wikipedia.org/wiki/Love_for_Love) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/love-for-love-3490): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

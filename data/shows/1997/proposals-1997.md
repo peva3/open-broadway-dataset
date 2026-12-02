@@ -196,12 +196,20 @@ people:
       role: "Incidental Music"
       name: "Stephen Flaherty"
       person_id: "101263"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stephen Flaherty"
+      person_id: "101263"
     - department: "writing"
       role: "playwright"
       name: "Neil Simon"
       person_id: "84165"
     - department: "writing"
       role: "Playwright"
+      name: "Neil Simon"
+      person_id: "84165"
+    - department: "writing"
+      role: "Writer"
       name: "Neil Simon"
       person_id: "84165"
     - department: "direction"
@@ -280,6 +288,30 @@ people:
       role: "Assistant Sound Design"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shelley Barclay"
+      person_id: "99706"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -351,6 +383,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -539,6 +577,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stephen Flaherty |
+| Incidental music by | Stephen Flaherty |
 | composer (incidental music) | Stephen Flaherty |
 
 ## Direction and Choreography
@@ -556,10 +595,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
 | Assistant Lighting Design | Jean Paul Szczepanski |
+| Assistant Scenic Design | Eric Renschler, Shelley Barclay |
 | Assistant Sound Design | Christopher Cronin, JR Conklin |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Tom Clark |
+| Sound Designer | Tom Clark |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Jean Paul Szczepanski |
 | assistant scenic designer | Eric Renschler |
@@ -583,13 +627,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Brendan Smith |
 | Casting | Jay Binder |
 | Company Manager | Edward J Nelson |
 | General Manager | Abbie M Strassler, John S Corker |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph, Jonathan Schwartz, Terry M. Lilly |
+| Press Representative | Bill Evans +Associates, Jim Randolph, Jonathan Schwartz, Terry M. Lilly |
 | Production Stage Manager | William Joseph Barnes |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Brendan Smith |
@@ -657,4 +701,5 @@ An elderly divorced man, his daughter and his housekeeper find romance with unex
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Proposals (play)](https://en.wikipedia.org/wiki/Proposals_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/proposals-broadhurst-theatre-vault-0000002001): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/proposals-4758): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

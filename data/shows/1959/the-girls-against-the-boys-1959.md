@@ -429,6 +429,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "It"
+      performer: "Jim Sisco"
+      person_id: "ibdbp-jimsisco"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "for Dick Van Dyke"
       performer: "Martin Charnin"
@@ -495,6 +502,26 @@ people:
       role: "Dance Music Arrangements"
       name: "John Morris"
       person_id: "58197"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Lewine"
+      person_id: "92920"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arnold B Horwitt"
+      person_id: "6696"
+    - department: "music"
+      role: "Dance Music Arranged by"
+      name: "John Morris"
+      person_id: "58197"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "director (sketches director)"
       name: "Aaron Ruben"
@@ -503,6 +530,10 @@ people:
       role: "Sketches by"
       name: "Arnold B Horwitt"
       person_id: "6696"
+    - department: "writing"
+      role: "Sketches Directed by"
+      name: "Aaron Ruben"
+      person_id: "498"
     - department: "direction"
       role: "assistant to the director"
       name: "Ashley Feinstein"
@@ -519,6 +550,14 @@ people:
       role: "Director"
       name: "Aaron Ruben"
       person_id: "498"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ashley Feinstein"
+      person_id: "7477"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Nina Popova"
+      person_id: "84964"
     - department: "design"
       role: "costume designer"
       name: "Sal Anthony"
@@ -535,6 +574,18 @@ people:
       role: "Costume Design"
       name: "Sal Anthony"
       person_id: "97829"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sal Anthony"
+      person_id: "97829"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -542,6 +593,9 @@ people:
     - role: "Producer"
       name: "Albert Selden"
       person_id: "2236"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "company manager"
       name: "Abe Cohen"
@@ -697,6 +751,7 @@ No pre-Broadway engagement recorded.
 | Hostess; Stella; Tawny | June L Walker |
 | Husband | Shelley Berman |
 | It | Jimmy Sisco |
+| It | Jim Sisco |
 | Lamb; Other Patron; Show Girl | Jo Ann Tenney |
 | Maid of Honor | Maureen Bailey |
 | Male Dancer; Other Patron; Skunk | Roger Le Page |
@@ -747,7 +802,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Lewine |
+| Dance Music Arranged by | John Morris |
 | Dance Music Arrangements | John Morris |
+| Lyricist | Arnold B Horwitt |
+| Music orchestrated by | Robert Ginzler, Sid Ramin |
 | Musical Director | Irving Actman |
 | Orchestrations | Robert Ginzler, Sid Ramin |
 | composer | Richard Lewine |
@@ -762,6 +821,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ashley Feinstein |
+| Assistant. to the Choreographer | Nina Popova |
 | Director | Aaron Ruben |
 | assistant to the choreographer | Nina Popova |
 | assistant to the director | Ashley Feinstein |
@@ -772,15 +833,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sal Anthony |
+| Costume Designer | Sal Anthony |
 | Lighting Design | Ralph Alswang |
+| Lighting Designer | Ralph Alswang |
 | Scenic Design | Ralph Alswang |
+| Scenic Designer | Ralph Alswang |
 | costume designer | Sal Anthony |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden |
+| Producer | Albert Selden, Albert W Selden |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -851,3 +915,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-girls-against-the-boys-2792): opening-night credits, orchestra and understudies.

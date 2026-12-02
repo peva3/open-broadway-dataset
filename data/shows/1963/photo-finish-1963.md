@@ -186,6 +186,14 @@ people:
       role: "Lighting Design"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Don Ashton"
+      person_id: "23903"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
       name: "Joseph E Levine"
@@ -398,7 +406,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Don Ashton |
+| Scenic Designer | Don Ashton |
 | lighting designer | Charles Elson |
 | scenic designer | Don Ashton |
 
@@ -472,4 +482,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Photo Finish](https://en.wikipedia.org/wiki/Photo_Finish) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/photo-finish-2986): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

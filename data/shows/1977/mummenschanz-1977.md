@@ -93,6 +93,9 @@ people:
     - role: "Advertising"
       name: "Michael DeLuise"
       person_id: "78596"
+    - role: "Production Stage Manager"
+      name: "Patrick Lecoq"
+      person_id: "ibdbp-patricklecoq"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -287,6 +290,7 @@ No design credits recorded.
 | Advertising | Interart, Michael DeLuise |
 | General Manager | Christopher Dunlop, Joseph Harris |
 | General Press Representative | Jeffrey Richards Associates |
+| Production Stage Manager | Patrick Lecoq |
 | Stage Manager | Nancy T Finn |
 | advertising | Michael DeLuise |
 | general manager | Joseph Harris |
@@ -345,4 +349,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mummenschanz](https://en.wikipedia.org/wiki/Mummenschanz) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mummenschanz-3904): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

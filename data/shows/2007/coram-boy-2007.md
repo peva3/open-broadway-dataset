@@ -431,6 +431,22 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Derek Barnes"
       person_id: "23110"
+    - department: "music"
+      role: "Composer"
+      name: "Adrian Sutton"
+      person_id: "1177"
+    - department: "music"
+      role: "Additional Vocal Arrangements by"
+      name: "Derek Barnes"
+      person_id: "23110"
+    - department: "music"
+      role: "Principal Conductor"
+      name: "Constantine Kitsopoulos"
+      person_id: "19631"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Chip Prince"
+      person_id: "17638"
     - department: "writing"
       role: "playwright (adaptation)"
       name: "Helen Edmundson"
@@ -467,6 +483,10 @@ people:
       role: "Original Fight Director"
       name: "Alison De Burgh"
       person_id: "3589"
+    - department: "direction"
+      role: "Original Fight Director"
+      name: "Alision De Burgh"
+      person_id: "3579"
     - department: "design"
       role: "sound designer (recreation)"
       name: "ACME Sound Partners"
@@ -583,6 +603,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Pamela Kupper"
       person_id: "86657"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ti Green"
+      person_id: "pbp-tigreen"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Melly Still"
+      person_id: "78125"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ti Green"
+      person_id: "pbp-tigreen"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Melly Still"
+      person_id: "78125"
+    - department: "design"
+      role: "Lighting Design Recreated By"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Sound Design Recreated By"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Design Recreated By"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "U.S. Hair & Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Pamela Kupper"
+      person_id: "86657"
+    - department: "design"
+      role: "U.K. Associate Lighting Designer"
+      name: "Nick Simmons"
+      person_id: "pbp-nicksimmons"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nick Borisjuk"
+      person_id: "84646"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -656,6 +732,18 @@ people:
     - role: "Original Producer"
       name: "National Theatre"
       person_id: "pbp-nationaltheatre"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
+    - role: "Producer"
+      name: "Debra Black/Daryl Roth"
+      person_id: "ibdbp-debrablackdarylroth"
+    - role: "Producer"
+      name: "Eric Falkenstein/Ralph Guild"
+      person_id: "ibdbp-ericfalkensteinralphguild"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -720,6 +808,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Representative"
+      name: "Adrian Bryan Brown"
+      person_id: "1156"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Press Representative"
+      name: "Ian Bjorklund"
+      person_id: "pbp-ianbjorklund"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "violin"
       performer: "Dale Stuckenbruck"
@@ -764,6 +867,10 @@ people:
     - instrument: "Violin"
       performer: "Dale Stuckenbruck"
       person_id: "20546"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Chip Prince"
+      person_id: "17638"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1074,10 +1181,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1186,9 +1293,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Vocal Arrangements | Derek Barnes |
-| Associate Conductor | Warren "Chip" Prince |
+| Additional Vocal Arrangements by | Derek Barnes |
+| Associate Conductor | Chip Prince, Warren "Chip" Prince |
+| Composer | Adrian Sutton |
 | Conductor | Constantine Kitsopoulos |
 | Musical Director | Constantine Kitsopoulos |
+| Principal Conductor | Constantine Kitsopoulos |
 | associate conductor | Chip Prince |
 | composer | Adrian Sutton |
 | musical director | Constantine Kitsopoulos |
@@ -1200,7 +1310,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant to the Director | Bruce Perry |
 | Director | Melly Still |
-| Original Fight Director | Alison De Burgh |
+| Original Fight Director | Alision De Burgh, Alison De Burgh |
 | U.S. Fight Director | Thomas Schall |
 | assistant to the director | Bruce Perry |
 | fight director (original) | Alision De Burgh |
@@ -1212,16 +1322,26 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | Brian Russman, Cory Ching, Robert J Martin |
 | Assistant Lighting Designer | Pamela Kupper |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Pamela Kupper |
+| Associate Scenic Design | Paul Weimer, Ted LeFevre |
 | Associate Scenic Designer | Paul Weimer, Ted LeFevre |
+| Associate Sound Design | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Melly Still, Ti Green |
+| Costume Designer | Melly Still, Ti Green |
 | Hair Design | David H Lawrence |
 | Lighting Design Re-creation | Ed McCarthy |
+| Lighting Design Recreated By | Ed McCarthy |
 | Original Lighting Design | Paule Constable |
 | Original Sound Design | Christopher Shutt |
 | Scenic Design | Melly Still, Ti Green |
+| Scenic Designer | Melly Still, Ti Green |
 | Sound Design Re-creation | ACME Sound Partners |
+| Sound Design Recreated By | ACME Sound Partners, Nevin Steinberg |
+| U.K. Associate Lighting Designer | Nick Simmons |
+| U.S. Hair & Wig Design | David H Lawrence |
 | UK Associate Lighting Design | Nick Simmons |
 | Wig Design | David H Lawrence |
 | associate costume designer | Scott Traugott |
@@ -1241,7 +1361,7 @@ No guest appearances recorded.
 | --- | --- |
 | Co-Producer | Bill Rollnick, CPI Entertainment, Harriet Newman Leve, JAM Theatricals, Jamie deRoy, Laurence Braun, Nancy Ellison Rollnick, Ron Nicynski |
 | Original Producer | National Theatre |
-| Producer | Allan S. Gordon, Bob Boyett, Daryl Roth, Debra Black, Elan McAllister, Eric Falkenstein, Lawrence Horowitz, Ostar Productions, Ralph Guild, Roy Furman, Stephanie P McClelland, The Shubert Organization |
+| Producer | Allan S. Gordon, Bob Boyett, Boyett Ostar Productions, Daryl Roth, Debra Black, Debra Black/Daryl Roth, Elan McAllister, Eric Falkenstein, Eric Falkenstein/Ralph Guild, Lawrence Horowitz, Ostar Productions, Ralph Guild, Roy Furman, Stephanie McClelland, Stephanie P McClelland, The Shubert Organization |
 | producer | Daryl Roth |
 | producer (in association with) | JAM Theatricals |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1250,13 +1370,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Matthew Melchoirre |
 | Casting | StanczykCherpakov Casting |
 | Company Manager | Thom Clay |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Ian Bjorklund, Joe Perrotta |
 | Marketing | HHC Marketing |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Ian Bjorklund, Joe Perrotta |
 | Production Manager | David Benken |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Paul J Smith |
@@ -1274,7 +1395,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Cello | Deborah Assael Migliore |
-| Keyboard | Constantine Kitsopoulos, Warren "Chip" Prince |
+| Keyboard | Chip Prince, Constantine Kitsopoulos, Warren "Chip" Prince |
 | String Bass | Judith Sugarman |
 | Viola | Maxine Roach |
 | Violin | Dale Stuckenbruck, Elizabeth Lim Dutton |
@@ -1367,6 +1488,7 @@ The benevolent Thomas Coram has recently opened a Foundling Hospital in London c
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Coram Boy (play)](https://en.wikipedia.org/wiki/Coram_Boy_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/coram-boy-456224): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

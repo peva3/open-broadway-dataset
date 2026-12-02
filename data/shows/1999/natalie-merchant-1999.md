@@ -133,6 +133,14 @@ people:
       performer: "Robert E. Nederlander"
       person_id: "pbp-robertenederlander"
       chair: null
+    - instrument: "Guitarist, Backing Vocalist"
+      performer: "Gabriel Gordon"
+      person_id: "37435"
+      chair: null
+    - instrument: "Guitar Technical"
+      performer: "Erik Porter"
+      person_id: "pbp-erikporter"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -267,7 +275,9 @@ No producing and management credits recorded.
 | Chairman of the Nederlander Organization | James L Nederlander |
 | Guest Percussionist | Paulo Braga, Vincius Cantuária |
 | Guitar Tech | Erik Porter |
+| Guitar Technical | Erik Porter |
 | Guitarist | Erik Della Penna |
+| Guitarist, Backing Vocalist | Gabriel Gordon |
 | Guitarist/Backing Vocalist | Gabriel Gordon |
 | Keyboardist | Elizabeth Steen |
 | Percussionist | Doug Stringer |
@@ -329,3 +339,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/natalie-merchant-12687): opening-night credits, orchestra and understudies.

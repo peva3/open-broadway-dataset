@@ -75,6 +75,18 @@ people:
       role: "Orchestrations"
       name: "Chris Hajian"
       person_id: "pbp-chrishajian"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jeremy Roberts"
+      person_id: "54750"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Chris Hajian"
+      person_id: "pbp-chrishajian"
     - department: "direction"
       role: "Choir Director"
       name: "Dave Clemmons"
@@ -95,6 +107,10 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ben Stanton"
       person_id: "9304"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
   producers:
     - role: "producer (in association with)"
       name: "David Hart"
@@ -111,6 +127,9 @@ people:
     - role: "Executive Producer"
       name: "David Hart"
       person_id: "21822"
+    - role: "Producer"
+      name: "Nederlander Productions, Inc"
+      person_id: "pbp-nederlanderproductionsinc"
   crew:
     - role: "company manager"
       name: "Thom Clay"
@@ -124,6 +143,9 @@ people:
     - role: "Company Manager"
       name: "Thom Clay"
       person_id: "104303"
+    - role: "Production Manager / Sound Engineer"
+      name: "Jeffery Osborne"
+      person_id: "pbp-jefferyosborne"
   orchestra:
     - instrument: "trumpet"
       performer: "Barry Danielian"
@@ -204,6 +226,18 @@ people:
     - instrument: "Woodwinds"
       performer: "David Mann"
       person_id: "22032"
+      chair: null
+    - instrument: "Electric and Acoustic Bass"
+      performer: "David Finck"
+      person_id: "21731"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Peter Calo"
+      person_id: "89055"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Billy Stein"
+      person_id: "ibdbp-billystein"
       chair: null
   replacements: []
   guest_appearances: []
@@ -309,6 +343,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music orchestrated by | Chris Hajian, Jeremy Roberts, Kim Scharnberg |
 | Musical Director | Jeremy Roberts |
 | Orchestrations | Chris Hajian, Jeremy Roberts, Kim Scharnberg |
 | orchestrator | Kim Scharnberg |
@@ -323,6 +358,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Stanton |
 | Assistant Lighting Designer | Ben Stanton |
 | Lighting Designer | Chris Lee |
 | assistant lighting designer | Ben Stanton |
@@ -333,7 +369,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | David Hart |
-| Producer | Clear Channel Entertainment, Nederlander Presentations Inc |
+| Producer | Clear Channel Entertainment, Nederlander Presentations Inc, Nederlander Productions, Inc |
 | producer | Nederlander Productions |
 | producer (in association with) | David Hart |
 
@@ -343,6 +379,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Production Manager | Paul Monahan |
 | Company Manager | Thom Clay |
+| Production Manager / Sound Engineer | Jeffery Osborne |
 | Production Manager/Sound Engineer | Jeffery Osborne |
 | company manager | Thom Clay |
 
@@ -353,8 +390,10 @@ No guest appearances recorded.
 | Bass | David Finck |
 | Cello | Stephanie Cummins |
 | Drums | Clint de Ganon |
+| Electric and Acoustic Bass | David Finck |
 | Guitar | Peter Calo |
-| Keyboards | Andy Ezrin, Billy Jay Stein |
+| Guitars | Peter Calo |
+| Keyboards | Andy Ezrin, Billy Jay Stein, Billy Stein |
 | Percussion | Joe Passaro |
 | Piano | Jeremy Roberts |
 | Trombone | Jim Pugh |
@@ -409,3 +448,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/linda-eder-at-the-gershwin-13303): opening-night credits, orchestra and understudies.

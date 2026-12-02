@@ -139,6 +139,10 @@ people:
       role: "Technical Director"
       name: "Thomas Ware"
       person_id: "104806"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Tom Ware"
+      person_id: "105664"
     - department: "design"
       role: "lighting designer"
       name: "Donald Holder"
@@ -169,6 +173,22 @@ people:
       person_id: "24273"
     - department: "design"
       role: "Sound Design"
+      name: "Jack Allaway"
+      person_id: "50043"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Barclay"
+      person_id: "110223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kathleen Detoro"
+      person_id: "62464"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jack Allaway"
       person_id: "50043"
   producers:
@@ -254,6 +274,27 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "Production Stage Manager"
+      name: "Joe Cappelli"
+      person_id: "56265"
+    - role: "Stage Manager"
+      name: "Artie Gaffin"
+      person_id: "7419"
+    - role: "Production Manager"
+      name: "Roy Sears Jr."
+      person_id: "96628"
+    - role: "2nd Assistant. Stage Manager"
+      name: "Michael J Thompson"
+      person_id: "78802"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,7 +440,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Marshall W Mason |
-| Technical Director | Thomas Ware |
+| Technical Director | Thomas Ware, Tom Ware |
 | director | Marshall W Mason |
 | fight director | David Leong |
 | technical director | Tom Ware |
@@ -409,9 +450,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathleen Detoro |
+| Costume Designer | Kathleen Detoro |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | William Barclay |
+| Scenic Designer | William Barclay |
 | Sound Design | Jack Allaway |
+| Sound Designer | Jack Allaway |
 | costume designer | Kathleen Detoro |
 | lighting designer | Donald Holder |
 | scenic designer | William Barclay |
@@ -433,15 +478,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | 2nd Assistant Stage Manager | Michael J Thompson |
+| 2nd Assistant. Stage Manager | Michael J Thompson |
 | 2nd assistant stage manager | Michael J Thompson |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Bruce Gooch |
 | Company Manager | Brig Berney |
-| General Manager | Niko Companies, Ltd. |
-| General Press Representative | Jeffrey Richards |
-| Production Manager | Roy Sears |
-| Production Stage Manager | Joseph Cappelli |
-| Stage Manager | Arthur Gaffin |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
+| Production Manager | Roy Sears, Roy Sears Jr. |
+| Production Stage Manager | Joe Cappelli, Joseph Cappelli |
+| Stage Manager | Arthur Gaffin, Artie Gaffin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Bruce Gooch |
 | company manager | Brig Berney |
@@ -508,4 +554,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/solitary-confinement-4694): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

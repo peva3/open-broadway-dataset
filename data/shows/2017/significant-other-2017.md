@@ -171,6 +171,14 @@ people:
       role: "Playwright"
       name: "Joshua Harmon"
       person_id: "60356"
+    - department: "writing"
+      role: "Developed during a residency at the National Playwrights Conference in 2013 at the"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
+    - department: "writing"
+      role: "Writer"
+      name: "Joshua Harmon"
+      person_id: "60356"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -247,6 +255,38 @@ people:
       role: "Associate Sound Designer"
       name: "Danny Erdberg"
       person_id: "21166"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Alice Tavener"
+      person_id: "pbp-alicetavener"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Alex Jainchill"
+      person_id: "pbp-alexjainchill"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Danny Erdberg"
+      person_id: "21166"
   producers:
     - role: "associate producer"
       name: "James Forbes Sheehan"
@@ -320,6 +360,18 @@ people:
     - role: "Associate Producer"
       name: "James Forbes Sheehan"
       person_id: "51522"
+    - role: "Producer"
+      name: "Spencer Ross"
+      person_id: "ibdbp-spencerross"
+    - role: "Producer"
+      name: "Ira Pittelman & Tom Hulce"
+      person_id: "ibdbp-irapittelmantomhulce"
+    - role: "Producer"
+      name: "Mark S. Golub & David S. Golub"
+      person_id: "ibdbp-marksgolubdavidsgolub"
+    - role: "Producer"
+      name: "Darren P. DeVerna/Jeremiah J. Harris"
+      person_id: "ibdbp-darrenpdevernajeremiahjharris"
   crew:
     - role: "company manager"
       name: "Bruce Klinger"
@@ -359,7 +411,7 @@ people:
       person_id: "54339"
     - role: "Press Representative"
       name: "Eliza Ranieri"
-      person_id: "pbp-elizaranieri"
+      person_id: "ibdbp-elizaranieri"
     - role: "Press Representative"
       name: "Irene Gandy"
       person_id: "48451"
@@ -372,6 +424,21 @@ people:
     - role: "Advertising/Website"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press/Marketing"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press/Marketing"
+      name: "Rachael Singer"
+      person_id: "pbp-rachaelsinger"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -590,14 +657,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Alice Tavener |
 | Associate Costume Designer | Alice Tavener |
+| Associate Lighting Design | Alex Jainchill |
 | Associate Lighting Designer | Alex Jainchill |
+| Associate Scenic Design | A Ram Kim |
 | Associate Scenic Designer | A Ram Kim |
+| Associate Sound Design | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Design | Kaye Voyce |
+| Costume Designer | Kaye Voyce |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
 | Sound Design | Daniel Kluger |
+| Sound Designer | Daniel Kluger |
 | costume designer | Kaye Voyce |
 | lighting designer | Japhy Weideman |
 | set designer | Mark Wendland |
@@ -608,7 +683,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | James Forbes Sheehan |
-| Producer | Aaron Priest, Adam S. Gordon, Caiola Productions, CandyWendyJamiePaula Productions, Cody Lassen, Gabrielle Palitz, In Fine Company, Ira Pittelman &amp; Tom Hulce, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Mark S. Golub &amp; David S. Golub, Patty Baker, Rebecca Gold, Ronald Frankel, Roundabout Theatre Company, Spencer B. Ross, Terry Schnuck, The Shubert Organization, Will Trice |
+| Producer | Aaron Priest, Adam S. Gordon, Caiola Productions, CandyWendyJamiePaula Productions, Cody Lassen, Darren P. DeVerna/Jeremiah J. Harris, Gabrielle Palitz, In Fine Company, Ira Pittelman & Tom Hulce, Ira Pittelman &amp; Tom Hulce, Jeffrey Richards, Jeremiah J. Harris &amp; Darren P. Deverna, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Patty Baker, Rebecca Gold, Ronald Frankel, Roundabout Theatre Company, Spencer B. Ross, Spencer Ross, Terry Schnuck, The Shubert Organization, Will Trice |
 | associate producer | James Forbes Sheehan |
 | producer | Will Trice |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
@@ -620,13 +695,16 @@ No music credits recorded.
 | --- | --- |
 | Advertising/Website | AKA |
 | Assistant Stage Manager | Kenneth J McGee |
-| Casting | Carrie Gardner |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A. |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing and Promotions | Jeffrey Richards Associates |
 | Press Representative | Alana Karpoff, Eliza Ranieri, Irene Gandy, Rachael Singer |
+| Press/Marketing | Alana Karpoff, Rachael Singer |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Samantha Watson |
+| Stage Manager | Kenneth J McGee |
 | casting | Carrie Gardner C.S.A. |
 | company manager | Bruce Klinger |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -694,5 +772,6 @@ The play concerns the lives of four friends in their late 20s and their search f
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Significant Other (play)](https://en.wikipedia.org/wiki/Significant_Other_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/significant-other-booth-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/significant-other-509696): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

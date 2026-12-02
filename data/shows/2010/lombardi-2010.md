@@ -147,6 +147,10 @@ people:
       role: "Playwright"
       name: "Eric Simonson"
       person_id: "31253"
+    - department: "writing"
+      role: "Writer"
+      name: "Eric Simonson"
+      person_id: "31253"
     - department: "direction"
       role: "technical director"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -167,6 +171,14 @@ people:
       role: "Associate Director"
       name: "David Ruttura"
       person_id: "22229"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Tech Production Services, Inc."
+      person_id: "pbp-techproductionservicesinc"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -275,6 +287,66 @@ people:
       role: "Assistant Costume Designer"
       name: "Daryl A Stone"
       person_id: "21358"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Marilyn Jordan"
+      person_id: "73848"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Valerie Marcus Ramshur"
+      person_id: "106616"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
   producers:
     - role: "associate producer"
       name: "Lauren Stevens"
@@ -327,6 +399,12 @@ people:
     - role: "Associate Producer"
       name: "John Johnson"
       person_id: "57844"
+    - role: "Associate Producer"
+      name: "Andrew Frank & John Mara Jr"
+      person_id: "ibdbp-andrewfrankjohnmarajr"
+    - role: "Associate Producer"
+      name: "SD Wagner & John Johnson"
+      person_id: "ibdbp-sdwagnerjohnjohnson"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -385,6 +463,12 @@ people:
     - role: "Stage Manager"
       name: "John Bantay"
       person_id: "56834"
+    - role: "Advertising and New Media Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -691,10 +775,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -770,6 +854,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Director | David Ruttura |
 | Director | Thomas Kail |
+| Technical Director | Colleen Houlehen, Tech Production Services, Inc. |
 | associate director | David Ruttura |
 | director | Thomas Kail |
 | technical director | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -778,19 +863,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Daryl Stone |
 | Assistant Costume Designer | Daryl A Stone |
+| Associate Costume Design | Valerie Marcus Ramshur |
 | Associate Costume Designer | Valerie Marcus Ramshur |
+| Associate Lighting Design | Mark T Simpson, Ryan O'Gara |
 | Associate Lighting Designer | Mark T Simpson, Ryan O'Gara |
+| Associate Projection Design | Daniel Brodie |
 | Associate Projection Designer | Daniel Brodie |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair Design | Charles G LaPointe |
+| Hair Designer | Charles LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Marilyn Jordan |
+| Make-up Designer | Marilyn Jordan |
 | Projection Design | Zachary Borovay |
+| Projection Designer | Zachary Borovay |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant costume designer | Daryl Stone |
 | associate costume designer | Valerie Marcus Ramshur |
 | associate lighting designer | Mark T Simpson |
@@ -809,7 +907,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Al Kahn, Andrew Frank, John Johnson, John Mara, Jr., Joseph Favorito, Lauren Stevens, Myla Lerner, Rebecca Gold, Sue Wagner |
+| Associate Producer | Al Kahn, Andrew Frank, Andrew Frank & John Mara Jr, John Johnson, John Mara, Jr., Joseph Favorito, Lauren Stevens, Myla Lerner, Rebecca Gold, SD Wagner & John Johnson, Sue Wagner |
 | Executive Producer | Red Awning |
 | Producer | Fran Kirmser, Friends of Lombardi, Tony Ponturo |
 | associate producer | Lauren Stevens |
@@ -822,12 +920,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising & New Media Marketing | Art Meets Commerce |
+| Advertising and New Media Marketing | Art Meets Commerce |
 | Casting | Laura Stanczyk |
 | Company Manager | Barbara Crompton |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Tripp Phillips |
 | Stage Manager | Diane DiVita, John Bantay |
 | advertising | Art Meets Commerce |
@@ -913,6 +1012,7 @@ After he writes his news story, Michael reveals to Lombardi that he is quitting 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lombardi (play)](https://en.wikipedia.org/wiki/Lombardi_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lombardi-487855): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

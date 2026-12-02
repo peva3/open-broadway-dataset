@@ -186,6 +186,10 @@ people:
       role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,6 +208,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -250,6 +266,15 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "General Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Production Stage Manager"
+      name: "James Gelb"
+      person_id: "51555"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -401,6 +426,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
@@ -409,8 +435,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Boris Aronson |
+| Scenic Designer | Boris Aronson |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Boris Aronson |
 
@@ -426,9 +455,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Robert Hector |
-| General Manager | Oscar E Olesen |
-| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser King, Shirley Herz |
-| Production Stage Manager | James S Gelb |
+| General Manager | Oscar E Olesen, Oscar Olesen |
+| Press Representative | Barry Hyams, Bob Ullman, Lila Glaser, Lila Glaser King, Shirley Herz |
+| Production Stage Manager | James Gelb, James S Gelb |
 | Stage Manager | Walter Neal |
 | company manager | Robert Hector |
 | general manager | Oscar Olesen |
@@ -482,4 +511,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cold Wind and the Warm](https://en.wikipedia.org/wiki/The_Cold_Wind_and_the_Warm) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cold-wind-and-the-warm-2722): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

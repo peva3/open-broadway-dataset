@@ -505,10 +505,38 @@ people:
       role: "Music Orchestrations"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
     - department: "writing"
       role: "source material (based on idea)"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "assistant choreographer"
       name: "Michael Shawn"
@@ -565,6 +593,34 @@ people:
       role: "Make-Up Design"
       name: "Ted Azar"
       person_id: "103171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Aghayan"
+      person_id: "91460"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Hairstylist"
+      name: "Masarone"
+      person_id: "76420"
   producers:
     - role: "producer"
       name: "Jerry Schlossberg"
@@ -648,6 +704,18 @@ people:
     - role: "Stage Manager"
       name: "Robert Corpora"
       person_id: "93913"
+    - role: "Production Stage Manager"
+      name: "Terence Little"
+      person_id: "103420"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Press Assistant"
+      name: "Maria Pucci"
+      person_id: "73141"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -741,10 +809,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -868,8 +936,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leonard Bernstein |
 | Conductor | Milton Rosenstock |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Hershy Kay, Leonard Bernstein |
+| Music orchestrated by | Hershy Kay, Leonard Bernstein |
 | Musical Director | Milton Rosenstock |
 | conductor | Milton Rosenstock |
 | orchestrator | Hershy Kay |
@@ -889,10 +960,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bob Mackie, Ray Aghayan |
+| Costume Designer | Bob Mackie, Ray Aghayan |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
+| Hairstylist | Masarone |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Make-Up Design | Ted Azar |
+| Make-up Designer | Ted Azar |
 | Scenic Design | James Trittipo |
+| Scenic Designer | James Trittipo |
 | costume designer | Bob Mackie |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -910,14 +987,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant General Manager | Nancy Van+Rijn |
 | Assistant Stage Manager | Martin Di Martino |
 | Associate Press Representative | Henry Luhrman |
 | General Manager | George Thorn, Leonard A Mulhern |
-| General Press Representative | Betty Lee Hunt |
-| Press Assistant | Harriett Trachtenberg, Maria Cristina Pucci |
-| Production Stage Manager | Terence J. Little |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
+| Press Assistant | Harriett Trachtenberg, Maria Cristina Pucci, Maria Pucci |
+| Production Stage Manager | Terence J. Little, Terence Little |
 | Stage Manager | Lee Murray, Robert Corpora |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant general manager | Nancy Van+Rijn |
@@ -998,5 +1075,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-the-town-imperial-theatre-vault-0000006046): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-town-3619): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

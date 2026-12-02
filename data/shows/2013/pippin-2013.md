@@ -395,6 +395,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Sam Lips"
+      person_id: "98144"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Billy Harrigan Tighe"
+      person_id: "pbp-billyharrigantighe"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ashley Yeater"
+      person_id: "7496"
+      covers: null
+      start: null
+      end: null
+    - character: "Berthe, Fastrada, Catherine"
+      performer: "Mackenzie Bell"
+      person_id: "71204"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Ariana DeBose"
+      person_id: "6521"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Gabrielle McClinton"
+      person_id: "pbp-gabriellemcclinton"
+      covers: null
+      start: null
+      end: null
+    - character: "Pippin"
+      performer: "Mike Schwitter"
+      person_id: "pbp-mikeschwitter"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      covers: null
+      start: null
+      end: null
+    - character: "Leading Player"
+      performer: "Syndee Winters"
+      person_id: "pbp-syndeewinters"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -438,8 +504,32 @@ people:
       role: "Orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Schwartz"
+      person_id: "101397"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charlie Alterman"
+      person_id: "17195"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Nadia DiGiallonardo"
+      person_id: "83295"
     - department: "writing"
       role: "bookwriter"
+      name: "Roger O Hirson"
+      person_id: "95437"
+    - department: "writing"
+      role: "Book Writer"
       name: "Roger O Hirson"
       person_id: "95437"
     - department: "direction"
@@ -582,6 +672,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jonathan Spencer"
       person_id: "59203"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dominique Lemieux"
+      person_id: "23889"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Garth Helm"
+      person_id: "37664"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jennifer Price Fick"
+      person_id: "54586"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jessica Worsnop"
+      person_id: "55214"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jonathan Spencer"
+      person_id: "59203"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -721,6 +859,51 @@ people:
     - role: "Executive Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
+    - role: "Producer"
+      name: "Howard & Janet Kagan"
+      person_id: "ibdbp-howardjanetkagan"
+    - role: "Producer"
+      name: "Kyodo Tokyo"
+      person_id: "ibdbp-kyodotokyo"
+    - role: "Producer"
+      name: "A&A Gordon/Brunish Trinchero"
+      person_id: "ibdbp-aagordonbrunishtrinchero"
+    - role: "Producer"
+      name: "Tom Smedes/Peter Stern"
+      person_id: "ibdbp-tomsmedespeterstern"
+    - role: "Producer"
+      name: "David Robbins/Bryan S. Weingarten"
+      person_id: "ibdbp-davidrobbinsbryansweingarten"
+    - role: "Producer"
+      name: "Philip Hagemann/Murray Rosenthal"
+      person_id: "ibdbp-philiphagemannmurrayrosenthal"
+    - role: "Producer"
+      name: "Jim Kierstead/Carlos Arana/Myla Lerner"
+      person_id: "ibdbp-jimkiersteadcarlosaranamylalerner"
+    - role: "Producer"
+      name: "Hugh Hayes/Jamie Cesa/Jonathan Reinis"
+      person_id: "ibdbp-hughhayesjamiecesajonathanreinis"
+    - role: "Producer"
+      name: "Sharon A. Carr/Patricia R. Klausner"
+      person_id: "ibdbp-sharonacarrpatriciarklausner"
+    - role: "Producer"
+      name: "Square+1+Theatrics"
+      person_id: "100717"
+    - role: "Producer"
+      name: "Wendy Federman/Carl Moellenberg"
+      person_id: "ibdbp-wendyfedermancarlmoellenberg"
+    - role: "Producer"
+      name: "Bruce Robert Harris/Jack W. Batman"
+      person_id: "ibdbp-brucerobertharrisjackwbatman"
+    - role: "Producer"
+      name: "Infinity Theatre Company/Michael Rubenstein"
+      person_id: "ibdbp-infinitytheatrecompanymichaelrubenstein"
+    - role: "Producer"
+      name: "Michael A. Alden/Dale Badway/Ken Mahoney"
+      person_id: "ibdbp-michaelaaldendalebadwaykenmahoney"
   crew:
     - role: "general manager"
       name: "BJ Holt"
@@ -812,6 +995,24 @@ people:
     - role: "Marketing Strategy"
       name: "Jared Fine"
       person_id: "pbp-jaredfine"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "StewartWhitley"
+      person_id: "101770"
+    - role: "Casting"
+      name: "Duncan Stewart, C.S.A."
+      person_id: "ibdbp-duncanstewartcsa"
+    - role: "Casting"
+      name: "Benton Whitley, C.S.A."
+      person_id: "ibdbp-bentonwhitleycsa"
+    - role: "Marketing Strategy by"
+      name: "Clint Bond Jr."
+      person_id: "19141"
   orchestra:
     - instrument: "trumpet"
       performer: "Dave Trigg"
@@ -908,6 +1109,10 @@ people:
     - instrument: "Reeds"
       performer: "Kenneth Dybisz"
       person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Michael Davis"
+      person_id: "78590"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2080,10 +2285,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2172,14 +2377,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Berthe, Fastrada, Catherine | Mackenzie Bell | Understudy/Swing |
 | Catherine | Bethany Moore | Understudy/Swing |
+| Catherine | Kristen Beth Williams | Understudy/Swing |
 | Charles | Andrew Fitch | Understudy/Swing |
 | Leading Player | Stephanie Pope | Understudy/Swing |
+| Leading Player | Ariana DeBose | Understudy/Swing |
+| Leading Player | Gabrielle McClinton | Understudy/Swing |
+| Leading Player | Syndee Winters | Understudy/Swing |
 | Leading Player; Catherine; Fastrada | Molly Tynes | Understudy/Swing |
 | Lewis; Charles | Colin Cunliffe | Understudy/Swing |
 | Pippin | Erik Altemus | Understudy/Swing |
+| Pippin | Mike Schwitter | Understudy/Swing |
 | Swing | Brad Musgrove | Understudy/Swing |
 | Swing; Berthe; Fastrada; Catherine | Sabrina Harper | Understudy/Swing |
+| Understudy/Swing | Erica Mansfield | Understudy/Swing |
+| Understudy/Swing | Ashley Yeater | Understudy/Swing |
+| Understudy/Swing | Sam Lips | Understudy/Swing |
+| Understudy/Swing | Billy Harrigan Tighe | Understudy/Swing |
+| Understudy/Swing | Lara Seibert Young | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2229,8 +2445,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Joey Joseph, Sonny Paladino |
+| Composer | Stephen Schwartz |
 | Conductor | Charlie Alterman |
+| Lyricist | Stephen Schwartz |
 | Music Director | Charlie Alterman |
+| Music orchestrated by | Larry Hochman |
+| Musical Director | Charlie Alterman |
+| Musical Supervisor | Nadia DiGiallonardo |
 | Orchestrations | Larry Hochman |
 | associate conductor | Sonny Paladino |
 | composer | Stephen Schwartz |
@@ -2257,17 +2478,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jessica Worsnop |
 | Assistant Costume Designer | Jessica Worsnop |
+| Assistant Lighting Design | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Scenic Design | Jennifer Price Fick, Nick Francone |
 | Assistant Scenic Designer | Jennifer Price Fick, Nick Francone |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Design | Jeffrey Hinchee |
 | Associate Scenic Designer | Jeffrey Hinchee |
+| Associate Sound Design | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Dominique Lemieux |
 | Costume Design Assistant | Jason Bishop |
+| Costume Designer | Dominique Lemieux |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | Sound Design | Garth Helm, Jonathan Deans |
+| Sound Designer | Garth Helm, Jonathan Deans |
 | assistant costume designer | Jessica Worsnop |
 | assistant lighting designer | Jonathan Spencer |
 | assistant scenic designer | Jennifer Price Fick |
@@ -2287,7 +2518,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | James L Simon |
 | Executive Producer | Alecia Parker |
-| Producer | Adam S. Gordon, Allan S. Gordon, Allen Spivak, Barry &amp; Fran Weissler, Ben Feldman, Brisa Trinchero, Broadway+Across+America, Bruce Robert Harris, Carl Moellenberg, Carlos Arana, Corey Brunish, Dale Badway, David &amp; Jill Robbins, Howard &amp; Janet Kagan, Hugh Hayes, Independent Presenters Network, Infinity Theatre Company, Jack W. Batman, Jamie Cesa, Jim Kierstead, Jonathan Reinis, Joshua Goodman, Ken Mahoney, Kyodo Tokyo, Inc, Lisa Matlin, Margie and Bryan Weingarten, Michael A. Alden, Michael Rubenstein, Murray Rosenthal, Myla Lerner, Norton Herrick, Patricia R. Klausner, Peter Stern, Philip Hagemann, Rebecca Gold, Sharon A. Carr, Stephen E. McManus, Tanninger Entertainment, Tom Smedes, Wendy Federman |
+| Producer | A&A Gordon/Brunish Trinchero, Adam S. Gordon, Allan S. Gordon, Allen Spivak, Barry & Fran Weissler, Barry &amp; Fran Weissler, Ben Feldman, Brisa Trinchero, Broadway+Across+America, Bruce Robert Harris, Bruce Robert Harris/Jack W. Batman, Carl Moellenberg, Carlos Arana, Corey Brunish, Dale Badway, David &amp; Jill Robbins, David Robbins/Bryan S. Weingarten, Howard & Janet Kagan, Howard &amp; Janet Kagan, Hugh Hayes, Hugh Hayes/Jamie Cesa/Jonathan Reinis, Independent Presenters Network, Infinity Theatre Company, Infinity Theatre Company/Michael Rubenstein, Jack W. Batman, Jamie Cesa, Jim Kierstead, Jim Kierstead/Carlos Arana/Myla Lerner, Jonathan Reinis, Joshua Goodman, Ken Mahoney, Kyodo Tokyo, Kyodo Tokyo, Inc, Lisa Matlin, Margie and Bryan Weingarten, Michael A. Alden, Michael A. Alden/Dale Badway/Ken Mahoney, Michael Rubenstein, Murray Rosenthal, Myla Lerner, Norton Herrick, Patricia R. Klausner, Peter Stern, Philip Hagemann, Philip Hagemann/Murray Rosenthal, Rebecca Gold, Sharon A. Carr, Sharon A. Carr/Patricia R. Klausner, Square+1+Theatrics, Stephen E. McManus, Tanninger Entertainment, Tom Smedes, Tom Smedes/Peter Stern, Wendy Federman, Wendy Federman/Carl Moellenberg |
 | associate producer | James L Simon |
 | executive producer | Alecia Parker |
 | producer | Barry Weissler |
@@ -2297,14 +2528,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Marian DeWitt, Michael Ulreich, Stephen R Gruse |
-| Casting | Benton Whitley, Duncan Stewart |
+| Casting | Benton Whitley, Benton Whitley, C.S.A., Duncan Stewart, Duncan Stewart, C.S.A., StewartWhitley |
 | Company Manager | Daniel Hoyos, Jeff Klein |
 | General Manager | BJ Holt |
 | General Press Representative | Aperture Public Relations |
 | Marketing Strategy | Clint Bond Jr., Jared Fine, Ken Sperr |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
+| Marketing Strategy by | Clint Bond Jr. |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz |
 | Production Stage Manager | Michael J Passaro, Nancy Harrington, Pat Sosnow, Thomas J Gates |
 | Stage Manager | Julie Baldauff, Michael Danek |
 | advertising | Inc. Spotco |
@@ -2328,7 +2560,7 @@ No guest appearances recorded.
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Sean Ritenauer |
 | Reeds | Edward Joffe, Kenneth Dybisz, Rick Heckman |
-| Trombone | Mike Davis |
+| Trombone | Michael Davis, Mike Davis |
 | Trumpet | Dave Trigg |
 | Violin/Viola | Rick Dolan |
 | bass | Steve Millhouse |
@@ -2460,6 +2692,7 @@ Widowed farm-owner Catherine finds him on the street, and is genuinely attracted
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pippin (musical)](https://en.wikipedia.org/wiki/Pippin_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/pippin-music-box-theatre-vault-0000013994): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/pippin-493954): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

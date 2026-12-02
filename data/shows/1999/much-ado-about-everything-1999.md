@@ -77,6 +77,14 @@ people:
       role: "Assistant Sound Designer"
       name: "Jim van Bergen"
       person_id: "55598"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stan Crocker"
+      person_id: "100783"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "associate producer"
       name: "Howard Weiss"
@@ -108,6 +116,12 @@ people:
     - role: "Associate Producer"
       name: "JAM Theatricals"
       person_id: "50021"
+    - role: "Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+    - role: "Producer"
+      name: "Fred Krohn"
+      person_id: "pbp-fredkrohn"
   crew:
     - role: "stage manager"
       name: "Don Myers"
@@ -139,6 +153,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Stage Manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Press Representative"
+      name: "Larry Weinberg"
+      person_id: "64822"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -441,7 +461,9 @@ No music credits recorded.
 | --- | --- |
 | Assistant Sound Designer | Jim van Bergen |
 | Lighting Design | Stan Crocker |
+| Lighting Designer | Stan Crocker |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | lighting designer | Stan Crocker |
 | sound designer | Christopher Cronin |
 
@@ -451,7 +473,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Henry Handler, Howard Weiss, JAM Theatricals |
 | Executive Producer | Fred Krohn, Jyll Rosenfeld |
-| Producer | Jon Stoll, Raoul Lionel Felder |
+| Producer | Fred Krohn, Jon Stoll, Jyll Rosenfeld, Raoul Lionel Felder |
 | associate producer | Howard Weiss |
 | producer | Jyll Rosenfeld |
 | producer (co-producer) | Jon Stoll |
@@ -464,8 +486,10 @@ No music credits recorded.
 | Company Manager | Kathy Lowe |
 | General Manager | Joseph Harris |
 | General Press Representative | Larry Weinberg |
+| Press Representative | Larry Weinberg |
 | Production Manager | Lisa Seidman |
 | Production Stage Manager | Don Myers |
+| Stage Manager | Don Myers |
 | company manager | Kathy Lowe |
 | general manager | Joseph Harris |
 | press representative | Larry Weinberg |
@@ -526,4 +550,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/much-ado-about-everything-10708): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

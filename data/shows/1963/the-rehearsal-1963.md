@@ -145,6 +145,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Countess, Hortensia"
+      performer: "Gaye Jordan"
+      person_id: "37839"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -196,6 +202,10 @@ people:
       role: "Lighting Designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -347,6 +357,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Hero; The Count | John Cullum | Understudy/Swing |
 | Hortensia; The Countess | Gaye Jordon | Understudy/Swing |
 | Lucile | Suzanne Storrs | Understudy/Swing |
+| The Countess, Hortensia | Gaye Jordan | Understudy/Swing |
 | Villebosse | Robert Milli | Understudy/Swing |
 
 ## Cast Replacements
@@ -373,6 +384,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Lighting Designer | Will Steven Armstrong |
 | Scenic Designer | Jane Graham |
 | costume designer | Tony Walton |
@@ -443,3 +455,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rehearsal (play)](https://en.wikipedia.org/wiki/The_Rehearsal_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-rehearsal-royale-theatre-vault-0000010232): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rehearsal-3016): opening-night credits, orchestra and understudies.

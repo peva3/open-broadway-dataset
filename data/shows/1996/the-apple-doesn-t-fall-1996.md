@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lorna"
+      performer: "Madeline Miller"
+      person_id: "71343"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,12 +87,20 @@ people:
       role: "composer (incidental music)"
       name: "David Lawrence"
       person_id: "21966"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Lawrence"
+      person_id: "21966"
     - department: "writing"
       role: "playwright"
       name: "Trish Vradenburg"
       person_id: "106190"
     - department: "writing"
       role: "Playwright"
+      name: "Trish Vradenburg"
+      person_id: "106190"
+    - department: "writing"
+      role: "Writer"
       name: "Trish Vradenburg"
       person_id: "106190"
     - department: "direction"
@@ -156,6 +171,26 @@ people:
       role: "Assistant to the Sound Designer"
       name: "JR Conklin"
       person_id: "49976"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Kenneth Foy"
+      person_id: "63339"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gail Cooper Hecht"
+      person_id: "37510"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
   producers:
     - role: "producer"
       name: "Chase Mishkin"
@@ -224,6 +259,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran / Murphy, Ltd."
       person_id: "pbp-nappieliranmurphyltd"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -310,6 +348,7 @@ No pre-Broadway engagement recorded.
 | Jack Griswald | Lee Wallace |
 | Kate Griswald | Margaret Whitton |
 | Lorna | Madelina Miller |
+| Lorna | Madeline Miller |
 | Madge Wellington | Janet Sarno |
 | Selma Griswald | Florence Stanley |
 
@@ -331,6 +370,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | David Lawrence |
 | composer (incidental music) | David Lawrence |
 
 ## Direction and Choreography
@@ -350,10 +390,15 @@ No guest appearances recorded.
 | Assistant to the Sound Designer | Alain Van Achte, JR Conklin |
 | Associate Lighting Designer | Brian Monahan |
 | Costume Design | Gail Cooper Hecht |
+| Costume Designer | Gail Cooper Hecht |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Projection Design | Kenneth Foy |
+| Projection Designer | Kenneth Foy |
 | Scenic Design | Kenneth Foy |
+| Scenic Designer | Kenneth Foy |
 | Sound Design | Tom Clark |
+| Sound Designer | Tom Clark |
 | costume designer | Gail Cooper Hecht |
 | lighting designer | Ken Billington |
 | scenic designer | Kenneth Foy |
@@ -377,7 +422,7 @@ No guest appearances recorded.
 | Company Manager | Steven M Levy |
 | General Manager | Leonard Soloway |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph, Tom D'Ambrosio |
+| Press Representative | Bill Evans +Associates, Jim Randolph, Tom D'Ambrosio |
 | Production Stage Manager | K Lee Harvey |
 | Stage Manager | Robert Collins |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -434,3 +479,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-apple-doesnt-fall-lyceum-theatre-vault-0000007101): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-apple-doesnt-fall-4674): opening-night credits, orchestra and understudies.

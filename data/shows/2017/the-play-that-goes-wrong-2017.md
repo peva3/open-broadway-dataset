@@ -222,6 +222,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Trevor, Robert, Chris, Max, Dennis"
+      performer: "Adam Daveline"
+      person_id: "pbp-adamdaveline"
+      covers: null
+      start: null
+      end: null
+    - character: "Trevor, Robert, Jonathan"
+      performer: "Michael Thatcher"
+      person_id: "pbp-michaelthatcher"
+      covers: null
+      start: null
+      end: null
+    - character: "Trevor"
+      performer: "Jason Bowen"
+      person_id: "pbp-jasonbowen"
+      covers: null
+      start: null
+      end: null
+    - character: "Max, Jonathan, Dennis, Trevor, Robert"
+      performer: "Preston Truman Boyd"
+      person_id: "90393"
+      covers: null
+      start: null
+      end: null
+    - character: "Max, Jonathan, Dennis, Trevor, Chris"
+      performer: "Ned Noyes"
+      person_id: "84058"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra, Annie"
+      performer: "Ashley Reyes"
+      person_id: "pbp-ashleyreyes"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra, Annie"
+      performer: "Katie Sexton"
+      person_id: "pbp-katiesexton"
+      covers: null
+      start: null
+      end: null
+    - character: "Trevor, Jonathan, Max, Trevor, Dennis"
+      performer: "Quinn VanAntwerp"
+      person_id: "pbp-quinnvanantwerp"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Akron Watson"
+      person_id: "1529"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -235,6 +289,18 @@ people:
       person_id: "59191"
     - department: "writing"
       role: "Playwright"
+      name: "Henry Shields"
+      person_id: "46380"
+    - department: "writing"
+      role: "Writer"
+      name: "Henry Lewis"
+      person_id: "46243"
+    - department: "writing"
+      role: "Writer"
+      name: "Jonathan Sayer"
+      person_id: "59191"
+    - department: "writing"
+      role: "Writer"
       name: "Henry Shields"
       person_id: "46380"
     - department: "direction"
@@ -297,6 +363,38 @@ people:
       role: "Associate Sound Designer"
       name: "Beth Lake"
       person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nigel Hook"
+      person_id: "84817"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Roberto Surace"
+      person_id: "95105"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ric Mountjoy"
+      person_id: "92403"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Johnson"
+      person_id: "pbp-andrewjohnson"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeremy Cunningham"
+      person_id: "54722"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Beth Lake"
+      person_id: "pbp-bethlake"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amanda Jenks"
+      person_id: "pbp-amandajenks"
   producers:
     - role: "producer"
       name: "John Yonover"
@@ -337,6 +435,9 @@ people:
     - role: "Originating Producer"
       name: "Mischief Worldwide Ltd."
       person_id: "pbp-mischiefworldwideltd"
+    - role: "Producer"
+      name: "Mischief Theatre"
+      person_id: "ibdbp-mischieftheatre"
   crew:
     - role: "U.S. Casting"
       name: "Stephen Kopel"
@@ -386,6 +487,27 @@ people:
     - role: "Press Representative"
       name: "Jackie Green"
       person_id: "50800"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Michelle H Tamagawa"
+      person_id: "79422"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "U.S. Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising & Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1013,10 +1135,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1082,11 +1204,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Max, Jonathan, Dennis, Trevor, Chris | Ned Noyes | Understudy/Swing |
+| Max, Jonathan, Dennis, Trevor, Robert | Preston Truman Boyd | Understudy/Swing |
 | Max; Chris; Dennis; Jonathan; Robert | Jonathan Fielding | Understudy/Swing |
 | Max; Chris; Dennis; Jonathan; Trevor | Matthew Cavendish | Understudy/Swing |
+| Robert | Akron Watson | Understudy/Swing |
 | Robert | Greg Tannahill | Understudy/Swing |
+| Sandra, Annie | Ashley Reyes | Understudy/Swing |
+| Sandra, Annie | Katie Sexton | Understudy/Swing |
 | Sandra; Annie | Bryony Corrigan | Understudy/Swing |
 | Sandra; Annie; Trevor | Amelia McClain | Understudy/Swing |
+| Trevor | Jason Bowen | Understudy/Swing |
+| Trevor, Jonathan, Max, Trevor, Dennis | Quinn VanAntwerp | Understudy/Swing |
+| Trevor, Robert, Chris, Max, Dennis | Adam Daveline | Understudy/Swing |
+| Trevor, Robert, Jonathan | Michael Thatcher | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1122,14 +1253,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amanda Jenks |
 | Assistant Costume Designer | Amanda Jenks |
+| Associate Costume Design | Lisa Zinni |
 | Associate Costume Designer | Lisa Zinni |
+| Associate Lighting Design | Jeremy Cunningham |
 | Associate Lighting Designer | Jeremy Cunningham |
+| Associate Sound Design | Beth Lake |
 | Associate Sound Designer | Beth Lake |
 | Costume Design | Roberto Surace |
+| Costume Designer | Roberto Surace |
 | Lighting Design | Ric Mountjoy |
+| Lighting Designer | Ric Mountjoy |
 | Scenic Design | Nigel Hook |
+| Scenic Designer | Nigel Hook |
 | Sound Design | Andrew Johnson |
+| Sound Designer | Andrew Johnson |
 | costume designer | Roberto Surace |
 | lighting designer | Ric Mountjoy |
 | set designer | Nigel Hook |
@@ -1140,20 +1279,22 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Originating Producer | Mischief Worldwide Ltd. |
-| Producer | Catherine Schreiber, Damian Arnold / TC Beech, Double Gemini Productions / deRoy-Brunish, Greenleaf Productions / Bard-Roth, J.J. Abrams, Ken Davenport, Kenny Wax, Kevin McCollum, Lucas McMahon, Martian Entertainment / Jack Lane / John Yonover, Stage Presence Ltd. |
+| Producer | Catherine Schreiber, Damian Arnold / TC Beech, Double Gemini Productions / deRoy-Brunish, Greenleaf Productions / Bard-Roth, J.J. Abrams, Ken Davenport, Kenny Wax, Kevin McCollum, Lucas McMahon, Martian Entertainment / Jack Lane / John Yonover, Mischief Theatre, Stage Presence Ltd. |
 | producer | John Yonover |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising & Marketing | SpotCo |
-| Company Manager | Jim Brady, Michelle Tamagawa |
+| Advertising & Marketing | SPOTCo, Inc., SpotCo |
+| Company Manager | Jim Brady, Michelle H Tamagawa, Michelle Tamagawa |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green, Joe Perrotta, Michelle Farabaugh |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Imani Punch, Jackie Green, Joe Perrotta, Michelle Farabaugh |
+| Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Matt DiCarlo, Sharika Niles |
 | Stage Manager | Alfredo Macias, David Sugarman, Rachel Bauder, Sharika Niles |
-| U.S. Casting | Stephen Kopel |
+| U.S. Casting | Stephen Kopel, Stephen Kopel C.S.A. |
 
 ## Orchestra
 
@@ -1222,6 +1363,7 @@ During the performance, a plethora of disasters befalls the actors, including do
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play That Goes Wrong](https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-play-that-goes-wrong-511410): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

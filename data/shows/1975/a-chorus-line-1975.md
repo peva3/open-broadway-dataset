@@ -413,6 +413,462 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mike, Al"
+      performer: "Dean Badolato"
+      person_id: "22557"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul, Mark, Larry"
+      performer: "James Beaumont"
+      person_id: "pbp-jamesbeaumont"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Kevin Chinn"
+      person_id: "pbp-kevinchinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Sheila, Val"
+      performer: "Catherine Cooper"
+      person_id: "15347"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Jim Corti"
+      person_id: "55464"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "Noel Craig"
+      person_id: "85088"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "Michael Danek"
+      person_id: "78580"
+      covers: null
+      start: null
+      end: null
+    - character: "Al, Mike, Mark"
+      performer: "Dennis Daniels"
+      person_id: "23023"
+      covers: null
+      start: null
+      end: null
+    - character: "Bebe, Diana, Cassie, Judy, Kristine"
+      performer: "Patti D'Beck"
+      person_id: "87343"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike"
+      performer: "John Dolf"
+      person_id: "57287"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila, Judy, Kristine"
+      performer: "Diane Duncan"
+      person_id: "23370"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike"
+      performer: "Dennis Edenfield"
+      person_id: "23032"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark, Bobby, Don"
+      performer: "Fraser Ellis"
+      person_id: "36267"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie, Connie, Bebe, Diana"
+      performer: "Susie Fenner"
+      person_id: "102266"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Sheila"
+      performer: "Gail Mae Ferguson"
+      person_id: "ibdbp-gailmaeferguson"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila, Cassie, Kristine"
+      performer: "Cynthia Fleming"
+      person_id: "pbp-cynthiafleming"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana, Val, Connie, Maggie, Bebe"
+      performer: "Diane Fratantoni"
+      person_id: "23377"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark, Larry"
+      performer: "David Fredericks"
+      person_id: "21741"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark"
+      performer: "Morris Freed"
+      person_id: "pbp-morrisfreed"
+      covers: null
+      start: null
+      end: null
+    - character: "Kristine, Bebe, Judy, Cassie"
+      performer: "Laurie Gamache"
+      person_id: "65186"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike, Greg, Paul, Larry, Al, Mark"
+      performer: "Troy Garza"
+      person_id: "pbp-troygarza"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Roscoe Gilliam"
+      person_id: "pbp-roscoegilliam"
+      covers: null
+      start: null
+      end: null
+    - character: "Val, Sheila, Judy"
+      performer: "Niki Harris"
+      person_id: "84835"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike"
+      performer: "J. Richard Hart"
+      person_id: "ibdbp-jrichardhart"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie"
+      performer: "Deborah Henry"
+      person_id: "pbp-deborahhenry"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila, Kristine, Judy"
+      performer: "Jannet Horsley"
+      person_id: "ibdbp-jannethorsley"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie"
+      performer: "Angelique Ilo"
+      person_id: "5016"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "Anthony Inneo"
+      person_id: "6185"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby, Greg"
+      performer: "Bradley Jones"
+      person_id: "ibdbp-bradleyjones"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie, Connie, Val"
+      performer: "Kiel Junius"
+      person_id: "pbp-kieljunius"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Diana"
+      performer: "Diana Kavilis"
+      person_id: "pbp-dianakavilis"
+      covers: null
+      start: null
+      end: null
+    - character: "Don, Zach, Bobby"
+      performer: "Frank Kliegel"
+      person_id: "pbp-frankkliegel"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark, Larry"
+      performer: "Tom Kosis"
+      person_id: "105474"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark, Larry"
+      performer: "Joe Langworth"
+      person_id: "56375"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila, Judy, Kristine"
+      performer: "Paula Leggett"
+      person_id: "ibdbp-paulaleggett"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul, Mark, Mike, Al"
+      performer: "Carlos Lopez"
+      person_id: "14517"
+      covers: null
+      start: null
+      end: null
+    - character: "Val, Kristine, Maggie, Connie"
+      performer: "Betty Lynd"
+      person_id: "10712"
+      covers: null
+      start: null
+      end: null
+    - character: "Bebe, Diana, Val, Maggie"
+      performer: "Robin Lyon"
+      person_id: "pbp-robinlyon"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy, Kristine, Sheila, Val"
+      performer: "Carol Marik"
+      person_id: "pbp-carolmarik"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "Kevin Neil McCready"
+      person_id: "63685"
+      covers: null
+      start: null
+      end: null
+    - character: "Al, Greg, Mike"
+      performer: "William Mead"
+      person_id: "pbp-williammead"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach, Don, Larry"
+      performer: "Tim Millett"
+      person_id: "pbp-timmillett"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Judy, Sheila"
+      performer: "Dana Moore"
+      person_id: "20806"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Kevyn Morrow"
+      person_id: "63734"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie"
+      performer: "Bebe Neuwirth"
+      person_id: "8957"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie"
+      performer: "Cynthia Onrubia"
+      person_id: "20226"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy, Val"
+      performer: "Mary Ann O'Reilly"
+      person_id: "75548"
+      covers: null
+      start: null
+      end: null
+    - character: "Al, Paul, Larry"
+      performer: "Evan Pappas"
+      person_id: "32722"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach, Al, Don"
+      performer: "Dennis Parlato"
+      person_id: "23066"
+      covers: null
+      start: null
+      end: null
+    - character: "Val, Kristine, Judy"
+      performer: "Julie Pars"
+      person_id: "61230"
+      covers: null
+      start: null
+      end: null
+    - character: "Larry, Don, Al, Mike"
+      performer: "Matthew Pedersen"
+      person_id: "76751"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "George Pesaturo"
+      person_id: "pbp-georgepesaturo"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Reggie Phoenix"
+      person_id: "pbp-reggiephoenix"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby, Larry, Mike"
+      performer: "Sam Piperato"
+      person_id: "pbp-sampiperato"
+      covers: null
+      start: null
+      end: null
+    - character: "Greg"
+      performer: "Michael-Day Pitts"
+      person_id: "pbp-michaeldaypitts"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana, Connie, Bebe, Maggie, Val"
+      performer: "Donna M Pompei"
+      person_id: "24461"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike, Larry"
+      performer: "Michael Ricardo"
+      person_id: "79107"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby, Greg"
+      performer: "Jon Michael Richardson"
+      person_id: "pbp-jonmichaelrichardson"
+      covers: null
+      start: null
+      end: null
+    - character: "Al"
+      performer: "Steve Riley"
+      person_id: "pbp-steveriley"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Ken Rogers"
+      person_id: "63226"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul, Mike, Larry, Greg, Al"
+      performer: "Danny Ruvolo"
+      person_id: "21202"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Diana, Maggie, Bebe"
+      performer: "Chesley Santoro"
+      person_id: "pbp-chesleysantoro"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Sheila, Kristine, Judy"
+      performer: "Ann Louise Schaut"
+      person_id: "pbp-annlouiseschaut"
+      covers: null
+      start: null
+      end: null
+    - character: "Bebe, Diana, Maggie"
+      performer: "Tracy Shayne"
+      person_id: "106088"
+      covers: null
+      start: null
+      end: null
+    - character: "Al, Mike, Larry, Don"
+      performer: "Dale Stotts"
+      person_id: "pbp-dalestotts"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby, Greg, Don, Al"
+      performer: "Claude Tessier"
+      person_id: "18806"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "David Thomé"
+      person_id: "22343"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila"
+      performer: "Candace Tovar"
+      person_id: "14124"
+      covers: null
+      start: null
+      end: null
+    - character: "Richie"
+      performer: "Glenn Turner"
+      person_id: "41003"
+      covers: null
+      start: null
+      end: null
+    - character: "Val, Kristine"
+      performer: "Julie Tussey"
+      person_id: "61249"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul"
+      performer: "Timothy Wahrer"
+      person_id: "pbp-timothywahrer"
+      covers: null
+      start: null
+      end: null
+    - character: "Zach"
+      performer: "James Warren"
+      person_id: "pbp-jameswarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheila"
+      performer: "Marcia Lynn Watkins"
+      person_id: "72171"
+      covers: null
+      start: null
+      end: null
+    - character: "Val, Judy"
+      performer: "Pamela Ann Wilson"
+      person_id: "pbp-pamelaannwilson"
+      covers: null
+      start: null
+      end: null
+    - character: "Cassie, Maggie, Diana, Bebe"
+      performer: "Karen Ziemba"
+      person_id: "61855"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -472,10 +928,42 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Composer"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Lyricist"
+      name: "Edward Kleban"
+      person_id: "28043"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
     - department: "writing"
       role: "bookwriter"
       name: "James Kirkwood"
       person_id: "51756"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Kirkwood"
+      person_id: "51756"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nicholas Dante"
+      person_id: "84553"
     - department: "direction"
       role: "co-choreographer"
       name: "Bob Avian"
@@ -504,6 +992,14 @@ people:
       role: "Casting Director for NYSF"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
+    - department: "direction"
+      role: "Assistant. to the Choreographers"
+      name: "Baayork Lee"
+      person_id: "8018"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -536,6 +1032,18 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -564,6 +1072,12 @@ people:
     - role: "Executive Producer of NYSF"
       name: "Jason Steven Cohen"
       person_id: "53192"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Consultant to the Producer"
+      name: "Novella Nelson"
+      person_id: "85563"
   crew:
     - role: "press representative"
       name: "Bob Ullman"
@@ -670,6 +1184,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Assistant to the General Manager"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "percussion"
       performer: "Benjamin Herman"
@@ -806,6 +1326,14 @@ people:
     - instrument: "Trumpet"
       performer: "John Frosk"
       person_id: "pbp-johnfrosk"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Stanley Brauner"
+      person_id: "ibdbp-stanleybrauner"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -3403,10 +3931,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -3497,16 +4025,92 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Al | Steve Riley | Understudy/Swing |
+| Al, Greg, Mike | William Mead | Understudy/Swing |
+| Al, Mike, Larry, Don | Dale Stotts | Understudy/Swing |
+| Al, Mike, Mark | Dennis Daniels | Understudy/Swing |
+| Al, Paul, Larry | Evan Pappas | Understudy/Swing |
 | Al; Mike | John Mineo | Understudy/Swing |
+| Bebe, Diana, Cassie, Judy, Kristine | Patti D'Beck | Understudy/Swing |
+| Bebe, Diana, Maggie | Tracy Shayne | Understudy/Swing |
+| Bebe, Diana, Val, Maggie | Robin Lyon | Understudy/Swing |
 | Bebe; Diana | Carole Schweid | Understudy/Swing |
+| Bobby, Greg | Bradley Jones | Understudy/Swing |
+| Bobby, Greg | Jon Michael Richardson | Understudy/Swing |
+| Bobby, Greg, Don, Al | Claude Tessier | Understudy/Swing |
+| Bobby, Larry, Mike | Sam Piperato | Understudy/Swing |
 | Bobby; Greg; Larry | Michael Serrecchia | Understudy/Swing |
+| Cassie | Angelique Ilo | Understudy/Swing |
+| Cassie | Bebe Neuwirth | Understudy/Swing |
+| Cassie | Deborah Henry | Understudy/Swing |
+| Cassie, Diana | Diana Kavilis | Understudy/Swing |
+| Cassie, Diana, Maggie, Bebe | Chesley Santoro | Understudy/Swing |
+| Cassie, Judy, Sheila | Dana Moore | Understudy/Swing |
+| Cassie, Maggie, Diana, Bebe | Karen Ziemba | Understudy/Swing |
+| Cassie, Sheila | Gail Mae Ferguson | Understudy/Swing |
+| Cassie, Sheila, Kristine, Judy | Ann Louise Schaut | Understudy/Swing |
+| Cassie, Sheila, Val | Catherine Cooper | Understudy/Swing |
 | Cassie; Sheila | Carolyn Kirsch | Understudy/Swing |
+| Connie | Cynthia Onrubia | Understudy/Swing |
 | Connie; Kristine; Maggie | Donna Drake | Understudy/Swing |
+| Diana, Connie, Bebe, Maggie, Val | Donna M Pompei | Understudy/Swing |
+| Diana, Val, Connie, Maggie, Bebe | Diane Fratantoni | Understudy/Swing |
+| Don, Zach, Bobby | Frank Kliegel | Understudy/Swing |
 | Don; Mark | Brandt Edwards | Understudy/Swing |
+| Greg | Michael-Day Pitts | Understudy/Swing |
 | Judy | Joanna Zercher | Understudy/Swing |
+| Judy, Kristine, Sheila, Val | Carol Marik | Understudy/Swing |
+| Judy, Val | Mary Ann O'Reilly | Understudy/Swing |
 | Judy; Val | Crissy Wilzak | Understudy/Swing |
+| Kristine, Bebe, Judy, Cassie | Laurie Gamache | Understudy/Swing |
+| Larry, Don, Al, Mike | Matthew Pedersen | Understudy/Swing |
+| Maggie, Connie, Bebe, Diana | Susie Fenner | Understudy/Swing |
+| Maggie, Connie, Val | Kiel Junius | Understudy/Swing |
+| Mark | Morris Freed | Understudy/Swing |
+| Mark, Bobby, Don | Fraser Ellis | Understudy/Swing |
+| Mark, Larry | Tom Kosis | Understudy/Swing |
+| Mark, Larry | David Fredericks | Understudy/Swing |
+| Mark, Larry | Joe Langworth | Understudy/Swing |
+| Mike | Dennis Edenfield | Understudy/Swing |
+| Mike | John Dolf | Understudy/Swing |
+| Mike | J. Richard Hart | Understudy/Swing |
+| Mike, Al | Dean Badolato | Understudy/Swing |
+| Mike, Greg, Paul, Larry, Al, Mark | Troy Garza | Understudy/Swing |
+| Mike, Larry | Michael Ricardo | Understudy/Swing |
+| Paul | Jim Corti | Understudy/Swing |
+| Paul | George Pesaturo | Understudy/Swing |
+| Paul | Timothy Wahrer | Understudy/Swing |
+| Paul, Mark, Larry | James Beaumont | Understudy/Swing |
+| Paul, Mark, Mike, Al | Carlos Lopez | Understudy/Swing |
+| Paul, Mike, Larry, Greg, Al | Danny Ruvolo | Understudy/Swing |
 | Paul; Richie | Chuck Cissel | Understudy/Swing |
+| Richie | Glenn Turner | Understudy/Swing |
+| Richie | Ken Rogers | Understudy/Swing |
+| Richie | Kevyn Morrow | Understudy/Swing |
+| Richie | Pi Douglass | Understudy/Swing |
+| Richie | Kevin Chinn | Understudy/Swing |
+| Richie | Reggie Phoenix | Understudy/Swing |
+| Richie | Roscoe Gilliam | Understudy/Swing |
+| Sheila | Candace Tovar | Understudy/Swing |
+| Sheila | Marcia Lynn Watkins | Understudy/Swing |
+| Sheila, Cassie, Kristine | Cynthia Fleming | Understudy/Swing |
+| Sheila, Judy, Kristine | Diane Duncan | Understudy/Swing |
+| Sheila, Judy, Kristine | Paula Leggett | Understudy/Swing |
+| Sheila, Kristine, Judy | Jannet Horsley | Understudy/Swing |
+| Val, Judy | Pamela Ann Wilson | Understudy/Swing |
+| Val, Kristine | Julie Tussey | Understudy/Swing |
+| Val, Kristine, Judy | Julie Pars | Understudy/Swing |
+| Val, Kristine, Maggie, Connie | Betty Lynd | Understudy/Swing |
+| Val, Sheila, Judy | Niki Harris | Understudy/Swing |
 | Zach | Clive Clerk | Understudy/Swing |
+| Zach | David Thomé | Understudy/Swing |
+| Zach | Anthony Inneo | Understudy/Swing |
+| Zach | Kevin Neil McCready | Understudy/Swing |
+| Zach | Michael Danek | Understudy/Swing |
+| Zach | Noel Craig | Understudy/Swing |
+| Zach | James Warren | Understudy/Swing |
+| Zach, Al, Don | Dennis Parlato | Understudy/Swing |
+| Zach, Don, Larry | Tim Millett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3711,10 +4315,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jerry Goldberg, Vincent Fanuele |
+| Composer | Marvin Hamlisch |
+| Lyricist | Edward Kleban |
 | Music Orchestrations | Bill Byers, Jonathan Tunick |
+| Music orchestrated by | Bill Byers, Hershy Kay, Jonathan Tunick |
 | Musical Director | Donald Pippin, Jerry Goldberg, Robert Rogers |
 | Orchestrator | Hershy Kay |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | associate conductor | Jerry Goldberg |
 | composer | Marvin Hamlisch |
 | lyricist | Edward Kleban |
@@ -3725,8 +4333,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographers | Baayork Lee |
 | Casting Director for NYSF | Rosemarie Tichler |
-| Choreographer | Michael Bennett |
+| Choreographer | Bob Avian, Michael Bennett |
 | Co-Choreographer | Bob Avian |
 | Director | Michael Bennett |
 | Technical Director for the NYSF | Mervyn Haines Jr. |
@@ -3738,9 +4347,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Designer | Tharon Musser |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | Robin Wagner |
@@ -3751,9 +4363,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
+| Consultant to the Producer | Novella Nelson |
 | Executive Producer of NYSF | Jason Steven Cohen |
 | Original Producer | New York Shakespeare Festival |
-| Producer | Joseph Papp |
+| Producer | Joseph Papp, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | executive producer of nysf | Jason Steven Cohen |
 | producer | Joseph Papp |
@@ -3764,8 +4377,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, Serino Coyne, The Blaine Thompson Agency |
+| Advertising | Don Josephson, Serino Coyne, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Scott Allen |
+| Assistant to the General Manager | Sally Campbell |
 | Associate General Manager for NYSF | Susan Sampliner |
 | Company Manager | Bob MacDonald, Bob Reilly, Mitchell Weiss, Patricia Carney, Susan Sampliner |
 | General Manager for NYSF | Bob MacDonald, Robert Kamlot |
@@ -3798,9 +4412,9 @@ No guest appearances recorded.
 | Harp | Bernice Horowitz |
 | Keyboards | Fran Liebergall, Nicholas Archer |
 | Percussion | Benjamin Herman |
-| Reeds | Andrew Sterman, Buzz Brauner, Joseph Maggio, Kenneth Dybisz, Marvin Roth, Norman Wells |
+| Reeds | Andrew Sterman, Buzz Brauner, Joseph Maggio, Kenneth Dybisz, Marvin Roth, Norman Wells, Stanley Brauner |
 | Trombone | Gordon Early Anderson, Vincent Forchetti |
-| Trumpet | Al Mattaliano, John Frosk, Robert Millikan |
+| Trumpet | Al Mattaliano, Bob Millikan, John Frosk, Robert Millikan |
 | Upright Bass | Jaime Austria |
 | bass guitar | Roland Wilson |
 | bass trombone | Blaise Turi |
@@ -3932,6 +4546,7 @@ Zach calls Paul San Marco, who has been reluctant to share his past, onstage for
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Chorus Line](https://en.wikipedia.org/wiki/A_Chorus_Line) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-chorus-line-broadway-sam-s-shubert-theatre-1975): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-chorus-line-3752): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

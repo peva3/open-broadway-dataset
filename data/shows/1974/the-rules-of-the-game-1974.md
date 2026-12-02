@@ -239,6 +239,22 @@ people:
       role: "Hairstyles designed"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Higgins"
+      person_id: "25689"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hairstyles designed by"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,6 +302,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Bill Evans"
       person_id: "11120"
+    - role: "Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -447,9 +466,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Hairstyles designed | Lyn Quiyou |
+| Hairstyles designed by | Lyn Quiyou |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Douglas Higgins |
+| Scenic Designer | Douglas Higgins |
 | costume designer | Nancy Potts |
 | lighting designer | Ken Billington |
 | scenic designer | Douglas Higgins |
@@ -469,6 +492,7 @@ No music credits recorded.
 | Casting | Donna Sontheimer |
 | General Manager | Marilyn S Miller |
 | Press | Mary Bryant |
+| Press Representative | Mary Bryant |
 | Production Stage Manager | Robert Beard |
 | Stage Manager | Elisabeth Seley, Jonathan Penzner |
 | assistant press representative | Bill Evans |
@@ -524,4 +548,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rules of the Game (play)](https://en.wikipedia.org/wiki/The_Rules_of_the_Game_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-rules-of-the-game-3504): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -241,6 +241,26 @@ people:
       role: "Associate Scenic Design"
       name: "Mark Nayden"
       person_id: "74747"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ashley Martin Davis"
+      person_id: "7484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joan Bergin"
+      person_id: "55828"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer (in association with)"
       name: "Joseph Harris"
@@ -291,6 +311,15 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Company Manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "Press Representative"
+      name: "Miller Wright"
+      person_id: "ibdbp-millerwright"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -475,10 +504,15 @@ No music credits recorded.
 | --- | --- |
 | Associate Scenic Design | Mark Nayden |
 | Costume Design | Joan Bergin |
+| Costume Designer | Joan Bergin |
 | Hair Design | Robert Fama |
+| Hair Designer | Robert Fama |
 | Lighting Design | Chris Parry |
+| Lighting Designer | Chris Parry |
 | Scenic Design | Ashley Martin Davis |
+| Scenic Designer | Ashley Martin Davis |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | associate scenic designer | Mark Nayden |
 | costume designer | Joan Bergin |
 | hair designer | Robert Fama |
@@ -500,11 +534,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Hughes / Moss Casting |
-| Company Manager | Kathy Lowe |
+| Company Manager | Kathleen Lowe, Kathy Lowe |
 | General Manager | Joseph Harris |
-| Press Representative | Shirley+Herz+Associates |
+| Press Representative | Miller Wright, Shirley+Herz+Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -578,5 +612,6 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Translations (play)](https://en.wikipedia.org/wiki/Translations_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/translations-plymouth-theatre-vault-0000009554): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/translations-4289): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

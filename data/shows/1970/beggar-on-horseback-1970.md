@@ -430,6 +430,14 @@ people:
       role: "Incidental Music"
       name: "John Lahr"
       person_id: "57940"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stanley Silverman"
+      person_id: "100953"
+    - department: "music"
+      role: "Incidental music by"
+      name: "John Lahr"
+      person_id: "57940"
     - department: "writing"
       role: "playwright"
       name: "George S Kaufman"
@@ -466,6 +474,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Annals"
+      person_id: "78419"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -473,6 +493,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "Production Stage Manager"
       name: "Tim Ward"
@@ -651,6 +674,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Lahr, Stanley Silverman |
+| Incidental music by | John Lahr, Stanley Silverman |
 | Musical Director | Abba Bogin |
 | composer (incidental music) | Stanley Silverman |
 
@@ -666,15 +690,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Annals |
+| Costume Designer | Michael Annals |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Michael Annals |
+| Scenic Designer | Michael Annals |
 | costume designer | Michael Annals |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -726,3 +753,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beggar on Horseback](https://en.wikipedia.org/wiki/Beggar_on_Horseback) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/beggar-on-horseback-3080): opening-night credits, orchestra and understudies.

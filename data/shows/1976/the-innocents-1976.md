@@ -125,6 +125,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Miles"
+      performer: "Toby Parker"
+      person_id: "105193"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -134,6 +140,10 @@ people:
       person_id: "43668"
     - department: "music"
       role: "Incidental Music"
+      name: "Harrison Birtwistle"
+      person_id: "43668"
+    - department: "music"
+      role: "Incidental music by"
       name: "Harrison Birtwistle"
       person_id: "43668"
     - department: "writing"
@@ -184,6 +194,18 @@ people:
       role: "Associate Lighting Design"
       name: "Jane Reisman"
       person_id: "52726"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "Rose Teed"
@@ -246,6 +268,9 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,10 +353,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -381,6 +406,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Flora | Shelley Bruce | Understudy/Swing |
 | Miles | Timothy Britten Parker | Understudy/Swing |
+| Miles | Toby Parker | Understudy/Swing |
 | Miss Jessel; Mrs. Grose | Jane Groves | Understudy/Swing |
 | Peter Quint | Paul Forste | Understudy/Swing |
 
@@ -397,6 +423,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Harrison Birtwistle |
+| Incidental music by | Harrison Birtwistle |
 | composer (incidental music) | Harrison Birtwistle |
 
 ## Direction and Choreography
@@ -412,8 +439,11 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | Jane Reisman |
 | Costume Design | Deirdre Clancy |
+| Costume Designer | Deirdre Clancy |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | associate lighting designer | Jane Reisman |
 | costume designer | Deirdre Clancy |
 | lighting designer | Neil Peter Jampolis |
@@ -430,7 +460,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Assistant Stage Manager | Dino Laudicina, Paul Forste |
 | Casting | Dick Miller, John Handy |
 | Company Manager | Maurice Schaded |
@@ -499,5 +529,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-innocents-3869): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

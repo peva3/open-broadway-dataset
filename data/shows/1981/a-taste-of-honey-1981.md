@@ -132,6 +132,22 @@ people:
       role: "Sound Design"
       name: "Philip Campanella"
       person_id: "89678"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Roger Mooney"
+      person_id: "95431"
+    - department: "design"
+      role: "Costume Designer"
+      name: "A Christina Giannini"
+      person_id: "150"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert W Mogel"
+      person_id: "94946"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Philip Campanella"
+      person_id: "89678"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -139,6 +155,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -170,6 +189,9 @@ people:
     - role: "General Press Representative"
       name: "Susan Bloch &amp; Company"
       person_id: "pbp-susanblochampcompany"
+    - role: "General Press Representative"
+      name: "Susan Bloch & Company"
+      person_id: "ibdbp-susanblochcompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -302,10 +324,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -381,9 +403,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | A Christina Giannini |
+| Costume Designer | A Christina Giannini |
 | Lighting Design | Robert W Mogel |
+| Lighting Designer | Robert W Mogel |
 | Scenic Design | Roger Mooney |
+| Scenic Designer | Roger Mooney |
 | Sound Design | Philip Campanella |
+| Sound Designer | Philip Campanella |
 | costume designer | A Christina Giannini |
 | lighting designer | Robert W Mogel |
 | scenic designer | Roger Mooney |
@@ -393,7 +419,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -403,7 +429,7 @@ No music credits recorded.
 | Assistant Stage Manager | Clarence Sims II |
 | Company Manager | Mark Johnson |
 | General Manager | Paul B Berkowsky |
-| General Press Representative | Susan Bloch &amp; Company |
+| General Press Representative | Susan Bloch & Company, Susan Bloch &amp; Company |
 | Production Stage Manager | Howard Kolins |
 | assistant stage manager | Clarence Sims II |
 | company manager | Mark Johnson |
@@ -468,5 +494,6 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Taste of Honey](https://en.wikipedia.org/wiki/A_Taste_of_Honey) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-taste-of-honey-4124): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

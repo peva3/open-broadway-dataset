@@ -1103,7 +1103,7 @@ people:
       chair: null
     - instrument: "Violin"
       performer: "Susan Lorentsen"
-      person_id: "pbp-susanlorentsen"
+      person_id: "ibdbp-susanlorentsen"
       chair: null
     - instrument: "Violin"
       performer: "Heidi Stubner"
@@ -1147,7 +1147,7 @@ people:
       chair: null
     - instrument: "Woodwinds"
       performer: "Ethan Bauch"
-      person_id: "pbp-ethanbauch"
+      person_id: "ibdbp-ethanbauch"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1788,10 +1788,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

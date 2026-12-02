@@ -131,6 +131,9 @@ people:
     - role: "Advertising"
       name: "Jon Bierman"
       person_id: "59010"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -292,7 +295,7 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
 | General Manager | 101 Productions, Ltd. |
-| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Rick Miramontez |
+| Press Representative | Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Richard Kornberg +Associates, Rick Miramontez |
 | advertising | Grey Entertainment & Media |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | press representative | Don Summa |
@@ -356,4 +359,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/david-copperfield-dreams-and-nightmares-martin-beck-theatre-vault-0000008214): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/david-copperfield-dreams-and-nightmares-5140): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

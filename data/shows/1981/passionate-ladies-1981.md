@@ -69,6 +69,10 @@ people:
       role: "Wig Design"
       name: "Don Hill"
       person_id: "23991"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Don Hill"
+      person_id: "23991"
   producers:
     - role: "associate producer"
       name: "Andrea Shapiro"
@@ -116,6 +120,9 @@ people:
     - role: "Advertising"
       name: "Interart"
       person_id: "pbp-interart"
+    - role: "Advertising"
+      name: "Interart Marketing & Advertising"
+      person_id: "ibdbp-interartmarketingadvertising"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -234,6 +241,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Wig Design | Don Hill |
+| Wig Designer | Don Hill |
 | wig designer | Don Hill |
 
 ## Producing and Management
@@ -249,7 +257,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Betty Valdes, Interart, Michael DeLuise |
+| Advertising | Betty Valdes, Interart, Interart Marketing & Advertising, Michael DeLuise |
 | Assistant Stage Manager | John Handy |
 | General Manager | Sherman Gross |
 | General Press Representative | Jeffrey Richards Associates |
@@ -302,3 +310,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/passionate-ladies-4115): opening-night credits, orchestra and understudies.

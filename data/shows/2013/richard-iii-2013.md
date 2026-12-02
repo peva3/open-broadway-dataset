@@ -290,12 +290,20 @@ people:
       role: "composer (original music)"
       name: "Claire van+Kampen"
       person_id: "18437"
+    - department: "music"
+      role: "Composer"
+      name: "Claire van+Kampen"
+      person_id: "18437"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -358,6 +366,14 @@ people:
       role: "Assistant Lighting Designer"
       name: "Caroline Chao"
       person_id: "14905"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stan Pressner"
+      person_id: "100804"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
   producers:
     - role: "producer (original)"
       name: "Shakespeare's+Globe"
@@ -416,6 +432,12 @@ people:
     - role: "Originating Producer"
       name: "Shakespeare's+Globe"
       person_id: "99461"
+    - role: "Producer"
+      name: "Glass Half Full Productions/Just For Laughs Theatricals"
+      person_id: "ibdbp-glasshalffullproductionsjustforlaughstheatricals"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -480,6 +502,27 @@ people:
     - role: "Production Stage Manager"
       name: "Jill Cordle"
       person_id: "55376"
+    - role: "UK Production Manager"
+      name: "Paul Russell"
+      person_id: "87959"
+    - role: "UK Casting"
+      name: "Charlotte Bevan"
+      person_id: "17265"
+    - role: "US Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra:
     - instrument: "tenor sackbut, bass sackbut, tenor recorder"
       performer: "Edward Hilton"
@@ -508,6 +551,10 @@ people:
     - instrument: "Tenor Sackbut, Bass Sackbut, Recorders"
       performer: "Erik Schmalz"
       person_id: "pbp-erikschmalz"
+      chair: null
+    - instrument: "Tenor Sackbut, Bass Sackbut, Tenor Recorder"
+      performer: "Edward Hilton"
+      person_id: "27973"
       chair: null
   replacements: []
   guest_appearances: []
@@ -592,10 +639,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -689,6 +736,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Claire van+Kampen |
 | composer (original music) | Claire van+Kampen |
 
 ## Direction and Choreography
@@ -709,9 +757,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Caroline Chao |
 | Assistant Lighting Designer | Caroline Chao |
 | Designer | Jenny Tiramani |
 | Lighting Design | Stan Pressner |
+| Lighting Designer | Stan Pressner |
 | assistant lighting designer | Caroline Chao |
 | costume designer | Jenny Tiramani |
 | lighting designer | Stan Pressner |
@@ -721,7 +771,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Originating Producer | Shakespeare's+Globe |
-| Producer | 1001 Nights Productions, Glass Half Full Productions, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link |
+| Producer | 1001 Nights Productions, Glass Half Full Productions, Glass Half Full Productions/Just For Laughs Theatricals, Jane Bergère, Just+For+Laughs+Theatricals, Max Cooper, Norman Tulchin, Paula Marie Black, Robert G Bartner, Roger Berlind, Rupert Gavin, Scott Landis, Shakespeare Globe Centre USA, Shakespeare Road Productions, Sonia Friedman Productions, Stephanie P McClelland, Tanya Link, TulchinBartner Productions |
 | producer | TulchinBartner Productions |
 | producer (original) | Shakespeare's+Globe |
 
@@ -729,13 +779,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Company Manager | Lizbeth Cone |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Jim Byk, Kelly Guiod |
+| Marketing | SPOTCo, Inc. |
+| Press Associate | Jim Byk |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jim Byk, Kelly Guiod |
 | Production Stage Manager | Arthur Gaffin, Jill Cordle |
 | Stage Manager | Bryan Paterson, Lee Micklin |
-| US Casting | Jim Carnahan |
+| UK Casting | Charlotte Bevan |
+| UK Production Manager | Paul Russell |
+| US Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | advertising | Inc. Spotco |
 | casting (uk) | Charlotte Bevan |
 | casting (us) | Jim Carnahan C.S.A. |
@@ -755,6 +810,7 @@ No guest appearances recorded.
 | Drum, Tambourine, Baroque Timpani | Samuel Budish |
 | Shawms, Curtal, Rauschpfeife, Recorders, Pipe and Tabor, Natural Trumpet, Bagpipes | Nicholas Perry |
 | Tenor Sackbut, Bass Sackbut, Recorders | Edward Hilton, Erik Schmalz |
+| Tenor Sackbut, Bass Sackbut, Tenor Recorder | Edward Hilton |
 | drum, tambourine, baroque timpani | Samuel Budish |
 | tenor sackbut, bass sackbut, tenor recorder | Edward Hilton |
 
@@ -826,5 +882,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Richard III (play)](https://en.wikipedia.org/wiki/Richard_III_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/richard-iii-belasco-theatre-vault-0000014024): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/richard-iii-494850): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

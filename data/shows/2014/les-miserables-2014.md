@@ -749,6 +749,168 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eponine"
+      performer: "Erin Clemons"
+      person_id: "31371"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Cosette, Young Eponine"
+      performer: "Mia Sinclair Jenness"
+      person_id: "78385"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Richard Barth"
+      person_id: "pbp-richardbarth"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Siri Howard"
+      person_id: "100357"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andrew Love"
+      person_id: "pbp-andrewlove"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matt McMahan"
+      person_id: "pbp-mattmcmahan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ashley Dawn Mortensen"
+      person_id: "pbp-ashleydawnmortensen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alan Shaw"
+      person_id: "pbp-alanshaw"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "Briana Carlson Goodman"
+      person_id: "12976"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "J. Michael Finley"
+      person_id: "ibdbp-jmichaelfinley"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Lucia Giannetta"
+      person_id: "69757"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Eponine, Young Cosette"
+      performer: "Danielle Gordon"
+      person_id: "pbp-daniellegordon"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Devin Ilaw"
+      person_id: "23201"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Kyle Jean-Baptiste"
+      person_id: "pbp-kylejeanbaptiste"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Brittney Johnson"
+      person_id: "13033"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Thénardier"
+      performer: "Beth Kirkpatrick"
+      person_id: "pbp-bethkirkpatrick"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Eponine, Young Cosette"
+      performer: "Eleanor Koski"
+      person_id: "pbp-eleanorkoski"
+      covers: null
+      start: null
+      end: null
+    - character: "Grantaire, Bamatabois, Thénardier"
+      performer: "Joshua Morgan"
+      person_id: "60365"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier, Bamatabois, Grantaire"
+      performer: "Tyler Murree"
+      person_id: "pbp-tylermurree"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Desi Oakley"
+      person_id: "23164"
+      covers: null
+      start: null
+      end: null
+    - character: "Fantine"
+      performer: "Megan Osterhaus"
+      person_id: "77969"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean Valjean"
+      performer: "Will Ray"
+      person_id: "pbp-willray"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Matt Rosell"
+      person_id: "pbp-mattrosell"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine, Fantine"
+      performer: "Hannah Shankman"
+      person_id: "43076"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Cosette, Young Eponine"
+      performer: "Brooklyn Shuck"
+      person_id: "13082"
+      covers: null
+      start: null
+      end: null
+    - character: "Thénardier, Javert"
+      performer: "Joseph Spieldenner"
+      person_id: "pbp-josephspieldenner"
+      covers: null
+      start: null
+      end: null
+    - character: "Eponine"
+      performer: "EJ Zimmerman"
+      person_id: "pbp-ejzimmerman"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -832,6 +994,30 @@ people:
       role: "Musical Supervisor"
       name: "Stephen Brooker"
       person_id: "101213"
+    - department: "music"
+      role: "Lyricist"
+      name: "Herbert Kretzmer"
+      person_id: "46650"
+    - department: "music"
+      role: "Original Orchestrations by"
+      name: "John Cameron"
+      person_id: "57064"
+    - department: "music"
+      role: "New Orchestrations by"
+      name: "Christopher Jahnke"
+      person_id: "18099"
+    - department: "music"
+      role: "New Orchestrations by"
+      name: "Stephen Metcalfe"
+      person_id: "101347"
+    - department: "music"
+      role: "New Orchestrations by"
+      name: "Stephen Brooker"
+      person_id: "101213"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark C. Mitchell"
+      person_id: "ibdbp-markcmitchell"
     - department: "writing"
       role: "bookwriter (original french text)"
       name: "Jean Marc Natel"
@@ -848,6 +1034,10 @@ people:
       role: "Adaptation"
       name: "John Caird"
       person_id: "57058"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alain Boublil"
+      person_id: "1729"
     - department: "direction"
       role: "musical staging"
       name: "Geoffrey Garratt"
@@ -968,6 +1158,58 @@ people:
       role: "Assistant Costume Designer"
       name: "Travis Chinick"
       person_id: "pbp-travischinick"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mick Potter"
+      person_id: "79472"
+    - department: "design"
+      role: "Projections realized by"
+      name: "Fifty-Nine Productions"
+      person_id: "ibdbp-fiftynineproductions"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Luc Verschueren"
+      person_id: "69730"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Helen Toth"
+      person_id: "pbp-helentoth"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Adam Fisher"
+      person_id: "pbp-adamfisher"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Susan Corrado"
+      person_id: "pbp-susancorrado"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Travis Chinick"
+      person_id: "pbp-travischinick"
   producers:
     - role: "producer"
       name: "Cameron Mackintosh"
@@ -1072,6 +1314,21 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Company Manager"
+      name: "David Ehle"
+      person_id: "ibdbp-davidehle"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Website & Interactive Marketing Associate"
+      name: "Brian DeVito"
+      person_id: "pbp-briandevito"
+    - role: "Website & Interactive Marketing Associate"
+      name: "Whitney Creighton"
+      person_id: "ibdbp-whitneycreighton"
+    - role: "Website & Interactive Marketing Associate"
+      name: "Crystal Chase"
+      person_id: "ibdbp-crystalchase"
   orchestra:
     - instrument: "Keyboards"
       performer: "Mark Mitchell"
@@ -1172,6 +1429,22 @@ people:
     - instrument: "Violin"
       performer: "Rieko Kawabata"
       person_id: "pbp-riekokawabata"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Dan Urness"
+      person_id: "20761"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mark C. Mitchell"
+      person_id: "ibdbp-markcmitchell"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Danny Percefull"
+      person_id: "pbp-dannypercefull"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2225,10 +2498,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2358,24 +2631,51 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cosette | Melissa Mitchell | Understudy/Swing |
 | Enjolras | Jason Forbach | Understudy/Swing |
 | Enjolras | Max Quinlan | Understudy/Swing |
+| Eponine | Briana Carlson Goodman | Understudy/Swing |
+| Eponine | Erin Clemons | Understudy/Swing |
+| Eponine | EJ Zimmerman | Understudy/Swing |
+| Eponine, Fantine | Hannah Shankman | Understudy/Swing |
 | Factory Foreman; Bamatabois | Andrew Kober | Understudy/Swing |
 | Factory Girl | Natalie Charle Ellis | Understudy/Swing |
 | Fantine | Betsy Morgan | Understudy/Swing |
+| Fantine | Brittney Johnson | Understudy/Swing |
+| Fantine | Desi Oakley | Understudy/Swing |
+| Fantine | Megan Osterhaus | Understudy/Swing |
 | Fantine; Éponine | Melissa O’Neil | Understudy/Swing |
+| Grantaire, Bamatabois, Thénardier | Joshua Morgan | Understudy/Swing |
 | Javert; Grantaire | Adam Monley | Understudy/Swing |
 | Jean Valjean | Aaron Walpole | Understudy/Swing |
+| Jean Valjean | J. Michael Finley | Understudy/Swing |
+| Jean Valjean | Kyle Jean-Baptiste | Understudy/Swing |
+| Jean Valjean | Will Ray | Understudy/Swing |
 | Jean Valjean; Javert | Nathaniel Hackmann | Understudy/Swing |
 | Madame Thénardier | Christianne Tisdale | Understudy/Swing |
 | Madame Thénardier | Emily Cramer | Understudy/Swing |
+| Madame Thénardier | Lucia Giannetta | Understudy/Swing |
+| Madame Thénardier | Beth Kirkpatrick | Understudy/Swing |
 | Marius | Chris McCarrell | Understudy/Swing |
+| Marius | Devin Ilaw | Understudy/Swing |
 | Marius | Arbender J Robinson | Understudy/Swing |
+| Marius | Matt Rosell | Understudy/Swing |
 | Swing | Cathryn Basile | Understudy/Swing |
 | Swing | John Brink | Understudy/Swing |
 | Swing; Bamatabois | Weston Wells Olson | Understudy/Swing |
 | Swing; Bamatabois; Grantaire | Ben Gunderson | Understudy/Swing |
 | Swing; Factory Girl | Rachel Rincione | Understudy/Swing |
+| Thénardier, Bamatabois, Grantaire | Tyler Murree | Understudy/Swing |
+| Thénardier, Javert | Joseph Spieldenner | Understudy/Swing |
 | Thénardier; Bishop of Digne | John Rapson | Understudy/Swing |
 | Thénardier; Grantaire | Dennis Moench | Understudy/Swing |
+| Understudy/Swing | Siri Howard | Understudy/Swing |
+| Understudy/Swing | Alan Shaw | Understudy/Swing |
+| Understudy/Swing | Andrew Love | Understudy/Swing |
+| Understudy/Swing | Ashley Dawn Mortensen | Understudy/Swing |
+| Understudy/Swing | Matt McMahan | Understudy/Swing |
+| Understudy/Swing | Richard Barth | Understudy/Swing |
+| Young Cosette, Young Eponine | Brooklyn Shuck | Understudy/Swing |
+| Young Cosette, Young Eponine | Mia Sinclair Jenness | Understudy/Swing |
+| Young Eponine, Young Cosette | Danielle Gordon | Understudy/Swing |
+| Young Eponine, Young Cosette | Eleanor Koski | Understudy/Swing |
 | Éponine | Erin Elizabeth Clemons | Understudy/Swing |
 
 ## Cast Replacements
@@ -2439,12 +2739,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Brian Hertz, Danny Percefull, Will Curry |
-| Associate Conductor | Danny Percefull, Eric Ebbenga, Mark Mitchell |
+| Associate Conductor | Danny Percefull, Eric Ebbenga, Mark C. Mitchell, Mark Mitchell |
 | Conductor | Danny Percefull, James Lowe, Mark Mitchell |
+| Lyricist | Herbert Kretzmer |
 | Musical Director | James Lowe |
 | Musical Supervisor | Stephen Brooker |
 | New Orchestrations | Christopher Jahnke, Stephen Brooker, Stephen Metcalfe |
+| New Orchestrations by | Christopher Jahnke, Stephen Brooker, Stephen Metcalfe |
 | Original Orchestrations | John Cameron |
+| Original Orchestrations by | John Cameron |
 | additional orchestrations | Stephen Metcalfe |
 | composer | Claude Michel Schonberg |
 | lyricist | Herbert Kretzmer |
@@ -2467,17 +2770,28 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Travis Chinick |
 | Assistant Costume Designer | Travis Chinick |
+| Associate Costume Design | Helen Toth |
 | Associate Costume Designer | Helen Toth |
 | Associate Hair & Wig Designer | Susan Corrado |
+| Associate Hair and Wig Design | Susan Corrado |
+| Associate Lighting Design | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
+| Associate Scenic Design | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
+| Associate Sound Design | Adam Fisher |
 | Associate Sound Designer | Adam Fisher |
 | Costume Design | Andreane Neofitou, Christine Rowland |
+| Costume Designer | Andreane Neofitou, Christine Rowland |
 | Hair & Wig Design | Campbell Young Associates, Luc Verschueren |
+| Hair and Wig Design by | Campbell Young Associates, Luc Verschueren |
 | Lighting Design | Paule Constable |
+| Lighting Designer | Paule Constable |
 | Projections Realization | 59 Studio |
+| Projections realized by | Fifty-Nine Productions |
 | Sound Design | Mick Potter |
+| Sound Designer | Mick Potter |
 | UK Associate Costume Designer | Roxanne Armstrong |
 | costume designer | Andreane Neofitou |
 | costume designer (additional costumes) | Christine Rowland |
@@ -2504,8 +2818,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Anne McPherson, Davin De Santis, Jason J Carroll, Libby Unsworth, Michelle Heller, Trey Johnson |
 | Associate Company Manager | Laura Eichholz |
 | Associate Production Manager | Ana Rose Greene |
-| Casting | Eric Woodall, The TRC Company |
-| Company Manager | Dave Ehle |
+| Casting | Eric Woodall, Tara Rubin Casting, The TRC Company |
+| Company Manager | Dave Ehle, David Ehle |
 | General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | The Publicity Office |
 | Marketing | AKA, Type A Marketing |
@@ -2514,6 +2828,7 @@ No guest appearances recorded.
 | Production Stage Manager | Davin De Santis, Trinity Wheeler |
 | Stage Manager | Davin De Santis, Mary Kathryn Flynt, Michelle Heller |
 | Website & Interactive Marketing | Serino Coyne |
+| Website & Interactive Marketing Associate | Brian DeVito, Crystal Chase, Whitney Creighton |
 | general manager | Foresight Theatrical |
 
 ## Orchestra
@@ -2521,14 +2836,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Jeffrey Carney |
-| Bass Trombone/Tuba | Jeffrey Nelson |
+| Bass Trombone/Tuba | Jeff Nelson, Jeffrey Nelson |
 | Cello | Laura Bontrager, Summer Boggess |
 | French Horn | Chris Komer, Eric Reed, Lawrence DiBello, Patrick Pridemore |
+| Keyboard | Danny Percefull, Mark C. Mitchell |
 | Keyboard Programmer | Stuart Andrews |
 | Keyboards | Brian Hertz, Danny Percefull, Eric Ebbenga, Mark Mitchell |
 | Percussion/Drums | Wilson Torres |
 | Reeds | Keith Bonner, Lynne Cohen, Pavel Vinnitsky |
-| Trumpet/Flugelhorn | Daniel Urness |
+| Trumpet/Flugelhorn | Dan Urness, Daniel Urness |
 | Viola | Carla Fabiani, David Blinn, David Creswell, Will Curry |
 | Violin | Karl Kawahara, Maria Kistner Conti, Rieko Kawabata |
 
@@ -2618,6 +2934,7 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/les-miserables-494837): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

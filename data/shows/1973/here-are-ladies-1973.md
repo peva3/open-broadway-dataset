@@ -41,6 +41,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music by"
+      name: "Sean O'Riada"
+      person_id: "ibdbp-seanoriada"
     - department: "direction"
       role: "director"
       name: "Sean Kenny"
@@ -61,6 +65,10 @@ people:
       role: "Scenic Design"
       name: "Sean Kenny"
       person_id: "99145"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -68,7 +76,13 @@ people:
     - role: "Producer"
       name: "Circle in the Square"
       person_id: "pbp-circleinthesquare"
-  crew: []
+  crew:
+    - role: "Production Stage Manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -126,7 +140,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -188,7 +201,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental music by | Sean O'Riada |
 
 ## Direction and Choreography
 
@@ -204,6 +219,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Sean Kenny |
+| Scenic Designer | Sean Kenny |
 
 ## Producing and Management
 
@@ -214,7 +230,10 @@ No music credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | Leo Stern |
+| Production Stage Manager | Robert Kellogg |
 
 ## Orchestra
 
@@ -250,7 +269,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -261,4 +279,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/here-are-ladies-3187): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

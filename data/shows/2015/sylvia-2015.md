@@ -269,7 +269,7 @@ people:
       person_id: "1973"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Dan Fortune"
       person_id: "pbp-danfortune"

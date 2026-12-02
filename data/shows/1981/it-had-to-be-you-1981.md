@@ -51,6 +51,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Off-Stage Voice Recorded voice only"
+      performer: "Robert Alto"
+      person_id: "ibdbp-robertalto"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -111,6 +118,30 @@ people:
       role: "Sound Design"
       name: "Peter Fitzgerald"
       person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence King"
+      person_id: "65331"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "John Richardson"
+      person_id: "58433"
   producers:
     - role: "associate producer"
       name: "Iris W Keitel"
@@ -167,6 +198,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -251,6 +285,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Freddie Rosco | George Spelvin |
+| Off-Stage Voice Recorded voice only | Robert Alto |
 | Theda Blau | Renée Taylor |
 | Vito Pignoli | Joseph Bologna |
 
@@ -284,9 +319,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
+| Make-up Designer | John Richardson |
 | Scenic Design | Lawrence S King, Michael Yeargan |
+| Scenic Designer | Lawrence King, Michael Yeargan |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Carrie F Robbins |
 | lighting designer | Roger Morgan |
 | scenic designer | Michael Yeargan |
@@ -305,7 +345,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | Robb Lady |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Solters / Roskin / Friedman, Inc. |
@@ -364,3 +404,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/it-had-to-be-you-4118): opening-night credits, orchestra and understudies.

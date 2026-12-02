@@ -94,6 +94,14 @@ people:
       role: "Sound Design"
       name: "Robert Kerzman"
       person_id: "94346"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Maurice Giraud"
+      person_id: "77152"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
   producers:
     - role: "producer"
       name: "Lévon Sayan"
@@ -138,6 +146,12 @@ people:
     - role: "Advertising"
       name: "Concerts on the Green Advertising"
       person_id: "19419"
+    - role: "Mr. Aznavour's Wardrobe by"
+      name: "Ted Lapidus Boutiques Haute Couture, Paris"
+      person_id: "ibdbp-tedlapidusboutiqueshautecoutureparis"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -258,7 +272,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Maurice Giraud |
+| Lighting Designer | Maurice Giraud |
 | Sound Design | Robert Kerzman |
+| Sound Designer | Robert Kerzman |
 | lighting designer | Maurice Giraud |
 | poster designer | Joe Eula |
 | sound designer | Robert Kerzman |
@@ -275,8 +291,9 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Concerts on the Green Advertising |
-| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Milly Schoenbaum, Solters / Roskin / Friedman, Inc., Warren Knowlton |
+| Mr. Aznavour's Wardrobe by | Ted Lapidus Boutiques Haute Couture, Paris |
 | advertising | Concerts on the Green Advertising |
 | general manager | Gary Gunas |
 | general press representative | Milly Schoenbaum |
@@ -327,3 +344,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aznavour-13053): opening-night credits, orchestra and understudies.

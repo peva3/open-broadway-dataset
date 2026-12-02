@@ -186,6 +186,10 @@ people:
       role: "Music Orchestrations"
       name: "Gary William Friedman"
       person_id: "37785"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gary William Friedman"
+      person_id: "37785"
     - department: "writing"
       role: "playwright"
       name: "Lorraine Hansberry"
@@ -234,6 +238,18 @@ people:
       role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "associate producer"
       name: "Robert Nemiroff"
@@ -269,6 +285,9 @@ people:
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
+    - role: "Production Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -416,6 +435,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Orchestrations | Gary William Friedman |
+| Music orchestrated by | Gary William Friedman |
 | Musical Director | Mack Schlefer |
 | music arranger | Gary William Friedman |
 | musical director | Mack Schlefer |
@@ -433,8 +453,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Richard Nelson |
 | scenic designer | William Ritman |
@@ -453,7 +476,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Max Eisen, Milly Schoenbaum |
-| Production Manager | Bruce A Hoover |
+| Production Manager | Bruce A Hoover, Bruce Hoover |
 | Stage Manager | Richard Foltz |
 | press representative | Milly Schoenbaum |
 | production manager | Bruce Hoover |
@@ -514,4 +537,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sign in Sidney Brustein's Window](https://en.wikipedia.org/wiki/The_Sign_in_Sidney_Brustein%27s_Window) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-sign-in-sidney-brusteins-window-longacre-theatre-vault-0000006897): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-sign-in-sidney-brusteins-window-3638): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

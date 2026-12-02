@@ -51,6 +51,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Introduction"
+      performer: "Alice"
+      person_id: "ibdbp-alice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Yona"
+      person_id: "ibdbp-yona"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -63,6 +77,14 @@ people:
       role: "musical director"
       name: "Itzchak Graziani"
       person_id: "49078"
+    - department: "music"
+      role: "Musical Director"
+      name: "Itzchak Graziani"
+      person_id: "49078"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Ami Gilad"
+      person_id: "4308"
     - department: "direction"
       role: "assistant director"
       name: "Gavri Levi"
@@ -71,6 +93,18 @@ people:
       role: "director"
       name: "Jonathan Karmon"
       person_id: "59153"
+    - department: "direction"
+      role: "Director"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jonathan Karmon"
+      person_id: "59153"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gavri Levi"
+      person_id: "37819"
     - department: "design"
       role: "costume designer"
       name: "Hovav Kruvi"
@@ -79,15 +113,32 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hovav Kruvi"
+      person_id: "47341"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Guber, Ford & Gross"
+      person_id: "ibdbp-guberfordgross"
   crew:
     - role: "production stage manager"
       name: "John Actman"
       person_id: "56735"
     - role: "press representative"
+      name: "Saul Richman"
+      person_id: "98874"
+    - role: "Production Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Press Representative"
       name: "Saul Richman"
       person_id: "98874"
   orchestra: []
@@ -191,9 +242,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Introduction | Alice |
 | Performer | Geula Gill |
 | Performer | Helena Hendel |
 | Performer | Karmon Histadruth Ballet |
+| Performer | Yona |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -213,6 +266,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Ami Gilad |
+| Musical Director | Itzchak Graziani |
 | assistant conductor | Ami Gilad |
 | musical director | Itzchak Graziani |
 
@@ -220,6 +275,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Gavri Levi |
+| Choreographer | Jonathan Karmon |
+| Director | Jonathan Karmon |
 | assistant director | Gavri Levi |
 | director | Jonathan Karmon |
 
@@ -227,6 +285,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Hovav Kruvi |
+| Lighting Designer | Jules Fisher |
 | costume designer | Hovav Kruvi |
 | lighting designer | Jules Fisher |
 
@@ -234,12 +294,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Guber, Ford & Gross |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Saul Richman |
+| Production Stage Manager | John Actman |
 | press representative | Saul Richman |
 | production stage manager | John Actman |
 
@@ -288,4 +351,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-grand-music-hall-of-israel-3122): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

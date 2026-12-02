@@ -286,6 +286,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Francesca"
+      performer: "Elena Shaddow"
+      person_id: "29259"
+      covers: null
+      start: null
+      end: null
+    - character: "Carolyn"
+      performer: "Ephie Aardema"
+      person_id: "31082"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -313,8 +325,28 @@ people:
       role: "Orchestrations"
       name: "Jason Robert Brown"
       person_id: "53182"
+    - department: "music"
+      role: "Composer"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jason Robert Brown"
+      person_id: "53182"
+    - department: "music"
+      role: "Musical Director"
+      name: "Tom Murray"
+      person_id: "105529"
     - department: "writing"
       role: "bookwriter"
+      name: "Marsha Norman"
+      person_id: "74954"
+    - department: "writing"
+      role: "Book Writer"
       name: "Marsha Norman"
       person_id: "74954"
     - department: "direction"
@@ -405,6 +437,54 @@ people:
       role: "Assistant Lighting Designer"
       name: "Carolyn Wong"
       person_id: "15072"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Mike Jones"
+      person_id: "ibdbp-mikejones"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
   producers:
     - role: "producer (producer, williamstown theatre festival)"
       name: "Stephen M Kaus"
@@ -499,6 +579,18 @@ people:
     - role: "Associate Producer"
       name: "PJ Miller"
       person_id: "86525"
+    - role: "Producer"
+      name: "Gutterman Chernoff"
+      person_id: "ibdbp-guttermanchernoff"
+    - role: "Producer"
+      name: "Libby Adler Mages/Mari Glick Stuart"
+      person_id: "ibdbp-libbyadlermagesmariglickstuart"
+    - role: "Producer"
+      name: "Mark S. Golub & David S. Golub"
+      person_id: "ibdbp-marksgolubdavidsgolub"
+    - role: "Producer"
+      name: "Warner Bros. Theatre Ventures Inc."
+      person_id: "109457"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -544,7 +636,7 @@ people:
       person_id: "pbp-thomasraynor"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
@@ -554,6 +646,15 @@ people:
     - role: "Interactive Marketing Services"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "Props by"
+      name: "Kathy Fabian"
+      person_id: "62715"
+    - role: "Casting"
+      name: "Abbie Brady-Dalton, CSA"
+      person_id: "ibdbp-abbiebradydaltoncsa"
+    - role: "Interactive Marketing Services"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -988,10 +1089,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1061,8 +1162,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Bud; Charlie | Dan Sharkey | Understudy/Swing |
+| Carolyn | Ephie Aardema | Understudy/Swing |
 | Carolyn | Ephie Aardema Sarnak | Understudy/Swing |
 | Francesca | Whitney Bashor | Understudy/Swing |
+| Francesca | Elena Shaddow | Understudy/Swing |
 | Marge | Jennifer Allen | Understudy/Swing |
 | Marge; Marian/Chiara | Katie Klaus | Understudy/Swing |
 | Michael | Luke Marinkovich | Understudy/Swing |
@@ -1086,8 +1189,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Andrew Resnick |
 | Associate Music Director | Andrew Resnick |
+| Composer | Jason Robert Brown |
 | Conductor | Tom Murray |
+| Lyricist | Jason Robert Brown |
 | Music Director | Tom Murray |
+| Music orchestrated by | Jason Robert Brown |
+| Musical Director | Tom Murray |
 | Orchestrations | Jason Robert Brown |
 | composer | Jason Robert Brown |
 
@@ -1104,19 +1211,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ryan Park |
 | Assistant Costume Designer | Ryan Park |
 | Assistant Hair Designer | Troy Beard |
+| Assistant Lighting Design | Vivien Leone |
 | Assistant Lighting Designer | Carolyn Wong, Vivien Leone |
+| Assistant Sound Design | Josh Millican |
 | Assistant Sound Designer | Josh Millican |
+| Associate Lighting Design | Mike Jones |
 | Associate Lighting Designer | Michael Jones |
+| Associate Scenic Design | Mikiko Suzuki MacAdams |
 | Associate Scenic Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair & Wig Design | David Brian Brown |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Scenic Design | Michael Yeargan |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | costume designer | Catherine Zuber |
 | lighting designer | Donald Holder |
 | scenic designer | Michael Yeargan |
@@ -1127,7 +1246,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Crea, PJ Miller, Steven Strauss |
-| Producer | Aaron Priest, Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cathy Chernoff, David Lancaster, Hunter Arnold, Independent Presenters Network, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Ken Greiner, Libby Adler Mages, Mari Glick Stuart, Mark S. Golub &amp; David S. Golub, Michael Desantis, Red Mountain Theatre Company, Remmel T. Dickinson, Scott M. Delman, Stacey Mindich, The Shubert Organization, Warner Brothers Theatre Ventures, Will Trice |
+| Producer | Aaron Priest, Bellanca Smigel Rutter, Caiola Productions, Carl Daikeler, Cathy Chernoff, David Lancaster, Gutterman Chernoff, Hunter Arnold, Independent Presenters Network, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Ken Greiner, Libby Adler Mages, Libby Adler Mages/Mari Glick Stuart, Mari Glick Stuart, Mark S. Golub & David S. Golub, Mark S. Golub &amp; David S. Golub, Michael Desantis, Red Mountain Theatre Company, Remmel T. Dickinson, Scott M. Delman, Stacey Mindich, The Shubert Organization, Warner Bros. Theatre Ventures Inc., Warner Brothers Theatre Ventures, Will Trice |
 | associate producer | Steven Strauss |
 | producer | Will Trice |
 | producer (in association with) | Williamstown Theatre Festival |
@@ -1140,14 +1259,15 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Mike McLinden |
 | Assistant Stage Manager | B. Bales Karlin |
-| Casting | Abbie Brady-Dalton, Telsey + Company |
+| Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Katrina Elliott |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Services | Broadway's+Best+Shows |
+| Interactive Marketing Services | Andy Drachenberg, Broadway's+Best+Shows |
 | Marketing | Serino Coyne |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Stage Manager | Jennifer Rae Moore |
+| Props by | Kathy Fabian |
 | Stage Manager | Lisa Ann Chernoff |
 | general manager | Ltd. 101 Productions |
 | general press representative | Jeffrey Richards Associates |
@@ -1252,6 +1372,7 @@ While Robert is cleaning up, Francesca receives another call from Bud: Carolyn's
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Bridges of Madison County (musical)](https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bridges-of-madison-county-494897): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

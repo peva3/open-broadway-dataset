@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Voice of Judge"
+      performer: "Alan Manson"
+      person_id: "1875"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -173,6 +180,18 @@ people:
       role: "Costume Design"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Orin Lehman"
@@ -195,7 +214,7 @@ people:
       person_id: "pbp-davidmarlow"
     - role: "Stage Manager"
       name: "Phillip Price"
-      person_id: "pbp-phillipprice"
+      person_id: "ibdbp-phillipprice"
     - role: "General Press Representative"
       name: "Frank Goodman"
       person_id: "35496"
@@ -300,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Performer | Nanette Fabray |
 | Policeman | Dino Narizzano |
 | Roberta Bartlett | Nanette Fabray |
+| Voice of Judge | Alan Manson |
 | Voice of Judge | Alex Manson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -335,8 +355,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Robert Randolph |
 
@@ -394,3 +417,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/no-hard-feelings-3188): opening-night credits, orchestra and understudies.

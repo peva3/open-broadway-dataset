@@ -497,10 +497,34 @@ people:
       role: "Vocal Arrangements"
       name: "Anton Coppola"
       person_id: "6315"
+    - department: "music"
+      role: "Composer"
+      name: "Milton Schafer"
+      person_id: "80134"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Dance music arranged and orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Anton Coppola"
+      person_id: "6315"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Howard Shaw"
       person_id: "47535"
+    - department: "writing"
+      role: "Book Writer"
+      name: "A J Russell"
+      person_id: "241"
     - department: "direction"
       role: "assistant choreographer"
       name: "Buzz Miller"
@@ -545,6 +569,18 @@ people:
       role: "Costume Design"
       name: "Ed Wittstein"
       person_id: "26647"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
   producers:
     - role: "producer"
       name: "Philip Rose"
@@ -794,10 +830,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Milton Schafer |
 | Dance Music Arrangements and Orchestrations | Luther Henderson |
+| Dance music arranged and orchestrated by | Luther Henderson |
+| Lyricist | Ronny Graham |
 | Music Orchestrations | Robert Ginzler |
+| Music orchestrated by | Robert Ginzler |
 | Musical Director | Anton Coppola |
 | Vocal Arrangements | Anton Coppola |
+| Vocal arrangements by | Anton Coppola |
 | bookwriter/lyricist | A J Russell |
 | composer | Milton Schafer |
 | lyricist | Ronny Graham |
@@ -820,8 +861,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ed Wittstein |
+| Costume Designer | Ed Wittstein |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Ed Wittstein |
 | scenic designer | Robert Randolph |
 
@@ -896,4 +940,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bravo Giovanni](https://en.wikipedia.org/wiki/Bravo_Giovanni) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/bravo-giovanni-2783): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

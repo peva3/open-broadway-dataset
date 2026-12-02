@@ -610,6 +610,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Fiorello LaGuardia"
+      performer: "Sorrell Booke"
+      person_id: "100643"
+      covers: null
+      start: null
+      end: null
+    - character: "Mitzi Travers"
+      performer: "Barbara Gilbert"
+      person_id: "8229"
+      covers: null
+      start: null
+      end: null
+    - character: "Neil"
+      performer: "Alan Sanderson"
+      person_id: "1923"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -653,10 +671,38 @@ people:
       role: "Orchestrations"
       name: "Irwin Kostal"
       person_id: "48834"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hal Hastings"
+      person_id: "42898"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mike Forman"
+      person_id: "79595"
     - department: "writing"
       role: "bookwriter"
       name: "Jerome Weidman"
       person_id: "54860"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jerome Weidman"
+      person_id: "54860"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -679,6 +725,10 @@ people:
       person_id: "89167"
     - department: "direction"
       role: "Assistant to the Choreographer"
+      name: "Howard Jeffrey"
+      person_id: "47444"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
       name: "Howard Jeffrey"
       person_id: "47444"
     - department: "design"
@@ -733,6 +783,34 @@ people:
       role: "Assistant to the Designers (Costumes)"
       name: "Patton Campbell"
       person_id: "87378"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Alfred Barris"
+      person_id: "2867"
+    - department: "design"
+      role: "Assistant to the Designers"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Assistant to the Designers"
+      name: "Patton Campbell"
+      person_id: "87378"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -743,6 +821,9 @@ people:
     - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
@@ -796,6 +877,15 @@ people:
       name: "Mary Bryant"
       person_id: "75633"
     - role: "Advertising Representative"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Assistant Stage Manager"
+      name: "Paul J Phillips"
+      person_id: "87713"
+    - role: "Press Representative"
+      name: "Jack Toohey"
+      person_id: "50710"
+    - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
   orchestra: []
@@ -1178,10 +1268,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1301,10 +1391,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | 2nd Player; 3rd Player; 4th Player; 5th Player; 6th Player; Floyd | Jack McMinn | Understudy/Swing |
 | Ben Marino; Morris | David Collyer | Understudy/Swing |
 | Dora | Patricia Harty | Understudy/Swing |
+| Fiorello LaGuardia | Sorrell Booke | Understudy/Swing |
 | Fiorello LaGuardia | Harvey Lembeck | Understudy/Swing |
 | Marie | Eileen Rodgers | Understudy/Swing |
+| Mitzi Travers | Barbara Gilbert | Understudy/Swing |
 | Mitzi Travers | Patsy Peterson | Understudy/Swing |
 | Mrs. Pomerantz | Mara Landi | Understudy/Swing |
+| Neil | Alan Sanderson | Understudy/Swing |
 | Neil | Ron Husmann | Understudy/Swing |
 | Thea | Ginny Perlowin | Understudy/Swing |
 
@@ -1342,9 +1435,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mike Forman |
 | Assistant Music Director | Michael Forman |
+| Composer | Jerry Bock |
 | Conductor | Milton Greene |
-| Musical Director | Harold Hastings |
+| Lyricist | Sheldon Harnick |
+| Music orchestrated by | Irwin Kostal |
+| Musical Director | Hal Hastings, Harold Hastings |
 | Orchestrations | Irwin Kostal |
 | assistant conductor | Mike Forman |
 | composer | Jerry Bock |
@@ -1358,6 +1455,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Howard Jeffrey |
+| Assistant. to the Choreographer | Howard Jeffrey |
 | Choreographer | Peter Gennaro |
 | Director | George Abbott |
 | assistant to the choreographer | Howard Jeffrey |
@@ -1368,13 +1466,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Designers | Patton Campbell, Peter Harvey |
 | Assistant to the Designers (Costumes) | Patton Campbell |
 | Assistant to the Designers (Scenery) | Peter Harvey |
 | Costume Design | William and Jean Eckart |
+| Costume Designer | William and Jean Eckart |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | Wig Design | Alfred Barris |
+| Wig Designer | Alfred Barris |
 | assistant to the designers (costumes) | Patton Campbell |
 | assistant to the designers (scenery) | Peter Harvey |
 | hair designer | Ronald De Mann |
@@ -1386,19 +1490,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Harold Prince, Robert E Griffith |
+| Producer | Harold Prince, Harold S Prince, Robert E Griffith |
 | producer | Harold S Prince |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
 | Advertising Representative | Ingram Ash |
 | Assistant Press Representative | Mary Bryant |
-| Assistant Stage Manager | Paul Phillips |
+| Assistant Stage Manager | Paul J Phillips, Paul Phillips |
 | Casting | Judith Abbott |
 | General Manager | Carl Fisher |
-| Press Representative | John L Toohey, Lewis Harmon, Sol Jacobson |
+| Press Representative | Jack Toohey, John L Toohey, Lewis Harmon, Sol Jacobson |
 | Production Stage Manager | Ruth Mitchell |
 | Stage Manager | Bert Wood |
 | advertising | Ingram Ash |
@@ -1481,5 +1586,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiorello!](https://en.wikipedia.org/wiki/Fiorello%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fiorello-2798): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

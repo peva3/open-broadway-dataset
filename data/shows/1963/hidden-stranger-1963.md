@@ -176,6 +176,10 @@ people:
       role: "Staging"
       name: "Peter Cotes"
       person_id: "89081"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Cotes"
+      person_id: "89081"
     - department: "design"
       role: "lighting designer"
       name: "Leo Kerz"
@@ -192,6 +196,14 @@ people:
       role: "Costume Design"
       name: "Audré"
       person_id: "pbp-audre"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
       name: "Pygmalion Productions"
@@ -342,6 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Cotes |
 | Staging | Peter Cotes |
 | director (staging) | Peter Cotes |
 
@@ -351,7 +364,9 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Audré |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | lighting designer | Leo Kerz |
 
 ## Producing and Management
@@ -413,3 +428,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hidden-stranger-2977): opening-night credits, orchestra and understudies.

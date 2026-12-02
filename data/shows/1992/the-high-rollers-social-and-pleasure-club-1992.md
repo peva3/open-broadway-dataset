@@ -195,6 +195,10 @@ people:
       role: "Music Orchestrations"
       name: "Allen Toussaint"
       person_id: "3825"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Allen Toussaint"
+      person_id: "3825"
     - department: "direction"
       role: "director"
       name: "Alan Weeks"
@@ -271,6 +275,22 @@ people:
       role: "Associate Sound Design"
       name: "Richard Dunning"
       person_id: "92677"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
   producers:
     - role: "producer"
       name: "Allen M Shore"
@@ -302,6 +322,9 @@ people:
     - role: "Associate Producer"
       name: "Irving Welzer"
       person_id: "48814"
+    - role: "Associate Producer"
+      name: "Mary Ellen Ashley"
+      person_id: "75733"
   crew:
     - role: "casting"
       name: "Alan Filderman"
@@ -339,6 +362,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Stage Manager"
+      name: "David H Bosboom"
+      person_id: "21807"
+    - role: "Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,10 +459,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -505,6 +537,7 @@ No guest appearances recorded.
 | Conductor | Allen Toussaint |
 | Music Orchestrations | Allen Toussaint |
 | Musical Director | Allen Toussaint |
+| Orchestrator | Allen Toussaint |
 | associate conductor | Carl Maultsby |
 | orchestrator | Allen Toussaint |
 
@@ -527,9 +560,13 @@ No guest appearances recorded.
 | Associate Costume Design | Wallace G. Lane, Jr. |
 | Associate Sound Design | Richard Dunning |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate sound designer | Richard Dunning |
 | costume designer | Theoni V Aldredge |
@@ -541,7 +578,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Donald Tick, Irving Welzer, Mary Ellen Glass, Nicholas Evans |
+| Associate Producer | Donald Tick, Irving Welzer, Mary Ellen Ashley, Mary Ellen Glass, Nicholas Evans |
 | Producer | Allen M Shore, Dennis Grimaldi, Judy Gordon, Martin Markinson |
 | associate producer | Irving Welzer |
 | producer | Allen M Shore |
@@ -550,12 +587,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Casting | Alan Filderman |
 | Company Manager | Kip Makkonen |
 | General Manager | Brent Peek Productions |
-| Press Representative | Springer Associates PR |
-| Stage Manager | David Bosboom |
+| Press Representative | Springer Associates PR, Springer Associates, Inc. |
+| Stage Manager | David Bosboom, David H Bosboom |
 | advertising | Grey Entertainment & Media |
 | casting | Alan Filderman |
 | company manager | Kip Makkonen |
@@ -638,6 +675,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-high-rollers-social-and-pleasure-club-4681): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

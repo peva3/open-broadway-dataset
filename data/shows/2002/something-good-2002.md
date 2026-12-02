@@ -224,6 +224,10 @@ people:
       role: "Musical Director"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
     - department: "direction"
       role: "Finale Staging"
       name: "Rommy Sandhu"
@@ -253,6 +257,12 @@ people:
     - role: "Executive Producer"
       name: "Michael A Kerker"
       person_id: "78402"
+    - role: "Producer"
+      name: "American Society of Composers, Authors and Publishers (Marilyn Bergman, President and Chairman of the Board)"
+      person_id: "ibdbp-americansocietyofcomposersauthorsandpublishersmarilynbergman"
+    - role: "Producer"
+      name: "The Rodgers and Hammerstein Organization"
+      person_id: "ibdbp-therodgersandhammersteinorganization"
   crew:
     - role: "stage manager"
       name: "Beverly Jenkins"
@@ -275,6 +285,12 @@ people:
     - role: "Press Representative"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
+    - role: "Stage Manager"
+      name: "Stephen Gruse"
+      person_id: "101282"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -423,6 +439,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
 | Musical Director | Kevin Stites |
 | musical director | Kevin Stites |
 
@@ -442,7 +459,7 @@ No design credits recorded.
 | --- | --- |
 | Coordinating Producer | Lauren Class Schneider |
 | Executive Producer | Bert Fink, Michael A Kerker |
-| Producer | American Society of Composers, Authors and Publishers, The Rodgers &amp; Hammerstein Organization |
+| Producer | American Society of Composers, Authors and Publishers, American Society of Composers, Authors and Publishers (Marilyn Bergman, President and Chairman of the Board), The Rodgers &amp; Hammerstein Organization, The Rodgers and Hammerstein Organization |
 | coordinating producer | Lauren Class Schneider |
 | executive producer | Michael A Kerker |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -451,9 +468,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Mahlon Kruse |
-| Stage Manager | Beverly Jenkins, Stephen R Gruse |
+| Stage Manager | Beverly Jenkins, Stephen Gruse, Stephen R Gruse |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Mahlon Kruse |
 | stage manager | Beverly Jenkins |
@@ -508,3 +525,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Something Good](https://en.wikipedia.org/wiki/Something_Good) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/something-good-13428): opening-night credits, orchestra and understudies.

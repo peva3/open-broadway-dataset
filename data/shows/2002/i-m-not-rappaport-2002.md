@@ -152,6 +152,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gilley"
+      performer: "Robert McClure"
+      person_id: "94517"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,6 +261,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Mike Berelson"
       person_id: "79568"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Teresa Snider Stein"
+      person_id: "103454"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Laudati"
+      person_id: "78881"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Michael Laudati"
+      person_id: "78881"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mike Berelson"
+      person_id: "79568"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Duncan Edwards"
+      person_id: "25927"
   producers:
     - role: "producer"
       name: "Bud Yorkin"
@@ -347,6 +397,18 @@ people:
     - role: "Advertising"
       name: "Richard Robertson"
       person_id: "pbp-richardrobertson"
+    - role: "General Manager"
+      name: "Leonard Soloway Prods"
+      person_id: "66453"
+    - role: "Production Manager"
+      name: "Arthur Siccardi"
+      person_id: "7303"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -504,6 +566,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Clara; Laurie | Nurit Koppel | Understudy/Swing |
 | Danforth; The Cowboy | Michael Pemberton | Understudy/Swing |
 | Gilley | Rob McClure | Understudy/Swing |
+| Gilley | Robert McClure | Understudy/Swing |
 | Midge | Adam Wade | Understudy/Swing |
 | Nat | David S Howard | Understudy/Swing |
 
@@ -531,17 +594,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah J Holden |
 | Assistant Costume Designer | Sarah J Holden |
+| Assistant Lighting Design | Mike Berelson |
 | Assistant Lighting Designer | Mike Berelson |
+| Associate Lighting Design | D M Wood |
 | Associate Lighting Designer | D M Wood |
+| Associate Scenic Design | Michael Anania |
 | Associate Scenic Designer | Michael Anania |
+| Associate Sound Design | Duncan Edwards |
 | Associate Sound Designer | Duncan Edwards |
 | Costume Design | Teresa Snider Stein |
+| Costume Designer | Teresa Snider Stein |
 | Hair Design | Michael Laudati |
+| Hair Designer | Michael Laudati |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Michael Laudati |
+| Make-up Designer | Michael Laudati |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant costume designer | Sarah J Holden |
 | assistant lighting designer | Mike Berelson |
 | associate lighting designer | D M Wood |
@@ -565,14 +639,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group, Richard Robertson |
+| Advertising | Eliran Murphy Group, Richard Robertson, The Eliran Murphy Group, Ltd. |
 | Casting | Alison Franck |
 | Company Manager | Victoria Stevenson |
-| General Manager | Leonard Soloway |
+| General Manager | Leonard Soloway, Leonard Soloway Prods |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | HHC Marketing, The Walton Group |
-| Press Representative | Jim Randolph |
-| Production Manager | Arthur P Siccardi |
+| Press Representative | Bill Evans +Associates, Jim Randolph |
+| Production Manager | Arthur P Siccardi, Arthur Siccardi |
 | Production Stage Manager | Warren Crane |
 | Stage Manager | Marlene Mancini |
 | casting | Alison Franck |
@@ -651,4 +725,5 @@ Nat: And you changed your name, too!
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I'm Not Rappaport](https://en.wikipedia.org/wiki/I%27m_Not_Rappaport) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000001665): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/im-not-rappaport-13369): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

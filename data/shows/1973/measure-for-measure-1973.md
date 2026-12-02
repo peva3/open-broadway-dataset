@@ -177,7 +177,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nun"
+      performer: "Julia Fremon"
+      person_id: "60947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Town"
+      performer: "Cynthia Herman"
+      person_id: "20206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Town"
+      performer: "Rebecca Reynolds"
+      person_id: "ibdbp-rebeccareynolds"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mother Superior"
+      performer: "Nita Angeletti"
+      person_id: "85024"
+      covers: null
+      start: null
+      end: null
+    - character: "Claudio, Froth"
+      performer: "Joel Colodner"
+      person_id: "56567"
+      covers: null
+      start: null
+      end: null
+    - character: "Escalus, Pompey"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelo, Provost"
+      performer: "Benjamin Hendrickson"
+      person_id: "9404"
+      covers: null
+      start: null
+      end: null
+    - character: "Mistress Overdone"
+      performer: "Cynthia Herman"
+      person_id: "20206"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucio, Barnardine"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      covers: null
+      start: null
+      end: null
+    - character: "Julietta"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      covers: null
+      start: null
+      end: null
+    - character: "Elbow, Friar Pete"
+      performer: "John Michalski"
+      person_id: "58160"
+      covers: null
+      start: null
+      end: null
+    - character: "The Duke"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      covers: null
+      start: null
+      end: null
+    - character: "Abhorson"
+      performer: "Gerald Shaw"
+      person_id: "39941"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -187,6 +268,10 @@ people:
       person_id: "107771"
     - department: "music"
       role: "Incidental Music"
+      name: "Virgil Thomson"
+      person_id: "107771"
+    - department: "music"
+      role: "Incidental music by"
       name: "Virgil Thomson"
       person_id: "107771"
     - department: "writing"
@@ -233,6 +318,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "John Houseman"
@@ -240,6 +337,15 @@ people:
     - role: "Producer"
       name: "City Center"
       person_id: "pbp-citycenter"
+    - role: "Producer"
+      name: "City Center Acting Company"
+      person_id: "pbp-citycenteractingcompany"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Margot Harley"
+      person_id: "72877"
   crew:
     - role: "production stage manager"
       name: "Peter B Mumford"
@@ -292,11 +398,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -365,9 +469,12 @@ No pre-Broadway engagement recorded.
 | Isabella | Mary Joan Negro |
 | Isabella; Mariana | Mary Joan Negro |
 | Julietta | Nita Angeletti |
+| Lady of the Town | Cynthia Herman |
+| Lady of the Town | Rebecca Reynolds |
 | Lucio | Sam Tsoutsouvas |
 | Mistress Overdone | Mary Lou Rosato |
 | Mother Superior | Gisela Caldwell |
+| Nun | Julia Fremon |
 | Pompey | Jared Sakren |
 | Provost | Norman Snow |
 | The Duke | David Ogden Stiers |
@@ -376,7 +483,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abhorson | Gerald Shaw | Understudy/Swing |
+| Angelo, Provost | Benjamin Hendrickson | Understudy/Swing |
+| Claudio, Froth | Joel Colodner | Understudy/Swing |
+| Elbow, Friar Pete | John Michalski | Understudy/Swing |
+| Escalus, Pompey | Peter Dvorsky | Understudy/Swing |
+| Julietta | Patti LuPone | Understudy/Swing |
+| Lucio, Barnardine | Kevin Kline | Understudy/Swing |
+| Mistress Overdone | Cynthia Herman | Understudy/Swing |
+| Mother Superior | Nita Angeletti | Understudy/Swing |
+| The Duke | Richard Ooms | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -391,6 +509,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Virgil Thomson |
+| Incidental music by | Virgil Thomson |
 | composer (incidental music) | Virgil Thomson |
 
 ## Direction and Choreography
@@ -406,8 +525,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John David Ridge |
+| Costume Designer | John David Ridge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Douglas W Schmidt |
@@ -416,7 +538,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | City Center |
+| Producer | City Center, City Center Acting Company, John Houseman, Margot Harley |
 | producer | John Houseman |
 
 ## Stage Crew
@@ -455,7 +577,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -463,9 +584,10 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Measure for Measure](https://en.wikipedia.org/wiki/Measure_for_Measure) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/measure-for-measure-3668): opening-night credits, orchestra and understudies.

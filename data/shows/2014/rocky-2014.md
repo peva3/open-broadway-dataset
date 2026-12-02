@@ -514,8 +514,44 @@ people:
       role: "Music Supervisor"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Stephen Trask"
+      person_id: "101421"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Musical Director"
+      name: "Chris Fenwick"
+      person_id: "17703"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "David Holcenberg"
+      person_id: "21853"
     - department: "writing"
       role: "bookwriter"
+      name: "Sylvester Stallone"
+      person_id: "102603"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sylvester Stallone"
       person_id: "102603"
     - department: "direction"
@@ -570,6 +606,14 @@ people:
       role: "Assistant Director"
       name: "Lillian King"
       person_id: "67432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Kelly Devine"
+      person_id: "63080"
     - department: "design"
       role: "scenic designer"
       name: "Chris Barreca"
@@ -650,6 +694,62 @@ people:
       role: "Assistant Video Designer"
       name: "C. Andrew Bauer"
       person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christopher Barreca"
+      person_id: "ibdbp-christopherbarreca"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Harold Mertens"
+      person_id: "43372"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Harold Mertens"
+      person_id: "43372"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Garth Helm"
+      person_id: "37664"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Rick Caroto"
+      person_id: "pbp-rickcaroto"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Rick Caroto"
+      person_id: "pbp-rickcaroto"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brandon Baker"
+      person_id: "12644"
   producers:
     - role: "executive producer"
       name: "Adam Silberman"
@@ -738,6 +838,21 @@ people:
     - role: "Executive Producer"
       name: "Eric Cornell"
       person_id: "31134"
+    - role: "Producer"
+      name: "Stage Entertainment USA, Inc."
+      person_id: "ibdbp-stageentertainmentusainc"
+    - role: "Producer"
+      name: "Metro-Goldwyn-Mayer"
+      person_id: "ibdbp-metrogoldwynmayer"
+    - role: "Producer"
+      name: "James L. Nederlander/Terry Allen Kramer"
+      person_id: "ibdbp-jameslnederlanderterryallenkramer"
+    - role: "Producer"
+      name: "Scott Delman"
+      person_id: "98955"
+    - role: "Producer"
+      name: "JFL Theatricals/Judith Ann Abrams"
+      person_id: "ibdbp-jfltheatricalsjudithannabrams"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -805,6 +920,27 @@ people:
     - role: "Advertising/Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "General Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -885,6 +1021,38 @@ people:
     - instrument: "Keyboards"
       performer: "Rick Hip Flores"
       person_id: "93329"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Eric J Stockton"
+      person_id: "31170"
+      chair: null
+    - instrument: "Guitar"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Andrew Zinsmeister"
+      person_id: "pbp-andrewzinsmeister"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Chris Fenwick"
+      person_id: "17703"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Philip Fortenberry"
+      person_id: "89715"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Daniel Green"
+      person_id: "pbp-danielgreen"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Trumpet/Flugel"
+      performer: "John Reid"
+      person_id: "58421"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1106,7 +1274,7 @@ awards:
     result: "won"
     recipient: "Christopher Barreca"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-christopherbarreca"
     productions:
       - "Rocky"
     production_ids:
@@ -1440,10 +1608,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1564,12 +1732,18 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Daniel Green |
 | Associate Conductor | Daniel Green, Philip Fortenberry |
+| Composer | Stephen Flaherty |
 | Conductor | Chris Fenwick |
+| Lyricist | Lynn Ahrens |
 | Music Director | Chris Fenwick |
 | Music Supervisor | David Holcenberg |
+| Musical Director | Chris Fenwick |
+| Musical Supervisor | David Holcenberg |
 | Orchestration Associate | Neil Douglas Reilly |
 | Orchestrations | Doug Besterman, Stephen Trask |
+| Orchestrator | Doug Besterman, Stephen Trask |
 | Vocal Arrangements | Stephen Flaherty |
+| Vocal arrangements by | Stephen Flaherty |
 | composer | Stephen Flaherty |
 | lyricist | Lynn Ahrens |
 | music director | Chris Fenwick |
@@ -1584,6 +1758,7 @@ No guest appearances recorded.
 | Associate Choreographer | Marcos Santana |
 | Associate Director | Ian Unterman |
 | Associate Fight Choreographer | Patrick McCollum |
+| Choreographer | Kelly Devine, Steven Hoggett |
 | Choreography | Kelly Devine, Steven Hoggett |
 | Director | Alex Timbers |
 | assistant director | Lillian King |
@@ -1597,20 +1772,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Justin Hall |
 | Assistant Costume Designer | Justin Hall |
+| Assistant Lighting Design | Brandon Baker |
 | Assistant Lighting Designer | Brandon Baker |
 | Assistant Video Designer | C. Andrew Bauer |
+| Associate Costume Design | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
+| Associate Lighting Design | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
+| Associate Make-Up Design | Rick Caroto |
+| Associate Scenic Design | Mary Hamrick |
 | Associate Scenic Designer | Mary Hamrick |
+| Associate Sound Design | Garth Helm |
 | Associate Sound Designer | Garth Helm |
 | Associate Special Effects Designer | Erin Kennedy Lunsford |
 | Associate Video Designer | Sarah Jakubasz |
+| Associate Wig Design | Rick Caroto |
 | Associate Wig and Make-up Designer | Rick Caroto |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
+| Make-up Designer | Harold Mertens |
 | Scenic Design | Chris Barreca |
+| Scenic Designer | Christopher Barreca |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
+| Wig Designer | Harold Mertens |
 | Wig and Make-up Design | Harold Mertens |
 | costume designer | David Zinn |
 | lighting designer | Christopher Akerlind |
@@ -1624,7 +1813,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Barbara Darwall, Michael Hildebrandt |
 | Executive Producer | Adam Silberman, Eric Cornell |
-| Producer | Anita Waxman, Bill Taylor, Cheryl Wiesenfeld, Chunsoo Shin, James L Nederlander, Jane Bergère, Joop Van+Den+Ende, Joshua Goodman, Judith Ann Abrams, Just+For+Laughs+Theatricals, Kevin King Templeton, Latitude Link, Lauren Stevens, Lucky Champions, Metro-Goldwyn-Mayer Inc., Roy Furman, Scott M. Delman, Stage Entertainment, Sylvester Stallone, Terry Allen Kramer, The Shubert Organization, Zane Tankel |
+| Producer | Anita Waxman, Bill Taylor, Cheryl Wiesenfeld, Chunsoo Shin, JFL Theatricals/Judith Ann Abrams, James L Nederlander, James L. Nederlander/Terry Allen Kramer, Jane Bergère, Joop Van+Den+Ende, Joshua Goodman, Judith Ann Abrams, Just+For+Laughs+Theatricals, Kevin King Templeton, Latitude Link, Lauren Stevens, Lucky Champions, Metro-Goldwyn-Mayer, Metro-Goldwyn-Mayer Inc., Roy Furman, Scott Delman, Scott M. Delman, Stage Entertainment, Stage Entertainment USA, Inc., Sylvester Stallone, Terry Allen Kramer, The Shubert Organization, Zane Tankel |
 | associate producer | Michael Hildebrandt |
 | executive producer | Adam Silberman |
 | producer | Cheryl Wiesenfeld |
@@ -1633,13 +1822,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising/Marketing | SpotCo |
 | Assistant Stage Manager | Kelly Stillwell, Kevin Bertolacci |
 | Associate Company Manager | Adam Jackson |
 | Associate General Manager | David Roth |
-| Casting | Carrie Gardner, Jim Carnahan |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kate Egan |
-| General Press Representative | Polk &amp; Co. |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Polk  Co, Polk &amp; Co. |
+| Interactive Marketing | SPOTCo, Inc. |
+| Marketing | SPOTCo, Inc. |
 | Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Charles Underhill |
@@ -1658,11 +1851,14 @@ No guest appearances recorded.
 | Bass | Alan Stevens Hewitt |
 | Cello | Stephanie Cummins |
 | Drums | Warren Odze |
+| Guitar | Andrew Zinsmeister, Eric J Stockton, JJ McGeehan |
 | Guitars | Andrew Zinsmeister, Eric J Stockton, JJ McGeehan |
+| Keyboard | Chris Fenwick, Daniel Green, Philip Fortenberry |
 | Keyboards | Chris Fenwick, Daniel Green, Philip Fortenberry, Rick Hip Flores |
 | Percussion | Javier Diaz |
 | Reeds | Greg Thymius, Marc Phaneuf |
 | Trombone/Bass Trombone | Nathan Mayland |
+| Trumpet/Flugel | Craig Johnson, John Reid |
 | Trumpets/Flugels | Craig Johnson, John Reid |
 | Viola | Beth Meyers |
 | Violin | Monica K. Davis |
@@ -1774,6 +1970,7 @@ From the Academy Award® winner for Best Picture, Rocky has entered the ring aga
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rocky the Musical](https://en.wikipedia.org/wiki/Rocky_the_Musical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/rocky-winter-garden-theatre-vault-0000014010): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rocky-495233): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

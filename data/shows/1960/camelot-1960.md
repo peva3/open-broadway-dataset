@@ -784,6 +784,114 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nimue"
+      performer: "Mary Sue Berry"
+      person_id: "76280"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordred"
+      performer: "Paul Richards"
+      person_id: "87940"
+      covers: null
+      start: null
+      end: null
+    - character: "Guenevere"
+      performer: "Jan Moody"
+      person_id: "pbp-janmoody"
+      covers: null
+      start: null
+      end: null
+    - character: "Guenevere"
+      performer: "Janet Pavek"
+      person_id: "52924"
+      covers: null
+      start: null
+      end: null
+    - character: "Merlyn"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Mordred"
+      performer: "Jack Eddleman"
+      person_id: "50218"
+      covers: null
+      start: null
+      end: null
+    - character: "Nimue"
+      performer: "Judith Hastings"
+      person_id: "60700"
+      covers: null
+      start: null
+      end: null
+    - character: "Herald"
+      performer: "Howard Kahl"
+      person_id: "47450"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Lionel"
+      performer: "Glenn Kezer"
+      person_id: "40975"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom of Warwick"
+      performer: "Tommy Long"
+      person_id: "pbp-tommylong"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom of Warwick"
+      performer: "Richard Mills"
+      person_id: "pbp-richardmills"
+      covers: null
+      start: null
+      end: null
+    - character: "Lancelot Du Lac, Sir Lionel"
+      performer: "Robert Peterson"
+      person_id: "pbp-robertpeterson"
+      covers: null
+      start: null
+      end: null
+    - character: "Dap, Herald, Sir Dinadan"
+      performer: "George Ritner"
+      person_id: "39317"
+      covers: null
+      start: null
+      end: null
+    - character: "Guenevere"
+      performer: "Helena Scott"
+      person_id: "45754"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Dinadan"
+      performer: "John Starkweather"
+      person_id: "58599"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Lionel, Lancelot Du Lac"
+      performer: "Don Stewart"
+      person_id: "24112"
+      covers: null
+      start: null
+      end: null
+    - character: "Arthur"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      covers: null
+      start: null
+      end: null
+    - character: "King Pellinore"
+      performer: "Byron Webster"
+      person_id: "13661"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -843,10 +951,34 @@ people:
       role: "Dance and Choral Arrangements"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance and choral arrangements by"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "writing"
       role: "source material (based on novel)"
       name: "T H White"
       person_id: "102789"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "director"
       name: "Alan Jay Lerner"
@@ -871,6 +1003,14 @@ people:
       role: "Choreographer"
       name: "Hanya Holm"
       person_id: "43141"
+    - department: "direction"
+      role: "Director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Pat Drylie"
+      person_id: "86788"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -907,6 +1047,30 @@ people:
       role: "Hair Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Adrian"
+      person_id: "pbp-adrian"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Duquette"
+      person_id: "105879"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mitnick"
+      person_id: "50510"
   producers:
     - role: "producer"
       name: "Frederick Loewe"
@@ -923,6 +1087,9 @@ people:
     - role: "Producer"
       name: "Moss Hart"
       person_id: "81986"
+    - role: "Assistant to the Producer"
+      name: "Stone Widney"
+      person_id: "101784"
   crew:
     - role: "general manager"
       name: "C Edwin Knill"
@@ -1348,10 +1515,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1495,16 +1662,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Arthur | Louis Turenne | Understudy/Swing |
 | Arthur; Mordred | John Cullum | Understudy/Swing |
 | Dap | Frank Bouley | Understudy/Swing |
+| Dap, Herald, Sir Dinadan | George Ritner | Understudy/Swing |
+| Guenevere | Helena Scott | Understudy/Swing |
 | Guenevere | Inga Swenson | Understudy/Swing |
+| Guenevere | Janet Pavek | Understudy/Swing |
+| Guenevere | Jan Moody | Understudy/Swing |
 | Guenevere; Morgan Le Fey | Leesa Troy | Understudy/Swing |
+| Herald | Howard Kahl | Understudy/Swing |
+| King Pellinore | Byron Webster | Understudy/Swing |
 | King Pellinore; Merlyn | Michael Clarke Laurence | Understudy/Swing |
 | Lancelot Du Lac | James Gannon | Understudy/Swing |
+| Lancelot Du Lac, Sir Lionel | Robert Peterson | Understudy/Swing |
+| Merlyn | Jack Dabdoub | Understudy/Swing |
+| Mordred | Jack Eddleman | Understudy/Swing |
+| Mordred | Paul Richards | Understudy/Swing |
 | Mordred | Paul David Richards | Understudy/Swing |
+| Nimue | Judith Hastings | Understudy/Swing |
+| Nimue | Mary Sue Berry | Understudy/Swing |
+| Sir Dinadan | John Starkweather | Understudy/Swing |
 | Sir Dinadan | Larry Mitchell | Understudy/Swing |
 | Sir Lionel | Donald Maloof | Understudy/Swing |
+| Sir Lionel | Glenn Kezer | Understudy/Swing |
+| Sir Lionel, Lancelot Du Lac | Don Stewart | Understudy/Swing |
 | Tom of Warwick | Peter De Visé | Understudy/Swing |
+| Tom of Warwick | Richard Mills | Understudy/Swing |
+| Tom of Warwick | Tommy Long | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1574,8 +1759,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Max Tarr, Saul Schecter |
 | Choral Assistant to Mr. Allers | Mary Sue Berry |
+| Composer | Frederick Loewe |
 | Dance and Choral Arrangements | Trude Rittman |
+| Dance and choral arrangements by | Trude Rittman |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
+| Music orchestrated by | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Franz Allers |
 | assistant conductor | Max Tarr |
 | choral assistant to mr. allers | Mary Sue Berry |
@@ -1589,7 +1778,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Pat Drylie |
 | Choreographer | Hanya Holm |
+| Director | Moss Hart |
 | Staging | Moss Hart |
 | assistant to the choreographer | Pat Drylie |
 | choreographer | Hanya Holm |
@@ -1601,10 +1792,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Adrian, Tony Duquette |
+| Costume Designer | Adrian, Tony Duquette |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Jack Mitnick |
+| Sound Designer | Jack Mitnick |
 | costume designer | Tony Duquette |
 | hair designer | Ernest Adler |
 | sound designer | Jack Mitnick |
@@ -1613,6 +1809,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Stone Widney |
 | Producer | Alan Jay Lerner, Frederick Loewe, Moss Hart |
 | assistant to the producer | Stone Widney |
 | producer | Frederick Loewe |
@@ -1696,5 +1893,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/camelot-majestic-theatre-vault-0000007848): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/camelot-2275): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

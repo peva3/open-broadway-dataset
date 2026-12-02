@@ -475,12 +475,32 @@ people:
       role: "Vocal Arrangements"
       name: "Buster Davis"
       person_id: "13598"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Buster Davis"
+      person_id: "13598"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "source material (from plays)"
       name: "Arnold Bennett"
       person_id: "6698"
     - department: "writing"
       role: "bookwriter"
+      name: "Nunnally Johnson"
+      person_id: "85575"
+    - department: "writing"
+      role: "Book Writer"
       name: "Nunnally Johnson"
       person_id: "85575"
     - department: "direction"
@@ -507,6 +527,14 @@ people:
       role: "Choreographer"
       name: "Lee Theodore"
       person_id: "65748"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Fred Hebert"
+      person_id: "36442"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Jay Norman"
+      person_id: "53328"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -523,6 +551,14 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Joel Schenker"
@@ -533,6 +569,9 @@ people:
     - role: "Producer"
       name: "Joel Schenker"
       person_id: "56611"
+    - role: "Producer"
+      name: "The Theatre Guild (Philip Langner and Armina Marshall)"
+      person_id: "ibdbp-thetheatreguildphiliplangnerandarminamarshall"
   crew:
     - role: "press representative"
       name: "Arthur Solomon"
@@ -573,6 +612,9 @@ people:
     - role: "Press Representative"
       name: "Arthur Solomon"
       person_id: "7311"
+    - role: "Casting Consultant"
+      name: "Ruth Kramer"
+      person_id: "97259"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -774,10 +816,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Joyce Brown |
+| Composer | Jule Styne |
+| Lyricist | EY Harburg |
 | Music Orchestrations | Ralph Burns |
 | Music Supervisor | Lilette Hindin |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Buster Davis |
 | Vocal Arrangements | Buster Davis |
+| Vocal arrangements by | Buster Davis |
 | assistant conductor | Joyce Brown |
 | composer | Jule Styne |
 | dance music arranger | Trude Rittman |
@@ -789,6 +835,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Fred Hebert |
+| Assistant. to the Choreographer | Jay Norman |
 | Choreographer | Lee Theodore |
 | Director | Noel Willman |
 | assistant to the choreographer | Jay Norman |
@@ -802,20 +850,23 @@ No guest appearances recorded.
 | --- | --- |
 | Costume Design | Raoul Pène+Du+Bois |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Joel Schenker, The Theatre Guild |
+| Producer | Joel Schenker, The Theatre Guild, The Theatre Guild (Philip Langner and Armina Marshall) |
 | producer | Joel Schenker |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Ruth Kramer |
 | Company Manager | Ralph Roseman |
 | General Manager | Victor Samrock |
 | Press Representative | Arthur Cantor, Arthur Solomon |
@@ -884,4 +935,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Darling of the Day](https://en.wikipedia.org/wiki/Darling_of_the_Day) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/darling-of-the-day-3118): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

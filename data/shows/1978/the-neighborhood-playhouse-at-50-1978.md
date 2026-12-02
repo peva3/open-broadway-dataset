@@ -42,6 +42,10 @@ people:
       role: "Lighting Design"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
   producers:
     - role: "producer"
       name: "Playhouse Repertory Co"
@@ -162,6 +166,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | lighting designer | Richard Winkler |
 
 ## Producing and Management
@@ -217,3 +222,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-neighborhood-playhouse-at-50-3905): opening-night credits, orchestra and understudies.

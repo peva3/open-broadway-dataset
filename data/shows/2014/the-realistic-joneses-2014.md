@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "Will Eno"
       person_id: "109949"
+    - department: "writing"
+      role: "Writer"
+      name: "Will Eno"
+      person_id: "109949"
     - department: "direction"
       role: "producer (artistic director, yale repertory theatre)"
       name: "James Bundy"
@@ -160,6 +164,42 @@ people:
       person_id: "110030"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amy Jean Wright"
+      person_id: "pbp-amyjeanwright"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "G Benjamin Swope"
+      person_id: "37270"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Tess James"
       person_id: "pbp-tessjames"
   producers:
@@ -262,6 +302,21 @@ people:
     - role: "Associate Producer"
       name: "PJ Miller"
       person_id: "86525"
+    - role: "Producer"
+      name: "Amy Danis & Mark Johannes"
+      person_id: "ibdbp-amydanismarkjohannes"
+    - role: "Producer"
+      name: "Gesso Productions"
+      person_id: "ibdbp-gessoproductions"
+    - role: "Producer"
+      name: "Grimaldi Astrachan Hello Entertainment"
+      person_id: "ibdbp-grimaldiastrachanhelloentertainment"
+    - role: "Producer"
+      name: "Mara Smigel Rutter Productions"
+      person_id: "ibdbp-marasmigelrutterproductions"
+    - role: "Producer"
+      name: "KM-R&D"
+      person_id: "ibdbp-kmrd"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -292,7 +347,7 @@ people:
       person_id: "1973"
     - role: "Marketing/Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Marketing/Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
@@ -302,6 +357,42 @@ people:
     - role: "Interactive Marketing"
       name: "Broadway's+Best+Shows"
       person_id: "13043"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Press Representative"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Press Representative"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "Marketing"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Marketing"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Marketing"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Marketing"
+      name: "Thomas Raynor"
+      person_id: "pbp-thomasraynor"
+    - role: "Advertising Associate"
+      name: "Mark Seeley"
+      person_id: "ibdbp-markseeley"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,16 +701,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Tess James |
 | Assistant Lighting Designer | Tess James |
+| Associate Costume Design | Amy Jean Wright |
 | Associate Costume Designer | Amy Jean Wright |
+| Associate Lighting Design | G Benjamin Swope |
 | Associate Lighting Designer | G Benjamin Swope |
+| Associate Scenic Design | Tim McMath |
 | Associate Set Designer | Tim McMath |
+| Associate Sound Design | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | Kaye Voyce |
+| Costume Designer | Kaye Voyce |
 | Hair and Make-up Stylist | Jason Hayes |
 | Lighting Design | Mark Barton |
+| Lighting Designer | Mark Barton |
 | Scenic Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | costume design | Kaye Voyce |
 | lighting design | Mark Barton |
 | scenic design | David Zinn |
@@ -630,7 +730,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Michael Crea, PJ Miller |
-| Producer | Amy Danis, Andy Sandberg, Angelina Fiordellisi, Bellanca Smigel Rutter, Caiola Productions, CandyWendyJamie Productions, Daniel Wallace, Dennis Grimaldi, Dominick LaRuffa, Jr., Finn Moellenberg Productions, Hello Entertainment, JAM Theatricals, Jay Franke, Jeffrey Richards, Jerry Frankel, John Mara, Jr., Ken Mahoney, Margot Astrachan, Mark Johannes, Mary Lu Roffe, Meg Herman, Rob Hinderliter, Scott M. Delman, Stacey Mindich, Susan Quint Gallin, Trish Whitehurst, Will Trice, William Berlind |
+| Producer | Amy Danis, Amy Danis & Mark Johannes, Andy Sandberg, Angelina Fiordellisi, Bellanca Smigel Rutter, Caiola Productions, CandyWendyJamie Productions, Daniel Wallace, Dennis Grimaldi, Dominick LaRuffa, Jr., Finn Moellenberg Productions, Gesso Productions, Grimaldi Astrachan Hello Entertainment, Hello Entertainment, JAM Theatricals, Jay Franke, Jeffrey Richards, Jerry Frankel, John Mara, Jr., KM-R&D, Ken Mahoney, Mara Smigel Rutter Productions, Margot Astrachan, Mark Johannes, Mary Lu Roffe, Meg Herman, Rob Hinderliter, Scott M. Delman, Stacey Mindich, Susan Quint Gallin, Trish Whitehurst, Will Trice, William Berlind |
 | associate producer | PJ Miller |
 | producer | Will Trice |
 | producer (in association with) | Yale Repertory Theatre |
@@ -640,11 +740,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
+| Advertising Associate | Mark Seeley |
 | Associate General Manager | Steve Dow |
+| Casting | Daniel Swee |
 | Company Manager | Lizbeth Cone |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Jeffrey Richards Associates |
 | Interactive Marketing | Broadway's+Best+Shows |
+| Marketing | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Marketing/Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
+| Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Jeffrey Richards Associates, Thomas Raynor |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
 | casting | Daniel Swee |
@@ -716,5 +821,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Realistic Joneses](https://en.wikipedia.org/wiki/The_Realistic_Joneses) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-realistic-joneses-496249): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

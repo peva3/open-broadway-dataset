@@ -104,6 +104,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "The Jimmy Giuffre Quartet"
+      person_id: "pbp-thejimmygiuffrequartet"
     - department: "direction"
       role: "director"
       name: "Jiri Srnec"
@@ -261,7 +265,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | The Jimmy Giuffre Quartet |
 
 ## Direction and Choreography
 
@@ -341,3 +347,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-apparition-theatre-of-prague-3345): opening-night credits, orchestra and understudies.

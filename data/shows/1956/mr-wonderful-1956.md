@@ -510,6 +510,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Foster"
+      performer: "T J Halligan"
+      person_id: "102798"
+      covers: null
+      start: null
+      end: null
+    - character: "Lil Campbell"
+      performer: "Pat Wilkes"
+      person_id: "86886"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethel Pearson"
+      performer: "Louise Woods"
+      person_id: "69666"
+      covers: null
+      start: null
+      end: null
+    - character: "Lil Campbell"
+      performer: "Ann Buckles"
+      person_id: "5205"
+      covers: null
+      start: null
+      end: null
+    - character: "Unemployed Actress"
+      performer: "Rina Falcone"
+      person_id: "93418"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita Romano"
+      performer: "Joan Morton"
+      person_id: "55989"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -529,6 +565,50 @@ people:
       role: "Music Orchestrations"
       name: "Morton L Stevens"
       person_id: "81939"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Composer"
+      name: "Larry Holofcener"
+      person_id: "ibdbp-larryholofcener"
+    - department: "music"
+      role: "Composer"
+      name: "George Weiss"
+      person_id: "39593"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Larry Holofcener"
+      person_id: "ibdbp-larryholofcener"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Weiss"
+      person_id: "39593"
+    - department: "music"
+      role: "Musical Director"
+      name: "Morton Stevens"
+      person_id: "81950"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Morton Stevens"
+      person_id: "81950"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joseph Stein"
+      person_id: "60043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Glickman"
+      person_id: "pbp-willglickman"
     - department: "direction"
       role: "Director"
       name: "Jack Donohue"
@@ -555,6 +635,18 @@ people:
       person_id: "pbp-robertmackintosh"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -830,9 +922,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dad; Uncle | George Watts | Understudy/Swing |
+| Ethel Pearson | Louise Woods | Understudy/Swing |
 | Fred Campbell | Bob Leslie | Understudy/Swing |
 | Hal | Jimmie Thompson | Understudy/Swing |
+| Lil Campbell | Ann Buckles | Understudy/Swing |
+| Lil Campbell | Pat Wilkes | Understudy/Swing |
+| Mr. Foster | T J Halligan | Understudy/Swing |
+| Rita Romano | Joan Morton | Understudy/Swing |
 | Rita Romano | Patti Wharton | Understudy/Swing |
+| Unemployed Actress | Rina Falcone | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -862,8 +960,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George Weiss, Jerry Bock, Larry Holofcener |
+| Lyricist | George Weiss, Jerry Bock, Larry Holofcener |
 | Music Orchestrations | Morton L Stevens, Ted Royal |
-| Musical Director | Morton L Stevens |
+| Music orchestrated by | Morton Stevens, Ted Royal |
+| Musical Director | Morton L Stevens, Morton Stevens |
 | lyricist | George David Weiss |
 
 ## Direction and Choreography
@@ -877,8 +978,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Mackintosh |
+| Costume Designer | Robert Mackintosh |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
@@ -954,3 +1058,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mr. Wonderful (musical)](https://en.wikipedia.org/wiki/Mr._Wonderful_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mr-wonderful-2408): opening-night credits, orchestra and understudies.

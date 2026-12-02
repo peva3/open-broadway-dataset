@@ -251,6 +251,10 @@ people:
       role: "Playwright"
       name: "Neil Simon"
       person_id: "84165"
+    - department: "writing"
+      role: "Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -326,11 +330,31 @@ people:
     - department: "design"
       role: "Assistant Costume Design"
       name: "Brian K. Mear"
-      person_id: "pbp-briankmear"
+      person_id: "ibdbp-briankmear"
     - department: "design"
       role: "Assistant Effects Designer"
       name: "Miriam Crowe"
       person_id: "80386"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -402,6 +426,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -626,10 +656,15 @@ No music credits recorded.
 | Associate Costume Design | Thomas M Beall |
 | Associate Lighting Design | Philip S Rosenberg |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | Wig Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | hair and wig designer | Paul Huntley |
@@ -651,12 +686,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jay Binder |
 | Company Manager | Edward J Nelson |
 | General Manager | Abbie M Strassler |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph, Terry M. Lilly |
+| Press Representative | Bill Evans +Associates, Jim Randolph, Terry M. Lilly |
 | Stage Manager | J Philip Bassett |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
@@ -725,4 +760,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [45 Seconds from Broadway](https://en.wikipedia.org/wiki/45_Seconds_from_Broadway) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/45-seconds-from-broadway-12916): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

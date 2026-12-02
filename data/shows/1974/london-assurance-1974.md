@@ -210,6 +210,10 @@ people:
       role: "Director"
       name: "Ronald Eyre"
       person_id: "95751"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Howard Panter"
+      person_id: "47502"
     - department: "design"
       role: "scenic designer"
       name: "Alan Tagg"
@@ -236,6 +240,22 @@ people:
       person_id: "pbp-michaelstennett"
     - department: "design"
       role: "Lighting Design"
+      name: "Robert Ornbo"
+      person_id: "94623"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Walker"
+      person_id: "22395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Stennett"
+      person_id: "pbp-michaelstennett"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Robert Ornbo"
       person_id: "94623"
   producers:
@@ -291,6 +311,9 @@ people:
     - role: "Press Representative"
       name: "Warren Knowlton"
       person_id: "109521"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -451,10 +474,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -537,6 +560,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Howard Panter |
 | Director | Ronald Eyre |
 | director | Ronald Eyre |
 
@@ -545,8 +569,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Walker, Michael Stennett |
+| Costume Designer | David Walker, Michael Stennett |
 | Lighting Design | Robert Ornbo |
+| Lighting Designer | Robert Ornbo |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | costume designer | David Walker |
 | lighting designer | Robert Ornbo |
 | scenic designer | Alan Tagg |
@@ -565,7 +592,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Nelle Nugent |
 | Press | Anne Obert Weinberg |
-| Press Representative | Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
+| Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
 | Production Stage Manager | John Wallbank |
 | Stage Manager | Michael Cass Jones |
 | general manager | Nelle Nugent |
@@ -633,5 +660,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [London Assurance](https://en.wikipedia.org/wiki/London_Assurance) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/london-assurance-3500): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

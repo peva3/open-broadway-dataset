@@ -151,6 +151,18 @@ people:
       role: "Costume Design"
       name: "Winn Morton"
       person_id: "111991"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Winn Morton"
+      person_id: "111991"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer (in association with)"
       name: "Jerome Whyte"
@@ -177,6 +189,9 @@ people:
     - role: "Business Manager"
       name: "Maurice Winters"
       person_id: "77252"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -312,8 +327,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Winn Morton |
+| Costume Designer | Winn Morton |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | costume designer | Winn Morton |
 | lighting designer | Donald Oenslager |
 
@@ -330,6 +348,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Business Manager | Maurice Winters |
+| Press Representative | Betty Lee Hunt |
 | Stage Manager | Randall Brooks, Steven Meyer |
 | business manager | Maurice Winters |
 | stage manager | Steven Meyer |
@@ -381,3 +400,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Avanti!](https://en.wikipedia.org/wiki/Avanti%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/avanti-3119): opening-night credits, orchestra and understudies.

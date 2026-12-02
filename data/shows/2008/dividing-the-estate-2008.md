@@ -192,6 +192,10 @@ people:
       role: "Playwright"
       name: "Horton Foote"
       person_id: "47331"
+    - department: "writing"
+      role: "Writer"
+      name: "Horton Foote"
+      person_id: "47331"
     - department: "direction"
       role: "director"
       name: "Michael Wilson"
@@ -224,6 +228,18 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
     - department: "design"
       role: "costume designer"
       name: "David C Woolard"
@@ -270,6 +286,42 @@ people:
       person_id: "18047"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Bridget O'Connor"
+      person_id: "12989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jeff Cowie"
+      person_id: "54158"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Barber"
+      person_id: "21519"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Kevin Brainerd"
+      person_id: "63598"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ben Krall"
+      person_id: "9236"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Bridget O'Connor"
       person_id: "12989"
   producers:
@@ -322,6 +374,18 @@ people:
     - role: "Associate Production Manager"
       name: "Paul Smithyman"
       person_id: "87999"
+    - role: "General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -553,21 +617,33 @@ No guest appearances recorded.
 | LCT Casting Director | Daniel Swee |
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Linda Mason Ross |
+| MTC Director of Casting | Daniel Swee |
+| MTC Director of Development | Hattie K Jutagir |
+| MTC Director of Marketing | Linda Mason Ross |
 | director | Michael Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Bridget O'Connor |
 | Assistant Sound Designer | Bridget O'Connor |
+| Associate Costume Design | Kevin Brainerd |
 | Associate Costume Designer | Kevin Brainerd |
+| Associate Lighting Design | Ben Krall |
 | Associate Lighting Designer | Ben Krall |
+| Associate Scenic Design | David Barber |
 | Associate Set Designer | David Barber |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Rui Rita |
+| Lighting Designer | Rui Rita |
 | Scenic Design | Jeff Cowie |
+| Scenic Designer | Jeff Cowie |
 | costume designer | David C Woolard |
 | lighting designer | Rui Rita |
 | scenic designer | Jeff Cowie |
@@ -586,15 +662,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | SPOTCo, Inc., Serino Coyne |
 | Assistant Stage Manager | Cole P. Bonenberger |
 | Associate General Manager | Jessica Niebanck |
 | Associate Production Manager | Paul Smithyman |
 | Casting | Stephanie Klapper |
 | Company Manager | Matthew Markoff |
+| General Manager | Adam Siegel |
+| General Press Representative | Philip Rinaldi |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Production Manager | Jeff Hamlin |
+| Production Manager | Jeff Hamlin |
 | Production Stage Manager | Roy Harris |
 
 ## Orchestra
@@ -660,5 +739,6 @@ The Gordons of Harrison, Texas, have enjoyed years of leisure, wealth and privil
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dividing the Estate](https://en.wikipedia.org/wiki/Dividing_the_Estate) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/dividing-the-estate-booth-theatre-vault-0000001654): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dividing-the-estate-479746): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

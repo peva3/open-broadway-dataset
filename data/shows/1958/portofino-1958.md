@@ -314,6 +314,30 @@ people:
       role: "Vocal Arrangements"
       name: "Joe Moon"
       person_id: "56433"
+    - department: "music"
+      role: "Composer"
+      name: "Louis Bellson"
+      person_id: "pbp-louisbellson"
+    - department: "music"
+      role: "Composer"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Ney"
+      person_id: "pbp-richardney"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip Lang"
+      person_id: "89765"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joe Moon"
+      person_id: "56433"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Ney"
+      person_id: "pbp-richardney"
     - department: "direction"
       role: "Director"
       name: "Karl Genus"
@@ -336,6 +360,18 @@ people:
       person_id: "49640"
     - department: "design"
       role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Wolfgang Roth"
+      person_id: "112085"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Lee Watson"
       person_id: "65761"
   producers:
@@ -522,9 +558,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Louis Bellson, Will Irwin |
+| Lyricist | Richard Ney |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip Lang |
 | Musical Director | Will Irwin |
 | Vocal Arrangements | Joe Moon |
+| Vocal arrangements by | Joe Moon |
 | lyricist (additional) | Sheldon Harnick |
 
 ## Direction and Choreography
@@ -539,8 +579,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Wolfgang Roth |
+| Scenic Designer | Wolfgang Roth |
 
 ## Producing and Management
 
@@ -607,3 +650,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Portofino (musical)](https://en.wikipedia.org/wiki/Portofino_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/portofino-2677): opening-night credits, orchestra and understudies.

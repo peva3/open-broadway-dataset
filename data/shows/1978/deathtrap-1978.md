@@ -176,6 +176,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sidney Bruhl"
+      performer: "Donald Barton"
+      person_id: "24173"
+      covers: null
+      start: null
+      end: null
+    - character: "Myra Bruhl, Helga ten Dorp"
+      performer: "Patricia Guinan"
+      person_id: "86996"
+      covers: null
+      start: null
+      end: null
+    - character: "Clifford Anderson"
+      performer: "Michael McBride"
+      person_id: "pbp-michaelmcbride"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -217,6 +235,18 @@ people:
       person_id: "97332"
     - department: "design"
       role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
@@ -420,7 +450,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "82765"
+    person_id: "58856"
     productions:
       - "Deathtrap"
     production_ids:
@@ -453,10 +483,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -518,7 +548,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Clifford Anderson | Ernie Townsend | Understudy/Swing |
+| Clifford Anderson | Michael McBride | Understudy/Swing |
 | Helga ten Dorp; Myra Bruhl | Jan Farrand | Understudy/Swing |
+| Myra Bruhl, Helga ten Dorp | Patricia Guinan | Understudy/Swing |
+| Sidney Bruhl | Donald Barton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -548,8 +581,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Ruth Morley |
 | lighting designer | Marc B Weiss |
 | scenic designer | William Ritman |
@@ -653,5 +689,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Deathtrap (play)](https://en.wikipedia.org/wiki/Deathtrap_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/deathtrap-4042): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

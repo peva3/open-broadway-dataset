@@ -126,6 +126,10 @@ people:
       role: "Incidental Music"
       name: "Kirk Nurock"
       person_id: "63931"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Kirk Nurock"
+      person_id: "63931"
     - department: "writing"
       role: "playwright"
       name: "August Strindberg"
@@ -158,6 +162,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "lighting designer"
       name: "Arden Fingerhut"
@@ -188,6 +196,22 @@ people:
       person_id: "6499"
     - department: "design"
       role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Hair and Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -348,6 +372,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Kirk Nurock |
+| Incidental music by | Kirk Nurock |
 | composer (incidental music) | Kirk Nurock |
 
 ## Direction and Choreography
@@ -355,6 +380,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Göran Graffman |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -366,9 +392,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Kellogg |
 | costume designer | Jennifer Von+Mayrhauser |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Arden Fingerhut |
@@ -441,3 +471,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-father-circle-in-the-square-theatre-vault-0000003274): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-father-4106): opening-night credits, orchestra and understudies.

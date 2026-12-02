@@ -248,6 +248,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Miles Gloriosus a warrior"
+      performer: "Ronald Holgate"
+      person_id: "95768"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Gymnasia"
       performer: "Lucienne Bridou"
@@ -288,6 +295,48 @@ people:
     - character: "Erronius; Hysterium; Prologus; Pseudolus; Senex"
       performer: "Coley Worth"
       person_id: "19294"
+      covers: null
+      start: null
+      end: null
+    - character: "Protean"
+      performer: "George Martin"
+      person_id: "39096"
+      covers: null
+      start: null
+      end: null
+    - character: "Protean"
+      performer: "Tom Abbott"
+      person_id: "105270"
+      covers: null
+      start: null
+      end: null
+    - character: "Courtesan"
+      performer: "Mary Burr"
+      person_id: "75637"
+      covers: null
+      start: null
+      end: null
+    - character: "Courtesan"
+      performer: "Diane Coupé"
+      person_id: "23355"
+      covers: null
+      start: null
+      end: null
+    - character: "Prologus, Pseudolus"
+      performer: "Danny Dayton"
+      person_id: "21158"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Diana Ede"
+      person_id: "23271"
+      covers: null
+      start: null
+      end: null
+    - character: "Hysterium"
+      performer: "Eddie Phillips"
+      person_id: "26799"
       covers: null
       start: null
       end: null
@@ -346,6 +395,26 @@ people:
       role: "Additional Dance Music"
       name: "Betty Walberg"
       person_id: "10844"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Additional dance music by"
+      name: "Betty Walberg"
+      person_id: "10844"
     - department: "writing"
       role: "bookwriter"
       name: "Burt Shevelove"
@@ -354,6 +423,14 @@ people:
       role: "source material (based on plays)"
       name: "Plautus"
       person_id: "90243"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Larry Gelbart"
+      person_id: "64702"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -378,6 +455,18 @@ people:
       role: "Uncredited staging and choreography"
       name: "Jerome Robbins"
       person_id: "54836"
+    - department: "direction"
+      role: "Alvin Theatre Managing Director"
+      name: "Lester Osterman"
+      person_id: "66856"
+    - department: "direction"
+      role: "Uncredited staging and choreography by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "George Martin"
+      person_id: "39096"
     - department: "design"
       role: "wig designer"
       name: "Bob Kelly"
@@ -412,6 +501,26 @@ people:
       person_id: "20367"
     - department: "design"
       role: "Wig Design"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Stylist"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Wig Designer"
       name: "Bob Kelly"
       person_id: "12050"
   producers:
@@ -467,6 +576,9 @@ people:
     - role: "Company Manager"
       name: "Clarence Jacobson"
       person_id: "18624"
+    - role: "Alvin Theatre General Manager"
+      name: "Richard Horner"
+      person_id: "92828"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -698,10 +810,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -749,6 +861,7 @@ No pre-Broadway engagement recorded.
 | Hysterium | Jack Gilford |
 | Lycus | John Carradine |
 | Miles Gloriosus | Ron Holgate |
+| Miles Gloriosus a warrior | Ronald Holgate |
 | Panacea | Lucienne Bridou |
 | Philia | Marie Santell |
 | Philia | Preshy Marker |
@@ -776,13 +889,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Courtesan | Diane Coupé | Understudy/Swing |
+| Courtesan | Mary Burr | Understudy/Swing |
 | Courtesan | Roberta Keith | Understudy/Swing |
 | Domina | Julia Ross | Understudy/Swing |
 | Erronius; Hysterium; Prologus; Pseudolus; Senex | Coley Worth | Understudy/Swing |
 | Gymnasia | Lucienne Bridou | Understudy/Swing |
 | Hero | David Evans | Understudy/Swing |
+| Hysterium | Eddie Phillips | Understudy/Swing |
 | Miles Gloriosus | George Reeder | Understudy/Swing |
 | Philia | Marie Santell | Understudy/Swing |
+| Prologus, Pseudolus | Danny Dayton | Understudy/Swing |
+| Protean | Tom Abbott | Understudy/Swing |
+| Protean | George Martin | Understudy/Swing |
+| Understudy/Swing | Diana Ede | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -808,9 +928,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance Music | Betty Walberg |
+| Additional dance music by | Betty Walberg |
 | Assistant Conductor | Herb Schutz |
+| Composer | Stephen Sondheim |
 | Conductor | Arthur Wagner |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Irwin Kostal, Sid Ramin |
+| Music orchestrated by | Irwin Kostal, Sid Ramin |
 | Musical Director | Harold Hastings |
 | assistant conductor | Herb Schutz |
 | composer | Stephen Sondheim |
@@ -824,9 +948,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Alvin Theatre Managing Director | Lester Osterman |
+| Assistant. to the Choreographer | George Martin |
 | Choreographer | Jack Cole |
 | Director | George Abbott |
 | Uncredited staging and choreography | Jerome Robbins |
+| Uncredited staging and choreography by | Jerome Robbins |
 | assistant to the choreographer | George Martin |
 | choreographer | Jerome Robbins |
 | director | George Abbott |
@@ -836,10 +963,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Hair Design | D Rusty Bonaccorso |
+| Hair Stylist | D Rusty Bonaccorso |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Wig Design | Bob Kelly |
+| Wig Designer | Bob Kelly |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Tony Walton |
@@ -857,6 +989,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Alvin Theatre General Manager | Richard Horner |
 | Casting | Judith Abbott |
 | Company Manager | Clarence Jacobson |
 | General Manager | Carl Fisher |
@@ -937,5 +1070,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-alvin-theatre-vault-0000000896): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-funny-thing-happened-on-the-way-to-the-forum-2779): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

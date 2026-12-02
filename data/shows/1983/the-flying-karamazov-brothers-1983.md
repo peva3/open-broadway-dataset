@@ -125,6 +125,22 @@ people:
       role: "Sound Design"
       name: "Robert Kerzman"
       person_id: "94346"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
   producers:
     - role: "associate producer"
       name: "Harold Thau"
@@ -177,7 +193,7 @@ people:
       person_id: "4423"
     - role: "General Manager"
       name: "Richard Horner Associates, Ltd."
-      person_id: "pbp-richardhornerassociatesltd"
+      person_id: "ibdbp-richardhornerassociatesltd"
     - role: "Company Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -208,6 +224,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Glenn Neufeld"
       person_id: "pbp-glennneufeld"
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -337,9 +356,13 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Robert Fletcher |
+| Scenic Designer | Robert Fletcher |
 | Sound Design | Robert Kerzman |
+| Sound Designer | Robert Kerzman |
 | costume designer | Robert Fletcher |
 | lighting designer | Marc B Weiss |
 | sound designer | Robert Kerzman |
@@ -357,7 +380,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Fred Golden, Scott H. Mauro |
+| Advertising | Ash  LeDonne, Fred Golden, Scott H. Mauro, Scott Mauro |
 | Assistant Company Manager | Kerrin K Clark |
 | Assistant Stage Manager | Glenn Neufeld |
 | Company Manager | Leonard Soloway |
@@ -427,3 +450,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Flying Karamazov Brothers](https://en.wikipedia.org/wiki/The_Flying_Karamazov_Brothers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-flying-karamazov-brothers-4226): opening-night credits, orchestra and understudies.

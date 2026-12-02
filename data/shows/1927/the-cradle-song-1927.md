@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sister Tornera"
+      performer: "Margaret G. Love"
+      person_id: "ibdbp-margaretglove"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,6 +241,14 @@ people:
       role: "Costume Design"
       name: "Gladys E Calthrop"
       person_id: "40763"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "GE Calthrop"
+      person_id: "37405"
+    - department: "design"
+      role: "Costume Designer"
+      name: "GE Calthrop"
+      person_id: "37405"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -373,6 +388,7 @@ No pre-Broadway engagement recorded.
 | Sister Maria Jesus | Glesca Marshall |
 | Sister Sagrario | Jocelyn Gordon |
 | Sister Tornera | Margaret Love |
+| Sister Tornera | Margaret G. Love |
 | Teresa | Ria Mooney |
 | The Doctor | Egon Brecher |
 | The Mistress of Novices | Mary Ward |
@@ -418,7 +434,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gladys E Calthrop |
+| Costume Designer | GE Calthrop |
 | Scenic Design | Gladys E Calthrop |
+| Scenic Designer | GE Calthrop |
 | costume designer | GE Calthrop |
 
 ## Producing and Management
@@ -481,3 +499,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cradle-song-10214): opening-night credits, orchestra and understudies.

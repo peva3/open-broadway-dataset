@@ -130,8 +130,24 @@ people:
       role: "Music Supervisor"
       name: "Michael Rafter"
       person_id: "79089"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Rafter"
+      person_id: "79089"
     - department: "writing"
       role: "bookwriter"
+      name: "Sherie Rene Scott"
+      person_id: "99772"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dick Scanlan"
+      person_id: "23520"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sherie Rene Scott"
       person_id: "99772"
     - department: "direction"
@@ -314,6 +330,70 @@ people:
       role: "Make-Up"
       name: "Tiffany Hicks"
       person_id: "104887"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Broecker"
+      person_id: "105310"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Kurt Eric Fischer"
+      person_id: "ibdbp-kurtericfischer"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Barrett"
+      person_id: "56848"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tiffany Hicks"
+      person_id: "104887"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jonathan Collins"
+      person_id: "59113"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Withrow"
+      person_id: "22429"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Sporer"
+      person_id: "505"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Paul Toben"
+      person_id: "88046"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Dan Scully"
+      person_id: "20743"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Craig Stelzenmuller"
+      person_id: "19997"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -406,6 +486,24 @@ people:
     - role: "Stage Manager"
       name: "Francesca Russell"
       person_id: "34916"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Richard C Rauscher"
+      person_id: "92569"
+    - role: "Additional Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "bass"
       performer: "Brian Hamm"
@@ -442,6 +540,10 @@ people:
     - instrument: "Violin/Guitar"
       performer: "Joe Brent"
       person_id: "56248"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthall"
+      person_id: "ibdbp-johnbenthall"
       chair: null
   replacements: []
   guest_appearances: []
@@ -708,10 +810,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -778,7 +880,9 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Marco Paguia |
 | Music Supervisor | Michael Rafter |
+| Music orchestrated by | Tom Kitt |
 | Musical Director | Marco Paguia |
+| Musical Supervisor | Michael Rafter |
 | Orchestrations & Arrangements | Tom Kitt |
 | conductor | Marco Paguia |
 | music arranger | Tom Kitt |
@@ -810,18 +914,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Craig Stelzenmuller |
 | Assistant Lighting Designer | Craig Stelzenmuller |
+| Associate Costume Design | David Withrow |
 | Associate Costume Designer | David Withrow |
+| Associate Lighting Design | Aaron Sporer, Paul Toben |
 | Associate Lighting Designer | Aaron Sporer, Paul Toben |
+| Associate Projection Design | Dan Scully |
 | Associate Projection Designer | Dan Scully |
+| Associate Scenic Design | Jonathan Collins |
 | Associate Set Designer | Jonathan Collins |
+| Associate Sound Design | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Tom Broecker |
+| Costume Designer | Tom Broecker |
 | Hair Design | John Barrett |
+| Hair Designer | John Barrett |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Make-Up | Tiffany Hicks |
+| Make-up Designer | Tiffany Hicks |
 | Projection Design | Darrel Maloney |
+| Projection Designer | Darrel Maloney |
+| Scenic Designer | Christine Jones |
 | Sound Design | Ashley Hanson, Brian Ronan, Kurt Fischer |
+| Sound Designer | Ashley Hanson, Brian Ronan, Kurt Eric Fischer |
 | assistant lighting designer | Craig Stelzenmuller |
 | associate costume designer | David Withrow |
 | associate lighting designer | Paul Toben |
@@ -849,15 +966,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Additional Casting | Jim Carnahan |
-| Advertising | SpotCo |
-| Company Manager | Carly DiFulvio Allen |
+| Additional Casting | Jim Carnahan, Jim Carnahan C.S.A. |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Rebecca Habel |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Interactive Marketing | Situation Interactive |
 | Original Casting | Melcap Casting |
 | Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
-| Production Stage Manager | Richard Rauscher |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Richard C Rauscher, Richard Rauscher |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Bryce McDonald, Francesca Russell |
 | advertising | Inc. Spotco |
@@ -878,7 +996,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Brian Hamm |
 | Drums | Clint de Ganon |
-| Guitar | John Benthal |
+| Guitar | John Benthal, John Benthall |
 | Piano | Marco Paguia |
 | Violin/Guitar | Joe Brent |
 | bass | Brian Hamm |
@@ -964,6 +1082,7 @@ In Everyday Rapture, Sherie Rene Scott recounts her life as a young woman on a p
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Everyday Rapture](https://en.wikipedia.org/wiki/Everyday_Rapture) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/everyday-rapture-american-airlines-theatre-vault-0000010365): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/everyday-rapture-487670/): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

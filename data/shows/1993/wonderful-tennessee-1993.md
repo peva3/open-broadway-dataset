@@ -188,6 +188,30 @@ people:
       role: "Associate Lighting Design"
       name: "Mike Baldassari"
       person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joe Vanek"
+      person_id: "56530"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mick Hughes"
+      person_id: "79470"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dave Nolan"
+      person_id: "21432"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -250,6 +274,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Company Manager"
+      name: "Thomas P Santopietro"
+      person_id: "104692"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,11 +427,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
 | Costume Design | Joe Vanek |
+| Costume Designer | Joe Vanek |
 | Lighting Design | Mick Hughes |
+| Lighting Designer | Mick Hughes |
 | Scenic Design | Joe Vanek |
+| Scenic Designer | Joe Vanek |
 | Sound Design | Dave Nolan, T Richard Fitzgerald |
+| Sound Designer | Dave Nolan, T Richard Fitzgerald |
 | associate lighting designer | Michael Baldassari |
 | lighting designer | Mick Hughes |
 | logo designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -422,9 +456,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting Consultant | Hughes / Moss Casting |
-| Company Manager | Tom Santopietro |
+| Company Manager | Thomas P Santopietro, Tom Santopietro |
 | General Manager | Joseph Harris |
 | General Press Representative | Sam Rudy, Shirley Herz |
 | Production Stage Manager | Sally Jacobs |
@@ -493,4 +527,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wonderful-tennessee-4578): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

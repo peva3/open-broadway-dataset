@@ -226,6 +226,10 @@ people:
       role: "Incidental Music"
       name: "Jake Holmes"
       person_id: "51095"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jake Holmes"
+      person_id: "51095"
     - department: "writing"
       role: "playwright"
       name: "Alan Ayckbourn"
@@ -264,6 +268,10 @@ people:
       person_id: "8536"
     - department: "direction"
       role: "Associate Artistic Director"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
       name: "Michael Bush"
       person_id: "78508"
     - department: "design"
@@ -306,6 +314,26 @@ people:
       role: "Hair Design"
       name: "John D Quaglia"
       person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Sorce"
+      person_id: "105622"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Quaglia"
+      person_id: "58371"
   producers:
     - role: "executive producer"
       name: "Barry Grove"
@@ -386,6 +414,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "MTC General Manager"
+      name: "Victoria Bailey"
+      person_id: "107273"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -538,10 +572,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -624,6 +658,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jake Holmes |
+| Incidental music by | Jake Holmes |
 | composer (incidental music) | Jake Holmes |
 
 ## Direction and Choreography
@@ -634,6 +669,7 @@ No guest appearances recorded.
 | Associate Artistic Director | Michael Bush |
 | Director | Lynne Meadow |
 | Fight Director | J Allen Suddeth |
+| MTC Associate Artistic Director | Michael Bush |
 | Managing Director | Barry Grove |
 | director | Lynne Meadow |
 | fight director | J Allen Suddeth |
@@ -644,10 +680,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | John D Quaglia |
+| Hair Designer | John Quaglia |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Tom Sorce |
+| Sound Designer | Tom Sorce |
 | costume designer | Ann Roth |
 | hair designer | John Quaglia |
 | lighting designer | Peter Kaczorowski |
@@ -669,11 +710,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Casting | Donna Isaacson, Randy Carrig |
 | Company Manager | Peter Bogyo |
 | General Manager | Gindi Theatrical Management, Victoria Bailey |
 | General Press Representative | Helene Davis |
+| MTC General Manager | Victoria Bailey |
 | Production Manager | Michael R Moody |
 | Production Stage Manager | James Harker |
 | Stage Manager | John M Atherlay |
@@ -750,6 +792,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Small Family Business](https://en.wikipedia.org/wiki/A_Small_Family_Business) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-small-family-business-4685): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

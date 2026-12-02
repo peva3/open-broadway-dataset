@@ -151,6 +151,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lavinia Penniman, Elizabeth Almond, Mrs. Montgomery, Maria"
+      performer: "Diana Mathews"
+      person_id: "ibdbp-dianamathews"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -206,6 +212,22 @@ people:
       role: "Hair Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "associate producer"
       name: "Ken Morse"
@@ -250,6 +272,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -395,6 +423,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dr. Austin Sloper | William Gibberson | Understudy/Swing |
 | Elizabeth Almond; Lavinia Penniman; Maria; Mrs. Montgomery | Diana Matthews | Understudy/Swing |
 | Lavinia Penniman | Toni Darnay | Understudy/Swing |
+| Lavinia Penniman, Elizabeth Almond, Mrs. Montgomery, Maria | Diana Mathews | Understudy/Swing |
 | Morris Townsend | Roger Baron | Understudy/Swing |
 
 ## Cast Replacements
@@ -421,9 +450,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | David F Segal |
@@ -443,9 +476,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Betty Lee Hunt |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Stage Manager | Joe Lorden |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Inc. Theatre Now |
@@ -510,4 +543,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heiress-broadhurst-theatre-vault-0000002025): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-heiress-3986): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

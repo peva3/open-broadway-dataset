@@ -224,6 +224,10 @@ people:
       role: "Incidental Music"
       name: "Nick Bicât"
       person_id: "84644"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Nick Bicât"
+      person_id: "84644"
     - department: "writing"
       role: "Writer"
       name: "David Hare"
@@ -274,6 +278,22 @@ people:
       person_id: "6499"
     - department: "design"
       role: "Hair Design"
+      name: "Andrew Reese"
+      person_id: "4783"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Gunter"
+      person_id: "57606"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Hair Designer"
       name: "Andrew Reese"
       person_id: "4783"
   producers:
@@ -466,10 +486,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -552,6 +572,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Nick Bicât |
+| Incidental music by | Nick Bicât |
 | composer (incidental music) | Nick Bicât |
 
 ## Direction and Choreography
@@ -568,9 +589,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Andrew Reese |
+| Hair Designer | Andrew Reese |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | John Gunter |
+| Scenic Designer | John Gunter |
 | costume designer | Jane Greenwood |
 | hair designer | Andrew Reese |
 | lighting designer | Arden Fingerhut |
@@ -662,5 +687,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plenty (play)](https://en.wikipedia.org/wiki/Plenty_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/plenty-4202): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

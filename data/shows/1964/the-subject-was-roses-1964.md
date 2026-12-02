@@ -119,6 +119,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Timmy Cleary"
+      performer: "Dustin Hoffman"
+      person_id: "25953"
+      covers: null
+      start: null
+      end: null
+    - character: "Nettie Cleary"
+      performer: "Marjorie Stapp"
+      person_id: "pbp-marjoriestapp"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -156,6 +168,18 @@ people:
       person_id: "24240"
     - department: "design"
       role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donald Foote"
+      person_id: "24240"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jules Fisher"
       person_id: "60857"
   producers:
@@ -386,10 +410,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -443,6 +467,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | John Cleary | Joseph Sullivan | Understudy/Swing |
 | Nettie Cleary | Peg Murray | Understudy/Swing |
+| Nettie Cleary | Marjorie Stapp | Understudy/Swing |
+| Timmy Cleary | Dustin Hoffman | Understudy/Swing |
 | Timmy Cleary | Matt Clark | Understudy/Swing |
 
 ## Cast Replacements
@@ -472,8 +498,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Donald Foote |
+| Costume Designer | Donald Foote |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Edgar Lansbury |
+| Scenic Designer | Edgar Lansbury |
 | costume designer | Donald Foote |
 | lighting designer | Jules Fisher |
 
@@ -554,5 +583,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Subject Was Roses](https://en.wikipedia.org/wiki/The_Subject_Was_Roses) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-subject-was-roses-3202): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

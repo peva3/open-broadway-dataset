@@ -246,6 +246,10 @@ people:
       role: "Incidental Music"
       name: "Claibe Richardson"
       person_id: "18307"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Claibe Richardson"
+      person_id: "18307"
     - department: "writing"
       role: "playwright"
       name: "George S Kaufman"
@@ -296,6 +300,22 @@ people:
       person_id: "57561"
     - department: "design"
       role: "Wig Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Wig Designer"
       name: "Lyn Quiyou"
       person_id: "70367"
   producers:
@@ -363,6 +383,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -509,7 +532,7 @@ awards:
     result: "won"
     recipient: "Eva Le Gallienne"
     recipient_type: "person"
-    person_id: "32624"
+    person_id: "32623"
     productions:
       - "The Royal Family"
     production_ids:
@@ -543,10 +566,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -634,6 +657,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Claibe Richardson |
+| Incidental music by | Claibe Richardson |
 | composer (incidental music) | Claibe Richardson |
 
 ## Direction and Choreography
@@ -648,9 +672,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Wig Design | Lyn Quiyou |
+| Wig Designer | Lyn Quiyou |
 | costume designer | Ann Roth |
 | lighting designer | John Gleason |
 | scenic designer | Oliver Smith |
@@ -670,7 +698,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Pat DeRousie |
 | Company Manager | David Lawlor |
 | General Manager | David Lawlor |
@@ -740,5 +768,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-royal-family-3782): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -73,6 +73,18 @@ people:
       role: "Lighting Design"
       name: "Jane Reisman"
       person_id: "52726"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
       name: "Marc Gordon Productions"
@@ -201,8 +213,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Lighting Design | Jane Reisman |
+| Lighting Designer | Jane Reisman |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | costume designer | J Michael Travis |
 | lighting designer | Jane Reisman |
 | scenic designer | Robin Wagner |
@@ -262,3 +277,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-fifth-dimension-with-jo-jos-dance-factory-3498): opening-night credits, orchestra and understudies.

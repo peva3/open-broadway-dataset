@@ -471,6 +471,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Treemonisha Dancer"
+      performer: "The Louis Johnson Dance Theatre"
+      person_id: "ibdbp-thelouisjohnsondancetheatre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Treemonisha Chorus"
+      performer: "Walter Turnbull"
+      person_id: "ibdbp-walterturnbull"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -487,12 +501,28 @@ people:
       role: "Musical Supervisor"
       name: "Gunther Schuller"
       person_id: "42167"
+    - department: "music"
+      role: "Composer"
+      name: "Scott Joplin"
+      person_id: "99004"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gunther Schuller"
+      person_id: "42167"
+    - department: "music"
+      role: "Conductor"
+      name: "Gunther Schuller"
+      person_id: "42167"
     - department: "writing"
       role: "libretto/music"
       name: "Scott Joplin"
       person_id: "99004"
     - department: "writing"
       role: "Libretto"
+      name: "Scott Joplin"
+      person_id: "99004"
+    - department: "writing"
+      role: "Libretto by"
       name: "Scott Joplin"
       person_id: "99004"
     - department: "direction"
@@ -533,6 +563,18 @@ people:
       person_id: "35129"
     - department: "design"
       role: "Lighting Design"
+      name: "Nananne Porcher"
+      person_id: "83394"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Franco Colavecchia"
+      person_id: "35129"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franco Colavecchia"
+      person_id: "35129"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Nananne Porcher"
       person_id: "83394"
   producers:
@@ -609,6 +651,9 @@ people:
     - role: "Press Representative"
       name: "Joshua Ellis"
       person_id: "60351"
+    - role: "Stage Manager"
+      name: "Clinton Davis"
+      person_id: "19157"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -761,6 +806,7 @@ No pre-Broadway engagement recorded.
 | Treemonisha Chorus | Patricia Pates |
 | Treemonisha Chorus | Patricia Rogers |
 | Treemonisha Chorus | Peter Whitehead |
+| Treemonisha Chorus | Walter Turnbull |
 | Treemonisha Dancer | Thea Barnes |
 | Treemonisha Dancer | Veda Jackson |
 | Treemonisha Dancer | Bobby Walker |
@@ -781,6 +827,7 @@ No pre-Broadway engagement recorded.
 | Treemonisha Dancer | Reggie Jackson |
 | Treemonisha Dancer | Renee Brailsford |
 | Treemonisha Dancer | Rick Odums |
+| Treemonisha Dancer | The Louis Johnson Dance Theatre |
 | Zodzetrick | Ben Harney |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -801,7 +848,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Scott Joplin |
+| Conductor | Gunther Schuller |
 | Music Orchestrations | Gunther Schuller |
+| Music orchestrated by | Gunther Schuller |
 | Musical Supervisor | Gunther Schuller |
 | conductor | Gunther Schuller |
 
@@ -820,8 +870,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franco Colavecchia |
+| Costume Designer | Franco Colavecchia |
 | Lighting Design | Nananne Porcher |
+| Lighting Designer | Nananne Porcher |
 | Scenic Design | Franco Colavecchia |
+| Scenic Designer | Franco Colavecchia |
 | costume designer | Franco Colavecchia |
 | lighting designer | Nananne Porcher |
 
@@ -846,7 +899,7 @@ No guest appearances recorded.
 | Master of Properties | Barry-Robert Molitch |
 | Press Representative | Joshua Ellis |
 | Production Stage Manager | Ben Janney |
-| Stage Manager | Clinton Turner Davis, Elizabeth Caldwell |
+| Stage Manager | Clinton Davis, Clinton Turner Davis, Elizabeth Caldwell |
 | assistant stage manager | David Drisin |
 | company manager | John Scott |
 | general manager | Nelle Nugent |
@@ -918,4 +971,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Treemonisha](https://en.wikipedia.org/wiki/Treemonisha) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/treemonisha-3760): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

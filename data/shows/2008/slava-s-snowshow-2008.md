@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Member of the Green Team at certain performances"
+      performer: "Johnson"
+      person_id: "82766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of the Green Team at certain performances"
+      performer: "Ivan Polunin"
+      person_id: "ibdbp-ivanpolunin"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -139,6 +153,14 @@ people:
       role: "Sound Design"
       name: "Rastyam Dubinnikov"
       person_id: "pbp-rastyamdubinnikov"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rastyam Dubinnikov"
+      person_id: "pbp-rastyamdubinnikov"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Alexander Pecherskiy"
+      person_id: "pbp-alexanderpecherskiy"
   producers:
     - role: "producer"
       name: "David J Foster"
@@ -164,6 +186,12 @@ people:
     - role: "Associate Producer"
       name: "Lorenzo Thione"
       person_id: "pbp-lorenzothione"
+    - role: "Producer"
+      name: "Judith Marinoff Cohn"
+      person_id: "ibdbp-judithmarinoffcohn"
+    - role: "Producer"
+      name: "John Pinckard"
+      person_id: "58350"
   crew:
     - role: "Production Manager"
       name: "Juniper Street Productions"
@@ -198,6 +226,9 @@ people:
     - role: "Advertising"
       name: "Allied Live"
       person_id: "3854"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,6 +345,8 @@ No pre-Broadway engagement recorded.
 | Member of the Green Team | Dmitry Khamzin |
 | Member of the Green Team | Fyodor Makarov |
 | Member of the Green Team | Tatiana Karamysheva |
+| Member of the Green Team at certain performances | Johnson |
+| Member of the Green Team at certain performances | Ivan Polunin |
 | Performer | Slava Polunin |
 | Yellow | Slava Polunin |
 | Yellow | Robert Saralp |
@@ -351,14 +384,16 @@ No music credits recorded.
 | --- | --- |
 | Designer | Victor Plotkinov |
 | Lighting Design | Alexander Pecherskiy |
+| Lighting Designer | Alexander Pecherskiy |
 | Sound Design | Rastyam Dubinnikov |
+| Sound Designer | Rastyam Dubinnikov |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jay Kuo, Lorenzo Thione |
-| Producer | David J Foster, Jared Geller, John Arthur Pinckard, Joseph Gordon-Levitt, Judith Marinoff |
+| Producer | David J Foster, Jared Geller, John Arthur Pinckard, John Pinckard, Joseph Gordon-Levitt, Judith Marinoff, Judith Marinoff Cohn |
 | producer | David J Foster |
 
 ## Stage Crew
@@ -369,7 +404,7 @@ No music credits recorded.
 | Assistant Company Manager | Michael Altbaum |
 | General Manager | Foster Entertainment, Jennie Connery |
 | Marketing | Allied Live |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
 | Production Manager | Juniper Street Productions |
 
 ## Orchestra
@@ -430,4 +465,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/slavas-snowshow-481495): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

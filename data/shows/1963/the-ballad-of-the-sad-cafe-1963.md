@@ -239,6 +239,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Henry Macy"
+      performer: "David Clarke"
+      person_id: "21619"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -254,6 +260,14 @@ people:
       role: "Incidental Music"
       name: "William Flanagan"
       person_id: "110614"
+    - department: "music"
+      role: "Incidental music by"
+      name: "William Flanagan"
+      person_id: "110614"
+    - department: "music"
+      role: "Conductor"
+      name: "Samuel Baron"
+      person_id: "98302"
     - department: "writing"
       role: "playwright"
       name: "Edward Albee"
@@ -278,6 +292,10 @@ people:
       role: "Fight Director"
       name: "Max Kleven"
       person_id: "pbp-maxkleven"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
     - department: "design"
       role: "costume designer"
       name: "Jane Greenwood"
@@ -296,6 +314,18 @@ people:
       person_id: "52592"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -354,6 +384,15 @@ people:
     - role: "Press Associate"
       name: "Robert Larkin"
       person_id: "94390"
+    - role: "Business Manager"
+      name: "Oscar Olesen"
+      person_id: "86252"
+    - role: "Company Manager"
+      name: "Thomas Bodkin"
+      person_id: "104362"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra:
     - instrument: "percussion"
       performer: "Herbert Harris"
@@ -619,6 +658,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Cousin Lyman | Julian Miller | Understudy/Swing |
 | Emma Hale | Bette Henritze | Understudy/Swing |
+| Henry Macy | David Clarke | Understudy/Swing |
 | Marvin Macy | Louis W Waldon | Understudy/Swing |
 | Merlie Ryan | William Duell | Understudy/Swing |
 | Miss Amelia Evans | Rosemary Murphy | Understudy/Swing |
@@ -641,7 +681,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Samuel Baron |
 | Incidental Music | William Flanagan |
+| Incidental music by | William Flanagan |
 | composer (incidental music) | William Flanagan |
 | conductor | Samuel Baron |
 
@@ -649,6 +691,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Melvin Bernhardt |
 | Director | Alan Schneider |
 | Fight Director | Max Kleven |
 | assistant director | Melvin Bernhardt |
@@ -659,8 +702,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Jean Rosenthal |
 
@@ -676,8 +722,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ernest Austin |
-| Business Manager | Oscar E Olesen |
-| Company Manager | Thomas V Bodkin |
+| Business Manager | Oscar E Olesen, Oscar Olesen |
+| Company Manager | Thomas Bodkin, Thomas V Bodkin |
+| General Press Representative | Howard Atlee |
 | Press | Howard Atlee |
 | Press Associate | Michael O'Shea, Robert Larkin |
 | Production Stage Manager | John Maxtone Graham |
@@ -758,4 +805,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ballad of the Sad Café](https://en.wikipedia.org/wiki/The_Ballad_of_the_Sad_Caf%C3%A9) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-ballad-of-the-sad-cafe-3039): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

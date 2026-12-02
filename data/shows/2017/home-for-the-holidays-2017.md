@@ -105,10 +105,22 @@ people:
       role: "Conductor"
       name: "Jonathan Tessero"
       person_id: "59208"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jonathan Tessero"
+      person_id: "59208"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Jacob Yates"
+      person_id: "pbp-jacobyates"
     - department: "direction"
       role: "Associate Director"
       name: "Hadley Schnuck"
       person_id: "pbp-hadleyschnuck"
+    - department: "direction"
+      role: "Creative Director"
+      name: "Jonathan Tessero"
+      person_id: "59208"
     - department: "design"
       role: "sound designer"
       name: "Bruce Landon Yauger"
@@ -127,6 +139,18 @@ people:
       person_id: "13202"
     - department: "design"
       role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bruce Landon Yauger"
+      person_id: "13202"
+    - department: "design"
+      role: "Associate Lighting Design"
       name: "Vivien Leone"
       person_id: "108228"
   producers:
@@ -151,6 +175,9 @@ people:
     - role: "Associate Producer"
       name: "Carol Molus"
       person_id: "14784"
+    - role: "Associate Producer"
+      name: "Mike & Carol Molus"
+      person_id: "ibdbp-mikecarolmolus"
   crew:
     - role: "general manager"
       name: "Niko Companies"
@@ -188,6 +215,12 @@ people:
     - role: "Marketing"
       name: "Blue Vista 725"
       person_id: "pbp-bluevista725"
+    - role: "General Manager"
+      name: "Niko Companies"
+      person_id: "84857"
+    - role: "Press Representative"
+      name: "David Gersten & Associates"
+      person_id: "ibdbp-davidgerstenassociates"
   orchestra:
     - instrument: "Piano"
       performer: "Jonathan Tessero"
@@ -361,7 +394,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Jacob Yates |
 | Conductor | Jonathan Tessero |
+| Musical Director | Jonathan Tessero |
 | creative and music director | Jonathan Tessero |
 
 ## Direction and Choreography
@@ -369,14 +404,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Director | Hadley Schnuck |
+| Creative Director | Jonathan Tessero |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
 | Lighting Design | Jason Kantrowitz |
+| Lighting Designer | Jason Kantrowitz |
 | Sound Design | Bruce Landon Yauger |
+| Sound Designer | Bruce Landon Yauger |
 | lighting designer | Jason Kantrowitz |
 | sound designer | Bruce Landon Yauger |
 
@@ -384,7 +423,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Carol Molus, Mike Molus |
+| Associate Producer | Carol Molus, Mike & Carol Molus, Mike Molus |
 | Producer | Chart Breakers Live!, Jeffrey Chrzczon, Michael J. Guccione |
 | associate producer | Carol Molus |
 | producer | Chart Breakers Live! |
@@ -395,10 +434,10 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | DR Advertising |
 | Company Manager | Jesse White |
-| General Manager | Jeffrey Chrzczon |
+| General Manager | Jeffrey Chrzczon, Niko Companies |
 | General Press Representative | David Gersten &amp; Associates |
 | Marketing | Blue Vista 725 |
-| Press Representative | Daniel DeMello, David Gersten |
+| Press Representative | Daniel DeMello, David Gersten, David Gersten & Associates |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | C Randall White |
 | Stage Manager | Joel Andrew Cote |
@@ -474,4 +513,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/home-for-the-holidays-august-wilson-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/home-for-the-holidays-516420): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

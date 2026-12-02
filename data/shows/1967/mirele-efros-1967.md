@@ -73,6 +73,14 @@ people:
       role: "Lighting Design"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marian Stanczak"
+      person_id: "73245"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -217,7 +225,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Marian Stanczak |
+| Scenic Designer | Marian Stanczak |
 | lighting designer | Charles Elson |
 | scenic designer | Marian Stanczak |
 
@@ -278,3 +288,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mirele Efros](https://en.wikipedia.org/wiki/Mirele_Efros) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mirele-efros-2961): opening-night credits, orchestra and understudies.

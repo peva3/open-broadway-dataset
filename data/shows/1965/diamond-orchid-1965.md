@@ -288,6 +288,14 @@ people:
       role: "Costume Designer"
       name: "Donald Brooks"
       person_id: "24181"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Gilbert Miller"
@@ -462,7 +470,9 @@ No music credits recorded.
 | --- | --- |
 | Costume Designer | Donald Brooks |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Donald Brooks |
 | lighting designer | David Hays |
 
@@ -524,3 +534,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/diamond-orchid-3226): opening-night credits, orchestra and understudies.

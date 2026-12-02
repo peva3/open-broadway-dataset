@@ -651,6 +651,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Leslie Henderson"
+      performer: "Carol Lee Jensen"
+      person_id: "14762"
+      covers: null
+      start: null
+      end: null
+    - character: "Walter O'Connor"
+      performer: "Jack McMinn"
+      person_id: "50491"
+      covers: null
+      start: null
+      end: null
+    - character: "David Caldwell"
+      performer: "Jack Rains"
+      person_id: "50583"
+      covers: null
+      start: null
+      end: null
+    - character: "Betty Chandler"
+      performer: "Arline Woods"
+      person_id: "6620"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -686,10 +710,30 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irving Berlin"
+      person_id: "48723"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Howard Lindsay"
+      person_id: "47471"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russel Crouse"
+      person_id: "96912"
     - department: "direction"
       role: "assistant to the director"
       name: "Joseph Curtis"
@@ -718,6 +762,14 @@ people:
       role: "Assistant to the Choreographer"
       name: "Wallace Seibert"
       person_id: "108849"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joseph Curtis"
+      person_id: "59518"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Wally Seibert"
+      person_id: "108882"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -758,6 +810,22 @@ people:
       role: "Assistant Designer"
       name: "Paul Trautvetter"
       person_id: "88050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Leland Hayward"
@@ -1064,15 +1132,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Betty Chandler | Arline Woods | Understudy/Swing |
 | Charley Wayne; Spieler | Van Stevens | Understudy/Swing |
 | Chester Kincaid | Beau Tilden | Understudy/Swing |
+| David Caldwell | Jack Rains | Understudy/Swing |
 | Governor Harmon Bardahl; Manager; Sergeant Stone | Warren J Brown | Understudy/Swing |
 | Larry Henderson | Don Atkinson | Understudy/Swing |
+| Leslie Henderson | Carol Lee Jensen | Understudy/Swing |
 | Leslie Henderson | Lynn Bernay | Understudy/Swing |
 | Nell Henderson | Charlotte Fairchild | Understudy/Swing |
 | President Stephen Decatur Henderson | David Brooks | Understudy/Swing |
 | Princess Kyra | Lynn Ross | Understudy/Swing |
 | Tippy Taylor | Maggie Worth | Understudy/Swing |
+| Walter O'Connor | Jack McMinn | Understudy/Swing |
 | Youssein Davair | Jack Metté | Understudy/Swing |
 
 ## Cast Replacements
@@ -1097,7 +1169,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Woody Kessler |
+| Composer | Irving Berlin |
+| Lyricist | Irving Berlin |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Jay Blackton |
 | assistant conductor | Woody Kessler |
 | dance music arranger | Jack Elliott |
@@ -1110,6 +1185,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Wallace Seibert |
+| Assistant to the Director | Joseph Curtis |
+| Assistant. to the Choreographer | Wally Seibert |
 | Choreographer | Peter Gennaro |
 | Director | Joshua Logan |
 | assistant to the choreographer | Wally Seibert |
@@ -1124,9 +1201,13 @@ No guest appearances recorded.
 | Assistant Designer | Paul Trautvetter |
 | Associate Designer | Richard Casler |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | Scenic Design | Jo Mielziner |
+| Scenic Designer | Jo Mielziner |
 | associate designer | Richard Casler |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ronald De Mann |
@@ -1216,4 +1297,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mr. President (musical)](https://en.wikipedia.org/wiki/Mr._President_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mr-president-2922): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

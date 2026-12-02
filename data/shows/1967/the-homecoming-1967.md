@@ -195,6 +195,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ruth"
+      performer: "Joan Bassie"
+      person_id: "55821"
+      covers: null
+      start: null
+      end: null
+    - character: "Lenny, Joey"
+      performer: "Harvey Fisher"
+      person_id: "pbp-harveyfisher"
+      covers: null
+      start: null
+      end: null
+    - character: "Teddy"
+      performer: "Jerry Mickey"
+      person_id: "pbp-jerrymickey"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +303,18 @@ people:
     - role: "Stage Manager"
       name: "Robert Hewitt"
       person_id: "94243"
+    - role: "General Manager for Alexander H. Cohen"
+      name: "Roy Somlyo"
+      person_id: "96634"
+    - role: "Production Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Associate Press Representative"
+      name: "David Roggensack"
+      person_id: "22206"
+    - role: "Associate Press Representative"
+      name: "Lila Glaser King"
+      person_id: "pbp-lilaglaserking"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -457,10 +487,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -524,9 +554,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Joey | Lloyd Battista | Understudy/Swing |
+| Lenny, Joey | Harvey Fisher | Understudy/Swing |
 | Lenny; Teddy | Michael Jayston | Understudy/Swing |
 | Max; Sam | Denis Holmes | Understudy/Swing |
+| Ruth | Joan Bassie | Understudy/Swing |
 | Ruth | Lynn Farleigh | Understudy/Swing |
+| Teddy | Jerry Mickey | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -570,11 +603,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
+| Associate Press Representative | David Roggensack, Lila Glaser King |
 | Casting | Linda Otto |
 | General Manager | Victor Samrock |
+| General Manager for Alexander H. Cohen | Roy Somlyo |
 | General Press Representative | James D Proctor |
 | Press Representative | Lawrence Belling, Max Gendel |
-| Production Stage Manager | John Drew Devereaux |
+| Production Stage Manager | Jake Hamilton, John Drew Devereaux |
 | Stage Manager | Jake Hamilton, Robert Hewitt |
 | advertising | Ingram Ash |
 | associate press representative | David Roggensack |
@@ -648,5 +683,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-homecoming-music-box-theatre-vault-0000002616): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-homecoming-3366): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

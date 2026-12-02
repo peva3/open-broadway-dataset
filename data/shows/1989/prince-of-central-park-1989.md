@@ -268,6 +268,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sally"
+      performer: "Chris Callen"
+      person_id: "ibdbp-chriscallen"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Jay-Jay"
       performer: "David Burdick"
@@ -364,8 +371,32 @@ people:
       role: "Additional Vocal Arrangements"
       name: "John McMahon"
       person_id: "58128"
+    - department: "music"
+      role: "Composer"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Lyricist"
+      name: "Gloria Nissenson"
+      person_id: "41117"
+    - department: "music"
+      role: "Supervisor orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Joel Silberman"
+      person_id: "56616"
+    - department: "music"
+      role: "Additional Vocal arrangements by"
+      name: "John McMahon"
+      person_id: "58128"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Evan H Rhodes"
+      person_id: "32706"
+    - department: "writing"
+      role: "Book Writer"
       name: "Evan H Rhodes"
       person_id: "32706"
     - department: "direction"
@@ -446,6 +477,38 @@ people:
       person_id: "pbp-alanfrancis"
     - department: "design"
       role: "Wig Design"
+      name: "Alan Francis"
+      person_id: "pbp-alanfrancis"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Bottari"
+      person_id: "pbp-michaelbottari"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ronald Case"
+      person_id: "95732"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Bottari"
+      person_id: "pbp-michaelbottari"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ronald Case"
+      person_id: "95732"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Norman Coates"
+      person_id: "85378"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daryl Bornstein"
+      person_id: "21359"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Scott Mortimer"
+      person_id: "99029"
+    - department: "design"
+      role: "Hair and Wig Designer"
       name: "Alan Francis"
       person_id: "pbp-alanfrancis"
   producers:
@@ -531,6 +594,15 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "General Manager"
+      name: "George Elmer Productions, Ltd."
+      person_id: "ibdbp-georgeelmerproductionsltd"
+    - role: "Press Representative"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -664,6 +736,7 @@ No pre-Broadway engagement recorded.
 | Performer | Terry Iten |
 | Performer | Jody Keith Barrie |
 | Sally | Christopher Callen |
+| Sally | Chris Callen |
 | Tango Dancer | Bonnie Perlman |
 | Tap Dancer | Adrian Bailey |
 | Twitchy | Anne Marie Gerard |
@@ -697,11 +770,16 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Larry Hochman |
 | Additional Vocal Arrangements | John McMahon |
+| Additional Vocal arrangements by | John McMahon |
 | Associate Conductor | Henry Aronson |
+| Composer | Don Sebesky |
 | Conductor | Joel Silberman |
+| Lyricist | Gloria Nissenson |
 | Music Supervisor and Orchestrator | Don Sebesky |
 | Musical Director | Joel Silberman |
+| Supervisor orchestrator | Don Sebesky |
 | Vocal Arrangements | Joel Silberman |
+| Vocal arrangements by | Joel Silberman |
 | associate conductor | Henry Aronson |
 | composer | Don Sebesky |
 | conductor | Joel Silberman |
@@ -726,10 +804,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Michael Bottari, Ronald Case |
+| Costume Designer | Michael Bottari, Ronald Case |
 | Hair Design | Alan Francis, Scott Mortimer |
+| Hair and Wig Designer | Alan Francis, Scott Mortimer |
 | Lighting Design | Norman Coates |
+| Lighting Designer | Norman Coates |
 | Scenic Design | Michael Bottari, Ronald Case |
+| Scenic Designer | Michael Bottari, Ronald Case |
 | Sound Design | Daryl Bornstein |
+| Sound Designer | Daryl Bornstein |
 | Wig Design | Alan Francis, Scott Mortimer |
 | costume designer | Ronald Case |
 | hair and wig designer | Scott Mortimer |
@@ -753,13 +836,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Stage Manager | Michael A Clarke |
 | Casting | Elissa Meyers |
 | Company Manager | Richard Berg |
-| General Manager | George Elmer |
+| General Manager | George Elmer, George Elmer Productions, Ltd. |
 | General Press Representative | Shirley+Herz+Associates |
-| Press Representative | Robert H. Tompkins Company |
+| Press Representative | Glenna Freedman, Robert H. Tompkins Company |
 | Production Stage Manager | Steven Ehrenberg |
 | Stage Manager | Susan Whelan |
 | advertising | LeDonne  Wilner |
@@ -835,4 +918,5 @@ The musical tells the story of Jay-Jay, a 12-year-old runaway who tries to escap
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prince of Central Park (musical)](https://en.wikipedia.org/wiki/Prince_of_Central_Park_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/prince-of-central-park-4253): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

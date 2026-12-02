@@ -282,6 +282,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Kenworth, Florabelle Fly"
+      performer: "Colleen Ashton"
+      person_id: "19345"
+      covers: null
+      start: null
+      end: null
+    - character: "Goldie Gates"
+      performer: "Susan Fenner"
+      person_id: "102085"
+      covers: null
+      start: null
+      end: null
+    - character: "Timothy D. McGee"
+      performer: "Gary Kirsch"
+      person_id: "37724"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony Anstey, Starter at the Hotel Cecil, Announcer at English Derby, Captain Squirvy, Sing-Song, Whitney Wilson"
+      performer: "Earl Aaron Levine"
+      person_id: "ibdbp-earlaaronlevine"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -317,6 +341,18 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Fisher"
       person_id: "94100"
+    - department: "music"
+      role: "Composer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "Lyricist"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "Vocal arrangements and additional dance arrangements by"
+      name: "Robert Fisher"
+      person_id: "94100"
     - department: "writing"
       role: "adaptation"
       name: "Alfred Uhry"
@@ -325,6 +361,10 @@ people:
       role: "Book Adaptation"
       name: "Alfred Uhry"
       person_id: "3070"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George M Cohan"
+      person_id: "39064"
     - department: "direction"
       role: "choreographer"
       name: "Dan Siretta"
@@ -339,6 +379,10 @@ people:
       person_id: "39886"
     - department: "direction"
       role: "Choreographer"
+      name: "Dan Siretta"
+      person_id: "20749"
+    - department: "direction"
+      role: "Choreography and Musical Staging by"
       name: "Dan Siretta"
       person_id: "20749"
     - department: "design"
@@ -369,6 +413,22 @@ people:
       role: "Sound Design"
       name: "Abe Jacob"
       person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -385,6 +445,9 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Steven Leber"
+      person_id: "101674"
   crew:
     - role: "general manager"
       name: "Marvin A Krauss"
@@ -392,6 +455,24 @@ people:
     - role: "General Manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Stage Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Assistant Stage Manager"
+      name: "Earl Aaron Levine"
+      person_id: "ibdbp-earlaaronlevine"
+    - role: "Press Representative"
+      name: "Fred Nathan"
+      person_id: "36567"
+    - role: "Press Representative"
+      name: "Eileen McMahon"
+      person_id: "28776"
+    - role: "Advertising"
+      name: "Interart"
+      person_id: "pbp-interart"
+    - role: "Advertising"
+      name: "Michael DeLuise"
+      person_id: "78596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -522,7 +603,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Anthony Anstey, Starter at the Hotel Cecil, Announcer at English Derby, Captain Squirvy, Sing-Song, Whitney Wilson | Earl Aaron Levine | Understudy/Swing |
+| Goldie Gates | Susan Fenner | Understudy/Swing |
 | Johnny Jones; Swing | Jamie Torcellini | Understudy/Swing |
+| Mrs. Kenworth, Florabelle Fly | Colleen Ashton | Understudy/Swing |
+| Timothy D. McGee | Gary Kirsch | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -536,9 +621,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | George M Cohan |
+| Lyricist | George M Cohan |
 | Musical Director | Lynn Crigler |
 | Orchestrator | Eddie Sauter, Mack Schlefer |
 | Vocal Arrangements | Robert Fisher |
+| Vocal arrangements and additional dance arrangements by | Robert Fisher |
 | dance music arranger | Russell Warner |
 | lyricist | George M Cohan |
 | musical director | Lynn Crigler |
@@ -549,6 +637,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Dan Siretta |
+| Choreography and Musical Staging by | Dan Siretta |
 | Director | Gerald Gutierrez |
 | choreographer | Dan Siretta |
 | director | Gerald Gutierrez |
@@ -558,9 +647,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Toser |
+| Costume Designer | David Toser |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | David Toser |
 | lighting designer | Thomas Skelton |
 | sound designer | Abe Jacob |
@@ -569,14 +662,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | David Krebs, James M Nederlander, Steven E Leber, The John F. Kennedy Center for the Performing Arts |
+| Producer | David Krebs, James M Nederlander, Steven E Leber, Steven Leber, The John F. Kennedy Center for the Performing Arts |
 | producer | James M Nederlander |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Interart, Michael DeLuise |
+| Assistant Stage Manager | Earl Aaron Levine |
 | General Manager | Marvin A Krauss |
+| Press Representative | Eileen McMahon, Fred Nathan |
+| Stage Manager | John Actman |
 | general manager | Marvin A Krauss |
 
 ## Orchestra
@@ -629,3 +726,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Johnny Jones](https://en.wikipedia.org/wiki/Little_Johnny_Jones) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/little-johnny-jones-4164): opening-night credits, orchestra and understudies.

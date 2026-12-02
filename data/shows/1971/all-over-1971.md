@@ -188,6 +188,18 @@ people:
       role: "Lighting Design"
       name: "Richard Nelson"
       person_id: "93005"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -198,6 +210,12 @@ people:
     - role: "Producer"
       name: "Theater 1971"
       person_id: "pbp-theater1971"
+    - role: "Producer"
+      name: "Theater 1971 (Edward Albee, Richard Barr, Clinton Wilder)"
+      person_id: "ibdbp-theater1971edwardalbeerichardbarrclintonwilder"
+    - role: "Assistant to the Producer"
+      name: "Jack Custer"
+      person_id: "50173"
   crew:
     - role: "production stage manager"
       name: "Bruce A Hoover"
@@ -238,6 +256,9 @@ people:
     - role: "Press Representative"
       name: "Henry Luhrman"
       person_id: "46248"
+    - role: "Press Representative"
+      name: "Maria Pucci"
+      person_id: "73141"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -323,10 +344,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -411,8 +432,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rouben Ter Arutunian |
+| Costume Designer | Rouben Ter Arutunian |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | lighting designer | Richard Nelson |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -420,7 +444,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Theater 1971 |
+| Assistant to the Producer | Jack Custer |
+| Producer | Theater 1971, Theater 1971 (Edward Albee, Richard Barr, Clinton Wilder) |
 | assistant to the producer | Jack Custer |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -430,7 +455,7 @@ No music credits recorded.
 | --- | --- |
 | Company Manager | Oscar Abraham |
 | General Manager | Michael Kasdan |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci, Maria Pucci |
 | Production Stage Manager | Bruce A Hoover |
 | Stage Manager | Charles Kindl |
 | company manager | Oscar Abraham |
@@ -485,5 +510,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All Over](https://en.wikipedia.org/wiki/All_Over) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/all-over-3594): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

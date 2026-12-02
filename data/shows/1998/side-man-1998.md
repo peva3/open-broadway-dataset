@@ -182,6 +182,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ziggy, Gene, Jonesy"
+      performer: "Geoffrey P. Cantor"
+      person_id: "ibdbp-geoffreypcantor"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -191,6 +197,10 @@ people:
       person_id: "109523"
     - department: "writing"
       role: "Playwright"
+      name: "Warren Leight"
+      person_id: "109523"
+    - department: "writing"
+      role: "Writer"
       name: "Warren Leight"
       person_id: "109523"
     - department: "direction"
@@ -249,6 +259,18 @@ people:
       role: "Assistant Director"
       name: "Hayley Finn"
       person_id: "44688"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Associate"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David Steffen"
+      person_id: "22312"
     - department: "design"
       role: "hair and wig designer"
       name: "Bobby H Grayson"
@@ -317,6 +339,26 @@ people:
       role: "Assistant Sound Design"
       name: "David Gilman"
       person_id: "21770"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Broecker"
+      person_id: "105310"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Raymond D Schilke"
+      person_id: "91695"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "producer"
       name: "Joan Stein"
@@ -351,6 +393,15 @@ people:
     - role: "Producer"
       name: "Joan Stein"
       person_id: "56028"
+    - role: "Producer"
+      name: "Weissberger Theater Group (Jay Harris, Producer)"
+      person_id: "ibdbp-weissbergertheatergroupjayharrisproducer"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
+    - role: "Associate Original Producer"
+      name: "RJK Productions"
+      person_id: "pbp-rjkproductions"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -424,6 +475,9 @@ people:
     - role: "Marketing"
       name: "The Nancy Richards Group"
       person_id: "pbp-thenancyrichardsgroup"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -910,10 +964,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -977,6 +1031,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Al; Clifford; Ziggy | Jeff Binder | Understudy/Swing |
 | Gene; Jonesy; Ziggy | Geoffrey Cantor | Understudy/Swing |
 | Patsy | Marissa Matrone | Understudy/Swing |
+| Ziggy, Gene, Jonesy | Geoffrey P. Cantor | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -996,11 +1051,12 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Hayley Finn |
 | Director | Michael Mayer |
-| Roundabout Administrative Director | Sydney Beers |
+| Roundabout Administrative Director | Sydney Beers, Sydney Davolos |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Associate | Jim Carnahan |
 | Roundabout Director of Development and Public Affairs | Julia C Levy |
-| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Marketing | David B Steffen, David Steffen |
 | Roundabout Founding Director | Gene Feist |
 | assistant director | Hayley Finn |
 | director | Michael Mayer |
@@ -1018,10 +1074,15 @@ No music credits recorded.
 | Assistant Scenic Design | Matt Maraffi |
 | Assistant Sound Design | David Gilman |
 | Costume Design | Tom Broecker |
+| Costume Designer | Tom Broecker |
 | Hair and Wig Design | Bobby H Grayson |
+| Hair and Wig Design by | Bobby H Grayson |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Neil Patel |
+| Scenic Designer | Neil Patel |
 | Sound Design | Raymond Schilke |
+| Sound Designer | Raymond D Schilke |
 | assistant costume designer | Nina Depalma |
 | assistant lighting designer | Martin Vreeland |
 | assistant sound designer | David Gilman |
@@ -1035,8 +1096,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Original Producer | RJK Productions |
 | Original Producer | New York Stage and Film Company, Powerhouse Theater |
-| Producer | James Cushing, Joan Stein, Peter Manning, Ron Kastner, Roundabout Theatre Company, Weissberger Theater Group |
+| Producer | James Cushing, Joan Stein, Peter Manning, Ron Kastner, Roundabout Theatre Company, The Roundabout Theatre Company, Weissberger Theater Group, Weissberger Theater Group (Jay Harris, Producer) |
 | Weissberger Theater Group Founder and Producer | Jay S. Harris |
 | producer | Joan Stein |
 | producer (original producer) | Powerhouse Theatre |
@@ -1051,7 +1113,7 @@ No music credits recorded.
 | General Manager | Roy Gabay |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Nancy Richards Group |
-| Press Representative | Adrian Bryan Brown, Erin Dunn, SpringerChicoine Public Relations |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Erin Dunn, SpringerChicoine Public Relations |
 | Production Manager | Michael Curry |
 | Production Stage Manager | Andrea J Testani |
 | Roundabout Business Manager | Laurie F Stone |
@@ -1135,6 +1197,7 @@ The play starts in the 1950s and follows the family through the next 35 years. T
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side Man](https://en.wikipedia.org/wiki/Side_Man) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/side-man-4731): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

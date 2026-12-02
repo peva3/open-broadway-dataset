@@ -153,6 +153,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Florence Ungar, Sylvie, Vera, Mickey, Olive Madison"
+      performer: "Audrie Neenan"
+      person_id: "7659"
+      covers: null
+      start: null
+      end: null
+    - character: "Renee, Vera, Sylvie, Mickey, Florence Ungar"
+      performer: "Lola Powers"
+      person_id: "pbp-lolapowers"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -198,6 +210,18 @@ people:
       person_id: "5403"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -262,6 +286,12 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,10 +592,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Florence Ungar, Sylvie, Vera, Mickey, Olive Madison | Audrie Neenan | Understudy/Swing |
 | Florence Ungar; Sylvie; Vera | Marilyn Pasekoff | Understudy/Swing |
 | Jesus Costazuela; Manolo Costazuela | David Ardao | Understudy/Swing |
 | Mickey; Renee; Sylvie | Annette Miller | Understudy/Swing |
 | Olive Madison | Jenny O'Hara | Understudy/Swing |
+| Renee, Vera, Sylvie, Mickey, Florence Ungar | Lola Powers | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -593,8 +625,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | lighting designer | Tharon Musser |
 | scenic designer | David Mitchell |
 
@@ -609,11 +644,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Noel Gilmore |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Martin Gold |
 | Stage Manager | Bonnie Panson, Steven Shaw |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -682,4 +717,5 @@ Two suddenly single pals — a sloppy sportswriter and a fastidious news writer 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Odd Couple (play)](https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-odd-couple-broadhurst-theatre-vault-0000002015): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-odd-couple-4375): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

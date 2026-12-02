@@ -470,6 +470,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Bob Brubach"
+      person_id: "11946"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Spence Ford"
+      person_id: "100667"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Klatt"
+      person_id: "pbp-davidklatt"
+      covers: null
+      start: null
+      end: null
+    - character: "Georges"
+      performer: "Tom Urich"
+      person_id: "105656"
+      covers: null
+      start: null
+      end: null
+    - character: "Albin, Edouard Dindon"
+      performer: "Jack Davison"
+      person_id: "50183"
+      covers: null
+      start: null
+      end: null
+    - character: "Francis"
+      performer: "Frank Di Pasquale"
+      person_id: "35387"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob"
+      performer: "David Jackson"
+      person_id: "21882"
+      covers: null
+      start: null
+      end: null
+    - character: "Jacob"
+      performer: "Thom Sesma"
+      person_id: "104314"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -513,6 +561,30 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Musical Director"
+      name: "Don Pippin"
+      person_id: "24069"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Pippin"
+      person_id: "24069"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Dance Music Arranged by"
+      name: "G Harrell"
+      person_id: "37324"
     - department: "writing"
       role: "bookwriter"
       name: "Harvey Fierstein"
@@ -521,6 +593,10 @@ people:
       role: "source material (based on play)"
       name: "Jean Poiret"
       person_id: "53708"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -609,6 +685,30 @@ people:
       role: "Assistant Scenic Design"
       name: "Steve Saklad"
       person_id: "101585"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer (in association with)"
       name: "John J Pomerantz"
@@ -652,6 +752,27 @@ people:
     - role: "Associate Producer"
       name: "Martin Heinfling"
       person_id: "pbp-martinheinfling"
+    - role: "Producer"
+      name: "Kenneth D. Greenblatt"
+      person_id: "pbp-kennethdgreenblatt"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Producer"
+      name: "Barry Brown"
+      person_id: "8513"
+    - role: "Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
   crew:
     - role: "casting"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -725,6 +846,18 @@ people:
     - role: "Assistant Stage Manager"
       name: "Jay Adler"
       person_id: "53230"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Casting"
+      name: "Pulvino & Howard, Ltd."
+      person_id: "ibdbp-pulvinohowardltd"
+    - role: "Press Associate"
+      name: "Peter Cromarty"
+      person_id: "89086"
+    - role: "Press Associate"
+      name: "Sam Rudy"
+      person_id: "98184"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1801,10 +1934,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1904,8 +2037,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Albin, Edouard Dindon | Jack Davison | Understudy/Swing |
 | Albin; Edouard Dindon; Georges | Walter Charles | Understudy/Swing |
+| Francis | Frank Di Pasquale | Understudy/Swing |
+| Georges | Tom Urich | Understudy/Swing |
 | Georges | Jamie Ross | Understudy/Swing |
+| Jacob | Thom Sesma | Understudy/Swing |
+| Jacob | David Jackson | Understudy/Swing |
 | Jacob | Ken Ward | Understudy/Swing |
 | Jacqueline | Sydney Anderson | Understudy/Swing |
 | M. Renaud | Jack Neubeck | Understudy/Swing |
@@ -1914,6 +2052,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Angelique; Anne; Babette; Colette; Mme. Renaud; Paulette | Jan Leigh Herndon | Understudy/Swing |
 | Swing; Chantal; Dermah; Hanna; Hercule; Jean-Michel; Mercedes; Tabarro | Drew Geraci | Understudy/Swing |
 | Swing; Etienne; Francis; Pepe; Phaedra | Robert Brubach | Understudy/Swing |
+| Understudy/Swing | Spence Ford | Understudy/Swing |
+| Understudy/Swing | Bob Brubach | Understudy/Swing |
+| Understudy/Swing | David Klatt | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1945,10 +2086,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Rudolph Bennett |
+| Composer | Jerry Herman |
+| Dance Music Arranged by | G Harrell |
 | Dance Music Arrangements | Gordon Lowry Harrell |
-| Musical Director | Donald Pippin |
+| Lyricist | Jerry Herman |
+| Music orchestrated by | Jim Tyler |
+| Musical Director | Don Pippin, Donald Pippin |
 | Orchestrations | Jim Tyler |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Don Pippin |
 | assistant conductor | Rudolph Bennett |
 | dance music arranger | G Harrell |
 | lyricist | Jerry Herman |
@@ -1974,11 +2120,17 @@ No guest appearances recorded.
 | Associate Costume Design | Martin Pakledinaz |
 | Associate Lighting Design | Dawn Chiang |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Make-Up Design | Ted Azar |
+| Make-up Designer | Ted Azar |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | associate costume designer | Martin Pakledinaz |
 | associate lighting designer | Dawn Chiang |
 | costume designer | Theoni V Aldredge |
@@ -1994,7 +2146,7 @@ No guest appearances recorded.
 | Associate Producer | John J Pomerantz, Jonathan Farkas, Martin Heinfling |
 | Co-Producer | James M Nederlander, Kenneth D. Greenblatt, Martin Richards, Marvin A Krauss, Stewart F Lane |
 | Executive Producer | Barry M Brown, Fritz Holt |
-| Producer | Allan Carr |
+| Producer | Allan Carr, Barry Brown, Fritz Holt, James M Nederlander, Kenneth D. Greenblatt, Martin Richards, Marvin A Krauss, Stewart F Lane |
 | assistant to the producer | John Rainwater |
 | producer | Martin Richards |
 | producer (in association with) | John J Pomerantz |
@@ -2006,10 +2158,11 @@ No guest appearances recorded.
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Assistant Company Manager | Allan Williams |
 | Assistant Stage Manager | David Caine, Jay Adler |
-| Casting | Pulvino &amp; Howard, Ltd. |
+| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd. |
 | Company Manager | Nina Skriloff |
-| General Manager | Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Manager | Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | Peter Cromarty, Sam Rudy, Shirley Herz, Shirley+Herz+Associates |
+| Press Associate | Peter Cromarty, Sam Rudy |
 | Production Stage Manager | Fritz Holt |
 | Stage Manager | James Pentecost, Robert Schear |
 | advertising | Jon Wilner |
@@ -2122,6 +2275,7 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-cage-aux-folles-4231): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

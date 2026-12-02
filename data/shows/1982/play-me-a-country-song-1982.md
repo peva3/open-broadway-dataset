@@ -186,8 +186,32 @@ people:
       role: "Vocal Arrangements"
       name: "Phil Hall"
       person_id: "89579"
+    - department: "music"
+      role: "Composer"
+      name: "John R. Briggs"
+      person_id: "pbp-johnrbriggs"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Manfredini"
+      person_id: "44215"
+    - department: "music"
+      role: "Lyricist"
+      name: "John R. Briggs"
+      person_id: "pbp-johnrbriggs"
+    - department: "music"
+      role: "Lyricist"
+      name: "Harry Manfredini"
+      person_id: "44215"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Phil Hall"
+      person_id: "89579"
     - department: "writing"
       role: "bookwriter"
+      name: "Jay Broad"
+      person_id: "53251"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jay Broad"
       person_id: "53251"
     - department: "direction"
@@ -210,6 +234,10 @@ people:
       role: "Choreographer"
       name: "Margo Sappington"
       person_id: "72861"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Buddy Balou"
+      person_id: "13404"
     - department: "design"
       role: "costume designer"
       name: "Carol Oditz"
@@ -258,6 +286,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carol Oditz"
+      person_id: "14791"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Kerzman"
+      person_id: "94346"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Vincenzo Prestia"
+      person_id: "107497"
   producers:
     - role: "producer"
       name: "Frederick R Selch"
@@ -426,8 +474,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Harry Manfredini, John R. Briggs |
+| Lyricist | Harry Manfredini, John R. Briggs |
 | Musical Director | Phil Hall |
 | Vocal Arrangements | Phil Hall |
+| Vocal arrangements by | Phil Hall |
 | lyricist | Harry Manfredini |
 | musical director | Phil Hall |
 
@@ -435,6 +486,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Buddy Balou |
 | Choreographer | Margo Sappington |
 | Director | Jerry Adler |
 | assistant to the choreographer | Buddy Balou |
@@ -447,10 +499,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Carol Oditz |
+| Costume Designer | Carol Oditz |
 | Hair Design | Vincent Prestia |
+| Hair Designer | Vincenzo Prestia |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | David Chapman |
+| Scenic Designer | David Chapman |
 | Sound Design | Robert Kerzman |
+| Sound Designer | Robert Kerzman |
 | assistant lighting designer | Susan A White |
 | costume designer | Carol Oditz |
 | hair designer | Vincenzo Prestia |
@@ -531,3 +588,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/play-me-a-country-song-4178): opening-night credits, orchestra and understudies.

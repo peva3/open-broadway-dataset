@@ -194,6 +194,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sobinsky, Rowicz, Walowski, Major Schweinlich"
+      performer: "Mark J Sullivan"
+      person_id: "74674"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,6 +209,10 @@ people:
       person_id: "84726"
     - department: "writing"
       role: "Playwright"
+      name: "Nick Whitby"
+      person_id: "84726"
+    - department: "writing"
+      role: "Writer"
       name: "Nick Whitby"
       person_id: "84726"
     - department: "direction"
@@ -265,6 +275,14 @@ people:
       role: "Associate Artistic Director"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - department: "direction"
+      role: "MTC Associate Artistic Director"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
     - department: "design"
       role: "scenic designer"
       name: "Anna Louizos"
@@ -357,6 +375,46 @@ people:
       role: "Assistant to the Projection Designers"
       name: "Daniel Brodie"
       person_id: "20870"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall and Zak"
+      person_id: "ibdbp-wendallandzak"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Matthew Hubbs"
+      person_id: "76708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -449,6 +507,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "MTC Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -613,6 +683,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Colonel Erhard; Grunberg | Jimmy Smagula | Understudy/Swing |
 | Dowasz; Josef; Officer; Performer; Silewski | Rufus Collins | Understudy/Swing |
 | Major Schweinlich; Rowicz; Sobinsky; Walowski | Mark Jude Sullivan | Understudy/Swing |
+| Sobinsky, Rowicz, Walowski, Major Schweinlich | Mark J Sullivan | Understudy/Swing |
 | Young Grunberg | Dante Baldassin | Understudy/Swing |
 
 ## Cast Replacements
@@ -636,7 +707,9 @@ No music credits recorded.
 | Associate Director | Casey Hushion |
 | Director | Casey Nicholaw |
 | Director of Casting | Nancy Piccione |
+| MTC Associate Artistic Director | Mandy Greenfield |
 | MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jill Turner Lloyd |
 | MTC Director of Marketing | Debra Waxman Pilla |
 | associate director | Casey Hushion |
@@ -652,16 +725,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Projection Designers | Daniel Brodie |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Donyale Werle |
 | Associate Scenic Designer | Donyale Werle |
+| Associate Sound Design | Matthew Hubbs |
 | Associate Sound Designer | Matthew Hubbs |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
 | Hair Design | Josh Marquette |
+| Hair Designer | Josh Marquette |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Projection Design | Wendall K Harrington, Zachary Borovay |
+| Projection Designer | Wendall and Zak |
 | Scenic Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | assistant projection designer | Daniel Brodie |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Ryan O'Gara |
@@ -687,13 +770,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Production Manager | Kelsey Martinez |
 | Associate Production Manager | Philip Naudé |
 | Casting | David Caparelliotis |
 | Company Manager | Seth Shepsle |
 | MTC General Manager | Florie Seery |
-| Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Matt Ross |
+| MTC Production Manager | Kurt Gardner |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Aperture Public Relations, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Matt Ross |
 | Production Manager | Kurt Gardner |
 | Production Stage Manager | Charles Means |
 | Stage Manager | Elizabeth Moloney |
@@ -765,4 +850,5 @@ help catch a spy, with the aid of Stanislaw Sobinskya, a handsome fighter pilot.
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [To Be or Not to Be (play)](https://en.wikipedia.org/wiki/To_Be_or_Not_to_Be_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/to-be-or-not-to-be-samuel-j-friedman-theatre-vault-0000001510): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/to-be-or-not-to-be-478640): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

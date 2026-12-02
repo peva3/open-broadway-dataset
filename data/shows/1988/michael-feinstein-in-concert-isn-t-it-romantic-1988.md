@@ -85,12 +85,40 @@ people:
       role: "Additional Orchestrations"
       name: "John Oddo"
       person_id: "58267"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ian Finkel"
+      person_id: "47913"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Joseph Gianono"
+      person_id: "59615"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Pete Levin"
+      person_id: "pbp-petelevin"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Johnny Mandel"
+      person_id: "pbp-johnnymandel"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "John Oddo"
+      person_id: "58267"
     - department: "direction"
       role: "director (staging)"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "direction"
       role: "Staging"
+      name: "Christopher Chadman"
+      person_id: "18039"
+    - department: "direction"
+      role: "Director"
       name: "Christopher Chadman"
       person_id: "18039"
     - department: "design"
@@ -115,6 +143,18 @@ people:
       person_id: "10931"
     - department: "design"
       role: "Sound Design"
+      name: "Daryl Bornstein"
+      person_id: "21359"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Designer"
       name: "Daryl Bornstein"
       person_id: "21359"
   producers:
@@ -164,6 +204,9 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra:
     - instrument: "drums"
       performer: "Dave Ratajczak"
@@ -330,8 +373,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | John Oddo, Johnny Mandel, Joseph Gianono, Larry Hochman, Pete Levin |
+| Additional orchestrations by | John Oddo, Johnny Mandel, Joseph Gianono, Larry Hochman, Pete Levin |
 | Conductor | Joel Silberman |
 | Music Orchestrations | Ian Finkel |
+| Music orchestrated by | Ian Finkel |
 | Musical Director | Joel Silberman |
 | conductor | Joel Silberman |
 | orchestrator | Ian Finkel |
@@ -341,6 +386,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Christopher Chadman |
 | Staging | Christopher Chadman |
 | director (staging) | Christopher Chadman |
 
@@ -349,8 +395,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Daryl Bornstein |
+| Sound Designer | Daryl Bornstein |
 | lighting designer | Beverly Emmons |
 | scenic designer | Andrew Jackness |
 | sound designer | Daryl Bornstein |
@@ -366,7 +415,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | General Manager | David, Strong, Warner, Inc. |
 | General Press Representative | The Joshua Ellis Office |
 | Press Representative | Adrian Bryan Brown, Jackie Green |
@@ -446,4 +495,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/michael-feinstein-in-concert-isnt-it-romantic-4519): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

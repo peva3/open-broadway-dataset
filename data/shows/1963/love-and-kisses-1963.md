@@ -154,6 +154,18 @@ people:
       role: "Costume Design"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
   producers:
     - role: "producer"
       name: "Dore Schary"
@@ -186,6 +198,9 @@ people:
     - role: "Press Representative"
       name: "Ted Goldsmith"
       person_id: "103209"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,8 +335,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons |
+| Costume Designer | Helene Pons |
 | Lighting Design | Marvin Reiss |
+| Lighting Designer | Marvin Reiss |
 | Scenic Design | Marvin Reiss |
+| Scenic Designer | Marvin Reiss |
 | costume designer | Helene Pons |
 | scenic designer | Marvin Reiss |
 
@@ -336,7 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Irvin Dorfman, Nat N Dorfman, Ted Goldsmith |
+| Press Representative | Irvin Dorfman, Nat Dorfman, Nat N Dorfman, Ted Goldsmith |
 | Production Stage Manager | Jeb Schary |
 | Stage Manager | Louis Kosman |
 | press representative | Ted Goldsmith |
@@ -384,3 +402,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love and Kisses (play)](https://en.wikipedia.org/wiki/Love_and_Kisses_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/love-and-kisses-3049): opening-night credits, orchestra and understudies.

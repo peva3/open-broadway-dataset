@@ -300,6 +300,26 @@ people:
       role: "Hair Design"
       name: "Lyn Quiyou"
       person_id: "70367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clifford Capone"
+      person_id: "19063"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Rapkin"
+      person_id: "22182"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -502,10 +522,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Clifford Capone |
+| Costume Designer | Clifford Capone |
 | Hair Design | Lyn Quiyou |
+| Hair Designer | Lyn Quiyou |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | Sound Design | David Rapkin |
+| Sound Designer | David Rapkin |
 | costume designer | Clifford Capone |
 | hair designer | Lyn Quiyou |
 | lighting designer | James Tilton |
@@ -578,3 +603,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Boy Meets Girl (play)](https://en.wikipedia.org/wiki/Boy_Meets_Girl_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/boy-meets-girl-playhouse-theatre-vault-0000013062): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/boy-meets-girl-3984): opening-night credits, orchestra and understudies.

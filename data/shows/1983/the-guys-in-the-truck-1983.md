@@ -156,6 +156,22 @@ people:
       role: "Assistant Costume Design"
       name: "Gail Brassard"
       person_id: "37509"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
   producers:
     - role: "producer"
       name: "James Conley"
@@ -206,6 +222,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,9 +350,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Gail Brassard |
 | Costume Design | John Falabella |
+| Costume Designer | John Falabella |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | John Falabella |
+| Scenic Designer | John Falabella |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | assistant costume designer | Gail Brassard |
 | lighting designer | John Gleason |
 | scenic designer | John Falabella |
@@ -352,7 +375,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Laura Gleason |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Burnham Callaghan Associates |
@@ -412,3 +435,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-guys-in-the-truck-4229): opening-night credits, orchestra and understudies.

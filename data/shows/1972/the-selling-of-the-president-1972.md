@@ -261,7 +261,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gloria Miller"
+      performer: "Delores Hall"
+      person_id: "22887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inga Brand"
+      performer: "Deborah St Darr"
+      person_id: "22713"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ted Bacon, Ward Nichols"
+      performer: "Jay Gerber"
+      person_id: "53276"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Mason, Irene Jantzen"
+      performer: "Christine Pickles"
+      person_id: "17966"
+      covers: null
+      start: null
+      end: null
+    - character: "Senator George W. Mason"
+      performer: "Leon B Stevens"
+      person_id: "66168"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -293,8 +325,28 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "Writer"
+      name: "Stuart Hample"
+      person_id: "pbp-stuarthample"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "writing"
+      role: "Book Writer"
       name: "Stuart Hample"
       person_id: "pbp-stuarthample"
     - department: "direction"
@@ -313,6 +365,14 @@ people:
       role: "Choreographer"
       name: "Ethel Martin"
       person_id: "32122"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Ethel Martin"
+      person_id: "32122"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Rick Atwell"
+      person_id: "93308"
     - department: "design"
       role: "costume designer"
       name: "Nancy Potts"
@@ -337,6 +397,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom John"
+      person_id: "105457"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer (in association with)"
       name: "Franklin Roberts"
@@ -369,6 +441,21 @@ people:
     - role: "Press Representative"
       name: "Violet Welles"
       person_id: "107733"
+    - role: "Company Manager"
+      name: "John Caruso"
+      person_id: "57095"
+    - role: "Assistant Stage Manager"
+      name: "Larry Ziegler"
+      person_id: "64831"
+    - role: "General Press Representative"
+      name: "Gifford / Wallace, Inc."
+      person_id: "pbp-giffordwallaceinc"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
+    - role: "Casting"
+      name: "Arlene Caruso"
+      person_id: "ibdbp-arlenecaruso"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -405,11 +492,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -465,8 +550,10 @@ No pre-Broadway engagement recorded.
 | Franklin Douglass Pierce; Ghoulie | Pi Douglass |
 | Ghoulie | Franklin Douglass Pierce |
 | Gloria Miller | Tasha Thomas |
+| Gloria Miller | Delores Hall |
 | Grace Mason | Barbara Barrie |
 | Inga Brand | Deborah Darr |
+| Inga Brand | Deborah St Darr |
 | Irene Jantzen | Karen Morrow |
 | Johnny Olson | Johnny Olson |
 | Julia Milano | Pam Zarit |
@@ -490,7 +577,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Grace Mason, Irene Jantzen | Christine Pickles | Understudy/Swing |
+| Senator George W. Mason | Leon B Stevens | Understudy/Swing |
+| Ted Bacon, Ward Nichols | Jay Gerber | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -505,7 +596,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Arnold Gross |
+| Composer | Bob James |
+| Lyricist | Jack O'Brien |
 | Music Orchestrations | Jonathan Tunick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Harold Hastings |
 | assistant conductor | Arnold Gross |
 | composer | Bob James |
@@ -516,8 +610,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Rick Atwell |
 | Choreographer | Ethel Martin |
 | Director | Robert H Livingston |
+| Musical Staging | Ethel Martin |
 | choreographer | Ethel Martin |
 | director | Robert H Livingston |
 
@@ -526,8 +622,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Tom H John |
+| Scenic Designer | Tom John |
 | costume designer | Nancy Potts |
 | lighting designer | Thomas Skelton |
 | scenic designer | Tom John |
@@ -544,6 +643,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Assistant Stage Manager | Larry Ziegler |
+| Casting | Arlene Caruso |
+| Company Manager | John Caruso |
+| General Press Representative | Gifford / Wallace, Inc. |
 | Press Representative | Gifford / Wallace, Inc., Violet Welles |
 | Production Stage Manager | Martha Knight |
 | Stage Manager | Jason Travis |
@@ -584,7 +688,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -592,8 +695,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-selling-of-the-president-3648): opening-night credits, orchestra and understudies.

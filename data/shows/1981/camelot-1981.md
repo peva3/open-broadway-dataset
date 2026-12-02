@@ -581,10 +581,34 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Phil Lang"
+      person_id: "89592"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Philip Parnes"
+      person_id: "ibdbp-philipparnes"
     - department: "writing"
       role: "source material (based on novel)"
       name: "T H White"
       person_id: "102789"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer"
       name: "Buddy Schwab"
@@ -625,6 +649,22 @@ people:
       role: "Sound Design"
       name: "John McClure"
       person_id: "58098"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John McClure"
+      person_id: "58098"
   producers:
     - role: "producer"
       name: "Mike Merrick"
@@ -657,6 +697,9 @@ people:
     - role: "Press Representative"
       name: "Patricia Krawitz"
       person_id: "87030"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -757,10 +800,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -893,9 +936,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Philip Parnes |
+| Composer | Frederick Loewe |
 | Conductor | Terry James |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Philip J Lang, Robert Russell Bennett |
 | Musical Director | Franz Allers |
+| Orchestrator | Phil Lang, Robert Russell Bennett |
 | composer | Frederick Loewe |
 | conductor | Terry James |
 | lyricist | Alan Jay Lerner |
@@ -916,9 +963,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Desmond Heeley |
+| Costume Designer | Desmond Heeley |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Desmond Heeley |
+| Scenic Designer | Desmond Heeley |
 | Sound Design | John McClure |
+| Sound Designer | John McClure |
 | costume designer | Desmond Heeley |
 | lighting designer | Thomas Skelton |
 
@@ -933,7 +984,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Patricia Krawitz, Seymour Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Steven Adler |
 | press representative | Seymour Krawitz |
@@ -995,5 +1046,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/camelot-winter-garden-theatre-vault-0000011529): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/camelot-4143): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

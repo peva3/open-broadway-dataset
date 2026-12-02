@@ -244,6 +244,22 @@ people:
       role: "Hair Design"
       name: "Howard Rodney"
       person_id: "47523"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Howard Rodney"
+      person_id: "47523"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -299,7 +315,7 @@ people:
       person_id: "75233"
     - role: "General Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -309,6 +325,9 @@ people:
     - role: "Assistant Press Representative"
       name: "Nini Finkelstein"
       person_id: "84999"
+    - role: "Press Representative"
+      name: "Bud Westman"
+      person_id: "13392"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -394,10 +413,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -489,9 +508,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Joseph G Aulisi |
+| Costume Designer | Joseph G Aulisi |
 | Hair Design | Howard Rodney |
+| Hair Designer | Howard Rodney |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | Joseph G Aulisi |
 | hair designer | Howard Rodney |
 | lighting designer | Tharon Musser |
@@ -515,7 +538,7 @@ No music credits recorded.
 | General Manager | Jose Véga |
 | General Press Representative | Solters / Sabinson / Roskin Inc. |
 | Press | Bud Westman |
-| Press Representative | Milly Schoenbaum |
+| Press Representative | Bud Westman, Milly Schoenbaum |
 | Production Stage Manager | Tom Porter |
 | Stage Manager | Philip Cusack |
 | assistant general manager | Douglas C Baker |
@@ -583,5 +606,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [God's Favorite](https://en.wikipedia.org/wiki/God%27s_Favorite) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gods-favorite-eugene-oneill-theatre-vault-0000004722): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gods-favorite-3503): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

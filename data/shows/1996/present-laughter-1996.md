@@ -179,6 +179,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Henry Lyppiatt, Morris Dixon, Roland Maule, Fred"
+      performer: "K L Marks"
+      person_id: "61654"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -238,6 +244,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Jeffrey Whitsett"
       person_id: "54368"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Raymond D Schilke"
+      person_id: "91695"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -315,6 +337,12 @@ people:
     - role: "Promotions and Marketing"
       name: "Pro-Marketing"
       person_id: "pbp-promarketing"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -651,10 +679,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -719,6 +747,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Fred; Garry Essendine; Henry Lyppiatt; Morris Dixon; Roland Maule | John Wojda | Understudy/Swing |
 | Fred; Henry Lyppiatt; Morris Dixon; Roland Maule | Ken Marks | Understudy/Swing |
 | Garry Essendine | David Cale | Understudy/Swing |
+| Henry Lyppiatt, Morris Dixon, Roland Maule, Fred | K L Marks | Understudy/Swing |
 | Lady Saltburn; Miss Erikson; Monica Reed | Susan Pellegrino | Understudy/Swing |
 
 ## Cast Replacements
@@ -746,10 +775,14 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Jeffrey Whitsett |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Mitch Ely |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Raymond Schilke |
+| Sound Designer | Raymond D Schilke |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Derek McLane |
@@ -769,11 +802,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Grey Entertainment, Inc., Jon Bierman |
-| Casting | Telsey + Company |
+| Casting | Bernard Telsey Casting, Inc., Telsey + Company |
 | Company Manager | Nick Kaledin |
 | General Manager | Albert Poland |
 | General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Mark Cannistraro, Roger Bean |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates, Mark Cannistraro, Roger Bean |
 | Production Stage Manager | Barnaby Harris |
 | Promotions and Marketing | Pro-Marketing |
 | Stage Manager | John J Harmon |
@@ -854,6 +887,7 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/present-laughter-4805): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -59,6 +59,10 @@ people:
       role: "Playwright"
       name: "Hershey Felder"
       person_id: "46899"
+    - department: "writing"
+      role: "Writer"
+      name: "Hershey Felder"
+      person_id: "46899"
     - department: "direction"
       role: "director"
       name: "Joel Zwick"
@@ -95,6 +99,18 @@ people:
       role: "Assistant Lighting Design"
       name: "Jeff Brangan"
       person_id: "54146"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Yael Pardess"
+      person_id: "112208"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Gottlieb"
+      person_id: "59032"
   producers:
     - role: "producer"
       name: "Richard Willis"
@@ -153,7 +169,7 @@ people:
       person_id: "pbp-brettoberman"
     - role: "Press Representative"
       name: "Miller Wright"
-      person_id: "pbp-millerwright"
+      person_id: "ibdbp-millerwright"
     - role: "Press Representative"
       name: "Dan Fortune"
       person_id: "pbp-danfortune"
@@ -166,7 +182,23 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
-  orchestra: []
+    - role: "Wardrobe provided by"
+      name: "Kenneth Cole"
+      person_id: "ibdbp-kennethcole"
+    - role: "Press Representative"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
+  orchestra:
+    - instrument: "Piano provided by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -274,7 +306,6 @@ recordings: []
 flags:
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -355,8 +386,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Jeff Brangan |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Scenic Design | Yael Pardess |
+| Scenic Designer | Yael Pardess |
 | Sound Design | Jon Gottlieb |
+| Sound Designer | Jon Gottlieb |
 | lighting designer | James F Ingalls |
 | scenic designer | Yael Pardess |
 | sound designer | Jon Gottlieb |
@@ -372,14 +406,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Lena Losey |
 | Associate Company Manager | Robert Brinkerhoff |
 | General Manager | Snug Harbor Productions, Steven Chaikelson |
 | General Press Representative | Keith Sherman &amp; Associates |
 | Marketing | The Walton Group |
-| Press Representative | Brett Oberman, Dan Fortune, Miller Wright, Peter Kindlon |
+| Press Representative | Brett Oberman, Dan Fortune, Keith Sherman Associates, Miller Wright, Peter Kindlon |
 | Production Stage Manager | Arthur Gaffin |
+| Wardrobe provided by | Kenneth Cole |
 | advertising | Jon Bierman |
 | assistant stage manager | Lena Losey |
 | associate company manager | Robert Brinkerhoff |
@@ -390,7 +425,9 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Piano provided by | Steinway & Sons |
 
 ## Other Credits
 
@@ -435,7 +472,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -446,4 +482,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/george-gershwin-alone-12863): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -242,6 +242,22 @@ people:
       role: "Hair Design"
       name: "John D Quaglia"
       person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Quaglia"
+      person_id: "58371"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -319,6 +335,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "The Entertainment Group of J. Walter Thompson"
+      person_id: "ibdbp-theentertainmentgroupofjwalterthompson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -485,9 +504,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Hair Design | John D Quaglia |
+| Hair Designer | John Quaglia |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Alan Tagg |
+| Scenic Designer | Alan Tagg |
 | costume designer | Pearl Somner |
 | hair designer | John Quaglia |
 | lighting designer | Tharon Musser |
@@ -505,7 +528,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | The Entertainment Group of J. W. Thompson, The Entertainment Group of J. Walter Thompson |
 | Assistant Stage Manager | Dianne Trulock |
 | Casting | Barry Moss, Julie Hughes |
 | Company Manager | Max Allentuck |
@@ -576,4 +599,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whose Life Is It Anyway?](https://en.wikipedia.org/wiki/Whose_Life_Is_It_Anyway%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whose-life-is-it-anyway-royale-theatre-vault-0000010212): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/whose-life-is-it-anyway-3686): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

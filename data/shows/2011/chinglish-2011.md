@@ -150,6 +150,10 @@ people:
       role: "Playwright"
       name: "David Henry Hwang"
       person_id: "21838"
+    - department: "writing"
+      role: "Writer"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "assistant director"
       name: "Johnson Henshaw"
@@ -178,6 +182,10 @@ people:
       role: "Executive Director, Goodman Theatre"
       name: "Roche E. Schulfer"
       person_id: "pbp-rocheeschulfer"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Johnson Henshaw"
+      person_id: "58988"
     - department: "design"
       role: "costume designer"
       name: "Anita Yavich"
@@ -270,6 +278,50 @@ people:
       role: "Assistant Costume Designer"
       name: "Sarah Smith"
       person_id: "98801"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Shawn Duan"
+      person_id: "pbp-shawnduan"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Smith"
+      person_id: "98801"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ariel Benjamin"
+      person_id: "6533"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -361,6 +413,27 @@ people:
     - role: "Assistant Producer"
       name: "Michael Crea"
       person_id: "78554"
+    - role: "Producer"
+      name: "Jay & Cindy Gutterman/Cathy Chernoff"
+      person_id: "ibdbp-jaycindyguttermancathychernoff"
+    - role: "Producer"
+      name: "Heni Koenigsberg/Lily Fan"
+      person_id: "ibdbp-henikoenigsberglilyfan"
+    - role: "Producer"
+      name: "Joseph & Matthew Deitch"
+      person_id: "ibdbp-josephmatthewdeitch"
+    - role: "Producer"
+      name: "Ronald & Marc Frankel"
+      person_id: "ibdbp-ronaldmarcfrankel"
+    - role: "Producer"
+      name: "Barry & Carole Kaye"
+      person_id: "ibdbp-barrycarolekaye"
+    - role: "Producer"
+      name: "Filerman Bensinger"
+      person_id: "ibdbp-filermanbensinger"
+    - role: "Producer"
+      name: "David & Barbara Stoller"
+      person_id: "ibdbp-davidbarbarastoller"
   crew:
     - role: "general press representative"
       name: "Alana Karpoff"
@@ -428,6 +501,33 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Interactive Marketing"
+      name: "Broadway's+Best+Shows"
+      person_id: "13043"
+    - role: "Interactive Marketing"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
+    - role: "Interactive Marketing"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
+    - role: "Online Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Online Marketing"
+      name: "Jim Glaub"
+      person_id: "pbp-jimglaub"
+    - role: "Online Marketing Associate"
+      name: "Mark Seeley"
+      person_id: "ibdbp-markseeley"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -701,6 +801,7 @@ No music credits recorded.
 | --- | --- |
 | Artistic Director, Goodman Theatre | Robert Falls |
 | Artistic Director, Public Theater | Oskar Eustis |
+| Assistant Director | Johnson Henshaw |
 | Assistant Director/Script Coordinator | Johnson Henshaw |
 | Director | Leigh Silverman |
 | Executive Director, Goodman Theatre | Roche E. Schulfer |
@@ -711,16 +812,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Nancy Palmatier |
 | Assistant Costume Designer | Nancy Palmatier, Sarah Smith |
+| Associate Costume Design | Sarah Smith |
+| Associate Lighting Design | Ariel Benjamin |
 | Associate Lighting Designer | Ariel Benjamin |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Set Designer | Rod Lemmond |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Anita Yavich |
+| Costume Designer | Anita Yavich |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Projection Consultant | Daniel Brodie |
 | Projection Design | Jeff Sugg, Shawn Duan |
+| Projection Designer | Jeff Sugg, Shawn Duan |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | assistant costume designer | Nancy Palmetier |
 | associate costume designer | Sarah Smith |
 | associate lighting designer | Ariel Benjamin |
@@ -739,7 +850,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Producer | Michael Crea |
 | Associate Producer | Jeremy Scott Blaustein |
-| Producer | Barry &amp; Carole Kaye, Cathy Chernoff, Chris Bensinger, Dasha Epstein, David &amp; Barbara Stoller, Heni Koenigsberg, Herbert Goldsmith, Hunter Arnold, JAM Theatricals, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Ken Davenport, Lily Fan, Marc Frankel, Mary Casey, Mary Lu Roffe, Matthew &amp; Joseph Deitch, Michael Filerman, Olympus Theatricals, Playful Productions, Ronald Frankel, Roy Gottlieb, The Broadway Consortium |
+| Producer | Barry & Carole Kaye, Barry &amp; Carole Kaye, Cathy Chernoff, Chris Bensinger, Dasha Epstein, David & Barbara Stoller, David &amp; Barbara Stoller, Filerman Bensinger, Heni Koenigsberg, Heni Koenigsberg/Lily Fan, Herbert Goldsmith, Hunter Arnold, JAM Theatricals, Jay & Cindy Gutterman/Cathy Chernoff, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Joseph & Matthew Deitch, Ken Davenport, Lily Fan, Marc Frankel, Mary Casey, Mary Lu Roffe, Matthew &amp; Joseph Deitch, Michael Filerman, Olympus Theatricals, Playful Productions, Ronald & Marc Frankel, Ronald Frankel, Roy Gottlieb, The Broadway Consortium |
 | associate producer | Jeremy Scott Blaustein |
 | producer | JAM Theatricals |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -750,10 +861,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Casting | Adam Belcuore, Heidi Griffiths, Jordan Thaler, Telsey + Company |
+| Casting | Adam Belcuore, Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler, Telsey + Company |
 | Company Manager | Elizabeth M Talmadge |
 | General Manager | RichardsCliman Inc |
-| General Press Representative | Jeffrey Richards Associates |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing | Andy Drachenberg, Broadway's+Best+Shows, Christopher Pineda |
+| Online Marketing | Jim Glaub, Serino Coyne |
+| Online Marketing Associate | Mark Seeley |
 | Press Representative | Alana Karpoff, Irene Gandy, Ryan Hallett |
 | Production Stage Manager | Stephen M Kaus |
 | Stage Manager | Jillian M Oliver |
@@ -845,5 +959,6 @@ The U.S. and China are at a critical moment in history—each nation is deeply i
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chinglish (play)](https://en.wikipedia.org/wiki/Chinglish_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/chinglish-490700): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

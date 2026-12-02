@@ -296,6 +296,18 @@ people:
       role: "Lighting Design"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Crow"
+      person_id: "64883"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -358,6 +370,9 @@ people:
     - role: "Production Stage Manager"
       name: "Andrea Wilson"
       person_id: "4605"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -529,8 +544,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Laura Crow |
+| Costume Designer | Laura Crow |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Laura Crow |
 | lighting designer | Ken Billington |
 | scenic designer | Karl Eigsti |
@@ -553,7 +571,7 @@ No music credits recorded.
 | Company Manager | Albert Poland |
 | General Manager | Jay Kingwill |
 | General Press Representative | David Powers |
-| Production Stage Manager | Andrea Wilson |
+| Production Stage Manager | Andrea Wilson, Mark Wright |
 | Stage Manager | Andrea Wilson, Dan Hild, Mark Wright |
 | advertising | Great Scott Advertising |
 | company manager | Albert Poland |
@@ -612,4 +630,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Bird of Youth](https://en.wikipedia.org/wiki/Sweet_Bird_of_Youth) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweet-bird-of-youth-3781): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

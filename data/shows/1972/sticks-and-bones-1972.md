@@ -165,6 +165,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Sgt. Major, The Priest"
+      performer: "Phillip R. Allen"
+      person_id: "pbp-philliprallen"
+      covers: null
+      start: null
+      end: null
+    - character: "Harriet"
+      performer: "K. Callan"
+      person_id: "pbp-kcallan"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -208,6 +220,18 @@ people:
       role: "Lighting Design"
       name: "Ian Calderon"
       person_id: "47902"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ian Calderon"
+      person_id: "47902"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -221,6 +245,12 @@ people:
     - role: "The New York Shakespeare Festival Producer"
       name: "Joseph Papp"
       person_id: "59906"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "David Eidenberg"
@@ -273,6 +303,12 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "General Manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -487,10 +523,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -548,10 +584,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | David | Peter Weller | Understudy/Swing |
 | Harriet | Ruth Manning | Understudy/Swing |
+| Harriet | K. Callan | Understudy/Swing |
 | Ozzie; The Priest | Tom Rosqui | Understudy/Swing |
 | Rick | Nathan Young | Understudy/Swing |
 | The Girl | Lani Miyazaki | Understudy/Swing |
 | The Sgt. Major | Walter McGinn | Understudy/Swing |
+| The Sgt. Major, The Priest | Phillip R. Allen | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -580,8 +618,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ian Calderon |
 | scenic designer | Santo Loquasto |
@@ -590,7 +631,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Associate Producer | Bernard Gersten |
+| Producer | The Joseph Papp Public Theater / New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | The New York Shakespeare Festival Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -599,11 +641,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Don Josephson, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Tom Gardner |
 | Casting | Vincent Gugleotti Jr. |
 | Company Manager | Michael Brandman |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk, Eugene Wolsk |
 | Press Representative | Leo Stern, Merle Debuskey |
 | Production Stage Manager | David Eidenberg |
 | advertising | Don Josephson |
@@ -672,5 +714,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sticks and Bones](https://en.wikipedia.org/wiki/Sticks_and_Bones) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sticks-and-bones-3644): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

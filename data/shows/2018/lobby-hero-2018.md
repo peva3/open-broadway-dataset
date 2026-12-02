@@ -105,6 +105,10 @@ people:
       role: "Playwright"
       name: "Kenneth Lonergan"
       person_id: "63392"
+    - department: "writing"
+      role: "Writer"
+      name: "Kenneth Lonergan"
+      person_id: "63392"
     - department: "direction"
       role: "producer (founder & artistic director, second stage theater)"
       name: "Carole Rothman"
@@ -145,6 +149,18 @@ people:
       role: "Executive Director, Second Stage Theatre"
       name: "Casey Reitz"
       person_id: "15245"
+    - department: "direction"
+      role: "2ST Director of Marketing & Communications"
+      name: "Laura DiLorenzo"
+      person_id: "pbp-lauradilorenzo"
+    - department: "direction"
+      role: "2ST Director of Finance"
+      name: "Samuel J. Bellinger"
+      person_id: "pbp-samueljbellinger"
+    - department: "direction"
+      role: "2ST Director of Development"
+      name: "Rob Mooney"
+      person_id: "pbp-robmooney"
     - department: "design"
       role: "sound designer"
       name: "Darron L West"
@@ -195,6 +211,42 @@ people:
       person_id: "61588"
     - department: "design"
       role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Dick Jaris"
+      person_id: "23481"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Justin A. Partier"
+      person_id: "ibdbp-justinapartier"
+    - department: "design"
+      role: "Associate Sound Design"
       name: "Charles Coes"
       person_id: "16096"
   producers:
@@ -262,6 +314,24 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "2ST General Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "2ST Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Casting"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
+    - role: "Casting"
+      name: "William Cantler CSA"
+      person_id: "110357"
+    - role: "Casting"
+      name: "Karyn Casl, CSA"
+      person_id: "ibdbp-karyncaslcsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -508,10 +578,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -580,6 +650,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 2ST Director of Development | Rob Mooney |
+| 2ST Director of Finance | Samuel J. Bellinger |
+| 2ST Director of Marketing & Communications | Laura DiLorenzo |
 | Associate Director | Susanna Wolk |
 | Director | Trip Cullman |
 | Director of Development, Second Stage Theatre | Rob Mooney |
@@ -595,14 +668,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Tina McCartney |
 | Associate Costume Designer | Tina McCartney |
+| Associate Lighting Design | Justin A. Partier |
 | Associate Lighting Designer | Justin Partier |
+| Associate Scenic Design | Dick Jaris, TJ Greenway |
 | Associate Scenic Designer | Richard Jaris, TJ Greenway |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Paloma Young |
+| Costume Designer | Paloma Young |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | costume designer | Paloma Young |
 | lighting designer | Japhy Weideman |
 | scenic designer | David Rockwell |
@@ -621,12 +702,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| 2ST General Manager | Seth Shepsle |
+| 2ST Production Manager | Bethany Weinstein Stewert |
 | Advertising | RPM |
-| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Casting | Adam Caldwell, Adam Caldwell, CSA, Karyn Casl, Karyn Casl, CSA, Telsey + Company, William Cantler, William Cantler CSA |
 | Company Manager | Jonathan Whitton |
 | General Manager | Seth Shepsle |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Kelly Levy |
@@ -698,6 +781,7 @@ The show follows a security guard in his late 20s, his strict supervisor, and an
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lobby Hero](https://en.wikipedia.org/wiki/Lobby_Hero) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/lobby-hero-515856): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

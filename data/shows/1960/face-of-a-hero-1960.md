@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Perry Cates"
+      performer: "Edward Asner"
+      person_id: "ibdbp-edwardasner"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,6 +203,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Lester Osterman Jr."
@@ -222,6 +241,9 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Production Stage Manager"
+      name: "Harry L Young"
+      person_id: "44149"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -317,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Millicent Bishop | Sandy Dennis |
 | Otto Litchfield | Guy Sorel |
 | Perry Cates | Ed Asner |
+| Perry Cates | Edward Asner |
 | Phillip Milliard | Frank Conroy |
 | Raphael Knox | Roy Poole |
 | Rhoda Grant | Mary Farrell |
@@ -354,8 +377,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Ann Roth |
 | scenic designer | Ben Edwards |
 
@@ -371,7 +397,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Press Representative | Harvey B Sabinson |
-| Production Stage Manager | Harry Young |
+| Production Stage Manager | Harry L Young, Harry Young |
 | Stage Manager | Louis Criss |
 | press representative | Harvey B Sabinson |
 | production stage manager | Harry L Young |
@@ -418,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/face-of-a-hero-2262): opening-night credits, orchestra and understudies.

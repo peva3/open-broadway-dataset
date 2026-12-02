@@ -146,6 +146,14 @@ people:
       role: "Costume Design"
       name: "Jacques Dupont"
       person_id: "51018"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jacques Dupont"
+      person_id: "51018"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jacques Dupont"
+      person_id: "51018"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -313,7 +321,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jacques Dupont |
+| Costume Designer | Jacques Dupont |
 | Scenic Design | Jacques Dupont |
+| Scenic Designer | Jacques Dupont |
 | scenic designer | Jacques Dupont |
 
 ## Producing and Management
@@ -380,4 +390,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/phedre-3034): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -123,7 +123,7 @@ people:
       note: null
     - character: "Citizen"
       performer: "Louise Clay"
-      person_id: "pbp-louiseclay"
+      person_id: "ibdbp-louiseclay"
       billing: null
       start: null
       end: null
@@ -253,6 +253,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sam, Uncle"
+      performer: "Michael Enserro"
+      person_id: "78637"
+      covers: null
+      start: null
+      end: null
+    - character: "First Authority, Second Authority"
+      performer: "Johnny Evans"
+      person_id: "58929"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Maria"
+      performer: "Antonia Rey"
+      person_id: "6344"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe, Priest"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -304,6 +328,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Hal George"
+      person_id: "42888"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Abe Margolies"
@@ -320,6 +356,9 @@ people:
     - role: "Associate Producer"
       name: "Philip Turk"
       person_id: "89865"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "stage manager"
       name: "Carol Raymont"
@@ -337,6 +376,18 @@ people:
       name: "Betty Lee Hunt"
       person_id: "10692"
     - role: "General Press Representative"
+      name: "Henry Luhrman"
+      person_id: "46248"
+    - role: "General Manager"
+      name: "Jeff Britton"
+      person_id: "54147"
+    - role: "Company Manager"
+      name: "Edward H Davis"
+      person_id: "27936"
+    - role: "Press Representative"
+      name: "Betty Lee Hunt"
+      person_id: "10692"
+    - role: "Press Assistant"
       name: "Henry Luhrman"
       person_id: "46248"
   orchestra: []
@@ -438,8 +489,8 @@ No pre-Broadway engagement recorded.
 | Citizen | John Bentley |
 | Citizen | Antonia Rey |
 | Citizen | Michael Enserro |
-| Citizen | Barbara Beckley |
 | Citizen | Louise Clay |
+| Citizen | Barbara Beckley |
 | Citizen | Roxee Graziano |
 | Donna Maria | Loretta Fury |
 | Joe | Leonardo Cimino |
@@ -467,7 +518,11 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Big Authority; Lupo; Patsy; Paul | John Bentley | Understudy/Swing |
+| Donna Maria | Antonia Rey | Understudy/Swing |
+| First Authority, Second Authority | Johnny Evans | Understudy/Swing |
+| Joe, Priest | Edmond Varrato | Understudy/Swing |
 | Mike | Arnold Soboloff | Understudy/Swing |
+| Sam, Uncle | Michael Enserro | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -496,8 +551,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Hal George |
+| Costume Designer | Hal George |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Edward Burbridge |
+| Scenic Designer | Edward Burbridge |
 | costume designer | Hal George |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -507,14 +565,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Philip Turk |
-| Producer | Abe Margolies, Edward A. Franck, Zev Buffman |
+| Producer | Abe Margolies, Edward A. Franck, Zev Buffman, Zev Bufman |
 | producer | Abe Margolies |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward H Davis |
+| General Manager | Jeff Britton |
 | General Press Representative | Betty Lee Hunt, Henry Luhrman |
+| Press Assistant | Henry Luhrman |
+| Press Representative | Betty Lee Hunt |
 | Production Stage Manager | William Krot |
 | Stage Manager | Carol Raymont |
 | production stage manager | William Krot |
@@ -559,3 +621,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mike Downstairs](https://en.wikipedia.org/wiki/Mike_Downstairs) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mike-downstairs-3389): opening-night credits, orchestra and understudies.

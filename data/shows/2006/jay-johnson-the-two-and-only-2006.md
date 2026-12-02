@@ -101,6 +101,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Steve O'Shea"
       person_id: "101561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Clifton Taylor"
+      person_id: "19137"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Gotwald"
+      person_id: "21784"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jessie Moore"
+      person_id: "55281"
   producers:
     - role: "producer"
       name: "Dan Whitten"
@@ -141,6 +161,21 @@ people:
     - role: "Associate Producer"
       name: "Jamie deRoy"
       person_id: "52368"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "Producer"
+      name: "Herbert Goldsmith Productions, Inc."
+      person_id: "ibdbp-herbertgoldsmithproductionsinc"
+    - role: "Producer"
+      name: "Michael A. Jenkins"
+      person_id: "ibdbp-michaelajenkins"
+    - role: "Producer"
+      name: "Dallas Summer Musicals, Inc."
+      person_id: "ibdbp-dallassummermusicalsinc"
   crew:
     - role: "company manager"
       name: "A Scott Falk"
@@ -190,6 +225,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Press Representative"
+      name: "OriglioMiramontez Co"
+      person_id: "86131"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,8 +417,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Nicholas Phillips, Steve O'Shea |
+| Assistant Scenic Design | Jessie Moore |
+| Associate Scenic Design | Jo Winiarski |
 | Lighting Design | Clifton Taylor |
+| Lighting Designer | Clifton Taylor |
+| Scenic Designer | Beowulf Boritt |
 | Sound Design | David Gotwald |
+| Sound Designer | David Gotwald |
 | assistant lighting designer | Nicholas Phillips |
 | assistant scenic designer | Jessie Moore |
 | associate scenic designer | Jo Winiarski |
@@ -387,7 +436,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jamie deRoy |
-| Producer | Bob Silver, Dallas Summer Musicals, Dan Whitten, Herbert Goldsmith, Ken Grossman, Michael Jenkins, Rhonda Silver, Roger Alan Gindi, Stewart F. Lane/Bonnie Comley, WetRock Entertainment |
+| Producer | Bob Silver, Bonnie Comley, Dallas Summer Musicals, Dallas Summer Musicals, Inc., Dan Whitten, Herbert Goldsmith, Herbert Goldsmith Productions, Inc., Ken Grossman, Michael A. Jenkins, Michael Jenkins, Rhonda Silver, Roger Alan Gindi, Stewart F Lane, Stewart F. Lane/Bonnie Comley, WetRock Entertainment |
 | associate producer | Jamie deRoy |
 | producer | Dan Whitten |
 
@@ -395,11 +444,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | A Scott Falk |
 | General Manager | Gindi Theatrical Management |
 | General Press Representative | DKC/O&amp;M, Richard Hillman, Rick Miramontez |
 | Marketing | HHC Marketing |
+| Press Representative | O+M Co, OriglioMiramontez Co |
 | Production Manager | Jeff Wild, Robert G. Mahon III |
 | Production Stage Manager | Lori Ann Zepp |
 | advertising | Inc. Serino Coyne |
@@ -479,5 +529,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jay-johnson-the-two-and-only-408471): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

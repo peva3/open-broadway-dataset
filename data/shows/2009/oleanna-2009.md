@@ -82,6 +82,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -154,6 +158,26 @@ people:
       role: "Associate Lighting Designer"
       name: "Carolyn Wong"
       person_id: "15072"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Patel"
+      person_id: "84157"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
   producers:
     - role: "producer"
       name: "Hop Theatricals"
@@ -197,6 +221,9 @@ people:
     - role: "Producer"
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Brian Fenty/Martha H. Jones"
+      person_id: "ibdbp-brianfentymarthahjones"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -264,6 +291,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "B & B Marketing"
+      person_id: "ibdbp-bbmarketing"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -446,11 +482,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
+| Associate Scenic Design | Caleb Levengood |
 | Associate Scenic Designer | Caleb Levengood |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | Neil Patel |
+| Scenic Designer | Neil Patel |
 | associate lighting designer | Carolyn Wong |
 | associate scenic designer | Caleb Levengood |
 | costume designer | Catherine Zuber |
@@ -461,18 +502,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arlene Scanlan, Brian M. Fenty, Carla Emil, Center Theatre Group, Elie Hirschfeld, Ergo Entertainment, Harbor Entertainment, Hop Theatricals, Jed Bernstein, Jeffrey Finn, Ken Davenport, Martha H. Jones, Rachel Hirschfeld |
+| Producer | Arlene Scanlan, Brian Fenty/Martha H. Jones, Brian M. Fenty, Carla Emil, Center Theatre Group, Elie Hirschfeld, Ergo Entertainment, Harbor Entertainment, Hop Theatricals, Jed Bernstein, Jeffrey Finn, Ken Davenport, Martha H. Jones, Rachel Hirschfeld |
 | producer | Hop Theatricals |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | Penelope Daulton |
-| General Manager | Alan Wasser, Allan Williams, Mark Shacket |
+| General Manager | Alan Wasser, Allan Williams, Mark D Shacket, Mark Shacket |
 | General Press Representative | The Publicity Office |
-| Marketing | B&amp;B Marketing |
+| Marketing | B & B Marketing, B&amp;B Marketing |
 | Press Representative | Jeremy Shaffer, Marc Thibodeau, Matthew Fasano, Michael S Borowski |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Charles Means |
@@ -548,4 +589,5 @@ There have been several endings produced for the end of Act III.  In the origina
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oleanna (play)](https://en.wikipedia.org/wiki/Oleanna_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oleanna-john-golden-theatre-vault-0000008379): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oleanna-484336): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

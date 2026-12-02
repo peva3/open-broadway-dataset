@@ -423,6 +423,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elizabeth, Frau Blucher"
+      performer: "Linda Gabler"
+      person_id: "67746"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Frederick Frankenstein"
+      performer: "Aaron Ramey"
+      person_id: "496"
+      covers: null
+      start: null
+      end: null
+    - character: "Inga"
+      performer: "Lara Seibert"
+      person_id: "64613"
+      covers: null
+      start: null
+      end: null
+    - character: "Inga"
+      performer: "Sarrah Strimel"
+      person_id: "98845"
+      covers: null
+      start: null
+      end: null
+    - character: "Igor, Dr. Frederick Frankenstein"
+      performer: "Jon Patrick Walker"
+      person_id: "59054"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -482,8 +512,40 @@ people:
       role: "Vocal Arrangements"
       name: "Patrick Brady"
       person_id: "87151"
+    - department: "music"
+      role: "Composer"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick S Brady"
+      person_id: "87255"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Patrick S Brady"
+      person_id: "87255"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick S Brady"
+      person_id: "87255"
     - department: "writing"
       role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - department: "writing"
+      role: "Book Writer"
       name: "Thomas Meehan"
       person_id: "104650"
     - department: "direction"
@@ -678,6 +740,70 @@ people:
       role: "Prosthetic Designer"
       name: "John Dods"
       person_id: "57284"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert F Wolin"
+      person_id: "94082"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert Martin"
+      person_id: "94502"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Chris Reay"
+      person_id: "ibdbp-chrisreay"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Keri Thibodeau"
+      person_id: "63548"
   producers:
     - role: "associate producer"
       name: "Inc. One Viking Productions"
@@ -785,6 +911,15 @@ people:
     - role: "Press Representative"
       name: "Leslie Papa"
       person_id: "pbp-lesliepapa"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "string bass"
       performer: "Bob Renino"
@@ -937,6 +1072,74 @@ people:
     - instrument: "Woodwinds"
       performer: "Christine MacDonnell"
       person_id: "17943"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Don Downs"
+      person_id: "23949"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Harrell"
+      person_id: "98988"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Tim Sessions"
+      person_id: "104998"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Patrick Pridemore"
+      person_id: "87247"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Judy Yin-Chi Lee"
+      person_id: "pbp-judyyinchilee"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rick Dolan"
+      person_id: "93315"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley D. Horne"
+      person_id: "ibdbp-ashleydhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Helen Kim"
+      person_id: "45328"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt Dine"
+      person_id: "22746"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Bob Renino"
+      person_id: "12127"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Percussion/Mallets/Timpani"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Patrick S Brady"
+      person_id: "87255"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1676,10 +1879,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1767,15 +1970,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Dr. Frederick Frankenstein | Aaron Ramey | Understudy/Swing |
 | Dr. Frederick Frankenstein | Matthew Labanca | Understudy/Swing |
 | Dr. Frederick Frankenstein | Paul Castree | Understudy/Swing |
+| Elizabeth, Frau Blucher | Linda Gabler | Understudy/Swing |
 | Elizabeth; Frau Blucher | Heather Ayers | Understudy/Swing |
 | Elizabeth; Frau Blucher | Linda Mugleston | Understudy/Swing |
 | Hermit; Inspector Kemp | Kevin Ligon | Understudy/Swing |
 | Hermit; Inspector Kemp; The Monster | Jim Borstelmann | Understudy/Swing |
 | Igor | Brian Shepard | Understudy/Swing |
+| Igor, Dr. Frederick Frankenstein | Jon Patrick Walker | Understudy/Swing |
 | Inga | Christina Marie Norrup | Understudy/Swing |
+| Inga | Lara Seibert | Understudy/Swing |
 | Inga | Renée Feder | Understudy/Swing |
+| Inga | Sarrah Strimel | Understudy/Swing |
 | Swing | Courtney Young | Understudy/Swing |
 | Swing | Craig Waletzko | Understudy/Swing |
 | Swing | Kristin Marie Johnson | Understudy/Swing |
@@ -1805,11 +2013,15 @@ No guest appearances recorded.
 | Additional Orchestrations | Michael Starobin |
 | Assistant Conductor | David Gursky, William Johnson |
 | Associate Conductor | Gregory J Dlugos |
-| Conductor | Patrick Brady |
-| Musical Director | Patrick Brady |
+| Composer | Mel Brooks |
+| Conductor | Patrick Brady, Patrick S Brady |
+| Lyricist | Mel Brooks |
+| Musical Director | Patrick Brady, Patrick S Brady |
 | Musical Supervisor | Glen Kelly |
 | Orchestrations | Doug Besterman |
+| Orchestrator | Doug Besterman |
 | Vocal Arrangements | Patrick Brady |
+| Vocal arrangements by | Patrick S Brady |
 | conductor | Patrick Brady |
 | lyricist | Mel Brooks |
 | musical supervisor | Glen Kelly |
@@ -1837,21 +2049,33 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Animations Designer | Joshua Frankel |
+| Assistant Costume Design | Robert Martin |
 | Assistant Costume Designer | Robert J Martin |
+| Assistant Lighting Design | Chris Reay, Joel Silver, Keri Thibodeau |
 | Assistant Lighting Designer | Christopher Reay, Joel Silver, Keri Thibodeau |
+| Assistant Scenic Design | Atkin Pace, Robert F Wolin, Thomas Peter Sarr |
 | Assistant Set Designer | Atkin Pace, Robert F Wolin, Thomas Peter Sarr |
 | Assistant Sound Designer/Programmer | Brian Hsieh |
 | Assistant to Wig Designer | Giovanna Calabretta |
 | Assistant to the Costume Designer | Brenda Abbandandolo, Cathy Parrott |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Scenic Design | David Peterson |
 | Associate Set Designer | David Peterson |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Prosthetic Designer | John Dods |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | animations designer | Joshua Frankel |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | Keri Thibodeau |
@@ -1883,14 +2107,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Julia P Jones, Àra Marx |
 | Associate Company Manager | Bobby Driggers |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Kathy Lowe |
 | General Manager | Laura Green, Richard Frankel Productions |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Dennis Crowley, John Barlow, Leslie Papa, Michael Hartman, Michelle Bergmann |
+| Press Representative | Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Leslie Papa, Michael Hartman, Michelle Bergmann |
 | Production Properties Supervisor | Laura Koch |
 | Production Stage Manager | Ira Mont, Steven Zweigbaum |
 | Promotions/Marketing | Broadway Print And+Mail |
@@ -1909,17 +2133,23 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass Trombone | Mike Christianson |
+| Cello | Chungsun Kim, Laura Bontrager |
 | Drums | Perry Cavari |
+| Drums/Percussion | Perry Cavari |
+| French Horn | Judy Yin-Chi Lee, Patrick Pridemore |
 | French Horns | Judy Yin-Chi Lee, Patrick Pridemore |
 | Keyboard 1 | Gregory J Dlugos |
 | Keyboard 2 | David Gursky, William Johnson |
-| Keyboard 3 | Patrick Brady |
+| Keyboard 3 | Patrick Brady, Patrick S Brady |
 | Percussion | Charles Descarfino |
-| String Bass | Robert Renino |
-| Tenor Trombone | Timothy Sessions |
+| Percussion/Mallets/Timpani | Charles Descarfino |
+| String Bass | Bob Renino, Robert Renino |
+| Tenor Trombone | Tim Sessions, Timothy Sessions |
+| Trumpet | Don Downs, Glenn Drewes, Scott Harrell |
 | Trumpets | Don Downs, Glenn Drewes, Scott Harrell |
+| Viola | Debra Shufelt Dine, Maxine Roach |
 | Violas | Debra Shufelt Dine, Maxine Roach |
-| Violin | Una Tone |
+| Violin | Ashley D. Horne, Helen Kim, Rick Dolan, Una Tone |
 | Violins | Ashley Horne, Helen Kim |
 | Woodwinds | Charles Pillow, Christine MacDonnell, Frank Santagata, Steven J Greenfield, Vincent DellaRocca |
 | bass trombone | Mike Christianson |
@@ -2047,6 +2277,7 @@ Dr. Frankenstein aims to fulfill his grandfather's legacy by bringing a corpse b
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Young Frankenstein (musical)](https://en.wikipedia.org/wiki/Young_Frankenstein_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/young-frankenstein-457590): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

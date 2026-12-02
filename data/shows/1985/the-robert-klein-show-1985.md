@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Betsy Bircher"
+      person_id: "ibdbp-betsybircher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Catherine Russell"
+      person_id: "ibdbp-catherinerussell"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,7 +130,22 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Zev Katz"
+      person_id: "112586"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bob Rose"
+      person_id: "12137"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -158,7 +187,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -200,6 +228,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Ensemble | Betsy Bircher |
+| Ensemble | Catherine Russell |
 | Performer | Robert Klein |
 | Special Guest Star | Kenny Rankin |
 
@@ -250,7 +280,7 @@ No design credits recorded.
 | Casting | Hughes / Moss Casting |
 | Company Manager | William Conn |
 | Press Representative | William Schelble |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Senior Press Agent | Merle Debuskey |
 | advertising | Don Josephson |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -260,7 +290,11 @@ No design credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Zev Katz |
+| Drums | Dave Ratajczak |
+| Guitar | Bob Rose |
 
 ## Other Credits
 
@@ -288,7 +322,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -300,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-robert-klein-show-4391): opening-night credits, orchestra and understudies.

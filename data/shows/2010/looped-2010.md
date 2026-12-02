@@ -89,6 +89,10 @@ people:
       role: "Playwright"
       name: "Matthew Lombardo"
       person_id: "76730"
+    - department: "writing"
+      role: "Writer"
+      name: "Matthew Lombardo"
+      person_id: "76730"
     - department: "direction"
       role: "assistant director"
       name: "Nick Eilerman"
@@ -181,6 +185,34 @@ people:
       role: "Assistant to the Sound Designer"
       name: "Megan Henninger"
       person_id: "77960"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrian W Jones"
+      person_id: "1180"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Hooker"
+      person_id: "78776"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -267,6 +299,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -456,15 +497,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Anthony Pearson |
 | Assistant to the Scenic Designer | Ann Bartek |
 | Assistant to the Sound Designer | Megan Henninger |
 | Associate Costume Designer | Cathy Parrott |
 | Associate Lighting Designer | Anthony Pearson |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | Adrian W Jones |
+| Scenic Designer | Adrian W Jones |
 | Sound Design | Michael Hooker, Peter Fitzgerald |
+| Sound Designer | Michael Hooker, Peter Fitzgerald |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles LaPointe |
 | assistant lighting designer | Anthony Pearson |
 | costume designer | William Ivey Long |
 | lighting designer | Ken Billington |
@@ -486,10 +533,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Casting | Jay Binder |
 | Company Manager | Judith Drasner |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Leonard Soloway |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | HHC Marketing |
 | Press Representative | Chris Boneau, Jackie Green, Michael Strassheim |
 | Production Stage Manager | Bess Marie Glorioso |
@@ -563,5 +611,6 @@ Based on a real event, Looped takes place in the summer of 1965, when an inebria
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Looped](https://en.wikipedia.org/wiki/Looped) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/looped-485513): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

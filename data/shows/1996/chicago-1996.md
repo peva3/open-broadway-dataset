@@ -1984,6 +1984,606 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mary Sunshine"
+      performer: "J. Loeffelholtz"
+      person_id: "ibdbp-jloeffelholtz"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Bushman"
+      person_id: "pbp-davidbushman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Dunne"
+      person_id: "54516"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sharon Moore"
+      person_id: "99539"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brian Spitulnik"
+      person_id: "pbp-brianspitulnik"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Casely, Billy Flynn"
+      performer: "Gary Cooper"
+      person_id: "pbp-garycooper"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Jessica Ernest"
+      person_id: "pbp-jessicaernest"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Mary Claire King"
+      person_id: "75670"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "J. London"
+      person_id: "pbp-jlondon"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "Joseph London"
+      person_id: "ibdbp-josephlondon"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly, Matron \"Mama\" Morton"
+      performer: "Pilar Millhollen"
+      person_id: "90214"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "Drew Nellessen"
+      person_id: "pbp-drewnellessen"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Jermaine R Rembert"
+      person_id: "54771"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart, Matron \"Mama\" Morton"
+      performer: "Rachel Schur"
+      person_id: "pbp-rachelschur"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Beth Johnson Nicely"
+      person_id: "10311"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle M Robinson"
+      person_id: "79429"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Casely"
+      performer: "Rocker Verastique"
+      person_id: "95244"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christine Brooks"
+      person_id: "17898"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gregory Butler"
+      person_id: "41952"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rosa Curry"
+      person_id: "95904"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle DeJean"
+      person_id: "pbp-michelledejean"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Eggers"
+      person_id: "21695"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shawn Emamjomeh"
+      person_id: "pbp-shawnemamjomeh"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gabriela Garcia"
+      person_id: "pbp-gabrielagarcia"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "JoAnn M Hunter"
+      person_id: "55798"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Denis Jones"
+      person_id: "22941"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ron Kellum"
+      person_id: "95637"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kevin Neil McCready"
+      person_id: "63685"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Patric Moran"
+      person_id: "pbp-jamespatricmoran"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Potterf"
+      person_id: "79444"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Price"
+      person_id: "74766"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Greg Reuter"
+      person_id: "41902"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dante A. Sciarra"
+      person_id: "pbp-danteasciarra"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeff Shade"
+      person_id: "54223"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lillie Kae Stevens"
+      person_id: "67612"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Anthony Taylor"
+      person_id: "74566"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer West"
+      person_id: "pbp-jenniferwest"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Belle Calaway"
+      person_id: "pbp-bellecalaway"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn"
+      performer: "Destan Owens"
+      person_id: "pbp-destanowens"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Donna Marie Asbury"
+      person_id: "pbp-donnamarieasbury"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Caitlin Carter"
+      person_id: "13971"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn, Amos Hart, Fred Casely"
+      performer: "Michael Kubala"
+      person_id: "78866"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Mary Ann Lamb"
+      person_id: "75541"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn"
+      performer: "Gregory Mitchell"
+      person_id: "41993"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Joe Aaron Reid"
+      person_id: "56212"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "J. Roberson"
+      person_id: "ibdbp-jroberson"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "A. Saunders"
+      person_id: "ibdbp-asaunders"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "Randy Slovacek"
+      person_id: "91392"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart, Velma Kelly"
+      performer: "Amy Spanger"
+      person_id: "4439"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eddie Bennett"
+      person_id: "pbp-eddiebennett"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rachel Bickerton"
+      person_id: "pbp-rachelbickerton"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Linda Bowen"
+      person_id: "67721"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daniel Gutierrez"
+      person_id: "pbp-danielgutierrez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Kent"
+      person_id: "pbp-davidkent"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gary Kilmer"
+      person_id: "pbp-garykilmer"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Mathie"
+      person_id: "pbp-jennifermathie"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Josh Rhodes"
+      person_id: "60323"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dani Spieler"
+      person_id: "pbp-danispieler"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tonya Wathen"
+      person_id: "pbp-tonyawathen"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "M. Deming"
+      person_id: "ibdbp-mdeming"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart, Roxie Hart"
+      performer: "Tracy Shayne"
+      person_id: "106088"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "Nick Adams"
+      person_id: "84634"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "Shaun Amyot"
+      person_id: "99569"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "Rob Bartlett"
+      person_id: "93581"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly, Matron"
+      performer: "Nicole Bridgewater"
+      person_id: "pbp-nicolebridgewater"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Roxane Carrasco"
+      person_id: "pbp-roxanecarrasco"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Dylis Croman"
+      person_id: "26009"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn"
+      performer: "Bernard Dotson"
+      person_id: "9582"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Graciela Garcia"
+      person_id: "41748"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Kelcy Ann Griffin"
+      person_id: "ibdbp-kelcyanngriffin"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn"
+      performer: "Brent Heuser"
+      person_id: "ibdbp-brentheuser"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Anne Horak"
+      person_id: "5835"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart, Matron \"Mama\" Morton"
+      performer: "Robyn Hurder"
+      person_id: "95215"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Adam Jepsen"
+      person_id: "793"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart, \"Me and My Baby\" specialty"
+      performer: "James T Lane"
+      person_id: "52200"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty, Billy Flynn, Fred Casely"
+      performer: "Dan LoBuono"
+      person_id: "20687"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Nathan Madden"
+      person_id: "83934"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart, Velma Kelly, Roxie Hart"
+      performer: "Melissa Rae Mahon"
+      person_id: "78112"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Gabrielle McClinton"
+      person_id: "pbp-gabriellemcclinton"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine, Mary Sunshine"
+      performer: "D. Micciche"
+      person_id: "ibdbp-dmicciche"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Peter Nelson"
+      person_id: "89352"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Sunshine"
+      performer: "C. Newcomer"
+      person_id: "pbp-cnewcomer"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart"
+      performer: "Jill Nicklaus"
+      person_id: "55396"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Alfie Parker, Jr."
+      person_id: "pbp-alfieparkerjr"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty, Fred Casely, Billy Flynn, Amos Hart"
+      performer: "Denny Paschall"
+      person_id: "23097"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly, Roxie Hart, Matron"
+      performer: "Angel Reda"
+      person_id: "4929"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred Casely"
+      performer: "Matthew Risch\\"
+      person_id: "76761"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn, Amos Hart, Fred Casely"
+      performer: "Jason Patrick Sands"
+      person_id: "53172"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly, Matron \"Mama\" Morton"
+      performer: "Solange Sandy"
+      person_id: "100485"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart, Velma Kelly"
+      performer: "Lara Seibert Young"
+      person_id: "pbp-laraseibertyoung"
+      covers: null
+      start: null
+      end: null
+    - character: "Velma Kelly"
+      performer: "Naomi C Walley"
+      person_id: "83661"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxie Hart, Velma Kelly"
+      performer: "Chryssie Whitehead"
+      person_id: "18193"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Me and My Baby\" specialty"
+      performer: "Amos Wolff"
+      person_id: "4321"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Flynn, Amos Hart"
+      performer: "Eric Jordan Young"
+      person_id: "31177"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Hart"
+      performer: "Adam Zotovich"
+      person_id: "841"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -2091,6 +2691,18 @@ people:
       role: "Dance Music Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "bookwriter"
       name: "Bob Fosse"
@@ -2105,6 +2717,18 @@ people:
       person_id: "77264"
     - department: "writing"
       role: "Script Adaptation"
+      name: "David Thompson"
+      person_id: "22341"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "writing"
+      role: "Script adaptation by"
       name: "David Thompson"
       person_id: "22341"
     - department: "direction"
@@ -2155,6 +2779,18 @@ people:
       role: "Casting Director"
       name: "Jay Binder"
       person_id: "53242"
+    - department: "direction"
+      role: "Original production directed and choreographed by"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographed in the style of Bob Fosse by"
+      name: "Ann Reinking"
+      person_id: "5393"
+    - department: "direction"
+      role: "Original choreography for \"Hot Honey Rag\" by"
+      name: "Bob Fosse"
+      person_id: "11992"
     - department: "design"
       role: "hair designer"
       name: "David Brian Brown"
@@ -2231,6 +2867,42 @@ people:
       role: "Hair and Wig Design"
       name: "Liz Printz"
       person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Rolando Beauchamp"
+      person_id: "pbp-rolandobeauchamp"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Lynn Bowling"
+      person_id: "70412"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
   producers:
     - role: "associate producer"
       name: "Alecia Parker"
@@ -2253,6 +2925,9 @@ people:
     - role: "Executive Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -2551,6 +3226,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Arysbells Figueredo"
       person_id: "pbp-arysbellsfigueredo"
+    - role: "House Manager"
+      name: "Felice Rose"
+      person_id: "ibdbp-felicerose"
+    - role: "Press Representative"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra:
     - instrument: "trombone"
       performer: "Bruce Bonuissuto"
@@ -2614,7 +3298,7 @@ people:
       chair: null
     - instrument: "Woodwinds"
       performer: "Richard Centalonza"
-      person_id: "pbp-richardcentalonza"
+      person_id: "ibdbp-richardcentalonza"
       chair: null
     - instrument: "Bass, Tuba"
       performer: "Ronald Raffio"
@@ -2699,6 +3383,26 @@ people:
     - instrument: "Bass, Tuba"
       performer: "Dan Peck"
       person_id: "pbp-danpeck"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Seymour"
+      person_id: "81021"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Kenneth Hitchcock"
+      person_id: "ibdbp-kennethhitchcock"
+      chair: null
+    - instrument: "Piano / Accordion"
+      performer: "Jeffrey Saver"
+      person_id: "54344"
+      chair: null
+    - instrument: "Bass / Tuba"
+      performer: "Ronald Raffio"
+      person_id: "95798"
+      chair: null
+    - instrument: "Drums / Percussion"
+      performer: "Ronald Zito"
+      person_id: "95830"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -11277,10 +11981,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -11597,13 +12301,113 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| "Me and My Baby" specialty | Amos Wolff | Understudy/Swing |
+| "Me and My Baby" specialty | Jermaine R Rembert | Understudy/Swing |
+| "Me and My Baby" specialty | Joe Aaron Reid | Understudy/Swing |
+| "Me and My Baby" specialty | Adam Jepsen | Understudy/Swing |
+| "Me and My Baby" specialty | Nathan Madden | Understudy/Swing |
+| "Me and My Baby" specialty | Barrett Martin | Understudy/Swing |
+| "Me and My Baby" specialty | Peter Nelson | Understudy/Swing |
+| "Me and My Baby" specialty | Alfie Parker, Jr. | Understudy/Swing |
+| "Me and My Baby" specialty, Billy Flynn, Fred Casely | Dan LoBuono | Understudy/Swing |
+| "Me and My Baby" specialty, Fred Casely, Billy Flynn, Amos Hart | Denny Paschall | Understudy/Swing |
 | Amos Hart | John Mineo | Understudy/Swing |
+| Amos Hart | Adam Zotovich | Understudy/Swing |
+| Amos Hart | Randy Slovacek | Understudy/Swing |
+| Amos Hart | Rob Bartlett | Understudy/Swing |
+| Amos Hart | Shaun Amyot | Understudy/Swing |
+| Amos Hart | Joseph London | Understudy/Swing |
+| Amos Hart | Drew Nellessen | Understudy/Swing |
+| Amos Hart, "Me and My Baby" specialty | James T Lane | Understudy/Swing |
+| Billy Flynn | Brian O'Brien | Understudy/Swing |
+| Billy Flynn | Gregory Mitchell | Understudy/Swing |
 | Billy Flynn | Michael Berresse | Understudy/Swing |
+| Billy Flynn | Bernard Dotson | Understudy/Swing |
+| Billy Flynn | Brent Heuser | Understudy/Swing |
+| Billy Flynn | Destan Owens | Understudy/Swing |
+| Billy Flynn, Amos Hart | Eric Jordan Young | Understudy/Swing |
+| Billy Flynn, Amos Hart, Fred Casely | Jason Patrick Sands | Understudy/Swing |
+| Billy Flynn, Amos Hart, Fred Casely | Michael Kubala | Understudy/Swing |
+| Fred Casely | Matthew Risch\ | Understudy/Swing |
+| Fred Casely | Rocker Verastique | Understudy/Swing |
+| Fred Casely, Billy Flynn | Gary Cooper | Understudy/Swing |
+| Mary Sunshine | T+Oliver Reid | Understudy/Swing |
+| Mary Sunshine | Nick Adams | Understudy/Swing |
+| Mary Sunshine | A. Saunders | Understudy/Swing |
+| Mary Sunshine | J. Loeffelholtz | Understudy/Swing |
+| Mary Sunshine | J. Roberson | Understudy/Swing |
+| Mary Sunshine | M. Deming | Understudy/Swing |
+| Mary Sunshine | C. Newcomer | Understudy/Swing |
 | Mary Sunshine | Jeff Loeffelholz | Understudy/Swing |
+| Mary Sunshine | J. London | Understudy/Swing |
+| Mary Sunshine, Mary Sunshine | D. Micciche | Understudy/Swing |
 | Matron "Mama" Morton | Mamie Duncan Gibbs | Understudy/Swing |
+| Roxie Hart | Bryn Dowling | Understudy/Swing |
+| Roxie Hart | Caitlin Carter | Understudy/Swing |
+| Roxie Hart | Dylis Croman | Understudy/Swing |
+| Roxie Hart | Jill Nicklaus | Understudy/Swing |
+| Roxie Hart | Anne Horak | Understudy/Swing |
+| Roxie Hart | Mary Ann Lamb | Understudy/Swing |
+| Roxie Hart | Belle Calaway | Understudy/Swing |
+| Roxie Hart | Donna Marie Asbury | Understudy/Swing |
+| Roxie Hart | Jessica Ernest | Understudy/Swing |
+| Roxie Hart, Matron "Mama" Morton | Robyn Hurder | Understudy/Swing |
+| Roxie Hart, Matron "Mama" Morton | Rachel Schur | Understudy/Swing |
+| Roxie Hart, Roxie Hart | Tracy Shayne | Understudy/Swing |
+| Roxie Hart, Velma Kelly | Chryssie Whitehead | Understudy/Swing |
+| Roxie Hart, Velma Kelly | Amy Spanger | Understudy/Swing |
+| Roxie Hart, Velma Kelly | Lara Seibert Young | Understudy/Swing |
+| Roxie Hart, Velma Kelly, Roxie Hart | Melissa Rae Mahon | Understudy/Swing |
 | Roxie Hart; Velma Kelly | Nancy Hess | Understudy/Swing |
 | Swing | Luis Perez | Understudy/Swing |
 | Swing | Mindy Cooper | Understudy/Swing |
+| Understudy/Swing | Beth Johnson Nicely | Understudy/Swing |
+| Understudy/Swing | Christine Brooks | Understudy/Swing |
+| Understudy/Swing | David Eggers | Understudy/Swing |
+| Understudy/Swing | Denis Jones | Understudy/Swing |
+| Understudy/Swing | Greg Reuter | Understudy/Swing |
+| Understudy/Swing | Gregory Butler | Understudy/Swing |
+| Understudy/Swing | Jeff Shade | Understudy/Swing |
+| Understudy/Swing | Jennifer Dunne | Understudy/Swing |
+| Understudy/Swing | JoAnn M Hunter | Understudy/Swing |
+| Understudy/Swing | Josh Rhodes | Understudy/Swing |
+| Understudy/Swing | Kevin Neil McCready | Understudy/Swing |
+| Understudy/Swing | Lillie Kae Stevens | Understudy/Swing |
+| Understudy/Swing | Linda Bowen | Understudy/Swing |
+| Understudy/Swing | Mark Anthony Taylor | Understudy/Swing |
+| Understudy/Swing | Mark Price | Understudy/Swing |
+| Understudy/Swing | Michelle M Robinson | Understudy/Swing |
+| Understudy/Swing | Michelle Potterf | Understudy/Swing |
+| Understudy/Swing | Ron Kellum | Understudy/Swing |
+| Understudy/Swing | Rosa Curry | Understudy/Swing |
+| Understudy/Swing | Sharon Moore | Understudy/Swing |
+| Understudy/Swing | Brian Spitulnik | Understudy/Swing |
+| Understudy/Swing | Daniel Gutierrez | Understudy/Swing |
+| Understudy/Swing | Dani Spieler | Understudy/Swing |
+| Understudy/Swing | Dante A. Sciarra | Understudy/Swing |
+| Understudy/Swing | David Bushman | Understudy/Swing |
+| Understudy/Swing | David Kent | Understudy/Swing |
+| Understudy/Swing | Eddie Bennett | Understudy/Swing |
+| Understudy/Swing | Gabriela Garcia | Understudy/Swing |
+| Understudy/Swing | Gary Kilmer | Understudy/Swing |
+| Understudy/Swing | James Patric Moran | Understudy/Swing |
+| Understudy/Swing | Jennifer Mathie | Understudy/Swing |
+| Understudy/Swing | Jennifer West | Understudy/Swing |
+| Understudy/Swing | Michelle DeJean | Understudy/Swing |
+| Understudy/Swing | Rachel Bickerton | Understudy/Swing |
+| Understudy/Swing | Shawn Emamjomeh | Understudy/Swing |
+| Understudy/Swing | Tonya Wathen | Understudy/Swing |
+| Velma Kelly | Stephanie Pope | Understudy/Swing |
+| Velma Kelly | Graciela Garcia | Understudy/Swing |
+| Velma Kelly | Mary Claire King | Understudy/Swing |
+| Velma Kelly | Naomi C Walley | Understudy/Swing |
+| Velma Kelly | Kelcy Ann Griffin | Understudy/Swing |
+| Velma Kelly | Gabrielle McClinton | Understudy/Swing |
+| Velma Kelly | Roxane Carrasco | Understudy/Swing |
+| Velma Kelly, Matron | Nicole Bridgewater | Understudy/Swing |
+| Velma Kelly, Matron "Mama" Morton | Solange Sandy | Understudy/Swing |
+| Velma Kelly, Matron "Mama" Morton | Pilar Millhollen | Understudy/Swing |
+| Velma Kelly, Roxie Hart, Matron | Angel Reda | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -11789,10 +12593,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Jeffrey Saver, John Johnson, Sue Anschutz |
 | Associate Conductor | Jeffrey Saver, Scott Cady |
+| Composer | John Kander |
 | Conductor | Jesse Kissel, John Bell, Leslie Stifelman, Rob Bowman, Rob Fisher, Robert Billig |
 | Dance Music Arrangements | Peter Howard |
+| Lyricist | Fred Ebb |
 | Musical Director | Gregory J Dlugos, Jesse Kissel, John Bell, Leslie Stifelman, Rob Bowman, Rob Fisher, Robert Billig |
 | Original Orchestrations | Ralph Burns |
+| Original orchestrations by | Ralph Burns |
 | Supervising Music Director | Rob Fisher |
 | composer | John Kander |
 | dance music arranger | Peter Howard |
@@ -11807,10 +12614,13 @@ No guest appearances recorded.
 | Assistant Choreographer | Debra McWaters |
 | Assistant Director | Jonathan Bernstein |
 | Casting Director | Jay Binder |
+| Choreographed in the style of Bob Fosse by | Ann Reinking |
 | Choreography in the Style of Bob Fosse | Ann Reinking |
 | Director | Walter Bobbie |
 | Original Choreography for "Hot Honey Rag" | Bob Fosse |
 | Original Production Direction and Choreography | Bob Fosse |
+| Original choreography for "Hot Honey Rag" by | Bob Fosse |
+| Original production directed and choreographed by | Bob Fosse |
 | assistant choreographer | Debra McWaters |
 | assistant director | Jonathan Bernstein |
 | choreographer (in the style of bob fosse) | Ann Reinking |
@@ -11821,15 +12631,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Lynn Bowling |
 | Assistant Costume Designer | Lynn Bowling |
+| Assistant Scenic Design | Eric Renschler, Shelley Barclay |
 | Assistant Scenic Designer | Eric Renschler, Shelley Barclay |
+| Associate Lighting Design | John McKernon |
 | Associate Lighting Designer | John McKernon |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | David Brian Brown, Rolando Beauchamp |
+| Hair Designer | Rolando Beauchamp |
 | Hair and Wig Design | Liz Printz |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | assistant costume designer | Lynn Bowling |
 | assistant scenic designer | Eric Renschler |
 | associate lighting designer | John McKernon |
@@ -11845,7 +12663,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Alecia Parker |
 | Executive Producer | Alecia Parker |
-| Producer | Barry &amp; Fran Weissler |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
 | associate producer | Alecia Parker |
 | producer | Fran Weissler |
 | producer (in association with) | Kardana Productions |
@@ -11863,8 +12681,10 @@ No guest appearances recorded.
 | Company Manager | Alexandra Agosta, Amanda Murray, Beverly Edwards, Bill Schaeffer, Dave Harris, Eduardo Castro, Hilary Hamilton, Jean Haring, Jim Brandeberry, Jolie Gabler, Laura Janik Cronin, Lizbeth Cone, Rina L Saltzman, Scott A Moore, Susan Keappock |
 | General Manager | BJ Holt, Dana Sherman, Darwall Associates, Devin Keudell, Maria Di Dia |
 | General Press Representative | Aperture Public Relations |
+| House Manager | Felice Rose |
 | Marketing/Promotions | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Kass, Angela Yamarone, Blue Current Public Relations, Bridget Klapinski, Clint Bond Jr., Faith Maciolek, Glenna Freedman, Heath Schwartz, Helene Davis, Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Michelle Farabaugh, Pete Sanders, The Pete Sanders Group, The Publicity Office |
+| Press Associate | Glenna Freedman |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Kass, Angela Yamarone, Bill Coyle, Blue Current Public Relations, Bridget Klapinski, Clint Bond Jr., Faith Maciolek, Glenna Freedman, Heath Schwartz, Helene Davis, Jeremy Shaffer, Marc Thibodeau, Michael S Borowski, Michelle Farabaugh, Pete Sanders, The Pete Sanders Group, The Publicity Office |
 | Production Stage Manager | Clifford Schwartz, David Hyslop, Evan Ensign, Kristen Harris, Mahlon Kruse, Mindy Farbrother, Rolt Smith, Scott Faris, Terrence J Witter, Tripp Phillips |
 | Second Assistant Stage Manager | Jenny Dewar |
 | Stage Manager | Anne McPherson, Bethany Sortman, Howard Tilkin, Jessica R. Aguilar, Joshua Halperin, Mahlon Kruse, Marian DeWitt, Michael Danek, Mindy Farbrother, Rebecca Azenberg, Scott Faris, Sherry Cohen, Stephen R Gruse, Tamlyn Freund, Terrence J Witter |
@@ -11884,14 +12704,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Banjo | Hidayat Honari, Jay Berliner |
+| Bass / Tuba | Ronald Raffio |
 | Bass, Tuba | Dan Peck, Ronald Raffio, Scott Thornton |
+| Drums / Percussion | Ronald Zito |
 | Drums, Percussion | Ray Marchica, Ronald Zito |
 | Piano | Leslie Stifelman, Scott Cady |
+| Piano / Accordion | Jeffrey Saver |
 | Piano, Accordion | Jeffrey Saver, John Johnson, Sue Anschutz |
 | Trombone | Bruce Bonvissuto, Dave Bargeron, James Burton III |
 | Trumpet | Darryl Shaw, Earl Gardner, Glenn Drewes, John Frosk |
 | Violin | Audrey Hayes, Marilyn Reynolds, Marshall Coid |
-| Woodwinds | Bruce Williamson, Jack Stuckey, Ken Hitchcock, Richard Centalonza, Scott Shachter, Seymour Red Press |
+| Woodwinds | Bruce Williamson, Jack Stuckey, Ken Hitchcock, Kenneth Hitchcock, Richard Centalonza, Scott Shachter, Seymour, Seymour Red Press |
 | accordion | Jeffrey Saver |
 | banjo | Jay Berliner |
 | percussion | Ronald Zito |
@@ -12014,6 +12837,7 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/chicago-4804): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

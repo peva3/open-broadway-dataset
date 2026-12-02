@@ -145,6 +145,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Foley"
+      performer: "James Mishler"
+      person_id: "ibdbp-jamesmishler"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -158,6 +164,10 @@ people:
       person_id: "57857"
     - department: "music"
       role: "Incidental Music"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Incidental music by"
       name: "John Kander"
       person_id: "57857"
     - department: "writing"
@@ -204,6 +214,18 @@ people:
       role: "Costume Design"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -413,6 +435,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Edith Lambert; Grace Kimbrough | Lorraine MacMartin | Understudy/Swing |
 | Kate | Nancy Donohue | Understudy/Swing |
 | Mayor Crane | House Jameson | Understudy/Swing |
+| Mr. Foley | James Mishler | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -432,6 +455,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Kander |
+| Incidental music by | John Kander |
 | composer (incidental music) | John Kander |
 | lyricist | Jerry Bock |
 
@@ -449,8 +473,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | costume designer | Florence Klotz |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -527,4 +554,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Never Too Late (play)](https://en.wikipedia.org/wiki/Never_Too_Late_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/never-too-late-2967): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

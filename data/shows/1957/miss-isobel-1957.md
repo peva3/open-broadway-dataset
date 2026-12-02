@@ -157,6 +157,14 @@ people:
       role: "Lighting Design"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Leonard Sillman"
@@ -189,6 +197,9 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
+    - role: "Production Stage Manager"
+      name: "Morty Halpern"
+      person_id: "81961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -346,7 +357,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | lighting designer | Lee Watson |
 | scenic designer | Peter Larkin |
 
@@ -363,6 +376,7 @@ No music credits recorded.
 | --- | --- |
 | General Manager | Leon Spachner |
 | Press Representative | Samuel J Friedman, Shirley Herz |
+| Production Stage Manager | Morty Halpern |
 | Stage Manager | William Krot |
 | press representative | Samuel J Friedman |
 | production stage manager | Morty Halpern |
@@ -416,4 +430,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Miss Isobel](https://en.wikipedia.org/wiki/Miss_Isobel) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/miss-isobel-2665): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

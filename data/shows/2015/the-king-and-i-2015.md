@@ -852,6 +852,108 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lady Thiang"
+      performer: "Misa Iwama"
+      person_id: "80461"
+      covers: null
+      start: null
+      end: null
+    - character: "The Kralahome"
+      performer: "Marc Oka"
+      person_id: "72035"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Marin"
+      person_id: "pbp-tonymarin"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bobby Pestka"
+      person_id: "12320"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Vo"
+      person_id: "18168"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Minami Yusui"
+      person_id: "80221"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens, Anna Leonowens"
+      performer: "Analisa Leaming"
+      person_id: "4477"
+      covers: null
+      start: null
+      end: null
+    - character: "The Kralahome"
+      performer: "Alan Ariano"
+      person_id: "1750"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Thomas, Topsy, Little Eva"
+      performer: "Korey Buecheler"
+      person_id: "pbp-koreybuecheler"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens, Prince Chulalongkorn"
+      performer: "Bonale Fambrini"
+      person_id: "pbp-bonalefambrini"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Thiang"
+      performer: "MaryAnn Hu"
+      person_id: "76367"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim, Tuptim, Tuptim"
+      performer: "Q Lim"
+      person_id: "pbp-qlim"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Thomas, Topsy, Little Eva"
+      performer: "Arisa Odaka"
+      person_id: "pbp-arisaodaka"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Thomas, Topsy, Little Eva"
+      performer: "Autumn Ogawa"
+      person_id: "7816"
+      covers: null
+      start: null
+      end: null
+    - character: "Lun Tha"
+      performer: "Julius Sermonia"
+      person_id: "61360"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Alicia Shumway"
+      person_id: "ibdbp-aliciashumway"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Edward Ramsey"
+      performer: "Rocco Sisto"
+      person_id: "95228"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -903,10 +1005,34 @@ people:
       role: "Orchestrations"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Incidental Music Arranged by"
+      name: "Trude Rittman"
+      person_id: "106238"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Landon"
       person_id: "72510"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "producer (managing director, lincoln center theater)"
       name: "Adam Siegel"
@@ -967,6 +1093,14 @@ people:
       role: "LCT Executive Director of Development & Planning"
       name: "Hattie K Jutagir"
       person_id: "44641"
+    - department: "direction"
+      role: "Based on the Original Choreography by"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
     - department: "design"
       role: "costume design"
       name: "Catherine Zuber"
@@ -1043,6 +1177,78 @@ people:
       role: "Assistant Lighting Designer"
       name: "Caroline Chao"
       person_id: "14905"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Fiona Mifsud"
+      person_id: "pbp-fionamifsud"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Reid Thompson"
+      person_id: "pbp-reidthompson"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Shawn McCulloch"
+      person_id: "pbp-shawnmcculloch"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wilberth Gonzalez"
+      person_id: "pbp-wilberthgonzalez"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rachel K. Levy"
+      person_id: "pbp-rachelklevy"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Assistant Make-Up Design"
+      name: "Genavieve White"
+      person_id: "pbp-genavievewhite"
   producers:
     - role: "producer (produced in association with)"
       name: "Group"
@@ -1117,6 +1323,18 @@ people:
     - role: "2nd Assistant Stage Manager"
       name: "Howard Tilkin"
       person_id: "pbp-howardtilkin"
+    - role: "Casting"
+      name: "Abbie Brady-Dalton, CSA"
+      person_id: "ibdbp-abbiebradydaltoncsa"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Cello"
       performer: "Charles duChateau"
@@ -1237,6 +1455,14 @@ people:
     - instrument: "Viola"
       performer: "Mark Holloway"
       person_id: "pbp-markholloway"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debbie Shufelt-Dine"
+      person_id: "ibdbp-debbieshufeltdine"
+      chair: null
+    - instrument: "Flute"
+      performer: "Elizabeth Mann"
+      person_id: "ibdbp-elizabethmann"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2104,10 +2330,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2246,14 +2472,19 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Angel ("The Small House of Uncle Thomas" Ballet); George ("The Small House of Uncle Thomas" Ballet) | Atsuhisa Shinomiya | Understudy/Swing |
 | Anna Leonowens | Betsy Morgan | Understudy/Swing |
+| Anna Leonowens, Anna Leonowens | Analisa Leaming | Understudy/Swing |
 | Anna Leonowens; Lady Thiang | Ann Sanders | Understudy/Swing |
 | Captain Orton | Edward Baker Duly | Understudy/Swing |
 | Eliza ("The Small House of Uncle Thomas" Ballet) | LaMae Caparas | Understudy/Swing |
 | Eliza ("The Small House of Uncle Thomas" Ballet) | Michiko Takemasa | Understudy/Swing |
 | King of Siam | Paul Nakauchi | Understudy/Swing |
 | King of Siam; Kralahome; Captain Orton | Brian Rivera | Understudy/Swing |
+| Lady Thiang | MaryAnn Hu | Understudy/Swing |
+| Lady Thiang | Misa Iwama | Understudy/Swing |
 | Lady Thiang | Misa Ann Iwama | Understudy/Swing |
 | Louis Leonowens | James Ignacio | Understudy/Swing |
+| Louis Leonowens, Prince Chulalongkorn | Bonale Fambrini | Understudy/Swing |
+| Lun Tha | Julius Sermonia | Understudy/Swing |
 | Lun Tha | Kelvin Moon Loh | Understudy/Swing |
 | Lun Tha | Paul HeeSang Miller | Understudy/Swing |
 | Phra Alack | Cole Horibe | Understudy/Swing |
@@ -2263,14 +2494,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | Princess Ying Yaowalak | Olivia Chun | Understudy/Swing |
 | Simon of Legree ("The Small House of Uncle Thomas" Ballet) | Kei Tsuruharatani | Understudy/Swing |
 | Sir Edward Ramsey | Murphy Guyer | Understudy/Swing |
+| Sir Edward Ramsey | Rocco Sisto | Understudy/Swing |
 | Sir Edward Ramsey; Simon of Legree ("The Small House of Uncle Thomas" Ballet) | Rommel Pierre O'Choa | Understudy/Swing |
 | Swing | Stephanie Jae Park | Understudy/Swing |
 | Swing | Billy Bustamante | Understudy/Swing |
 | Swing | Aaron J Albano | Understudy/Swing |
 | Swing; Prince Chulalongkorn; Louis Leonowens | Sam Poon | Understudy/Swing |
 | Swing; Uncle Thomas ("The Small House of Uncle Thomas" Ballet); Topsy ("The Small House of Uncle Thomas" Ballet); Little Eva ("The Small House of Uncle Thomas" Ballet) | Yuki Ozeki | Understudy/Swing |
+| The Kralahome | Alan Ariano | Understudy/Swing |
+| The Kralahome | Marc Oka | Understudy/Swing |
 | Tuptim | Diane Phelan | Understudy/Swing |
 | Tuptim | Ali Ewoldt | Understudy/Swing |
+| Tuptim | Alicia Shumway | Understudy/Swing |
+| Tuptim, Tuptim, Tuptim | Q Lim | Understudy/Swing |
+| Uncle Thomas, Topsy, Little Eva | Autumn Ogawa | Understudy/Swing |
+| Uncle Thomas, Topsy, Little Eva | Arisa Odaka | Understudy/Swing |
+| Uncle Thomas, Topsy, Little Eva | Korey Buecheler | Understudy/Swing |
+| Understudy/Swing | Bobby Pestka | Understudy/Swing |
+| Understudy/Swing | Christopher Vo | Understudy/Swing |
+| Understudy/Swing | Minami Yusui | Understudy/Swing |
+| Understudy/Swing | Tony Marin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2326,8 +2569,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Charles duChateau, Keisuke Ikuma |
 | Associate Conductor | Andrew Resnick, Charles duChateau |
+| Composer | Richard Rodgers |
 | Conductor | Andrew Resnick, Ted Sperling |
 | Dance & Incidental Music Arranged by | Trude Rittman |
+| Incidental Music Arranged by | Trude Rittman |
+| Lyricist | Oscar Hammerstein II |
+| Music orchestrated by | Robert Russell Bennett |
+| Musical Director | Ted Sperling |
 | Orchestrations | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | dance and incidental music arrangements | Trude Rittmann |
@@ -2340,10 +2588,12 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Choreographer | Greg Zane |
 | Associate Director | Tyne Rafaeli |
+| Based on the Original Choreography by | Jerome Robbins |
 | Choreographer | Christopher Gattelli |
 | Director | Bartlett Sher |
 | Director of Marketing | Linda Mason Ross |
 | Fight Director | Thomas Schall |
+| LCT Director of Marketing | Linda Mason Ross |
 | LCT Executive Director of Development & Planning | Hattie K Jutagir |
 | LCT Managing Director | Adam Siegel |
 | LCT Producing Artistic Director | Andre Bishop |
@@ -2358,18 +2608,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ryan Park, Shawn McCulloch, Wilberth Gonzalez |
 | Assistant Costume Designer | Ryan Park, Shawn McCulloch, Wilberth Gonzalez |
+| Assistant Hair and Wig Design | Tommy Kurzman |
 | Assistant Hair and Wig Designer | Tommy Kurzman |
+| Assistant Lighting Design | Caroline Chao, Rachel K. Levy |
 | Assistant Lighting Designer | Caroline Chao, Rachel K. Levy |
+| Assistant Make-Up Design | Genavieve White |
 | Assistant Make-up Designer | Genavieve White |
+| Assistant Scenic Design | Reid Thompson |
 | Assistant Set Designer | Reid Thompson |
+| Associate Lighting Design | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
+| Associate Make-Up Design | Fiona Mifsud |
 | Associate Make-up Designer | Fiona Mifsud |
+| Associate Scenic Design | Mikiko Suzuki MacAdams |
 | Associate Set Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
+| Costume Designer | Catherine Zuber |
 | Hair & Wigs | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
+| Lighting Designer | Donald Holder |
 | Make-up | Jon Carter |
+| Make-up Designer | Jon Carter |
 | Mindich Chair Musical Theater Associate Producer | Ira Weitzman |
+| Scenic Designer | Michael Yeargan |
+| Sound Designer | Scott Lehrer |
 | costume design | Catherine Zuber |
 | lighting design | Donald Holder |
 | mindich chair musical theatre associate producer | Ira Weitzman |
@@ -2388,15 +2653,18 @@ No guest appearances recorded.
 | --- | --- |
 | 1st Assistant Stage Manager | Lisa Ann Chernoff |
 | 2nd Assistant Stage Manager | B. Bales Karlin, Howard Tilkin, Katie Stevens |
+| Advertising | SPOTCo, Inc. |
 | Advertising, Marketing, Digital | SpotCo |
 | Assistant Company Manager | Jessica Fried |
 | Assistant Props Supervisor | Eric Reynolds |
 | Associate General Manager | Meghan Lantzy |
 | Associate Props Supervisor | John Estep |
-| Casting | Abbie Brady-Dalton, Telsey + Company |
+| Casting | Abbie Brady-Dalton, Abbie Brady-Dalton, CSA, Telsey + Company |
 | Company Manager | Matthew Markoff |
 | General Manager | Jessica Niebanck |
 | General Press Agent | Philip Rinaldi |
+| General Press Representative | Philip Rinaldi |
+| Marketing | SPOTCo, Inc. |
 | Press Assistant | Alex Hawkins |
 | Press Associate | Amanda Kaus |
 | Production Manager | Paul Smithyman |
@@ -2415,7 +2683,7 @@ No guest appearances recorded.
 | Cello | Charles duChateau, Peter Sachon |
 | Clarinet | Shari Hoffman, Todd Palmer |
 | Clarinet/Bass Clarinet | Christopher Cullen |
-| Flute | Liz Mann |
+| Flute | Elizabeth Mann, Liz Mann |
 | Flute/Piccolo | Diva Goodfriend Koven |
 | French Horn | Adam Krauthamer, Lawrence DiBello, Steven Sherts |
 | Harp | Grace Paradise |
@@ -2424,7 +2692,7 @@ No guest appearances recorded.
 | Trombone | Joël Vaïsse, Mark Patterson |
 | Trumpet | Jason Covey, John Chudoba, Wayne duMaine |
 | Tuba | Morris Kainuma |
-| Viola | Debra Shufelt Dine, Liuh Wen Ting, Mark Holloway |
+| Viola | Debbie Shufelt-Dine, Debra Shufelt Dine, Liuh Wen Ting, Mark Holloway |
 | Violin | Karl Kawahara, Lisa Matricardi, Louise Owen, Matthew Lehmann, Rena Isbin |
 | Violin (Concertmaster) | Belinda Whitney |
 
@@ -2525,6 +2793,7 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-vivian-beaumont-theater-vault-0000014073): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-king-and-i-497593): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

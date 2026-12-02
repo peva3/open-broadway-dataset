@@ -512,10 +512,42 @@ people:
       role: "Additional Choral Arrangements"
       name: "Howard A Roberts"
       person_id: "47344"
+    - department: "music"
+      role: "Composer"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Roberts"
+      person_id: "47522"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "Additional Choral arrangements by"
+      name: "Howard Roberts"
+      person_id: "47522"
     - department: "writing"
       role: "source material (based on book)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Udell"
+      person_id: "89451"
     - department: "direction"
       role: "associate choreographer"
       name: "Frances Lee Morgan"
@@ -540,6 +572,10 @@ people:
       role: "Associate Choreographer"
       name: "Frances Morgan"
       person_id: "34762"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Frances Lee Morgan"
+      person_id: "34717"
     - department: "design"
       role: "costume designer"
       name: "Ann Emonts"
@@ -588,6 +624,38 @@ people:
       role: "Make-Up Design"
       name: "Michael Robinson"
       person_id: "79118"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Emonts"
+      person_id: "5261"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Gilbert V. Hemsley Jr."
+      person_id: "40510"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Breelun Daniels"
+      person_id: "12698"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Craig Robinson"
+      person_id: "78552"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Breelun Daniels"
+      person_id: "12698"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Michael Craig Robinson"
+      person_id: "78552"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -612,7 +680,10 @@ people:
       person_id: "6282"
     - role: "Associate Producer"
       name: "Kimako"
-      person_id: "pbp-kimako"
+      person_id: "ibdbp-kimako"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -668,6 +739,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -850,10 +924,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choral Arrangements | Howard A Roberts |
+| Additional Choral arrangements by | Howard Roberts |
 | Assistant Conductor | Lloyd Mayers |
+| Composer | Garry Sherman |
+| Lyricist | Peter Udell |
 | Music Orchestrations | Garry Sherman |
-| Musical Director | Howard A Roberts |
+| Music orchestrated by | Garry Sherman |
+| Musical Director | Howard A Roberts, Howard Roberts |
 | Vocal Arrangements | Garry Sherman |
+| Vocal arrangements by | Garry Sherman |
 | assistant conductor | Lloyd Mayers |
 | composer | Garry Sherman |
 | dance music arranger | Timothy Graphenreed |
@@ -865,7 +944,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Frances Morgan |
+| Associate Choreographer | Frances Lee Morgan, Frances Morgan |
 | Choreographer | Michael Peters |
 | Director | Philip Rose |
 | associate choreographer | Frances Lee Morgan |
@@ -877,11 +956,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Emonts |
+| Costume Designer | Ann Emonts |
 | Hair Design | Breelun Daniels, Michael Robinson |
+| Hair Designer | Breelun Daniels, Michael Craig Robinson |
 | Lighting Design | Gilbert V. Hemsley Jr. |
+| Lighting Designer | Gilbert V. Hemsley Jr. |
 | Make-Up Design | Breelun Daniels, Michael Robinson |
+| Make-up Designer | Breelun Daniels, Michael Craig Robinson |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Ann Emonts |
 | hair designer | Michael Craig Robinson |
 | scenic designer | Robin Wagner |
@@ -892,7 +977,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Anthony Weymouth, Kimako, Leslie K. Bullock |
-| Producer | Albert Selden, Ridgely Bullock |
+| Producer | Albert Selden, Albert W Selden, Ridgely Bullock |
 | associate producer | Anthony Weymouth |
 | producer | Albert W Selden |
 | producer (in association with) | Columbia Pictures |
@@ -908,7 +993,7 @@ No guest appearances recorded.
 | General Manager | Jay Kingwill |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Nate Barnett |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Lisa Blackwell |
@@ -973,4 +1058,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/comin-uptown-3675): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

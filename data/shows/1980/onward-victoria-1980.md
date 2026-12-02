@@ -323,6 +323,38 @@ people:
       role: "Vocal Arrangements"
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Composer"
+      name: "Keith Herrmann"
+      person_id: "62985"
+    - department: "music"
+      role: "Lyricist"
+      name: "Charlotte Anker"
+      person_id: "pbp-charlotteanker"
+    - department: "music"
+      role: "Lyricist"
+      name: "Irene Rosenberg"
+      person_id: "48542"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Keith Herrmann"
+      person_id: "62985"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charlotte Anker"
+      person_id: "pbp-charlotteanker"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Irene Rosenberg"
+      person_id: "48542"
     - department: "direction"
       role: "assistant to the director"
       name: "Emelise Aleandri"
@@ -343,6 +375,10 @@ people:
       role: "Musical Staging"
       name: "Michael Shawn"
       person_id: "79168"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Emelise Aleandri"
+      person_id: "30547"
     - department: "design"
       role: "assistant lighting designer"
       name: "Jeremy Johnson"
@@ -398,7 +434,7 @@ people:
     - department: "design"
       role: "Miss Eikenberry's Wigs"
       name: "Paul Huntley Productions, Inc."
-      person_id: "pbp-paulhuntleyproductionsinc"
+      person_id: "ibdbp-paulhuntleyproductionsinc"
     - department: "design"
       role: "Assistant Scenic Design"
       name: "Tom Schwinn"
@@ -415,6 +451,38 @@ people:
       role: "Assistant Lighting Design"
       name: "Jeremy Johnson"
       person_id: "54736"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lewis Mead"
+      person_id: "67042"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "Wigs made by"
+      name: "Bob Kelly Studios"
+      person_id: "ibdbp-bobkellystudios"
+    - department: "design"
+      role: "Miss Eikenberry's wigs by"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "ibdbp-paulhuntleyproductionsinc"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Marty Pakledinaz"
+      person_id: "75429"
   producers:
     - role: "producer (in association with)"
       name: "Hugh J Hubbard"
@@ -425,6 +493,9 @@ people:
     - role: "Producer"
       name: "John N. Hart Jr."
       person_id: "58220"
+    - role: "Assistant to the Producer"
+      name: "Pam Koslow"
+      person_id: "86597"
   crew:
     - role: "casting"
       name: "Barry Moss"
@@ -495,6 +566,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Production Stage Manager"
+      name: "Ed Aldridge"
+      person_id: "26521"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -657,9 +731,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Donald Rebic |
+| Composer | Keith Herrmann |
+| Lyricist | Charlotte Anker, Irene Rosenberg |
 | Music Orchestrations | Michael Gibson |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | Larry Blank |
 | Vocal Arrangements | Keith Herrmann, Larry Blank |
+| Vocal arrangements by | Keith Herrmann, Larry Blank |
 | assistant conductor | Donald Rebic |
 | composer | Keith Herrmann |
 | dance music arranger | Donald Johnston |
@@ -672,6 +750,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Emelise Aleandri |
 | Director | Julianne Boyd |
 | Musical Staging | Michael Shawn |
 | assistant to the director | Emelise Aleandri |
@@ -682,16 +761,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Lindsay W Davis, Martin Pakledinaz |
+| Assistant Costume Design | Lindsay W Davis, Martin Pakledinaz, Marty Pakledinaz |
 | Assistant Lighting Design | Jeremy Johnson |
 | Assistant Scenic Design | Tom Schwinn |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Robert DiNiro |
+| Hair Designer | Robert DiNiro |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Miss Eikenberry's Wigs | Paul Huntley Productions, Inc. |
+| Miss Eikenberry's wigs by | Paul Huntley Productions, Inc. |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | Sound Design | Lewis Mead |
+| Sound Designer | Lewis Mead |
 | Wigs Made by | Bob Kelly |
+| Wigs made by | Bob Kelly Studios |
 | assistant costume designer | Marty Pakledinaz |
 | assistant lighting designer | Jeremy Johnson |
 | assistant scenic designer | Tom Schwinn |
@@ -704,6 +790,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Pam Koslow |
 | Producer | John N. Hart Jr. |
 | assistant to the producer | Pam Koslow |
 | producer (in association with) | Hugh J Hubbard |
@@ -719,7 +806,7 @@ No guest appearances recorded.
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Shirley+Herz+Associates |
 | Press Assistant | Sam Rudy |
-| Production Stage Manager | Edwin Aldridge |
+| Production Stage Manager | Ed Aldridge, Edwin Aldridge |
 | Special Set Props Made by | Henry Moore |
 | Stage Manager | Joseph Corby |
 | advertising | Jon Wilner |
@@ -791,4 +878,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Onward Victoria](https://en.wikipedia.org/wiki/Onward_Victoria) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/onward-victoria-4082): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

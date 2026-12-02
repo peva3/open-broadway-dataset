@@ -160,6 +160,18 @@ people:
       role: "Costume Design"
       name: "Jane Greenwood"
       person_id: "52592"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Elliot Martin"
@@ -170,6 +182,9 @@ people:
     - role: "Producer"
       name: "Lester Osterman Productions"
       person_id: "66857"
+    - role: "Producer"
+      name: "Lester Osterman Productions (Lester Osterman, Richard Horner)"
+      person_id: "ibdbp-lesterostermanproductionslesterostermanrichardhorner"
   crew:
     - role: "production stage manager"
       name: "Jane E Neufeld"
@@ -201,6 +216,9 @@ people:
     - role: "Associate Press Representative"
       name: "Patricia Krawitz"
       person_id: "87030"
+    - role: "Associate Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,10 +424,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -490,8 +508,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Ben Edwards |
 
@@ -499,7 +520,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Elliot Martin, Lester Osterman Productions |
+| Producer | Elliot Martin, Lester Osterman Productions, Lester Osterman Productions (Lester Osterman, Richard Horner) |
 | producer | Elliot Martin |
 
 ## Stage Crew
@@ -507,7 +528,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Stage Manager | Ken Marsolais |
-| Associate Press Representative | Patricia Krawitz |
+| Associate Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | General Manager | Leonard Soloway |
 | General Press Representative | Seymour Krawitz |
 | Production Stage Manager | Jane E Neufeld |
@@ -576,5 +597,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-moon-for-the-misbegotten-morosco-theatre-vault-0000002396): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-moon-for-the-misbegotten-3671): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

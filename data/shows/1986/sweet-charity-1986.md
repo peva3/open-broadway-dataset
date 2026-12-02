@@ -481,6 +481,34 @@ people:
       role: "Additional Orchestrations"
       name: "Richard Bellis"
       person_id: "92512"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Richard Bellis"
+      person_id: "92512"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Fred Werner"
+      person_id: "36710"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Billy May"
+      person_id: "pbp-billymay"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Don Rebic"
+      person_id: "24078"
     - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
@@ -489,6 +517,10 @@ people:
       role: "source material (based on screenplay)"
       name: "Tullio Pinelli"
       person_id: "106309"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "choreographer"
       name: "Bob Fosse"
@@ -499,6 +531,10 @@ people:
       person_id: "11992"
     - department: "direction"
       role: "Choreographer"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Original production conceived, staged and choreographed by"
       name: "Bob Fosse"
       person_id: "11992"
     - department: "design"
@@ -537,6 +573,30 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Frug hair pieces by"
+      name: "Sergio Valente Beauty Center of Bergdorf"
+      person_id: "ibdbp-sergiovalentebeautycenterofbergdorf"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -608,6 +668,15 @@ people:
     - role: "Advertising"
       name: "Fisher &amp; Co."
       person_id: "pbp-fisherampco"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "Company Manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "Advertising"
+      name: "Fisher  Co"
+      person_id: "33787"
   orchestra:
     - instrument: "trombone"
       performer: "Bob Hankle"
@@ -728,6 +797,22 @@ people:
     - instrument: "Violin"
       performer: "Deborah Wong"
       person_id: "22719"
+      chair: null
+    - instrument: "Violin"
+      performer: "Richard Henrickson"
+      person_id: "ibdbp-richardhenrickson"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Eddie Salkin"
+      person_id: "26813"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joseph Passaro"
+      person_id: "59909"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Don Rebic"
+      person_id: "24078"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1212,10 +1297,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1335,7 +1420,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Billy May, Fred Werner, Richard Bellis |
+| Additional orchestrations by | Billy May, Fred Werner, Richard Bellis |
+| Assistant Conductor | Don Rebic |
+| Composer | Cy Coleman |
+| Lyricist | Dorothy Fields |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Fred Werner |
 | assistant conductor | Don Rebic |
 | composer | Cy Coleman |
@@ -1349,6 +1439,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Bob Fosse |
 | Director | Bob Fosse |
+| Original production conceived, staged and choreographed by | Bob Fosse |
 | choreographer | Bob Fosse |
 
 ## Design
@@ -1356,10 +1447,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
+| Frug hair pieces by | Sergio Valente Beauty Center of Bergdorf |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Patricia Zipprodt |
 | hair designer | Phyllis Della |
 | lighting designer | Robert Randolph |
@@ -1376,11 +1473,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher &amp; Co. |
+| Advertising | Fisher  Co, Fisher &amp; Co. |
 | Assistant Stage Manager | David Blackwell |
 | Casting | Howard Feuer |
-| Company Manager | Kathy Lowe |
-| General Manager | Joseph P. Harris Associates |
+| Company Manager | Kathleen Lowe, Kathy Lowe |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Manager | Phil Friedman |
 | Production Stage Manager | Craig Jacobs |
@@ -1402,12 +1499,12 @@ No guest appearances recorded.
 | Bass | David Finck |
 | Cello | Avron Coleman, Eileen Folson |
 | Drums | Jimmie Young |
-| Keyboards | Donald Rebic |
-| Percussion | Joe Passaro |
-| Reeds | Alva Hunt, Edward Salkin, Jerry Dodgion, John Campo, Ken Hitchcock |
+| Keyboards | Don Rebic, Donald Rebic |
+| Percussion | Joe Passaro, Joseph Passaro |
+| Reeds | Alva Hunt, Eddie Salkin, Edward Salkin, Jerry Dodgion, John Campo, Ken Hitchcock |
 | Trombone | Bob Hankle, Garfield Fobbs, Sy Berger |
 | Trumpet | David Rogers, Frank Fighera, Glenn Drewes |
-| Violin | Abraham Appleman, Deborah Wong, Ray Henrickson, Sang Kim, Sidney Kaufman |
+| Violin | Abraham Appleman, Deborah Wong, Ray Henrickson, Richard Henrickson, Sang Kim, Sidney Kaufman |
 | bass | David Finck |
 | cello | Eileen Folson |
 | drums | Jimmie Young |
@@ -1498,6 +1595,7 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sweet-charity-4409): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

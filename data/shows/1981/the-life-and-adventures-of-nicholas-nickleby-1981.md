@@ -621,6 +621,14 @@ people:
       role: "RSC Musical Director"
       name: "Alan Gout"
       person_id: "pbp-alangout"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Oliver"
+      person_id: "pbp-stephenoliver"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Oliver"
+      person_id: "pbp-stephenoliver"
     - department: "writing"
       role: "playwright"
       name: "Charles Dickens"
@@ -685,6 +693,34 @@ people:
       role: "Wig Master"
       name: "Leon Gagliardi"
       person_id: "66207"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dermot Hayes"
+      person_id: "pbp-dermothayes"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -777,7 +813,74 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
-  orchestra: []
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Company Manager"
+      name: "Robert H Wallner"
+      person_id: "94194"
+    - role: "Stage Manager"
+      name: "Sally Greenhut"
+      person_id: "97926"
+    - role: "General Press Representative"
+      name: "Cindy Valk"
+      person_id: "18271"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Donald Johnston"
+      person_id: "24285"
+      chair: null
+    - instrument: "Flute"
+      performer: "Mel Rodnon"
+      person_id: "78022"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Seymour Press"
+      person_id: "99388"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Ethan Bauch"
+      person_id: "ibdbp-ethanbauch"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Lowell Hershey"
+      person_id: "69695"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Zittola"
+      person_id: "ibdbp-robertzittola"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Christine Snyder"
+      person_id: "ibdbp-christinesnyder"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Daniel Repole"
+      person_id: "ibdbp-danielrepole"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sandra Billingslea"
+      person_id: "ibdbp-sandrabillingslea"
+      chair: null
+    - instrument: "Viola"
+      performer: "Karen Ritscher"
+      person_id: "ibdbp-karenritscher"
+      chair: null
+    - instrument: "Bass"
+      performer: "Doc Solomon"
+      person_id: "23685"
+      chair: null
+    - instrument: "Banjo"
+      performer: "Bruce Uchitel"
+      person_id: "13255"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jack Jennings"
+      person_id: "ibdbp-jackjennings"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -980,7 +1083,6 @@ recordings: []
 flags:
   - "no-box-office"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -997,10 +1099,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1139,7 +1241,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Oliver |
 | Conductor | Donald Johnston |
+| Lyricist | Stephen Oliver |
 | Musical Director | Donald Johnston |
 | RSC Musical Director | Alan Gout |
 | musical director | Donald Johnston |
@@ -1158,9 +1262,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Beverly Emmons |
+| Associate Scenic Design | Neil Peter Jampolis |
+| Associate Sound Design | Richard Fitzgerald |
 | Costume Design | John Napier |
+| Costume Designer | John Napier |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Scenic Design | Dermot Hayes, John Napier |
+| Scenic Designer | Dermot Hayes, John Napier |
 | Wig Master | Leon Gagliardi |
 | costume designer | John Napier |
 | lighting designer | David Hersey |
@@ -1180,15 +1290,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Company Manager | Rob Wallner |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| General Press Representative | Becky Flora, David LeShay, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Company Manager | Rob Wallner, Robert H Wallner |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Becky Flora, Cindy Valk, David LeShay, Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
 | Production Stage Manager | Robert Bennett |
 | RSC Casting | Joyce Nettles |
 | RSC Company Manager | Harold Rogers |
 | RSC Stage Manager | David Proctor, Hilary Groves, Michael Townsend, Simon Hooper |
-| Stage Manager | Sally Jacobs |
+| Stage Manager | Sally Greenhut, Sally Jacobs |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Robert H Wallner |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1198,7 +1308,20 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Banjo | Bruce Uchitel |
+| Bass | Doc Solomon |
+| Bassoon | Ethan Bauch |
+| Clarinet | Seymour Press |
+| Flute | Mel Rodnon |
+| French Horn | Christine Snyder |
+| Percussion | Jack Jennings |
+| Piano | Donald Johnston |
+| Trombone | Daniel Repole |
+| Trumpet | Lowell Hershey, Robert Zittola |
+| Viola | Karen Ritscher |
+| Violin | Sandra Billingslea |
 
 ## Other Credits
 
@@ -1260,7 +1383,6 @@ An epic, two-part adaptation from Charles Dickens' classic novel about a boy pro
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
@@ -1272,5 +1394,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-plymouth-theatre-vault-0000009570): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-life-and-adventures-of-nicholas-nickleby-4134): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

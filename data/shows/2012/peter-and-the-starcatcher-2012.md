@@ -268,6 +268,14 @@ people:
       role: "Conductor"
       name: "Marco Paguia"
       person_id: "72206"
+    - department: "music"
+      role: "Composer"
+      name: "Wayne Barker"
+      person_id: "109587"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marco Paguia"
+      person_id: "72206"
     - department: "writing"
       role: "playwright"
       name: "Rick Elice"
@@ -278,6 +286,10 @@ people:
       person_id: "93398"
     - department: "writing"
       role: "Playwright"
+      name: "Rick Elice"
+      person_id: "93317"
+    - department: "writing"
+      role: "Writer"
       name: "Rick Elice"
       person_id: "93317"
     - department: "direction"
@@ -376,6 +388,46 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Grant WS Yeager"
       person_id: "41834"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Silver"
+      person_id: "56617"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Andy Fritsch"
+      person_id: "pbp-andyfritsch"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer"
       name: "Ken Wirth"
@@ -467,6 +519,42 @@ people:
     - role: "Producer"
       name: "New York Theatre Workshop"
       person_id: "pbp-newyorktheatreworkshop"
+    - role: "Producer"
+      name: "Suzan & Ken Wirth/DeBartolo Miggs"
+      person_id: "ibdbp-suzankenwirthdebartolomiggs"
+    - role: "Producer"
+      name: "Catherine Schreiber"
+      person_id: "15458"
+    - role: "Producer"
+      name: "Daveed D. Frazier/Mark Thompson"
+      person_id: "ibdbp-daveeddfraziermarkthompson"
+    - role: "Producer"
+      name: "Jack Lane"
+      person_id: "pbp-jacklane"
+    - role: "Producer"
+      name: "Jane Dubin"
+      person_id: "pbp-janedubin"
+    - role: "Producer"
+      name: "Allan S. Gordon/Adam S. Gordon"
+      person_id: "ibdbp-allansgordonadamsgordon"
+    - role: "Producer"
+      name: "Baer & Casserly/Nathan Vernon"
+      person_id: "ibdbp-baercasserlynathanvernon"
+    - role: "Producer"
+      name: "Rich Affannato/Peter Stern"
+      person_id: "ibdbp-richaffannatopeterstern"
+    - role: "Producer"
+      name: "Brunish & Trinchero/Laura Little Productions"
+      person_id: "ibdbp-brunishtrincherolauralittleproductions"
+    - role: "Producer"
+      name: "Larry Hirschhorn/Hummel & Greene"
+      person_id: "ibdbp-larryhirschhornhummelgreene"
+    - role: "Producer"
+      name: "Jamie deRoy & Probo Prods./Radio Mouse Ent."
+      person_id: "ibdbp-jamiederoyproboprodsradiomouseent"
+    - role: "Producer"
+      name: "Hugh Hysell/Freedberg & Dale"
+      person_id: "ibdbp-hughhysellfreedbergdale"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -522,6 +610,27 @@ people:
     - role: "Marketing"
       name: "Leanne Schanzer Promotions"
       person_id: "65526"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Jack Doulin, C.S.A."
+      person_id: "ibdbp-jackdoulincsa"
+    - role: "Casting"
+      name: "Tara Rubin, C.S.A."
+      person_id: "ibdbp-tararubincsa"
   orchestra:
     - instrument: "Drums/Percussion"
       performer: "Deane Prouty"
@@ -963,10 +1072,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1057,7 +1166,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Wayne Barker |
 | Conductor | Marco Paguia |
+| Musical Director | Marco Paguia |
 | composer | Wayne Barker |
 | composer (original music) | Wayne Barker |
 | musical director | Marco Paguia |
@@ -1076,18 +1187,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Andy Fritsch, Cory Pattak |
 | Assistant Lighting Designer | Andy Fritsch, Cory Pattak |
 | Assistant to the Costume Designer | David Mendizábal |
 | Assistant to the Lighting Designer | Grant WS Yeager |
 | Assistant to the Scenic Designer | Stephen Dobay |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Joel Silver |
 | Associate Lighting Designer | Joel Silver |
+| Associate Scenic Design | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Design | Charles Coes |
 | Associate Sound Designer | Charles Coes |
 | Costume Design | Paloma Young |
+| Costume Designer | Paloma Young |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Scenic Design | Donyale Werle |
+| Scenic Designer | Donyale Werle |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | costume designer | Paloma Young |
 | lighting designer | Jeff Croiter |
 | scenic designer | Donyale Werle |
@@ -1098,7 +1218,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Adam S. Gordon, Allan S. Gordon, Avram Freedberg/Mary Beth Dale, Baer &amp; Casserly/Nathan Vernon, Brisa Trinchero, Catherine Schreiber, Corey Brunish, Daveed D. Frazier, DeBartolo Miggs, Hugh Hysell, Hummel &amp; Greene, Jack Lane, Jamie deRoy, Jane Dubin, Larry Hirschhorn, Laura Little Productions, Mark Thompson, Peter Stern, Probo Productions, Radio Mouse Entertainment, Rich Affannato, Suzan &amp; Ken Wirth |
-| Producer | Disney Theatrical Productions, Eva Price, Greg Schaffert, Nancy Nagel Gibbs, New York Theatre Workshop, Tom Smedes |
+| Producer | Allan S. Gordon/Adam S. Gordon, Baer & Casserly/Nathan Vernon, Brunish & Trinchero/Laura Little Productions, Catherine Schreiber, Daveed D. Frazier/Mark Thompson, Disney Theatrical Productions, Eva Price, Greg Schaffert, Hugh Hysell/Freedberg & Dale, Jack Lane, Jamie deRoy & Probo Prods./Radio Mouse Ent., Jane Dubin, Larry Hirschhorn/Hummel & Greene, Nancy Nagel Gibbs, New York Theatre Workshop, Rich Affannato/Peter Stern, Suzan & Ken Wirth/DeBartolo Miggs, Tom Smedes |
 | producer | Ken Wirth |
 | producer and president, disney theatrical group | Thomas Schumacher |
 
@@ -1109,11 +1229,13 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Brent McCreary |
 | Assistant Stage Manager | Katherine Wallace |
-| Casting | Jack Doulin, Jim Carnahan, The TRC Company |
+| Casting | Jack Doulin, Jack Doulin, C.S.A., Jim Carnahan, Jim Carnahan C.S.A., Tara Rubin, C.S.A., The TRC Company |
 | Company Manager | Tracy Geltman |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | DKC/O&amp;M |
 | Marketing | Leanne Schanzer Promotions, Serino Coyne |
-| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
+| Press Representative | Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Production Manager | David Benken, Rose Palombo |
 | Production Stage Manager | Clifford Schwartz, Kristen Harris |
 | company manager | Tracy Geltman |
 | general manager | 321 Theatrical Management |
@@ -1209,6 +1331,7 @@ The next morning, Smee and Stache try to lure the children into the open. Smee r
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter and the Starcatcher](https://en.wikipedia.org/wiki/Peter_and_the_Starcatcher) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/peter-and-the-starcatcher-brooks-atkinson-theatre-vault-0000013872): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-and-the-starcatcher-491597): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

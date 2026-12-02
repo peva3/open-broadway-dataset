@@ -107,6 +107,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Marela, Conchita, Ofelia"
+      performer: "Jackeline Duprey"
+      person_id: "ibdbp-jackelineduprey"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -116,6 +122,10 @@ people:
       person_id: "84888"
     - department: "writing"
       role: "Playwright"
+      name: "Nilo Cruz"
+      person_id: "84888"
+    - department: "writing"
+      role: "Writer"
       name: "Nilo Cruz"
       person_id: "84888"
     - department: "direction"
@@ -134,6 +144,14 @@ people:
       role: "Director"
       name: "Emily Mann"
       person_id: "30739"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Chris Wendell"
+      person_id: "17782"
+    - department: "direction"
+      role: "McCarter Theatre Center Producing Director"
+      name: "Mara Isaacs"
+      person_id: "71952"
     - department: "design"
       role: "costume designer"
       name: "Anita Yavich"
@@ -218,6 +236,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Anne McMills"
       person_id: "5871"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Michael McAleer"
+      person_id: "78950"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -240,6 +282,9 @@ people:
     - role: "Associate Producer"
       name: "Robert G Bartner"
       person_id: "94129"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -298,6 +343,15 @@ people:
     - role: "Stage Manager"
       name: "Richard Costabile"
       person_id: "92620"
+    - role: "Casting"
+      name: "Bernard Telsey Casting, Inc."
+      person_id: "ibdbp-bernardtelseycastinginc"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -509,10 +563,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -565,6 +619,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Cheché; Eliades; Juan Julian; Palomo; Santiago | Jason Manuel Olazábal | Understudy/Swing |
+| Marela, Conchita, Ofelia | Jackeline Duprey | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -582,7 +637,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Chris Wendell |
 | Director | Emily Mann |
+| McCarter Theatre Center Producing Director | Mara Isaacs |
 | assistant to the director | Chris Wendell |
 | director | Emily Mann |
 | mccarter theatre center producing director | Mara Isaacs |
@@ -591,15 +648,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Michael McAleer |
 | Assistant Costume Designer | Michael McAleer |
 | Assistant Lighting Design | Anne McMills, James Milkey |
 | Assistant Scenic Design | Antje Ellermann, Leiko Fuseya |
 | Associate Lighting Design | Traci Klainer |
 | Associate Sound Design | David Bullard |
 | Costume Design | Anita Yavich |
+| Costume Designer | Anita Yavich |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Scenic Designer | Robert Brill |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Tom Watson |
 | assistant costume designer | Michael McAleer |
 | assistant lighting designer | James Milkey |
@@ -617,7 +680,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Robert G Bartner |
 | Co-Producer | Ray Larsen |
-| Producer | Daryl Roth, Roger Berlind |
+| Producer | Daryl Roth, Ray Larsen, Roger Berlind |
 | producer | Daryl Roth |
 | producer (in association with) | Robert G Bartner |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -626,13 +689,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Bernard Telsey |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Bernard Telsey, Bernard Telsey Casting, Inc. |
 | Company Manager | Elie Landau |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | HHC Marketing |
-| Press Representative | John Barlow, Michael Hartman, Wayne Wolfe |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Wayne Wolfe |
 | Production Manager | Tech Production Services, Inc. |
 | Production Stage Manager | Cheryl Mintz |
 | Stage Manager | Joshua Halperin, Richard Costabile |
@@ -716,6 +779,7 @@ In the play, the lector reads Anna Karenina, sparking the characters' lives and 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna in the Tropics](https://en.wikipedia.org/wiki/Anna_in_the_Tropics) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anna-in-the-tropics-13576): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

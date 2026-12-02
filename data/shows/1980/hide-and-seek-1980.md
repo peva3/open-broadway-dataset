@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Richard Crawford"
+      performer: "David Ackroyd"
+      person_id: "pbp-davidackroyd"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Understudy"
       performer: "Kelly Ellen Collins"
@@ -195,6 +202,10 @@ people:
       role: "Fight Director"
       name: "J Allen Suddeth"
       person_id: "49245"
+    - department: "direction"
+      role: "Fight Choreography by"
+      name: "J Allen Suddeth"
+      person_id: "49245"
     - department: "design"
       role: "lighting designer"
       name: "Arden Fingerhut"
@@ -227,6 +238,22 @@ people:
       role: "Sound Design"
       name: "Gary Harris"
       person_id: "37712"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Bill McCutchen"
@@ -240,6 +267,9 @@ people:
     - role: "Producer"
       name: "Bill McCutcheon"
       person_id: "11204"
+    - role: "Producer"
+      name: "Bill McCutchen"
+      person_id: "11203"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -286,6 +316,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -397,6 +433,7 @@ No pre-Broadway engagement recorded.
 | Performer | Leslie Lyles |
 | Performer | Robert Townsend |
 | Richard Crawford | Peter Ackroyd |
+| Richard Crawford | David Ackroyd |
 | Tony Crawford | Michael Ayr |
 | Vicki Bennett | Alexandra Borrie |
 
@@ -430,6 +467,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Melvin Bernhardt |
+| Fight Choreography by | J Allen Suddeth |
 | Fight Director | J Allen Suddeth |
 | director | Melvin Bernhardt |
 
@@ -438,9 +476,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Arden Fingerhut |
 | scenic designer | John Lee Beatty |
@@ -450,7 +492,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bill McCutcheon, Michael Frazier |
+| Producer | Bill McCutchen, Bill McCutcheon, Michael Frazier |
 | producer | Bill McCutchen |
 | producer (in association with) | Susan Madden Samson |
 
@@ -458,13 +500,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Robert Townsend |
 | Casting | Shirley Rich |
 | Company Manager | Peter H Russell |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Hunt / Pucci Associates |
-| Press Representative | Robert Larkin |
+| Press Representative | Robert Larkin, Robert W Larkin |
 | Production Stage Manager | Frank Hartenstein |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Robert Townsend |
@@ -522,4 +564,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hide-and-seek-3951): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

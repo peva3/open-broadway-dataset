@@ -135,6 +135,18 @@ people:
       role: "Lighting Design"
       name: "Charles Elson"
       person_id: "16252"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jack McCullagh"
+      person_id: "50482"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
       name: "Martin Melcher"
@@ -287,8 +299,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank Thompson |
+| Costume Designer | Frank Thompson |
 | Lighting Design | Charles Elson |
+| Lighting Designer | Charles Elson |
 | Scenic Design | Jack McCullagh |
+| Scenic Designer | Jack McCullagh |
 | costume designer | Frank Thompson |
 | lighting designer | Charles Elson |
 | scenic designer | Jack McCullagh |
@@ -352,3 +367,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-perfect-setup-2924): opening-night credits, orchestra and understudies.

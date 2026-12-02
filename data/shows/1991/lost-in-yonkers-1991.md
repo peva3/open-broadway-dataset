@@ -289,6 +289,42 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Grandma Kurnitz"
+      performer: "Jane Hoffman"
+      person_id: "52617"
+      covers: null
+      start: null
+      end: null
+    - character: "Grandma Kurnitz"
+      performer: "Marge Kotlisky"
+      person_id: "ibdbp-margekotlisky"
+      covers: null
+      start: null
+      end: null
+    - character: "Arty"
+      performer: "Eric Kushnick"
+      person_id: "ibdbp-erickushnick"
+      covers: null
+      start: null
+      end: null
+    - character: "Jay"
+      performer: "Bobby Sacher"
+      person_id: "ibdbp-bobbysacher"
+      covers: null
+      start: null
+      end: null
+    - character: "Bella, Gert"
+      performer: "Carolyn Swift"
+      person_id: "ibdbp-carolynswift"
+      covers: null
+      start: null
+      end: null
+    - character: "Louie, Eddie"
+      performer: "Richard Ziman"
+      person_id: "93283"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -372,6 +408,22 @@ people:
       role: "Assistant Sound Design"
       name: "Robert J Rick"
       person_id: "94293"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -416,6 +468,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -1172,10 +1230,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1249,12 +1307,18 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Arty | Justin Strock | Understudy/Swing |
 | Arty | Mike Damus | Understudy/Swing |
+| Arty | Eric Kushnick | Understudy/Swing |
+| Bella, Gert | Carolyn Swift | Understudy/Swing |
 | Bella; Gert | Didi Conn | Understudy/Swing |
 | Eddie; Louie | David Chandler | Understudy/Swing |
 | Gert | Leslie Ayvazian | Understudy/Swing |
 | Grandma Kurnitz | Irene Dailey | Understudy/Swing |
+| Grandma Kurnitz | Jane Hoffman | Understudy/Swing |
 | Grandma Kurnitz | Pauline Flanagan | Understudy/Swing |
+| Grandma Kurnitz | Marge Kotlisky | Understudy/Swing |
+| Jay | Bobby Sacher | Understudy/Swing |
 | Jay; Jay | David Neipris | Understudy/Swing |
+| Louie, Eddie | Richard Ziman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1284,9 +1348,13 @@ No music credits recorded.
 | Assistant Scenic Design | Peter Eastman |
 | Assistant Sound Design | Robert J Rick |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | assistant costume designer | Claudia Stephens |
 | assistant lighting designer | Douglas Cox |
 | assistant scenic designer | Peter Eastman |
@@ -1306,11 +1374,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jay Binder |
 | Company Manager | Brian Dunbar |
 | General Manager | Leonard Soloway |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Stage Manager | Jim Woolley |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
@@ -1391,6 +1459,7 @@ Into their collective lives returns one of Eddie and Bella's other siblings, Lou
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in Yonkers](https://en.wikipedia.org/wiki/Lost_in_Yonkers) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lost-in-yonkers-4632): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

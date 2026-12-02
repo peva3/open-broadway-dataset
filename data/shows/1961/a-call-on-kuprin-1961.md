@@ -296,6 +296,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jonathan Smith"
+      performer: "Jeffrey Lynn"
+      person_id: "54324"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -348,6 +355,22 @@ people:
       role: "Sound Design"
       name: "Jack Mann"
       person_id: "50460"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -358,6 +381,9 @@ people:
     - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
+    - role: "Producer"
+      name: "Harold S Prince"
+      person_id: "43416"
   crew:
     - role: "stage manager"
       name: "John Allen"
@@ -487,6 +513,7 @@ No pre-Broadway engagement recorded.
 | Intourist Aide | Victor Merinow |
 | Intourist Aide; Soviet Policeman | Victor Merinow |
 | Jazz Enthusiast | Tania Velia |
+| Jonathan Smith | Jeffrey Lynn |
 | Jonathan Smith | Jeffrey Lynne |
 | K.G.B. Guard; Russian Sailor; Tourist Couple | Andre Pascal |
 | Kvas Vendor; Tourist Couple | Doreen Kay |
@@ -536,9 +563,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Donald Oenslager |
+| Lighting Designer | Donald Oenslager |
 | Scenic Design | Donald Oenslager |
+| Scenic Designer | Donald Oenslager |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Florence Klotz |
 | scenic designer | Donald Oenslager |
 | sound designer | Jack Mann |
@@ -547,7 +578,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Harold Prince, Robert E Griffith |
+| Producer | Harold Prince, Harold S Prince, Robert E Griffith |
 | producer | Harold S Prince |
 
 ## Stage Crew
@@ -603,3 +634,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-call-on-kuprin-2310): opening-night credits, orchestra and understudies.

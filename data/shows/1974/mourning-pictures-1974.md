@@ -136,6 +136,10 @@ people:
       role: "Incidental Music"
       name: "Susan Ain"
       person_id: "pbp-susanain"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Susan Ain"
+      person_id: "pbp-susanain"
     - department: "writing"
       role: "playwright"
       name: "Honor Moore"
@@ -176,6 +180,18 @@ people:
       role: "Lighting Design"
       name: "Spencer Mosse"
       person_id: "100687"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Jacobsen"
+      person_id: "57829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Spencer Mosse"
+      person_id: "100687"
   producers:
     - role: "producer"
       name: "Samuel H Schwartz"
@@ -186,6 +202,9 @@ people:
     - role: "Producer"
       name: "Lenox Arts Center"
       person_id: "pbp-lenoxartscenter"
+    - role: "Producer"
+      name: "The Lenox Arts Center"
+      person_id: "ibdbp-thelenoxartscenter"
   crew:
     - role: "production stage manager"
       name: "Frank Marino"
@@ -205,6 +224,9 @@ people:
     - role: "General Press Representative"
       name: "Elizabeth Rodman"
       person_id: "29734"
+    - role: "Stage Manager"
+      name: "Duane Mazey"
+      person_id: "25865"
   orchestra:
     - instrument: "Electric and acoustic piano"
       performer: "Amy Rubin"
@@ -333,6 +355,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Susan Ain |
+| Incidental music by | Susan Ain |
 
 ## Direction and Choreography
 
@@ -346,8 +369,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Whitney Blausen |
+| Costume Designer | Whitney Blausen |
 | Lighting Design | Spencer Mosse |
+| Lighting Designer | Spencer Mosse |
 | Scenic Design | John Jacobsen |
+| Scenic Designer | John Jacobsen |
 | costume designer | Whitney Blausen |
 | lighting designer | Spencer Mosse |
 | scenic designer | John Jacobsen |
@@ -356,7 +382,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lenox Arts Center, Samuel H Schwartz |
+| Producer | Lenox Arts Center, Samuel H Schwartz, The Lenox Arts Center |
 | producer | Samuel H Schwartz |
 
 ## Stage Crew
@@ -365,7 +391,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Press Representative | Elizabeth Rodman, Harriett Trachtenberg, The Merlin Group, Ltd. |
 | Production Stage Manager | Frank Marino |
-| Stage Manager | Duane F Mazey |
+| Stage Manager | Duane F Mazey, Duane Mazey |
 | production stage manager | Frank Marino |
 
 ## Orchestra
@@ -412,3 +438,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mourning-pictures-3488): opening-night credits, orchestra and understudies.

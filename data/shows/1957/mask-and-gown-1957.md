@@ -88,6 +88,38 @@ people:
       role: "Musical Director"
       name: "Dorothea Freitag"
       person_id: "24805"
+    - department: "music"
+      role: "Composer"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "music"
+      role: "Composer"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "music"
+      role: "Composer"
+      name: "Arthur Siegel"
+      person_id: "7305"
+    - department: "music"
+      role: "Composer"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "music"
+      role: "Lyricist"
+      name: "June Carroll"
+      person_id: "61393"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arthur Siegel"
+      person_id: "7305"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothea Freitag"
+      person_id: "24805"
     - department: "writing"
       role: "sketches"
       name: "Leonard Sillman"
@@ -116,6 +148,10 @@ people:
       role: "Lighting Design"
       name: "Lee Watson"
       person_id: "65761"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "Producer"
       name: "Leonard Sillman"
@@ -142,6 +178,9 @@ people:
     - role: "Production Stage Manager"
       name: "Peter Pell"
       person_id: "89377"
+    - role: "Press Representative"
+      name: "Samuel J Friedman"
+      person_id: "98353"
   orchestra:
     - instrument: "Piano accompaniment"
       performer: "Dorothea Freitag"
@@ -150,6 +189,14 @@ people:
     - instrument: "Piano accompaniment"
       performer: "Arthur Siegel"
       person_id: "7305"
+      chair: null
+    - instrument: "Piano accompaniment by"
+      performer: "Arthur Siegel"
+      person_id: "7305"
+      chair: null
+    - instrument: "Piano accompaniment by"
+      performer: "Dorothea Freitag"
+      person_id: "24805"
       chair: null
   replacements: []
   guest_appearances: []
@@ -258,6 +305,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
+| Lyricist | Arthur Siegel, Dorothea Freitag, June Carroll, Ronny Graham |
 | Musical Director | Dorothea Freitag |
 | composer | Arthur Siegel |
 | music arranger | Dorothea Freitag |
@@ -276,6 +325,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Lee Watson |
+| Lighting Designer | Lee Watson |
 | lighting designer | Lee Watson |
 
 ## Producing and Management
@@ -288,7 +338,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bill Doll, Lorella Val Mery, Samuel Friedman |
+| Press Representative | Bill Doll, Lorella Val Mery, Samuel Friedman, Samuel J Friedman |
 | Production Stage Manager | Peter Pell |
 | press representative | Bill Doll |
 | production stage manager | Peter Pell |
@@ -298,6 +348,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Piano accompaniment | Arthur Siegel, Dorothea Freitag |
+| Piano accompaniment by | Arthur Siegel, Dorothea Freitag |
 
 ## Other Credits
 
@@ -342,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mask-and-gown-2637): opening-night credits, orchestra and understudies.

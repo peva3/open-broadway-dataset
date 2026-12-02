@@ -264,6 +264,22 @@ people:
       role: "Music Orchestrations"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Composer"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Green"
+      person_id: "87647"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Paul Green"
+      person_id: "87647"
     - department: "direction"
       role: "choreographer"
       name: "Bertram Ross"
@@ -294,6 +310,18 @@ people:
       person_id: "94108"
     - department: "design"
       role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Roger Morgan"
       person_id: "95434"
   producers:
@@ -473,7 +501,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Kurt Weill |
+| Lyricist | Paul Green |
 | Music Orchestrations | Kurt Weill |
+| Music orchestrated by | Kurt Weill |
 | Musical Director | Joseph Klein |
 | bookwriter/lyricist | "i" Paul Green |
 | musical director | Joseph Klein |
@@ -493,8 +524,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | Peter Harvey |
+| Scenic Designer | Peter Harvey |
 | scenic designer | Peter Harvey |
 
 ## Producing and Management
@@ -559,3 +593,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Johnny Johnson (musical)](https://en.wikipedia.org/wiki/Johnny_Johnson_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/johnny-johnson-3597): opening-night credits, orchestra and understudies.

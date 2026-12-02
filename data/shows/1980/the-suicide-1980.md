@@ -265,6 +265,10 @@ people:
       role: "Incidental Music"
       name: "Richard Weinstock"
       person_id: "93251"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Weinstock"
+      person_id: "93251"
     - department: "writing"
       role: "playwright"
       name: "Nikolai Erdman"
@@ -281,6 +285,10 @@ people:
       role: "Director"
       name: "Jonas Jurasas"
       person_id: "59087"
+    - department: "direction"
+      role: "ANTA Managing Director"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "lighting designer"
       name: "F Mitchell Dana"
@@ -325,6 +333,30 @@ people:
       role: "Make-Up Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -362,6 +394,9 @@ people:
     - role: "Executive Producer"
       name: "Rich Irvine"
       person_id: "pbp-richirvine"
+    - role: "Producer"
+      name: "Dick De Benedictis"
+      person_id: "23455"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -423,6 +458,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -508,10 +546,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -600,12 +638,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Weinstock |
+| Incidental music by | Richard Weinstock |
 | composer (incidental music) | Richard Weinstock |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| ANTA Managing Director | Alfred De Liagre, Jr. |
 | Director | Jonas Jurasas |
 | director | Jonas Jurasas |
 
@@ -614,11 +654,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | F Mitchell Dana |
+| Lighting Designer | F Mitchell Dana |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | lighting designer | F Mitchell Dana |
 | make-up designer | J Roy Helland |
 | poster designer | Gilbert Lesser |
@@ -632,7 +678,7 @@ No guest appearances recorded.
 | Associate Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
 | Executive Producer | James L Stewart, Rich Irvine |
 | Original Producer | Trinity Square Repertory Company |
-| Producer | Bill Dyer, Richard De+Benidictis, The Aurora StageWing, Inc. |
+| Producer | Bill Dyer, Dick De Benedictis, Richard De+Benidictis, The Aurora StageWing, Inc. |
 | associate producer | Peter Neufeld |
 | executive producer | James L Stewart |
 | producer | Bill Dyer |
@@ -647,7 +693,7 @@ No guest appearances recorded.
 | Associate General Manager | Douglas C Baker |
 | Casting | Barry Moss, Julie Hughes, TNI Casting |
 | Company Manager | Mark Andrews |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Jim Woolley |
@@ -721,5 +767,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Suicide (play)](https://en.wikipedia.org/wiki/The_Suicide_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-suicide-3970): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

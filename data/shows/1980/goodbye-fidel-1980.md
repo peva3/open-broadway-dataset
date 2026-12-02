@@ -306,6 +306,10 @@ people:
       role: "Technical Director"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -352,6 +356,34 @@ people:
       person_id: "87708"
     - department: "design"
       role: "Additional Wigs built"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Toshiro Ogawa"
+      person_id: "106024"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
+    - department: "design"
+      role: "Jane Alexander and Gale Sondergaard's wigs by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Additional Wigs built by"
       name: "Bob Kelly"
       person_id: "12050"
   producers:
@@ -425,6 +457,21 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Production Stage Manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
+    - role: "Press Representative"
+      name: "James Sapp"
+      person_id: "ibdbp-jamessapp"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -585,7 +632,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Director | Edwin Sherin |
-| Technical Director | Arthur P Siccardi |
+| Technical Director | Arthur P Siccardi, Arthur Siccardi |
 | director | Edwin Sherin |
 | technical director | Arthur Siccardi |
 
@@ -594,12 +641,19 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Additional Wigs built | Bob Kelly |
+| Additional Wigs built by | Bob Kelly |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Steve Atha |
+| Hair Designer | Steve Atha |
 | Jane Alexander and Gale Sondergaard's Wigs | Paul Huntley |
+| Jane Alexander and Gale Sondergaard's wigs by | Paul Huntley |
 | Lighting Design | Toshiro Ogawa |
+| Lighting Designer | Toshiro Ogawa |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Florence Klotz |
 | hair designer | Steve Atha |
 | lighting designer | Toshiro Ogawa |
@@ -618,13 +672,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Faye Bergman, Mervyn Nelson |
 | Company Manager | Leo K Cohen |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Hunt / Pucci Associates |
-| Press Representative | Jim Sapp, Robert Larkin |
-| Production Stage Manager | Steven Zweigbaum |
+| Press Representative | James Sapp, Jim Sapp, Robert Larkin, Robert W Larkin |
+| Production Stage Manager | Steve Zweigbaum, Steven Zweigbaum |
 | Stage Manager | Jonathan Penzner |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Mervyn Nelson |
@@ -684,4 +738,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/goodbye-fidel-3828): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

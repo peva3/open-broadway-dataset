@@ -150,6 +150,18 @@ people:
       role: "Vocal Arrangements"
       name: "Don Jones"
       person_id: "23999"
+    - department: "music"
+      role: "Composer"
+      name: "Lance Mulcahy"
+      person_id: "64561"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Jones"
+      person_id: "23999"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Jones"
+      person_id: "23999"
     - department: "direction"
       role: "director"
       name: "John Driver"
@@ -184,6 +196,18 @@ people:
       person_id: "35593"
     - department: "design"
       role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank J Boros"
+      person_id: "35593"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Marc B Weiss"
       person_id: "71979"
   producers:
@@ -377,9 +401,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Lance Mulcahy |
 | Music Orchestrations | Don Jones |
+| Music orchestrated by | Don Jones |
 | Musical Director | Don Jones |
 | Vocal Arrangements | Don Jones |
+| Vocal arrangements by | Don Jones |
 | orchestrations/vocal arrangements | "i" Don Jones |
 | orchestrator | Don Jones |
 
@@ -397,8 +424,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frank J Boros |
+| Costume Designer | Frank J Boros |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Frank J Boros |
+| Scenic Designer | Frank J Boros |
 | costume designer | Frank J Boros |
 | lighting designer | Marc B Weiss |
 
@@ -481,4 +511,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/shakespeares-cabaret-4091): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

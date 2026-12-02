@@ -520,6 +520,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Workhouse Boy / Fagin's Gang"
+      performer: "Kipp Marcus"
+      person_id: "ibdbp-kippmarcus"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Fagin"
       performer: "Stephen Hanan"
@@ -635,6 +642,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Artful Dodger"
+      performer: "Kipp Marcus"
+      person_id: "ibdbp-kippmarcus"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -666,10 +679,26 @@ people:
       role: "Orchestrator"
       name: "Eric Rogers"
       person_id: "31238"
+    - department: "music"
+      role: "Composer"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lionel Bart"
+      person_id: "67897"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Eric Rogers"
+      person_id: "31238"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Charles Dickens"
       person_id: "16173"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lionel Bart"
+      person_id: "67897"
     - department: "direction"
       role: "associate director"
       name: "Geoffrey Ferris"
@@ -730,6 +759,22 @@ people:
       role: "Associate Lighting Design"
       name: "Ruth Roberts"
       person_id: "97385"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sean Kenny"
+      person_id: "99145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andrew Bridge"
+      person_id: "4655"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
       name: "Carole J Shorenstein"
@@ -755,6 +800,9 @@ people:
     - role: "Executive Producer"
       name: "Peter Neufeld"
       person_id: "89354"
+    - role: "Producer"
+      name: "Carole J Shorenstein"
+      person_id: "14867"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -810,6 +858,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -980,6 +1037,7 @@ No pre-Broadway engagement recorded.
 | Workhouse Boy / Fagin's Gang | Ruben Cuevas |
 | Workhouse Boy / Fagin's Gang | Samir Chowdhury |
 | Workhouse Boy / Fagin's Gang | Shawn Morgal |
+| Workhouse Boy / Fagin's Gang | Kipp Marcus |
 | Workhouse Boy/Fagin's Gang | Zachary A Stier |
 | Workhouse Boy/Fagin's Gang | Dennis Singletary |
 | Workhouse Boy/Fagin's Gang | Kip Marcus |
@@ -1016,6 +1074,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Joe Anthony Wright | Understudy/Swing |
 | The Artful Dodger | Kip Marcus | Understudy/Swing |
 | The Artful Dodger | Michael Manasseri | Understudy/Swing |
+| The Artful Dodger | Kipp Marcus | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1030,6 +1089,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Arthur Wagner |
+| Composer | Lionel Bart |
+| Lyricist | Lionel Bart |
+| Music orchestrated by | Eric Rogers |
 | Musical Director | John Lesko |
 | Orchestrator | Eric Rogers |
 | assistant musical director | Arthur Wagner |
@@ -1054,9 +1116,13 @@ No guest appearances recorded.
 | Associate Lighting Design | Ruth Roberts |
 | Associate Scenic Design | David Chapman |
 | Costume Design | Sean Kenny |
+| Costume Designer | Sean Kenny |
 | Lighting Design | Andrew Bridge |
+| Lighting Designer | Andrew Bridge |
 | Scenic Design | Sean Kenny |
+| Scenic Designer | Sean Kenny |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | associate costume designer | Charles Schoonmaker |
 | associate lighting designer | Ruth Roberts |
 | associate scenic designer | David Chapman |
@@ -1067,7 +1133,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
-| Producer | Cameron Mackintosh, Carole Shorenstein Hays, James M Nederlander |
+| Producer | Cameron Mackintosh, Carole J Shorenstein, Carole Shorenstein Hays, James M Nederlander |
 | executive producer | Peter Neufeld |
 | producer | Carole J Shorenstein |
 | producer (by arrangement with) | Southbrook Group |
@@ -1076,12 +1142,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Richard Jay Alexander |
 | Casting | Johnson Liff Associates |
 | Company Manager | Steven H David |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Manager | Paul MacKay |
 | Production Stage Manager | Sam Stickler |
 | Stage Manager | Bethe Ward |
@@ -1159,4 +1225,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oliver!](https://en.wikipedia.org/wiki/Oliver%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oliver-mark-hellinger-theatre-vault-0000005779): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oliver-4465): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

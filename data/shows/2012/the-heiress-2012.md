@@ -164,6 +164,14 @@ people:
       role: "Playwright"
       name: "Augustus Goetz"
       person_id: "7731"
+    - department: "writing"
+      role: "Writer"
+      name: "Ruth Goetz"
+      person_id: "97175"
+    - department: "writing"
+      role: "Writer"
+      name: "Augustus Goetz"
+      person_id: "7731"
     - department: "direction"
       role: "director"
       name: "Moisés Kaufman"
@@ -232,6 +240,46 @@ people:
       role: "Associate Sound Designer"
       name: "Danny Erdberg"
       person_id: "21166"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Danny Erdberg"
+      person_id: "21166"
   producers:
     - role: "executive producer"
       name: "Ltd. 101 Productions"
@@ -293,6 +341,12 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Luigi Caiola/Rose Caiola"
+      person_id: "ibdbp-luigicaiolarosecaiola"
+    - role: "Producer"
+      name: "Margo Lion/Rachel Weinstein"
+      person_id: "ibdbp-margolionrachelweinstein"
   crew:
     - role: "Production Manager"
       name: "Peter Fulbright"
@@ -336,6 +390,12 @@ people:
     - role: "Company Manager"
       name: "Bobby Driggers"
       person_id: "12271"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -532,10 +592,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -622,16 +682,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Marina Reti |
 | Associate Costume Designer | Marina Reti |
+| Associate Lighting Design | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | David Lander |
+| Lighting Designer | David Lander |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Leon Rothenberg |
+| Sound Designer | Leon Rothenberg |
 | costumes designer | Albert Wolsky |
 | lighting designer | David Spier |
 | sets designer | Derek McLane |
@@ -642,7 +712,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | 101 Productions, Ltd. |
-| Producer | Caiola Productions, Eric Schmidt, Jill Furman, Jim Herbert, Jon B Platt, Jujamcyn Theaters, Margo Lion, Paula Wagner, Rachel Weinstein, Ricardo Hornos, Roy Furman, Stacey Mindich, Stephanie P McClelland, Ted Liebowitz |
+| Producer | Caiola Productions, Eric Schmidt, Jill Furman, Jim Herbert, Jon B Platt, Jujamcyn Theaters, Luigi Caiola/Rose Caiola, Margo Lion, Margo Lion/Rachel Weinstein, Paula Wagner, Rachel Weinstein, Ricardo Hornos, Roy Furman, Stacey Mindich, Stephanie P McClelland, Ted Liebowitz |
 | executive producer | Ltd. 101 Productions |
 | producer | Rachel Weinstein |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -654,11 +724,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Bobby Driggers, Penelope Daulton |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Serino Coyne |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz, Matt Polk |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Arthur Gaffin |
 | Stage Manager | Jamie Greathouse |
@@ -735,6 +805,7 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-heiress-walter-kerr-theatre-vault-0000013956): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-heiress-493115): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

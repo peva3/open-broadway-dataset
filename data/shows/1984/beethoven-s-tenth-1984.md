@@ -220,6 +220,26 @@ people:
       role: "Sound Design"
       name: "Jim Morris"
       person_id: "55524"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kenneth Mellor"
+      person_id: "63405"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Madeline Ann Graneto"
+      person_id: "71288"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jim Morris"
+      person_id: "55524"
+    - department: "design"
+      role: "Mr. Ustinov's Costume designed by"
+      name: "John Fraser"
+      person_id: "57483"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -273,6 +293,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Buckley  Urbanski"
+      person_id: "13363"
+    - role: "Stage Manager"
+      name: "Joe Cappelli"
+      person_id: "56265"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,10 +435,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Madeline Ann Graneto |
+| Costume Designer | Madeline Ann Graneto |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Mr. Ustinov's Costume Design | John Fraser |
+| Mr. Ustinov's Costume designed by | John Fraser |
 | Scenic Design | Kenneth Mellor |
+| Scenic Designer | Kenneth Mellor |
 | Sound Design | Jim Morris |
+| Sound Designer | Jim Morris |
 | costume designer | Madeline Ann Graneto |
 | lighting designer | Martin Aronstein |
 | scenic designer | Kenneth Mellor |
@@ -427,12 +461,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | G Warren McClane |
-| General Manager | Buckley &amp; Urbanski |
+| General Manager | Buckley  Urbanski, Buckley &amp; Urbanski |
 | General Press Representative | Marilynn LeVine Public Relations |
 | Production Stage Manager | Jake Hamilton |
-| Stage Manager | Joseph Cappelli |
+| Stage Manager | Joe Cappelli, Joseph Cappelli |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | G Warren McClane |
 | general manager | Buckley  Urbanski |
@@ -488,3 +522,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/beethovens-tenth-4463): opening-night credits, orchestra and understudies.

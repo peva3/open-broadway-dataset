@@ -303,6 +303,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Dr. Patel"
+      performer: "Ryan Duncan"
+      person_id: "97528"
+      covers: null
+      start: null
+      end: null
+    - character: "Tawney Truebody"
+      performer: "J Elaine Marcos"
+      person_id: "49394"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -338,6 +350,34 @@ people:
       role: "Orchestrations"
       name: "Doug Katsaros"
       person_id: "25589"
+    - department: "music"
+      role: "Composer"
+      name: "Mark Allen"
+      person_id: "74562"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mark Allen"
+      person_id: "74562"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Mark Allen"
+      person_id: "74562"
+    - department: "music"
+      role: "Music Direction, Incidental Music, and Dance Arrangements"
+      name: "Sonny Paladino"
+      person_id: "100565"
+    - department: "writing"
+      role: "Book Writer"
+      name: "The Grundleshotz"
+      person_id: "103787"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ken Davenport"
+      person_id: "63151"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -424,6 +464,66 @@ people:
       person_id: "13025"
     - department: "design"
       role: "Assistant Wig & Hair Designer"
+      name: "Stephanie Tomey"
+      person_id: "pbp-stephanietomey"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Steven Rotramel"
+      person_id: "pbp-stevenrotramel"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kevin Kennedy"
+      person_id: "pbp-kevinkennedy"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Associate Makeup Design"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarafina Bush"
+      person_id: "pbp-sarafinabush"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
       name: "Stephanie Tomey"
       person_id: "pbp-stephanietomey"
   producers:
@@ -517,6 +617,12 @@ people:
     - role: "Associate Producer"
       name: "Valerie Novakoff"
       person_id: "106619"
+    - role: "Producer"
+      name: "Marguerite Hoffman"
+      person_id: "ibdbp-margueritehoffman"
+    - role: "Producer"
+      name: "Darrell Hankey/Trevor Coats/Ladybug Productions"
+      person_id: "ibdbp-darrellhankeytrevorcoatsladybugproductions"
   crew:
     - role: "Casting"
       name: "Eisenberg/Beans Casting"
@@ -575,6 +681,21 @@ people:
     - role: "Additional Marketing"
       name: "DTE Agency"
       person_id: "pbp-dteagency"
+    - role: "Stage Manager"
+      name: "Kelly A Martindale"
+      person_id: "63068"
+    - role: "Casting"
+      name: "Daryl Eisenberg, CSA"
+      person_id: "ibdbp-daryleisenbergcsa"
+    - role: "Casting"
+      name: "Ally Beans, CSA"
+      person_id: "ibdbp-allybeanscsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising/Marketing"
+      name: "AKA NYC"
+      person_id: "447"
   orchestra:
     - instrument: "Keyboard"
       performer: "Sonny Paladino"
@@ -603,6 +724,14 @@ people:
     - instrument: "Bass"
       performer: "Winston Roye"
       person_id: "112047"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Sonny Paladino"
+      person_id: "100565"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Kevin Ramessar"
+      person_id: "pbp-kevinramessar"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -780,6 +909,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Dani Franco | Becca Kotte | Understudy/Swing |
+| Dr. Patel | Ryan Duncan | Understudy/Swing |
 | Mitch Papadopoulos; Sully Sullivan | Rob Marnell | Understudy/Swing |
 | Roxanne Velasco | Jasmin Richardson | Understudy/Swing |
 | Rummesh "Robbie" Patel | Nehal Joshi | Understudy/Swing |
@@ -787,6 +917,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Billie Franco | Lindsey Brett Carothers | Understudy/Swing |
 | Swing; Ricky Bling | Ian Ward | Understudy/Swing |
 | Swing; Sharon Papadopoulos; Dani Franco | Jenny Hill | Understudy/Swing |
+| Tawney Truebody | J Elaine Marcos | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -803,11 +934,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Kevin Ramessar |
+| Composer | Mark Allen |
 | Conductor | Sonny Paladino |
 | Dance Music Arrangements | Sonny Paladino |
 | Incidental Music | Sonny Paladino |
+| Lyricist | Mark Allen |
+| Music Direction, Incidental Music, and Dance Arrangements | Sonny Paladino |
 | Orchestrations | Doug Katsaros, Sonny Paladino |
 | Vocal Arrangements | Mark Allen, Sonny Paladino |
+| Vocal arrangements by | Mark Allen, Sonny Paladino |
 
 ## Direction and Choreography
 
@@ -823,18 +958,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarafina Bush |
 | Assistant Costume Designer | Sarafina Bush |
+| Assistant Hair and Wig Design | Stephanie Tomey |
 | Assistant Wig & Hair Designer | Stephanie Tomey |
+| Associate Costume Design | Steven Rotramel |
 | Associate Costume Designer | Steven Rotramel |
+| Associate Hair Design | Brittany Hartman |
 | Associate Hair and Makeup Designer | Brittany Hartman |
+| Associate Lighting Design | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
+| Associate Makeup Design | Brittany Hartman |
+| Associate Scenic Design | Adam Karavatakis |
 | Associate Scenic Designer | Adam Karavatakis |
+| Associate Sound Design | David Patridge, Kevin Kennedy |
 | Associate Sound Designer | David Patridge, Kevin Kennedy |
 | Costume Design | Emily Rebholz |
+| Costume Designer | Emily Rebholz |
+| Hair and Wig Design by | J Jared Janas |
 | Hair/Wig and Makeup Design | J Jared Janas |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
+| Make-up Designer | J Jared Janas |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | costume designer | Emily Rebholz |
 | lighting designer | Ken Billington |
 | set designer | Derek McLane |
@@ -845,7 +994,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Kayla Greenspan, Valerie Novakoff |
-| Producer | Brian Cromwell Smith, Broadway Strategic Return Fund, Carl Daikeler, Darrell Hankey/Trevor Coates/Ladybug Productions, Diego Kolankowsky, Douglas K. Atamian/Rich Battista/Gitta Jacobs, Dr. Mojgan Fajiram/Pourrat Monahemi/Grossman-Palamara Productions, Frederic J. Siegel/BF Investments/Sean Attebury, Gary Nelson, H. Richard Hopper, Hunter Arnold, Jim Wagstaffe/Laura Z. Barket/Tamar Tolchin, Judith Manocherian/John McGrain/Steve Reynolds, Ken Davenport, Marguerite Steed Hoffman, Marie Barton Stevenson, Networks Presentations, Radical Ars Productions, Richard Roth, Rob Kolson, Roy Putrino, Sandi Moran, Scott Abrams, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, The Town of Sayreville, New Jersey, Witzend Productions/David Bryant/Drowos Sunshine |
+| Producer | Brian Cromwell Smith, Broadway Strategic Return Fund, Carl Daikeler, Darrell Hankey/Trevor Coates/Ladybug Productions, Darrell Hankey/Trevor Coats/Ladybug Productions, Diego Kolankowsky, Douglas K. Atamian/Rich Battista/Gitta Jacobs, Dr. Mojgan Fajiram/Pourrat Monahemi/Grossman-Palamara Productions, Frederic J. Siegel/BF Investments/Sean Attebury, Gary Nelson, H. Richard Hopper, Hunter Arnold, Jim Wagstaffe/Laura Z. Barket/Tamar Tolchin, Judith Manocherian/John McGrain/Steve Reynolds, Ken Davenport, Marguerite Hoffman, Marguerite Steed Hoffman, Marie Barton Stevenson, Networks Presentations, Radical Ars Productions, Richard Roth, Rob Kolson, Roy Putrino, Sandi Moran, Scott Abrams, The Harbert Family/Keith Cromwell/Red Mountain Theatre Company, The Town of Sayreville, New Jersey, Witzend Productions/David Bryant/Drowos Sunshine |
 | associate producer | Brian Cromwell Smith |
 | producer | Jim Wagstaffe |
 
@@ -854,19 +1003,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Marketing | DTE Agency |
-| Advertising/Marketing | AKA |
+| Advertising/Marketing | AKA, AKA NYC |
 | Assistant Company Manager | Andrew Lieberman |
 | Assistant Stage Manager | Kelly A Martindale |
 | Associate General Manager | Robert E. Schneider |
-| Casting | Ally Beans, Daryl Eisenberg, Eisenberg/Beans Casting |
+| Casting | Ally Beans, Ally Beans, CSA, Daryl Eisenberg, Daryl Eisenberg, CSA, Eisenberg/Beans Casting |
 | Company Manager | Margaret Skoglund |
 | Digital Advertising & Interactive | ARTHOUSE |
 | General Manager | DTE Management, Ryan Conway |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Imani Punch, Jackie Green |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Imani Punch, Jackie Green |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | James Harker |
-| Stage Manager | Cherie B. Tay |
+| Stage Manager | Cherie B. Tay, Kelly A Martindale |
 
 ## Orchestra
 
@@ -876,6 +1025,7 @@ No guest appearances recorded.
 | Drums/Percussion | Joe Bergamini |
 | Guitar | Aurélien Budynek, Justin Rothberg, Kevin Ramessar |
 | Keyboard | Kevin Ramessar, Sonny Paladino |
+| Keyboards | Kevin Ramessar, Sonny Paladino |
 
 ## Other Credits
 
@@ -941,4 +1091,5 @@ The band gets out of jail just in time for the Battle of the Bands, where Jugger
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gettin' the Band Back Together](https://en.wikipedia.org/wiki/Gettin%27_the_Band_Back_Together) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gettin-the-band-back-together-belasco-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gettin-the-band-back-together-515587): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

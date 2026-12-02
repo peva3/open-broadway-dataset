@@ -205,6 +205,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Louise"
+      performer: "Leslie Hendrix"
+      person_id: "66697"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -214,6 +220,10 @@ people:
       person_id: "94429"
     - department: "music"
       role: "Composer"
+      name: "Robert Lindsey Nassif"
+      person_id: "94429"
+    - department: "music"
+      role: "Incidental music by"
       name: "Robert Lindsey Nassif"
       person_id: "94429"
     - department: "writing"
@@ -230,6 +240,14 @@ people:
       person_id: "15114"
     - department: "writing"
       role: "Playwright"
+      name: "Carol Burnett"
+      person_id: "14680"
+    - department: "writing"
+      role: "Writer"
+      name: "Carrie Hamilton"
+      person_id: "15114"
+    - department: "writing"
+      role: "Writer"
       name: "Carol Burnett"
       person_id: "14680"
     - department: "direction"
@@ -304,6 +322,30 @@ people:
       role: "Assistant Scenic Design"
       name: "Hector Fernandez"
       person_id: "44904"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Hector Fernandez"
+      person_id: "44904"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -323,6 +365,9 @@ people:
     - role: "Associate Producer"
       name: "Ostar Productions"
       person_id: "86294"
+    - role: "Associate Producer"
+      name: "OSTAR Enterprises"
+      person_id: "85635"
   crew:
     - role: "associate general manager"
       name: "Aaron Lustbader"
@@ -390,6 +435,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Leiner"
+      person_id: "76726"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -594,6 +651,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dixie; Nanny | Lucy Martin | Understudy/Swing |
 | Jody | Christian Kohn | Understudy/Swing |
 | Louise | Leslie C Hendrix | Understudy/Swing |
+| Louise | Leslie Hendrix | Understudy/Swing |
 | Malcolm | Evan Daves | Understudy/Swing |
 
 ## Cast Replacements
@@ -609,6 +667,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Robert Lindsey Nassif |
+| Incidental music by | Robert Lindsey Nassif |
 | composer (incidental music) | Robert Lindsey Nassif |
 
 ## Direction and Choreography
@@ -624,11 +683,16 @@ No guest appearances recorded.
 | Assistant Scenic Design | Hector Fernandez |
 | Associate Costume Design | Cherie Trotter |
 | Associate Lighting Design | Burke J Wilmore |
+| Associate Scenic Design | Hector Fernandez |
 | Associate Sound Design | Christopher Cronin |
 | Costume Design | Judith Dolan |
+| Costume Designer | Judith Dolan |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | Walt Spangler |
+| Scenic Designer | Walt Spangler |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | associate costume designer | Cherie Trotter |
 | associate lighting designer | Burke J Wilmore |
 | associate scenic designer | Hector Fernandez |
@@ -642,7 +706,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Ostar Productions |
+| Associate Producer | OSTAR Enterprises, Ostar Productions |
 | Producer | Arielle Tepper, Harold Prince |
 | associate producer | OSTAR Enterprises |
 | producer | Harold Prince |
@@ -652,14 +716,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Matthew Leiner |
 | Associate General Manager | Aaron Lustbader |
 | Casting | Mark Simon |
 | Company Manager | Lane Marsh |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Press Representative | Rob Finn, Wayne Wolfe |
+| Marketing | HHC Marketing, Hugh Hysell Communications |
+| Press Representative | Barlow Hartman Public Relations, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Lisa Dawn Cave |
 | Stage Manager | Brian Meister, Matthew Leiner |
 | advertising | Inc. Spotco |
@@ -737,5 +802,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hollywood Arms (play)](https://en.wikipedia.org/wiki/Hollywood_Arms_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/hollywood-arms-13416): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

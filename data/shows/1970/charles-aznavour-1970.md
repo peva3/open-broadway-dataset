@@ -53,6 +53,10 @@ people:
       role: "Musical Director"
       name: "Henri Byrs"
       person_id: "45895"
+    - department: "music"
+      role: "Conductor"
+      name: "Henri Byrs"
+      person_id: "45895"
   producers:
     - role: "producer (in association with)"
       name: "Albert I Fill"
@@ -88,6 +92,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra:
     - instrument: "trumpet and fleugelhorn"
       performer: "Alan Rubin"
@@ -255,6 +262,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Henri Byrs |
 | Musical Director | Henri Byrs |
 | composer (additional music) | J Plante |
 | conductor | Henri Byrs |
@@ -279,7 +287,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | General Manager | Sherman Gross |
 | General Press Representative | Frank Goodman, Les Schecter |
 | advertising | Fred Golden |
@@ -351,3 +359,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/charles-aznavour-3320): opening-night credits, orchestra and understudies.

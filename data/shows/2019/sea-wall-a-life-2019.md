@@ -70,6 +70,10 @@ people:
       role: "Playwright"
       name: "Nick Payne"
       person_id: "84696"
+    - department: "writing"
+      role: "Writer"
+      name: "Simon Stephens"
+      person_id: "100306"
     - department: "direction"
       role: "director"
       name: "Carrie Cracknell"
@@ -158,6 +162,50 @@ people:
       role: "Associate Sound Designer"
       name: "Alex Neumann"
       person_id: "2527"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Laura Jellinek"
+      person_id: "64939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Christopher Peterson"
+      person_id: "pbp-christopherpeterson"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Guy Hoare"
+      person_id: "42341"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Luke Halls"
+      person_id: "70164"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Catherine A. McCrea"
+      person_id: "pbp-catherineamccrea"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Blake Manns"
+      person_id: "pbp-blakemanns"
   producers:
     - role: "Producer"
       name: "Nine Stories"
@@ -213,6 +261,42 @@ people:
     - role: "Producer"
       name: "The Public Theater"
       person_id: "103884"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
+    - role: "Producer"
+      name: "Seaview Productions"
+      person_id: "ibdbp-seaviewproductions"
+    - role: "Producer"
+      name: "LFG Theatrical"
+      person_id: "pbp-lfgtheatrical"
+    - role: "Producer"
+      name: "Audible"
+      person_id: "pbp-audible"
+    - role: "Producer"
+      name: "Gavin Kalin Productions"
+      person_id: "pbp-gavinkalinproductions"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "Jacob Langfelder"
+      person_id: "pbp-jacoblangfelder"
+    - role: "Producer"
+      name: "Brian Moreland"
+      person_id: "ibdbp-brianmoreland"
+    - role: "Producer"
+      name: "Roth-Manella Productions"
+      person_id: "pbp-rothmanellaproductions"
+    - role: "Producer"
+      name: "Salman Vienn Al-Rashid Friends"
+      person_id: "pbp-salmanviennalrashidfriends"
+    - role: "Producer"
+      name: "SLS Theatricals"
+      person_id: "ibdbp-slstheatricals"
+    - role: "Producer"
+      name: "Teresa Tsai"
+      person_id: "pbp-teresatsai"
   crew:
     - role: "Production Stage Manager"
       name: "Peter Lawrence"
@@ -241,6 +325,18 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -465,10 +561,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -538,15 +634,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Daniel Walker |
 | Associate Lighting Designer | Daniel L. Walker |
+| Associate Projection Design | Blake Manns |
 | Associate Projection Designer | Blake Manns |
+| Associate Scenic Design | Catherine A. McCrea, Grace Laubacher |
 | Associate Scenic Designer | Catherine A. McCrea, Grace Laubacher |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Costume Design | Christopher Peterson, Kaye Voyce |
+| Costume Designer | Christopher Peterson, Kaye Voyce |
 | Lighting Design | Guy Hoare |
+| Lighting Designer | Guy Hoare |
 | Projection Design | Luke Halls |
+| Projection Designer | Luke Halls |
 | Scenic Design | Lee Jellinek |
+| Scenic Designer | Laura Jellinek |
 | Sound Design | Daniel Kluger |
+| Sound Designer | Daniel Kluger |
 | costume designer | Kaye Voyce |
 | lighting designer | Guy Hoare |
 | scenic designer | Laura Jellinek |
@@ -557,7 +662,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Audible, Brian Anthony Moreland, Dunetz Restieri Productions, Gavin Kalin Productions, Glass Half Full Productions, Jacob Langfelder, Jane and Mark Wilf, LFG Theatrical, Morwin Schmookler, Roth-Manella Productions, SLSM Theatricals, Salman Vienn Al-Rashid Friends, Teresa Tsai |
-| Producer | ATG Entertainment, Benjamin Lowy Productions, Nine Stories, Seaview, The Public Theater |
+| Producer | ATG Entertainment, Ambassador Theatre Group, Audible, Benjamin Lowy Productions, Brian Moreland, Gavin Kalin Productions, Glass Half Full Productions, Jacob Langfelder, LFG Theatrical, Nine Stories, Roth-Manella Productions, SLS Theatricals, Salman Vienn Al-Rashid Friends, Seaview, Seaview Productions, Teresa Tsai, The Public Theater |
 
 ## Stage Crew
 
@@ -565,8 +670,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | AKA |
 | Company Manager | Katie Pope |
+| General Manager | Aaron Lustbader, Foresight Theatrical |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, Rick Miramontez |
+| Press Representative | Aaron Meier, Alana Karpoff, Briana Sanchez, DKC/O&M, Rick Miramontez |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Peter Lawrence |
 | Stage Manager | Kate Croasdale |
 
@@ -641,6 +748,7 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sea-wall-a-life-522289): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

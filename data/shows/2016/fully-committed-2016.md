@@ -56,6 +56,10 @@ people:
       role: "Playwright"
       name: "Becky Mode"
       person_id: "8986"
+    - department: "writing"
+      role: "Writer"
+      name: "Becky Mode"
+      person_id: "8986"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -116,6 +120,38 @@ people:
       role: "Associate Sound Designer"
       name: "Matthew Hubbs"
       person_id: "76708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Darron L West"
+      person_id: "21339"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Matt Hubbs"
+      person_id: "76591"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -175,6 +211,27 @@ people:
     - role: "Advertising & Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Company Manager"
+      name: "Ashley Berman"
+      person_id: "7467"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website & Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -413,13 +470,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Wilburn Bonnell |
 | Associate Lighting Designer | Wilburn Bonnell |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design | Charles Coes, Matt Hubbs |
 | Associate Sound Designer | Charles Coes, Matthew Hubbs |
 | Costume Design | Sarah Laux |
+| Costume Designer | Sarah Laux |
 | Lighting Design | Ben Stanton |
+| Lighting Designer | Ben Stanton |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Darron L West |
+| Sound Designer | Darron L West |
 | costume designer | Sarah Laux |
 | lighting designer | Ben Stanton |
 | scenic designer | Derek McLane |
@@ -436,14 +500,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Production Manager | Michael Gurdo |
 | Associate General Manager | Danielle Karliner Naish |
+| Company Manager | Ashley Berman |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Jeffrey Fauver, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Production Manager | Juniper Street Productions |
 | Production Properties Supervisor | Mike Pilipski |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Michael Rico Cohen |
+| Website & Interactive Marketing | SPOTCo, Inc. |
 | general manager | 321 Theatrical Management |
 
 ## Orchestra
@@ -513,5 +583,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/fully-committed-lyceum-theatre-vault-0000014150): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fully-committed-503772): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

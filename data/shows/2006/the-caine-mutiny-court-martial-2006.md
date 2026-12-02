@@ -244,6 +244,10 @@ people:
       role: "Playwright"
       name: "Herman Wouk"
       person_id: "46857"
+    - department: "writing"
+      role: "Writer"
+      name: "Herman Wouk"
+      person_id: "46857"
     - department: "direction"
       role: "assistant director"
       name: "Jamibeth Margolis"
@@ -328,6 +332,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Julie Pittman"
       person_id: "61231"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Phillip Peglow"
+      person_id: "89928"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Julie Pittman"
+      person_id: "61231"
   producers:
     - role: "assistant producer"
       name: "Alana Karpoff"
@@ -365,6 +409,9 @@ people:
     - role: "Producer"
       name: "Barry Weisbord"
       person_id: "8607"
+    - role: "Producer"
+      name: "Terry E Schnuck"
+      person_id: "103533"
   crew:
     - role: "general manager"
       name: "Albert Poland"
@@ -422,7 +469,7 @@ people:
       person_id: "48451"
     - role: "Press Representative"
       name: "Adam Farabee"
-      person_id: "pbp-adamfarabee"
+      person_id: "ibdbp-adamfarabee"
     - role: "Press Representative"
       name: "Alana Karpoff"
       person_id: "1973"
@@ -435,6 +482,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Associate Press Representative"
+      name: "Adam Farabee"
+      person_id: "ibdbp-adamfarabee"
+    - role: "Associate Press Representative"
+      name: "Eric Sanders"
+      person_id: "31241"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -641,10 +703,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -744,14 +806,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Thomas M Beall |
 | Assistant Costume Designer | Thomas M Beall |
+| Assistant Lighting Design | John Viesta, Philip Rosenberg |
 | Assistant Lighting Designer | John Viesta, Philip S Rosenberg |
+| Assistant Scenic Design | Eric Renschler |
 | Assistant Set Designer | Eric Renschler |
+| Assistant Sound Design | Julie Pittman, Phillip Peglow |
 | Assistant Sound Designer | Julie Pittman, Phillip Peglow |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant costume designer | Thomas M Beall |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Eric Renschler |
@@ -765,7 +835,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Alana Karpoff |
-| Producer | Barry Weisbord, Debra Black, Jeffrey Richards, Jerry Frankel, Roger Berlind, Ronald Frankel, Sheldon Stein, Terry Schnuck |
+| Producer | Barry Weisbord, Debra Black, Jeffrey Richards, Jerry Frankel, Roger Berlind, Ronald Frankel, Sheldon Stein, Terry E Schnuck, Terry Schnuck |
 | assistant producer | Alana Karpoff |
 | producer | Barry Weisbord |
 | producer (in association with) | Roy Furman |
@@ -774,14 +844,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Lisa Dawn Cave |
+| Associate Press Representative | Adam Farabee, Eric Sanders |
 | Casting | Amy Schecter, Paul Hardt, Stuart Howard |
 | Company Manager | Bruce Klinger |
 | General Manager | Albert Poland |
 | General Press Representative | Irene Gandy, Jeffrey Richards Associates |
 | Marketing | Brothers and Sisters Marketing, Irene Gandy |
 | Press Representative | Adam Farabee, Alana Karpoff, Eric Sanders |
-| Production Stage Manager | Steven Beckler |
+| Production Stage Manager | Steve Beckler, Steven Beckler |
 | Stage Manager | Lisa Dawn Cave |
 | advertising | Inc. Spotco |
 | assistant stage manager | Lisa Dawn Cave |
@@ -859,6 +931,7 @@ The action takes place in The General Court-Martial Room of the Twelfth Naval Di
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-caine-mutiny-court-martial-395623): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

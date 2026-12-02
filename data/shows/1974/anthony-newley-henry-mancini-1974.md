@@ -76,6 +76,26 @@ people:
       role: "Sound Design"
       name: "Pat Barso"
       person_id: "pbp-patbarso"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jerry Grollnek"
+      person_id: "54937"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Barso"
+      person_id: "pbp-patbarso"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jerry Grollnek"
+      person_id: "54937"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Pat Barso"
+      person_id: "pbp-patbarso"
+    - department: "design"
+      role: "Uris Theatre Lighting Designed by"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
       name: "The Nederlander Organization"
@@ -227,8 +247,11 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jerry Grollnek, Pat Barso |
+| Lighting Designer | Jerry Grollnek, Pat Barso |
 | Sound Design | Jerry Grollnek, Pat Barso |
+| Sound Designer | Jerry Grollnek, Pat Barso |
 | Uris Theatre Lighting Design | Jane Reisman |
+| Uris Theatre Lighting Designed by | Jane Reisman |
 | lighting designer | Jerry Grollnek |
 
 ## Producing and Management
@@ -300,3 +323,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/anthony-newley-henry-mancini-3486): opening-night credits, orchestra and understudies.

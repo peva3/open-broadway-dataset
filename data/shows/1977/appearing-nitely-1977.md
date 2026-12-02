@@ -86,6 +86,10 @@ people:
       role: "Choreographer"
       name: "George Boyd"
       person_id: "38409"
+    - department: "direction"
+      role: "Director"
+      name: "George Boyd"
+      person_id: "38409"
     - department: "design"
       role: "lighting designer"
       name: "Daniel Edwin Adams"
@@ -102,6 +106,18 @@ people:
       role: "Lighting Design"
       name: "Daniel Adams"
       person_id: "pbp-danieladams"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Allen Highfill"
+      person_id: "49244"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Daniel Adams"
+      person_id: "pbp-danieladams"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
       name: "Ron Delsener"
@@ -109,6 +125,9 @@ people:
     - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
+    - role: "Associate Producer"
+      name: "George Boyd"
+      person_id: "38409"
   crew:
     - role: "press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -231,7 +250,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | George Boyd |
-| Director | Jane Wagner, Lily Tomlin |
+| Director | George Boyd, Jane Wagner, Lily Tomlin |
 | choreographer | George Boyd |
 | director | Jane Wagner |
 
@@ -240,7 +259,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Allen Highfill |
+| Costume Designer | J Allen Highfill |
 | Lighting Design | Daniel Adams |
+| Lighting Designer | Daniel Adams |
+| Sound Designer | Jack Mann |
 | costume designer | J Allen Highfill |
 | lighting designer | Daniel Edwin Adams |
 
@@ -248,6 +270,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | George Boyd |
 | Producer | Ron Delsener |
 | producer | Ron Delsener |
 
@@ -298,3 +321,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/appearing-nitely-3903): opening-night credits, orchestra and understudies.

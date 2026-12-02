@@ -367,6 +367,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Taeler Cyrus"
+      person_id: "102927"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Elizabeth Earley"
@@ -482,6 +489,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Barnaby Tucker"
+      performer: "Jess LeProtto"
+      person_id: "55081"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Hernandez"
+      person_id: "pbp-stephenhernandez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nathan Keen"
+      person_id: "pbp-nathankeen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah Meahl"
+      person_id: "98772"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jacob Keith Watson"
+      person_id: "50882"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Travis Waldschmidt"
+      person_id: "106107"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Haley Fish"
+      person_id: "42964"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper"
+      performer: "Giovanni Bonaventura"
+      person_id: "pbp-giovannibonaventura"
+      covers: null
+      start: null
+      end: null
+    - character: "Ernestina, Dolly Gallagher Levi, Mrs. Rose"
+      performer: "Carmen Ruby Floyd"
+      person_id: "14643"
+      covers: null
+      start: null
+      end: null
+    - character: "Ambrose Kemper"
+      performer: "Ryan Worsing"
+      person_id: "97573"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Kristen Beth Williams"
+      person_id: "64129"
+      covers: null
+      start: null
+      end: null
+    - character: "Minnie Fay, Ermengarde"
+      performer: "Maria Briggs"
+      person_id: "pbp-mariabriggs"
+      covers: null
+      start: null
+      end: null
+    - character: "Irene Molloy"
+      performer: "Maddy Apple"
+      person_id: "pbp-maddyapple"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -533,6 +618,30 @@ people:
       role: "Orchestration"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Don Pippin"
+      person_id: "24069"
+    - department: "music"
+      role: "Musical Director"
+      name: "Andy Einhorn"
+      person_id: "4862"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Andy Einhorn"
+      person_id: "4862"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
@@ -541,6 +650,10 @@ people:
       role: "source material (based on play)"
       name: "Thornton Wilder"
       person_id: "104851"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
@@ -573,6 +686,14 @@ people:
       role: "Assistant Choreographer"
       name: "Jason A. Sparks"
       person_id: "pbp-jasonasparks"
+    - department: "direction"
+      role: "Original Production Directed and Choreographed by"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jason Sparks"
+      person_id: "53191"
     - department: "design"
       role: "hair, wigs and makeup design"
       name: "Campbell Young Associates"
@@ -637,6 +758,58 @@ people:
       role: "Ms. Midler's Makeup Design"
       name: "Oslyn Holder"
       person_id: "86286"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Evan Adamson"
+      person_id: "pbp-evanadamson"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Coby Chasman-Beck"
+      person_id: "ibdbp-cobychasmanbeck"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -740,6 +913,15 @@ people:
     - role: "Associate Producer"
       name: "Tom Ishizuka"
       person_id: "pbp-tomishizuka"
+    - role: "Producer"
+      name: "Universal Stage Productions"
+      person_id: "106440"
+    - role: "Producer"
+      name: "The John Gore Organization"
+      person_id: "ibdbp-thejohngoreorganization"
+    - role: "Producer"
+      name: "Jay Alix & Una Jackman"
+      person_id: "ibdbp-jayalixunajackman"
   crew:
     - role: "casting"
       name: "Telsey + Company"
@@ -806,10 +988,25 @@ people:
       person_id: "pbp-matthewtroillett"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Aaron Meier"
       person_id: "491"
+    - role: "General Manager"
+      name: "Joey+Parnes+Productions"
+      person_id: "56666"
+    - role: "Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "Justin Hornback"
@@ -926,6 +1123,18 @@ people:
     - instrument: "Cello"
       performer: "Michael Haas"
       person_id: "pbp-michaelhaas"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Steve Kenyon"
+      person_id: "101534"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Alden C. Banta"
+      person_id: "ibdbp-aldencbanta"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Joseph Barati"
+      person_id: "ibdbp-josephbarati"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1979,10 +2188,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2025,6 +2234,7 @@ No pre-Broadway engagement recorded.
 | Court Clerk; Ensemble | Justin Bowen |
 | Dolly Gallagher Levi | Bette Midler |
 | Ensemble | Stephen Hanna |
+| Ensemble | Taeler Cyrus |
 | Ensemble | Taeler Elyse Cyrus |
 | Ensemble | Blake Hammond |
 | Ensemble | Branch Woodman |
@@ -2073,8 +2283,11 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ambrose Kemper | Ryan Worsing | Understudy/Swing |
+| Ambrose Kemper | Giovanni Bonaventura | Understudy/Swing |
 | Ambrose Kemper; Barnaby Tucker | Justin Bowen | Understudy/Swing |
 | Ambrose Kemper; Cornelius Hackl | Nathan Madden | Understudy/Swing |
+| Barnaby Tucker | Jess LeProtto | Understudy/Swing |
 | Barnaby Tucker | Michael Hartung | Understudy/Swing |
 | Cornelius Hackl | Christian Dante White | Understudy/Swing |
 | Dolly Gallagher Levi | Linda Mugleston | Understudy/Swing |
@@ -2082,16 +2295,26 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ermengarde; Minnie Fay | Amanda LaMotte | Understudy/Swing |
 | Ermengarde; Minnie Fay | Hayley Podschun | Understudy/Swing |
 | Ernestina | Cameron Adams | Understudy/Swing |
+| Ernestina, Dolly Gallagher Levi, Mrs. Rose | Carmen Ruby Floyd | Understudy/Swing |
 | Horace Vandergelder | Kevin Ligon | Understudy/Swing |
 | Horace Vandergelder | Michael McCormick | Understudy/Swing |
 | Irene Molloy | Analisa Leaming | Understudy/Swing |
+| Irene Molloy | Kristen Beth Williams | Understudy/Swing |
 | Irene Molloy | Leslie Donna Flesner | Understudy/Swing |
+| Irene Molloy | Maddy Apple | Understudy/Swing |
+| Minnie Fay, Ermengarde | Maria Briggs | Understudy/Swing |
 | Rudolph | Branch Woodman | Understudy/Swing |
 | Rudolph | Aaron Kaburick | Understudy/Swing |
 | Swing | Elizabeth Earley | Understudy/Swing |
 | Swing | Ian Liberto | Understudy/Swing |
 | Swing | Jenifer Foote | Understudy/Swing |
 | Swing | Michaeljon Slinger | Understudy/Swing |
+| Understudy/Swing | Travis Waldschmidt | Understudy/Swing |
+| Understudy/Swing | Haley Fish | Understudy/Swing |
+| Understudy/Swing | Jacob Keith Watson | Understudy/Swing |
+| Understudy/Swing | Sarah Meahl | Understudy/Swing |
+| Understudy/Swing | Nathan Keen | Understudy/Swing |
+| Understudy/Swing | Stephen Hernandez | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2131,8 +2354,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Andrew Blanco |
 | Associate Conductor | Justin Hornback, Marvin Laird |
+| Composer | Jerry Herman |
 | Conductor | Andy Einhorn, Justin Hornback |
+| Lyricist | Jerry Herman |
+| Music orchestrated by | Larry Hochman |
+| Musical Director | Andy Einhorn |
+| Musical Supervisor | Andy Einhorn |
 | Orchestration | Larry Hochman |
+| Vocal arrangements by | Don Pippin |
 | composer/lyricist (additional) | Charles Strouse |
 | dance arranger | Glen Kelly |
 | lyricist | Jerry Herman |
@@ -2144,12 +2373,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Jason A. Sparks |
+| Assistant Choreographer | Jason A. Sparks, Jason Sparks |
 | Associate Choreographer | Sara Edwards |
 | Associate Director | Stephen Edlund |
 | Choreographer | Warren Carlyle |
 | Director | Jerry Zaks |
 | Original Director and Choreographer | Gower Champion |
+| Original Production Directed and Choreographed by | Gower Champion |
 | choreographer | Warren Carlyle |
 | director | Jerry Zaks |
 
@@ -2157,17 +2387,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Scenic Design | Antje Ellermann |
 | Assistant Scenic Designer | Antje Ellermann |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Anthony Pearson |
 | Associate Lighting Designer | Anthony Pearson |
+| Associate Scenic Design | Evan Adamson, Jisun Kim |
 | Associate Scenic Designer | Evan Adamson, Jisun Kim |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
+| Costume Designer | Santo Loquasto |
+| Hair and Wig Design by | Campbell Young Associates |
 | Hair, Wigs & Make Up Design | Campbell Young Associates |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Make-up Designer | Campbell Young Associates |
 | Ms. Midler's Makeup Design | Oslyn Holder |
+| Scenic Designer | Santo Loquasto |
 | Scenic and Costume Design | Santo Loquasto |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | hair, wigs and makeup design | Campbell Young Associates |
 | lighting designer | Natasha Katz |
 | scenic and costume designer | Santo Loquasto |
@@ -2179,21 +2421,22 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Jillian Robbins, Tom Ishizuka |
 | Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Al Nocciolino, Anita Waxman, Barbara Freitag, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Independent Presenters Network, James L Nederlander, Jane Bergère, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, Terry Allen Kramer, The Araca Group, Universal Theatrical Group, Wendy Federman, William Berlind |
+| Producer | Al Nocciolino, Anita Waxman, Barbara Freitag, Daryl Roth, Eli Bush, Eric Falkenstein, Heni Koenigsberg, Independent Presenters Network, James L Nederlander, Jane Bergère, Jay Alix & Una Jackman, Jay Alix &amp; Una Jackman, John Gore Organization, John Mara, Jr. &amp; Benjamin Simpson, Len Blavatnik, Peter May, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Seth A. Goldstein, Spring Sirkin, Stephanie P McClelland, Terry Allen Kramer, The Araca Group, The John Gore Organization, Universal Stage Productions, Universal Theatrical Group, Wendy Federman, William Berlind |
 | producer | Anita Waxman |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | BLT Communications, SpotCo |
+| Advertising | BLT Communications, BLT Communications, Inc., SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Brad Broman, Celina Lam |
 | Assistant Stage Manager | Danny Maly, Kathryn L McKee, Pamela Remler |
 | Associate Company Manager | Mike McLinden |
-| Casting | Telsey + Company |
+| Casting | Craig Burns CSA, Telsey + Company |
 | Company Manager | Megan Curren |
+| General Manager | Joey+Parnes+Productions |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Andy Snyder, Bill Coyle, Marie Bshara, Matthew Troillett, Rick Miramontez, Scott Braun |
+| Press Representative | Aaron Meier, Andy Snyder, Bill Coyle, DKC/O&M, Marie Bshara, Matthew Troillett, Rick Miramontez, Scott Braun |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Laurie Goldfeder, William Joseph Barnes |
 | Stage Manager | Chris Zaccardi |
@@ -2211,8 +2454,8 @@ No guest appearances recorded.
 | Harp | Stacey Shames |
 | Keyboards | Justin Hornback, Marvin Laird |
 | Percussion | Andrew Blanco |
-| Reeds | Alden Banta, Ben Kono, Dan Block, Jay Brandford, Steven Kenyon |
-| Trombone | Dan Levine, Joe Barati, John Allred |
+| Reeds | Alden Banta, Alden C. Banta, Ben Kono, Dan Block, Jay Brandford, Steve Kenyon, Steven Kenyon |
+| Trombone | Dan Levine, Joe Barati, John Allred, Joseph Barati |
 | Trumpet | Craig Johnson, Dave Trigg, Jeremy Miloszewicz, John Chudoba, Rob Slowik |
 | Violin | Gregory Valtchev, Héctor O. Falcón, Laura Frautschi, Sarah Zun |
 
@@ -2317,6 +2560,7 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hello-dolly-vault-0000014156): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-dolly-507877): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

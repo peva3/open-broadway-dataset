@@ -130,6 +130,26 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Conductor"
+      name: "Fred Wells"
+      person_id: "36707"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -170,6 +190,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Additional Staging by"
+      name: "Pamela Sousa"
+      person_id: "86686"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Eric Price"
+      person_id: "31229"
     - department: "design"
       role: "hair designer"
       name: "Antonio Soddu"
@@ -226,6 +254,46 @@ people:
       role: "Hair Design"
       name: "Antonio Soddu"
       person_id: "6380"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Antonio Soddu"
+      person_id: "6380"
+    - department: "design"
+      role: "Assistant to the Set Designer"
+      name: "Dan Kuchar"
+      person_id: "20678"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Michele Slobin"
+      person_id: "ibdbp-micheleslobin"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Fabio Toblini"
+      person_id: "33355"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "John R Lasiter"
+      person_id: "58381"
+    - department: "design"
+      role: "Assistant to Sound Designer"
+      name: "David Shapiro"
+      person_id: "22269"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -236,6 +304,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -273,6 +344,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "woodwinds"
       performer: "Albert Regni"
@@ -317,6 +391,14 @@ people:
     - instrument: "Woodwinds"
       performer: "Albert Regni"
       person_id: "2209"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Ellison"
+      person_id: "110568"
+      chair: null
+    - instrument: "Harp"
+      performer: "Lise Nadeau"
+      person_id: "68076"
       chair: null
   replacements: []
   guest_appearances: []
@@ -478,10 +560,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -548,7 +630,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Richard Rodgers |
+| Conductor | Fred Wells |
+| Lyricist | Oscar Hammerstein II |
 | Music Orchestrations | Jonathan Tunick, Michael Gibson |
+| Music orchestrated by | Jonathan Tunick, Michael Gibson |
 | Musical Director | Fred Wells |
 | composer | Richard Rodgers |
 | conductor | Fred Wells |
@@ -560,6 +646,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Staging | Pamela Sousa |
+| Additional Staging by | Pamela Sousa |
+| Assistant to the Director | Eric Price |
 | Director | Walter Bobbie |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Marketing | David B Steffen |
@@ -574,11 +662,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Sound Designer | David Shapiro |
+| Assistant to the Costume Designer | Fabio Toblini, Michele Slobin |
+| Assistant to the Lighting Designer | John R Lasiter |
+| Assistant to the Set Designer | Dan Kuchar |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Antonio Soddu |
+| Hair Designer | Antonio Soddu |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant to sound designer | David Shapiro |
 | assistant to the costume designer | Fabio Toblini |
 | assistant to the lighting designer | John R Lasiter |
@@ -593,7 +690,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by special arrangement with) | Steve Paul |
 
@@ -604,7 +701,7 @@ No guest appearances recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | McCorkleCole Casting |
 | Company Manager | Denys Baker |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Lori M Doyle |
 | Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -618,8 +715,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Bill Ellison |
+| Bass | Bill Ellison, William Ellison |
 | Cello | Annabelle Hoffman |
+| Harp | Lise Nadeau |
 | Harpsichord | Lise Nadeau |
 | Percussion | Susan Evans |
 | Piano | Fred Wells |
@@ -698,6 +796,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Grand Night for Singing](https://en.wikipedia.org/wiki/A_Grand_Night_for_Singing) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-grand-night-for-singing-4584): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

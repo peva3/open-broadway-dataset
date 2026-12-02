@@ -520,6 +520,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Robert M Armitage"
+      person_id: "94464"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rob Ashford"
+      person_id: "93578"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      covers: null
+      start: null
+      end: null
+    - character: "King Marchan"
+      performer: "Neal Benari"
+      person_id: "84002"
+      covers: null
+      start: null
+      end: null
+    - character: "King Marchan"
+      performer: "Paul Schoeffler"
+      person_id: "87975"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -591,8 +621,36 @@ people:
       role: "Vocal Arrangements"
       name: "Ian Fraser"
       person_id: "47915"
+    - department: "music"
+      role: "Composer"
+      name: "Henry Mancini"
+      person_id: "46261"
+    - department: "music"
+      role: "Lyricist"
+      name: "Leslie Bricusse"
+      person_id: "66657"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Billy Byers"
+      person_id: "11476"
+    - department: "music"
+      role: "Dance music by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ian Fraser"
+      person_id: "47915"
     - department: "writing"
       role: "source material (based on film)"
+      name: "Blake Edwards"
+      person_id: "11711"
+    - department: "writing"
+      role: "Book Writer"
       name: "Blake Edwards"
       person_id: "11711"
     - department: "direction"
@@ -643,6 +701,10 @@ people:
       role: "Director of Promotions and Sponsorship"
       name: "Keith Hurd"
       person_id: "62987"
+    - department: "direction"
+      role: "Fight Staging by"
+      name: "BH Barry"
+      person_id: "7994"
     - department: "design"
       role: "hair designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -751,6 +813,54 @@ people:
       role: "Scenic Design"
       name: "Atkin Pace"
       person_id: "7542"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael John"
+      person_id: "78816"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Douglas Huszti"
+      person_id: "25695"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elizabeth Hope Clancy"
+      person_id: "29609"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Emma Stevenson"
+      person_id: "30909"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
   producers:
     - role: "producer (co-producer)"
       name: "Jeff Rowland"
@@ -803,6 +913,18 @@ people:
     - role: "Associate Producer"
       name: "Ogden Entertainment"
       person_id: "pbp-ogdenentertainment"
+    - role: "Producer"
+      name: "Endemol Theatre Productions, Inc."
+      person_id: "ibdbp-endemoltheatreproductionsinc"
+    - role: "Producer"
+      name: "Polygram Broadway Ventures"
+      person_id: "90327"
+    - role: "Producer"
+      name: "Metropolitan Theatrical Entertainment, Inc."
+      person_id: "ibdbp-metropolitantheatricalentertainmentinc"
+    - role: "The producers wish to dedicate this musical to the memory of"
+      name: "Henry Mancini"
+      person_id: "46261"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -876,6 +998,21 @@ people:
     - role: "Company Manager"
       name: "Bruce Klinger"
       person_id: "13200"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "National Press Representative"
+      name: "Peter Cromarty & Company"
+      person_id: "ibdbp-petercromartycompany"
+    - role: "Press Account Representative"
+      name: "Bill Klemm"
+      person_id: "11179"
+    - role: "Press Account Representative"
+      name: "Hugh Hayes"
+      person_id: "pbp-hughhayes"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "Joseph Thalken"
@@ -964,6 +1101,18 @@ people:
     - instrument: "Woodwinds"
       performer: "John Campo"
       person_id: "57068"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karen M. Karlsrud"
+      person_id: "ibdbp-karenmkarlsrud"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Hollis Burridge"
+      person_id: "47132"
+      chair: null
+    - instrument: "Accordion"
+      performer: "Charlie Giordano"
+      person_id: "17212"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1696,10 +1845,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1804,6 +1953,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Henri Labisse | Casey Nicholaw | Understudy/Swing |
 | Jazz Singer | Michael Demby Cain | Understudy/Swing |
 | King Marchan | Christopher Innvar | Understudy/Swing |
+| King Marchan | Neal Benari | Understudy/Swing |
+| King Marchan | Paul Schoeffler | Understudy/Swing |
 | Norma Cassidy | Caitlin Carter | Understudy/Swing |
 | Norma Cassidy | Roxane Barlow | Understudy/Swing |
 | Richard Di Nardo | Angelo Fraboni | Understudy/Swing |
@@ -1812,6 +1963,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Elizabeth Mozer | Understudy/Swing |
 | Swing | Mark S Hoebee | Understudy/Swing |
 | Swing | Scott Taylor | Understudy/Swing |
+| Understudy/Swing | Joanne Manning | Understudy/Swing |
+| Understudy/Swing | Rob Ashford | Understudy/Swing |
+| Understudy/Swing | Robert M Armitage | Understudy/Swing |
 | Victoria Grant | Tara O'Brien | Understudy/Swing |
 | Victoria Grant | Anne Runolfsson | Understudy/Swing |
 
@@ -1853,12 +2007,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Ethyl Will, Joseph Thalken |
+| Composer | Henry Mancini |
 | Conductor | Ian Fraser, Joseph Thalken |
 | Dance Music | David Krane |
+| Dance music by | David Krane |
 | Incidental Music | David Krane |
+| Incidental music by | David Krane |
+| Lyricist | Leslie Bricusse |
+| Music orchestrated by | Billy Byers |
 | Musical Director | Ian Fraser |
 | Orchestrations | Bill Byers |
 | Vocal Arrangements | Ian Fraser |
+| Vocal arrangements by | Ian Fraser |
 | associate conductor | Ethyl Will |
 | composer | Henry Mancini |
 | composer (additional) | Frank Wildhorn |
@@ -1878,6 +2038,7 @@ No guest appearances recorded.
 | Director | Blake Edwards |
 | Director of Promotions and Sponsorship | Keith Hurd |
 | Fight Director | BH Barry |
+| Fight Staging by | BH Barry |
 | assistant choreographer | Cynthia Onrubia |
 | assistant director | Kirsten Sanderson |
 | choreographer | Rob Marshall |
@@ -1888,16 +2049,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Costume Design | Daniele Hollywood |
-| Assistant Lighting Design | David Lander, Jeffrey Whitsett |
-| Assistant Scenic Design | Atkin Pace, David Peterson, Douglas Huszti |
+| Assistant Costume Design | Daniele Hollywood, Elizabeth Hope Clancy, Emma Stevenson |
+| Assistant Lighting Design | David J. Lander, David Lander, Jeffrey Whitsett |
+| Assistant Scenic Design | Atkin Pace, David Peterson, Douglas Huszti, Thomas Peter Sarr |
 | Assistant Sound Design | Janet Smith |
 | Associate Costume Design | Frank Krenz |
+| Associate Scenic Design | David Peterson, Douglas Huszti |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Hair Design | Michael John |
+| Hair Designer | Michael John |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | Atkin Pace, Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant costume designer | Emma Stevenson |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Thomas Peter Sarr |
@@ -1918,7 +2085,8 @@ No guest appearances recorded.
 | Associate Producer | Joop Van+Den+Ende, Ogden Entertainment, TDI Inc, Tina Vanderheyden |
 | Co-Producer | Jeff Rowland |
 | Executive Producer | Robin De Levita |
-| Producer | Blake Edwards, Edwards-Adams Theatrical Inc., Endemol Theatre Productions, John Scher, Metropolitan Entertainment Group, PolyGram Diversified Entertainment, Tony Adams |
+| Producer | Blake Edwards, Edwards-Adams Theatrical Inc., Endemol Theatre Productions, Endemol Theatre Productions, Inc., John Scher, Metropolitan Entertainment Group, Metropolitan Theatrical Entertainment, Inc., PolyGram Diversified Entertainment, Polygram Broadway Ventures, Tony Adams |
+| The producers wish to dedicate this musical to the memory of | Henry Mancini |
 | associate producer | Tina Vanderheyden |
 | executive producer | Robin De Levita |
 | producer | Polygram Broadway Ventures |
@@ -1928,13 +2096,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Carl Pasbjerg |
 | Assistant Stage Manager | Kimberly Russell, Mireya Hepner, Terrence J Witter |
 | Casting | Johnson Liff Associates |
 | Company Manager | Bruce Klinger, Erich Hamner |
-| General Manager | Niko Companies, Ltd. |
-| National Press Representative | Cromarty and Company |
+| General Manager | Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| National Press Representative | Cromarty and Company, Peter Cromarty & Company |
+| Press Account Representative | Bill Klemm, Hugh Hayes |
 | Press Representative | Bill Klemm, Hugh Hayes |
 | Production Company Manager | Alexander Holt |
 | Production Stage Manager | Arturo E Porazzi |
@@ -1953,6 +2122,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Accordion | Charlie Giordano |
 | Bass | Richard Sarpola |
 | Cello | Diane Barere |
 | Concertmaster | Dale Stuckenbruck |
@@ -1961,9 +2131,9 @@ No guest appearances recorded.
 | Keyboards | Joseph Thalken |
 | Percussion | Benjamin Herman |
 | Trombone | George Flynn, Jim Pugh |
-| Trumpet | Bud Burridge, Danny Cahn, John Frosk |
+| Trumpet | Bud Burridge, Danny Cahn, Hollis Burridge, John Frosk |
 | Viola | Anne-Marie Bedney, Richard Spencer |
-| Violin | Karen Karlsrud, Karl Kawahara, Rebekah Johnson |
+| Violin | Karen Karlsrud, Karen M. Karlsrud, Karl Kawahara, Rebekah Johnson |
 | Woodwinds | Albert Regni, Dan Wieloszynski, Edward Joffe, John Campo, Kenneth Dybisz |
 
 ## Other Credits
@@ -2049,6 +2219,7 @@ Back in Chicago, Norma is performing in a night club (Chicago, Illinois). She in
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Victor/Victoria (musical)](https://en.wikipedia.org/wiki/Victor/Victoria_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/victor-victoria-marquis-theatre-vault-0000008190): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/victor-victoria-4310): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

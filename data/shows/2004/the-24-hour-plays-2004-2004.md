@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marcus \"South of the Border\""
+      performer: "muMs"
+      person_id: "ibdbp-mums"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -447,6 +454,7 @@ No pre-Broadway engagement recorded.
 | Jesse | Justin Long |
 | Joyce | Rachel Dratch |
 | Marcus | muMs da Schemer |
+| Marcus "South of the Border" | muMs |
 | Maria | Maria Bello |
 | Marlon | Alan Tudyk |
 | Maylene | Anna Paquin |
@@ -551,3 +559,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-24-hour-plays-2004-389668): opening-night credits, orchestra and understudies.

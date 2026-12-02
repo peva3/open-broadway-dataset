@@ -446,6 +446,14 @@ people:
       role: "Playwright"
       name: "Robert E Lee"
       person_id: "94027"
+    - department: "writing"
+      role: "Writer"
+      name: "Jerome Lawrence"
+      person_id: "54819"
+    - department: "writing"
+      role: "Writer"
+      name: "Robert E Lee"
+      person_id: "94027"
     - department: "direction"
       role: "director"
       name: "Doug Hughes"
@@ -526,6 +534,30 @@ people:
       role: "Associate Sound Design"
       name: "Jill Bc Du Boff"
       person_id: "55367"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
   producers:
     - role: "producer"
       name: "Daryl Roth"
@@ -572,6 +604,21 @@ people:
     - role: "Associate Producer"
       name: "Judith Resnick"
       person_id: "60725"
+    - role: "Producer"
+      name: "Boyett Ostar Productions"
+      person_id: "12551"
+    - role: "Producer"
+      name: "Jon Avnet/Ralph Guild"
+      person_id: "ibdbp-jonavnetralphguild"
+    - role: "Producer"
+      name: "Debra Black/Daryl Roth"
+      person_id: "ibdbp-debrablackdarylroth"
+    - role: "Producer"
+      name: "Bill Rollnick/Nancy Ellison Rollnick"
+      person_id: "ibdbp-billrollnicknancyellisonrollnick"
+    - role: "Producer"
+      name: "Stephanie McClelland"
+      person_id: "ibdbp-stephaniemcclelland"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -636,6 +683,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Colleen Houlehen"
+      person_id: "ibdbp-colleenhoulehen"
+    - role: "Production Manager"
+      name: "Jackie Prats"
+      person_id: "ibdbp-jackieprats"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -922,10 +981,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1056,12 +1115,17 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Costume Design | Matthew Pachtman |
 | Associate Lighting Design | Michael O'Connor |
-| Associate Scenic Design | Jenny Sawyers |
+| Associate Scenic Design | Jenny B Sawyers, Jenny Sawyers |
 | Associate Sound Design | Jill Bc Du Boff |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | David Van+Tieghem |
+| Sound Designer | David Van+Tieghem |
 | Wig Design | Paul Huntley |
 | associate costume designer | Matthew Pachtman |
 | associate lighting designer | Michael O'Connor |
@@ -1076,7 +1140,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Judith Resnick |
-| Producer | Bill Rollnick, Bob Boyett, Daryl Roth, Debra Black, Jon Avnet, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Ralph Guild, Roy Furman, Stephanie P McClelland, The Shubert Organization |
+| Producer | Bill Rollnick, Bill Rollnick/Nancy Ellison Rollnick, Bob Boyett, Boyett Ostar Productions, Daryl Roth, Debra Black, Debra Black/Daryl Roth, Jon Avnet, Jon Avnet/Ralph Guild, Lawrence Horowitz, Nancy Ellison Rollnick, Ostar Productions, Ralph Guild, Roy Furman, Stephanie McClelland, Stephanie P McClelland, The Shubert Organization |
 | associate producer | Judith Resnick |
 | producer | Daryl Roth |
 
@@ -1084,14 +1148,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Gregg Arst |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | HHC Marketing |
-| Press Representative | Adrian Bryan Brown, Danielle Crinnion, Jackie Green |
-| Production Manager | Tech Production Services, Inc. |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Danielle Crinnion, Jackie Green |
+| Production Manager | Colleen Houlehen, Jackie Prats, Tech Production Services, Inc. |
 | Production Stage Manager | Michael Brunner |
 | Stage Manager | Barclay Stiff |
 | advertising | Inc. Serino Coyne |
@@ -1177,6 +1241,7 @@ Feel the heat of the courtroom in the sizzling American classic Inherit the Wind
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/inherit-the-wind-lyceum-theatre-vault-0000007084): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/inherit-the-wind-452232): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

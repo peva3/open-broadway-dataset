@@ -537,6 +537,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Shena Carney"
+      performer: "Holly Gould"
+      person_id: "47146"
+      covers: null
+      start: null
+      end: null
+    - character: "Mercy Carney, Honor Carney, Nunu (Nuala"
+      performer: "Ava Briglia"
+      person_id: "pbp-avabriglia"
+      covers: null
+      start: null
+      end: null
+    - character: "Uncle Patrick Carney, Father Horrigan, Muldoon"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      covers: null
+      start: null
+      end: null
+    - character: "Quinn Carney"
+      performer: "Graham Winton"
+      person_id: "41791"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -554,6 +578,10 @@ people:
       person_id: "55353"
     - department: "writing"
       role: "Playwright"
+      name: "Jez Butterworth"
+      person_id: "55353"
+    - department: "writing"
+      role: "Writer"
       name: "Jez Butterworth"
       person_id: "55353"
     - department: "direction"
@@ -596,6 +624,18 @@ people:
       role: "US Fight Director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - department: "direction"
+      role: "US Casting Director and Infant Casting"
+      name: "Jillian Cimini, C.S.A."
+      person_id: "ibdbp-jillianciminicsa"
+    - department: "direction"
+      role: "UK Casting Director"
+      name: "Amy Ball CDG"
+      person_id: "ibdbp-amyballcdg"
     - department: "design"
       role: "hair, wig, and make-up designer"
       name: "Campbell Young Associates"
@@ -650,6 +690,58 @@ people:
       person_id: "pbp-autograph"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nick Powell"
+      person_id: "84699"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Ben Davies"
+      person_id: "pbp-bendavies"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rachel E. Cleary"
+      person_id: "pbp-rachelecleary"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Avgoustos Psillas"
+      person_id: "pbp-avgoustospsillas"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Clare Wasserman"
+      person_id: "ibdbp-clarewasserman"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Joshua Reid"
       person_id: "60369"
   producers:
@@ -725,6 +817,12 @@ people:
     - role: "Associate Producer"
       name: "Thomas Swayne"
       person_id: "pbp-thomasswayne"
+    - role: "Producer"
+      name: "Rona Delves Broughton/William Damaschke"
+      person_id: "ibdbp-ronadelvesbroughtonwilliamdamaschke"
+    - role: "Producer"
+      name: "1001 Nights"
+      person_id: "ibdbp-1001nights"
   crew:
     - role: "uk casting"
       name: "Amy Ball"
@@ -777,6 +875,18 @@ people:
     - role: "Assistant Company Manager"
       name: "Shira Wolf"
       person_id: "pbp-shirawolf"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Infant Casting"
+      name: "Andrew Femenella, CSA"
+      person_id: "ibdbp-andrewfemenellacsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1398,10 +1508,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1511,11 +1621,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Frank Magennis | Glenn Speers | Understudy/Swing |
 | Honor Carney; Mercy Carney | Bella May Mordus | Understudy/Swing |
 | James Joseph (JJ) Carney; Michael Carney; Oisin Carney | Trevor Harrison Braun | Understudy/Swing |
+| Mercy Carney, Honor Carney, Nunu (Nuala | Ava Briglia | Understudy/Swing |
 | Nunu (Nuala) Carney | Carly Gold | Understudy/Swing |
 | Oisin Carney; Diarmaid Corcoran; Shane Corcoran | Griffin Osborne | Understudy/Swing |
 | Quinn Carney | Dean Ashton | Understudy/Swing |
+| Quinn Carney | Graham Winton | Understudy/Swing |
 | Quinn Carney; Muldoon; Lawrence Malone | Peter Bradbury | Understudy/Swing |
+| Shena Carney | Holly Gould | Understudy/Swing |
 | Shena Carney | Hawley Gould | Understudy/Swing |
+| Uncle Patrick Carney, Father Horrigan, Muldoon | Julian Gamble | Understudy/Swing |
 | Uncle Patrick Carney; Father Horrigan; Tom Kettle | Colin McPhillamy | Understudy/Swing |
 
 ## Cast Replacements
@@ -1548,8 +1662,10 @@ No guest appearances recorded.
 | Director | Sam Mendes |
 | Resident Director | Benjamin Endsley Klein |
 | UK Casting DIrector | Amy Ball |
+| UK Casting Director | Amy Ball CDG |
 | UK Fight Director | Terry King |
-| US Casting Director | Jillian Cimini, Jim Carnahan |
+| US Casting Director | Jillian Cimini, Jim Carnahan, Jim Carnahan C.S.A. |
+| US Casting Director and Infant Casting | Jillian Cimini, C.S.A. |
 | US Fight Director | Thomas Schall |
 | director | Sam Mendes |
 
@@ -1557,14 +1673,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Clare Wasserman |
+| Assistant Sound Design | Joshua Reid |
 | Assistant Sound Designer | Joshua Reid |
+| Associate Costume Design | Nancy Palmatier |
 | Associate Costume Designer | Adrienne Clare Wasserman, Nancy Palmatier |
+| Associate Lighting Design | Rachel E. Cleary |
 | Associate Lighting Designer | Rachel E. Cleary |
+| Associate Scenic Design | Ben Davies, Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Design | Autograph, Avgoustos Psillas |
 | Associate Sound Designer | Autograph, Avgoustos Psillas |
+| Costume Designer | Rob Howell |
 | Designer | Rob Howell |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wigs, & Make-Up | Campbell Young Associates |
 | Lighting Designer | Peter Mumford |
+| Make-up Designer | Campbell Young Associates |
+| Scenic Designer | Rob Howell |
+| Sound Designer | Nick Powell |
 | U.K. Associate Designer | Ben Davies |
 | hair, wig, and make-up designer | Campbell Young Associates |
 | lighting designer | Peter Mumford |
@@ -1575,20 +1702,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Thomas Swayne |
-| Producer | 1001 Nights Productions, Burnt Umber Productions, Gavin Kalin Productions, Jamie deRoy/Catherine Adler, Kallish Weinstein Creative, Neal Street Productions, Ramin Sabi/Christopher Ketner, Richard Winkler, Ron Kastner, Rona Delves Broughton/Bill Damaschke, Ronald Frankel, Roy Furman/Benjamin Lowy, Rupert Gavin, Sam Levy/Lauren Stevens, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Starry Night Entertainment, Stephanie P McClelland, Steve Traxler, TulchinBartner Productions |
+| Producer | 1001 Nights, 1001 Nights Productions, Burnt Umber Productions, Gavin Kalin Productions, Jamie deRoy/Catherine Adler, Kallish Weinstein Creative, Neal Street Productions, Ramin Sabi/Christopher Ketner, Richard Winkler, Ron Kastner, Rona Delves Broughton/Bill Damaschke, Rona Delves Broughton/William Damaschke, Ronald Frankel, Roy Furman/Benjamin Lowy, Rupert Gavin, Sam Levy/Lauren Stevens, Scott Landis, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Starry Night Entertainment, Stephanie P McClelland, Steve Traxler, TulchinBartner Productions |
 | producer | Richard Winkler |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Katie Titley, Shira Wolf |
 | Assistant Stage Manager | Shelley Miles |
 | Company Manager | Deirdre Murphy |
 | General Press Representative | Aperture Public Relations |
-| Infant Casting | Andrew Femenella |
-| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Infant Casting | Andrew Femenella, Andrew Femenella, CSA |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
 | U.K. Production Manager | Matt Towell |
@@ -1685,6 +1813,7 @@ The play is set in a farmhouse in County Armagh, Northern Ireland in 1981. It is
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ferryman (play)](https://en.wikipedia.org/wiki/The_Ferryman_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-ferryman-518068): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

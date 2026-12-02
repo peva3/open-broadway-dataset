@@ -213,6 +213,10 @@ people:
       role: "Playwright"
       name: "Tennessee Williams"
       person_id: "103405"
+    - department: "writing"
+      role: "Writer"
+      name: "Tennessee Williams"
+      person_id: "103405"
     - department: "direction"
       role: "choreographer"
       name: "Camille Brown"
@@ -299,6 +303,50 @@ people:
       person_id: "21166"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Costume Design"
       name: "Sarah Cubbage"
       person_id: "98709"
   producers:
@@ -392,10 +440,19 @@ people:
     - role: "Associate Producer"
       name: "William Nettles"
       person_id: "pbp-williamnettles"
+    - role: "Producer"
+      name: "Alia M Jones"
+      person_id: "3114"
+    - role: "Associate Producer"
+      name: "Keisha & Troy Dixon"
+      person_id: "ibdbp-keishatroydixon"
+    - role: "Associate Producer"
+      name: "Stephen Johnson"
+      person_id: "ibdbp-stephenjohnson"
   crew:
     - role: "Production Stage Manager"
-      name: "Lloyd Davis, Jr."
-      person_id: "pbp-lloyddavisjr"
+      name: "Lloyd Davis Jr."
+      person_id: "ibdbp-lloyddavisjr"
     - role: "Assistant Stage Manager"
       name: "Hilary Austin"
       person_id: "pbp-hilaryaustin"
@@ -432,6 +489,24 @@ people:
     - role: "Group Sales and Marketing"
       name: "Donna Walker-Kuhne"
       person_id: "pbp-donnawalkerkuhne"
+    - role: "Casting"
+      name: "Will Cantler, CSA"
+      person_id: "ibdbp-willcantlercsa"
+    - role: "Press Representative"
+      name: "Springer Associates PR"
+      person_id: "pbp-springerassociatespr"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Group Sales and Marketing"
+      name: "Marcia Pendelton"
+      person_id: "72182"
+    - role: "Group Sales and Marketing"
+      name: "Walk Tall Girl Productions"
+      person_id: "108793"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -617,10 +692,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -720,15 +795,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
+| Associate Costume Design | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Design | Jonathan Spencer |
 | Associate Lighting Designer | Jonathan Spencer |
+| Associate Scenic Design | Nick Francone |
 | Associate Scenic Designer | Nick Francone |
+| Associate Sound Design | Danny Erdberg, Leon Rothenberg |
 | Associate Sound Designer | Danny Erdberg, Leon Rothenberg |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Edward Pierce |
+| Lighting Designer | Edward Pierce |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | costumes designer | Paul Tazewell |
 | lighting designer | Edward Pierce |
 | set designer | Eugene Lee |
@@ -738,8 +823,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Antony Detre, Consortium Ventures, Daryl Roth, Ellen Krass, George Williams, Jacquie Lee, Jessica Isaacs, Keisha &amp; Troy Dixon, Linden Rhoads, Paulette Martin-Carter, Randolph Sturrup, Renee Hunter, Socrates Marquez, Stephen G. Johnson, Stephen Valentine, Walter White, William Nettles |
-| Producer | Alia Jones-Harvey, Anthony Lacavera, BET Networks, Bonnie Comley, Dancap Productions, Inc., Henry G. Jarecki, Linda Davila, Patricia &amp; Thomas Bransford, Simon Says Entertainment, Stephen C. Byrd, Stewart F Lane |
+| Associate Producer | Antony Detre, Consortium Ventures, Daryl Roth, Ellen Krass, George Williams, Jacquie Lee, Jessica Isaacs, Keisha & Troy Dixon, Keisha &amp; Troy Dixon, Linden Rhoads, Paulette Martin-Carter, Randolph Sturrup, Renee Hunter, Socrates Marquez, Stephen G. Johnson, Stephen Johnson, Stephen Valentine, Walter White, William Nettles |
+| Producer | Alia Jones-Harvey, Alia M Jones, Anthony Lacavera, BET Networks, Bonnie Comley, Dancap Productions, Inc., Henry G. Jarecki, Linda Davila, Patricia &amp; Thomas Bransford, Simon Says Entertainment, Stephen C. Byrd, Stewart F Lane |
 | associate producer | George Williams |
 | producer | BET Networks |
 
@@ -747,16 +832,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising and Marketing | AKA |
 | Assistant Stage Manager | Hilary Austin |
-| Casting | Telsey + Company, William Cantler |
+| Casting | Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Bruce Kagel |
 | General Manager | Roy Gabay |
 | General Press Representative | Springer Associates PR |
-| Group Sales and Marketing | Donna Walker-Kuhne, Walker International Communications Group |
+| Group Sales and Marketing | Donna Walker-Kuhne, Marcia Pendelton, Walk Tall Girl Productions, Walker International Communications Group |
 | House Props | Laura Koch |
-| Press Representative | Gary Springer, Joe Trentacosta |
-| Production Stage Manager | Lloyd Davis, Jr. |
+| Marketing | AKA |
+| Press Representative | Gary Springer, Joe Trentacosta, Springer Associates PR |
+| Production Stage Manager | Lloyd Davis Jr. |
 
 ## Orchestra
 
@@ -827,6 +914,7 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-streetcar-named-desire-491729): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

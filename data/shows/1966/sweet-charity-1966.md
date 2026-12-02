@@ -430,6 +430,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Daddy Johann Sebastian Brubeck"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      covers: null
+      start: null
+      end: null
+    - character: "Ursula"
+      performer: "Lynn Gay Lorino"
+      person_id: "70436"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosie"
+      performer: "Louise Quick"
+      person_id: "69585"
+      covers: null
+      start: null
+      end: null
+    - character: "Vittorio Vidal"
+      performer: "Michael Vita"
+      person_id: "79264"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -461,6 +485,18 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dorothy Fields"
+      person_id: "25071"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "bookwriter"
       name: "Neil Simon"
@@ -469,6 +505,10 @@ people:
       role: "source material (based on screenplay)"
       name: "Tullio Pinelli"
       person_id: "106309"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Neil Simon"
+      person_id: "84165"
     - department: "direction"
       role: "director"
       name: "Bob Fosse"
@@ -485,6 +525,10 @@ people:
       role: "Choreographer"
       name: "Bob Fosse"
       person_id: "11992"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Robert Tucker"
+      person_id: "94909"
     - department: "design"
       role: "scenic designer"
       name: "Robert Randolph"
@@ -513,6 +557,26 @@ people:
       role: "Miss Verdon's Hair"
       name: "Romaine Green"
       person_id: "95573"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Miss Verdon's Hair by"
+      name: "Romaine Green"
+      person_id: "95573"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -526,6 +590,9 @@ people:
     - role: "Associate Producer"
       name: "John Bowab"
       person_id: "56939"
+    - role: "Producer"
+      name: "Fryer, Carr & Harris Inc"
+      person_id: "ibdbp-fryercarrharrisinc"
   crew:
     - role: "press representative"
       name: "Betty Lee Hunt"
@@ -578,6 +645,12 @@ people:
     - role: "Advertising"
       name: "Fred Golden"
       person_id: "36413"
+    - role: "General Manager"
+      name: "Joseph P Harris"
+      person_id: "59899"
+    - role: "Press Assistant"
+      name: "Henry Luhrman"
+      person_id: "46248"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -850,10 +923,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -949,11 +1022,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Career Girl; Rosie | Suzanne Charny | Understudy/Swing |
 | Charity | Helen Gallagher | Understudy/Swing |
+| Daddy Johann Sebastian Brubeck | David Gold | Understudy/Swing |
 | Helene | Barbara Sharma | Understudy/Swing |
 | Nickie | Elaine Cancilla | Understudy/Swing |
 | Oscar | John Stratton | Understudy/Swing |
+| Rosie | Louise Quick | Understudy/Swing |
 | Ursula | Charlene Ryan | Understudy/Swing |
+| Ursula | Lynn Gay Lorino | Understudy/Swing |
 | Vittorio Vidal | Michael Davis | Understudy/Swing |
+| Vittorio Vidal | Michael Vita | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -984,7 +1061,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Cy Coleman |
+| Lyricist | Dorothy Fields |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Fred Werner, Jack Lee |
 | composer | Cy Coleman |
 | dance music arranger | Fred Werner |
@@ -995,6 +1075,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Robert Tucker |
 | Choreographer | Bob Fosse |
 | Director | Bob Fosse |
 | assistant to the choreographer | Robert Tucker |
@@ -1005,10 +1086,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Irene Sharaff |
+| Costume Designer | Irene Sharaff |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Robert Randolph |
+| Lighting Designer | Robert Randolph |
 | Miss Verdon's Hair | Romaine Green |
+| Miss Verdon's Hair by | Romaine Green |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | hair designer | Ronald De Mann |
 | scenic designer | Robert Randolph |
 
@@ -1017,7 +1103,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | John Bowab |
-| Producer | Fryer Carr &amp; Harris Inc |
+| Producer | Fryer Carr &amp; Harris Inc, Fryer, Carr & Harris Inc |
 | associate producer | John Bowab |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1028,7 +1114,8 @@ No guest appearances recorded.
 | Advertising | Fred Golden |
 | Associate Press Representative | Fred Weterick |
 | Company Manager | Sam Pagliaro |
-| General Manager | Joseph Harris |
+| General Manager | Joseph Harris, Joseph P Harris |
+| Press Assistant | Henry Luhrman |
 | Press Representative | Betty Lee Hunt |
 | Production Manager | Robert Linden |
 | Stage Manager | Michael Sinclair, Nick Malekos, Paul Phillips |
@@ -1111,5 +1198,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/sweet-charity-palace-theatre-vault-0000009184): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweet-charity-3281): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

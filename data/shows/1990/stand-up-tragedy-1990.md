@@ -143,6 +143,10 @@ people:
       role: "Incidental Music"
       name: "Craig Sibley"
       person_id: "19995"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Craig Sibley"
+      person_id: "19995"
     - department: "writing"
       role: "playwright"
       name: "Bill Cain"
@@ -161,6 +165,10 @@ people:
       person_id: "95644"
     - department: "direction"
       role: "Rap Choreography"
+      name: "Charles Randolph Wright"
+      person_id: "16877"
+    - department: "direction"
+      role: "Rap Choreography by"
       name: "Charles Randolph Wright"
       person_id: "16877"
     - department: "design"
@@ -193,6 +201,22 @@ people:
       person_id: "78699"
     - department: "design"
       role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Yael Pardess"
+      person_id: "112208"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carol Brolaski"
+      person_id: "14678"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Gilliam"
+      person_id: "78699"
+    - department: "design"
+      role: "Sound Designer"
       name: "Jon Gottlieb"
       person_id: "59032"
   producers:
@@ -251,6 +275,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,6 +454,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Craig Sibley |
+| Incidental music by | Craig Sibley |
 | composer (incidental music) | Craig Sibley |
 
 ## Direction and Choreography
@@ -429,6 +463,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Ron Link |
 | Rap Choreography | Charles Randolph Wright |
+| Rap Choreography by | Charles Randolph Wright |
 | director | Ron Link |
 
 ## Design
@@ -436,9 +471,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carol Brolaski |
+| Costume Designer | Carol Brolaski |
 | Lighting Design | Michael Gilliam |
+| Lighting Designer | Michael Gilliam |
 | Scenic Design | Yael Pardess |
+| Scenic Designer | Yael Pardess |
 | Sound Design | Jon Gottlieb |
+| Sound Designer | Jon Gottlieb |
 | costume designer | Carol Brolaski |
 | lighting designer | Michael Gilliam |
 | scenic designer | Yael Pardess |
@@ -455,11 +494,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Casting | Johnson Liff Associates |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Marshall B Purdy |
 | General Manager | Brent Peek Productions |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Ruth E Sternberg |
 | advertising | Inc. Serino Coyne |
@@ -538,5 +577,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/stand-up-tragedy-4613): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -230,6 +230,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Julian"
+      performer: "Donald Barton"
+      person_id: "24173"
+      covers: null
+      start: null
+      end: null
+    - character: "Stephanie"
+      performer: "Joan Eastman"
+      person_id: "55890"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
+    - character: "Toni"
+      performer: "Betsy Durkin"
+      person_id: "pbp-betsydurkin"
+      covers: null
+      start: null
+      end: null
+    - character: "Igor"
+      performer: "Rick Lenz"
+      person_id: "93335"
+      covers: null
+      start: null
+      end: null
+    - character: "Igor"
+      performer: "Michael Norell"
+      person_id: "pbp-michaelnorell"
+      covers: null
+      start: null
+      end: null
+    - character: "Toni"
+      performer: "Susan Tyrrell"
+      person_id: "102213"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -279,6 +321,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Sound Design"
+      name: "Abe Knapp"
+      person_id: "565"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
       name: "Abe Knapp"
       person_id: "565"
   producers:
@@ -379,6 +437,9 @@ people:
     - role: "Casting"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -562,9 +623,16 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Harvey; Igor | Michael Fairman | Understudy/Swing |
+| Igor | Rick Lenz | Understudy/Swing |
+| Igor | Michael Norell | Understudy/Swing |
 | Julian | Will Gregory | Understudy/Swing |
+| Julian | Donald Barton | Understudy/Swing |
+| Julian | James Karen | Understudy/Swing |
 | Stephanie | Eileen Letchworth | Understudy/Swing |
+| Stephanie | Joan Eastman | Understudy/Swing |
+| Toni | Susan Tyrrell | Understudy/Swing |
 | Toni | Marjorie Battles | Understudy/Swing |
+| Toni | Betsy Durkin | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -598,9 +666,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Abe Knapp |
+| Sound Designer | Abe Knapp |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | Oliver Smith |
@@ -620,7 +692,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Assistant Stage Manager | Donald Barton, Michael Fairman, Michael Norell, Will Gregory |
 | Casting | Hugh Fordin, Linda Otto, Mitchell Erickson |
 | Company Manager | Vince McKnight |
@@ -693,4 +765,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cactus Flower (play)](https://en.wikipedia.org/wiki/Cactus_Flower_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/cactus-flower-royale-theatre-vault-0000010224): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cactus-flower-3271): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

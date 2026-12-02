@@ -189,6 +189,10 @@ people:
       role: "Artistic Director"
       name: "Manuel Morao"
       person_id: "71924"
+    - department: "direction"
+      role: "Director"
+      name: "Tomas Rodriquez Pantoja"
+      person_id: "105691"
     - department: "design"
       role: "scenic designer"
       name: "David Sumner"
@@ -219,6 +223,22 @@ people:
       person_id: "105630"
     - department: "design"
       role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Sumner"
+      person_id: "22329"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mercedes Muñiz"
+      person_id: "78213"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tom Sturge"
+      person_id: "105630"
+    - department: "design"
+      role: "Sound Designer"
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
@@ -262,6 +282,18 @@ people:
     - role: "Advertising"
       name: "Great Scott Advertising"
       person_id: "41864"
+    - role: "Press Representative"
+      name: "Madelon Rosen"
+      person_id: "71378"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "Don Josephson"
+      person_id: "24001"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,6 +458,7 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director | Manuel Morao |
 | Choreographer | Gitanos de Jerez |
+| Director | Tomas Rodriquez Pantoja |
 | Staging | Tomas Rodriquez Pantoja |
 | artistic director | Manuel Morao |
 | choreographer | Gitanos de Jerez |
@@ -436,9 +469,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mercedes Muñiz |
+| Costume Designer | Mercedes Muñiz |
 | Lighting Design | Tom Sturge |
+| Lighting Designer | Tom Sturge |
 | Scenic Design | David Sumner |
+| Scenic Designer | David Sumner |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Mercedes Muñiz |
 | lighting designer | Tom Sturge |
 | scenic designer | David Sumner |
@@ -456,11 +493,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Great Scott Advertising |
+| Advertising | Don Josephson, Fred Golden, Great Scott Advertising, Jon Bierman |
 | Company Manager | Lisa M Poyer |
 | General Manager for Andalucia Productions | Luis Perez |
 | General Press Representative | Max Eisen |
-| Press Representative | Madelon Rosen Solomon |
+| Press Representative | Madelon Rosen, Madelon Rosen Solomon |
 | advertising | Don Josephson |
 | company manager | Lisa M Poyer |
 | general press representative | Max Eisen |
@@ -522,4 +559,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gypsy-passion-4697): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

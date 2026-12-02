@@ -37,6 +37,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Background Singer"
+      performer: "Landon Beard"
+      person_id: "pbp-landonbeard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Background Singer"
+      performer: "Brandon Brigham"
+      person_id: "pbp-brandonbrigham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Background Singer"
+      performer: "Brian Brigham"
+      person_id: "pbp-brianbrigham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Background Singer"
+      performer: "Todd Fournier"
+      person_id: "pbp-toddfournier"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -47,6 +75,10 @@ people:
       person_id: "93656"
     - department: "music"
       role: "Music Director"
+      name: "Robby Robinson"
+      person_id: "93656"
+    - department: "music"
+      role: "Musical Director"
       name: "Robby Robinson"
       person_id: "93656"
   producers:
@@ -65,6 +97,9 @@ people:
     - role: "Producer"
       name: "Jason Stone"
       person_id: "53193"
+    - role: "Producer"
+      name: "Maximum Entertainment"
+      person_id: "ibdbp-maximumentertainment"
   crew:
     - role: "General Press Representative"
       name: "Polk &amp; Co."
@@ -81,6 +116,24 @@ people:
     - role: "Tour Press Representative"
       name: "Victoria Varela"
       person_id: "pbp-victoriavarela"
+    - role: "General Manager"
+      name: "Maximum Entertainment"
+      person_id: "ibdbp-maximumentertainment"
+    - role: "General Manager"
+      name: "Corker Group LLC"
+      person_id: "pbp-corkergroupllc"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "General Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Tour Press Representative"
+      name: "Varela Media"
+      person_id: "pbp-varelamedia"
+    - role: "Advertising & Marketing"
+      name: "Live Nation"
+      person_id: "68118"
   orchestra:
     - instrument: "Saxophone/Flute"
       performer: "Rick Keller"
@@ -113,6 +166,10 @@ people:
     - instrument: "Bass"
       performer: "Keith Hubacher"
       person_id: "pbp-keithhubacher"
+      chair: null
+    - instrument: "Trumpet, Flugel Horn"
+      performer: "Trevor Neumann"
+      person_id: "106146"
       chair: null
   replacements: []
   guest_appearances: []
@@ -207,6 +264,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Background Singer | Brandon Brigham |
+| Background Singer | Brian Brigham |
+| Background Singer | Landon Beard |
+| Background Singer | Todd Fournier |
 | Performer | Frankie Valli |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -228,6 +289,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Music Director | Robby Robinson |
+| Musical Director | Robby Robinson |
 | musical director | Robby Robinson |
 
 ## Direction and Choreography
@@ -242,16 +304,19 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Eva Price, Jason Stone, Live Nation, MEP |
+| Producer | Eva Price, Jason Stone, Live Nation, MEP, Maximum Entertainment |
 | producer | Jason Stone |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Polk &amp; Co. |
+| Advertising & Marketing | Live Nation |
+| General Manager | Corker Group LLC, Maximum Entertainment |
+| General Press Representative | Polk  Co, Polk &amp; Co. |
 | Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
-| Tour Press Representative | Victoria Varela |
+| Production Manager | Aurora Productions |
+| Tour Press Representative | Varela Media, Victoria Varela |
 
 ## Orchestra
 
@@ -264,7 +329,7 @@ No design credits recorded.
 | Percussion | Memo Acevedo |
 | Saxophone/Flute | Rick Keller |
 | Trombone | Tom "Bones" Malone |
-| Trumpet, Flugel Horn | Trevor Neuman |
+| Trumpet, Flugel Horn | Trevor Neuman, Trevor Neumann |
 
 ## Other Credits
 
@@ -325,4 +390,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/frankie-valli-and-the-four-seasons-on-broadway-509191): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

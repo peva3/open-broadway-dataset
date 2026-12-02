@@ -61,6 +61,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Livent VP and Senior Music Supervisor"
+      name: "Jeffrey Huard"
+      person_id: "54308"
     - department: "writing"
       role: "playwright"
       name: "William Luce"
@@ -93,6 +97,14 @@ people:
       role: "Production Director"
       name: "Don Finlayson"
       person_id: "23960"
+    - department: "direction"
+      role: "Production Technical Director"
+      name: "Don Finlayson"
+      person_id: "23960"
+    - department: "direction"
+      role: "Livent VP and Senior Resident Director"
+      name: "Anne Allan"
+      person_id: "pbp-anneallan"
     - department: "design"
       role: "hair designer"
       name: "Michael Kriston"
@@ -137,6 +149,38 @@ people:
       role: "Assistant Lighting Design"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Kriston"
+      person_id: "78864"
+    - department: "design"
+      role: "Associate Designer"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hyun Joo Kim"
+      person_id: "47849"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "James Schuette"
+      person_id: "52137"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer McDonnell"
+      person_id: "106053"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -205,6 +249,21 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "General Manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "Company Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Livent Sr. VP, Casting & Creative Affairs"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Casting"
+      name: "Arnold Mungioli"
+      person_id: "ibdbp-arnoldmungioli"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -473,10 +532,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -529,7 +588,9 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Livent VP and Senior Music Supervisor | Jeffrey Huard |
 
 ## Direction and Choreography
 
@@ -537,8 +598,10 @@ No music credits recorded.
 | --- | --- |
 | Assistant to the Director | Rebecca Taichman |
 | Director | Gene Saks |
+| Livent VP and Senior Resident Director | Anne Allan |
 | Production & Technical Director | Don Finlayson |
 | Production Director | Don Finlayson |
+| Production Technical Director | Don Finlayson |
 | Technical Director | Don Finlayson |
 | director | Gene Saks |
 
@@ -546,12 +609,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Design | Traci Klainer, Traci Klainer McDonnell |
+| Assistant Scenic Design | Hyun Joo Kim, James Schuette |
 | Associate Costume Design | Mitchell Bloom |
+| Associate Designer | Peter Eastman |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | Michael Kriston |
+| Hair Designer | Michael Kriston |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | associate costume designer | Mitchell Bloom |
 | associate designer | Peter Eastman |
 | costume designer | Santo Loquasto |
@@ -571,12 +640,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Associate Press Representative | Wayne Wolfe |
-| Casting | Arnold J. Mungioli, Beth Russell, Mark Simon |
-| Company Manager | Devin Keudell |
-| General Manager | Frank Scardino |
+| Casting | Arnold J. Mungioli, Arnold Mungioli, Beth Russell, Mark Simon |
+| Company Manager | David Turner, Devin Keudell |
+| General Manager | Frank P Scardino, Frank Scardino |
 | General Press Representative | Mary Bryant |
+| Livent Sr. VP, Casting & Creative Affairs | Marty Bell |
 | Livent Tour Press Representative | Eleanor Goldhar |
 | Production Stage Manager | Susan Konynenburg |
 | Stage Manager | Jim Semmelman |
@@ -650,6 +720,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/barrymore-4739): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

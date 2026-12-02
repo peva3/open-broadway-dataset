@@ -125,12 +125,20 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paddy Cunneen"
+      person_id: "86546"
     - department: "writing"
       role: "playwright"
       name: "Patrick Marber"
       person_id: "87223"
     - department: "writing"
       role: "Playwright"
+      name: "Patrick Marber"
+      person_id: "87223"
+    - department: "writing"
+      role: "Writer"
       name: "Patrick Marber"
       person_id: "87223"
     - department: "direction"
@@ -185,6 +193,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Vicki Mortimer"
+      person_id: "107102"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Ilona Somogyi"
+      person_id: "48154"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -274,6 +302,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Casting"
+      name: "Ilene Starger C.S.A."
+      person_id: "48134"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -690,10 +730,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -762,6 +802,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Paddy Cunneen |
 | composer (incidental music) | Paddy Cunneen |
 
 ## Direction and Choreography
@@ -777,12 +818,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Lighting Design | Traci Klainer |
+| Associate Costume Design | Ilona Somogyi |
 | Associate Costume Designer | Ilona Somogyi |
 | Costume Design | Vicki Mortimer |
+| Costume Designer | Vicki Mortimer |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-up Design | Thelma L. Pollard |
 | Scenic Design | Vicki Mortimer |
+| Scenic Designer | Vicki Mortimer |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
 | lighting designer | Hugh Vanstone |
 | scenic designer | Vicki Mortimer |
 | sound designer | Simon N Baker |
@@ -801,13 +847,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Ilene Starger |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Ilene Starger, Ilene Starger C.S.A. |
 | Company Manager | Sean Free |
-| General Manager | Stuart Thompson Productions |
+| General Manager | Stuart Thompson, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
 | Marketing | The Karpel Group |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, John Barlow |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, John Barlow |
 | Production Stage Manager | R Wade Jackson |
 | Stage Manager | Deirdre McCrane |
 | advertising | Inc. Spotco |
@@ -903,6 +949,7 @@ Anna goes back to Larry. Distraught, Dan confronts Larry at his office and has t
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Closer (play)](https://en.wikipedia.org/wiki/Closer_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/closer-7294): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -166,6 +166,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Albert / Kevin"
+      performer: "Brandon Dirden"
+      person_id: "12647"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,6 +181,10 @@ people:
       person_id: "13226"
     - department: "writing"
       role: "Playwright"
+      name: "Bruce Norris"
+      person_id: "13226"
+    - department: "writing"
+      role: "Writer"
       name: "Bruce Norris"
       person_id: "13226"
     - department: "direction"
@@ -243,6 +253,46 @@ people:
       person_id: "65498"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Miriam Crowe"
+      person_id: "80386"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Daniel Ostling"
+      person_id: "21030"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jessica Wegener Shay"
+      person_id: "55212"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Xavier Pierce"
+      person_id: "pbp-xavierpierce"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Leah Loukas"
+      person_id: "65503"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Miriam Crowe"
       person_id: "80386"
   producers:
@@ -334,6 +384,12 @@ people:
     - role: "Company Manager"
       name: "Carol M. Oune"
       person_id: "pbp-carolmoune"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -610,10 +666,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -670,6 +726,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Albert / Kevin | Brandon Dirden | Understudy/Swing |
 | Albert/Kevin | Brandon J Dirden | Understudy/Swing |
 | Bev/Kathy; Betsy/Lindsey | Carly Street | Understudy/Swing |
 | Francine/Lena | April Yvette Thompson | Understudy/Swing |
@@ -700,16 +757,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Miriam Crowe |
 | Assistant Lighting Designer | Miriam Crowe |
+| Associate Costume Design | Jessica Wegener Shay |
 | Associate Costume Designer | Jessica Wegener Shay |
+| Associate Hair Design | Leah Loukas |
 | Associate Hair Designer | Leah J Loukas |
+| Associate Lighting Design | Xavier Pierce |
 | Associate Lighting Designer | Xavier Pierce |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Ilona Somogyi |
+| Costume Designer | Ilona Somogyi |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Daniel Ostling |
+| Scenic Designer | Daniel Ostling |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Ilona Somogyi |
 | lighting designer | Allen Lee Hughes |
 | scenic designer | Daniel Ostling |
@@ -732,7 +799,8 @@ No music credits recorded.
 | Company Manager | Carol M. Oune, Heidi Neven |
 | General Manager | Bespoke Theatricals |
 | Marketing | Serino Coyne |
-| Press Representative | Andy Snyder, DKC/O&amp;M, Joyce Friedmann, Michael Jorgensen, Rick Miramontez, Ryan Ratelle |
+| Press Representative | Andy Snyder, DKC/O&amp;M, Joyce Friedmann, Michael Jorgensen, O+M Co, Rick Miramontez, Ryan Ratelle |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | CA Clark |
 | Stage Manager | James Latus |
 | production stage manager | CA Clark |
@@ -806,6 +874,7 @@ Hansberry's parents bought a house in the white neighborhood known as the Washin
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Clybourne Park](https://en.wikipedia.org/wiki/Clybourne_Park) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/clybourne-park-walter-kerr-theatre-vault-0000013871): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/clybourne-park-491759): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

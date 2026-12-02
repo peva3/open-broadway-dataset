@@ -735,7 +735,7 @@ people:
       person_id: "94616"
     - role: "Casting"
       name: "Geri Windsor and Associates"
-      person_id: "pbp-geriwindsorandassociates"
+      person_id: "ibdbp-geriwindsorandassociates"
     - role: "General Manager"
       name: "Philip Adler"
       person_id: "89649"
@@ -952,10 +952,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---

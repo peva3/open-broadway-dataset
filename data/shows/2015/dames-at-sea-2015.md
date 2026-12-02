@@ -159,6 +159,38 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Jim Wise"
+      person_id: "55593"
+    - department: "music"
+      role: "Lyricist"
+      name: "George Haimsohn"
+      person_id: "38856"
+    - department: "music"
+      role: "Lyricist"
+      name: "Robin Miller"
+      person_id: "95161"
+    - department: "music"
+      role: "Music Director"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "music"
+      role: "Conductor"
+      name: "Rob Berman"
+      person_id: "93584"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Haimsohn"
+      person_id: "38856"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Robin Miller"
+      person_id: "95161"
     - department: "direction"
       role: "director, choreographer"
       name: "Randy Skinner"
@@ -251,6 +283,62 @@ people:
       role: "Assistant Hair Designer"
       name: "Tommy Kurzman"
       person_id: "105742"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jason Kantrowitz"
+      person_id: "53142"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair & Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Claire Aquila"
+      person_id: "pbp-claireaquila"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Joseph S. Blaha"
+      person_id: "pbp-josephsblaha"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Projections Programmer"
+      name: "Andy Lang"
+      person_id: "ibdbp-andylang"
   producers:
     - role: "producer"
       name: "Bert Roberts"
@@ -276,6 +364,21 @@ people:
     - role: "Producer"
       name: "Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis"
       person_id: "pbp-douglasampstevenmainechrisampdawnellis"
+    - role: "Producer"
+      name: "Infinity Theatre Company-Anna Roberts Ostroff & Alan Ostroff"
+      person_id: "ibdbp-infinitytheatrecompanyannarobertsostroffalanostroff"
+    - role: "Producer"
+      name: "Martin Platt & David Elliott"
+      person_id: "ibdbp-martinplattdavidelliott"
+    - role: "Producer"
+      name: "Patricia M. Roberts & Bert C. Roberts"
+      person_id: "ibdbp-patriciamrobertsbertcroberts"
+    - role: "Producer"
+      name: "Julie Boardman/Sarahbeth Grossman"
+      person_id: "ibdbp-julieboardmansarahbethgrossman"
+    - role: "Producer"
+      name: "Douglas & Steven Maine/Chris & Dawn Ellis"
+      person_id: "ibdbp-douglasstevenmainechrisdawnellis"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -325,6 +428,21 @@ people:
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "Stage Manager"
+      name: "Jennifer Rogers"
+      person_id: "ibdbp-jenniferrogers"
+    - role: "Casting"
+      name: "Jay Binder, CSA"
+      person_id: "ibdbp-jaybindercsa"
+    - role: "Casting"
+      name: "Jason Styres, CSA"
+      person_id: "ibdbp-jasonstyrescsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Keyboard"
       performer: "David Gursky"
@@ -369,6 +487,14 @@ people:
     - instrument: "Keyboard"
       performer: "Greg Jarrett"
       person_id: "pbp-gregjarrett"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Michael Ponella"
+      person_id: "ibdbp-michaelponella"
       chair: null
   replacements: []
   guest_appearances: []
@@ -709,10 +835,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -780,10 +906,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | David Gursky, Greg Jarrett |
-| Conductor | David Gursky, Robert Berman |
-| Music Director | David Gursky, Robert Berman |
+| Composer | Jim Wise |
+| Conductor | David Gursky, Rob Berman, Robert Berman |
+| Lyricist | George Haimsohn, Robin Miller |
+| Music Director | David Gursky, Rob Berman, Robert Berman |
 | Orchestrations | Jonathan Tunick |
 | Vocal Arrangements | Robert Berman |
+| Vocal arrangements by | Rob Berman |
 | composer | Jim Wise |
 | lyricist | Robin Miller |
 | lyricist (additional) | George Haimsohn |
@@ -804,19 +933,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Joseph S. Blaha |
 | Assistant Costume Designer | Joseph S. Blaha |
+| Assistant Hair Design | Tommy Kurzman |
 | Assistant Hair Designer | Tommy Kurzman |
+| Assistant Scenic Design | Todd Potter |
 | Assistant Scenic Designer | Todd Potter |
+| Associate Costume Design | Claire Aquila |
 | Associate Costume Designer | Claire Aquila |
+| Associate Lighting Design | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
+| Associate Scenic Design | Adam Karavatakis |
 | Associate Scenic Designer | Adam Karavatakis |
-| Associate Sound Design | Walter Trarbach |
+| Associate Sound Design | Walter Trarbach, Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair & Wig Design | Tom Watson |
+| Hair & Wig Design by | Tom Watson |
 | Lighting Design | Jason Kantrowitz, Ken Billington |
+| Lighting Designer | Jason Kantrowitz, Ken Billington |
+| Projections Programmer | Andy Lang |
 | Scenic Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume design | David C Wollard |
 | lighting design | Ken Billington |
 | scenic design | Anna Louizos |
@@ -826,7 +967,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Carl Berg, Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis, Infinity Theatre Company, Julie Boardman/Sarabeth Grossman/Minerva Productions LLC, Louise H. Beard, Martin Platt &amp; David Elliott, Patricia M. Roberts &amp; Bert C. Roberts |
+| Producer | Carl Berg, Douglas & Steven Maine/Chris & Dawn Ellis, Douglas &amp; Steven Maine/Chris &amp; Dawn Ellis, Infinity Theatre Company, Infinity Theatre Company-Anna Roberts Ostroff & Alan Ostroff, Julie Boardman/Sarabeth Grossman/Minerva Productions LLC, Julie Boardman/Sarahbeth Grossman, Louise H. Beard, Martin Platt & David Elliott, Martin Platt &amp; David Elliott, Patricia M. Roberts & Bert C. Roberts, Patricia M. Roberts &amp; Bert C. Roberts |
 | producer | Bert Roberts |
 
 ## Stage Crew
@@ -836,14 +977,15 @@ No guest appearances recorded.
 | Advertising | AKA |
 | Assistant Company Manager | Laurel Hill |
 | Assistant Stage Manager | Kevin Worley |
-| Casting | Jason Styres, Jay Binder |
+| Casting | Jason Styres, Jason Styres, CSA, Jay Binder, Jay Binder, CSA |
 | Company Manager | Holli Campbell |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Kelly Stotmeister, Matt Polk, Wayne Wolfe |
+| Marketing | AKA |
+| Press Representative | Kelly Stotmeister, Matt Polk, Polk  Co, Wayne Wolfe |
 | Production Manager | Jeff Wild |
 | Production Stage Manager | Ira Mont |
-| Stage Manager | Jennifer N Rogers |
+| Stage Manager | Jennifer N Rogers, Jennifer Rogers |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
 
@@ -857,6 +999,7 @@ No guest appearances recorded.
 | Keyboard Programmer | Reed Robins, Rick Bassett |
 | Trombone | Jason Jackson |
 | Trumpet | Mike Ponella, Robert Millikan |
+| Trumpets | Michael Ponella, Robert Millikan |
 | Woodwinds | James Ercole, Ronald Jannelli |
 
 ## Other Credits
@@ -933,6 +1076,7 @@ In the early 1930s, a Broadway musical is in rehearsal. Mona Kent is its tempera
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dames at Sea](https://en.wikipedia.org/wiki/Dames_at_Sea) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dames-at-sea-501154): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -378,6 +378,138 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Wilkie Ferguson"
+      person_id: "109912"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jamie LaVerdiere"
+      person_id: "52352"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dwayne Cooper"
+      person_id: "pbp-dwaynecooper"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sasha Hutchings"
+      person_id: "98853"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dana Marie Ingraham"
+      person_id: "20801"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Marcus Paul James"
+      person_id: "72233"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brittney Johnson"
+      person_id: "13033"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Krisha Marcano"
+      person_id: "64121"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Moeisha McGill"
+      person_id: "pbp-moeishamcgill"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jaquez Andre Sims"
+      person_id: "53057"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rickey Tripp"
+      person_id: "93371"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nik Walker"
+      person_id: "84833"
+      covers: null
+      start: null
+      end: null
+    - character: "Smokey Robinson"
+      performer: "Tyler Hardwick"
+      person_id: "106345"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin Gaye"
+      performer: "Mykal Kilgore"
+      person_id: "pbp-mykalkilgore"
+      covers: null
+      start: null
+      end: null
+    - character: "Smokey Robinson"
+      performer: "Jevon McFerrin"
+      person_id: "pbp-jevonmcferrin"
+      covers: null
+      start: null
+      end: null
+    - character: "Smokey Robinson"
+      performer: "Jesse Nager"
+      person_id: "55123"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Ross"
+      performer: "Allison Semmes"
+      person_id: "3883"
+      covers: null
+      start: null
+      end: null
+    - character: "Marvin Gaye"
+      performer: "Ryan Shaw"
+      person_id: "pbp-ryanshaw"
+      covers: null
+      start: null
+      end: null
+    - character: "Diana Ross"
+      performer: "Sabrina Sloan"
+      person_id: "97742"
+      covers: null
+      start: null
+      end: null
+    - character: "Berry Gordy"
+      performer: "Dashaun Young"
+      person_id: "pbp-dashaunyoung"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -429,8 +561,40 @@ people:
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Composer"
+      name: "The Legendary Motown Catalog"
+      person_id: "ibdbp-thelegendarymotowncatalog"
+    - department: "music"
+      role: "Lyricist"
+      name: "The Legendary Motown Catalog"
+      person_id: "ibdbp-thelegendarymotowncatalog"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ethan Popp"
+      person_id: "31920"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Bryan Crook"
+      person_id: "13292"
+    - department: "music"
+      role: "Dance Music Arrangements by"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Ethan Popp"
+      person_id: "31920"
     - department: "writing"
       role: "bookwriter"
+      name: "Berry Gordy"
+      person_id: "9809"
+    - department: "writing"
+      role: "Book Writer"
       name: "Berry Gordy"
       person_id: "9809"
     - department: "direction"
@@ -629,6 +793,82 @@ people:
       role: "Assistant to the Hair Designer"
       name: "Gretchen Androsavich"
       person_id: "42058"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "ESosa"
+      person_id: "26331"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Cathy Parrott"
+      person_id: "15524"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Keith Caggiano"
+      person_id: "62966"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Elias Aguirre"
+      person_id: "29310"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Miriam Grill"
+      person_id: "pbp-miriamgrill"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sarah Muxlow"
+      person_id: "98776"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Sophia Lidz"
+      person_id: "98805"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Aileen Abercrombie"
+      person_id: "1445"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Hannelore Williams"
+      person_id: "pbp-hannelorewilliams"
   producers:
     - role: "producer"
       name: "Doug Morris"
@@ -754,6 +994,24 @@ people:
     - role: "Assistant Company Manager"
       name: "Johnny Lloyd"
       person_id: "pbp-johnnylloyd"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Casting"
+      name: "Bethany Knox C.S.A."
+      person_id: "10360"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "keyboard 2"
       performer: "Alvin Hough"
@@ -882,6 +1140,38 @@ people:
     - instrument: "Reeds"
       performer: "Michael Migliore"
       person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Alden C. Banta"
+      person_id: "ibdbp-aldencbanta"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "John Chudoba"
+      person_id: "57121"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Bruce Eidem"
+      person_id: "13161"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jason Jackson"
+      person_id: "53139"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Alvin Hough"
+      person_id: "4096"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Bobby Baxmeyer"
+      person_id: "pbp-bobbybaxmeyer"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1743,10 +2033,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1827,14 +2117,36 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Berry Gordy | Donald Webber Jr. | Understudy/Swing |
 | Berry Gordy | Julius Thomas III | Understudy/Swing |
+| Berry Gordy | Dashaun Young | Understudy/Swing |
+| Diana Ross | Allison Semmes | Understudy/Swing |
 | Diana Ross | Ariana DeBose | Understudy/Swing |
+| Diana Ross | Sabrina Sloan | Understudy/Swing |
 | Marvin Gaye | Maurice Murphy | Understudy/Swing |
+| Marvin Gaye | Mykal Kilgore | Understudy/Swing |
+| Marvin Gaye | Ryan Shaw | Understudy/Swing |
 | Partial Swing | Wilkie Ferguson III | Understudy/Swing |
+| Smokey Robinson | Tyler Hardwick | Understudy/Swing |
+| Smokey Robinson | Jesse Nager | Understudy/Swing |
 | Smokey Robinson | Nicholas Christopher | Understudy/Swing |
+| Smokey Robinson | Jevon McFerrin | Understudy/Swing |
 | Swing | Crystal Joy | Understudy/Swing |
 | Swing | Preston W. Dugger III | Understudy/Swing |
 | Swing; Diana Ross | Dionne Figgins | Understudy/Swing |
 | Swing; Smokey Robinson; Marvin Gaye | Jarran Muse | Understudy/Swing |
+| Understudy/Swing | Wilkie Ferguson | Understudy/Swing |
+| Understudy/Swing | Brittney Johnson | Understudy/Swing |
+| Understudy/Swing | Dana Marie Ingraham | Understudy/Swing |
+| Understudy/Swing | David Josefsberg | Understudy/Swing |
+| Understudy/Swing | Jamie LaVerdiere | Understudy/Swing |
+| Understudy/Swing | Jaquez Andre Sims | Understudy/Swing |
+| Understudy/Swing | Krisha Marcano | Understudy/Swing |
+| Understudy/Swing | Marcus Paul James | Understudy/Swing |
+| Understudy/Swing | Nik Walker | Understudy/Swing |
+| Understudy/Swing | Rickey Tripp | Understudy/Swing |
+| Understudy/Swing | Rod Harrelson | Understudy/Swing |
+| Understudy/Swing | Sasha Hutchings | Understudy/Swing |
+| Understudy/Swing | Dwayne Cooper | Understudy/Swing |
+| Understudy/Swing | Moeisha McGill | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1890,9 +2202,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jason Michael Webb |
+| Composer | The Legendary Motown Catalog |
 | Conductor | Joseph Joubert |
 | Dance Music Arrangements | Zane Mark |
+| Dance Music Arrangements by | Zane Mark |
+| Lyricist | The Legendary Motown Catalog |
 | Music Director | Joseph Joubert |
+| Music orchestrated by | Bryan Crook, Ethan Popp |
+| Musical Director | Joseph Joubert |
+| Musical Supervisor | Ethan Popp |
 | Orchestrations | Bryan Crook, Ethan Popp |
 | associate conductor | Jason Michael Webb |
 | dance music arranger | Zane Mark |
@@ -1918,26 +2236,42 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Aileen Abercrombie, Robert J Martin, Sarah Sophia Lidz |
 | Assistant Costume Designer | Aileen Abercrombie, Robert J Martin, Sarah Sophia Lidz |
+| Assistant Lighting Design | Ken Elliott |
 | Assistant Lighting Designer | Ken Elliott |
+| Assistant Projection Design | Hannelore Williams |
 | Assistant Projection Designer | Hannelore Williams |
+| Assistant Scenic Design | Miriam Grill, Sarah Muxlow |
 | Assistant Scenic Designer | Amanda Stephens |
 | Assistant to the Costume Designer | Will Lowry |
 | Assistant to the Hair Designer | Gretchen Androsavich |
 | Assistant to the Scenic Designer | Emily Inglis, Miriam Grill, Sarah Wreede, Stephen Edwards |
+| Associate Costume Design | Cathy Parrott |
 | Associate Costume Designer | Cathy Parrott |
+| Associate Lighting Design | Aaron Spivey |
 | Associate Lighting Designer | Aaron Spivey |
+| Associate Make-Up Design | Elias Aguirre |
 | Associate Make-Up Designer | Elias Aguirre |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Keith Caggiano |
 | Associate Sound Designer | Keith Caggiano |
 | Associate to the Hair Designer | Leah J Loukas |
 | Costume Design | Emilio Sosa |
+| Costume Designer | ESosa |
 | Hair & Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Make-Up Design | J Jared Janas |
+| Make-up Designer | J Jared Janas |
 | Projection Design | Daniel Brodie |
+| Projection Designer | Daniel Brodie |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Peter Hylenski |
+| Sound Designer | Peter Hylenski |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | Ken Elliott |
 | assistant scenic designer | Sarah Muxlow |
@@ -1967,16 +2301,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Company Manager | Johnny Lloyd |
 | Assistant Stage Manager | Amber Dickerson, Cody Renard Richard, Mary Macleod |
 | Associate Company Manager | Michelle Tamagawa |
 | Associate General Manager | David Roth, Nathan Gehan |
-| Casting | Bethany Knox, Telsey + Company |
+| Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Megan Curren, Michelle Tamagawa, Nathan Gehan |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Aperture Public Relations |
+| Marketing | SPOTCo, Inc. |
 | Marketing Outreach | Marcia Pendelton, Walk Tall Girl Productions |
-| Press Representative | Adrian Bryan Brown, Joe Perrotta, Michael Strassheim |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Joe Perrotta, Michael Strassheim |
+| Production Manager | David Benken |
 | Production Stage Manager | Julia P Jones, Mary Macleod |
 | Stage Manager | Joe Bowerman, Matthew Lacey |
 | assistant stage manager | Cody Renard Richard |
@@ -2000,13 +2338,16 @@ No guest appearances recorded.
 | Cello | Amy Ralske |
 | Drums | Buddy Williams |
 | Guitar | Bobby Baxmeyer, Kenny Brescia |
+| Guitars | Bobby Baxmeyer, Kenny Brescia |
 | Keyboard 1 | Jason Michael Webb |
-| Keyboard 2 | Alvin Hough Jr. |
+| Keyboard 2 | Alvin Hough, Alvin Hough Jr. |
 | Keyboard Programmer | Randy Cohen |
 | Percussion | Gary Seligson, Roger Squitero |
-| Reeds | Alden Banta, Jack Bashkow, Michael Migliore, Todd Groves |
+| Reeds | Alden Banta, Alden C. Banta, Jack Bashkow, Michael Migliore, Todd Groves |
 | Trombone | Bruce Eidem, Jason Jackson |
+| Trombones | Bruce Eidem, Jason Jackson |
 | Trumpet | Brian Pareschi, John Chudoba |
+| Trumpets | Brian Pareschi, John Chudoba |
 | Violin | Sean Carney |
 | Violin/Viola | Orlando Wells |
 | bass | Luico Hopper |
@@ -2147,6 +2488,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/motown-the-musical-493342): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

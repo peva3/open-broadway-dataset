@@ -242,6 +242,10 @@ people:
       role: "Adaptation"
       name: "Stephen Karam"
       person_id: "101307"
+    - department: "writing"
+      role: "Writer"
+      name: "Anton Chekhov"
+      person_id: "pbp-antonchekhov"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -290,6 +294,22 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Robert Sweibel"
+      person_id: "pbp-robertsweibel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -350,6 +370,54 @@ people:
       role: "Associate Wig Designer"
       name: "Giovanna Calabretta"
       person_id: "40659"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Robert Amodeo"
+      person_id: "93692"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Kevin Heard"
+      person_id: "pbp-kevinheard"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -360,6 +428,9 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production props"
       name: "Christine Goldman Bagwell"
@@ -412,6 +483,24 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"The Cherry Orchard\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra:
     - instrument: "Violin"
       performer: "Bryan Hernandez-Luch"
@@ -636,6 +725,10 @@ No guest appearances recorded.
 | Director of Marketing & Audience Development, Roundabout Theatre Company | Robert Sweibel |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Robert Sweibel |
+| Roundabout Founding Director | Gene Feist |
 | director | Simon Godwin |
 | fight director | Thomas Schall |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -645,17 +738,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Lauren Alvarez |
 | Assistant Scenic Designer | Lauren Alvarez |
+| Assistant Sound Design | Kevin Heard |
 | Assistant Sound Designer | Kevin Heard |
+| Associate Costume Design | Heather Lockard |
 | Associate Costume Designer | Heather Lockard |
+| Associate Lighting Design | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
+| Associate Scenic Design | Orit Jacoby Carroll |
 | Associate Set Designer | Orit Jacoby Carroll |
+| Associate Wig Design | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Make-up Designer | Robert Amodeo |
 | Makeup Designer | Robert Amodeo |
+| Scenic Designer | Scott Pask |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | costume designer | Michael Krass |
 | lighting designer | Donald Holder |
 | set designer | Scott Pask |
@@ -665,6 +770,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
@@ -673,12 +779,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Casting | Jim Carnahan |
+| "The Cherry Orchard" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Props | Christine Goldman Bagwell |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Morgan R Holbrook |
@@ -763,4 +873,5 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cherry-orchard-american-airlines-theatre-vault-0000014151): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-cherry-orchard-503847): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

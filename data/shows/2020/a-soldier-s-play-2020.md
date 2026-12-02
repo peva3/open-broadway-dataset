@@ -199,11 +199,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sergeant Vernon C. Waters"
+      performer: "Howard Overshown"
+      person_id: "47501"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "Playwright"
+      name: "Charles Fuller"
+      person_id: "pbp-charlesfuller"
+    - department: "writing"
+      role: "Writer"
       name: "Charles Fuller"
       person_id: "pbp-charlesfuller"
     - department: "direction"
@@ -250,6 +260,26 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Jill Rafson"
+      person_id: "pbp-jillrafson"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Deputy Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "lighting design"
       name: "Alan Lee Hughes"
@@ -302,6 +332,46 @@ people:
       role: "Associate Sound Designer"
       name: "Tye Hunt Fitzgerald"
       person_id: "pbp-tyehuntfitzgerald"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joshua Benghiat"
+      person_id: "pbp-joshuabenghiat"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Tye Fitzgerald"
+      person_id: "ibdbp-tyefitzgerald"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeremy Smith"
+      person_id: "pbp-jeremysmith"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Liam Mitchell"
+      person_id: "pbp-liammitchell"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Heather Stanley"
+      person_id: "pbp-heatherstanley"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -349,6 +419,24 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "'A Soldier's Play' General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "House Manager"
+      name: "Bobby Wolf"
+      person_id: "ibdbp-bobbywolf"
+    - role: "Associate House Manager"
+      name: "Zipporah Aguasvivas"
+      person_id: "ibdbp-zipporahaguasvivas"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -655,10 +743,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -725,6 +813,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Private First Class Melvin Peterson | Warner Miller | Understudy/Swing |
 | Private James Wilkie; Private C. J. Memphis | Michael Andreaus | Understudy/Swing |
 | Private Louis Henson; Captain Richard Davenport | Franklin Bongjio | Understudy/Swing |
+| Sergeant Vernon C. Waters | Howard Overshown | Understudy/Swing |
 | Sergeant Vernon C. Waters | Howard W Overshown | Understudy/Swing |
 
 ## Cast Replacements
@@ -753,21 +842,35 @@ No music credits recorded.
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Fight Choreographer | Thomas Schall |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Deputy Artistic Director | Scott Ellis |
+| Roundabout Associate Artistic Director | Jill Rafson |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | Kenny Leon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Heather Stanley |
 | Assistant Costume Designer | Heather Stanley |
+| Assistant Scenic Design | Jeremy Smith, Liam Mitchell |
 | Assistant Set Designer | Jeremy Smith, Liam Mitchell |
+| Associate Lighting Design | Joshua Benghiat |
 | Associate Lighting Designer | Joshua Benghiat |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design | Tye Fitzgerald |
 | Associate Sound Designer | Tye Hunt Fitzgerald |
 | Costume Design | Dede Ayite |
+| Costume Designer | Dede Ayite |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | costume design | Dede Ayite |
 | lighting design | Alan Lee Hughes |
 | sound design | Dan Moses Schreier |
@@ -782,15 +885,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| 'A Soldier's Play' General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Benjamin E.C. Pfister |
-| Casting | Jim Carnahan |
+| Associate House Manager | Zipporah Aguasvivas |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Kathryn McCumber |
 | Digital Marketing | Situation Interactive |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| House Manager | Bobby Wolf |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
 | Production Properties Supervisor | Matthew Frew |
 | Production Stage Manager | lark hackshaw |
 
@@ -869,6 +975,7 @@ In 1944, on a Louisiana Army base, two shots ring out. A Black sergeant is murde
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Soldier's Play](https://en.wikipedia.org/wiki/A_Soldier%27s_Play) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-soldiers-play-523872): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

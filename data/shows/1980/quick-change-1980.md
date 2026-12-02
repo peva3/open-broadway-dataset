@@ -45,6 +45,10 @@ people:
       role: "lyricist"
       name: "Bruce Belland"
       person_id: "13126"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bruce Belland"
+      person_id: "13126"
     - department: "writing"
       role: "playwright"
       name: "Roy M Rogosin"
@@ -69,6 +73,10 @@ people:
       role: "Director"
       name: "Roy M Rogosin"
       person_id: "96574"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Rogosin"
+      person_id: "96620"
     - department: "design"
       role: "scenic designer"
       name: "John Shipley"
@@ -87,6 +95,18 @@ people:
       person_id: "pbp-chrisflower"
     - department: "design"
       role: "Costume Design"
+      name: "Mary Wills"
+      person_id: "76342"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Shipley"
+      person_id: "58552"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Chris Flower"
+      person_id: "pbp-chrisflower"
+    - department: "design"
+      role: "Costume Designer"
       name: "Mary Wills"
       person_id: "76342"
   producers:
@@ -228,13 +248,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Bruce Belland |
 | lyricist | Bruce Belland |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
-| Director | Roy M Rogosin |
+| Director | Roy M Rogosin, Roy Rogosin |
 | director | Roy Rogosin |
 
 ## Design
@@ -242,7 +263,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Mary Wills |
+| Costume Designer | Mary Wills |
 | Scenic Design | Chris Flower, John Shipley |
+| Scenic Designer | Chris Flower, John Shipley |
 | costume designer | Mary Wills |
 | scenic designer | John Shipley |
 
@@ -304,3 +327,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/quick-change-3974): opening-night credits, orchestra and understudies.

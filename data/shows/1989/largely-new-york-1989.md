@@ -262,6 +262,22 @@ people:
       role: "Sound Design"
       name: "Bob Bielecki"
       person_id: "11935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rose Pederson"
+      person_id: "96206"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bob Bielecki"
+      person_id: "11935"
   producers:
     - role: "producer"
       name: "Max Weitzenhoffer"
@@ -290,6 +306,9 @@ people:
     - role: "Executive Producer"
       name: "Robin Ullman"
       person_id: "95185"
+    - role: "Producer"
+      name: "The Walt Disney Studios"
+      person_id: "ibdbp-thewaltdisneystudios"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -336,6 +355,15 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -609,10 +637,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -701,9 +729,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Rose Pederson |
+| Costume Designer | Rose Pederson |
 | Lighting Design | Nancy Schertler |
+| Lighting Designer | Nancy Schertler |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Bob Bielecki |
+| Sound Designer | Bob Bielecki |
 | costume designer | Rose Pederson |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -715,7 +747,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Robin Ullman |
-| Producer | Disney Theatrical Productions, James B Freydberg, Jerry L. Cohen, Kenneth Feld, Max Weitzenhoffer, The John F. Kennedy Center for the Performing Arts |
+| Producer | Disney Theatrical Productions, James B Freydberg, Jerry L. Cohen, Kenneth Feld, Max Weitzenhoffer, The John F. Kennedy Center for the Performing Arts, The Walt Disney Studios |
 | executive producer | Robin Ullman |
 | producer | Max Weitzenhoffer |
 
@@ -723,11 +755,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Assistant Stage Manager | Mitchell Hamilton |
 | Company Manager | Dana Sherman |
-| General Manager | Fremont Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Manager | Fremont Associates, Fremont Associates, Inc. |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Press Representative | Marc Thibodeau |
 | Production Stage Manager | Nancy Harrington |
 | Stage Manager | Anna Jo Gender |
@@ -812,6 +844,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/largely-new-york-4545): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

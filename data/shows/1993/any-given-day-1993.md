@@ -189,6 +189,18 @@ people:
       role: "Lighting Design"
       name: "Dennis Parichy"
       person_id: "23065"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
   producers:
     - role: "associate producer"
       name: "David Young"
@@ -260,6 +272,21 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Stage Manager"
+      name: "Brian Kaufman"
+      person_id: "12885"
+    - role: "Press Representative"
+      name: "Keith Sherman Associates"
+      person_id: "63023"
+    - role: "Press Associate"
+      name: "Kevin P McAnarney"
+      person_id: "63696"
+    - role: "Press Associate"
+      name: "Stuart Ginsberg"
+      person_id: "101832"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -421,8 +448,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Ann Roth |
 | lighting designer | Dennis Parichy |
 | scenic designer | Marjorie Bradley Kellogg |
@@ -443,11 +473,11 @@ No music credits recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Associate Company Manager | Elizabeth M Blitzer |
 | Casting | Pat McCorkle |
-| General Manager | Marvin A. Krauss Associates |
-| Press Associate | Jim Byk |
-| Press Representative | Keith Sherman &amp; Associates |
+| General Manager | Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc. |
+| Press Associate | Jim Byk, Kevin P McAnarney, Stuart Ginsberg |
+| Press Representative | Keith Sherman &amp; Associates, Keith Sherman Associates |
 | Production Stage Manager | Pamela Singer |
-| Stage Manager | Brian A Kaufman |
+| Stage Manager | Brian A Kaufman, Brian Kaufman |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate company manager | Elizabeth M Blitzer |
 | casting | Pat McCorkle |
@@ -509,4 +539,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/any-given-day-4583): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -158,7 +158,7 @@ people:
       note: null
     - character: "Dan Gerard"
       performer: "Frankie Faison"
-      person_id: "pbp-frankiefaison"
+      person_id: "ibdbp-frankiefaison"
       billing: null
       start: null
       end: null
@@ -200,6 +200,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Roberto"
+      performer: "Jesus Ontiveros"
+      person_id: "55323"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -213,6 +219,14 @@ people:
       person_id: "101404"
     - department: "writing"
       role: "Playwright"
+      name: "George Furth"
+      person_id: "38761"
+    - department: "writing"
+      role: "Writer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "writing"
+      role: "Writer"
       name: "George Furth"
       person_id: "38761"
     - department: "direction"
@@ -279,6 +293,22 @@ people:
       role: "Sound Design Assistant"
       name: "Tony Tait"
       person_id: "pbp-tonytait"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Wojewodski"
+      person_id: "95009"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jeff Ladman"
+      person_id: "54192"
   producers:
     - role: "producer"
       name: "Roger Berlind"
@@ -341,6 +371,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Company Manager"
+      name: "Kathleen Lowe"
+      person_id: "62509"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,6 +499,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Dossie Lustig; Pamela Prideaux | Nancy Opel | Understudy/Swing |
 | Dr. Conrad Bering; Vassili Laimorgos | Joel Kramer | Understudy/Swing |
 | Roberto | Eddie Castrodad | Understudy/Swing |
+| Roberto | Jesus Ontiveros | Understudy/Swing |
 | Young Man | Al Espinosa | Understudy/Swing |
 
 ## Cast Replacements
@@ -489,10 +529,14 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Jeff Croiter |
 | Costume Design | Robert Wojewodski |
+| Costume Designer | Robert Wojewodski |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Jeff Ladman |
 | Sound Design Assistant | Tony Tait |
+| Sound Designer | Jeff Ladman |
 | costume designer | Robert Wojewodski |
 | lighting designer | Kenneth Posner |
 | logo designer | Frank Verlizzo |
@@ -511,14 +555,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Associate Company Manager | LA Glassburn |
 | Casting | Jay Binder |
-| Company Manager | Kathy Lowe |
+| Company Manager | Kathleen Lowe, Kathy Lowe |
 | General Manager | Marvin A Krauss |
 | General Press Representative | Bill Evans &amp; Associates |
 | Marketing | Leanne Schanzer Promotions |
-| Press Representative | Jim Randolph, Tom D'Ambrosio |
+| Press Representative | Bill Evans +Associates, Jim Randolph, Tom D'Ambrosio |
 | Production Stage Manager | Jeff Lee |
 | Stage Manager | Julie Baldauff |
 | advertising | Grey Entertainment & Media |
@@ -582,3 +626,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Getting Away with Murder (play)](https://en.wikipedia.org/wiki/Getting_Away_with_Murder_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/getting-away-with-murder-broadhurst-theatre-vault-0000002003): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/getting-away-with-murder-4322): opening-night credits, orchestra and understudies.

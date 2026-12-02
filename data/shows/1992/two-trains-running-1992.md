@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sterling"
+      performer: "Larry Fishburne"
+      person_id: "ibdbp-larryfishburne"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Hambone; Memphis"
       performer: "Robinson Frank Adu"
@@ -149,6 +156,18 @@ people:
       role: "Lighting Design"
       name: "Geoff Korf"
       person_id: "38171"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Fanning"
+      person_id: "105884"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Chrisi Karvonides"
+      person_id: "17789"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Geoff Korf"
+      person_id: "38171"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -174,6 +193,12 @@ people:
     - role: "Executive Producer"
       name: "Benjamin Mordecai"
       person_id: "9428"
+    - role: "Producer"
+      name: "Yale Repertory Theatre (Stan Wojewodski, Jr., Artistic Director)"
+      person_id: "ibdbp-yalerepertorytheatrestanwojewodskijrartisticdirector"
+    - role: "Producer"
+      name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
+      person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
   crew:
     - role: "marketing consultant"
       name: "Delphine Lester"
@@ -223,6 +248,9 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,7 +393,7 @@ awards:
     result: "won"
     recipient: "Larry Fishburne"
     recipient_type: "person"
-    person_id: null
+    person_id: "ibdbp-larryfishburne"
     productions:
       - "Two Trains Running"
     production_ids:
@@ -579,10 +607,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -623,6 +651,7 @@ No pre-Broadway engagement recorded.
 | Memphis | Robinson Frank Adu |
 | Risa | Cynthia Martells |
 | Sterling | Laurence Fishburne |
+| Sterling | Larry Fishburne |
 | West | Chuck Patterson |
 | West | Ed Cambridge |
 | Wolf | Anthony Chisholm |
@@ -660,8 +689,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Chrisi Karvonides |
+| Costume Designer | Chrisi Karvonides |
 | Lighting Design | Geoff Korf |
+| Lighting Designer | Geoff Korf |
 | Scenic Design | Tony Fanning |
+| Scenic Designer | Tony Fanning |
 | costume designer | Chrisi Karvonides |
 | lighting designer | Geoff Korf |
 | scenic designer | Tony Fanning |
@@ -672,7 +704,7 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer | Benjamin Mordecai |
 | Original Producer | Yale Repertory Theatre |
-| Producer | Center Theatre Group, Jujamcyn Theaters, Yale Repertory Theatre |
+| Producer | Center Theatre Group, Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director), Jujamcyn Theaters, Yale Repertory Theatre, Yale Repertory Theatre (Stan Wojewodski, Jr., Artistic Director) |
 | executive producer | Benjamin Mordecai |
 | producer | Yale Repertory Theatre |
 | producer (in association with) | Seattle Repertory Theatre |
@@ -681,7 +713,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Meg Simon |
 | Company Manager | Noel Gilmore |
 | General Manager | Laurel Ann Wilson |
@@ -768,6 +800,7 @@ In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Trains Running](https://en.wikipedia.org/wiki/Two_Trains_Running) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/two-trains-running-4678): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

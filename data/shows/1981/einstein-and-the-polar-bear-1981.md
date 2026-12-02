@@ -125,6 +125,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bill Allenson, Bobby Bullins"
+      performer: "Ron Frazier"
+      person_id: "95624"
+      covers: null
+      start: null
+      end: null
+    - character: "Diane Ashe"
+      performer: "Marsha Skaggs"
+      person_id: "74957"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -174,6 +186,22 @@ people:
       person_id: "6499"
     - department: "design"
       role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Hair Designer"
       name: "John D Quaglia"
       person_id: "57215"
   producers:
@@ -241,6 +269,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Press Representative"
+      name: "Leslie Anderson"
+      person_id: "66641"
+    - role: "Press Representative"
+      name: "Jim Baldassare"
+      person_id: "55435"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -340,7 +380,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Andrew Allenson; Charlie Milton | James Cahill | Understudy/Swing |
+| Bill Allenson, Bobby Bullins | Ron Frazier | Understudy/Swing |
 | Bill Allenson; Bobby Bullins | Ronald Frazier | Understudy/Swing |
+| Diane Ashe | Marsha Skaggs | Understudy/Swing |
 | Diane Ashe | Marsha Waterbury | Understudy/Swing |
 | Helen Bullins | Le Clanché du Rand | Understudy/Swing |
 
@@ -368,9 +410,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Hair Design | John D Quaglia |
+| Hair Designer | John D Quaglia |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 | costume designer | Nancy Potts |
 | hair designer | John D Quaglia |
 | lighting designer | Arden Fingerhut |
@@ -389,10 +435,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Marilyn Szatmary |
 | General Manager | Max Allentuck |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
+| Press Representative | Jim Baldassare, Leslie Anderson |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Bill McIntyre |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -447,3 +494,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/einstein-and-the-polar-bear-4137): opening-night credits, orchestra and understudies.

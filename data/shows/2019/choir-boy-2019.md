@@ -165,12 +165,20 @@ people:
       role: "Associate Music Director"
       name: "Justin Hornback"
       person_id: "pbp-justinhornback"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Michael Webb"
+      person_id: "53163"
     - department: "writing"
       role: "playwright"
       name: "Tarell Alvin McCraney"
       person_id: "103095"
     - department: "writing"
       role: "Playwright"
+      name: "Tarell Alvin McCraney"
+      person_id: "103095"
+    - department: "writing"
+      role: "Writer"
       name: "Tarell Alvin McCraney"
       person_id: "103095"
     - department: "direction"
@@ -229,6 +237,30 @@ people:
       role: "Artistic Director, Manhattan Theatre Club"
       name: "Lynne Meadow"
       person_id: "70508"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Camille A Brown"
+      person_id: "14073"
+    - department: "direction"
+      role: "MTC Director of Production"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Play Development"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
     - department: "design"
       role: "hair & make-up designer"
       name: "Cookie Jordan"
@@ -281,6 +313,50 @@ people:
       role: "Associate Sound Designer"
       name: "Sun Hee Kil"
       person_id: "pbp-sunheekil"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Sun Hee Kil"
+      person_id: "pbp-sunheekil"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Bradlee Ward"
+      person_id: "ibdbp-bradleeward"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ethan Steimel"
+      person_id: "pbp-ethansteimel"
   producers:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
@@ -297,6 +373,12 @@ people:
     - role: "Executive Producer, Manhattan Theatre Club"
       name: "Barry Grove"
       person_id: "8536"
+    - role: "MTC Associate Artistic Producer"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - role: "MTC Line Producer"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
   crew:
     - role: "Casting"
       name: "Nancy Piccione"
@@ -340,6 +422,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Narda E Alcorn"
+      person_id: "83700"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -660,10 +748,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -740,6 +828,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Director | Justin Hornback |
+| Musical Director | Jason Michael Webb |
 
 ## Direction and Choreography
 
@@ -748,12 +837,18 @@ No guest appearances recorded.
 | Artistic Director, Manhattan Theatre Club | Lynne Meadow |
 | Associate Choreographer | Rickey Tripp |
 | Associate Director | Susanna Wolk |
+| Choreographer | Camille A Brown |
 | Director | Trip Cullman |
 | Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
 | Director of Development, Manhattan Theatre Club | Lynne Randall |
 | Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
 | Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
 | Director of Production, Manhattan Theatre Club | Joshua Helman |
+| MTC Director of Artistic Operations | Amy Gilkes Loe |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Play Development | Elizabeth Rothman |
+| MTC Director of Production | Joshua Helman |
 | choreographer | Camille A Brown |
 | director | Trip Cullman |
 | fight director | Thomas Schall |
@@ -764,14 +859,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ethan Steimel |
 | Assistant Lighting Designer | Ethan Steimel |
+| Associate Costume Design | Evan Prizant |
 | Associate Costume Designer | Evan Prizant |
+| Associate Scenic Design | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
+| Associate Sound Design | Bradlee Ward, Sun Hee Kil |
 | Associate Sound Designer | Brad Ward, Sun Hee Kil |
+| Costume Designer | David Zinn |
 | Hair & Make-Up Design | Cookie Jordan |
+| Hair Designer | Cookie Jordan |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
+| Make-up Designer | Cookie Jordan |
 | Original Music & Sound Design | Fitz Patton |
 | Scenic & Costume Design | David Zinn |
+| Scenic Designer | David Zinn |
+| Sound Designer | Fitz Patton |
 | hair & make-up designer | Cookie Jordan |
 | lighting designer | Peter Kaczorowski |
 | original music & sound design | Fitz Patton |
@@ -784,6 +889,8 @@ No guest appearances recorded.
 | Associate Artistic Producer, Manhattan Theatre Club | Stephen M Kaus |
 | Executive Producer, Manhattan Theatre Club | Barry Grove |
 | Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| MTC Associate Artistic Producer | Stephen M Kaus |
+| MTC Line Producer | Nicki Hunter |
 | Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 
@@ -797,8 +904,9 @@ No guest appearances recorded.
 | Company Manager | Robert Carroll |
 | General Manager | Florie Seery |
 | General Press Representative | Amy Kass, Aperture Public Relations, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Press Representative | Boneau  Bryan Brown |
 | Production Manager | Celeste Lagrotteria |
-| Production Stage Manager | Narda Alcorn |
+| Production Stage Manager | Narda Alcorn, Narda E Alcorn |
 | Stage Manager | Benjamin E.C. Pfister |
 
 ## Orchestra
@@ -881,6 +989,7 @@ The day before commencement, Pharus wakes AJ up with his practicing in hopes tha
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Choir Boy](https://en.wikipedia.org/wiki/Choir_Boy) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/choir-boysamuel-j-friedman-theatre-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/choir-boy-517586): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

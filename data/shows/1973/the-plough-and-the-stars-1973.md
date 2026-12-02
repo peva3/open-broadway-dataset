@@ -259,6 +259,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jack Clitheroe"
+      performer: "David H Leary"
+      person_id: "21809"
+      covers: null
+      start: null
+      end: null
+    - character: "Lieut. Langon, Sergeant Tinley"
+      performer: "James Ray Weeks"
+      person_id: "52072"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -268,6 +280,10 @@ people:
       person_id: "57323"
     - department: "music"
       role: "Incidental Music"
+      name: "John Duffy"
+      person_id: "57323"
+    - department: "music"
+      role: "Incidental music by"
       name: "John Duffy"
       person_id: "57323"
     - department: "writing"
@@ -298,6 +314,14 @@ people:
       role: "Lincoln Center Public Relations Director"
       name: "Susan Bloch"
       person_id: "102039"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John Beary"
+      person_id: "56871"
+    - department: "direction"
+      role: "Lincoln Center Casting Director"
+      name: "Frederick Brahms"
+      person_id: "36877"
     - department: "design"
       role: "costume designer"
       name: "Carrie F Robbins"
@@ -342,6 +366,30 @@ people:
       role: "Make-Up Design"
       name: "Jim Sullivan"
       person_id: "55570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gary Harris"
+      person_id: "37712"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jim Sullivan"
+      person_id: "55570"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -349,6 +397,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "general manager"
       name: "Alan Mandell"
@@ -386,6 +437,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Production Manager"
+      name: "Bruce Hoover"
+      person_id: "13186"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -511,7 +565,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Bessie Burgess; Mrs. Gogan | Paddy Croft | Understudy/Swing |
 | Capt. Brennan | Everett McGill | Understudy/Swing |
 | Fluther Good | Robert Symonds | Understudy/Swing |
+| Jack Clitheroe | David H Leary | Understudy/Swing |
 | Jack Clitheroe | David Leary | Understudy/Swing |
+| Lieut. Langon, Sergeant Tinley | James Ray Weeks | Understudy/Swing |
 | Lieut. Langon; Sergeant Tinley | Jimmie Ray Weeks | Understudy/Swing |
 | Mollser; Nora Clitheroe | Caroline Kava | Understudy/Swing |
 | Peter Flynn | Ray Fry | Understudy/Swing |
@@ -530,13 +586,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | John Duffy |
+| Incidental music by | John Duffy |
 | composer (incidental music) | John Duffy |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John Beary |
 | Director | Daniel Sullivan |
+| Lincoln Center Casting Director | Frederick Brahms |
 | Lincoln Center Public Relations Director | Susan Bloch |
 | Vocal Director | Cathy MacDonald |
 | assistant to the director | John Beary |
@@ -547,11 +606,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carrie F Robbins |
+| Costume Designer | Carrie F Robbins |
 | Hair Design | Jim Sullivan |
+| Hair Designer | Jim Sullivan |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Make-Up Design | Jim Sullivan |
+| Make-up Designer | Jim Sullivan |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Gary Harris |
+| Sound Designer | Gary Harris |
 | costume designer | Carrie F Robbins |
 | lighting designer | John Gleason |
 | make-up designer | Jim Sullivan |
@@ -562,7 +627,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -572,7 +637,7 @@ No guest appearances recorded.
 | Advertising | Hy Jacobs, Lawrence Weiner And Associates |
 | Casting | Frederick Brahms |
 | General Manager | Alan Mandell |
-| Production Manager | Bruce A Hoover |
+| Production Manager | Bruce A Hoover, Bruce Hoover |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Barbara Mae Phillips |
 | advertising | Hy Jacobs |
@@ -632,3 +697,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Plough and the Stars](https://en.wikipedia.org/wiki/The_Plough_and_the_Stars) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-plough-and-the-stars-3162): opening-night credits, orchestra and understudies.

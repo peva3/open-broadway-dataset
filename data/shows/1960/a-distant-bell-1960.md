@@ -196,6 +196,26 @@ people:
       role: "Hair Design"
       name: "Ernest Adler"
       person_id: "31438"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant to the Designer"
+      name: "Richard Mason"
+      person_id: "92963"
   producers:
     - role: "Producer"
       name: "Norman Twain"
@@ -246,6 +266,12 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
+    - role: "Associate Press Representative"
+      name: "Robert Ganshaw"
+      person_id: "94139"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -376,10 +402,15 @@ No music credits recorded.
 | --- | --- |
 | Assistant Costume Design | Bill Hargate |
 | Assistant Scenic Design | Richard Mason |
+| Assistant to the Designer | Richard Mason |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Mordecai Gorelik |
+| Scenic Designer | Mordecai Gorelik |
 | assistant costume designer | Bill Hargate |
 | assistant to the designer | Richard Mason |
 | costume designer | Theoni V Aldredge |
@@ -399,9 +430,10 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | Michael Gleason |
+| Associate Press Representative | Robert Ganshaw |
 | Company Manager | Roy A Somlyo |
 | General Manager | Roy A Somlyo |
-| Press Representative | Ben Kornzweig, Karl N Bernstein |
+| Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Howard Fischer |
 | advertising | Ingram Ash |
@@ -454,3 +486,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-distant-bell-2876): opening-night credits, orchestra and understudies.

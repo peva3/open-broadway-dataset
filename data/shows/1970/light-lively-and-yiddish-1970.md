@@ -232,6 +232,22 @@ people:
       role: "Composer"
       name: "Eli Rubinstein"
       person_id: "29301"
+    - department: "music"
+      role: "Lyricist"
+      name: "A. Shulman"
+      person_id: "pbp-ashulman"
+    - department: "music"
+      role: "Lyricist"
+      name: "Wolf Younin"
+      person_id: "112075"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sylvia Younin"
+      person_id: "102739"
+    - department: "music"
+      role: "Conductor"
+      name: "Renee Solomon"
+      person_id: "92231"
     - department: "writing"
       role: "adaptation"
       name: "Ben Bonus"
@@ -256,6 +272,10 @@ people:
       role: "Musical Staging and Choreography"
       name: "Felix Fibich"
       person_id: "33612"
+    - department: "direction"
+      role: "Musical Staging and Choreography by"
+      name: "Felix Fibich"
+      person_id: "33612"
     - department: "design"
       role: "costume designer"
       name: "Sylvia Friedlander"
@@ -266,6 +286,14 @@ people:
       person_id: "59344"
     - department: "design"
       role: "Costume Design"
+      name: "Sylvia Friedlander"
+      person_id: "102652"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Josef Ijaky"
+      person_id: "59344"
+    - department: "design"
+      role: "Costume Designer"
       name: "Sylvia Friedlander"
       person_id: "102652"
   producers:
@@ -429,6 +457,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Eli Rubinstein |
+| Conductor | Renee Solomon |
+| Lyricist | A. Shulman, Sylvia Younin, Wolf Younin |
 | bookwriter/lyricist | Sylvia Younin |
 | composer | Eli Rubinstein |
 | conductor | Renee Solomon |
@@ -439,6 +469,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Mina Bern |
 | Musical Staging and Choreography | Felix Fibich |
+| Musical Staging and Choreography by | Felix Fibich |
 | choreographer | Felix Fibich |
 | director | Mina Bern |
 
@@ -447,7 +478,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sylvia Friedlander |
+| Costume Designer | Sylvia Friedlander |
 | Scenic Design | Josef Ijaky |
+| Scenic Designer | Josef Ijaky |
 | costume designer | Sylvia Friedlander |
 
 ## Producing and Management
@@ -514,3 +547,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/light-lively-and-yiddish-3092): opening-night credits, orchestra and understudies.

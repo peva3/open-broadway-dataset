@@ -103,6 +103,9 @@ people:
     - role: "Producer"
       name: "The Four American Laboratory Theatre Company"
       person_id: "pbp-thefouramericanlaboratorytheatrecompany"
+    - role: "Producer"
+      name: "The American Laboratory Theatre Company"
+      person_id: "ibdbp-theamericanlaboratorytheatrecompany"
   crew: []
   orchestra: []
   replacements: []
@@ -230,7 +233,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | The Four American Laboratory Theatre Company |
+| Producer | The American Laboratory Theatre Company, The Four American Laboratory Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -278,3 +281,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/granite-10237): opening-night credits, orchestra and understudies.

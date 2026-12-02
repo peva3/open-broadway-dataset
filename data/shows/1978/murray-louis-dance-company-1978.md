@@ -40,7 +40,43 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "music"
+      role: "Composer"
+      name: "Maurice Ravel"
+      person_id: "pbp-mauriceravel"
+    - department: "music"
+      role: "Composer"
+      name: "J S Bach"
+      person_id: "49746"
+    - department: "music"
+      role: "Composer"
+      name: "Franz Schubert"
+      person_id: "36254"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Murray Louis"
+      person_id: "ibdbp-murraylouis"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Alwin Nikolais"
+      person_id: "ibdbp-alwinnikolais"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Frank Garcia"
+      person_id: "ibdbp-frankgarcia"
+    - department: "design"
+      role: "lighting designed by"
+      name: "Barrow"
+      person_id: "ibdbp-barrow"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alwin Nikolais"
+      person_id: "ibdbp-alwinnikolais"
   producers: []
   crew: []
   orchestra: []
@@ -146,15 +182,24 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Cole Porter, Franz Schubert, J S Bach, Maurice Ravel |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Murray Louis |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Frank Garcia |
+| Lighting Designer | Alwin Nikolais |
+| Scenic Designer | Alwin Nikolais |
+| lighting designed by | Barrow |
 
 ## Producing and Management
 
@@ -205,3 +250,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/murray-louis-dance-company-13101): opening-night credits, orchestra and understudies.

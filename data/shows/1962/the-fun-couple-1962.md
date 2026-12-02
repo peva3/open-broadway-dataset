@@ -148,6 +148,10 @@ people:
       role: "Incidental Music"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Albert Hague"
+      person_id: "2098"
     - department: "writing"
       role: "playwright"
       name: "Neil Jansen"
@@ -188,6 +192,18 @@ people:
       role: "Costume Design"
       name: "Ray Diffen"
       person_id: "91501"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
   producers:
     - role: "producer"
       name: "Jay Julien"
@@ -214,6 +230,9 @@ people:
     - role: "General Press Representative"
       name: "Ben Kornzweig"
       person_id: "9235"
+    - role: "General Press Representative"
+      name: "Karl Bernstein"
+      person_id: "61881"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -332,6 +351,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Albert Hague |
+| Incidental music by | Albert Hague |
 
 ## Direction and Choreography
 
@@ -345,8 +365,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ray Diffen |
+| Costume Designer | Ray Diffen |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Ray Diffen |
 | scenic designer | Eldon Elder |
 
@@ -361,7 +384,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| General Press Representative | Ben Kornzweig, Karl N Bernstein |
+| General Press Representative | Ben Kornzweig, Karl Bernstein, Karl N Bernstein |
 | Production Stage Manager | Edward Julien |
 | Stage Manager | George Morfogen |
 | production stage manager | Edward Julien |
@@ -408,3 +431,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-fun-couple-2926): opening-night credits, orchestra and understudies.

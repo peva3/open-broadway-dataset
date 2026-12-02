@@ -153,12 +153,20 @@ people:
       role: "composer (incidental music)"
       name: "David Van+Tieghem"
       person_id: "22374"
+    - department: "music"
+      role: "Incidental music by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
     - department: "writing"
       role: "playwright"
       name: "Emlyn Williams"
       person_id: "30817"
     - department: "writing"
       role: "Playwright"
+      name: "Emlyn Williams"
+      person_id: "30817"
+    - department: "writing"
+      role: "Writer"
       name: "Emlyn Williams"
       person_id: "30817"
     - department: "direction"
@@ -225,6 +233,26 @@ people:
       role: "Assistant Sound Design"
       name: "Ken Travis"
       person_id: "63239"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -311,6 +339,15 @@ people:
     - role: "Advertising"
       name: "Wilner Advertising"
       person_id: "111871"
+    - role: "General Manager"
+      name: "Niko Associates, Inc. (Manny Kladitis, Founder and President)"
+      person_id: "ibdbp-nikoassociatesincmannykladitisfounderandpresident"
+    - role: "General Manager"
+      name: "Erich Hamner"
+      person_id: "31318"
+    - role: "General Press Representative"
+      name: "SpringerChicoine Public Relations"
+      person_id: "100714"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -584,6 +621,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | David Van+Tieghem |
 | composer (incidental music) | David Van+Tieghem |
 
 ## Direction and Choreography
@@ -603,9 +641,14 @@ No guest appearances recorded.
 | Assistant Lighting Design | James Vermeulen |
 | Assistant Sound Design | Ken Travis |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | James Noone |
 | Sound Design | Aural Fixation |
+| Sound Designer | Aural Fixation |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jess Goldstein |
 | lighting designer | Brian MacDevitt |
 | scenic designer | James Noone |
@@ -630,7 +673,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | David Dartley |
 | Casting | Deborah Brown |
 | Company Manager | Dan Swartz |
-| General Manager | Niko Companies, Ltd. |
+| General Manager | Erich Hamner, Niko Associates, Inc. (Manny Kladitis, Founder and President), Niko Companies, Ltd. |
+| General Press Representative | SpringerChicoine Public Relations |
 | National Press Representation | SpringerChicoine Public Relations |
 | Press Representative | Ann Guzzi, Brooke Olstein, Charles J. Siedenburg, Gary Springer, Susan Chicoine |
 | Production Manager | Anita Ross |
@@ -714,5 +758,6 @@ A disturbed bellboy charms — and murders — several women at an English count
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night Must Fall](https://en.wikipedia.org/wiki/Night_Must_Fall) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/night-must-fall-lyceum-theatre-vault-0000007097): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/night-must-fall-6732): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

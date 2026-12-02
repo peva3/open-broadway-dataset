@@ -122,8 +122,32 @@ people:
       role: "Musical Director"
       name: "Dan Wheetman"
       person_id: "20768"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jim Ehinger"
+      person_id: "55474"
     - department: "writing"
       role: "bookwriter"
+      name: "Dan Wheetman"
+      person_id: "20768"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Charles Bevel"
+      person_id: "pbp-charlesbevel"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lita Gaithers"
+      person_id: "pbp-litagaithers"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Randal   Myler"
+      person_id: "91280"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ron Taylor"
+      person_id: "95698"
+    - department: "writing"
+      role: "Book Writer"
       name: "Dan Wheetman"
       person_id: "20768"
     - department: "direction"
@@ -178,6 +202,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Curtis V. Hodge"
       person_id: "pbp-curtisvhodge"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Sanford Roberts"
+      person_id: "95177"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Enid Turnbull"
+      person_id: "pbp-enidturnbull"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Don Darnutzer"
+      person_id: "23940"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Edward Cosla"
+      person_id: "27786"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -236,6 +276,21 @@ people:
     - role: "Associate Producer"
       name: "Marcia Roberts"
       person_id: "72183"
+    - role: "Producer"
+      name: "CTM Productions (David Jiranek, David Weil, Cricket Hooper)"
+      person_id: "ibdbp-ctmproductionsdavidjiranekdavidweilcrickethooper"
+    - role: "Associate Producer"
+      name: "Electric Factory Concerts"
+      person_id: "ibdbp-electricfactoryconcerts"
+    - role: "Associate Producer"
+      name: "Adam Friedson"
+      person_id: "ibdbp-adamfriedson"
+    - role: "Associate Producer"
+      name: "David Friedson"
+      person_id: "ibdbp-davidfriedson"
+    - role: "Associate Producer"
+      name: "Richard Martini"
+      person_id: "92962"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -294,6 +349,18 @@ people:
     - role: "Casting"
       name: "Stephanie Klapper"
       person_id: "101145"
+    - role: "Stage Manager"
+      name: "Mark C Sharp"
+      person_id: "74596"
+    - role: "Press Representative"
+      name: "James LL Morrison"
+      person_id: "51774"
+    - role: "Press Representative"
+      name: "Tom D'Ambrosio"
+      person_id: "105345"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra:
     - instrument: "bass"
       performer: "Calvin Jones"
@@ -737,10 +804,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -815,7 +882,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Dan Wheetman |
+| Musical Director | Dan Wheetman, Jim Ehinger |
 | musical director | Dan Wheetman |
 | musical director (vocal) | Lita Gaithers+Owens |
 
@@ -834,9 +901,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Curtis V. Hodge |
 | Costume Design | Enid Turnbull |
+| Costume Designer | Enid Turnbull |
 | Lighting Design | Don Darnutzer |
+| Lighting Designer | Don Darnutzer |
 | Original Costume Design | Dione H. Lebhar |
+| Scenic Designer | Robin Sanford Roberts |
 | Sound Design | Edward Cosla, Jon Weston |
+| Sound Designer | Edward Cosla |
 | lighting designer | Don Darnutzer |
 | scenic designer | Robin Sanford Roberts |
 | sound designer | Edward Cosla |
@@ -845,9 +916,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Marcia Roberts, Murray Schwartz, Ron Taylor |
+| Associate Producer | Adam Friedson, David Friedson, Electric Factory Concerts, Marcia Roberts, Murray Schwartz, Richard Martini, Ron Taylor |
 | Original Producer | Alabama Shakespeare Festival, Crossroads Theatre Company, San Diego Repertory Theatre |
-| Producer | Anita Waxman, Anne Strickland Squadron, CTM Productions, Chase Mishkin, Elizabeth Williams, Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Lincoln Center Theater |
+| Producer | Anita Waxman, Anne Strickland Squadron, CTM Productions, CTM Productions (David Jiranek, David Weil, Cricket Hooper), Chase Mishkin, Elizabeth Williams, Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Lincoln Center Theater |
 | associate producer | Murray Schwartz |
 | producer (in association with) | Crossroads Theater Company, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (original producer) | Alabama Shakespeare Festival |
@@ -856,15 +927,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Assistant Stage Manager | Mark C Sharp |
 | Casting | Stephanie Klapper |
 | Company Manager | Bob Reilly |
 | General Manager | Eric Krebs, Jonathan Shulman |
 | General Press Representative | James LL Morrison |
 | Marketing | Pro-Marketing |
-| Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | James LL Morrison, Richard Kornberg &amp; Associates, Tom D'Ambrosio |
 | Production Stage Manager | Doug Hosney, Gwendolyn M Gilliam |
+| Stage Manager | Mark C Sharp |
 | advertising | Grey Entertainment & Media |
 | casting | Stephanie Klapper |
 | company manager | Bob Reilly |
@@ -963,6 +1035,7 @@ Traces the sounds and the stories of the blues, from African chants and spiritua
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Ain't Nothin' but the Blues](https://en.wikipedia.org/wiki/It_Ain%27t_Nothin%27_but_the_Blues) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/it-aint-nothin-but-the-blues-8379): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

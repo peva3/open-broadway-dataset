@@ -216,6 +216,14 @@ people:
       role: "Costume Design"
       name: "John Pratt"
       person_id: "58360"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Pratt"
+      person_id: "58360"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Pratt"
+      person_id: "58360"
   producers:
     - role: "producer"
       name: "S Hurok"
@@ -237,6 +245,15 @@ people:
       name: "Michael Sweeley"
       person_id: "79219"
     - role: "Press Representative"
+      name: "Margaret Hartigan"
+      person_id: "pbp-margarethartigan"
+    - role: "General Press Representative"
+      name: "Martin Feinstein"
+      person_id: "75249"
+    - role: "General Press Representative"
+      name: "Michael Sweeley"
+      person_id: "79219"
+    - role: "General Press Representative"
       name: "Margaret Hartigan"
       person_id: "pbp-margarethartigan"
   orchestra:
@@ -398,7 +415,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Pratt |
+| Costume Designer | John Pratt |
 | Scenic Design | John Pratt |
+| Scenic Designer | John Pratt |
 | costume designer | John Pratt |
 
 ## Producing and Management
@@ -413,6 +432,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | George A Perper |
+| General Press Representative | Margaret Hartigan, Martin Feinstein, Michael Sweeley |
 | Press Representative | Margaret Hartigan, Martin Feinstein, Michael Sweeley |
 | Stage Manager | Irving Sudrow |
 
@@ -457,3 +477,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/katherine-dunham-and-her-company-2558): opening-night credits, orchestra and understudies.

@@ -153,6 +153,10 @@ people:
       role: "Incidental Music"
       name: "Dana Suesse"
       person_id: "20818"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dana Suesse"
+      person_id: "20818"
     - department: "writing"
       role: "playwright"
       name: "Lorenzo Semple Jr."
@@ -181,6 +185,14 @@ people:
       role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "assistant to the producers"
       name: "Janet O'Morrison"
@@ -191,6 +203,9 @@ people:
     - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
+    - role: "Assistant to the Producers"
+      name: "Janet O'Morrison"
+      person_id: "52922"
   crew:
     - role: "stage manager"
       name: "Charles Durand"
@@ -344,6 +359,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Dana Suesse |
+| Incidental music by | Dana Suesse |
 | composer (incidental music) | Dana Suesse |
 
 ## Direction and Choreography
@@ -358,13 +374,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Frederick Fox |
+| Lighting Designer | Frederick Fox |
 | Scenic Design | Frederick Fox |
+| Scenic Designer | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producers | Janet O'Morrison |
 | Producer | Courtney Burr, Gilbert Miller |
 | assistant to the producers | Janet O'Morrison |
 
@@ -423,3 +442,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/golden-fleecing-2756): opening-night credits, orchestra and understudies.

@@ -85,6 +85,22 @@ people:
       role: "Wig Design"
       name: "Renata"
       person_id: "pbp-renata"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Renata"
+      person_id: "pbp-renata"
   producers:
     - role: "producer"
       name: "Mike Wise"
@@ -141,6 +157,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Janyce Ann Wagner"
       person_id: "53047"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -256,9 +275,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | H R Poindexter |
+| Scenic Designer | H R Poindexter |
 | Wig Design | Renata |
+| Wig Designer | Renata |
 | costume designer | Noel Taylor |
 | scenic designer | H R Poindexter |
 | wig designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -279,7 +302,7 @@ No music credits recorded.
 | Company Manager | Norman E Rothstein |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Seymour Krawitz |
-| Press Representative | Patricia Krawitz |
+| Press Representative | Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | David Clive |
 | assistant general manager | Charlotte W Wilcox |
 | assistant stage manager | Janyce Ann Wagner |
@@ -334,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/diversions-and-delights-4054): opening-night credits, orchestra and understudies.

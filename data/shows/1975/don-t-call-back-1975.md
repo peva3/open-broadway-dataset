@@ -115,6 +115,10 @@ people:
       role: "Writer"
       name: "Russel O'Neil"
       person_id: "96917"
+    - department: "writing"
+      role: "Writer"
+      name: "Russell O'Neil"
+      person_id: "ibdbp-russelloneil"
     - department: "direction"
       role: "director"
       name: "Len Cariou"
@@ -145,6 +149,18 @@ people:
       person_id: "109802"
     - department: "design"
       role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Whitney Blausen"
+      person_id: "109802"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -194,6 +210,9 @@ people:
     - role: "Press Representative"
       name: "Fred Hoot"
       person_id: "36455"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -335,8 +354,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Whitney Blausen |
+| Costume Designer | Whitney Blausen |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Whitney Blausen |
 | lighting designer | John Gleason |
 | scenic designer | Oliver Smith |
@@ -353,7 +375,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | James Walsh |
-| Press Representative | Barbara Carroll, Fred Hoot, Patricia Krawitz, Seymour Krawitz |
+| Press Representative | Barbara Carroll, Fred Hoot, Patricia Krawitz, Patricia McLean Krawitz, Seymour Krawitz |
 | Production Stage Manager | Donald Christy |
 | Stage Manager | Frank Di Elsi, James Weaver |
 | general manager | James Walsh |
@@ -403,4 +425,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dont-call-back-3736): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

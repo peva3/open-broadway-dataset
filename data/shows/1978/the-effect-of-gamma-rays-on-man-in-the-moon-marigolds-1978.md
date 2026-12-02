@@ -96,6 +96,10 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "playwright"
       name: "Paul Zindel"
@@ -130,6 +134,18 @@ people:
       person_id: "89213"
     - department: "design"
       role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ian Calderon"
       person_id: "47902"
   producers:
@@ -317,6 +333,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
@@ -331,8 +348,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peter Harvey |
+| Costume Designer | Peter Harvey |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
 | Scenic Design | Peter Harvey |
+| Scenic Designer | Peter Harvey |
 | lighting designer | Ian Calderon |
 | scenic designer | Peter Harvey |
 
@@ -408,4 +428,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Effect of Gamma Rays on Man-in-the-Moon Marigolds](https://en.wikipedia.org/wiki/The_Effect_of_Gamma_Rays_on_Man-in-the-Moon_Marigolds) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-effect-of-gamma-rays-on-man-in-the-moon-marigolds-4047): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

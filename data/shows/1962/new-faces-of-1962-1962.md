@@ -289,7 +289,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Understudy/Swing"
+      performer: "Suzanne Astor"
+      person_id: "102299"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joanne Beretta"
+      person_id: "ibdbp-joanneberetta"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lois Bewley"
+      person_id: "68299"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bob Randall"
+      person_id: "12120"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ron Rosanoff"
+      person_id: "ibdbp-ronrosanoff"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -333,6 +363,26 @@ people:
       role: "Orchestrator"
       name: "David Terry"
       person_id: "22338"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jay Bower"
+      person_id: "pbp-jaybower"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Mark Bucci"
+      person_id: "pbp-markbucci"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sy Oliver"
+      person_id: "102449"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ted Royal"
+      person_id: "103270"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Terry"
+      person_id: "22338"
     - department: "writing"
       role: "sketches"
       name: "Jean Shepherd"
@@ -369,6 +419,34 @@ people:
       role: "Sketches"
       name: "RG Brown"
       person_id: "90785"
+    - department: "writing"
+      role: "Sketches mostly by"
+      name: "Ronny Graham"
+      person_id: "95883"
+    - department: "writing"
+      role: "Sketches mostly by"
+      name: "Paul Lynde"
+      person_id: "87795"
+    - department: "writing"
+      role: "Sketches mostly by"
+      name: "Jean Shepherd"
+      person_id: "53749"
+    - department: "writing"
+      role: "Sketches mostly by"
+      name: "Richard Maury"
+      person_id: "92965"
+    - department: "writing"
+      role: "Sketches mostly by"
+      name: "Joey Carter"
+      person_id: "56647"
+    - department: "writing"
+      role: "Sketches mostly by"
+      name: "RG Brown"
+      person_id: "90785"
+    - department: "writing"
+      role: "Sketches co-staged by"
+      name: "Richard Maury"
+      person_id: "92965"
     - department: "direction"
       role: "choreographer"
       name: "\"ii\" James Moore"
@@ -383,6 +461,10 @@ people:
       person_id: "66451"
     - department: "direction"
       role: "Choreography"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "direction"
+      role: "Choreography mostly by"
       name: "James Moore"
       person_id: "51931"
     - department: "design"
@@ -411,6 +493,22 @@ people:
       person_id: "104357"
     - department: "design"
       role: "Hair and Wig Design"
+      name: "Tommy Beratta"
+      person_id: "105715"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Thomas Becher"
+      person_id: "104357"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Hair and Wig Design by"
       name: "Tommy Beratta"
       person_id: "105715"
   producers:
@@ -502,11 +600,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -591,7 +687,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy/Swing | Suzanne Astor | Understudy/Swing |
+| Understudy/Swing | Bob Randall | Understudy/Swing |
+| Understudy/Swing | Lois Bewley | Understudy/Swing |
+| Understudy/Swing | Joanne Beretta | Understudy/Swing |
+| Understudy/Swing | Ron Rosanoff | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -605,6 +707,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music orchestrated by | David Terry, Jay Bower, Mark Bucci, Sy Oliver, Ted Royal |
 | Musical Director | Abba Bogin |
 | Orchestrator | David Terry, Jay Bower, Mark Bucci, Sy Oliver, Ted Royal |
 | composer | Arthur Siegel |
@@ -617,6 +720,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreography | James Moore |
+| Choreography mostly by | James Moore |
 | Director | Leonard Sillman |
 | choreographer | "ii" James Moore |
 | director | Leonard Sillman |
@@ -626,9 +730,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Thomas Becher |
+| Costume Designer | Thomas Becher |
 | Hair and Wig Design | Tommy Beratta |
+| Hair and Wig Design by | Tommy Beratta |
 | Lighting Design | Marvin Reiss |
+| Lighting Designer | Marvin Reiss |
 | Scenic Design | Marvin Reiss |
+| Scenic Designer | Marvin Reiss |
 | costume designer | Thomas Becher |
 | hair and wig designer | Tommy Beratta |
 | scenic designer | Marvin Reiss |
@@ -699,7 +807,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -707,8 +814,9 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/new-faces-of-1962-2764): opening-night credits, orchestra and understudies.

@@ -161,6 +161,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lady in Brown, Lady in Green, Lady in Orange, Lady in Yellow"
+      performer: "Bever-leigh Banfield"
+      person_id: "pbp-beverleighbanfield"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Andrea Frierson"
+      person_id: "4577"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady in Green"
+      performer: "Leona Johnson"
+      person_id: "66305"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady in Purple, Lady in Blue, Lady in Red"
+      performer: "Saundra McClain"
+      person_id: "98879"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady in Brown, Lady in Green, Lady in Orange, Lady in Yellow"
+      performer: "Roxanne Reese"
+      person_id: "pbp-roxannereese"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -188,6 +218,10 @@ people:
       role: "Choreographer"
       name: "Paula Moss"
       person_id: "88163"
+    - department: "direction"
+      role: "Director"
+      name: "Oz Scott"
+      person_id: "pbp-ozscott"
     - department: "design"
       role: "lighting designer"
       name: "Jennifer Tipton"
@@ -212,6 +246,18 @@ people:
       role: "Lighting Design"
       name: "Jennifer Tipton"
       person_id: "54612"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -237,6 +283,9 @@ people:
     - role: "Original Producer"
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
+    - role: "Producer"
+      name: "Woodie King Jr."
+      person_id: "112103"
   crew:
     - role: "assistant stage manager"
       name: "Fai Walker Davis"
@@ -493,10 +542,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -551,8 +600,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Lady in Blue; Lady in Brown; Lady in Orange; Lady in Yellow | Seret Scott | Understudy/Swing |
+| Lady in Brown, Lady in Green, Lady in Orange, Lady in Yellow | Bever-leigh Banfield | Understudy/Swing |
+| Lady in Brown, Lady in Green, Lady in Orange, Lady in Yellow | Roxanne Reese | Understudy/Swing |
 | Lady in Green | Aku Kadogo | Understudy/Swing |
+| Lady in Green | Leona Johnson | Understudy/Swing |
+| Lady in Purple, Lady in Blue, Lady in Red | Saundra McClain | Understudy/Swing |
 | Lady in Purple; Lady in Red | Michele Shay | Understudy/Swing |
+| Understudy/Swing | Andrea Frierson | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -584,6 +638,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Paula Moss |
+| Director | Oz Scott |
 | assistant to the director | Andrea Andrews |
 | choreographer | Paula Moss |
 
@@ -592,8 +647,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | costume designer | Judy Dearing |
 | lighting designer | Jennifer Tipton |
 | scenic designer | Ming Cho Lee |
@@ -604,7 +662,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Bernard Gersten |
 | Original Producer | New York Shakespeare Festival |
-| Producer | Joseph Papp, Woodie King |
+| Producer | Joseph Papp, Woodie King, Woodie King Jr. |
 | associate producer | Bernard Gersten |
 | producer | Joseph Papp |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -688,5 +746,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-3854): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

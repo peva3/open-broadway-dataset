@@ -326,6 +326,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lucas, Stephen"
+      performer: "Joe Cassidy"
+      person_id: "56270"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth"
+      performer: "Jenn Colella"
+      person_id: "54409"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Megan Lewis"
+      person_id: "77964"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Michael Stoll"
+      person_id: "2522"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas"
+      performer: "Kristoffer Cusick"
+      person_id: "64186"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne"
+      performer: "Deedee Magno Hall"
+      person_id: "pbp-deedeemagnohall"
+      covers: null
+      start: null
+      end: null
+    - character: "Anne, Elena"
+      performer: "Gabrielle Ruiz"
+      person_id: "pbp-gabrielleruiz"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -373,6 +415,30 @@ people:
       role: "Vocal Arrangements"
       name: "AnnMarie Milazzo"
       person_id: "5475"
+    - department: "music"
+      role: "Composer"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Yorkey"
+      person_id: "12971"
+    - department: "music"
+      role: "Musical Director"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "AnnMarie Milazzo"
+      person_id: "5475"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Brian Yorkey"
+      person_id: "12971"
     - department: "direction"
       role: "choreographer"
       name: "Larry Keigwin"
@@ -473,6 +539,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Nick Solyom"
       person_id: "84715"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Emily Rebholz"
+      person_id: "30770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joseph Dulude II"
+      person_id: "59554"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brett Banakis"
+      person_id: "ibdbp-brettbanakis"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sarah Laux"
+      person_id: "98756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Cody Spencer"
+      person_id: "19254"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ren LaDassor"
+      person_id: "pbp-renladassor"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Nick Solyom"
+      person_id: "84715"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -568,6 +690,15 @@ people:
     - role: "Assistant Company Manager"
       name: "Mattea Cogliano-Benedict"
       person_id: "pbp-matteacoglianobenedict"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Marketing"
+      name: "bdb+marketing"
+      person_id: "112664"
   orchestra:
     - instrument: "Keyboards"
       performer: "Marco Paguia"
@@ -624,6 +755,30 @@ people:
     - instrument: "Violin"
       performer: "Matthew Lehmann"
       person_id: "76725"
+      chair: null
+    - instrument: "Reeds"
+      performer: "David Noland"
+      person_id: "ibdbp-davidnoland"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Alec Berlin"
+      person_id: "2381"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jim Hershman"
+      person_id: "55488"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Marco Paguia"
+      person_id: "72206"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Drums"
+      performer: "Damien Bassman"
+      person_id: "20582"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1064,10 +1219,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1143,18 +1298,25 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Anne | Ann Sanders | Understudy/Swing |
+| Anne | Deedee Magno Hall | Understudy/Swing |
+| Anne, Elena | Gabrielle Ruiz | Understudy/Swing |
 | Anne; Elena | Stephanie Klemons | Understudy/Swing |
 | David | Miguel Cervantes | Understudy/Swing |
 | Elizabeth | Jackie Burns | Understudy/Swing |
+| Elizabeth | Jenn Colella | Understudy/Swing |
 | Josh | Tyler McGee | Understudy/Swing |
 | Kate | Tamika Lawrence | Understudy/Swing |
 | Lucas | Curtis Holbrook | Understudy/Swing |
+| Lucas | Kristoffer Cusick | Understudy/Swing |
+| Lucas, Stephen | Joe Cassidy | Understudy/Swing |
 | Lucas; Stephen | Joseph Cassidy | Understudy/Swing |
 | Stephen | Joe Aaron Reid | Understudy/Swing |
 | Swing; David | Marc delaCruz | Understudy/Swing |
 | Swing; Elena | Janet Krupin | Understudy/Swing |
 | Swing; Josh | Charles Hagerty | Understudy/Swing |
 | Swing; Kate | Pearl Sun | Understudy/Swing |
+| Understudy/Swing | Alex Michael Stoll | Understudy/Swing |
+| Understudy/Swing | Megan Lewis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1177,10 +1339,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Randy Cohen |
 | Associate Conductor | Marco Paguia |
+| Composer | Tom Kitt |
 | Conductor | Carmel Dean |
+| Lyricist | Brian Yorkey |
 | Music Director | Carmel Dean |
+| Musical Director | Carmel Dean |
 | Orchestrations | Michael Starobin |
+| Orchestrator | Michael Starobin |
 | Vocal Arrangements | AnnMarie Milazzo |
+| Vocal arrangements by | AnnMarie Milazzo |
 | composer | Tom Kitt |
 | lyricist | Brian Yorkey |
 | musical director | Carmel Dean |
@@ -1202,17 +1369,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Ren LaDassor |
 | Assistant Costume Designer | Ren LaDassor |
+| Assistant Lighting Design | Nick Solyom |
 | Assistant Lighting Designer | Nick Solyom |
+| Assistant Scenic Design | Jason Ardizzone-West, Rachel Nemec |
 | Assistant Scenic Designer | Jason Ardizzone-West, Rachel Nemec |
+| Associate Costume Design | Sarah Laux |
 | Associate Costume Designer | Sarah Laux |
+| Associate Lighting Design | Joel Shier |
 | Associate Lighting Designer | Joel Shier |
+| Associate Scenic Design | Brett Banakis |
 | Associate Scenic Designer | Brett J Banakis |
+| Associate Sound Design | Cody Spencer |
 | Associate Sound Designer | Cody Spencer |
 | Costume Design | Emily Rebholz |
+| Costume Designer | Emily Rebholz |
+| Hair and Wig Designer | David Brian Brown |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-up Design | Joe Dulude II |
+| Make-up Designer | Joseph Dulude II |
+| Scenic Designer | Mark Wendland |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | Wig and Hair Design | David Brian Brown |
 | costume designer | Emily Rebholz |
 | lighting designer | Kenneth Posner |
@@ -1238,9 +1418,11 @@ No guest appearances recorded.
 | Casting | Craig Burns, Telsey + Company |
 | Company Manager | Tracy Geltman |
 | Digital Marketing | Situation Interactive |
+| General Manager | 321 Theatrical Management |
 | General Press Representative | Polk &amp; Co. |
+| Marketing | bdb+marketing |
 | Marketing Services | bdb+marketing |
-| Press Representative | Frances White, Matt Polk, Sasha Pensanti, Tom D'Ambrosio |
+| Press Representative | Frances White, Matt Polk, Polk  Co, Sasha Pensanti, Tom D'Ambrosio |
 | Production Stage Manager | Judith Schoenfeld |
 | Stage Manager | Matthew Leiner, Paul J Smith, Timothy Eaker |
 | general manager | 321 Theatrical Management |
@@ -1253,11 +1435,14 @@ No guest appearances recorded.
 | Bass | Brian Hamm |
 | Cello | Alisa Horn |
 | Concertmaster | Sylvia D'Avanzo |
+| Drums | Damien Bassman |
 | Drums/Percussion | Damien Bassman |
+| Guitar | Alec Berlin, Jim Hershman |
 | Guitars | Alec Berlin, James Hershman |
+| Keyboard | Marco Paguia, Randy Cohen |
 | Keyboard Programming | Randy Cohen |
 | Keyboards | Marco Paguia, Randy Cohen |
-| Reeds | Dave Noland, Rick Heckman |
+| Reeds | Dave Noland, David Noland, Rick Heckman |
 | Trumpet | Bud Burridge |
 | Viola | Alissa Smith |
 | Violin | Matthew Lehmann |
@@ -1335,6 +1520,7 @@ Five years after the opening scene, Liz and Beth both meet their friends in the 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [If/Then](https://en.wikipedia.org/wiki/If/Then) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/if-then-495051): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

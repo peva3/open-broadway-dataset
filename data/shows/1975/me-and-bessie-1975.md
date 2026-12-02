@@ -131,6 +131,18 @@ people:
       role: "Musical Director"
       name: "Howlett Smith"
       person_id: "47584"
+    - department: "music"
+      role: "Conductor"
+      name: "Howlett Smith"
+      person_id: "47584"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Will Holt"
+      person_id: "109980"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Linda Hopkins"
+      person_id: "67764"
     - department: "direction"
       role: "director"
       name: "Robert Greenwald"
@@ -163,6 +175,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donald Harris"
+      person_id: "24263"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pete Menefee"
+      person_id: "88980"
   producers:
     - role: "producer"
       name: "Lee Apostoleris"
@@ -237,6 +261,12 @@ people:
     - role: "General Press Representative"
       name: "Les Schecter Associates"
       person_id: "66610"
+    - role: "Press Representative"
+      name: "Sandy Manley"
+      person_id: "98551"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -377,6 +407,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | D. Akers, Eddie Green, Graham Prince, J. Henry, Joseph Hayden, Lil Green, Theodore M Metz |
+| Conductor | Howlett Smith |
 | Musical Director | Howlett Smith |
 | musical director | Howlett Smith |
 
@@ -392,8 +423,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pete Menefee |
+| Costume Designer | Pete Menefee |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Donald Harris |
+| Scenic Designer | Donald Harris |
 | costume designer | Pete Menefee |
 | lighting designer | Tharon Musser |
 | scenic designer | Donald Harris |
@@ -410,11 +444,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Company Manager | James Fiore, Jose Véga, Susan Bell |
 | General Manager | Emanuel Azenberg, Maria Di Dia |
 | General Press Representative | Les Schecter Associates, The Merlin Group, Ltd. |
-| Press Representative | Sandra Manley |
+| Press Representative | Sandra Manley, Sandy Manley |
 | Production Stage Manager | Lani Sundsten, Martin Herzer |
 | Stage Manager | Bethe Ward, Sam Stickler |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -478,4 +512,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Me and Bessie](https://en.wikipedia.org/wiki/Me_and_Bessie) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/me-and-bessie-3761): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

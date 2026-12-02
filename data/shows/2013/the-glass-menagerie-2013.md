@@ -126,12 +126,20 @@ people:
       role: "composer (original music)"
       name: "Nico Muhly"
       person_id: "84745"
+    - department: "music"
+      role: "Composer"
+      name: "Nico Muhly"
+      person_id: "84745"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "writing"
       role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "direction"
@@ -230,6 +238,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Charles Coes"
       person_id: "16096"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Clive Goodwin"
+      person_id: "19186"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Rachel Padula Shufelt"
+      person_id: "90862"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Carolyn Wong"
+      person_id: "15072"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Danny Erdberg"
+      person_id: "21166"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mary Hurd"
+      person_id: "75891"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason Choquette"
+      person_id: "pbp-jasonchoquette"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer (original)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -312,6 +364,18 @@ people:
     - role: "Associate Producer"
       name: "PJ Miller"
       person_id: "86525"
+    - role: "Producer"
+      name: "Lou Spisto / Lucky VIII"
+      person_id: "ibdbp-louspistoluckyviii"
+    - role: "Producer"
+      name: "Mauro Taylor"
+      person_id: "ibdbp-maurotaylor"
+    - role: "Producer"
+      name: "Charles E. Stone"
+      person_id: "ibdbp-charlesestone"
+    - role: "Associate Producer"
+      name: "Golden + Gold"
+      person_id: "ibdbp-goldengold"
   crew:
     - role: "general press representative"
       name: "Alana Karpoff"
@@ -366,7 +430,7 @@ people:
       person_id: "1973"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Press Representative"
       name: "Thomas Raynor"
       person_id: "pbp-thomasraynor"
@@ -385,6 +449,27 @@ people:
     - role: "Company Manager"
       name: "Daniel Hoyos"
       person_id: "20949"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Stephen Kopel C.S.A."
+      person_id: "101316"
+    - role: "General Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "General Press Representative"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Interactive Marketing Service"
+      name: "Andy Drachenberg"
+      person_id: "pbp-andydrachenberg"
+    - role: "Press Associate"
+      name: "Christopher Pineda"
+      person_id: "ibdbp-christopherpineda"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -791,10 +876,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -863,6 +948,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Nico Muhly |
 | composer (original music) | Nico Muhly |
 
 ## Direction and Choreography
@@ -879,15 +965,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mary Hurd |
 | Assistant Costume Designer | Mary Hurd |
+| Assistant Scenic Design | Bryan Johnson |
 | Assistant Scenic Designer | Bryan Johnson |
+| Assistant Sound Design | Charles Coes, Jason Choquette |
 | Assistant Sound Designer | Charles Coes, Jason Choquette |
+| Associate Lighting Design | Carolyn Wong |
 | Associate Lighting Designer | Carolyn Wong |
+| Associate Sound Design | Danny Erdberg |
 | Associate Sound Designer | Danny Erdberg |
+| Costume Designer | Bob Crowley |
 | Hair Design | Rachel Padula Shufelt |
+| Hair Designer | Rachel Padula Shufelt |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic & Costume Design | Bob Crowley |
+| Scenic Designer | Bob Crowley |
 | Sound Design | Clive Goodwin |
+| Sound Designer | Clive Goodwin |
 | assistant costume designer | Mary Hurd |
 | assistant scenic designer | Bryan Johnson |
 | assistant sound designer | Charles Coes |
@@ -902,8 +998,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Candy Kosow Gold, Charles Reetz, Greenleaf Productions, Maximilian Traber, Michael Crea, PJ Miller, Peg McFeeley Golden, Yohei Darius Suyama |
-| Producer | Charlie Stone, Deborah Barrera, GFOUR Productions, INFINITY Stages, JAM Theatricals, Jeffrey Richards, Jerry Frankel, John N. Hart Jr., Louis G. Spisto, Lucky VIII, MaryBeth O'Connor, Michael Palitz, Rebecca Gold, Scott H. Mauro, Scott M. Delman, Will Trice |
+| Associate Producer | Candy Kosow Gold, Charles Reetz, Golden + Gold, Greenleaf Productions, Maximilian Traber, Michael Crea, PJ Miller, Peg McFeeley Golden, Yohei Darius Suyama |
+| Producer | Charles E. Stone, Charlie Stone, Deborah Barrera, GFOUR Productions, INFINITY Stages, JAM Theatricals, Jeffrey Richards, Jerry Frankel, John N. Hart Jr., Lou Spisto / Lucky VIII, Louis G. Spisto, Lucky VIII, MaryBeth O'Connor, Mauro Taylor, Michael Palitz, Rebecca Gold, Scott H. Mauro, Scott M. Delman, Will Trice |
 | associate producer | Maximilian Traber |
 | producer | Lucky VIII |
 | producer (original) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -913,10 +1009,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | AKA |
-| Casting | Jim Carnahan, Stephen Kopel |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Stephen Kopel, Stephen Kopel C.S.A. |
 | Company Manager | Alexandra Agosta, Daniel Hoyos |
-| General Press Representative | Jeffrey Richards Associates |
-| Interactive Marketing Service | Broadway's+Best+Shows |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Alana Karpoff, Irene Gandy, Jeffrey Richards Associates |
+| Interactive Marketing Service | Andy Drachenberg, Broadway's+Best+Shows |
+| Press Associate | Christopher Pineda |
 | Press Representative | Alana Karpoff, Christopher Pineda, Irene Gandy, Thomas Raynor |
 | Production Stage Manager | Chris De+Camillis, Steven Zweigbaum |
 | Stage Manager | Chris De+Camillis, Denise Yaney |
@@ -1015,6 +1113,7 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-glass-menagerie-booth-theatre-vault-0000014009): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-glass-menagerie-494802): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

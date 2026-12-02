@@ -126,6 +126,10 @@ people:
       role: "Incidental Music"
       name: "Georges Auric"
       person_id: "39645"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Georges Auric"
+      person_id: "39645"
     - department: "writing"
       role: "playwright"
       name: "Ben Jonson"
@@ -201,6 +205,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Production Stage Manager"
+      name: "Marvin Krauss"
+      person_id: "ibdbp-marvinkrauss"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -341,6 +348,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Georges Auric |
+| Incidental music by | Georges Auric |
 | composer (incidental music) | Georges Auric |
 
 ## Direction and Choreography
@@ -375,7 +383,7 @@ No guest appearances recorded.
 | Company Manager | James S Miller |
 | General Manager for Compagnie Renaud - Barrault | C. Leonard |
 | General Press Representative | Martin Feinstein |
-| Production Stage Manager | Marvin A Krauss |
+| Production Stage Manager | Marvin A Krauss, Marvin Krauss |
 | Stage Manager for Compagnie Renaud - Barrault | Jean Salerno |
 | advertising | Lawrence Weiner |
 | associate press representative | Michael Sweeley |
@@ -440,4 +448,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Volpone](https://en.wikipedia.org/wiki/Volpone) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/volpone-2609): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

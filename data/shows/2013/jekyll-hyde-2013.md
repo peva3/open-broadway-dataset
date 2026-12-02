@@ -534,7 +534,7 @@ people:
       person_id: "18242"
     - role: "Producer"
       name: "Luigi Caiola"
-      person_id: "pbp-luigicaiola"
+      person_id: "ibdbp-luigicaiola"
     - role: "Producer"
       name: "Stewart F. Lane/Bonnie Comley"
       person_id: "pbp-stewartflanebonniecomley"

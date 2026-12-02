@@ -468,6 +468,42 @@ people:
       role: "Vocal Arrangements"
       name: "David Kreppel"
       person_id: "21933"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Oberacker"
+      person_id: "93020"
+    - department: "music"
+      role: "Lyricist"
+      name: "Rob Taylor"
+      person_id: "93628"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Oberacker"
+      person_id: "93020"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Kreppel"
+      person_id: "21933"
+    - department: "music"
+      role: "Musical Director"
+      name: "Fred Lassen"
+      person_id: "36510"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Greg Anthony Rassen"
+      person_id: "41873"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Perri"
+      person_id: "76617"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Rob Taylor"
+      person_id: "93628"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Oberacker"
+      person_id: "93020"
     - department: "direction"
       role: "director and choreographer"
       name: "Andy Blankenbuehler"
@@ -564,6 +600,74 @@ people:
       role: "Associate Hair/Makeup Design"
       name: "Brittany Hartman"
       person_id: "13025"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martin Schnellinger"
+      person_id: "pbp-martinschnellinger"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tina McCartney"
+      person_id: "pbp-tinamccartney"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jamie Roderick"
+      person_id: "pbp-jamieroderick"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Associate Hair Design"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Associate Makeup Design"
+      name: "Brittany Hartman"
+      person_id: "13025"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brandon Bagwell"
+      person_id: "pbp-brandonbagwell"
   producers:
     - role: "associate producer"
       name: "Paper Mill Playhouse"
@@ -643,6 +747,27 @@ people:
     - role: "Associate Producer"
       name: "Sammy Lopez"
       person_id: "pbp-sammylopez"
+    - role: "Producer"
+      name: "James & Catherine Berges"
+      person_id: "ibdbp-jamescatherineberges"
+    - role: "Producer"
+      name: "Darren DeVerna/Jere Harris"
+      person_id: "ibdbp-darrendevernajereharris"
+    - role: "Producer"
+      name: "Jeff & Ellen Adler"
+      person_id: "ibdbp-jeffellenadler"
+    - role: "Producer"
+      name: "Nancy & Randy Best"
+      person_id: "ibdbp-nancyrandybest"
+    - role: "Producer"
+      name: "Independent Presenters Network/Charles & Lisa Siegel"
+      person_id: "ibdbp-independentpresentersnetworkcharleslisasiegel"
+    - role: "Producer"
+      name: "Rosie Gunther McCooe/J. Scott & Sylvia G. Bechtel"
+      person_id: "ibdbp-rosiegunthermccooejscottsylviagbechtel"
+    - role: "Producer"
+      name: "Diane & John Kalishman/Alison & John Ferring"
+      person_id: "ibdbp-dianejohnkalishmanalisonjohnferring"
   crew:
     - role: "casting"
       name: "Tara Rubin Casting"
@@ -689,6 +814,21 @@ people:
     - role: "Company Manager"
       name: "Lizbeth Cone"
       person_id: "68165"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Stage Manager"
+      name: "Julia Jones"
+      person_id: "ibdbp-juliajones"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Casting"
+      name: "Lindsay Levine, CSA"
+      person_id: "ibdbp-lindsaylevinecsa"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Keyboards"
       performer: "Fred Lassen"
@@ -704,7 +844,7 @@ people:
       chair: null
     - instrument: "Reeds"
       performer: "Harry Hassell"
-      person_id: "pbp-harryhassell"
+      person_id: "ibdbp-harryhassell"
       chair: null
     - instrument: "Reeds"
       performer: "Greg Riley"
@@ -745,6 +885,30 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"
       person_id: "91355"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Matt Perri"
+      person_id: "76617"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Nick Marchione"
+      person_id: "ibdbp-nickmarchione"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "John Walsh"
+      person_id: "58778"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Michael Boscarino"
+      person_id: "78482"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jeff Caswell"
+      person_id: "54152"
+      chair: null
+    - instrument: "Bass"
+      performer: "Ray Kilday"
+      person_id: "91552"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1279,10 +1443,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1399,12 +1563,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Arranger | Greg Anthony Rassen |
-| Associate Conductor | Matt Hinkley, Matthew Antonio Perri |
+| Associate Conductor | Matt Hinkley, Matt Perri, Matthew Antonio Perri |
 | Co-Orchestrator | Bill Elliott, Greg Anthony Rassen |
+| Composer | Richard Oberacker |
 | Conductor | Fred Lassen, Matthew Antonio Perri |
+| Lyricist | Richard Oberacker, Rob Taylor |
 | Music Director | Fred Lassen |
 | Music Supervisor | Greg Anthony Rassen |
+| Musical Director | Fred Lassen |
+| Musical Supervisor | Greg Anthony Rassen |
 | Vocal Arrangements | David Kreppel |
+| Vocal arrangements by | David Kreppel |
 | co-orchestrator | Bill Elliott |
 | co-orchestrator, music supervisor and music arranger | Greg Anthony Rassen |
 | musical director and conductor | Fred Lassen |
@@ -1426,17 +1595,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Brandon Bagwell |
 | Assistant Lighting Designer | Brandon Bagwell |
+| Assistant Scenic Design | Rod Lemmond |
 | Assistant Scenic Designer | Rod Lemmond |
+| Associate Costume Design | Martin Schnellinger, Tina McCartney |
 | Associate Costume Designer | Martin Schnellinger, Tina McCartney |
+| Associate Hair Design | Brittany Hartman |
 | Associate Hair/Makeup Design | Brittany Hartman |
+| Associate Lighting Design | Jamie Roderick |
 | Associate Lighting Designer | Jamie Roderick |
+| Associate Makeup Design | Brittany Hartman |
+| Associate Scenic Design | Amanda Stephens |
 | Associate Scenic Designer | Amanda Stephens |
+| Associate Sound Design | Jessica Paz |
 | Associate Sound Designer | Jessica Paz |
 | Costume Design | Paloma Young |
+| Costume Designer | Paloma Young |
+| Hair and Wig Designer | Dave Bova, J Jared Janas |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
+| Make-up Designer | Dave Bova, J Jared Janas |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | Wig, Hair and Makeup Design | Dave Bova, J Jared Janas |
 | costume designer | Paloma Young |
 | lighting designer | Jeff Croiter |
@@ -1447,7 +1630,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Sammy Lopez |
-| Producer | David Lyons, Deep End Productions, Diane &amp; John Kalishman/Alison &amp; John Ferring, Gabrielle Palitz, Independent Presenters Network/Charles &amp; Lisa Siegel, James &amp; Catherine Berges, James L Nederlander, Jane Dubin, Jeff &amp; Ellen Adler, Jeremiah J. Harris &amp; Darren P. Deverna, Michael Palitz, Nancy &amp; Randy Best, Patty Baker, Peter Stern, Roger Horchow, Rosie Gunther McCooe/J. Scott &amp; Sylvia G. Bechtel, Roy Putrino/Heather Shields, Sarah Perot, Terry D. Loftis/Scott D. Huffman, Terry Schnuck, The Shubert Organization, Tom Kirdahy, Tom Smedes |
+| Producer | Darren DeVerna/Jere Harris, David Lyons, Deep End Productions, Diane & John Kalishman/Alison & John Ferring, Diane &amp; John Kalishman/Alison &amp; John Ferring, Gabrielle Palitz, Independent Presenters Network/Charles & Lisa Siegel, Independent Presenters Network/Charles &amp; Lisa Siegel, James & Catherine Berges, James &amp; Catherine Berges, James L Nederlander, Jane Dubin, Jeff & Ellen Adler, Jeff &amp; Ellen Adler, Jeremiah J. Harris &amp; Darren P. Deverna, Michael Palitz, Nancy & Randy Best, Nancy &amp; Randy Best, Patty Baker, Peter Stern, Roger Horchow, Rosie Gunther McCooe/J. Scott & Sylvia G. Bechtel, Rosie Gunther McCooe/J. Scott &amp; Sylvia G. Bechtel, Roy Putrino/Heather Shields, Sarah Perot, Terry D. Loftis/Scott D. Huffman, Terry Schnuck, The Shubert Organization, Tom Kirdahy, Tom Smedes |
 | associate producer | Paper Mill Playhouse |
 | producer | Tom Smedes |
 
@@ -1458,27 +1641,30 @@ No guest appearances recorded.
 | Advertising & Marketing | AKA |
 | Assistant Company Manager | Zak Jacobs |
 | Assistant Stage Manager | Colyn W. Fiendel |
-| Casting | Lindsay Levine, The TRC Company |
+| Casting | Lindsay Levine, Lindsay Levine, CSA, Tara Rubin Casting, The TRC Company |
 | Company Manager | Katie Pope, Lizbeth Cone |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Joe Perrotta, Melissa Cohen |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Joe Perrotta, Melissa Cohen |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Mark Dobrow |
-| Stage Manager | Julia P Jones |
+| Stage Manager | Julia Jones, Julia P Jones |
 | casting | Tara Rubin Casting |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
-| Bass | Raymond Kilday |
+| Bass | Ray Kilday, Raymond Kilday |
 | Drums | Adam Wolfe |
 | Keyboard Programmer | Randy Cohen |
-| Keyboards | Fred Lassen, Matthew Antonio Perri |
+| Keyboards | Fred Lassen, Matt Perri, Matthew Antonio Perri |
 | Keyboards/Guitar | Matt Hinkley |
 | Reeds | Greg Riley, Harry Hassell, Vito Chiavuzzo |
 | Trombone | Jeff Caswell, Michael Boscarino |
+| Trombones | Jeff Caswell, Michael Boscarino |
 | Trumpet | John Walsh, Nicholas Marchione |
+| Trumpets | John Walsh, Nick Marchione |
 | Violin/Viola | Sylvia D'Avanzo |
 
 ## Other Credits
@@ -1572,6 +1758,7 @@ With renewed determination that ("Nobody") tells them 'no', the Band begins play
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bandstand (musical)](https://en.wikipedia.org/wiki/Bandstand_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bandstand-511287): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

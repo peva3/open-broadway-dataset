@@ -1110,6 +1110,552 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Deanna Aguinaga"
+      person_id: "pbp-deannaaguinaga"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jerad Bortz"
+      person_id: "54684"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rachel Bress"
+      person_id: "90831"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lanene Charters"
+      person_id: "64577"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joanna Chozen"
+      person_id: "pbp-joannachozen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Farver"
+      person_id: "pbp-matthewfarver"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "AJ Fisher"
+      person_id: "pbp-ajfisher"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kelly Fletcher"
+      person_id: "pbp-kellyfletcher"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rachel Frankenthal"
+      person_id: "pbp-rachelfrankenthal"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Gonzalez"
+      person_id: "pbp-tonygonzalez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robin Levine"
+      person_id: "pbp-robinlevine"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tyler Maynard"
+      person_id: "106348"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Britt Shubow"
+      person_id: "pbp-brittshubow"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "David Ayers"
+      person_id: "21511"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali, Sophie Sheridan"
+      performer: "Natalie Bradshaw"
+      person_id: "83788"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa"
+      performer: "Felicity Claire"
+      person_id: "pbp-felicityclaire"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie, Pepper"
+      performer: "Mark Dancewicz"
+      person_id: "pbp-markdancewicz"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya, Rosie, Donna Sheridan"
+      performer: "Annie Edgerton"
+      person_id: "pbp-annieedgerton"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie, Father Alexandrios"
+      performer: "Carlos L Encinias"
+      person_id: "14513"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie, Father Alexandrios"
+      performer: "Shakiem Evans"
+      person_id: "pbp-shakiemevans"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin, Harry Bright, Sam Carmichael, Father Alexandrios"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya, Donna Sheridan, Rosie"
+      performer: "Heidi Godt"
+      person_id: "pbp-heidigodt"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Sheridan, Tanya, Rosie"
+      performer: "Lori Hammel"
+      person_id: "pbp-lorihammel"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin, Harry Bright, Sam Carmichael, Father Alexandrios"
+      performer: "Kurt Andrew Hansen"
+      person_id: "pbp-kurtandrewhansen"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Sheridan, Tanya"
+      performer: "Carol Linnea Johnson"
+      person_id: "pbp-carollinneajohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Moeisha McGill"
+      person_id: "pbp-moeishamcgill"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Monette McKay"
+      person_id: "81637"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosie, Tanya, Donna Sheridan"
+      performer: "Corinne Melançon"
+      person_id: "pbp-corinnemelancon"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Paul HeeSang Miller"
+      person_id: "87683"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Sheridan, Tanya"
+      performer: "Jeanine Morick"
+      person_id: "53919"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya, Rosie"
+      performer: "Meghan Colleen Moroney"
+      person_id: "pbp-meghancolleenmoroney"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepper"
+      performer: "Ian Paget"
+      person_id: "47950"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Joi Danielle Price"
+      person_id: "pbp-joidanielleprice"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosie"
+      performer: "Sandy Rosenberg"
+      person_id: "98557"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "Ryan Sander"
+      person_id: "pbp-ryansander"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa, Ali"
+      performer: "Sharone Sayegh"
+      person_id: "99563"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepper"
+      performer: "Darryl Semira"
+      person_id: "21349"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "Michael Benjamin Washington"
+      person_id: "78459"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya, Rosie, Donna Sheridan"
+      performer: "Laurie Wells"
+      person_id: "pbp-lauriewells"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali, Lisa"
+      performer: "Leah Zepel"
+      person_id: "pbp-leahzepel"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Erica Mansfield"
+      person_id: "31305"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Collette Simmons"
+      person_id: "19370"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin, Harry Bright, Father Alexandrios, Sam Carmichael"
+      performer: "Timothy Booth"
+      person_id: "pbp-timothybooth"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Sheridan, Tanya, Rosie"
+      performer: "Jen Burleigh-Bentz"
+      person_id: "pbp-jenburleighbentz"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepper"
+      performer: "Isaac Calpito"
+      person_id: "48853"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin, Harry Bright, Father Alexandrios"
+      performer: "Christopher Carl"
+      person_id: "pbp-christophercarl"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan"
+      performer: "Samantha Eggers"
+      person_id: "pbp-samanthaeggers"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya, Rosie, Donna Sheridan"
+      performer: "Lori Haley Fox"
+      person_id: "pbp-lorihaleyfox"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Frankie James Grande"
+      person_id: "ibdbp-frankiejamesgrande"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin, Harry Bright"
+      performer: "Bryan Scott Johnson"
+      person_id: "pbp-bryanscottjohnson"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa, Ali"
+      performer: "Monica Kapoor"
+      person_id: "pbp-monicakapoor"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan"
+      performer: "Veronica J. Kuehn"
+      person_id: "pbp-veronicajkuehn"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "Steve Morgan"
+      person_id: "101559"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan"
+      performer: "Megan Osterhaus"
+      person_id: "77969"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali, Lisa"
+      performer: "Courtney Reed"
+      person_id: "19914"
+      covers: null
+      start: null
+      end: null
+    - character: "Pepper"
+      performer: "Gerard Salvador"
+      person_id: "pbp-gerardsalvador"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adrienne Jean Fisher"
+      person_id: "ibdbp-adriennejeanfisher"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric Giancola"
+      person_id: "31155"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Corey Greenan"
+      person_id: "19746"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Hudson Myers"
+      person_id: "pbp-christopherhudsonmyers"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Lauren Sambataro"
+      person_id: "pbp-laurensambataro"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Traci Victoria"
+      person_id: "pbp-tracivictoria"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisa"
+      performer: "Sydni Beaudoin"
+      person_id: "pbp-sydnibeaudoin"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosie, Donna Sheridan"
+      performer: "Michelle Dawson"
+      person_id: "79417"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosie, Tanya"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan, Ali"
+      performer: "Natalie Gallo"
+      person_id: "pbp-nataliegallo"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Albert Guerzon"
+      person_id: "2094"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Carmichael, Father Alexandrios, Harry Bright"
+      performer: "Ian Knauer"
+      person_id: "47930"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali, Sophie Sheridan"
+      performer: "Alison Luff"
+      person_id: "3599"
+      covers: null
+      start: null
+      end: null
+    - character: "Tanya, Donna Sheridan, Rosie"
+      performer: "Jennifer Noth"
+      person_id: "ibdbp-jennifernoth"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Amina Robinson"
+      person_id: "pbp-aminarobinson"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan"
+      performer: "Elizabeth Share"
+      person_id: "pbp-elizabethshare"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Allison Strong"
+      person_id: "3886"
+      covers: null
+      start: null
+      end: null
+    - character: "Donna Sheridan, Tanya, Rosie"
+      performer: "Jennifer Swiderski"
+      person_id: "pbp-jenniferswiderski"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Bright, Father Alexandrios, Sam Carmichael"
+      performer: "Victor Wallace"
+      person_id: "pbp-victorwallace"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "Blake Whyte"
+      person_id: "pbp-blakewhyte"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Adam Michael Hart"
+      person_id: "pbp-adammichaelhart"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tyler McKenzie"
+      person_id: "pbp-tylermckenzie"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tera Lee Pollin"
+      person_id: "103411"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Austin, Father Alexandrios, Sam Carmichael, Harry Bright"
+      performer: "Tony Clements"
+      person_id: "pbp-tonyclements"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Antoinette Comer"
+      person_id: "pbp-antoinettecomer"
+      covers: null
+      start: null
+      end: null
+    - character: "Sam Carmichael, Bill Austin, Harry Bright, Father Alexandrios"
+      performer: "Ben McHugh"
+      person_id: "pbp-benmchugh"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie"
+      performer: "Patrick Ortiz"
+      person_id: "pbp-patrickortiz"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Ashley Park"
+      person_id: "7486"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "Jacob Pinion"
+      person_id: "pbp-jacobpinion"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Elena Ricardo"
+      person_id: "pbp-elenaricardo"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky"
+      performer: "Neil Starkenberg"
+      person_id: "pbp-neilstarkenberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry Bright"
+      performer: "Robert J. Townsend"
+      person_id: "pbp-robertjtownsend"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "Santina Umbach"
+      person_id: "pbp-santinaumbach"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Alexandrios, Harry Bright, Bill Austin"
+      performer: "Jason Watson"
+      person_id: "pbp-jasonwatson"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie Sheridan"
+      performer: "Chelsea Williams"
+      person_id: "pbp-chelseawilliams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1177,8 +1723,32 @@ people:
       role: "Associate Music Supervisor"
       name: "David Holcenberg"
       person_id: "21853"
+    - department: "music"
+      role: "Composer"
+      name: "Benny Andersson"
+      person_id: "pbp-bennyandersson"
+    - department: "music"
+      role: "Lyricist"
+      name: "Benny Andersson"
+      person_id: "pbp-bennyandersson"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Benny Andersson"
+      person_id: "pbp-bennyandersson"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Rob Preuss"
+      person_id: "93618"
     - department: "writing"
       role: "bookwriter"
+      name: "Catherine Johnson"
+      person_id: "15397"
+    - department: "writing"
+      role: "Book Writer"
       name: "Catherine Johnson"
       person_id: "15397"
     - department: "direction"
@@ -1345,6 +1915,66 @@ people:
       role: "Assistant Costume Designer"
       name: "Robert J Martin"
       person_id: "94291"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Andrew Bruce"
+      person_id: "4658"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jonathan Allen"
+      person_id: "pbp-jonathanallen"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Lucy Gaiger"
+      person_id: "pbp-lucygaiger"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Holmes"
+      person_id: "21855"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Andy Voller"
+      person_id: "4914"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Brian Beasley"
+      person_id: "12801"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Lowney"
+      person_id: "pbp-jeffreylowney"
   producers:
     - role: "executive producer (littlestar ltd.)"
       name: "Andrew Treagus"
@@ -1365,6 +1995,9 @@ people:
       name: "Littlestar Ltd."
       person_id: "pbp-littlestarltd"
     - role: "Executive Producer for Littlestar Ltd."
+      name: "Andrew Treagus"
+      person_id: "4811"
+    - role: "Executive Producer for Littlestar Ltd"
       name: "Andrew Treagus"
       person_id: "4811"
   crew:
@@ -1506,6 +2139,27 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "House Manager"
+      name: "Manuel L Levine"
+      person_id: "71918"
+    - role: "Company Manager"
+      name: "Devin M Keudell"
+      person_id: "23203"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing Direction"
+      name: "McCabes"
+      person_id: "77902"
+    - role: "Marketing US"
+      name: "TMG - The Marketing Group"
+      person_id: "pbp-tmgthemarketinggroup"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "percussion"
       performer: "David Nyberg"
@@ -1598,6 +2252,14 @@ people:
     - instrument: "Drums"
       performer: "Ray Marchica"
       person_id: "91574"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Rob Preuss"
+      person_id: "93618"
+      chair: null
+    - instrument: "Guitar 2"
+      performer: "Jeff Campbell"
+      person_id: "ibdbp-jeffcampbell"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -5901,10 +6563,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -6085,26 +6747,117 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Ali | Allison Strong | Understudy/Swing |
 | Ali | Kim E J Balmilero | Understudy/Swing |
 | Ali | Kristin McDonald | Understudy/Swing |
+| Ali | Ashley Park | Understudy/Swing |
+| Ali | Monette McKay | Understudy/Swing |
+| Ali | Amina Robinson | Understudy/Swing |
+| Ali | Antoinette Comer | Understudy/Swing |
+| Ali | Elena Ricardo | Understudy/Swing |
+| Ali | Joi Danielle Price | Understudy/Swing |
+| Ali | Moeisha McGill | Understudy/Swing |
+| Ali | Santina Umbach | Understudy/Swing |
+| Ali, Lisa | Courtney Reed | Understudy/Swing |
+| Ali, Lisa | Leah Zepel | Understudy/Swing |
+| Ali, Sophie Sheridan | Alison Luff | Understudy/Swing |
+| Ali, Sophie Sheridan | Natalie Bradshaw | Understudy/Swing |
+| Bill Austin, Father Alexandrios, Sam Carmichael, Harry Bright | Tony Clements | Understudy/Swing |
+| Bill Austin, Harry Bright | Bryan Scott Johnson | Understudy/Swing |
+| Bill Austin, Harry Bright, Father Alexandrios | Christopher Carl | Understudy/Swing |
+| Bill Austin, Harry Bright, Father Alexandrios, Sam Carmichael | Timothy Booth | Understudy/Swing |
+| Bill Austin, Harry Bright, Sam Carmichael, Father Alexandrios | Tom Galantich | Understudy/Swing |
+| Bill Austin, Harry Bright, Sam Carmichael, Father Alexandrios | Kurt Andrew Hansen | Understudy/Swing |
 | Bill Austin; Harry Bright; Sam Carmichael | Tony Carlin | Understudy/Swing |
 | Bill Austin; Sam Carmichael | Brent Black | Understudy/Swing |
+| Donna Sheridan, Tanya | Jeanine Morick | Understudy/Swing |
+| Donna Sheridan, Tanya | Carol Linnea Johnson | Understudy/Swing |
+| Donna Sheridan, Tanya, Rosie | Jen Burleigh-Bentz | Understudy/Swing |
+| Donna Sheridan, Tanya, Rosie | Jennifer Swiderski | Understudy/Swing |
+| Donna Sheridan, Tanya, Rosie | Lori Hammel | Understudy/Swing |
 | Donna Sheridan; Rosie; Tanya | Marsha Waterbury | Understudy/Swing |
 | Eddie | Chris Prinzo | Understudy/Swing |
+| Eddie | Albert Guerzon | Understudy/Swing |
+| Eddie | Paul HeeSang Miller | Understudy/Swing |
+| Eddie | Frankie James Grande | Understudy/Swing |
+| Eddie | Patrick Ortiz | Understudy/Swing |
+| Eddie, Father Alexandrios | Carlos L Encinias | Understudy/Swing |
+| Eddie, Father Alexandrios | Shakiem Evans | Understudy/Swing |
+| Eddie, Pepper | Mark Dancewicz | Understudy/Swing |
 | Eddie; Sky | Peter Matthew Smith | Understudy/Swing |
+| Father Alexandrios, Harry Bright, Bill Austin | Jason Watson | Understudy/Swing |
 | Harry Bright | Bill Carmichael | Understudy/Swing |
+| Harry Bright | Robert J. Townsend | Understudy/Swing |
+| Harry Bright, Father Alexandrios, Sam Carmichael | Victor Wallace | Understudy/Swing |
 | Lisa | Yuka Takara | Understudy/Swing |
 | Lisa | Meredith Akins | Understudy/Swing |
+| Lisa | Felicity Claire | Understudy/Swing |
+| Lisa | Sydni Beaudoin | Understudy/Swing |
+| Lisa, Ali | Sharone Sayegh | Understudy/Swing |
+| Lisa, Ali | Monica Kapoor | Understudy/Swing |
 | Pepper | Stephan Alexander | Understudy/Swing |
+| Pepper | Darryl Semira | Understudy/Swing |
+| Pepper | Ian Paget | Understudy/Swing |
+| Pepper | Isaac Calpito | Understudy/Swing |
+| Pepper | Gerard Salvador | Understudy/Swing |
 | Rosie | Robin Baxter | Understudy/Swing |
+| Rosie | Sandy Rosenberg | Understudy/Swing |
+| Rosie, Donna Sheridan | Michelle Dawson | Understudy/Swing |
+| Rosie, Tanya | Stacia Fernandez | Understudy/Swing |
+| Rosie, Tanya, Donna Sheridan | Corinne Melançon | Understudy/Swing |
+| Sam Carmichael, Bill Austin, Harry Bright, Father Alexandrios | Ben McHugh | Understudy/Swing |
+| Sam Carmichael, Father Alexandrios, Harry Bright | Ian Knauer | Understudy/Swing |
+| Sky | Steve Morgan | Understudy/Swing |
+| Sky | David Ayers | Understudy/Swing |
+| Sky | Michael Benjamin Washington | Understudy/Swing |
 | Sky | Adam Monley | Understudy/Swing |
+| Sky | Blake Whyte | Understudy/Swing |
+| Sky | Jacob Pinion | Understudy/Swing |
+| Sky | Neil Starkenberg | Understudy/Swing |
+| Sky | Ryan Sander | Understudy/Swing |
 | Sophie Sheridan | Somer Lee Graham | Understudy/Swing |
+| Sophie Sheridan | Megan Osterhaus | Understudy/Swing |
 | Sophie Sheridan | Meghann Dreyfuss | Understudy/Swing |
+| Sophie Sheridan | Chelsea Williams | Understudy/Swing |
+| Sophie Sheridan | Elizabeth Share | Understudy/Swing |
+| Sophie Sheridan | Samantha Eggers | Understudy/Swing |
+| Sophie Sheridan | Veronica J. Kuehn | Understudy/Swing |
+| Sophie Sheridan, Ali | Natalie Gallo | Understudy/Swing |
 | Swing | Hollie Howard | Understudy/Swing |
 | Swing | Janet Rothermel | Understudy/Swing |
 | Swing | Barrett Foa | Understudy/Swing |
 | Swing; Pepper | Jon Erik Goldberg | Understudy/Swing |
 | Tanya | Leslie Alexander | Understudy/Swing |
+| Tanya, Donna Sheridan, Rosie | Jennifer Noth | Understudy/Swing |
+| Tanya, Donna Sheridan, Rosie | Heidi Godt | Understudy/Swing |
+| Tanya, Rosie | Meghan Colleen Moroney | Understudy/Swing |
+| Tanya, Rosie, Donna Sheridan | Annie Edgerton | Understudy/Swing |
+| Tanya, Rosie, Donna Sheridan | Laurie Wells | Understudy/Swing |
+| Tanya, Rosie, Donna Sheridan | Lori Haley Fox | Understudy/Swing |
+| Understudy/Swing | Tera Lee Pollin | Understudy/Swing |
+| Understudy/Swing | Tyler Maynard | Understudy/Swing |
+| Understudy/Swing | Collette Simmons | Understudy/Swing |
+| Understudy/Swing | Corey Greenan | Understudy/Swing |
+| Understudy/Swing | Eric Giancola | Understudy/Swing |
+| Understudy/Swing | Erica Mansfield | Understudy/Swing |
+| Understudy/Swing | Jerad Bortz | Understudy/Swing |
+| Understudy/Swing | Lanene Charters | Understudy/Swing |
+| Understudy/Swing | Rachel Bress | Understudy/Swing |
+| Understudy/Swing | Adrienne Jean Fisher | Understudy/Swing |
+| Understudy/Swing | Adam Michael Hart | Understudy/Swing |
+| Understudy/Swing | AJ Fisher | Understudy/Swing |
+| Understudy/Swing | Britt Shubow | Understudy/Swing |
+| Understudy/Swing | Christopher Hudson Myers | Understudy/Swing |
+| Understudy/Swing | Deanna Aguinaga | Understudy/Swing |
+| Understudy/Swing | Joanna Chozen | Understudy/Swing |
+| Understudy/Swing | Kelly Fletcher | Understudy/Swing |
+| Understudy/Swing | Lauren Sambataro | Understudy/Swing |
+| Understudy/Swing | Matthew Farver | Understudy/Swing |
+| Understudy/Swing | Rachel Frankenthal | Understudy/Swing |
+| Understudy/Swing | Robin Levine | Understudy/Swing |
+| Understudy/Swing | Tony Gonzalez | Understudy/Swing |
+| Understudy/Swing | Traci Victoria | Understudy/Swing |
+| Understudy/Swing | Tyler McKenzie | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -6227,10 +6980,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Rob Preuss |
 | Associate Music Director | Rob Preuss, Steve Marzullo |
 | Associate Music Supervisor | David Holcenberg |
+| Composer | Benny Andersson |
 | Conductor | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
+| Lyricist | Benny Andersson |
 | Music Director | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
+| Music orchestrated by | Benny Andersson |
+| Musical Director | David Holcenberg |
 | Musical Supervisor | Martin Koch |
 | Orchestrations | Benny Andersson, Björn Ulvaeus |
 | conductor | David Holcenberg |
@@ -6257,17 +7015,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert J Martin |
 | Assistant Costume Designer | Angela Kahler, Brian Russman, Robert J Martin |
+| Assistant Lighting Design | Jeffrey Lowney |
 | Assistant Lighting Designer | Jeffrey Lowney |
+| Associate Costume Design | Lucy Gaiger, Scott Traugott |
 | Associate Costume Designer | Lucy Gaiger, Scott Traugott |
 | Associate Hair Designer | Josh Marquette |
+| Associate Lighting Design | Andy Voller, David Holmes, Ed McCarthy |
 | Associate Lighting Designer | Andrew Voller, David Holmes, Ed McCarthy |
+| Associate Scenic Design | Jonathan Allen, Nancy Thun |
 | Associate Scenic Designer (UK) | Jonathan Allen |
 | Associate Scenic Designer (US) | Nancy Thun |
+| Associate Sound Design | Brian Beasley, David Patridge |
 | Associate Sound Designer | Brian Beasley, Brian Buchanan, David Patridge |
 | Lighting Design | Howard Harrison |
+| Lighting Designer | Howard Harrison |
 | Sound Design | Andrew Bruce, Bobby Aitken |
+| Sound Designer | Andrew Bruce, Bobby Aitken |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | associate costume design | Scott Traugott |
 | associate lighting design | David Holmes |
 | associate lighting designer | Andy Voller |
@@ -6283,6 +7050,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer for Littlestar Ltd | Andrew Treagus |
 | Executive Producer for Littlestar Ltd. | Andrew Treagus |
 | Producer | Björn Ulvaeus, Judy Craymer, Littlestar Ltd., Richard East |
 | executive producer (littlestar ltd.) | Andrew Treagus |
@@ -6292,19 +7060,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Lisa Jaeger, Liza Garcia, Margaret Skoglund |
 | Assistant Stage Manager | Charlene Speyerer |
 | Associate Company Manager | Danielle Saks, Ryan Conway |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Casting Consultant | David Grindrod |
-| Company Manager | Devin Keudell, J Anthony Magner, Rina L Saltzman |
+| Company Manager | Devin Keudell, Devin M Keudell, J Anthony Magner, Rina L Saltzman |
 | General Manager | Amy Jacobs, Bespoke Theatricals, Devin Keudell, Nina Lannan Associates |
+| House Manager | Manuel L Levine |
 | Interactive Marketing | Situation Interactive |
 | Marketing | Serino Coyne |
 | Marketing - U.S. | Allied Live, TMG - The Marketing Group |
+| Marketing Direction | McCabes |
 | Marketing Direction (Worldwide) | McCabes |
-| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
+| Marketing US | TMG - The Marketing Group |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jackie Green, Jennie Mamary, Joe Perrotta, Karalee Dawn, Kelly Guiod, Steven Padla |
 | Production Manager | Arthur P Siccardi |
 | Production Stage Manager | Andrew Fenton, Sherry Cohen |
 | Stage Manager | Dean R Greer, Lisa Buxbaum, Michael Pule, Sherry Cohen |
@@ -6326,10 +7097,10 @@ No guest appearances recorded.
 | Bass | Paul Adamy |
 | Drums | Gary Tillman, Ray Marchica |
 | Guitar 1 | Doug Quinn |
-| Guitar 2 | Jeffrey Lee Campbell |
+| Guitar 2 | Jeff Campbell, Jeffrey Lee Campbell |
 | Keyboard 1 | David Holcenberg, Rob Preuss, Wendy Bobbitt Cavett |
 | Keyboard 2 | Rob Preuss, Steve Marzullo |
-| Keyboard 3 | Christopher Clark, Steve Marzullo, Sue Anschutz |
+| Keyboard 3 | Christopher Clark, Rob Preuss, Steve Marzullo, Sue Anschutz |
 | Keyboard 4 | Myles Chase |
 | Percussion | David Nyberg |
 | bass | Paul Adamy |
@@ -6431,6 +7202,7 @@ Before the curtain rises, the orchestra starts playing the overture, which is a 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mamma Mia! (musical)](https://en.wikipedia.org/wiki/Mamma_Mia%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mamma-mia-12925): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -266,6 +266,10 @@ people:
       role: "Playwright"
       name: "David Henry Hwang"
       person_id: "21838"
+    - department: "writing"
+      role: "Writer"
+      name: "David Henry Hwang"
+      person_id: "21838"
     - department: "direction"
       role: "director"
       name: "Julie Taymor"
@@ -366,6 +370,54 @@ people:
       role: "Associate Make-up Designer"
       name: "Angela Johnson"
       person_id: "4961"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Paul Steinberg"
+      person_id: "88021"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Hoffman"
+      person_id: "19564"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Judy Chin"
+      person_id: "60770"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sara Jean Tosetti"
+      person_id: "98633"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Angela L. Johnson"
+      person_id: "ibdbp-angelaljohnson"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Blake Palmer"
+      person_id: "pbp-blakepalmer"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
+      name: "Bekah Carey"
+      person_id: "pbp-bekahcarey"
   producers:
     - role: "associate producer"
       name: "Cecilia Herbert"
@@ -409,6 +461,12 @@ people:
     - role: "Associate Producer"
       name: "Cecilia Herbert"
       person_id: "15667"
+    - role: "Producer"
+      name: "Gilad-Rogowsky"
+      person_id: "ibdbp-giladrogowsky"
+    - role: "Producer"
+      name: "Spencer Ross"
+      person_id: "ibdbp-spencerross"
   crew:
     - role: "general manager"
       name: "RichardsCliman Inc"
@@ -461,6 +519,18 @@ people:
     - role: "Digital Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "Casting"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
+    - role: "Casting"
+      name: "Will Cantler, CSA"
+      person_id: "ibdbp-willcantlercsa"
+    - role: "Casting"
+      name: "Karyn Casl, CSA"
+      person_id: "ibdbp-karyncaslcsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra:
     - instrument: "Percussionist and Accordionist"
       performer: "Jianpeng Feng"
@@ -675,20 +745,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Design | Bekah Carey |
 | Assistant Hair/Wig Designer | Bekah Carey |
+| Assistant Scenic Design | Blake Palmer |
 | Assistant Scenic Designer | Blake Palmer |
+| Associate Costume Design | Sara Jean Tosetti |
 | Associate Costume Designer | Sara Jean Tosetti |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Make-Up Design | Angela L. Johnson |
 | Associate Make-up Designer | Angela Johnson |
+| Associate Sound Design | Alex Neumann |
 | Associate Sound Designer | Alex Neumann |
 | Clive Owen Hair Design | Suzy Mazzarese-Allison |
 | Costume Design | Constance Hoffman |
+| Costume Designer | Constance Hoffman |
 | Electronic Music Designer | Richard Martinez |
 | Hair & Wig Design | Dave Bova |
+| Hair and Wig Designer | Dave Bova |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-up Design | Judy Chin |
+| Make-up Designer | Judy Chin |
 | Scenic Design | Paul Steinberg |
+| Scenic Designer | Paul Steinberg |
 | Sound Design | Will Pickens |
+| Sound Designer | Will Pickens |
 | costume designer | Constance Hoffman |
 | lighting designer | Donald Holder |
 | makeup designer | Judy Chin |
@@ -701,7 +783,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Cecilia Herbert |
-| Producer | Benjamin Feldman, Doug Morris, Hunter Arnold, JAM Theatricals, Jim Kierstead, Kenneth Teaton, Nelle Nugent, Spencer B. Ross, Steve Traxler, Sue Gilad &amp; Larry Rogowsky |
+| Producer | Benjamin Feldman, Doug Morris, Gilad-Rogowsky, Hunter Arnold, JAM Theatricals, Jim Kierstead, Kenneth Teaton, Nelle Nugent, Spencer B. Ross, Spencer Ross, Steve Traxler, Sue Gilad &amp; Larry Rogowsky |
 | associate producer | Cecilia Herbert |
 | producer | Steve Traxler |
 | producer (in association with) | Jeffrey Sosnick |
@@ -713,12 +795,12 @@ No music credits recorded.
 | Advertising | AKA |
 | Assistant Company Manager | Andrew Lieberman |
 | Assistant Stage Manager | Jereme Kyle Lewis |
-| Casting | Adam Caldwell, Karyn Casl, Telsey + Company, William Cantler |
+| Casting | Adam Caldwell, Adam Caldwell, CSA, Karyn Casl, Karyn Casl, CSA, Telsey + Company, Will Cantler, CSA, William Cantler |
 | Company Manager | Bruce Klinger |
 | Digital Marketing | Situation Interactive |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Press Representative | Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
 | Production Stage Manager | Robert Bennett |
 | general manager | RichardsCliman Inc |
 | general manager richards / climan, inc. | Tamar Climan |
@@ -790,4 +872,5 @@ In act three, Song reveals himself to the audience as a man, without makeup and 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [M. Butterfly](https://en.wikipedia.org/wiki/M._Butterfly) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/m-butterfly-cort-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/m-butterfly-515103): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Helen Carver"
+      performer: "Anne Swift"
+      person_id: "ibdbp-anneswift"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Ernest Friedman"
       performer: "Donald Buka"
@@ -240,6 +247,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -293,8 +316,15 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
   orchestra:
     - instrument: "Entre'acte music performed at the piano"
+      performer: "Don Josephson"
+      person_id: "24001"
+      chair: null
+    - instrument: "Entre'acte music performed at the piano by"
       performer: "Don Josephson"
       person_id: "24001"
       chair: null
@@ -407,6 +437,7 @@ No pre-Broadway engagement recorded.
 | Gilda | Jill Clayburgh |
 | Grace Torrence | Lisa Kirk |
 | Helen Carver | Ann Swift |
+| Helen Carver | Anne Swift |
 | Henry Carver | Robertson Carricart |
 | Leo | Raul Julia |
 | Matthew Birbeck | Arthur French |
@@ -459,9 +490,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant lighting designer | Susan A White |
 | costume designer | Ann Roth |
 | lighting designer | Marc B Weiss |
@@ -484,7 +519,7 @@ No music credits recorded.
 | Circle in the Square Press Representative | David Roggensack |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | William Conn |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Ted William Sowa |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -499,6 +534,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Entre'acte music performed at the piano | Don Josephson |
+| Entre'acte music performed at the piano by | Don Josephson |
 
 ## Other Credits
 
@@ -558,4 +594,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Design for Living](https://en.wikipedia.org/wiki/Design_for_Living) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/design-for-living-4340): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

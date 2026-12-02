@@ -182,6 +182,10 @@ people:
       role: "Director"
       name: "José Quintero"
       person_id: "60421"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ben Levit"
+      person_id: "9242"
     - department: "design"
       role: "lighting designer"
       name: "Ben Edwards"
@@ -218,6 +222,26 @@ people:
       role: "Make-Up Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -235,6 +259,12 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
+      name: "Hildy Parks"
+      person_id: "47057"
+    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -383,10 +413,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -464,6 +494,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ben Levit |
 | Director | José Quintero |
 | assistant to the director | Ben Levit |
 | director | José Quintero |
@@ -473,10 +504,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Make-Up Design | J Roy Helland |
+| Make-up Designer | J Roy Helland |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | lighting designer | Ben Edwards |
 | make-up designer | J Roy Helland |
@@ -487,7 +523,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Hildy Parks, Roy A Somlyo |
-| Producer | Alexander H Cohen |
+| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
 | producer | Alexander H Cohen |
 | producer (by arrangement with) | Edward L Schuman |
 | producer (co-producer) | Roy A Somlyo |
@@ -570,5 +606,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anna-christie-imperial-theatre-vault-0000006042): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anna-christie-3993): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

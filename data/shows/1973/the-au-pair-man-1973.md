@@ -98,6 +98,10 @@ people:
       role: "Casting Director for NY Shakespeare Festival"
       name: "Mary Goldberg"
       person_id: "75810"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John High"
+      person_id: "57721"
     - department: "design"
       role: "scenic designer"
       name: "John Conklin"
@@ -130,6 +134,22 @@ people:
       role: "Graphic Designer"
       name: "Susan Frank"
       person_id: "102088"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Miss Harris' hair styles designed by"
+      name: "Ray Iagnocco"
+      person_id: "91545"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -143,6 +163,12 @@ people:
     - role: "Producer"
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "production stage manager"
       name: "Dean Compton"
@@ -192,6 +218,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -365,6 +394,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John High |
 | Casting Director for NY Shakespeare Festival | Mary Goldberg |
 | Director | Gerald Freedman |
 | assistant to the director | John High |
@@ -375,10 +405,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Graphic Designer | Susan Frank |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
+| Miss Harris' hair styles designed by | Ray Iagnocco |
 | Miss Harris\' hair styles designed | Ray Iagnocco |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Conklin |
@@ -387,8 +421,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
 | Consultant to the Producer | Novella Nelson |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -396,7 +431,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Company Manager for NY Shakespeare Festival at Lincoln Center | Charles Willard |
 | General Manager for NY Shakespeare Festival | David Black |
 | General Manager for NY Shakespeare Festival at Lincoln Center | Robert Kamlot |
@@ -466,4 +501,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-au-pair-man-3669): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

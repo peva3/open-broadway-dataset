@@ -112,6 +112,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Caesario Grimaldi"
+      performer: "Al Henderson"
+      person_id: "ibdbp-alhenderson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -161,6 +167,22 @@ people:
       person_id: "104224"
     - department: "design"
       role: "Hair Design"
+      name: "Michel Kazan"
+      person_id: "79349"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michel Kazan"
       person_id: "79349"
   producers:
@@ -228,6 +250,12 @@ people:
     - role: "Company Manager"
       name: "Richard Highley"
       person_id: "92819"
+    - role: "Company Manager"
+      name: "Gene Wolsk"
+      person_id: "38058"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -399,6 +427,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Caesario Grimaldi | Albert Henderson | Understudy/Swing |
+| Caesario Grimaldi | Al Henderson | Understudy/Swing |
 | Pamela Pew-Pickett | Nancy Marchand | Understudy/Swing |
 | Person; Robert Pickett | Martin Gold | Understudy/Swing |
 
@@ -428,9 +457,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Michel Kazan |
+| Hair Designer | Michel Kazan |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Theoni V Aldredge |
 | hair designer | Michel Kazan |
 | lighting designer | Will Steven Armstrong |
@@ -447,9 +480,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Warren Lyons |
-| Company Manager | Eugene V Wolsk, Manny Davis, Richard Highley |
+| Company Manager | Eugene V Wolsk, Gene Wolsk, Manny Davis, Richard Highley |
 | General Manager | Jack Schlissel |
 | General Press Representative | Frank Goodman |
 | Press Representative | Ben Washer |
@@ -517,4 +550,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tchin-Tchin](https://en.wikipedia.org/wiki/Tchin-Tchin) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tchin-tchin-2925): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -161,6 +161,18 @@ people:
       role: "Lighting Design"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer (in association with)"
       name: "Alan Silverman"
@@ -186,6 +198,9 @@ people:
     - role: "Associate Producer"
       name: "Theodore Ravinett"
       person_id: "104182"
+    - role: "Producer"
+      name: "Joel W Schenker"
+      person_id: "56628"
   crew:
     - role: "company manager"
       name: "David Payne"
@@ -355,8 +370,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Schroder |
+| Costume Designer | William Schroder |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Steven Rubin |
+| Scenic Designer | Steven Rubin |
 | costume designer | William Schroder |
 | lighting designer | Marc B Weiss |
 | scenic designer | Steven Rubin |
@@ -366,7 +384,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Theodore Ravinett |
-| Producer | Chester Gore, Jay J. Cohen, Joel Schenker, Richard Press |
+| Producer | Chester Gore, Jay J. Cohen, Joel Schenker, Joel W Schenker, Richard Press |
 | associate producer | Theodore Ravinett |
 | producer | Joel W Schenker |
 | producer (in association with) | Alan Silverman |
@@ -433,3 +451,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/horowitz-and-mrs-washington-3695): opening-night credits, orchestra and understudies.

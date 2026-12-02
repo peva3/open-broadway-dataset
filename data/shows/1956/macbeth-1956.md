@@ -358,12 +358,20 @@ people:
       role: "Incidental Music"
       name: "Brian Easdale"
       person_id: "12847"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Brian Easdale"
+      person_id: "12847"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -400,6 +408,14 @@ people:
       person_id: "7606"
     - department: "design"
       role: "Costume Design"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Audrey Cruddas"
+      person_id: "7606"
+    - department: "design"
+      role: "Costume Designer"
       name: "Audrey Cruddas"
       person_id: "7606"
   producers:
@@ -464,6 +480,9 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner"
       person_id: "65400"
+    - role: "Company Manager"
+      name: "Roy Jones"
+      person_id: "96558"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -629,6 +648,7 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | Arthur Lief |
 | Incidental Music | Brian Easdale |
+| Incidental music by | Brian Easdale |
 | composer (incidental music) | Brian Easdale |
 | conductor | Arthur Lief |
 
@@ -647,7 +667,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Audrey Cruddas |
+| Costume Designer | Audrey Cruddas |
 | Scenic Design | Audrey Cruddas |
+| Scenic Designer | Audrey Cruddas |
 | costume designer | Audrey Cruddas |
 
 ## Producing and Management
@@ -665,6 +687,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Lawrence Weiner |
 | Assistant Stage Manager | Joe Scott Parkinson |
+| Company Manager | Roy Jones |
 | General Press Representative | Martin Feinstein, Patrick Ide |
 | Press Representative | Michael Sweeley |
 | Production Stage Manager | John Murphy |
@@ -733,4 +756,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/macbeth-winter-garden-theatre-vault-0000011581): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/macbeth-2575): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -401,6 +401,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "'Once a Year Day' Dancer"
+      performer: "Dallas Johann"
+      person_id: "20559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hasler"
+      performer: "Willard Waterman"
+      person_id: "110134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sally Neal"
+      person_id: "97962"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Hines"
       performer: "Tiger Haynes"
@@ -444,6 +465,36 @@ people:
       covers: null
       start: null
       end: null
+    - character: "1st Helper, 2nd Helper"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      covers: null
+      start: null
+      end: null
+    - character: "Mae"
+      performer: "Rebecca Hoodwin"
+      person_id: "91873"
+      covers: null
+      start: null
+      end: null
+    - character: "Poopsie"
+      performer: "Sally Neal"
+      person_id: "97962"
+      covers: null
+      start: null
+      end: null
+    - character: "Brenda"
+      performer: "Cynthia White"
+      person_id: "20243"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe, Charlie"
+      performer: "Teddy Williams"
+      person_id: "103367"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -467,8 +518,40 @@ people:
       role: "Music Orchestrations"
       name: "Don Walker"
       person_id: "24133"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Lyricist"
+      name: "Richard Adler"
+      person_id: "92460"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Ross"
+      person_id: "55013"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Don Smith"
+      person_id: "ibdbp-donsmith"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "Richard Bissell"
+      person_id: "92528"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "writing"
+      role: "Book Writer"
       name: "Richard Bissell"
       person_id: "92528"
     - department: "direction"
@@ -491,6 +574,18 @@ people:
       role: "Choreographer"
       name: "Zoya Leporska"
       person_id: "112640"
+    - department: "direction"
+      role: "Originally choreographed by"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Zoya Leporska"
+      person_id: "112640"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "John Allen"
+      person_id: "56762"
     - department: "design"
       role: "lighting designer"
       name: "John Gleason"
@@ -505,6 +600,18 @@ people:
       person_id: "21804"
     - department: "design"
       role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Guthrie"
+      person_id: "21804"
+    - department: "design"
+      role: "Lighting Designer"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -533,6 +640,36 @@ people:
     - role: "Stage Manager"
       name: "James Sarnoff"
       person_id: "pbp-jamessarnoff"
+    - role: "General Manager"
+      name: "Helen Richards"
+      person_id: "45551"
+    - role: "Company Manager"
+      name: "William Stewart"
+      person_id: "111540"
+    - role: "Stage Manager"
+      name: "Bob Bernard"
+      person_id: "11934"
+    - role: "General Press Representative"
+      name: "Jay Bernstein Public Relations"
+      person_id: "ibdbp-jaybernsteinpublicrelations"
+    - role: "Press Representative"
+      name: "Ted Goldsmith"
+      person_id: "103209"
+    - role: "Press Representative"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Casting"
+      name: "Martin Gage"
+      person_id: "ibdbp-martingage"
+    - role: "Casting"
+      name: "Janice Nevins"
+      person_id: "ibdbp-janicenevins"
+    - role: "Advertising"
+      name: "Jeff Ash"
+      person_id: "54137"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -624,6 +761,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 'Once a Year Day' Dancer | Dallas Johann |
 | 1st Helper | David Brummel |
 | 1st Helper; Singer | David Brummel |
 | 2nd Helper; Dancer | Jon Engstrom |
@@ -644,6 +782,7 @@ No pre-Broadway engagement recorded.
 | Dancer | P J Benjamin |
 | Dancer | Randal Harris |
 | Dancer | Ben Harney |
+| Dancer | Sally Neal |
 | Dancer | Drusilla Ross |
 | Ensemble/Other Roles | Stan Page |
 | Ensemble/Other Roles | Susan Dyas |
@@ -655,6 +794,7 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Jo Ann Ogawa |
 | Ensemble/Other Roles | Ben Harney |
 | Gladys | Sharron Miller |
+| Hasler | Willard Waterman |
 | Hasler | Ida Waterman |
 | Hines | Cab Calloway |
 | Joe | Gerrit de Beer |
@@ -684,11 +824,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| 1st Helper, 2nd Helper | Hank Brunjes | Understudy/Swing |
 | Babe Williams | Chris Calloway | Understudy/Swing |
+| Brenda | Cynthia White | Understudy/Swing |
 | Gladys | Wyetta Turner | Understudy/Swing |
 | Hasler | Hal Norman | Understudy/Swing |
 | Hines | Tiger Haynes | Understudy/Swing |
+| Joe, Charlie | Teddy Williams | Understudy/Swing |
 | Mabel | Chalyce Brown | Understudy/Swing |
+| Mae | Rebecca Hoodwin | Understudy/Swing |
+| Poopsie | Sally Neal | Understudy/Swing |
 | Prez | Gerrit de Beer | Understudy/Swing |
 | Sid Sorokin | David Brummel | Understudy/Swing |
 
@@ -704,8 +849,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Don Smith |
+| Composer | Jerry Ross, Richard Adler |
+| Lyricist | Jerry Ross, Richard Adler |
 | Music Orchestrations | Don Walker |
 | Musical Director | Joyce Brown |
+| Orchestrator | Don Walker |
 | lyricist | Jerry Ross |
 | musical director | Joyce Brown |
 | orchestrator | Don Walker |
@@ -714,8 +863,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | John Allen |
 | Choreographer | Zoya Leporska |
 | Director | George Abbott |
+| Musical Staging | Zoya Leporska |
+| Originally choreographed by | Bob Fosse |
 | assistant to the director | John Allen |
 | choreographer | Zoya Leporska |
 | director | George Abbott |
@@ -725,8 +877,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | David Guthrie |
+| Costume Designer | David Guthrie |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | David Guthrie |
+| Scenic Designer | David Guthrie |
 | lighting designer | John Gleason |
 
 ## Producing and Management
@@ -741,7 +896,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Stage Manager | Bert Wood, James Sarnoff, Stan Page |
+| Advertising | Blaine Thompson, Jeff Ash |
+| Casting | Janice Nevins, Martin Gage |
+| Company Manager | William Stewart |
+| General Manager | Helen Richards |
+| General Press Representative | Jay Bernstein Public Relations |
+| Press Representative | Jeffrey Richards, Ted Goldsmith |
+| Stage Manager | Bert Wood, Bob Bernard, James Sarnoff, Stan Page |
 | stage manager | Bert Wood |
 
 ## Orchestra
@@ -794,3 +955,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pajama Game](https://en.wikipedia.org/wiki/The_Pajama_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-pajama-game-lunt-fontanne-theatre-vault-0000005051): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-pajama-game-3663): opening-night credits, orchestra and understudies.

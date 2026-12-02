@@ -126,6 +126,10 @@ people:
       role: "Playwright"
       name: "Eliam Kraiem"
       person_id: "29306"
+    - department: "writing"
+      role: "Writer"
+      name: "Eliam Kraiem"
+      person_id: "29306"
     - department: "direction"
       role: "director"
       name: "Garry Hynes"
@@ -226,6 +230,54 @@ people:
       role: "Assistant Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Penny Beasley"
+      person_id: "88771"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anthony Stephen Terry"
+      person_id: "6269"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "associate producer"
       name: "Jerry Meyer"
@@ -260,6 +312,9 @@ people:
     - role: "Associate Producer"
       name: "Patrick Catullo"
       person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Producers Four (Benjamin Mordecai, Robert G. Bartner, Brian Brolly, Michael A. Jenkins)"
+      person_id: "ibdbp-producersfourbenjaminmordecairobertgbartnerbrianbrollymichae"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -317,7 +372,7 @@ people:
       person_id: "78752"
     - role: "Press Representative"
       name: "Bill Coyle"
-      person_id: "pbp-billcoyle"
+      person_id: "ibdbp-billcoyle"
     - role: "Press Representative"
       name: "Andy Snyder"
       person_id: "pbp-andysnyder"
@@ -327,6 +382,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Website Design/Online Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design/Online Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Press Associate"
+      name: "Bill Coyle"
+      person_id: "ibdbp-billcoyle"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -480,10 +550,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -561,17 +631,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert J Martin |
 | Assistant Costume Designer | Robert J Martin |
+| Assistant Lighting Design | Anthony Stephen Terry |
 | Assistant Lighting Designer | Anthony Stephen Terry |
+| Assistant Sound Design | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | Penny Beasley |
 | Associate Lighting Designer | Penny Beasley |
+| Associate Scenic Design | Peter R Feuchtwanger |
 | Associate Scenic Designer | Peter R Feuchtwanger |
+| Associate Sound Design | Sten Severson |
 | Associate Sound Designer | Sten Severson |
 | Costume Design | Francis O'Connor |
+| Costume Designer | Francis O'Connor |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Francis O'Connor |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | assistant costume designer | Robert J Martin |
 | assistant lighting designer | Anthony Stephen Terry |
 | associate costume designer | Scott Traugott |
@@ -588,7 +670,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jerry Meyer, Patrick Catullo |
-| Producer | Debra Black, Jujamcyn Theaters, Lisa Vioni, Michael Watt, Producers Four, Robert G Bartner |
+| Producer | Debra Black, Jujamcyn Theaters, Lisa Vioni, Michael Watt, Producers Four, Producers Four (Benjamin Mordecai, Robert G. Bartner, Brian Brolly, Michael A. Jenkins), Robert G Bartner |
 | associate producer | Jerry Meyer |
 | producer | Producers Four |
 | producer (in association with) | Michael Watt |
@@ -597,15 +679,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Elie Landau |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
 | Marketing | Lauren Doll |
-| Press Representative | Andy Snyder, Bill Coyle, John Barlow, Michael Hartman |
+| Press Associate | Bill Coyle |
+| Press Representative | Andy Snyder, Barlow Hartman Public Relations, Bill Coyle, John Barlow, Michael Hartman |
 | Production Stage Manager | David Hyslop |
 | Stage Manager | Deirdre McCrane |
+| Website Design/Online Marketing | Damian Bazadona, Situation Marketing |
 | advertising | Inc. Serino Coyne |
 | casting | Jack Bowdan |
 | company manager | Elie Landau |
@@ -693,6 +777,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sixteen-wounded-13595): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

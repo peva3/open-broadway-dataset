@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary Moylan"
+      performer: "Ronnie Claire Edwards"
+      person_id: "ibdbp-ronnieclaireedwards"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Daniel Berrigan; Defense; Prosecution"
       performer: "Jake Dengel"
@@ -236,6 +243,18 @@ people:
       person_id: "2293"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wexler"
+      person_id: "89474"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -362,10 +381,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -410,6 +429,7 @@ No pre-Broadway engagement recorded.
 | Marshal | Peter Gorwin |
 | Mary Moylan | Nancy Franklin |
 | Mary Moylan | Ronnie Clair Edwards |
+| Mary Moylan | Ronnie Claire Edwards |
 | Philip Berrigan | Biff McGuire |
 | Philip Berrigan | William Biff McGuire |
 | Prosecution | Davis Roberts |
@@ -452,8 +472,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Peter Wexler |
+| Scenic Designer | Peter Wexler |
 | costume designer | Albert Wolsky |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Wexler |
@@ -522,5 +545,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-trial-of-the-catonsville-nine-3610): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

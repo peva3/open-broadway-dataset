@@ -144,6 +144,18 @@ people:
       role: "Costume Design"
       name: "Anna Hill Johnstone"
       person_id: "5570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "Henry M Margolis"
@@ -182,6 +194,9 @@ people:
     - role: "Press Representative"
       name: "Lila Glaser King"
       person_id: "pbp-lilaglaserking"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -307,8 +322,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Anna Hill Johnstone |
+| Costume Designer | Anna Hill Johnstone |
 | Lighting Design | Stewart Chaney |
+| Lighting Designer | Stewart Chaney |
 | Scenic Design | Stewart Chaney |
+| Scenic Designer | Stewart Chaney |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Stewart Chaney |
 
@@ -324,7 +342,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Max Siegel |
-| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
+| Press Representative | Lila Glaser, Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
 | Stage Manager | Alan Shayne, John Barry Ryan |
 | press representative | Michel Mok |
 | stage manager | John Barry Ryan |
@@ -371,3 +389,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-hidden-river-2605): opening-night credits, orchestra and understudies.

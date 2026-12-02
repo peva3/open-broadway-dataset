@@ -454,6 +454,84 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jacqueline Britt"
+      person_id: "50930"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rafael de Guzman"
+      person_id: "ibdbp-rafaeldeguzman"
+      covers: null
+      start: null
+      end: null
+    - character: "Valentine"
+      performer: "Dorian Harewood"
+      person_id: "24599"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Wendy Mansfield"
+      person_id: "pbp-wendymansfield"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Buena Rivera"
+      person_id: "pbp-buenarivera"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Morton Winston"
+      person_id: "ibdbp-mortonwinston"
+      covers: null
+      start: null
+      end: null
+    - character: "Silvia"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      covers: null
+      start: null
+      end: null
+    - character: "Thurio"
+      performer: "Charles Abbott"
+      person_id: "15879"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucetta"
+      performer: "Sheila Gibbs"
+      person_id: "99628"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucetta"
+      performer: "Carol Jean Lewis"
+      person_id: "14744"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Milan"
+      performer: "John McCurry"
+      person_id: "58106"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia, Lucetta"
+      performer: "Taro Meyer"
+      person_id: "103101"
+      covers: null
+      start: null
+      end: null
+    - character: "Valentine"
+      performer: "Joe Morton"
+      person_id: "56436"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -477,6 +555,14 @@ people:
       role: "Musical Supervisor"
       name: "Harold Wheeler"
       person_id: "43476"
+    - department: "music"
+      role: "Composer"
+      name: "Galt MacDermot"
+      person_id: "37568"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Guare"
+      person_id: "57601"
     - department: "writing"
       role: "bookwriter (adaptation)"
       name: "Mel Shapiro"
@@ -521,6 +607,14 @@ people:
       role: "Assistant to the Director"
       name: "Nora Dunfee"
       person_id: "85184"
+    - department: "direction"
+      role: "Additional Musical Staging by"
+      name: "Dennis Nahat"
+      person_id: "23059"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Vincent Gugleotti Jr."
+      person_id: "107431"
     - department: "design"
       role: "sound designer"
       name: "Jack Shearing"
@@ -565,6 +659,26 @@ people:
       role: "Assistant Designer"
       name: "John Kasarda"
       person_id: "57861"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Lawrence Metzler"
+      person_id: "65355"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Nino Raffaello"
+      person_id: "85010"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -578,6 +692,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -654,6 +771,18 @@ people:
     - role: "Advertising"
       name: "Don Josephson"
       person_id: "24001"
+    - role: "General Manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "Press Representative"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "NYSF Associate Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra:
     - instrument: "cello"
       performer: "Avron Coleman"
@@ -762,6 +891,14 @@ people:
     - instrument: "Saxophone"
       performer: "David Tofani"
       person_id: "22350"
+      chair: null
+    - instrument: "String Group Conductor"
+      performer: "Tom Pierson"
+      person_id: "105562"
+      chair: null
+    - instrument: "Mandolin, Classic Guitar, and Bass Violin"
+      performer: "Scott Kuney"
+      person_id: "99009"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1156,10 +1293,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1258,11 +1395,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Duke of Milan | John McCurry | Understudy/Swing |
 | Duke of Milan; Speed | Don Jay | Understudy/Swing |
 | Eglamour | Jeff Goldblum | Understudy/Swing |
+| Julia, Lucetta | Taro Meyer | Understudy/Swing |
 | Lucetta | Stockard Channing | Understudy/Swing |
+| Lucetta | Carol Jean Lewis | Understudy/Swing |
+| Lucetta | Sheila Gibbs | Understudy/Swing |
 | Silvia | Signa Joy | Understudy/Swing |
+| Silvia | Hattie Winston | Understudy/Swing |
 | Tavern Host; Antonio; Launce | Phil Leeds | Understudy/Swing |
+| Thurio | Charles Abbott | Understudy/Swing |
+| Understudy/Swing | Jacqueline Britt | Understudy/Swing |
+| Understudy/Swing | Morton Winston | Understudy/Swing |
+| Understudy/Swing | Rafael de Guzman | Understudy/Swing |
+| Understudy/Swing | Buena Rivera | Understudy/Swing |
+| Understudy/Swing | Wendy Mansfield | Understudy/Swing |
+| Valentine | Dorian Harewood | Understudy/Swing |
+| Valentine | Joe Morton | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1299,6 +1449,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Thomas Pierson |
+| Composer | Galt MacDermot |
+| Lyricist | John Guare |
 | Musical Supervisor | Harold Wheeler |
 | associate conductor | Thomas Pierson |
 | composer | Galt MacDermot |
@@ -1309,7 +1461,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Musical Staging | Dennis Nahat |
+| Additional Musical Staging by | Dennis Nahat |
 | Assistant to the Director | Nora Dunfee |
+| Casting Director | Vincent Gugleotti Jr. |
 | Choreographer | Jean Erdman |
 | Director | Mel Shapiro |
 | assistant to the director | Nora Dunfee |
@@ -1323,10 +1477,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Designer | John Kasarda |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Nino Raffaello |
+| Hair Designer | Nino Raffaello |
 | Lighting Design | Lawrence Metzler |
+| Lighting Designer | Lawrence Metzler |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | Sound Design | Jack Shearing |
+| Sound Designer | Jack Shearing |
 | costume designer | Theoni V Aldredge |
 | hair designer | Nino Raffaello |
 | lighting designer | Lawrence Metzler |
@@ -1338,7 +1497,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1346,15 +1505,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Don Josephson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Anthony Neely |
 | Company Manager | Michael Brandman |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
-| NYSF Associate Press Representative | Bob Ullman |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk, Eugene Wolsk |
+| NYSF Associate Press Representative | Bob Ullman, Robert Ullman |
 | NYSF Casting | Jeanne Hepple, Vincent Gugleotti Jr. |
 | NYSF Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
-| Press Representative | Faith Geer |
+| Press Representative | Faith Geer, Merle Debuskey |
 | Production Stage Manager | R Derek Swire |
 | Stage Manager | D W Koehler |
 | advertising | Don Josephson |
@@ -1380,8 +1539,10 @@ No guest appearances recorded.
 | Guitar | Billy Nichols |
 | Guitar, Mandolin and Bass | Everett Barksdale |
 | Mandolin, Classic Guitar and Bass Violin | Scott Kuney |
+| Mandolin, Classic Guitar, and Bass Violin | Scott Kuney |
 | Saxophone | David Tofani |
 | Second Violin | Skippy Schipani |
+| String Group Conductor | Tom Pierson |
 | Trombone | Richard Harris, William Campbell |
 | Trumpet | Gerry Thomas, Ray Copeland, Thaddeus Jones |
 | Viola | Jean Dupouy |
@@ -1471,5 +1632,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Gentlemen of Verona (musical)](https://en.wikipedia.org/wiki/Two_Gentlemen_of_Verona_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/two-gentlemen-of-verona-3627): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

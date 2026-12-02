@@ -310,7 +310,133 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sherlock Holmes"
+      performer: "Patrick Horgan"
+      person_id: "87200"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherlock Holmes"
+      performer: "Rex Robbins"
+      person_id: "92332"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Craigin"
+      performer: "Richard Council"
+      person_id: "92622"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Craigin"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Lightfoot\" McTague"
+      performer: "Michael Hartman"
+      person_id: "78752"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor Watson"
+      performer: "Michael Hawkins"
+      person_id: "pbp-michaelhawkins"
+      covers: null
+      start: null
+      end: null
+    - character: "John Forman, Jim Craigin"
+      performer: "Kim Herbert"
+      person_id: "pbp-kimherbert"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy"
+      performer: "Jeffrey Hillock"
+      person_id: "54303"
+      covers: null
+      start: null
+      end: null
+    - character: "Madge Larrabee, Alice Faulkner"
+      performer: "Diana Kirkwood"
+      person_id: "23288"
+      covers: null
+      start: null
+      end: null
+    - character: "Thérèse"
+      performer: "Susan Merril-Taylor"
+      person_id: "pbp-susanmerriltaylor"
+      covers: null
+      start: null
+      end: null
+    - character: "\"Lightfoot\" McTague, Ensemble, Alfred Bassick"
+      performer: "Joe Muzikar"
+      person_id: "pbp-joemuzikar"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Leary, Count Von Stahlburg"
+      performer: "Robert Perault"
+      person_id: "pbp-robertperault"
+      covers: null
+      start: null
+      end: null
+    - character: "James Larrabee"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      covers: null
+      start: null
+      end: null
+    - character: "Alfred Bassick, John Forman"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      covers: null
+      start: null
+      end: null
+    - character: "Professor Moriarty"
+      performer: "Fred Stuthman"
+      person_id: "36655"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Faulkner"
+      performer: "Elizabeth Swain"
+      person_id: "29771"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Edward Leighton"
+      performer: "Tom Tarpey"
+      person_id: "105633"
+      covers: null
+      start: null
+      end: null
+    - character: "Sidney Prince"
+      performer: "Matthew Tobin"
+      person_id: "76785"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy, \"Lightfoot\" McTague"
+      performer: "Rock Townsend"
+      person_id: "pbp-rocktownsend"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor Watson"
+      performer: "Josef Warik"
+      person_id: "59354"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Edward Leighton"
+      performer: "Richard Woods"
+      person_id: "93271"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -364,6 +490,22 @@ people:
       person_id: "84161"
     - department: "design"
       role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Carl Toms"
+      person_id: "14402"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Designer"
       name: "Peter Fitzgerald"
       person_id: "89144"
   producers:
@@ -482,6 +624,9 @@ people:
     - role: "Press Assistant"
       name: "Warren Knowlton"
       person_id: "109521"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra:
     - instrument: "violin"
       performer: "Christopher Tarle"
@@ -773,10 +918,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -794,10 +937,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -877,7 +1020,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| "Lightfoot" McTague | Michael Hartman | Understudy/Swing |
+| "Lightfoot" McTague, Ensemble, Alfred Bassick | Joe Muzikar | Understudy/Swing |
+| Alfred Bassick, John Forman | Robert Stattel | Understudy/Swing |
+| Alice Faulkner | Elizabeth Swain | Understudy/Swing |
+| Billy | Jeffrey Hillock | Understudy/Swing |
+| Billy, "Lightfoot" McTague | Rock Townsend | Understudy/Swing |
+| Doctor Watson | Josef Warik | Understudy/Swing |
+| Doctor Watson | Michael Hawkins | Understudy/Swing |
+| James Larrabee | Robert Phalen | Understudy/Swing |
+| Jim Craigin | Jonathan Freeman | Understudy/Swing |
+| Jim Craigin | Richard Council | Understudy/Swing |
+| John Forman, Jim Craigin | Kim Herbert | Understudy/Swing |
+| Madge Larrabee, Alice Faulkner | Diana Kirkwood | Understudy/Swing |
+| Professor Moriarty | Fred Stuthman | Understudy/Swing |
+| Sherlock Holmes | Patrick Horgan | Understudy/Swing |
+| Sherlock Holmes | Rex Robbins | Understudy/Swing |
+| Sidney Prince | Matthew Tobin | Understudy/Swing |
+| Sir Edward Leighton | Tom Tarpey | Understudy/Swing |
+| Sir Edward Leighton | Richard Woods | Understudy/Swing |
+| Thomas Leary, Count Von Stahlburg | Robert Perault | Understudy/Swing |
+| Thérèse | Susan Merril-Taylor | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -930,9 +1095,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Carl Toms |
+| Costume Designer | Carl Toms |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Carl Toms |
+| Scenic Designer | Carl Toms |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | costume designer | Carl Toms |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Peter Fitzgerald |
@@ -951,7 +1120,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones |
+| Advertising | Blaine Thompson, Mike Mones |
 | Assistant Stage Manager | Jeffrey Hillock, Joe Muzikar, Rock Townsend |
 | Casting | John Handy |
 | Company Manager | James Turner, Susan Gustafson |
@@ -1025,17 +1194,17 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sherlock Holmes (play)](https://en.wikipedia.org/wiki/Sherlock_Holmes_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sherlock-holmes-3491): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

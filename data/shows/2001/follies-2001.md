@@ -397,7 +397,7 @@ people:
       note: null
     - character: "Ensemble; Young Sandra"
       performer: "Dottie Earle"
-      person_id: "pbp-dottieearle"
+      person_id: "ibdbp-dottieearle"
       billing: null
       start: null
       end: null
@@ -472,6 +472,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Showgirl"
+      performer: "Jessica Leigh Brown"
+      person_id: "ibdbp-jessicaleighbrown"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Benjamin Stone; Buddy Plummer; Theodore Whitman"
       performer: "Don Correia"
@@ -533,6 +540,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Heidi Schiller, Sandra Crane, Dee Dee West"
+      performer: "Joan Barber"
+      person_id: "55818"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Stone, Buddy Plummer, Theodore Whitman"
+      performer: "Michael Scott"
+      person_id: "79152"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -580,8 +599,36 @@ people:
       role: "Additional Dance Music Arrangements"
       name: "David Chase"
       person_id: "21615"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Original dance music arranged by"
+      name: "John Berkman"
+      person_id: "56897"
+    - department: "music"
+      role: "Additional dance music arranged by"
+      name: "David Chase"
+      person_id: "21615"
     - department: "writing"
       role: "bookwriter"
+      name: "James Goldman"
+      person_id: "51569"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Goldman"
       person_id: "51569"
     - department: "direction"
@@ -672,6 +719,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Casting and Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "associate costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -756,6 +807,54 @@ people:
       role: "Projections Sequence"
       name: "Edward Pierce"
       person_id: "28208"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Wallace G. Lane, Jr."
+      person_id: "pbp-wallaceglanejr"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Brian K. Mear"
+      person_id: "ibdbp-briankmear"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Projection Sequence by"
+      name: "Edward Pierce"
+      person_id: "28208"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -769,6 +868,12 @@ people:
     - role: "Executive Producer"
       name: "Frank Scardino"
       person_id: "35938"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
+    - role: "Executive Producer"
+      name: "Frank P Scardino"
+      person_id: "35829"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -830,6 +935,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra:
     - instrument: "harp"
       performer: "Beth Robinson"
@@ -922,6 +1036,30 @@ people:
     - instrument: "Woodwinds"
       performer: "John Campo"
       person_id: "57068"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Randy Andos"
+      person_id: "91347"
+      chair: null
+    - instrument: "Viola"
+      performer: "Debra Shufelt"
+      person_id: "22745"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1265,10 +1403,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1354,6 +1492,7 @@ No pre-Broadway engagement recorded.
 | Sandra Crane | Nancy Ringham |
 | Showgirl | Amy Heggins |
 | Showgirl | Jessica McRoberts |
+| Showgirl | Jessica Leigh Brown |
 | Solange LaFitte | Jane White |
 | Stella Deems | Carol Woods |
 | Theodore Whitman | Don Correia |
@@ -1375,11 +1514,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Benjamin Stone, Buddy Plummer, Theodore Whitman | Michael Scott | Understudy/Swing |
 | Benjamin Stone; Buddy Plummer; Theodore Whitman | Don Correia | Understudy/Swing |
 | Carlotta Campion; Emily Whitman; Phyllis Rogers Stone; Stella Deems | Dorothy Stanley | Understudy/Swing |
 | Dee Dee West; Heidi Schiller; Sally Durant Plummer; Sandra Crane | Joan Susswein Barber | Understudy/Swing |
 | Dimitri Weismann; Roscoe | Peter Cormican | Understudy/Swing |
 | Hattie Walker; Sally Durant Plummer; Solange LaFitte | Nancy Ringham | Understudy/Swing |
+| Heidi Schiller, Sandra Crane, Dee Dee West | Joan Barber | Understudy/Swing |
 | Swing | Jeffrey Hankinson | Understudy/Swing |
 | Swing | Nadine Isenegger | Understudy/Swing |
 | Swing | Parisa Ross | Understudy/Swing |
@@ -1407,13 +1548,19 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance Music Arrangements | David Chase |
+| Additional dance music arranged by | David Chase |
 | Assistant Music Director | Scott Cady |
 | Associate Conductor | Les Scott |
+| Composer | Stephen Sondheim |
 | Conductor | Eric Stern |
+| Lyricist | Stephen Sondheim |
 | Music Director | Eric Stern |
 | Music Supervisor | Eric Stern |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | Eric Stern |
 | Orchestrations | Jonathan Tunick |
 | Original Dance Music Arrangements | John Berkman |
+| Original dance music arranged by | John Berkman |
 | associate conductor | Les Scott |
 | composer | Stephen Sondheim |
 | orchestrator | Jonathan Tunick |
@@ -1430,6 +1577,7 @@ No guest appearances recorded.
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Casting and Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Suzanne M. Turner |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
@@ -1449,17 +1597,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Wallace G. Lane, Jr. |
 | Associate Costume Designer | Wallace G. Lane, Jr. |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Projection Design | Brian K. Mear |
+| Associate Scenic Design | Nancy Thun |
 | Associate Set Designer | Nancy Thun |
+| Associate Sound Design | Peter Hylenski |
 | Associate Sound Designer | Peter Hylenski |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Randy Houston Mercer |
+| Make-up Designer | Randy Houston Mercer |
+| Projection Sequence by | Edward Pierce |
 | Projections Programming | Paul Vershbow |
 | Projections Sequence | Edward Pierce |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | associate costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate lighting designer | Vivien Leone |
 | associate scenic designer | Nancy Thun |
@@ -1475,8 +1635,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Frank Scardino |
-| Producer | Roundabout Theatre Company |
+| Executive Producer | Frank P Scardino, Frank Scardino |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | executive producer | Frank P Scardino |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -1484,14 +1644,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Company Manager | Andrea Saraffian |
 | Assistant Stage Manager | James Marr |
 | Company Manager | Denys Baker |
 | General Press Representative | The Publicity Office |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Peter Hanson |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Karen Moore |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant company manager | Andrea Saraffian |
@@ -1512,10 +1672,11 @@ No guest appearances recorded.
 | Harp | Beth Robinson |
 | Percussion | Billy Miller |
 | Piano | Eric Stern |
-| Trombone | Randall Andos |
-| Trumpet | Jon Owens, Robert Millikan |
-| Viola | Debra Shufelt Dine |
+| Trombone | Randall Andos, Randy Andos |
+| Trumpet | Bob Millikan, Jon Owens, Robert Millikan |
+| Viola | Debra Shufelt, Debra Shufelt Dine |
 | Violin II | Cenovia Cummins |
+| Woodwind | John Campo, Les Scott, Rick Heckman |
 | Woodwinds | John Campo, Les Scott, Rick Heckman |
 | bass | Brian Cassier |
 | cello | Roger Shell |
@@ -1608,6 +1769,7 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/follies-belasco-theatre-vault-0000010759): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/follies-12822): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

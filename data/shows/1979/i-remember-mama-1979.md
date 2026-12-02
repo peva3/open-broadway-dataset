@@ -321,6 +321,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Uncle Chris"
+      performer: "Dick Ensslen"
+      person_id: "23462"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -360,6 +366,22 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
     - department: "writing"
       role: "source material (based on play)"
       name: "John Van+Druten"
@@ -370,6 +392,10 @@ people:
       person_id: "62616"
     - department: "writing"
       role: "bookwriter"
+      name: "Thomas Meehan"
+      person_id: "104650"
+    - department: "writing"
+      role: "Book Writer"
       name: "Thomas Meehan"
       person_id: "104650"
     - department: "direction"
@@ -424,6 +450,26 @@ people:
       role: "Hair Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Hildy Parks"
@@ -438,6 +484,9 @@ people:
       name: "Hildy Parks"
       person_id: "47057"
     - role: "Co-Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
+    - role: "Producer"
       name: "Roy A Somlyo"
       person_id: "96474"
   crew:
@@ -477,6 +526,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Press Representative"
+      name: "David A Powers"
+      person_id: "21469"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -628,6 +680,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. Thorkelson | Arthur Whitfield | Understudy/Swing |
 | Nils | Daniel Harnett | Understudy/Swing |
 | Papa | Stan Page | Understudy/Swing |
+| Uncle Chris | Dick Ensslen | Understudy/Swing |
 | Uncle Chris | Richard Ensslen | Understudy/Swing |
 
 ## Cast Replacements
@@ -647,9 +700,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Robert Stanley |
+| Composer | Richard Rodgers |
+| Lyricist | Martin Charnin |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Jay Blackton |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | assistant conductor | Robert Stanley |
 | dance music arranger | Uel Wade |
 | lyricist | Martin Charnin |
@@ -670,10 +727,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Theoni V Aldredge |
 | hair designer | J Roy Helland |
 | scenic designer | David Mitchell |
@@ -684,7 +746,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Roy A Somlyo |
-| Producer | Alexander H Cohen, Hildy Parks |
+| Producer | Alexander H Cohen, Hildy Parks, Roy A Somlyo |
 | producer | Hildy Parks |
 | producer (co-producer) | Roy A Somlyo |
 
@@ -696,7 +758,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Christopher Cohen |
 | Casting | Meg Simon |
 | Company Manager | Charles Willard |
-| General Press Representative | David Powers |
+| General Press Representative | David A Powers, David Powers |
 | Stage Manager | Robert Bennett |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Christopher Cohen |
@@ -763,3 +825,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Remember Mama (musical)](https://en.wikipedia.org/wiki/I_Remember_Mama_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/i-remember-mama-3795): opening-night credits, orchestra and understudies.

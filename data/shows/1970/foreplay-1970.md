@@ -97,10 +97,21 @@ people:
       role: "Lighting Design"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
       name: "Ltd. Sweet Alice"
       person_id: "102439"
+    - role: "Producer"
+      name: "Sweet Alice, Ltd."
+      person_id: "pbp-sweetaliceltd"
   crew:
     - role: "Production Stage Manager"
       name: "Clint Jakeman"
@@ -243,13 +254,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Leo B Meyer |
+| Lighting Designer | Leo B Meyer |
 | Scenic Design | Leo B Meyer |
+| Scenic Designer | Leo B Meyer |
 | scenic designer | Leo B Meyer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sweet Alice, Ltd. |
 | producer | Ltd. Sweet Alice |
 
 ## Stage Crew
@@ -304,3 +318,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Foreplay](https://en.wikipedia.org/wiki/Foreplay) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/foreplay-bijou-theatre-vault-0000001392): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/foreplay-3568): opening-night credits, orchestra and understudies.

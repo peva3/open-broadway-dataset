@@ -484,6 +484,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "David"
+      performer: "Peter C Ermides"
+      person_id: "89053"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -535,8 +541,44 @@ people:
       role: "Vocal Arrangements"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Douglas Besterman"
+      person_id: "25634"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Danny Troob"
+      person_id: "21214"
     - department: "writing"
       role: "bookwriter"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "writing"
+      role: "Book Writer"
       name: "Tim Rice"
       person_id: "104990"
     - department: "direction"
@@ -547,6 +589,10 @@ people:
       role: "Director"
       name: "Mike Ockrent"
       person_id: "79629"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Michael Unger"
+      person_id: "79246"
     - department: "design"
       role: "lighting designer"
       name: "David Agress"
@@ -587,6 +633,50 @@ people:
       role: "Hair Design"
       name: "David Brian Brown"
       person_id: "21564"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Agress"
+      person_id: "21480"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Rick Petit"
+      person_id: "ibdbp-rickpetit"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Daniel Kuchar"
+      person_id: "20973"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Keehbauch"
+      person_id: "pbp-annkeehbauch"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mariah Hale"
+      person_id: "73172"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jack Jacobs"
+      person_id: "ibdbp-jackjacobs"
   producers:
     - role: "producer"
       name: "Disney Theatrical Productions"
@@ -646,6 +736,9 @@ people:
     - role: "General Press Representative"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -815,6 +908,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Absalom | Timothy Robert Blevins | Understudy/Swing |
 | Absalom; Jonathan | Hunter Foster | Understudy/Swing |
 | Bathsheba | Kristen Behrendt | Understudy/Swing |
+| David | Peter C Ermides | Understudy/Swing |
 | David | Peter Ermides | Understudy/Swing |
 | Goliath | Michael Goz | Understudy/Swing |
 | Joab; Samuel | Michael DeVries | Understudy/Swing |
@@ -835,11 +929,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Danny Troob, Larry Hochman, Michael Starobin |
+| Additional orchestrations by | Danny Troob, Larry Hochman, Michael Starobin |
+| Composer | Alan Menken |
 | Conductor | Michael Kosarin |
 | Incidental Music Arrangements | Michael Kosarin |
+| Incidental music arranged by | Michael Kosarin |
+| Lyricist | Tim Rice |
+| Music orchestrated by | Douglas Besterman |
 | Musical Director | Michael Kosarin |
 | Orchestrations | Doug Besterman |
 | Vocal Arrangements | Michael Kosarin |
+| Vocal arrangements by | Michael Kosarin |
 | composer | Alan Menken |
 | orchestrator | Douglas Besterman |
 | orchestrator (additional orchestrations) | Danny Troob |
@@ -849,6 +949,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Michael Unger |
 | Director | Mike Ockrent |
 | director | Mike Ockrent |
 
@@ -856,11 +957,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mariah Hale |
+| Assistant Lighting Design | Jack Jacobs, Michael P Jones |
+| Assistant Scenic Design | Ann Keehbauch, Daniel Kuchar |
+| Associate Lighting Design | Rick Petit |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | David Agress |
+| Lighting Designer | David Agress |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | costume designer | William Ivey Long |
 | hair designer | David Brian Brown |
 | lighting designer | David Agress |
@@ -885,7 +995,7 @@ No guest appearances recorded.
 | --- | --- |
 | Casting | Jay Binder |
 | Company Manager | Ken Silverman |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Alan Hall |
 | Stage Manager | Jim Woolley, Karen Potosnak |
 | casting | Jay Binder |
@@ -950,4 +1060,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [King David (musical)](https://en.wikipedia.org/wiki/King_David_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/king-david-4728): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

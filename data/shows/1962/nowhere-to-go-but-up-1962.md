@@ -498,6 +498,26 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Greene"
       person_id: "46612"
+    - department: "music"
+      role: "Composer"
+      name: "Sol Berkowitz"
+      person_id: "100455"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Lipton"
+      person_id: "51816"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Lipton"
+      person_id: "51816"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Michael Bennett"
@@ -522,6 +542,14 @@ people:
       role: "Assistant to the Choreographer"
       name: "Michael Bennett"
       person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ronald Field"
+      person_id: "95752"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
     - department: "design"
       role: "scenic designer"
       name: "Peter Larkin"
@@ -544,6 +572,18 @@ people:
       person_id: "94108"
     - department: "design"
       role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -770,9 +810,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Sol Berkowitz |
+| Lyricist | James Lipton |
 | Music Orchestrations | Robert Ginzler |
+| Music orchestrated by | Robert Ginzler |
 | Musical Director | Herbert Greene |
 | Vocal Arrangements | Herbert Greene |
+| Vocal arrangements by | Herbert Greene |
 | composer | Sol Berkowitz |
 | lyricist | James Lipton |
 | music arranger | Robert Ginzler |
@@ -782,7 +826,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Choreographer | Michael Bennett |
-| Choreographer | Ron Field |
+| Assistant. to the Choreographer | Michael Bennett |
+| Choreographer | Ron Field, Ronald Field |
 | Director | Sidney Lumet |
 | assistant to the choreographer | Michael Bennett |
 | choreographer | Ronald Field |
@@ -793,8 +838,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Peter Larkin |
+| Scenic Designer | Peter Larkin |
 | costume designer | Robert Fletcher |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -870,4 +918,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/nowhere-to-go-but-up-2931): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

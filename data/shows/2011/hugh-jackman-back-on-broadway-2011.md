@@ -137,6 +137,62 @@ people:
       role: "Associate Conductor"
       name: "Jim Laev"
       person_id: "55503"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "August Eriksmoen"
+      person_id: "7666"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Michael John LaChiusa"
+      person_id: "78818"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Jim Laev"
+      person_id: "55503"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Richard Mann"
+      person_id: "ibdbp-richardmann"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Richard Marxx"
+      person_id: "ibdbp-richardmarxx"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "JJ McGeehan"
+      person_id: "49935"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Arrangements and orchestrations by"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Warren Carlyle"
@@ -149,6 +205,14 @@ people:
       role: "Associate Director"
       name: "Angie Canuel"
       person_id: "5035"
+    - department: "direction"
+      role: "Director"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
     - department: "design"
       role: "projection designer"
       name: "Alexander V Nichols"
@@ -213,6 +277,46 @@ people:
       role: "Assistant to the Lighting Designer"
       name: "Brandon Baker"
       person_id: "12644"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
   producers:
     - role: "producer"
       name: "The Shubert Organization"
@@ -251,6 +355,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Online Marketing"
+      name: "SpotCo+Interactive"
+      person_id: "100708"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
   orchestra:
     - instrument: "Piano/Synth"
       performer: "Jim Laev"
@@ -319,6 +438,30 @@ people:
     - instrument: "Piano Vocal Score Preparation"
       performer: "Tim Brown"
       person_id: "104924"
+      chair: null
+    - instrument: "Violins"
+      performer: "Fritz Krakowski"
+      person_id: "pbp-fritzkrakowski"
+      chair: null
+    - instrument: "Violins"
+      performer: "Dana Ianculovici"
+      person_id: "20790"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Tim Albright"
+      person_id: "104920"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jack Schatz"
+      person_id: "50633"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -506,8 +649,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements and orchestrations by | August Eriksmoen, Danny Troob, Don Walker, Harold Wheeler, JJ McGeehan, Jim Laev, Larry Hochman, Mark Hummel, Michael Gibson, Michael John LaChiusa, Patrick Vaccariello, Richard Mann, Richard Marxx |
 | Associate Conductor | Jim Laev |
 | Conductor | Patrick Vaccariello |
+| Musical Director | Patrick Vaccariello |
 | musical director | Patrick Vaccariello |
 
 ## Direction and Choreography
@@ -515,7 +660,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Director | Angie Canuel |
+| Choreographer | Warren Carlyle |
 | Direction & Choreography | Warren Carlyle |
+| Director | Warren Carlyle |
 | choreographer (musical staging) | Warren Carlyle |
 
 ## Design
@@ -523,15 +670,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant to the Lighting Designer | Brandon Baker |
+| Associate Costume Design | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Design | Anthony Pearson, John Demous |
 | Associate Lighting Designer | Anthony Pearson, John Demous |
+| Associate Scenic Design | Kacie Hultgren |
 | Associate Scenic Designer | Kacie Hultgren |
 | Associate Sound Designer | David Patridge |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Edward J Wilson |
+| Hair Designer | Edward J Wilson |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Projection & Video Design | Alexander V Nichols |
+| Projection Designer | Alexander V Nichols |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | costume designer | William Ivey Long |
 | lighting designer | Ken Billington |
 | projection designer | Alexander V Nichols |
@@ -549,10 +705,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | The TRC Company |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Heidi Neven |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Online Marketing | SpotCo+Interactive |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Kim Vernace |
 | Stage Manager | Charles Underhill |
@@ -569,8 +727,11 @@ No guest appearances recorded.
 | Piano/Synth | Jim Laev |
 | Reeds | Adam Kolker, Ben Kono, David Young, Ronald Jannelli |
 | Trombone | Jack Schatz, Tim Albright |
+| Trombones | Jack Schatz, Tim Albright |
 | Trumpet | Scott Wendholt, Trevor Neumann |
+| Trumpets | Scott Wendholt, Trevor Neumann |
 | Violin | Dana Ianculovici, Fritz Krakowski |
+| Violins | Dana Ianculovici, Fritz Krakowski |
 
 ## Other Credits
 
@@ -634,5 +795,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/hugh-jackman-back-on-broadway-broadhurst-theatre-vault-0000013768): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hugh-jackman-back-on-broadway-490814): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

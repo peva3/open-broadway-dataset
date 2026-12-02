@@ -95,6 +95,10 @@ people:
       role: "Playwright"
       name: "Theresa Rebeck"
       person_id: "104260"
+    - department: "writing"
+      role: "Writer"
+      name: "Theresa Rebeck"
+      person_id: "104260"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -187,6 +191,62 @@ people:
       role: "Assistant Costume Designer"
       name: "David Newell"
       person_id: "22100"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Jarvis"
+      person_id: "ibdbp-richardjarvis"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
   producers:
     - role: "associate producer"
       name: "Charles Stone"
@@ -227,6 +287,9 @@ people:
     - role: "Associate Producer"
       name: "Charlie Stone"
       person_id: "pbp-charliestone"
+    - role: "Associate Producer"
+      name: "Charles Stone"
+      person_id: "17011"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -262,6 +325,18 @@ people:
       name: "Kelly Guiod"
       person_id: "pbp-kellyguiod"
     - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra:
@@ -445,17 +520,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell, Patrick Bevilacqua, Ryan Park |
 | Assistant Costume Designer | David Newell, Patrick Bevilacqua, Ryan Park |
+| Assistant Scenic Design | Richard Jarvis, TJ Greenway |
 | Assistant Scenic Designer | Jennifer Price Fick, Nick Francone, Richard Jaris, TJ Greenway |
+| Associate Lighting Design | Vivien Leone |
 | Associate Lighting Designer | Vivien Leone |
+| Associate Scenic Design | Edward Pierce |
 | Associate Scenic Designer | Edward Pierce |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Composition/Sound Design | Mark Bennett |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | Tom Watson |
+| Hair Designer | Tom Watson |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Make-Up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
+| Sound Designer | Mark Bennett |
 | costume designer | Catherine Zuber |
 | lighting designer | David Weiner |
 | scenic designer | David Rockwell |
@@ -465,7 +551,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Charlie Stone, Jamie Kaye-Phillips |
+| Associate Producer | Charles Stone, Charlie Stone, Jamie Kaye-Phillips |
 | Producer | 3toGo Entertainment, Amy Nauiokas, David Mirvish, Double Gemini Productions, Ergo Entertainment, Harriet Newman Leve, Jeffrey Finn, John N. Hart Jr., The Shubert Organization |
 | associate producer | Charles Stone |
 | producer | Double Gemini Productions |
@@ -474,11 +560,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Casting | Caparelliotis Casting |
 | Company Manager | Jeff Klein |
+| General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Aaron Meier, Chris Boneau, Kelly Guiod |
+| Marketing | Serino Coyne |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Kelly Guiod |
 | Production Manager | Peter Fulbright, Tech Production Services, Inc. |
 | Production Stage Manager | Rolt Smith |
 | Stage Manager | Julia P Jones |
@@ -540,4 +629,5 @@ Dead Accounts centers on Jack's unexpected return to Cincinnati, after spending 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dead Accounts](https://en.wikipedia.org/wiki/Dead_Accounts) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/dead-accounts-493275): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

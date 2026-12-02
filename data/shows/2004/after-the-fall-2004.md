@@ -193,6 +193,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Maggie"
+      performer: "Roxanna Hope"
+      person_id: "96460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,6 +270,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -352,6 +362,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Catherine D Mardis"
       person_id: "15353"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Hoover"
+      person_id: "92827"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brian Harms"
+      person_id: "pbp-brianharms"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jessica Kaplan"
+      person_id: "55173"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -359,6 +413,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -411,6 +468,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -637,6 +703,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elsie; Secretary | Lisa Louttit | Understudy/Swing |
 | Holga; Louise; Quentin's Mother | Kathleen McNenny | Understudy/Swing |
 | Lou; Mickey; Quentin's Father | Ken Marks | Understudy/Swing |
+| Maggie | Roxanna Hope | Understudy/Swing |
 | Maggie | Roxanna Hope Radja | Understudy/Swing |
 | Quentin | Baylen Thomas | Understudy/Swing |
 
@@ -661,6 +728,7 @@ No music credits recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -677,16 +745,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tracy Christensen |
+| Assistant Scenic Design | Brian Harms, Jessica Kaplan |
 | Assistant Set Designer | Brian Harms, Jessica Kaplan |
+| Assistant Sound Design | David Bullard |
 | Assistant Sound Designer | Catherine D Mardis |
 | Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Design | Karen Spahn |
 | Associate Lighting Designer | Karen Spahn |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine J McCarthy |
 | Scenic Design | Richard Hoover |
+| Scenic Designer | Richard Hoover |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Tracy Christensen |
 | assistant scenic designer | Jessica Kaplan |
@@ -703,22 +781,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Associate General Manager | Jean Haring |
 | Casting | Mele Nagler |
 | Company Manager | Denys Baker |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson |
 | Production Stage Manager | James Harker |
 | Roundabout General Manager | Sydney Beers |
-| Stage Manager | Andrea Saraffian |
+| Stage Manager | Andrea O Saraffian, Andrea Saraffian |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | Jean Haring |
 | casting | Mele Nagler |
@@ -792,5 +870,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After the Fall (play)](https://en.wikipedia.org/wiki/After_the_Fall_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/after-the-fall-13593/): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

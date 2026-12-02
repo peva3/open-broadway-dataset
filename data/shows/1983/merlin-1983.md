@@ -462,6 +462,34 @@ people:
       role: "Vocal Arrangements"
       name: "David Spear"
       person_id: "22302"
+    - department: "music"
+      role: "Composer"
+      name: "Elmer Bernstein"
+      person_id: "30145"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Elmer Bernstein"
+      person_id: "30145"
+    - department: "music"
+      role: "Lyricist"
+      name: "Don Black"
+      person_id: "23912"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Spear"
+      person_id: "22302"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard Levinson"
+      person_id: "pbp-richardlevinson"
+    - department: "writing"
+      role: "Book Writer"
+      name: "William Link"
+      person_id: "111080"
     - department: "direction"
       role: "Director"
       name: "Ivan Reitman"
@@ -522,6 +550,26 @@ people:
       role: "Magic Designer and Creative Coordinator"
       name: "Jim Steinmeyer"
       person_id: "55566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "Ivan Reitman"
@@ -599,6 +647,18 @@ people:
     - role: "Advertising"
       name: "Diener / Hauser / Bates &amp; Co., Inc."
       person_id: "pbp-dienerhauserbatesampcoinc"
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "General Manager"
+      name: "Eric Angelson"
+      person_id: "31101"
+    - role: "Casting"
+      name: "Pulvino & Howard, Ltd."
+      person_id: "ibdbp-pulvinohowardltd"
+    - role: "Advertising"
+      name: "Diener / Hauser / Bates & Co., Inc."
+      person_id: "ibdbp-dienerhauserbatescoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -834,10 +894,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -949,10 +1009,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Fred Mangella |
+| Composer | Elmer Bernstein |
 | Incidental Music | Elmer Bernstein |
+| Incidental music by | Elmer Bernstein |
+| Lyricist | Don Black |
+| Music orchestrated by | Larry Wilcox |
 | Musical Director | David Spear |
 | Orchestrator | Larry Wilcox |
 | Vocal Arrangements | David Spear |
+| Vocal arrangements by | David Spear |
 | assistant conductor | Fred Mangella |
 | composer | Elmer Bernstein |
 | dance music arranger | Mark Hummel |
@@ -972,12 +1037,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Ted Azar |
+| Hair Designer | Ted Azar |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Magic Designer and Creative Coordinator | Jim Steinmeyer |
 | Magic Technical Supervisor and Designer | Glen Priest |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ted Azar |
 | lighting designer | Tharon Musser |
@@ -997,10 +1067,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Diener / Hauser / Bates &amp; Co., Inc. |
+| Advertising | Diener / Hauser / Bates & Co., Inc., Diener / Hauser / Bates &amp; Co., Inc. |
 | Assistant Stage Manager | B J Allen |
-| Casting | Pulvino &amp; Howard, Ltd. |
-| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| Casting | Pulvino & Howard, Ltd., Pulvino &amp; Howard, Ltd. |
+| General Manager | Eric Angelson, Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Marvin A. Krauss Associates, Inc., Steven C Callahan |
 | General Press Representative | The Merlin Group, Ltd. |
 | Marketing | The Merlin Group, Ltd. |
 | Production Stage Manager | Jeff Lee |
@@ -1090,5 +1160,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merlin (musical)](https://en.wikipedia.org/wiki/Merlin_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/merlin-4206): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -142,6 +142,10 @@ people:
       role: "Playwright"
       name: "Scott McPherson"
       person_id: "99023"
+    - department: "writing"
+      role: "Writer"
+      name: "Scott McPherson"
+      person_id: "99023"
     - department: "direction"
       role: "director"
       name: "Anne Kauffman"
@@ -186,6 +190,22 @@ people:
       role: "Executive Director, Roundabout Theatre Company"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Christopher Nave, CFRE"
+      person_id: "ibdbp-christophernavecfre"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
     - department: "design"
       role: "sound designer, original music"
       name: "Daniel Kluger"
@@ -246,6 +266,54 @@ people:
       role: "Assistant Hair and Makeup Designer"
       name: "Dana Ferger"
       person_id: "pbp-danaferger"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Laura Jellinek"
+      person_id: "64939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jessica Pabst"
+      person_id: "55189"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Daniel Kluger"
+      person_id: "20970"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Daniel C. Soule"
+      person_id: "ibdbp-danielcsoule"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Lee Kinney"
+      person_id: "pbp-leekinney"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "You-Shin Chen"
+      person_id: "pbp-youshinchen"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -305,6 +373,27 @@ people:
     - role: "General Manager, Roundabout Theatre Company"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "\"Marvin's Room\" General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Interactive"
+      person_id: "100362"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -501,6 +590,10 @@ No music credits recorded.
 | Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
 | Executive Director, Roundabout Theatre Company | Julia C Levy |
 | Founding Director, Roundabout Theatre Company | Gene Feist |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Development | Christopher Nave, CFRE |
+| Roundabout Director of Marketing | Elizabeth Kandel |
+| Roundabout Founding Director | Gene Feist |
 | director | Anne Kauffman |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -510,15 +603,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Hair and Makeup Designer | Dana Ferger |
+| Assistant Scenic Design | Grace Laubacher, You-Shin Chen |
 | Assistant Set Designer | Grace Laubacher, You-Shin Chen |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Jon Goldman |
 | Associate Lighting Designer | Jon Goldman |
+| Associate Scenic Design | Daniel C. Soule |
 | Associate Set Designer | Daniel Soule |
+| Associate Sound Design | Lee Kinney |
 | Associate Sound Designer | Lee Kinney |
 | Costume Design | Jessica Pabst |
+| Costume Designer | Jessica Pabst |
 | Hair and Wig Design | Leah J Loukas |
+| Hair and Wig Design by | Leah J Loukas |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Make-up Designer | Leah J Loukas |
+| Scenic Designer | Laura Jellinek |
 | Sound Design and Original Music | Daniel Kluger |
+| Sound Designer | Daniel Kluger |
 | costume designer | Jessica Pabst |
 | lighting designer | Japhy Weideman |
 | set designer | Laura Jellinek |
@@ -538,13 +642,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Marvin's Room" General Manager | Denise Cooper |
+| Advertising | SPOTCo, Inc. |
 | Assistant Stage Manager | Stephen Ravet |
-| Casting | Carrie Gardner, Jim Carnahan |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
 | Company Manager | Lee Poulin |
 | General Manager | Denise Cooper |
 | General Manager, Roundabout Theatre Company | Sydney Beers |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk, Polk  Co |
+| Production Manager | Aurora Productions |
 | Production Properties Supervisor | Matthew Hodges |
 | Production Stage Manager | Barclay Stiff |
 | general manager | Denise Cooper |
@@ -606,4 +714,5 @@ Bessie, a strong-willed woman, takes care of her bedridden father and eccentric 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Marvin's Room (play)](https://en.wikipedia.org/wiki/Marvin%27s_Room_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/marvins-room-american-airlines-theatre-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/marvins-room-510044): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

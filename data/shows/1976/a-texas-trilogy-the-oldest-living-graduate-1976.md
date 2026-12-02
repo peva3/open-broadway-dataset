@@ -220,6 +220,22 @@ people:
       role: "Hair Design"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -239,6 +255,9 @@ people:
     - role: "Original Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Assistant to the Producer"
+      name: "Doris Blum"
+      person_id: "24626"
   crew:
     - role: "company manager"
       name: "James Walsh"
@@ -294,6 +313,12 @@ people:
     - role: "Advertising"
       name: "Norman Weiner"
       person_id: "85517"
+    - role: "Press Associate"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Press Associate"
+      name: "Louise Ment"
+      person_id: "69553"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -476,9 +501,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Hair Design | Steve Atha |
+| Hair Designer | Steve Atha |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Jane Greenwood |
 | hair designer | Steve Atha |
 | lighting designer | Ben Edwards |
@@ -487,6 +516,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Doris Blum |
 | Original Producer | The John F. Kennedy Center for the Performing Arts |
 | Producer | Robert Whitehead, Roger L Stevens |
 | assistant to the producer | Doris Blum |
@@ -501,6 +531,7 @@ No music credits recorded.
 | Company Manager | James Walsh |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
+| Press Associate | Louise Ment, Patricia McLean Krawitz |
 | Press Representative | Louise Weiner Ment, Patricia Krawitz, William Schelble |
 | Production Stage Manager | William Dodds |
 | Stage Manager | Charles Kindl, Stephen Nasuta |
@@ -561,4 +592,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-texas-trilogy-the-oldest-living-graduate-13295): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

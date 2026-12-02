@@ -377,8 +377,28 @@ people:
       role: "Vocal Arrangements"
       name: "Steven Tyler"
       person_id: "101724"
+    - department: "music"
+      role: "Composer"
+      name: "Paul Gordon"
+      person_id: "87645"
+    - department: "music"
+      role: "Lyricist"
+      name: "Paul Gordon"
+      person_id: "87645"
+    - department: "music"
+      role: "Vocal and incidental music arrangements"
+      name: "Steven Tyler"
+      person_id: "101724"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "writing"
       role: "bookwriter"
+      name: "John Caird"
+      person_id: "57058"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Caird"
       person_id: "57058"
     - department: "direction"
@@ -473,6 +493,46 @@ people:
       role: "Assistant Lighting Design"
       name: "Bobby Harrell"
       person_id: "12287"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Andreane Neofitou"
+      person_id: "4607"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Projection Designer"
+      name: "John Napier"
+      person_id: "58223"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Lisa Podgur Cuscuna"
+      person_id: "pbp-lisapodgurcuscuna"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
   producers:
     - role: "producer (in association with)"
       name: "Carolyn Kim McCarthy"
@@ -501,6 +561,9 @@ people:
     - role: "Associate Producer"
       name: "Alison Farquhar"
       person_id: "pbp-alisonfarquhar"
+    - role: "Producer"
+      name: "Margaret McFeely Golden"
+      person_id: "ibdbp-margaretmcfeelygolden"
   crew:
     - role: "assistant stage manager"
       name: "David Sugarman"
@@ -577,6 +640,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Tara Rubin"
+      person_id: "103088"
+    - role: "Press Representative"
+      name: "The Publicity Office"
+      person_id: "103886"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "oboe, english horn"
       performer: "Brian Greene"
@@ -673,6 +745,14 @@ people:
     - instrument: "Violin"
       performer: "Mineko Yajima"
       person_id: "80233"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rebekah J. Johnson"
+      person_id: "ibdbp-rebekahjjohnson"
+      chair: null
+    - instrument: "Percussion"
+      performer: "William Hayes"
+      person_id: "110831"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1018,10 +1098,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1125,10 +1205,14 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Antony Geralis |
 | Associate Conductor | David Gursky |
+| Composer | Paul Gordon |
 | Conductor | Steven Tyler |
+| Lyricist | Paul Gordon |
+| Music orchestrated by | Larry Hochman |
 | Musical Director | Steven Tyler |
 | Orchestrations | Larry Hochman |
 | Vocal Arrangements | Steven Tyler |
+| Vocal and incidental music arrangements | Steven Tyler |
 | assistant conductor | Antony Geralis |
 | conductor | Steven Tyler |
 | lyricist | Paul Gordon |
@@ -1150,10 +1234,15 @@ No guest appearances recorded.
 | Assistant Lighting Design | Bobby Harrell |
 | Associate Scenic Design | Keith Gonzales |
 | Costume Design | Andreane Neofitou |
+| Costume Designer | Andreane Neofitou |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | John Napier, Jules Fisher, Lisa Podgur Cuscuna, Peggy Eisenhauer |
+| Projection Designer | John Napier, Jules Fisher, Lisa Podgur Cuscuna, Peggy Eisenhauer |
 | Scenic Design | John Napier |
+| Scenic Designer | John Napier |
 | Sound Design | Mark Menard, Tom Clark |
+| Sound Designer | Mark Menard, Tom Clark |
 | assistant costume designer | Devon Painter |
 | assistant lighting designer | Bobby Harrell |
 | associate scenic designer | Keith Gonzales |
@@ -1167,7 +1256,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Alison Farquhar, Jennifer Manocherian |
 | Co-Producer | Carolyn Kim McCarthy |
-| Producer | Annette Niemtzow, Janet Robinson, Pamela Koslow, Peg McFeeley Golden |
+| Producer | Annette Niemtzow, Janet Robinson, Margaret McFeely Golden, Pamela Koslow, Peg McFeeley Golden |
 | producer | Janet Robinson |
 | producer (in association with) | Carolyn Kim McCarthy |
 
@@ -1175,15 +1264,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Jacob Hauser |
 | Assistant Stage Manager | David Sugarman |
-| Casting | Johnson Liff Associates, The TRC Company |
+| Casting | Johnson Liff Associates, Tara Rubin, The TRC Company |
 | Company Manager | Diana L Fairbanks |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | The Publicity Office |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski, The Publicity Office |
 | Production Stage Manager | Lori M Doyle |
 | Stage Manager | Debra A Acquavella |
 | assistant company manager | Jacob Hauser |
@@ -1209,9 +1298,9 @@ No guest appearances recorded.
 | French Horn | Jerry W Peel |
 | Keyboard | Antony Geralis, David Gursky, Steven Withers |
 | Oboe, English Horn | Brian Greene |
-| Percussion | Bill Hayes |
+| Percussion | Bill Hayes, William Hayes |
 | Trumpet, Flugelhorn | Thomas Hoyt |
-| Violin | Mineko Yajima, Rebekah Johnson |
+| Violin | Mineko Yajima, Rebekah J. Johnson, Rebekah Johnson |
 | bass | Mark Vanderpoel |
 | cello | Leo Grinhauz |
 | clarinet, bass clarinet | John J Moses |
@@ -1305,6 +1394,7 @@ Jane, hungry and exhausted after wandering the moors, has returned to Gateshead 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jane Eyre (musical)](https://en.wikipedia.org/wiki/Jane_Eyre_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jane-eyre-12568): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

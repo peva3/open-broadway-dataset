@@ -239,6 +239,10 @@ people:
       role: "Director"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "direction"
+      role: "Director"
+      name: "Peter H Hunt"
+      person_id: "89197"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -273,6 +277,26 @@ people:
       person_id: "31438"
     - department: "design"
       role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Joe Cranzano"
       person_id: "56281"
   producers:
@@ -318,7 +342,7 @@ people:
       person_id: "17516"
     - role: "Press Representative"
       name: "Edie Kean"
-      person_id: "pbp-ediekean"
+      person_id: "ibdbp-ediekean"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -452,7 +476,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Peter Hunt |
+| Director | Peter H Hunt, Peter Hunt |
 | director | Peter H Hunt |
 
 ## Design
@@ -460,10 +484,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Hair Design | Ernest Adler |
+| Hair Designer | Ernest Adler |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Make-Up Design | Joe Cranzano |
+| Make-up Designer | Joe Cranzano |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
 | make-up designer | Joe Cranzano |
@@ -530,3 +559,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/scratch-3604): opening-night credits, orchestra and understudies.

@@ -538,8 +538,32 @@ people:
       role: "Vocal arrangements"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Composer"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "writing"
       role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Larry L King"
+      person_id: "64735"
+    - department: "writing"
+      role: "Book Writer"
       name: "Peter Masterson"
       person_id: "89323"
     - department: "direction"
@@ -582,6 +606,14 @@ people:
       role: "Associate Choreographer"
       name: "Niki Harris"
       person_id: "84835"
+    - department: "direction"
+      role: "Musical and Vocal Director"
+      name: "Karl Jurman"
+      person_id: "61898"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Steven Minning"
+      person_id: "101691"
     - department: "design"
       role: "video designer"
       name: "Inc. Batwin & Robin Productions"
@@ -634,6 +666,30 @@ people:
       role: "Wig Design"
       name: "Bobby H Grayson"
       person_id: "12285"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Bobby H Grayson"
+      person_id: "12285"
   producers:
     - role: "assistant to the producer"
       name: "Carl D White"
@@ -647,6 +703,12 @@ people:
     - role: "Producer"
       name: "MCA/ Universal"
       person_id: "pbp-mcauniversal"
+    - role: "Assistant to the Producer"
+      name: "Jerry Kolber"
+      person_id: "ibdbp-jerrykolber"
+    - role: "Assistant to the Producer"
+      name: "Carl D White"
+      person_id: "14251"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -699,6 +761,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra:
     - instrument: "cello"
       performer: "Bruce Wang"
@@ -826,7 +894,7 @@ people:
       chair: null
     - instrument: "Woodwind"
       performer: "Raymond Beckenstein"
-      person_id: "pbp-raymondbeckenstein"
+      person_id: "ibdbp-raymondbeckenstein"
       chair: null
     - instrument: "Woodwind"
       performer: "Dale Kleps"
@@ -835,6 +903,14 @@ people:
     - instrument: "Woodwind"
       performer: "Edward Zuhlke"
       person_id: "28408"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steven Bargonetti"
+      person_id: "ibdbp-stevenbargonetti"
       chair: null
   replacements: []
   guest_appearances: []
@@ -950,10 +1026,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1076,11 +1152,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Carol Hall |
 | Conductor | Robert Billig |
+| Lyricist | Carol Hall |
 | Music Orchestrations | Peter Matz |
+| Music orchestrated by | Peter Matz |
 | Musical Director | Karl Jurman |
 | Musical Supervisor | Wally Harper |
 | Vocal arrangements | Wally Harper |
+| Vocal arrangements by | Wally Harper |
 | conductor | Robert Billig |
 | dance/vocal arrangements | Wally Harper |
 | lyricist | Carol Hall |
@@ -1090,10 +1170,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Steven Minning |
 | Associate Choreographer | Niki Harris |
 | Associate Director | Phillip Oesterman |
 | Choreographer | Jeff Calhoun, Tommy Tune |
 | Director | Peter Masterson, Tommy Tune |
+| Musical and Vocal Director | Karl Jurman |
 | assistant to the choreographer | Steven Minning |
 | associate choreographer | Niki Harris |
 | associate director | Phillip Oesterman |
@@ -1104,10 +1186,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bob Mackie |
+| Costume Designer | Bob Mackie |
 | Hair | Bobby H Grayson |
+| Hair and Wig Design by | Bobby H Grayson |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | Wig Design | Bobby H Grayson |
 | costume designer | Bob Mackie |
 | hair and wig designer | Bobby H Grayson |
@@ -1120,6 +1207,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Carl D White, Jerry Kolber |
 | Producer | MCA/ Universal, Stevie Phillips |
 | assistant to the producer | Carl D White |
 | producer | Stevie Phillips |
@@ -1128,12 +1216,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Assistant Stage Manager | Kimberly Russell |
 | Casting | Amy Schecter, Stuart Howard |
 | Company Manager | Lauren Singer |
 | General Manager | David, Strong, Warner, Inc. |
-| Press Representative | Jeffrey Richards |
+| Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Bonnie L Becker |
 | advertising | Grey Entertainment & Media |
@@ -1151,12 +1239,12 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | John Burr |
 | Cello | Bruce Wang |
-| Guitar | Jay Berliner, Steve Bargonetti |
+| Guitar | Jay Berliner, Steve Bargonetti, Steven Bargonetti |
 | Harp | Lise Nadeau |
 | Keyboard | Donald Rebic, Karl Jurman |
 | Percussion | James Saporito, Ronald Zito |
 | Trombone | John Fedchok, Sonny Russo, Vincent Fanuele |
-| Trumpet | David Rogers, Larry Lunetta, Robert Millikan |
+| Trumpet | Bob Millikan, David Rogers, Larry Lunetta, Robert Millikan |
 | Violin | Andrew Stein, Mary Rowell, Melanie Baker, Paul Woodiel |
 | Woodwind | Dale Kleps, Edward Zuhlke, Raymond Beckenstein, Vincent DellaRocca, Wally Kane |
 | bass | John Burr |
@@ -1234,5 +1322,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse Goes Public](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_Goes_Public) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/the-best-little-whorehouse-goes-public-lunt-fontanne-theatre-vault-0000005019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-best-little-whorehouse-goes-public-4609): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

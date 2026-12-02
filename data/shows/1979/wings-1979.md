@@ -192,6 +192,26 @@ people:
       role: "Hair and Wig Design"
       name: "Steve Atha"
       person_id: "101472"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tom Schraeder"
+      person_id: "105602"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Voegeli"
+      person_id: "105660"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -266,6 +286,9 @@ people:
     - role: "Advertising"
       name: "Norman Weiner"
       person_id: "85517"
+    - role: "Press Representative"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -411,10 +434,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -497,10 +520,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Hair and Wig Design | Steve Atha |
+| Hair and Wig Designer | Steve Atha |
 | Lighting Design | Tom Schraeder |
+| Lighting Designer | Tom Schraeder |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Tom Voegeli |
+| Sound Designer | Tom Voegeli |
 | costume designer | Jeanne Button |
 | hair and wig designer | Steve Atha |
 | lighting designer | Tom Schraeder |
@@ -525,7 +553,7 @@ No music credits recorded.
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Jeffrey Richards Associates |
 | Press | Anne Obert Weinberg |
-| Press Representative | Bruce Lynn, Helen Stern, Ken Sherber, Warren Knowlton |
+| Press Representative | Anne Obert Weinberg, Bruce Lynn, Helen Stern, Ken Sherber, Warren Knowlton |
 | Production Stage Manager | Patrick Horrigan |
 | Stage Manager | Brian Meister |
 | advertising | Norman Weiner |
@@ -593,5 +621,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wings (play)](https://en.wikipedia.org/wiki/Wings_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/wings-lyceum-theatre-vault-0000007121): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/wings-3915): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

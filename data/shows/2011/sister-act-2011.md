@@ -450,6 +450,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Roberta B. Wall"
+      person_id: "ibdbp-robertabwall"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Natalie Bradshaw"
@@ -559,6 +566,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mary Lazarus"
+      performer: "Roberta B. Wall"
+      person_id: "ibdbp-robertabwall"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      covers: null
+      start: null
+      end: null
+    - character: "Curtis Jackson"
+      performer: "Melvin Abston"
+      person_id: "pbp-melvinabston"
+      covers: null
+      start: null
+      end: null
+    - character: "Deloris Van Cartier , Tina, Michelle"
+      performer: "Alysha Deslorieux"
+      person_id: "4148"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Lazarus"
+      performer: "Madeleine Doherty"
+      person_id: "71250"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey, Monsignor O' Hara"
+      performer: "Aaron Kaburick"
+      person_id: "485"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Theresa"
+      performer: "Jessica Sheridan"
+      person_id: "55204"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -622,6 +671,30 @@ people:
       role: "Vocal and Incidental Music Arrangements"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Lyricist"
+      name: "Glenn Slater"
+      person_id: "40998"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Incidental music arrangements by"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "writing"
       role: "bookwriter"
       name: "Bill Steinkellner"
@@ -630,6 +703,14 @@ people:
       role: "source material (based on screenplay)"
       name: "Joseph Howard"
       person_id: "59679"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Cheri Steinkellner"
+      person_id: "pbp-cheristeinkellner"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bill Steinkellner"
+      person_id: "11292"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -666,6 +747,14 @@ people:
       role: "Board of Directors"
       name: "Stage Entertainment"
       person_id: "pbp-stageentertainment"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steven Bebout"
+      person_id: "ibdbp-stevenbebout"
+    - department: "direction"
+      role: "Director of Creative Development"
+      name: "Ulrike Burger-Brujis"
+      person_id: "ibdbp-ulrikeburgerbrujis"
     - department: "design"
       role: "scenic designer"
       name: "Klara Zieglerova"
@@ -726,6 +815,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jonathan Spencer"
       person_id: "59203"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lez Brotherston"
+      person_id: "67095"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Andrew D Edwards"
+      person_id: "4682"
+    - department: "design"
+      role: "US Associate Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Marina Reti"
+      person_id: "pbp-marinareti"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jonathan Spencer"
+      person_id: "59203"
   producers:
     - role: "producer"
       name: "Joop Van+Den+Ende"
@@ -754,6 +887,9 @@ people:
     - role: "Executive Producer"
       name: "Beverley D. Mac Keen"
       person_id: "pbp-beverleydmackeen"
+    - role: "Producer"
+      name: "Bill Taylor & Rebecca Quigley"
+      person_id: "ibdbp-billtaylorrebeccaquigley"
   crew:
     - role: "general manager"
       name: "321 Theatrical Management"
@@ -830,6 +966,21 @@ people:
     - role: "Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Steve Beckler"
+      person_id: "101480"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboards"
       performer: "Brent-Alan Huffman"
@@ -906,6 +1057,38 @@ people:
     - instrument: "Bass"
       performer: "Zev Katz"
       person_id: "112586"
+      chair: null
+    - instrument: "Violins"
+      performer: "Mineko Yajima"
+      person_id: "80233"
+      chair: null
+    - instrument: "Violins"
+      performer: "Eric DeGioia"
+      person_id: "31140"
+      chair: null
+    - instrument: "Violins"
+      performer: "Kristina Musser"
+      person_id: "64176"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Trumpets"
+      performer: "Scott Harrell"
+      person_id: "98988"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Gary Grimaldi"
+      person_id: "37707"
+      chair: null
+    - instrument: "Trombones"
+      performer: "Jeff Nelson"
+      person_id: "54210"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dick Sarpola"
+      person_id: "23519"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1762,10 +1945,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1815,6 +1998,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Lael Van+Keuren |
 | Ensemble | Marissa Perry |
 | Ensemble | Roberta Wall |
+| Ensemble | Roberta B. Wall |
 | Ensemble; Ernie; Joey Finnochio | Blake Hammond |
 | Ensemble; Mary Martin-of-tours | Wendy James |
 | Ensemble; Mary Theresa | Madeleine Doherty |
@@ -1868,23 +2052,30 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Curtis Jackson | Alan H Green | Understudy/Swing |
+| Curtis Jackson | Melvin Abston | Understudy/Swing |
 | Deloris Van Cartier | Rashidra Scott | Understudy/Swing |
+| Deloris Van Cartier , Tina, Michelle | Alysha Deslorieux | Understudy/Swing |
 | Deloris Van Cartier; Michelle; Tina | Corbin Reid | Understudy/Swing |
 | Eddie; Pablo; TJ | Charl Brown | Understudy/Swing |
+| Joey, Monsignor O' Hara | Aaron Kaburick | Understudy/Swing |
 | Joey; Monsignor O'Hara | Blake Hammond | Understudy/Swing |
 | Joey; Monsignor O'Hara | Kevin Ligon | Understudy/Swing |
+| Mary Lazarus | Madeleine Doherty | Understudy/Swing |
 | Mary Lazarus | Roberta Wall | Understudy/Swing |
+| Mary Lazarus | Roberta B. Wall | Understudy/Swing |
 | Mary Lazarus; Mother Superior | Jennifer Allen | Understudy/Swing |
 | Mary Patrick | Holly Davis | Understudy/Swing |
 | Mary Patrick | Marissa Perry | Understudy/Swing |
 | Mary Robert | Christina DeCicco | Understudy/Swing |
 | Mary Robert; Michelle; Tina | Lael Van+Keuren | Understudy/Swing |
+| Mary Theresa | Jessica Sheridan | Understudy/Swing |
 | Mother Superior | Wendy James | Understudy/Swing |
 | Swing | Louise Madison | Understudy/Swing |
 | Swing | Natalie Bradshaw | Understudy/Swing |
 | Swing | Carrie A. Johnson | Understudy/Swing |
 | Swing; Curtis Jackson | Lance Roberts | Understudy/Swing |
 | Swing; Eddie; Pablo; TJ | Ernie Pruneda | Understudy/Swing |
+| Understudy/Swing | T+Oliver Reid | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1921,11 +2112,17 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Aron Accurso, Joseph Church |
 | Associate Conductor | Aron Accurso, Brent-Alan Huffman |
+| Composer | Alan Menken |
 | Conductor | Michael Kosarin |
+| Incidental music arrangements by | Michael Kosarin |
+| Lyricist | Glenn Slater |
 | Music Director | Brent-Alan Huffman |
 | Music Supervisor | Michael Kosarin |
+| Music orchestrated by | Doug Besterman |
+| Musical Director | Brent-Alan Huffman |
 | Orchestrations | Doug Besterman |
 | Vocal and Incidental Music Arrangements | Michael Kosarin |
+| Vocal arrangements by | Michael Kosarin |
 | assistant conductor | Aron Accurso |
 | composer | Alan Menken |
 | dance music arranger | Mark Hummel |
@@ -1939,10 +2136,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Stephen Edlund |
 | Associate Choreographer | Ben Clare |
-| Associate Director | Steve Bebout |
+| Associate Director | Steve Bebout, Steven Bebout |
 | Board of Directors | Stage Entertainment |
 | Choreographer | Anthony Van+Laast |
 | Director | Jerry Zaks |
+| Director of Creative Development | Ulrike Burger-Brujis |
 | US Associate Choreographer | Janet Rothermel |
 | choreographer | Anthony Van+Laast |
 | director | Jerry Zaks |
@@ -1951,15 +2149,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Marina Reti |
 | Assistant Costume Designer | Marina Reti |
+| Assistant Lighting Design | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
 | Associate Costume Designer | Diane Williams |
+| Associate Lighting Design | Yael Lubetzky |
 | Associate Lighting Designer | Yael Lubetzky |
+| Associate Scenic Design | Andrew D Edwards |
 | Associate Scenic Designer | Andrew D Edwards |
+| Associate Sound Design | David Patridge |
 | Associate Sound Designer | David Patridge |
 | Costume Design | Lez Brotherston |
+| Costume Designer | Lez Brotherston |
+| Hair and Wig Design by | David Brian Brown |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
+| Scenic Designer | Klara Zieglerova |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
+| US Associate Costume Design | Amy Clark |
 | US Associate Costume Designer | Amy Clark |
 | Wig & Hair Design | David Brian Brown |
 | costume designer | Lez Brotherston |
@@ -1973,7 +2182,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Tom Leonardis |
 | Executive Producer | Beverley D. Mac Keen |
-| Producer | Bill Taylor, Joop Van+Den+Ende, Rebecca Quigley, Stage Entertainment, Whoopi Goldberg |
+| Producer | Bill Taylor, Bill Taylor & Rebecca Quigley, Joop Van+Den+Ende, Rebecca Quigley, Stage Entertainment, Whoopi Goldberg |
 | associate producer | Tom Leonardis |
 | producer | Joop Van+Den+Ende |
 
@@ -1981,16 +2190,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Mark Gordon, Mary Macleod |
 | Associate Company Manager | Eric Cornell, Susan Brumley, Susan Keappock |
 | Casting | Telsey + Company |
 | Company Manager | Eric Cornell, Roeya Banuazizi |
 | General Manager | 321 Theatrical Management |
 | General Press Representative | The Hartman Group |
+| Interactive Marketing | SPOTCo, Inc. |
 | Marketing | AKA, SpotCo |
-| Press Representative | Frances White, Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
-| Production Stage Manager | Jason Trubitt, Steven Beckler |
+| Press Representative | Frances White, Michael Hartman, Michelle Bergmann, The Hartman Group, Tom D'Ambrosio |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Jason Trubitt, Steve Beckler, Steven Beckler |
 | Stage Manager | J Philip Bassett, Jason Trubitt, Mary Macleod |
 | company manager | Roeya Banuazizi |
 | general manager | 321 Theatrical Management |
@@ -2000,15 +2211,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Richard Sarpola, Zev Katz |
+| Bass | Dick Sarpola, Richard Sarpola, Zev Katz |
 | Cello | Roger Shell |
 | Drums | Rich Mercurio |
 | Guitar | John Benthal |
 | Keyboards | Aron Accurso, Brent-Alan Huffman, Joseph Church |
 | Percussion | Michael Englander |
 | Trombone | Gary Grimaldi, Jeffrey Nelson |
+| Trombones | Gary Grimaldi, Jeff Nelson |
 | Trumpet | Craig Johnson, Scott Harrell |
+| Trumpets | Craig Johnson, Scott Harrell |
 | Violin | Eric DeGioia, Kristina Musser Gitterman, Mineko Yajima |
+| Violins | Eric DeGioia, Kristina Musser, Mineko Yajima |
 | Woodwinds | Andrew Sterman, Jacqueline Henderson, Marc Phaneuf |
 
 ## Other Credits
@@ -2113,6 +2327,7 @@ The following morning Deloris attends the choir practice and loudly admits that 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sister Act (musical)](https://en.wikipedia.org/wiki/Sister_Act_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sister-act-488903): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

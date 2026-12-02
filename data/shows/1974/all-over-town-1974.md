@@ -258,6 +258,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Adela Holzer"
@@ -284,6 +296,21 @@ people:
     - role: "General Press Representative"
       name: "Michael Alpert"
       person_id: "78411"
+    - role: "Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "General Press Representative"
+      name: "Michael Alpert Public Relations"
+      person_id: "pbp-michaelalpertpublicrelations"
+    - role: "Press Representative"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Representative"
+      name: "Marilynn LeVine"
+      person_id: "73889"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -457,8 +484,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Albert Wolsky |
 | lighting designer | John Gleason |
 | scenic designer | Oliver Smith |
@@ -475,8 +505,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Leo K Cohen |
-| General Press Representative | Michael Alpert |
+| General Press Representative | Michael Alpert, Michael Alpert Public Relations |
+| Press Representative | Ellen Levene, Marilynn LeVine |
 | Production Stage Manager | Barbara Mae Phillips, Frank Marino |
+| Stage Manager | Barbara Mae Phillips, Ron Abbott |
 | general press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | production stage manager | Barbara Mae Phillips |
 
@@ -523,4 +555,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/all-over-town-3713): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

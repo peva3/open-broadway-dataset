@@ -149,6 +149,14 @@ people:
       role: "Writer"
       name: "Kieran Tunne"
       person_id: "63762"
+    - department: "writing"
+      role: "Writer"
+      name: "Kieran Tunney"
+      person_id: "ibdbp-kierantunney"
+    - department: "writing"
+      role: "Writer"
+      name: "John Synge"
+      person_id: "ibdbp-johnsynge"
     - department: "direction"
       role: "director"
       name: "Meredith"
@@ -177,6 +185,18 @@ people:
       role: "Costume Design"
       name: "Betty Coe Armstrong"
       person_id: "10540"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Betty Coe Armstrong"
+      person_id: "10540"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Charles R Wood"
@@ -239,6 +259,9 @@ people:
     - role: "Press Representative"
       name: "Irvin Dorfman"
       person_id: "48704"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -322,10 +345,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -404,8 +427,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Betty Coe Armstrong |
+| Costume Designer | Betty Coe Armstrong |
 | Lighting Design | Ben Edwards |
+| Lighting Designer | Ben Edwards |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | costume designer | Betty Coe Armstrong |
 | scenic designer | Ben Edwards |
 
@@ -425,7 +451,7 @@ No music credits recorded.
 | Assistant Stage Manager | Carroll O'Connor, John Allen |
 | Company Manager | Carl Abraham |
 | General Manager | Al Goldin |
-| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat Dorfman, Nat N Dorfman |
 | Production Stage Manager | Edward Padula |
 | assistant stage manager | Carroll O'Connor |
 | company manager | Carl Abraham |
@@ -478,5 +504,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/god-and-kate-murphy-2076): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

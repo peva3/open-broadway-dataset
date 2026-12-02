@@ -295,6 +295,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Michael Brick, Tiger, Duff"
+      performer: "Billy Magnussen"
+      person_id: "11569"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaetano Proclo, Carmine Vespucci"
+      performer: "Adam Sietz"
+      person_id: "825"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,12 +322,20 @@ people:
       role: "Googie's Musical Number Orchestrations"
       name: "Jesse C Vargas"
       person_id: "55097"
+    - department: "music"
+      role: "Googie's musical number orchestrated by"
+      name: "Jesse C Vargas"
+      person_id: "55097"
     - department: "writing"
       role: "playwright"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "writing"
       role: "Playwright"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -406,6 +426,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development/Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -518,6 +542,42 @@ people:
       role: "Assistant Sound Design"
       name: "Zach Williamson"
       person_id: "112465"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Tom Beall"
+      person_id: "105292"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Adam Rigby"
+      person_id: "pbp-adamrigby"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -574,6 +634,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -795,8 +864,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Chris | Seth Rudetsky | Understudy/Swing |
 | Claude Perkins | Lucas Near Verbrugghe | Understudy/Swing |
 | Duff; Tiger | Nick Mayo | Understudy/Swing |
+| Gaetano Proclo, Carmine Vespucci | Adam Sietz | Understudy/Swing |
 | Googie Gomez | Andrea Burns | Understudy/Swing |
 | Michael Brick | Jeffrey Evan Thomas | Understudy/Swing |
+| Michael Brick, Tiger, Duff | Billy Magnussen | Understudy/Swing |
 | Patrons; Sheldon Farenthold | Mark Leydorf | Understudy/Swing |
 | Vivian Proclo | Angela Pietropinto | Understudy/Swing |
 
@@ -816,6 +887,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Googie's Musical Number Orchestrations | Jesse C Vargas |
+| Googie's musical number orchestrated by | Jesse C Vargas |
 | arranger (googie's musical number) | Seth Rudetsky |
 | orchestrator (googie's musical number) | Jesse C Vargas |
 
@@ -830,6 +902,7 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development/Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
@@ -853,16 +926,22 @@ No guest appearances recorded.
 | Assistant Costume Design | Cathy Parrott |
 | Assistant Lighting Design | David Leonard |
 | Assistant Scenic Design | Jeffrey Hinchee, Lauren Alvarez |
-| Assistant Sound Design | Zach Williamson |
+| Assistant Sound Design | Adam Rigby, Zach Williamson |
 | Assistant to the Costume Designer | Donald Sanders |
-| Associate Costume Design | Thomas M Beall |
+| Associate Costume Design | Thomas M Beall, Tom Beall |
 | Associate Scenic Design | Frank McCullough |
 | Associate Sound Design | Adam Rigby |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | Scott Pask |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Cathy Parrott |
 | assistant lighting designer | David Leonard |
@@ -888,11 +967,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Jason Hindelang |
 | Company Manager | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Marketing |
 | Marketing | TMG - The Marketing Group |
+| Press Representative | Boneau  Bryan Brown |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Tripp Phillips |
 | Roundabout General Manager | Sydney Beers |
@@ -969,5 +1050,6 @@ The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ritz (play)](https://en.wikipedia.org/wiki/The_Ritz_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-ritz-461300): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

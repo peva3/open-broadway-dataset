@@ -275,6 +275,18 @@ people:
       role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Ezell"
+      person_id: "57404"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -322,6 +334,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Press Representative"
+      name: "Susan Bloch & Company"
+      person_id: "ibdbp-susanblochcompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -535,8 +550,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | John Ezell |
+| Scenic Designer | John Ezell |
 | costume designer | Jeanne Button |
 | lighting designer | Martin Aronstein |
 | scenic designer | John Ezell |
@@ -558,7 +576,7 @@ No music credits recorded.
 | Advertising | The Golden Group |
 | Casting | Pat McCorkle |
 | General Manager | GRQ Productions, Ltd. |
-| Press Representative | Frank Goodman |
+| Press Representative | Frank Goodman, Susan Bloch & Company |
 | Stage Manager | Michael R Prevulsky, Richard Costabile |
 | advertising | The Golden Group |
 | casting | Pat McCorkle |
@@ -616,4 +634,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway (play)](https://en.wikipedia.org/wiki/Broadway_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/broadway-4473): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

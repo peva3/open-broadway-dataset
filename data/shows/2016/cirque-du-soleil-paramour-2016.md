@@ -387,6 +387,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Lila"
+      performer: "Kat Cunning"
+      person_id: "ibdbp-katcunning"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "AJ; Joey"
       performer: "Bret Hanna-Shuford"
@@ -409,6 +416,60 @@ people:
     - character: "Joey"
       performer: "Blakely Slaybaugh"
       person_id: "11720"
+      covers: null
+      start: null
+      end: null
+    - character: "Indigo"
+      performer: "Kat Cunning"
+      person_id: "ibdbp-katcunning"
+      covers: null
+      start: null
+      end: null
+    - character: "Robbie"
+      performer: "Reed Kelly"
+      person_id: "91950"
+      covers: null
+      start: null
+      end: null
+    - character: "A.J., Joey"
+      performer: "Bret Shuford"
+      person_id: "12772"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kenneth Michael Murray"
+      person_id: "ibdbp-kennethmichaelmurray"
+      covers: null
+      start: null
+      end: null
+    - character: "A.J., Joey, Robbie"
+      performer: "Nick Cartell"
+      person_id: "84648"
+      covers: null
+      start: null
+      end: null
+    - character: "Indigo"
+      performer: "Hannah Florence"
+      person_id: "43067"
+      covers: null
+      start: null
+      end: null
+    - character: "Indigo"
+      performer: "Sheridan Mouawad"
+      person_id: "99769"
+      covers: null
+      start: null
+      end: null
+    - character: "A.J."
+      performer: "Tally Sessions"
+      person_id: "102967"
+      covers: null
+      start: null
+      end: null
+    - character: "Robbie"
+      performer: "Bruce Weber"
+      person_id: "13262"
       covers: null
       start: null
       end: null
@@ -447,6 +508,26 @@ people:
       role: "Assistant Composer"
       name: "Martin Laniel"
       person_id: "pbp-martinlaniel"
+    - department: "music"
+      role: "Composer"
+      name: "Bob & Bill"
+      person_id: "ibdbp-bobbill"
+    - department: "music"
+      role: "Co-Composer"
+      name: "Andreas Carlsson"
+      person_id: "4608"
+    - department: "music"
+      role: "Lyricist"
+      name: "Andreas Carlsson"
+      person_id: "4608"
+    - department: "music"
+      role: "Musical Director"
+      name: "Seth Stachowski"
+      person_id: "pbp-sethstachowski"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "James Lutz"
+      person_id: "pbp-jameslutz"
     - department: "direction"
       role: "choreographer"
       name: "Daphne Mauger"
@@ -515,6 +596,30 @@ people:
       role: "President and Managing Director, Cirque du Soleil Theatrical"
       name: "Scott Zeiger"
       person_id: "99091"
+    - department: "direction"
+      role: "Associate Creative Director"
+      name: "West Hyler"
+      person_id: "109769"
+    - department: "direction"
+      role: "Associate Creative Director"
+      name: "Shana Carroll"
+      person_id: "99469"
+    - department: "direction"
+      role: "Scene Director and Story"
+      name: "West Hyler"
+      person_id: "109769"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Shana Carroll"
+      person_id: "99469"
+    - department: "direction"
+      role: "Flying Machine Design and Choreography"
+      name: "Raffaello D'andrea"
+      person_id: "pbp-raffaellodandrea"
+    - department: "direction"
+      role: "Flying Machine Design and Choreography"
+      name: "Verity Studios"
+      person_id: "pbp-veritystudios"
     - department: "design"
       role: "acrobatic performance designer"
       name: "Boris Verkhovsky"
@@ -631,6 +736,58 @@ people:
       role: "Hair Designer/Hair Supervisor"
       name: "Matthew Wilson"
       person_id: "pbp-matthewwilson"
+    - department: "design"
+      role: "Acrobatic Designer"
+      name: "Shana Carroll"
+      person_id: "99469"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jean Rabasse"
+      person_id: "53713"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Patrice Besombes"
+      person_id: "86902"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Fiona Mifsud"
+      person_id: "pbp-fionamifsud"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela M Kahler"
+      person_id: "4966"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Nicholas Pfeiffer"
+      person_id: "ibdbp-nicholaspfeiffer"
   producers:
     - role: "producer"
       name: "Cirque Du Soleil Theatrical"
@@ -705,6 +862,30 @@ people:
     - role: "Marketing"
       name: "Kristina Heney"
       person_id: "pbp-kristinaheney"
+    - role: "General Manager"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Company Manager"
+      name: "Michelle H Tamagawa"
+      person_id: "79422"
+    - role: "Production Manager"
+      name: "David Benken"
+      person_id: "21536"
+    - role: "Production Manager"
+      name: "Rose Palombo"
+      person_id: "96204"
+    - role: "Casting New York"
+      name: "Telsey + Company"
+      person_id: "103384"
+    - role: "Casting New York"
+      name: "Cesar A. Rocha, CSA"
+      person_id: "ibdbp-cesararochacsa"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising & Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboard/Guitar/Banjo/Saxophone"
       performer: "Seth Stachowski"
@@ -1096,6 +1277,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A.J. | Jeremy Kushnier |
 | AJ | Jeremy Kushnier |
+| Broadway debut Lila | Kat Cunning |
 | Ensemble | Steven Trumon Gray |
 | Ensemble | Tom Ammirati |
 | Ensemble | Tomasz Jadach |
@@ -1152,10 +1334,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| A.J. | Tally Sessions | Understudy/Swing |
+| A.J., Joey | Bret Shuford | Understudy/Swing |
+| A.J., Joey, Robbie | Nick Cartell | Understudy/Swing |
 | AJ; Joey | Bret Hanna-Shuford | Understudy/Swing |
+| Indigo | Hannah Florence | Understudy/Swing |
 | Indigo | Katrina Cunningham | Understudy/Swing |
 | Indigo | Sarah Meahl | Understudy/Swing |
+| Indigo | Sheridan Mouawad | Understudy/Swing |
+| Indigo | Kat Cunning | Understudy/Swing |
 | Joey | Blakely Slaybaugh | Understudy/Swing |
+| Robbie | Bruce Weber | Understudy/Swing |
+| Robbie | Reed Kelly | Understudy/Swing |
+| Understudy/Swing | Kenneth Michael Murray | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1170,9 +1361,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Composer | Martin Laniel |
-| Composer | Bob &amp; Bill, Guy Dubuc, Marc Lessard |
+| Associate Conductor | James Lutz |
+| Co-Composer | Andreas Carlsson |
+| Composer | Bob & Bill, Bob &amp; Bill, Guy Dubuc, Marc Lessard |
+| Lyricist | Andreas Carlsson |
 | Lyricist and Co-Composer | Andreas Carlsson |
 | Music Director / Band Leader | Seth Stachowski |
+| Musical Director | Seth Stachowski |
 | composer | Andreas Carlsson |
 | composers | Bob and Bill |
 
@@ -1182,14 +1377,16 @@ No guest appearances recorded.
 | --- | --- |
 | Artistic Director/Acrobatic Coach | Eric Heppell |
 | Assistant Director | Taylor Haven Holt |
-| Associate Creative Director | Pascale Henrot |
+| Associate Creative Director | Pascale Henrot, Shana Carroll, West Hyler |
 | Associate Creative Director and Acrobatic Designer & Choreographer | Shana Carroll |
 | Associate Creative Director, Scene Director & Story | West Hyler |
-| Choreographer | Daphne Mauger |
+| Choreographer | Daphne Mauger, Shana Carroll |
 | Creative Guide and Creative Director | Jean Francois Bouchard |
 | Director and Conceiver | Philippe Decoufle |
 | Flying Machine Design & Choreography | Raffaello D'andrea, Verity Studios |
+| Flying Machine Design and Choreography | Raffaello D'andrea, Verity Studios |
 | President and Managing Director, Cirque du Soleil Theatrical | Scott Zeiger |
+| Scene Director and Story | West Hyler |
 | acrobatic choreographer and designer | Shana Carroll |
 | associate creative director | Pascale Henrot |
 | associate creative director, scene director | West Hyler |
@@ -1201,22 +1398,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acrobatic Designer | Shana Carroll |
 | Acrobatic Performance Designer | Boris Verkhovsky |
+| Assistant Costume Design | Angela M Kahler |
+| Assistant Lighting Design | Kristina Kloss |
 | Assistant Lighting Designer | Kristina Kloss |
 | Associate Acrobatic Designer | Raphael Cruz |
+| Associate Costume Design | Rachel Attridge |
 | Associate Costume Designer | Angela Kahler |
+| Associate Lighting Design | Daniel L. Walker, Ryan O'Gara |
 | Associate Lighting Designer | Daniel L. Walker, Ryan O'Gara |
+| Associate Make-Up Design | Fiona Mifsud |
 | Associate Make-up Designer | Fiona Mifsud |
+| Associate Projection Design | C. Andrew Bauer |
 | Associate Projection Designer | C. Andrew Bauer |
+| Associate Scenic Design | Christine Peters |
 | Associate Scenic Designer | Christine Peters |
 | Costume Designer | Philippe Guillotel |
 | Hair Designer | Josh Marquette |
 | Hair Designer/Hair Supervisor | Matthew Wilson |
 | Lighting Design | Howell Binkley, Patrice Besombes |
+| Lighting Designer | Howell Binkley, Patrice Besombes |
 | Makeup Designer | Nathalie Gagne |
 | Projection Designer | Christophe Waksmann, Olivier Simola |
+| Projection Programmer | Nicholas Pfeiffer |
 | Prop Designer | Anne-Séguin Poirier |
 | Rigging and Acrobatic Equipment Designer | Pierre Masse |
+| Scenic Designer | Jean Rabasse |
 | Set Designer | Jean Rabasse |
 | Sound Designer | John Shivers |
 | acrobatic performance designer | Boris Verkhovsky |
@@ -1242,13 +1450,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Acrobatic Casting | Cirque du Soleil Casting |
-| Advertising & Marketing | SpotCo |
+| Advertising & Marketing | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Cody Renard Richard, Rachel Sterner |
+| Casting New York | Cesar A. Rocha, CSA, Telsey + Company |
 | Casting, New York | Cesar A. Rocha, Telsey + Company |
-| General Manager | Bespoke Theatricals |
-| General Press Representative | Aperture Public Relations |
+| Company Manager | Michelle H Tamagawa |
+| General Manager | Amy Jacobs, Bespoke Theatricals |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Kristina Heney |
 | Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
+| Production Manager | David Benken, Rose Palombo |
 | Production Props Supervisor | Ray Wetmore |
 | Production Stage Manager | Claudette Waddle |
 | Stage Manager | Timothy R Semon |
@@ -1333,4 +1544,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/paramour-lyric-theatre-vault-0000014143): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cirque-du-soleil-paramour-502326): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

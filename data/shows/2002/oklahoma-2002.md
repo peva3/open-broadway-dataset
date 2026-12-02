@@ -470,6 +470,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Cameron Adams"
+      person_id: "14034"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tom Flagg"
+      person_id: "105388"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah Jayne Jensen"
+      person_id: "98745"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Parker"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      covers: null
+      start: null
+      end: null
+    - character: "Andrew Carnes"
+      performer: "John Jellison"
+      person_id: "57838"
+      covers: null
+      start: null
+      end: null
+    - character: "Curly"
+      performer: "Aaron Lazar"
+      person_id: "487"
+      covers: null
+      start: null
+      end: null
+    - character: "Laurey"
+      performer: "Elizabeth Loyacano"
+      person_id: "29659"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Eller"
+      performer: "Ginger Thatcher"
+      person_id: "40623"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -545,10 +599,34 @@ people:
       role: "New Dance Music Arrangements"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "New Dance Music Arranged by"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Original orchestrations by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "William David Brohn"
+      person_id: "110475"
     - department: "writing"
       role: "source material (based on play)"
       name: "Lynn Riggs"
       person_id: "70467"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "assistant choreographer"
       name: "Lisa Shriver"
@@ -587,6 +665,10 @@ people:
       person_id: "68054"
     - department: "direction"
       role: "Fight Director"
+      name: "Malcolm Ranson"
+      person_id: "pbp-malcolmranson"
+    - department: "direction"
+      role: "Fight Choreographer"
       name: "Malcolm Ranson"
       person_id: "pbp-malcolmranson"
     - department: "design"
@@ -645,6 +727,30 @@ people:
       role: "Assistant Lighting Designer"
       name: "Greg Guarnaccia"
       person_id: "41884"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Groothuis"
+      person_id: "87653"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Mark Menard"
+      person_id: "74729"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -752,6 +858,15 @@ people:
     - role: "Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
+    - role: "Technical Production Manager"
+      name: "Jake Bell"
+      person_id: "51083"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "harp"
       performer: "Grace Paradise"
@@ -892,6 +1007,14 @@ people:
     - instrument: "Keyboards"
       performer: "Annbritt duChateau"
       person_id: "5767"
+      chair: null
+    - instrument: "Violin"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Violin"
+      performer: "James Tsao"
+      person_id: "52234"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1681,10 +1804,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1779,18 +1902,27 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ado Annie Carnes | Catherine Wreford | Understudy/Swing |
 | Ado Annie Carnes | Kathy Voytko | Understudy/Swing |
 | Ali Hakim | Michael Thomas Holmes | Understudy/Swing |
+| Andrew Carnes | John Jellison | Understudy/Swing |
 | Andrew Carnes; Ike Skidmore | Harvey Evans | Understudy/Swing |
+| Aunt Eller | Ginger Thatcher | Understudy/Swing |
 | Aunt Eller | Audrie Neenan | Understudy/Swing |
 | Curly | Stephen R Buntrock | Understudy/Swing |
 | Curly | Greg Stone | Understudy/Swing |
+| Curly | Aaron Lazar | Understudy/Swing |
 | Jud Fry | Merwin Foard | Understudy/Swing |
 | Jud Fry | Michael X Martin | Understudy/Swing |
+| Laurey | Elizabeth Loyacano | Understudy/Swing |
 | Laurey | Amy Bodnar | Understudy/Swing |
 | Laurey | Laura Shoop | Understudy/Swing |
 | Swing | Dylis Croman | Understudy/Swing |
 | Swing | Rommy Sandhu | Understudy/Swing |
 | Swing | Jennifer West | Understudy/Swing |
 | Swing; Ali Hakim | Tony Yazbeck | Understudy/Swing |
+| Understudy/Swing | Tom Flagg | Understudy/Swing |
+| Understudy/Swing | Tyler Hanes | Understudy/Swing |
+| Understudy/Swing | Cameron Adams | Understudy/Swing |
+| Understudy/Swing | Sarah Jayne Jensen | Understudy/Swing |
+| Will Parker | Kevin Bernard | Understudy/Swing |
 | Will Parker | Matt Allen | Understudy/Swing |
 | Will Parker | Nicolas Dromard | Understudy/Swing |
 
@@ -1824,13 +1956,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | William David Brohn |
+| Additional orchestrations by | William David Brohn |
 | Assistant Conductor | Annbritt duChateau, Charles duChateau |
 | Associate Conductor | Paul Raiman |
+| Composer | Richard Rodgers |
 | Conductor | Kevin Stites |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | Kevin Stites |
 | Musical Supervisor | David Caddick |
+| New Dance Music Arranged by | David Krane |
 | New Dance Music Arrangements | David Krane |
 | Original Orchestrations | Robert Russell Bennett |
+| Original orchestrations by | Robert Russell Bennett |
 | assistant conductor | Charles duChateau |
 | associate conductor | Paul Raiman |
 | composer | Richard Rodgers |
@@ -1849,6 +1986,7 @@ No guest appearances recorded.
 | Associate Choreographer | Warren Carlyle |
 | Choreographer | Susan Stroman |
 | Director | Trevor Nunn |
+| Fight Choreographer | Malcolm Ranson |
 | Fight Director | Malcolm Ranson |
 | Resident Choreographer | Ginger Thatcher |
 | assistant choreographer | Lisa Shriver |
@@ -1864,11 +2002,17 @@ No guest appearances recorded.
 | Assistant Lighting Designer | Greg Guarnaccia |
 | Associate Lighting Designer (U.K.) | Jenny Kagan |
 | Associate Lighting Designer (U.S.) | Ted Mather |
+| Associate Scenic Design | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
+| Associate Sound Design | Mark Menard |
 | Associate Sound Designer | Mark Menard |
 | Costume Design | Anthony Ward |
+| Costume Designer | Anthony Ward |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
+| Scenic Designer | Anthony Ward |
 | Sound Design | Paul Groothius |
+| Sound Designer | Paul Groothuis |
 | associate scenic designer | Nancy Thun |
 | associate sound designer | Mark Menard |
 | lighting designer | David Hersey |
@@ -1891,10 +2035,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Thomas Schlenk |
 | Associate Production Manager | Jim Badrak |
-| Casting | Johnson Liff Associates, The TRC Company |
+| Casting | Johnson Liff Associates, Tara Rubin Casting, The TRC Company |
 | Company Manager | Susan Bell |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | The Publicity Office |
@@ -1902,6 +2046,7 @@ No guest appearances recorded.
 | Production Manager | Jake Bell |
 | Production Stage Manager | Beverly Jenkins, Mahlon Kruse |
 | Stage Manager | Beverly Jenkins, Kimberly Russell, Stephen R Gruse |
+| Technical Production Manager | Jake Bell |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Thomas Schlenk |
 | casting | Tara Rubin Casting |
@@ -1929,7 +2074,7 @@ No guest appearances recorded.
 | Trombone | Keith O'Quinn |
 | Trumpet | Don Downs, Tino Gagliardi |
 | Viola | Kenneth Burward Hoy |
-| Violin | Cenovia Cummins, Jim Tsao, Xin Zhao |
+| Violin | Cenovia Cummins, James Tsao, Jim Tsao, Martin Agee, Xin Zhao |
 | bass | Peter Donovan |
 | drums | Perry Cavari |
 | french horn | Peter Schoettler |
@@ -2056,6 +2201,7 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/oklahoma-12938): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

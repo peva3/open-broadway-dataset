@@ -528,6 +528,18 @@ people:
       role: "Vocal Arrangements"
       name: "Herbert Grossman"
       person_id: "46616"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hal Hackady"
+      person_id: "42895"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Henry James"
@@ -542,6 +554,14 @@ people:
       person_id: "pbp-donettlinger"
     - department: "writing"
       role: "Writer"
+      name: "Anna Marie Barlow"
+      person_id: "pbp-annamariebarlow"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Don Ettlinger"
+      person_id: "pbp-donettlinger"
+    - department: "writing"
+      role: "Book Writer"
       name: "Anna Marie Barlow"
       person_id: "pbp-annamariebarlow"
     - department: "direction"
@@ -560,6 +580,10 @@ people:
       role: "Choreographer"
       name: "Joyce Trisler"
       person_id: "60564"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Joyce Trisler"
+      person_id: "60564"
     - department: "design"
       role: "lighting designer"
       name: "Martin Aronstein"
@@ -574,6 +598,18 @@ people:
       person_id: "89399"
     - department: "design"
       role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Rice"
+      person_id: "89399"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Peter Rice"
+      person_id: "89399"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -796,9 +832,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Don Gohman |
+| Lyricist | Hal Hackady |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Herbert Grossman |
 | Vocal Arrangements | Herbert Grossman |
+| Vocal arrangements by | Herbert Grossman |
 | composer | Don Gohman |
 | dance music arranger | Trude Rittman |
 | lyricist | Hal Hackady |
@@ -811,6 +850,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Joyce Trisler |
 | Director | Stone Widney |
+| Musical Staging | Joyce Trisler |
 | choreographer | Joyce Trisler |
 | director | Stone Widney |
 
@@ -819,8 +859,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Peter Rice |
+| Costume Designer | Peter Rice |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Peter Rice |
+| Scenic Designer | Peter Rice |
 | lighting designer | Martin Aronstein |
 
 ## Producing and Management
@@ -891,3 +934,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ambassador (musical)](https://en.wikipedia.org/wiki/Ambassador_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ambassador-3153): opening-night credits, orchestra and understudies.

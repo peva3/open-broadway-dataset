@@ -240,6 +240,10 @@ people:
       role: "Incidental Music"
       name: "Stan Free"
       person_id: "100786"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stan Free"
+      person_id: "100786"
     - department: "writing"
       role: "playwright"
       name: "Arnold Perl"
@@ -280,6 +284,18 @@ people:
       role: "Lighting Design"
       name: "Robby Monk"
       person_id: "93655"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Karl Eigsti"
+      person_id: "61887"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Pearl Somner"
+      person_id: "88413"
   producers:
     - role: "associate producer"
       name: "Joseph E Gilford"
@@ -351,7 +367,25 @@ people:
     - role: "Advertising"
       name: "Wyse Advertising"
       person_id: "112179"
-  orchestra: []
+    - role: "Company Manager"
+      name: "Stephen Arnold"
+      person_id: "101192"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra:
+    - instrument: "Violin/Viola"
+      performer: "Michael Bloom"
+      person_id: "ibdbp-michaelbloom"
+      chair: null
+    - instrument: "Accordion/Concertina/Shofar"
+      performer: "Stan Free"
+      person_id: "100786"
+      chair: null
+    - instrument: "Guitar/Mandolin/Balalaika"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -390,7 +424,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -481,6 +514,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stan Free |
+| Incidental music by | Stan Free |
 | composer (incidental music) | Stan Free |
 | music arranger | Earl Shendell |
 
@@ -496,8 +530,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Pearl Somner |
+| Costume Designer | Pearl Somner |
 | Lighting Design | Robby Monk |
+| Lighting Designer | Robby Monk |
 | Scenic Design | Karl Eigsti |
+| Scenic Designer | Karl Eigsti |
 | costume designer | Pearl Somner |
 | lighting designer | Robby Monk |
 | scenic designer | Karl Eigsti |
@@ -517,11 +554,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Wyse Advertising |
 | Casting | Joseph E Gilford, Madeline Gilford |
-| Company Manager | Stephen H Arnold |
+| Company Manager | Stephen Arnold, Stephen H Arnold |
 | General Manager | Ben Sprecher |
 | General Press Representative | Merle Debuskey Associates |
 | Press Representative | Bruce Cohen, David Roggensack |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Sherry Lambert |
 | advertising | Wyse Advertising |
 | casting | Joseph E Gilford |
@@ -534,7 +571,11 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Accordion/Concertina/Shofar | Stan Free |
+| Guitar/Mandolin/Balalaika | Brian Koonin |
+| Violin/Viola | Michael Bloom |
 
 ## Other Credits
 
@@ -567,7 +608,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -579,3 +619,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-world-of-sholom-aleichem-4859): opening-night credits, orchestra and understudies.

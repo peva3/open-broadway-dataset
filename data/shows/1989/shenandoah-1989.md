@@ -398,10 +398,30 @@ people:
       role: "Assistant Conductor"
       name: "Charles Homewood"
       person_id: "16483"
+    - department: "music"
+      role: "Composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "music"
+      role: "Lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
     - department: "writing"
       role: "source material (based on screenplay)"
       name: "James Lee Barrett"
       person_id: "51798"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James Lee Barrett"
+      person_id: "51798"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Philip Rose"
+      person_id: "89832"
     - department: "direction"
       role: "technical director"
       name: "Jeremiah Harris Associates"
@@ -426,6 +446,10 @@ people:
       role: "Technical Director"
       name: "Jeremiah Harris Associates"
       person_id: "54703"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Jeremiah J. Harris Associates"
+      person_id: "ibdbp-jeremiahjharrisassociates"
     - department: "design"
       role: "special effects designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -448,6 +472,14 @@ people:
       person_id: "42333"
     - department: "design"
       role: "Lighting Design"
+      name: "Stephen Ross"
+      person_id: "101390"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Geoly"
+      person_id: "42333"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Stephen Ross"
       person_id: "101390"
   producers:
@@ -512,6 +544,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Charlotte Wilcox"
+      person_id: "ibdbp-charlottewilcox"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Bass"
       performer: "Bill Ellison"
@@ -711,6 +752,8 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Charles Homewood |
+| Composer | Gary Geld |
+| Lyricist | Peter Udell |
 | Musical Director | David Warrack |
 | assistant conductor | Charles Homewood |
 | composer | Gary Geld |
@@ -723,7 +766,7 @@ No guest appearances recorded.
 | --- | --- |
 | Choreographer | Robert Tucker |
 | Director | Philip Rose |
-| Technical Director | Jeremiah Harris Associates |
+| Technical Director | Jeremiah Harris Associates, Jeremiah J. Harris Associates |
 | choreographer | "i" Robert Tucker |
 | director | Philip Rose |
 | technical director | Jeremiah Harris Associates |
@@ -733,7 +776,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Geoly |
+| Costume Designer | Guy Geoly |
 | Lighting Design | Stephen Ross |
+| Lighting Designer | Stephen Ross |
 | costume designer | Guy Geoly |
 | lighting designer | Stephen Ross |
 | scenic designer | Reginald Bronskill |
@@ -750,13 +795,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Amelia Linden |
 | Casting | Karen Hazzard |
 | Company Manager | Leo K Cohen |
-| General Manager | Charlotte W Wilcox |
+| General Manager | Charlotte W Wilcox, Charlotte Wilcox |
 | General Press Representative | The Joshua Ellis Office |
-| Production Stage Manager | Mortimer V Halpern |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Jim Roe |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Amelia Linden |
@@ -830,4 +875,5 @@ Charlie Anderson, a widower, lives with his large family in the Shenandoah Valle
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shenandoah (musical)](https://en.wikipedia.org/wiki/Shenandoah_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/shenandoah-4547): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

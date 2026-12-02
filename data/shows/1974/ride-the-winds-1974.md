@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sensei Takuan"
+      performer: "Ernesto Gonzalez"
+      person_id: "31630"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -170,6 +177,30 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Brandzel"
       person_id: "93792"
+    - department: "music"
+      role: "Composer"
+      name: "John Driver"
+      person_id: "57315"
+    - department: "music"
+      role: "Lyricist"
+      name: "John Driver"
+      person_id: "57315"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Brandzel"
+      person_id: "93792"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Robert Brandzel"
+      person_id: "93792"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Brandzel"
+      person_id: "93792"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Driver"
+      person_id: "57315"
     - department: "direction"
       role: "choreographer"
       name: "Jay Norman"
@@ -186,6 +217,10 @@ people:
       role: "Choreographer"
       name: "Jay Norman"
       person_id: "53328"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Flori Werbin"
+      person_id: "ibdbp-floriwerbin"
     - department: "design"
       role: "lighting designer"
       name: "\"ii\" Jeff Davis"
@@ -212,6 +247,22 @@ people:
       person_id: "pbp-jeffdavis"
     - department: "design"
       role: "Hair Design"
+      name: "Mario Marozzi"
+      person_id: "73930"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Samuel C Ball"
+      person_id: "98314"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Samuel C Ball"
+      person_id: "98314"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Hair Stylist"
       name: "Mario Marozzi"
       person_id: "73930"
   producers:
@@ -255,7 +306,32 @@ people:
     - role: "Press Representative"
       name: "Shirley Herz"
       person_id: "99918"
-  orchestra: []
+    - role: "General Press Representative"
+      name: "Shirley Herz"
+      person_id: "99918"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
+  orchestra:
+    - instrument: "Woodwinds, Percussion"
+      performer: "Robert Brandzel"
+      person_id: "93792"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Lawrence J. Blank"
+      person_id: "ibdbp-lawrencejblank"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Joseph DeLuca"
+      person_id: "59534"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Moore"
+      person_id: "22077"
+      chair: null
   replacements: []
   guest_appearances: []
 box_office:
@@ -296,7 +372,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -350,6 +425,7 @@ No pre-Broadway engagement recorded.
 | Musashi | Irving Lee |
 | Oda | Alexander Orfaly |
 | Sensei Takuan | Ernesto Gonzales |
+| Sensei Takuan | Ernesto Gonzalez |
 | Teller | Laura May Lewis |
 | Toki | Marion Jim |
 | Ya Ta | Fanny Cerito Assoulta |
@@ -373,9 +449,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | John Driver |
+| Conductor | Robert Brandzel |
+| Lyricist | John Driver |
 | Music Orchestrations | Robert Brandzel |
+| Music orchestrated by | Robert Brandzel |
 | Musical Director | Robert Brandzel |
 | Vocal Arrangements | Robert Brandzel |
+| Vocal arrangements by | Robert Brandzel |
 | bookwriter/composer/lyricist | John Driver |
 | lyricist | John Driver |
 | orchestrator | Robert Brandzel |
@@ -384,6 +465,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Flori Werbin |
 | Choreographer | Jay Norman |
 | Director | Lee D Sankowich |
 | choreographer | Jay Norman |
@@ -394,9 +476,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Samuel C Ball |
+| Costume Designer | Samuel C Ball |
 | Hair Design | Mario Marozzi |
+| Hair Stylist | Mario Marozzi |
 | Lighting Design | Jeff Davis |
+| Lighting Designer | Jeff Davis |
 | Scenic Design | Samuel C Ball |
+| Scenic Designer | Samuel C Ball |
 | hair designer | Mario Marozzi |
 | lighting designer | "ii" Jeff Davis |
 | scenic designer | Samuel C Ball |
@@ -412,8 +498,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Blaine Thompson, Mike Mones |
 | Assistant Stage Manager | Nate Barnett |
 | General Manager | David Wyler |
+| General Press Representative | Shirley Herz |
 | Press Representative | Shirley Herz |
 | Production Stage Manager | Victor Straus |
 | Stage Manager | SL Smith |
@@ -425,7 +513,12 @@ No guest appearances recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | David Moore |
+| Keyboard | Lawrence J. Blank |
+| Percussion | Joseph DeLuca |
+| Woodwinds, Percussion | Robert Brandzel |
 
 ## Other Credits
 
@@ -458,7 +551,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -470,3 +562,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ride-the-winds-3333): opening-night credits, orchestra and understudies.

@@ -177,10 +177,26 @@ people:
       role: "Musical Director"
       name: "Victor Ziskin"
       person_id: "107270"
+    - department: "music"
+      role: "Composer"
+      name: "Victor Ziskin"
+      person_id: "107270"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joan Javits"
+      person_id: "pbp-joanjavits"
     - department: "writing"
       role: "bookwriter"
       name: "Richard N Bernstein"
       person_id: "92999"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Richard N Bernstein"
+      person_id: "92999"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Allen"
+      person_id: "56762"
     - department: "direction"
       role: "choreographer"
       name: "Rhoda Levine"
@@ -203,6 +219,18 @@ people:
       person_id: "36679"
     - department: "design"
       role: "Lighting Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Fred Voelpel"
       person_id: "36679"
   producers:
@@ -360,6 +388,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Victor Ziskin |
+| Lyricist | Joan Javits |
 | Musical Director | Victor Ziskin |
 | composer | Victor Ziskin |
 | lyricist | Arnold Sundgaard |
@@ -377,8 +407,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Fred Voelpel |
+| Costume Designer | Fred Voelpel |
 | Lighting Design | Fred Voelpel |
+| Lighting Designer | Fred Voelpel |
 | Scenic Design | Fred Voelpel |
+| Scenic Designer | Fred Voelpel |
 
 ## Producing and Management
 
@@ -442,3 +475,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-young-abe-lincoln-eugene-oneill-theatre-vault-0000004739): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-young-abe-lincoln-2304): opening-night credits, orchestra and understudies.

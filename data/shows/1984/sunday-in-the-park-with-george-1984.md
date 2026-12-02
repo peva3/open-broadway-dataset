@@ -419,6 +419,54 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Nurse, Mrs., Harriet Pawling, Young Man sitting on the bank, Frieda, Betty, Celeste #1, Elaine, Celeste #2, Waitress"
+      performer: "Victoria Brasser"
+      person_id: "ibdbp-victoriabrasser"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Victoria Clark"
+      person_id: "107276"
+      covers: null
+      start: null
+      end: null
+    - character: "Dot, Marie"
+      performer: "Mary D'Arcy"
+      person_id: "75690"
+      covers: null
+      start: null
+      end: null
+    - character: "Boy bathing in the River, Louise"
+      performer: "Sherri Lynn Leidy"
+      person_id: "pbp-sherrilynnleidy"
+      covers: null
+      start: null
+      end: null
+    - character: "George (Act I"
+      performer: "Howard McGillin"
+      person_id: "47485"
+      covers: null
+      start: null
+      end: null
+    - character: "Man with bicycle, Louis, Boatman, Charles Redmond, Billy Webster, Mr., Lee Randolph"
+      performer: "T J Meyers"
+      person_id: "102806"
+      covers: null
+      start: null
+      end: null
+    - character: "Yvonne, Naomi Eisen"
+      performer: "Nancy Opel"
+      person_id: "83558"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse, Mrs., Harriet Pawling"
+      performer: "Melanie Vaughan"
+      person_id: "78051"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -442,12 +490,28 @@ people:
       role: "Music Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "writing"
       role: "source material (suggested by painting)"
       name: "Georges Seurat"
       person_id: "39667"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -530,6 +594,50 @@ people:
       role: "Set and costume design adapted from the Seurat painting from"
       name: "Art Institute of Chicago"
       person_id: "pbp-artinstituteofchicago"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Charles LoPresto"
+      person_id: "16654"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Mr. Patinkin's hair designed by"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Mr. Patinkin's make-up designed by"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Set and costume design adapted from the Seurat painting from the"
+      name: "Art Institute of Chicago"
+      person_id: "pbp-artinstituteofchicago"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -595,6 +703,15 @@ people:
     - role: "Stage Manager"
       name: "Steven Shaw"
       person_id: "101708"
+    - role: "Casting"
+      name: "John S Lyons"
+      person_id: "58484"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "harp"
       performer: "Beth Robinson"
@@ -1312,10 +1429,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1409,12 +1526,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Alex; Dennis; Franz; Soldier | Cris Groenendaal | Understudy/Swing |
 | Billy Webster; Boatman; Bob Greenberg; Charles Redmond; Jules; Louis; Man lying on the bank; Man with bicycle | John Jellison | Understudy/Swing |
 | Blair Daniels; Harriet Pawling; Mrs.; Naomi Eisen; Nurse; Old Lady; Yvonne | Sara Woods | Understudy/Swing |
+| Boy bathing in the River, Louise | Sherri Lynn Leidy | Understudy/Swing |
 | Boy bathing in the River; Louise | Michele Rigan | Understudy/Swing |
 | Celeste #1; Celeste #2; Dot; Elaine; Marie; Nurse | Joanna Glushak | Understudy/Swing |
 | Dennis; Franz | David Bryant | Understudy/Swing |
+| Dot, Marie | Mary D'Arcy | Understudy/Swing |
 | Dot; Marie | Betsy Joslyn | Understudy/Swing |
 | George | Jeff Keller | Understudy/Swing |
+| George (Act I | Howard McGillin | Understudy/Swing |
 | George, an artist (Act I); George, an artist (Act II) | Robert Westenberg | Understudy/Swing |
+| Man with bicycle, Louis, Boatman, Charles Redmond, Billy Webster, Mr., Lee Randolph | T J Meyers | Understudy/Swing |
+| Nurse, Mrs., Harriet Pawling | Melanie Vaughan | Understudy/Swing |
+| Nurse, Mrs., Harriet Pawling, Young Man sitting on the bank, Frieda, Betty, Celeste #1, Elaine, Celeste #2, Waitress | Victoria Brasser | Understudy/Swing |
+| Understudy/Swing | Victoria Clark | Understudy/Swing |
+| Yvonne, Naomi Eisen | Nancy Opel | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1440,8 +1565,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Michael Starobin |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Michael Starobin |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
 | orchestrator | Michael Starobin |
@@ -1459,14 +1587,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Hould Ward, Patricia Zipprodt |
+| Costume Designer | Ann Hould Ward, Patricia Zipprodt |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Hair and Wig Design | Charles LoPresto |
+| Hair and Wig Designer | Charles LoPresto |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Make-Up Design | Richard Allen |
+| Make-up Designer | Richard Allen |
 | Mr. Patinkin's Hair Design | J Roy Helland |
+| Mr. Patinkin's hair designed by | J Roy Helland |
+| Mr. Patinkin's make-up designed by | J Roy Helland |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Set and costume design adapted from the Seurat painting from | Art Institute of Chicago |
+| Set and costume design adapted from the Seurat painting from the | Art Institute of Chicago |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Patricia Zipprodt |
 | hair and wig designer | Charles LoPresto |
 | hair designer | Richard Allen |
@@ -1487,11 +1625,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
-| Casting | John Lyons |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Casting | John Lyons, John S Lyons |
 | Company Manager | Richard Berg |
 | General Manager | Robert Kamlot |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
 | Production Stage Manager | Charles Blackwell, Fredric H Orner |
 | Stage Manager | Fredric H Orner, Loretta Robertson, Steven Shaw |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1626,6 +1764,7 @@ As the park empties for the evening, George returns. He misses Dot and laments t
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunday in the Park with George](https://en.wikipedia.org/wiki/Sunday_in_the_Park_with_George) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sunday-in-the-park-with-george-booth-theatre-vault-0000001686): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sunday-in-the-park-with-george-4335): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

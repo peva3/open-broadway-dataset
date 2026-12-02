@@ -120,6 +120,10 @@ people:
       role: "Playwright"
       name: "August Wilson"
       person_id: "7678"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "assistant director"
       name: "Derrick Sanders"
@@ -192,6 +196,34 @@ people:
       role: "Associate Sound Designer"
       name: "David Bullard"
       person_id: "21571"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "producer (in association with)"
       name: "Jack Viertel"
@@ -256,6 +288,9 @@ people:
     - role: "Executive Producer"
       name: "Nicole Kastrinos"
       person_id: "84782"
+    - role: "Producer"
+      name: "The Bunting Management Group"
+      person_id: "ibdbp-thebuntingmanagementgroup"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -341,6 +376,33 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Marketing"
+      name: "Jimmy Lee"
+      person_id: "55674"
+    - role: "Marketing"
+      name: "Jennifer Elston"
+      person_id: "ibdbp-jenniferelston"
+    - role: "Marketing"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
+    - role: "Marketing"
+      name: "Matt Healy"
+      person_id: "ibdbp-matthealy"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Original casting by"
+      name: "Harriet Bass"
+      person_id: "43508"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -602,10 +664,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -686,13 +748,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Maiko Matsushima |
 | Associate Costume Designer | Maiko Matsushima |
+| Associate Lighting Design | Hilary Manners |
 | Associate Lighting Designer | Hilary Manners |
+| Associate Scenic Design | Charlie Smith |
 | Associate Scenic Designer | Charlie Smith |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | associate costume designer | Maiko Matsushima |
 | associate lighting designer | Hilary Manners |
 | associate scenic designer | Charlie Smith |
@@ -706,7 +775,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Nicole Kastrinos |
-| Producer | Bunting Management Group, Fran Kirmser, Georgia Frontiere, Gordon Davidson, Jack Viertel, Jeffrey Richards, Jerry Frankel, Jujamcyn Theaters, Lauren Doll, Margo Lion, Open Pictures, Steven Greil, Tamara Tunie, The AW Group, Townsend Teague, Wendell Pierce, Wonder City, Inc. |
+| Producer | Bunting Management Group, Fran Kirmser, Georgia Frontiere, Gordon Davidson, Jack Viertel, Jeffrey Richards, Jerry Frankel, Jujamcyn Theaters, Lauren Doll, Margo Lion, Open Pictures, Steven Greil, Tamara Tunie, The AW Group, The Bunting Management Group, Townsend Teague, Wendell Pierce, Wonder City, Inc. |
 | executive producer | Nicole Kastrinos |
 | producer | Tamara Tunie |
 | producer (in association with) | Jack Viertel |
@@ -715,13 +784,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | StanczykCherpakov Casting |
 | Company Manager | Chris Morey |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Michelle Bergmann |
-| Marketing | Brothers and Sisters Marketing, Images USA, Situation Interactive, TMG - The Marketing Group, Walker International Communications Group |
+| Marketing | Brothers and Sisters Marketing, Damian Bazadona, Ian Bennett, Images USA, Jennifer Elston, Jimmy Lee, Matt Healy, Situation Interactive, Situation Marketing, TMG - The Marketing Group, Walker International Communications Group |
 | Original Casting | Harriet Bass |
+| Original casting by | Harriet Bass |
+| Press Representative | Barlow Hartman Public Relations |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | Narda Alcorn |
 | Stage Manager | Marion Friedman |
@@ -812,6 +883,7 @@ A complication arises when Harmond discovers that the house at 1839 Wylie, slate
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Radio Golf](https://en.wikipedia.org/wiki/Radio_Golf) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/radio-golf-456785): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

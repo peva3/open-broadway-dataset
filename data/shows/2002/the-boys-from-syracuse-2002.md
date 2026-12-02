@@ -354,6 +354,22 @@ people:
       role: "Vocal Arrangements"
       name: "David Loud"
       person_id: "22008"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lorenz Hart"
+      person_id: "68556"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Loud"
+      person_id: "22008"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "writing"
       role: "source material (based on play)"
       name: "William Shakespeare"
@@ -438,6 +454,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -506,6 +526,26 @@ people:
       role: "Assistant Sound Designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -513,6 +553,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -544,6 +587,12 @@ people:
     - role: "Press Representative"
       name: "Aperture Public Relations"
       person_id: "pbp-aperturepublicrelations"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "bass"
       performer: "Brian Cassier"
@@ -628,6 +677,14 @@ people:
     - instrument: "Violin"
       performer: "Paul Woodiel"
       person_id: "88100"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ella Rutovsky"
+      person_id: "ibdbp-ellarutovsky"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Eddie Salkin"
+      person_id: "26813"
       chair: null
   replacements: []
   guest_appearances: []
@@ -845,10 +902,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Ethyl Will |
+| Composer | Richard Rodgers |
 | Conductor | David Loud |
+| Lyricist | Lorenz Hart |
+| Music orchestrated by | Don Sebesky |
 | Musical Director | David Loud |
 | Orchestrations | Don Sebesky |
 | Vocal Arrangements | David Loud |
+| Vocal arrangements by | David Loud |
 | associate conductor | Ethyl Will |
 | dance music arranger | David Krane |
 | orchestrator | Don Sebesky |
@@ -866,6 +927,7 @@ No guest appearances recorded.
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Director of Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -889,10 +951,15 @@ No guest appearances recorded.
 | Assistant Sound Designer | T J McEvoy |
 | Associate Lighting Designer | Karen Spahn |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | David Brian Brown |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | costume designer | Martin Pakledinaz |
 | hair designer | David Brian Brown |
 | lighting designer | Donald Holder |
@@ -903,7 +970,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
@@ -911,9 +978,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Jean Haring |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Peter Hanson |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | James Mountcastle |
 | company manager | Jean Haring |
 | press representative | Boneau  Bryan Brown |
@@ -929,10 +996,10 @@ No guest appearances recorded.
 | Drums/Percussion | Bruce Doctor |
 | French Horn | RJ Kelly |
 | Keyboard | Ethyl Will |
-| Reeds | Andrew Sterman, Edward Salkin, Jonathan Levine, Mark Thrasher |
+| Reeds | Andrew Sterman, Eddie Salkin, Edward Salkin, Jonathan Levine, Mark Thrasher |
 | Trombone | Charles Gordon |
 | Trumpet | Jon Owens, Matthew Peterson |
-| Violin | Ella Rutkovsky, Liuh Wen Ting, Paul Woodiel |
+| Violin | Ella Rutkovsky, Ella Rutovsky, Liuh Wen Ting, Paul Woodiel |
 | bass | Brian Cassier |
 | drums/percussion | Bruce Doctor |
 | french horn | RJ Kelly |
@@ -1001,4 +1068,5 @@ Identical twins Antipholus of Ephesus and Antipholus of Syracuse were separated 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Boys from Syracuse](https://en.wikipedia.org/wiki/The_Boys_from_Syracuse) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-boys-from-syracuse-american-airlines-theatre-vault-0000010388): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-boys-from-syracuse-12918): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

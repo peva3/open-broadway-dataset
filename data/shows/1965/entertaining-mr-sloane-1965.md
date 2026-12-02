@@ -108,6 +108,14 @@ people:
       role: "Costume Design"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ritman"
+      person_id: "111395"
   producers:
     - role: "producer"
       name: "E A Gilbert"
@@ -287,7 +295,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ritman |
+| Costume Designer | William Ritman |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | scenic designer | William Ritman |
 
 ## Producing and Management
@@ -357,4 +367,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Entertaining Mr Sloane](https://en.wikipedia.org/wiki/Entertaining_Mr_Sloane) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/entertaining-mr-sloane-lyceum-theatre-vault-0000007155): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/entertaining-mr-sloane-3252): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

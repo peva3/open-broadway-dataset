@@ -726,6 +726,96 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Alis Elaine Anderson"
+      person_id: "3571"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ching Gonzales"
+      person_id: "17624"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens"
+      performer: "Margot Moser"
+      person_id: "72887"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jo Ann Ogawa"
+      person_id: "55743"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jason Scott"
+      person_id: "pbp-jasonscott"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mimmee Wong"
+      person_id: "ibdbp-mimmeewong"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna Leonowens"
+      performer: "Jo Ann Cunningham"
+      person_id: "55737"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Roger Campo"
+      person_id: "95362"
+      covers: null
+      start: null
+      end: null
+    - character: "The Interpreter"
+      performer: "Kaipo Daniels"
+      person_id: "61697"
+      covers: null
+      start: null
+      end: null
+    - character: "Louis Leonowens"
+      performer: "Thor Fields"
+      person_id: "104842"
+      covers: null
+      start: null
+      end: null
+    - character: "The King of Siam"
+      performer: "William Kiehl"
+      person_id: "110996"
+      covers: null
+      start: null
+      end: null
+    - character: "Eliza"
+      performer: "Diane Lam"
+      person_id: "23390"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Chulalongkorn"
+      performer: "Xavier Rodrigo"
+      person_id: "ibdbp-xavierrodrigo"
+      covers: null
+      start: null
+      end: null
+    - character: "Tuptim"
+      performer: "Freda Foh Shen"
+      person_id: "36728"
+      covers: null
+      start: null
+      end: null
+    - character: "Simon of Legree"
+      performer: "Chandra Tanna"
+      person_id: "15806"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -757,6 +847,18 @@ people:
       role: "Musical Director"
       name: "John Lesko"
       person_id: "57977"
+    - department: "music"
+      role: "Composer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - department: "music"
+      role: "Lyricist"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Fred Manzella"
+      person_id: "36536"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Margaret Landon"
@@ -765,6 +867,10 @@ people:
       role: "Source Material"
       name: "Margaret Landon"
       person_id: "72510"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
     - department: "direction"
       role: "choreographer (original choreography)"
       name: "Jerome Robbins"
@@ -775,6 +881,10 @@ people:
       person_id: "pbp-yuriko"
     - department: "direction"
       role: "Original choreography"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Original choreography by"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
@@ -805,6 +915,22 @@ people:
       role: "Hair Design"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stanley Simmons"
+      person_id: "100957"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Werner Sherer"
+      person_id: "109731"
   producers:
     - role: "associate producer"
       name: "Fred Walker"
@@ -818,6 +944,9 @@ people:
     - role: "Producer"
       name: "Lee Guber"
       person_id: "65622"
+    - role: "Associate Producer"
+      name: "Fred Walker"
+      person_id: "36696"
   crew:
     - role: "production stage manager"
       name: "Ed Preston"
@@ -852,6 +981,30 @@ people:
     - role: "Advertising"
       name: "Matthew Serino"
       person_id: "76770"
+    - role: "General Manager"
+      name: "Theatre Now, Inc."
+      person_id: "pbp-theatrenowinc"
+    - role: "Company Manager"
+      name: "Robb Lady"
+      person_id: "93637"
+    - role: "Production Stage Manager"
+      name: "Ed Preston"
+      person_id: "26617"
+    - role: "Stage Manager"
+      name: "Conwell Worthington II"
+      person_id: "19661"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
+    - role: "Advertising"
+      name: "Stuart Roeder"
+      person_id: "pbp-stuartroeder"
+    - role: "Casting"
+      name: "TNI Casting"
+      person_id: "102898"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1136,18 +1289,33 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Angel | Faye Fujisaki Mar | Understudy/Swing |
+| Anna Leonowens | Jo Ann Cunningham | Understudy/Swing |
+| Anna Leonowens | Margot Moser | Understudy/Swing |
 | Anna Leonowens | Marianne Tatum | Understudy/Swing |
+| Eliza | Diane Lam | Understudy/Swing |
 | King Simon | Patricia K Thomas | Understudy/Swing |
 | Lady Thiang | Sumiko Murashima | Understudy/Swing |
 | Little Eva | Dale Harimoto | Understudy/Swing |
+| Louis Leonowens | Thor Fields | Understudy/Swing |
 | Louis Leonowens | Tim Waldrip | Understudy/Swing |
 | Lun Tha | Robert Vega | Understudy/Swing |
 | Prince Chulalongkorn | Ivan Ho | Understudy/Swing |
+| Prince Chulalongkorn | Roger Campo | Understudy/Swing |
+| Prince Chulalongkorn | Xavier Rodrigo | Understudy/Swing |
+| Simon of Legree | Chandra Tanna | Understudy/Swing |
+| The Interpreter | Kaipo Daniels | Understudy/Swing |
+| The King of Siam | William Kiehl | Understudy/Swing |
 | The King of Siam | Michael Kermoyan | Understudy/Swing |
 | The Kralahome | Jae Woo Lee | Understudy/Swing |
 | Topsy | Libby Rhodes | Understudy/Swing |
+| Tuptim | Freda Foh Shen | Understudy/Swing |
 | Tuptim | Pamela Kalt | Understudy/Swing |
 | Uncle Thomas | Hope Sogawa | Understudy/Swing |
+| Understudy/Swing | Ching Gonzales | Understudy/Swing |
+| Understudy/Swing | Alis Elaine Anderson | Understudy/Swing |
+| Understudy/Swing | Jo Ann Ogawa | Understudy/Swing |
+| Understudy/Swing | Mimmee Wong | Understudy/Swing |
+| Understudy/Swing | Jason Scott | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1175,6 +1343,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Fred Manzella |
+| Composer | Richard Rodgers |
+| Lyricist | Oscar Hammerstein II |
 | Musical Director | John Lesko |
 | Musical Supervisor | Milton Rosenstock |
 | assistant conductor | Fred Manzella |
@@ -1189,6 +1360,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director of Entire Production | Yuriko |
 | Original choreography | Jerome Robbins |
+| Original choreography by | Jerome Robbins |
 | choreographer (original choreography) | Jerome Robbins |
 
 ## Design
@@ -1196,8 +1368,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Stanley Simmons |
+| Costume Designer | Stanley Simmons |
 | Hair Design | Werner Sherer |
+| Hair Designer | Werner Sherer |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Peter Wolf |
+| Scenic Designer | Peter Wolf |
 | costume designer | Stanley Simmons |
 | hair designer | Werner Sherer |
 | lighting designer | Thomas Skelton |
@@ -1207,6 +1383,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Fred Walker |
 | Producer | Lee Guber, Shelly Gross |
 | associate producer | Fred Walker |
 | producer | Lee Guber |
@@ -1215,9 +1392,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Matthew Serino |
-| General Press Representative | Joshua Ellis, Milly Schoenbaum |
-| Stage Manager | Thomas J Rees |
+| Advertising | Matthew Serino, Stuart Roeder, The Blaine Thompson Company |
+| Casting | TNI Casting |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Joshua Ellis, Milly Schoenbaum, Solters & Roskin, Inc. |
+| Production Stage Manager | Ed Preston |
+| Stage Manager | Conwell Worthington II, Thomas J Rees |
 | advertising | Matthew Serino |
 | casting | TNI Casting |
 | company manager | Robb Lady |
@@ -1289,4 +1470,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-king-and-i-uris-theatre-vault-0000011062): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-king-and-i-3999): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

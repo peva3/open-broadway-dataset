@@ -248,6 +248,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John"
+      performer: "C K Alexander"
+      person_id: "13772"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -257,6 +263,10 @@ people:
       person_id: "32366"
     - department: "writing"
       role: "Playwright"
+      name: "Eugene Ionesco"
+      person_id: "32366"
+    - department: "writing"
+      role: "Writer"
       name: "Eugene Ionesco"
       person_id: "32366"
     - department: "direction"
@@ -291,6 +301,22 @@ people:
       role: "Hairstyles"
       name: "Nino Raffaello"
       person_id: "85010"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Travis"
+      person_id: "79240"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Nino Raffaello"
+      person_id: "85010"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -304,6 +330,9 @@ people:
     - role: "Producer"
       name: "Leo Kerz"
       person_id: "66098"
+    - role: "Assistant to the Producer"
+      name: "Louise Manning"
+      person_id: "69541"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -374,6 +403,12 @@ people:
     - role: "Press Representative"
       name: "Barry Hyams"
       person_id: "8543"
+    - role: "Advertising"
+      name: "Lawrence Weiner"
+      person_id: "65400"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -507,10 +542,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -581,6 +616,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cafe Proprietor; Mr. Nicklebush; Old Gentleman | Roland Wood | Understudy/Swing |
 | Daisy | Flora Elkins | Understudy/Swing |
 | Grocer's Wife; Housewife; Mrs. Ochs; Waitress | Aza Bard | Understudy/Swing |
+| John | C K Alexander | Understudy/Swing |
 | John | Joseph Bernard | Understudy/Swing |
 | Logician | Dolph Sweet | Understudy/Swing |
 | Logician; Shiftor | William Myers | Understudy/Swing |
@@ -618,9 +654,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | Michael Travis |
+| Hair Designer | Nino Raffaello |
 | Hairstyles | Nino Raffaello |
 | Lighting Design | Leo Kerz |
+| Lighting Designer | Leo Kerz |
 | Scenic Design | Leo Kerz |
+| Scenic Designer | Leo Kerz |
 | costume designer | Michael Travis |
 | hair designer | Nino Raffaello |
 
@@ -628,6 +668,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Louise Manning |
 | Producer | Leo Kerz |
 | assistant to the producer | Louise Manning |
 | producer | Leo Kerz |
@@ -637,11 +678,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
 | Advertising Representative | Lawrence Weiner |
 | Assistant Stage Manager | C K Alexander, William Myers, William Putch |
 | General Manager | Al Golden, Walter Fried |
 | General Press Representative | Harvey B Sabinson |
-| Press Representative | Barry Hyams, David Powers, Lila Glaser King, Ted Goldsmith |
+| Press Representative | Barry Hyams, David Powers, Lila Glaser, Lila Glaser King, Ted Goldsmith |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Ben Ross Berenberg, Joseph Bernard, Kenneth Paine, Mortimer V Halpern |
 | advertising | Lawrence Weiner |
@@ -716,5 +758,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rhinoceros (play)](https://en.wikipedia.org/wiki/Rhinoceros_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/rhinoceros-longacre-theatre-vault-0000006931): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/rhinoceros-2283): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -896,6 +896,264 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Voltaire Wade-Green"
+      person_id: "ibdbp-voltairewadegreen"
+      covers: null
+      start: null
+      end: null
+    - character: "Hercules Mulligan / James Madison, Aaron Burr, George Washington"
+      performer: "Sean Green, Jr."
+      person_id: "pbp-seangreenjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton"
+      performer: "Jon Rua"
+      person_id: "59062"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karla Puno Garcia"
+      person_id: "61943"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christina Glur"
+      person_id: "pbp-christinaglur"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Roddy Kennedy"
+      person_id: "pbp-roddykennedy"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eddy Lee"
+      person_id: "pbp-eddylee"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mallory Michaellann"
+      person_id: "pbp-mallorymichaellann"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Johanna Moise"
+      person_id: "pbp-johannamoise"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Antuan Magic Raimone"
+      person_id: "pbp-antuanmagicraimone"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Willie Smith III"
+      person_id: "pbp-williesmithiii"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gabriella Sorrentino"
+      person_id: "pbp-gabriellasorrentino"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Walters"
+      person_id: "pbp-robertwalters"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kyle Weiler"
+      person_id: "pbp-kyleweiler"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mikey Winslow"
+      person_id: "79660"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
+      performer: "Jennie Harney"
+      person_id: "ibdbp-jennieharney"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Schuyler / Maria Reynolds, Eliza Hamilton, Angelica Schuyler"
+      performer: "Elizabeth Judd"
+      person_id: "pbp-elizabethjudd"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison, John Laurens / Philip Hamilton"
+      performer: "Jevon McFerrin"
+      person_id: "pbp-jevonmcferrin"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson"
+      performer: "Gregory Treco"
+      person_id: "42014"
+      covers: null
+      start: null
+      end: null
+    - character: "Marquis de Lafayette / Thomas Jefferson, Aaron Burr, George Washington, Hercules Mulligan / James Madison, Alexander Hamilton"
+      performer: "Ryan Vasquez"
+      person_id: "97569"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Schuyler / Maria Reynolds"
+      performer: "Lauren Boyd"
+      person_id: "pbp-laurenboyd"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, John Laurens / Philip Hamilton, King George"
+      performer: "Marc delaCruz"
+      person_id: "72071"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Peggy Schuyler / Maria Reynolds, Eliza Hamilton"
+      performer: "Raven Thomas"
+      person_id: "pbp-raventhomas"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Amber Ardolino"
+      person_id: "4219"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gerald Avery"
+      person_id: "39848"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hope Endrenyi"
+      person_id: "pbp-hopeendrenyi"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Shonica Gooden"
+      person_id: "99990"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David Guzman"
+      person_id: "pbp-davidguzman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gregory Haney"
+      person_id: "41975"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brandon Hudson"
+      person_id: "pbp-brandonhudson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Alex Larson"
+      person_id: "pbp-alexlarson"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eliza Ohman"
+      person_id: "29471"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kamille Upshaw"
+      person_id: "61731"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daniel J Watts"
+      person_id: "20953"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ricardo A Zayas"
+      person_id: "92413"
+      covers: null
+      start: null
+      end: null
+    - character: "George Washington"
+      performer: "Nicholas Christopher"
+      person_id: "84545"
+      covers: null
+      start: null
+      end: null
+    - character: "George Washington, Aaron Burr, Marquis de Lafayette / Thomas Jefferson"
+      performer: "Carvens Lissaint"
+      person_id: "pbp-carvenslissaint"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hamilton, Aaron Burr, Marquis de Lafayette / Thomas Jefferson, John Laurens / Philip Hamilton"
+      performer: "Donald Webber Jr."
+      person_id: "24399"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
+      performer: "Syndee Winters"
+      person_id: "pbp-syndeewinters"
+      covers: null
+      start: null
+      end: null
+    - character: "Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds"
+      performer: "Erin Clemons"
+      person_id: "31371"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr"
+      performer: "Michael Luwoye"
+      person_id: "pbp-michaelluwoye"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Schuyler / Maria Reynolds"
+      performer: "Tanairi Sade Vazquez"
+      person_id: "103031"
+      covers: null
+      start: null
+      end: null
+    - character: "Aaron Burr, George Washington"
+      performer: "Nik Walker"
+      person_id: "84833"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -963,6 +1221,22 @@ people:
       role: "Orchestrations"
       name: "Alex Lacamoire"
       person_id: "2509"
+    - department: "music"
+      role: "Composer"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lin Manuel Miranda"
+      person_id: "67693"
     - department: "direction"
       role: "choreography"
       name: "Andy Blankenbuehler"
@@ -1015,6 +1289,10 @@ people:
       role: "Associate Supervising Choreographer"
       name: "Michael Balderrama"
       person_id: "78437"
+    - department: "direction"
+      role: "Choreography by"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
     - department: "design"
       role: "hair and wig designer"
       name: "Charles G LaPointe"
@@ -1099,6 +1377,62 @@ people:
       role: "Assistant Lighting Designer"
       name: "Ryan J. Stofa"
       person_id: "pbp-ryanjstofa"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Amanda Stephens"
+      person_id: "pbp-amandastephens"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Shawn McCulloch"
+      person_id: "pbp-shawnmcculloch"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Jennifer Raskopf"
+      person_id: "pbp-jenniferraskopf"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
   producers:
     - role: "producer"
       name: "The Public Theater"
@@ -1275,6 +1609,18 @@ people:
     - role: "Associate Company Manager"
       name: "Holli Campbell"
       person_id: "pbp-hollicampbell"
+    - role: "House Manager"
+      name: "Timothy Pettolina"
+      person_id: "ibdbp-timothypettolina"
+    - role: "Casting"
+      name: "Bethany Knox C.S.A."
+      person_id: "10360"
+    - role: "Press Representative"
+      name: "Sam+Rudy+Media+Relations"
+      person_id: "98185"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "Keyboard"
       performer: "Alex Lacamoire"
@@ -1339,6 +1685,18 @@ people:
     - instrument: "Viola/Violin"
       performer: "Monica K. Davis"
       person_id: "pbp-monicakdavis"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Alex Lacamoire"
+      person_id: "2509"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Kurt Crowley"
+      person_id: "pbp-kurtcrowley"
+      chair: null
+    - instrument: "Violin"
+      performer: "Erin Benim Mayland"
+      person_id: "ibdbp-erinbenimmayland"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -5269,10 +5627,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -5425,22 +5783,65 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Aaron Burr | Bryson Bruce | Understudy/Swing |
+| Aaron Burr | Michael Luwoye | Understudy/Swing |
+| Aaron Burr, George Washington | Nik Walker | Understudy/Swing |
+| Aaron Burr, George Washington, Marquis de Lafayette / Thomas Jefferson | Gregory Treco | Understudy/Swing |
 | Aaron Burr; George Washington | Sydney James Harcourt | Understudy/Swing |
 | Aaron Burr; George Washington | Austin Smith | Understudy/Swing |
 | Alexander Hamilton | Javier Muñoz | Understudy/Swing |
+| Alexander Hamilton | Jon Rua | Understudy/Swing |
+| Alexander Hamilton, Aaron Burr, Marquis de Lafayette / Thomas Jefferson, John Laurens / Philip Hamilton | Donald Webber Jr. | Understudy/Swing |
+| Alexander Hamilton, John Laurens / Philip Hamilton, King George | Marc delaCruz | Understudy/Swing |
+| Alexander Hamilton, Marquis de Lafayette / Thomas Jefferson, Hercules Mulligan / James Madison, John Laurens / Philip Hamilton | Jevon McFerrin | Understudy/Swing |
 | Angelica Schuyler | Betsy Struxness | Understudy/Swing |
+| Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Erin Clemons | Understudy/Swing |
+| Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Jennie Harney | Understudy/Swing |
+| Angelica Schuyler, Eliza Hamilton, Peggy Schuyler / Maria Reynolds | Syndee Winters | Understudy/Swing |
+| Angelica Schuyler, Peggy Schuyler / Maria Reynolds, Eliza Hamilton | Raven Thomas | Understudy/Swing |
 | Angelica Schuyler; Eliza Hamilton; Peggy Schuyler; Maria Reynolds | Emmy Raver Lampman | Understudy/Swing |
 | Eliza Hamilton | Carleigh Bettiol | Understudy/Swing |
 | Eliza Hamilton; Angelica Schuyler; Peggy Schuyler; Maria Reynolds | Alysha Deslorieux | Understudy/Swing |
+| George Washington | Nicholas Christopher | Understudy/Swing |
+| George Washington, Aaron Burr, Marquis de Lafayette / Thomas Jefferson | Carvens Lissaint | Understudy/Swing |
+| Hercules Mulligan / James Madison, Aaron Burr, George Washington | Sean Green, Jr. | Understudy/Swing |
 | Hercules Mulligan; James Madison | Ephraim Sykes | Understudy/Swing |
 | John Laurens; Philip Hamilton | Thayne Jasperson | Understudy/Swing |
+| Marquis de Lafayette / Thomas Jefferson, Aaron Burr, George Washington, Hercules Mulligan / James Madison, Alexander Hamilton | Ryan Vasquez | Understudy/Swing |
 | Marquis de Lafayette; Thomas Jefferson | Seth Stewart | Understudy/Swing |
+| Peggy Schuyler / Maria Reynolds | Tanairi Sade Vazquez | Understudy/Swing |
+| Peggy Schuyler / Maria Reynolds | Lauren Boyd | Understudy/Swing |
+| Peggy Schuyler / Maria Reynolds, Eliza Hamilton, Angelica Schuyler | Elizabeth Judd | Understudy/Swing |
 | Peggy Schuyler; Maria Reynolds | Sasha Hutchings | Understudy/Swing |
 | Swing | Stephanie Klemons | Understudy/Swing |
 | Swing | Voltaire Wade Greene | Understudy/Swing |
 | Swing | Morgan Marcell | Understudy/Swing |
 | Swing | Neil Haskell | Understudy/Swing |
 | Swing; John Laurens; Philip Hamilton; Marquis de Lafayette; Thomas Jefferson; Hercules Mulligan; James Madison | Andrew Chappelle | Understudy/Swing |
+| Understudy/Swing | Daniel J Watts | Understudy/Swing |
+| Understudy/Swing | Eliza Ohman | Understudy/Swing |
+| Understudy/Swing | Gerald Avery | Understudy/Swing |
+| Understudy/Swing | Gregory Haney | Understudy/Swing |
+| Understudy/Swing | Amber Ardolino | Understudy/Swing |
+| Understudy/Swing | Kamille Upshaw | Understudy/Swing |
+| Understudy/Swing | Karla Puno Garcia | Understudy/Swing |
+| Understudy/Swing | Mikey Winslow | Understudy/Swing |
+| Understudy/Swing | Ricardo A Zayas | Understudy/Swing |
+| Understudy/Swing | Shonica Gooden | Understudy/Swing |
+| Understudy/Swing | Voltaire Wade-Green | Understudy/Swing |
+| Understudy/Swing | Alex Larson | Understudy/Swing |
+| Understudy/Swing | Antuan Magic Raimone | Understudy/Swing |
+| Understudy/Swing | Brandon Hudson | Understudy/Swing |
+| Understudy/Swing | Christina Glur | Understudy/Swing |
+| Understudy/Swing | David Guzman | Understudy/Swing |
+| Understudy/Swing | Eddy Lee | Understudy/Swing |
+| Understudy/Swing | Gabriella Sorrentino | Understudy/Swing |
+| Understudy/Swing | Hope Endrenyi | Understudy/Swing |
+| Understudy/Swing | Johanna Moise | Understudy/Swing |
+| Understudy/Swing | Kyle Weiler | Understudy/Swing |
+| Understudy/Swing | Mallory Michaellann | Understudy/Swing |
+| Understudy/Swing | Robert Walters | Understudy/Swing |
+| Understudy/Swing | Roddy Kennedy | Understudy/Swing |
+| Understudy/Swing | Willie Smith III | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -5577,9 +5978,12 @@ No guest appearances recorded.
 | Associate Conductor | Ian Weinberger, Kurt Crowley, Mike Moise, Patrick Fanning |
 | Associate Music Director | Kurt Crowley |
 | Associate Music Supervisor | Matt Gallagher |
+| Composer | Lin Manuel Miranda |
 | Conductor | Alex Lacamoire, Ian Weinberger, Kurt Crowley, Mike Moise, Roberto Sinha |
+| Lyricist | Lin Manuel Miranda |
 | Music Supervisor | Alex Lacamoire |
 | Orchestrations | Alex Lacamoire |
+| Orchestrations by | Alex Lacamoire |
 | music director, orchestrator, co-arranger | Alex Lacamoire |
 
 ## Direction and Choreography
@@ -5590,6 +5994,7 @@ No guest appearances recorded.
 | Associate Director | Patrick Vassel |
 | Associate Supervising Choreographer | Michael Balderrama |
 | Choreography | Andy Blankenbuehler |
+| Choreography by | Andy Blankenbuehler |
 | Director | Thomas Kail |
 | Resident Choreographer | Stephanie Klemons |
 | Resident Director | Hannah Ryan |
@@ -5603,19 +6008,32 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Jennifer Raskopf, Shawn McCulloch |
 | Assistant Costume Designer | Jennifer Raskopf, Shawn McCulloch |
+| Assistant Lighting Design | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve, Ryan J. Stofa |
+| Assistant Scenic Design | Amanda Stephens |
 | Assistant Scenic Designer | Amanda Stephens |
+| Associate Costume Design | Angela Kahler |
 | Associate Costume Designer | Angela Kahler |
+| Associate Hair and Wig Design | Liz Printz |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Rod Lemmond |
 | Associate Scenic Designer | Rod Lemmond |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Associate Wig & Hair Designer | Liz Printz, Rachael Geier |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | costume designer | Paul Tazewell |
 | hair and wig designer | Charles G LaPointe |
 | lighting designer | Howell Binkley |
@@ -5634,16 +6052,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | RPM, SpotCo |
+| Advertising | RPM, SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kaitlin Fine, Nicole Parlamas |
 | Assistant General Manager | Dana Li |
 | Assistant Stage Manager | Amber White, Charlene Speyerer, Cody Renard Richard, Deanna Weiner, Janette Braggs, Josh Blye, Raynelle Wright, Tesia Childs, Trisha Henson |
 | Associate Company Manager | Anna Cortabitarte, Celina Lam, Holli Campbell, Joshua Grace, Justin Gleiberman, Nicole Parlamas |
 | Associate General Manager | Beth Renoni, Dana Li |
-| Casting | Bethany Knox, Telsey + Company |
+| Casting | Bethany Knox, Bethany Knox C.S.A., Telsey + Company |
 | Company Manager | Brig Berney |
 | General Press Representative | Sam+Rudy+Media+Relations, The Press Room |
-| Press Representative | Christian Heino, Diane Vadnal, Gerilyn Shur, Jim Byk, Joe Trentacosta, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Miguel Mendiola, Nathan Souza, Nina Ward, Sam Rudy, Shane Marshall Brown |
+| House Manager | Timothy Pettolina |
+| Press Representative | Christian Heino, Diane Vadnal, Gerilyn Shur, Jim Byk, Joe Trentacosta, Kelly Guiod, Louisa Pancoast, Maddie Greenberg, Miguel Mendiola, Nathan Souza, Nina Ward, Sam Rudy, Sam+Rudy+Media+Relations, Shane Marshall Brown |
 | Production Manager | Bridget Van Dyke |
 | Production Stage Manager | Amber White, E. Cameron Holsinger, J Philip Bassett, Saori Yokoo |
 | Stage Manager | Deanna Weiner, E. Cameron Holsinger, Raynelle Wright, Sara Gammage, Scott Rowen, Tesia Childs |
@@ -5659,9 +6078,10 @@ No guest appearances recorded.
 | Drums | Andres Forero |
 | Guitar | Robin Macatangay |
 | Keyboard | Alex Lacamoire, Ian Weinberger, Kurt Crowley, Mike Moise, Patrick Fanning, Roberto Sinha |
+| Keyboards | Alex Lacamoire, Kurt Crowley |
 | Percussion | Benny Reiner, Michael Piolet |
 | Viola/Violin | Mario Gotoh, Monica K. Davis |
-| Violin | Erin Benim |
+| Violin | Erin Benim, Erin Benim Mayland |
 
 ## Other Credits
 
@@ -5795,6 +6215,7 @@ Hamilton narrates Alexander Hamilton's life in two acts, and details among other
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hamilton (musical)](https://en.wikipedia.org/wiki/Hamilton_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hamilton-broadway-richard-rodgers-theatre-2015): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hamilton-499521): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -539,6 +539,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Garbage, Vassily, Waiter"
+      performer: "Joe Alfasa"
+      person_id: "56215"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -570,8 +576,24 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Composer"
+      name: "Manos Hadjidakis"
+      person_id: "71893"
+    - department: "music"
+      role: "Lyricist"
+      name: "Joe Darion"
+      person_id: "56286"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "bookwriter"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jules Dassin"
       person_id: "60849"
     - department: "direction"
@@ -598,6 +620,10 @@ people:
       role: "Assistant Choreographer"
       name: "Tom Panko"
       person_id: "105550"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Tommy Panko"
+      person_id: "ibdbp-tommypanko"
     - department: "design"
       role: "associate scenic designer"
       name: "Jack Brown"
@@ -646,6 +672,26 @@ people:
       role: "Associate Scenic Design"
       name: "Jack Brown"
       person_id: "50103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Nino Raffaello"
+      person_id: "85010"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robert Liftin"
+      person_id: "94422"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -711,6 +757,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Assistant Stage Manager"
+      name: "Joe Alfasa"
+      person_id: "56215"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -883,10 +932,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -996,6 +1045,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Cassandra | Suzanne Horn | Understudy/Swing |
 | Despo | Gloria Lambert | Understudy/Swing |
 | Forward Sailor | Louis Genevrino | Understudy/Swing |
+| Garbage, Vassily, Waiter | Joe Alfasa | Understudy/Swing |
 | Garbage; Vassily; Waiter | Joseph Alfasa | Understudy/Swing |
 | Homer Thrace | Fred Burrell | Understudy/Swing |
 | Illya | Fleury D'Antonakis | Understudy/Swing |
@@ -1019,7 +1069,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Manos Hadjidakis |
+| Lyricist | Joe Darion |
 | Music Orchestrations | Ralph Burns |
+| Music orchestrated by | Ralph Burns |
 | Musical Director | Karen Gustafson |
 | composer | Manos Hadjidakis |
 | dance music arranger | Roger Adams |
@@ -1031,7 +1084,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Tom Panko |
+| Assistant Choreographer | Tom Panko, Tommy Panko |
 | Choreographer | Onna White |
 | Director | Jules Dassin |
 | assistant choreographer | Tom Panko |
@@ -1044,10 +1097,15 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Scenic Design | Jack Brown |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Nino Raffaello |
+| Hair Designer | Nino Raffaello |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Sound Design | Robert Liftin |
+| Sound Designer | Robert Liftin |
 | associate scenic designer | Jack Brown |
 | costume designer | Theoni V Aldredge |
 | hair designer | Nino Raffaello |
@@ -1068,7 +1126,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ingram Ash |
-| Assistant Stage Manager | Jon De Hart, Joseph Alfasa |
+| Assistant Stage Manager | Joe Alfasa, Jon De Hart, Joseph Alfasa |
 | Associate Press Representative | Lawrence Belling, Max Gendel |
 | Company Manager | Peter Neufeld |
 | General Manager | Max Allentuck |
@@ -1150,5 +1208,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Illya Darling](https://en.wikipedia.org/wiki/Illya_Darling) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/illya-darling-3075): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

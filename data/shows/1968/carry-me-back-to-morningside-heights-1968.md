@@ -130,6 +130,10 @@ people:
       role: "Scenic Design"
       name: "Kert F Lundell"
       person_id: "63570"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
   producers:
     - role: "producer"
       name: "Arnold Saint Subber"
@@ -159,6 +163,27 @@ people:
     - role: "Press Representative"
       name: "Bob Ullman"
       person_id: "12171"
+    - role: "General Manager"
+      name: "C Edwin Knill"
+      person_id: "13730"
+    - role: "Company Manager"
+      name: "Irving Cooper"
+      person_id: "48733"
+    - role: "Assistant Stage Manager"
+      name: "Douglas Johnson"
+      person_id: "pbp-douglasjohnson"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "General Press Representative"
+      name: "Lee Solters"
+      person_id: "65735"
+    - role: "Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
+    - role: "Advertising"
+      name: "Ingram Ash"
+      person_id: "48294"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,6 +315,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert F Lundell |
 | scenic designer | Kert F Lundell |
 
 ## Producing and Management
@@ -304,7 +330,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters |
+| Advertising | Ingram Ash |
+| Assistant Stage Manager | Douglas Johnson |
+| Company Manager | Irving Cooper |
+| General Manager | C Edwin Knill |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Bob Ullman, Harvey B Sabinson, Lee Solters, Robert Ullman |
 | Production Stage Manager | Victor Straus |
 | press representative | Robert Ullman |
 | production stage manager | Victor Straus |
@@ -351,3 +382,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carry Me Back to Morningside Heights](https://en.wikipedia.org/wiki/Carry_Me_Back_to_Morningside_Heights) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/carry-me-back-to-morningside-heights-john-golden-theatre-vault-0000008436): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/carry-me-back-to-morningside-heights-3126): opening-night credits, orchestra and understudies.

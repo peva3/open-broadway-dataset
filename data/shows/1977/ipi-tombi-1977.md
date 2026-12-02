@@ -231,8 +231,16 @@ people:
       role: "Lyricist"
       name: "Gail Lakier"
       person_id: "37526"
+    - department: "music"
+      role: "Composer"
+      name: "Bertha Egnos"
+      person_id: "9984"
     - department: "writing"
       role: "bookwriter"
+      name: "Bertha Egnos"
+      person_id: "9984"
+    - department: "writing"
+      role: "Book Writer"
       name: "Bertha Egnos"
       person_id: "9984"
     - department: "direction"
@@ -257,6 +265,10 @@ people:
       person_id: "99660"
     - department: "direction"
       role: "Additional Choreography"
+      name: "Neil McKay"
+      person_id: "84149"
+    - department: "direction"
+      role: "Additional Choreography by"
       name: "Neil McKay"
       person_id: "84149"
     - department: "design"
@@ -287,6 +299,22 @@ people:
       role: "Sound Design"
       name: "Sander Hacker"
       person_id: "98445"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Elizabeth Mac Leish"
+      person_id: "29665"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Timothy Heale"
+      person_id: "pbp-timothyheale"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Wain"
+      person_id: "58771"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sander Hacker"
+      person_id: "98445"
   producers:
     - role: "producer"
       name: "\"Pashanel\" A. Deshe"
@@ -300,6 +328,12 @@ people:
     - role: "Producer"
       name: "Chaim Topol"
       person_id: "pbp-chaimtopol"
+    - role: "Producer"
+      name: "A. Deshe (Pashanel)"
+      person_id: "ibdbp-adeshepashanel"
+    - role: "Producer"
+      name: "Topol"
+      person_id: "ibdbp-topol"
   crew:
     - role: "assistant stage manager"
       name: "Andre Love"
@@ -343,6 +377,9 @@ people:
     - role: "Advertising"
       name: "Mike Mones"
       person_id: "79621"
+    - role: "Press Representative"
+      name: "Barbara Glenn"
+      person_id: "8231"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -472,6 +509,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Bertha Egnos |
 | Lyricist | Gail Lakier |
 | lyricist | Gail Lakier |
 
@@ -480,6 +518,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Neil McKay |
+| Additional Choreography by | Neil McKay |
 | Choreographer | Sheila Wartski |
 | Director | Bertha Egnos |
 | choreographer | Sheila Wartski |
@@ -491,8 +530,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | John Wain, Timothy Heale |
+| Lighting Designer | John Wain, Timothy Heale |
 | Scenic Design | Elizabeth Mac Leish |
+| Scenic Designer | Elizabeth Mac Leish |
 | Sound Design | Sander Hacker |
+| Sound Designer | Sander Hacker |
 | lighting designer | John Wain |
 | scenic designer | Elizabeth Mac Leish |
 | sound designer | Sander Hacker |
@@ -501,7 +543,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | A. Deshe, Chaim Topol |
+| Producer | A. Deshe, A. Deshe (Pashanel), Chaim Topol, Topol |
 | producer | "Pashanel" A. Deshe |
 | producer (by arrangement with) | Academy Theatre |
 
@@ -514,6 +556,7 @@ No guest appearances recorded.
 | General Manager | Ralph Roseman |
 | General Press Representative | Max Eisen |
 | Press | Barbara Glenn |
+| Press Representative | Barbara Glenn |
 | Production Stage Manager | Patrick Horrigan |
 | advertising | Mike Mones |
 | assistant stage manager | Andre Love |
@@ -572,3 +615,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ipi-tombi-3890): opening-night credits, orchestra and understudies.

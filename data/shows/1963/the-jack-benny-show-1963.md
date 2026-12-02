@@ -92,6 +92,14 @@ people:
       role: "Lighting Design"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sam Leve"
+      person_id: "98138"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Sam Leve"
+      person_id: "98138"
   producers:
     - role: "producer"
       name: "Irving Fein"
@@ -102,6 +110,9 @@ people:
     - role: "Producer"
       name: "Irving Fein"
       person_id: "48743"
+    - role: "Producer"
+      name: "Theatre Guild Productions, Inc."
+      person_id: "ibdbp-theatreguildproductionsinc"
   crew:
     - role: "stage manager"
       name: "Jerry Adler"
@@ -235,14 +246,16 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Samuel Leve |
+| Lighting Designer | Sam Leve |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Sam Leve |
 | lighting designer | Sam Leve |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Irving Fein, The Theatre Guild |
+| Producer | Irving Fein, The Theatre Guild, Theatre Guild Productions, Inc. |
 | producer | Irving Fein |
 
 ## Stage Crew
@@ -295,3 +308,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-jack-benny-show-2990): opening-night credits, orchestra and understudies.

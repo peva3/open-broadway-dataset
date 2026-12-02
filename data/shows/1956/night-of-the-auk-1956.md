@@ -97,6 +97,14 @@ people:
       role: "Lighting Design"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -263,7 +271,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
@@ -327,3 +337,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night of the Auk](https://en.wikipedia.org/wiki/Night_of_the_Auk) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/night-of-the-auk-2592): opening-night credits, orchestra and understudies.

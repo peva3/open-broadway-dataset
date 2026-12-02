@@ -74,6 +74,18 @@ people:
       role: "Lighting Design"
       name: "Carl Vitelli Jr."
       person_id: "14406"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Carl Vitelli Jr."
+      person_id: "14406"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -197,8 +209,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alvin Colt |
+| Costume Designer | Alvin Colt |
 | Lighting Design | Carl Vitelli Jr. |
+| Lighting Designer | Carl Vitelli Jr. |
 | Scenic Design | Robert Randolph |
+| Scenic Designer | Robert Randolph |
 | costume designer | Alvin Colt |
 | lighting designer | Carl Vitelli Jr. |
 | scenic designer | Robert Randolph |
@@ -258,3 +273,4 @@ Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/parade-of-stars-playing-the-palace-4222): opening-night credits, orchestra and understudies.

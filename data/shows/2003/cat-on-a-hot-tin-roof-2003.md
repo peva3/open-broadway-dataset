@@ -225,6 +225,10 @@ people:
       role: "Composer"
       name: "Neil McArthur"
       person_id: "84145"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Neil McArthur"
+      person_id: "84145"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
@@ -249,6 +253,10 @@ people:
       role: "Director"
       name: "Anthony Page"
       person_id: "6228"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Kahan James"
+      person_id: "61688"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -309,6 +317,42 @@ people:
       role: "Associate Lighting Designer"
       name: "Robert Halliday"
       person_id: "94201"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Robert Halliday"
+      person_id: "94201"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "William Lewis"
+      person_id: "111072"
   producers:
     - role: "producer (by special arrangement)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -380,6 +424,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "General Manager"
+      name: "Robert Cole Productions, Inc."
+      person_id: "pbp-robertcoleproductionsinc"
+    - role: "Company Manager"
+      name: "G Eric Muratalla"
+      person_id: "37297"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -636,10 +695,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -724,12 +783,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Neil McArthur |
+| Incidental music by | Neil McArthur |
 | composer (incidental music) | Neil McArthur |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Kahan James |
 | Director | Anthony Page |
 | assistant to the director | Kahan James |
 | director | Anthony Page |
@@ -739,13 +800,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Wade Laboissonniere |
+| Assistant to the Sound Designer | William Lewis |
+| Associate Costume Design | MaryAnn D Smith |
 | Associate Costume Designer | MaryAnn D Smith |
+| Associate Lighting Design | Robert Halliday |
 | Associate Lighting Designer | Robert Halliday |
+| Associate Scenic Design | Michael Brown |
 | Associate Scenic Designer | Michael Brown |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Howard Harrison |
+| Lighting Designer | Howard Harrison |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | Wig Design | Tom Watson |
+| Wig Designer | Tom Watson |
 | assistant costume designer | Wade Laboissonniere |
 | assistant to the sound designer | William Lewis |
 | associate costume designer | MaryAnn D Smith |
@@ -767,13 +837,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, Jon Bierman, The Eliran Murphy Group, Ltd. |
 | Casting | Bonnie Grisan, Pat McCorkle |
-| Company Manager | Eric Muratalla |
-| General Manager | Lisa M Poyer, Robert Cole |
+| Company Manager | Eric Muratalla, G Eric Muratalla |
+| General Manager | Lisa M Poyer, Robert Cole, Robert Cole Productions, Inc. |
 | General Press Representative | Philip+Rinaldi+Publicity |
 | Marketing | HHC Marketing |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Manager | David Stothard |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
@@ -861,6 +931,7 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cat-on-a-hot-tin-roof-13501): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

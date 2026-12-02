@@ -311,6 +311,22 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jocelyn Herbert"
+      person_id: "56168"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Eddie Kulukundis"
@@ -385,6 +401,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -562,9 +581,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jocelyn Herbert |
+| Costume Designer | Jocelyn Herbert |
 | Lighting Design | Andy Phillips |
+| Lighting Designer | Andy Phillips |
 | Scenic Design | Jocelyn Herbert |
+| Scenic Designer | Jocelyn Herbert |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Jocelyn Herbert |
 | lighting designer | Andy Phillips |
 | wig designer | Paul Huntley |
@@ -587,6 +610,7 @@ No music credits recorded.
 | General Manager | Marvin A Krauss |
 | General Press Representative | Merle Debuskey |
 | Press | Susan L Schulman |
+| Press Representative | Susan L Schulman |
 | Production Stage Manager | Brent Peek |
 | Stage Manager | Pat DeRousie |
 | advertising | Matthew Serino |
@@ -650,4 +674,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant (play)](https://en.wikipedia.org/wiki/The_Merchant_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-merchant-4027): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

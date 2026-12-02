@@ -533,6 +533,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Rose"
+      performer: "Linda Balgord"
+      person_id: "67716"
+      covers: null
+      start: null
+      end: null
+    - character: "Waitress, Rene"
+      performer: "Nancy Renee Braun"
+      person_id: "83577"
+      covers: null
+      start: null
+      end: null
+    - character: "Dainty June"
+      performer: "Nicole Mangi"
+      person_id: "84788"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Louise"
+      performer: "Jaclyn Taylor Ruggiero"
+      person_id: "pbp-jaclyntaylorruggiero"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -584,6 +608,22 @@ people:
       role: "Orchestrations"
       name: "Robert Ginzler"
       person_id: "94155"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Ginzler"
+      person_id: "94155"
     - department: "writing"
       role: "bookwriter"
       name: "Arthur Laurents"
@@ -592,6 +632,10 @@ people:
       role: "source material (suggested by memoirs)"
       name: "Gypsy Rose Lee"
       person_id: "42489"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Laurents"
+      person_id: "7134"
     - department: "direction"
       role: "director"
       name: "Arthur Laurents"
@@ -632,6 +676,14 @@ people:
       role: "Assistant Choreographer"
       name: "Roger Preston Smith"
       person_id: "95447"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Mr. Robbins's choreography reproduced by"
+      name: "Bonnie Walker"
+      person_id: "12453"
     - department: "design"
       role: "assistant scenic designer"
       name: "Adrienne Kapalko"
@@ -744,6 +796,62 @@ people:
       role: "Assistant Sound Designer"
       name: "David Stollings"
       person_id: "22320"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Youmans"
+      person_id: "52319"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Adrienne Kapalko"
+      person_id: "1228"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Stollings"
+      person_id: "22320"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
   producers:
     - role: "producer"
       name: "Jack Viertel"
@@ -778,6 +886,9 @@ people:
     - role: "Producer"
       name: "Jack Viertel"
       person_id: "50719"
+    - role: "Producer"
+      name: "Roger Horchow"
+      person_id: "95395"
   crew:
     - role: "general press representative"
       name: "Barlow Hartman Public Relations"
@@ -860,6 +971,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "First Assistant Stage Manager"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "General Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "General Press Representative"
+      name: "Ryan Ratelle"
+      person_id: "pbp-ryanratelle"
   orchestra:
     - instrument: "bass"
       performer: "Brian Cassier"
@@ -1020,6 +1143,30 @@ people:
     - instrument: "Special Keyboard Arrangements"
       performer: "Nathan Kelly"
       person_id: "pbp-nathankelly"
+      chair: null
+    - instrument: "Alto sax, Clarinet, Piccolo, Flute"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Alto sax, Clarinet, Piccolo, Flute"
+      performer: "Adam Kolker"
+      person_id: "799"
+      chair: null
+    - instrument: "Tenor sax, Clarinet, Oboe, English horn"
+      performer: "Dennis Anderson"
+      person_id: "22995"
+      chair: null
+    - instrument: "Tenor sax, Flute, Bass clarinet, Clarinet"
+      performer: "Ralph Olsen"
+      person_id: "91147"
+      chair: null
+    - instrument: "Baritone sax, Clarinet, Bass clarinet, Bassoon, Bass sax"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Bass trombone"
+      performer: "Robert Fournier"
+      person_id: "pbp-robertfournier"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1626,10 +1773,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1733,10 +1880,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Agnes; Balloon Girl | Alicia Sable | Understudy/Swing |
 | Baby June; Baby Louise | Katie Micha | Understudy/Swing |
+| Baby Louise | Jaclyn Taylor Ruggiero | Understudy/Swing |
 | Bougeron-Cochon | John James Scacchetti | Understudy/Swing |
 | Cigar | Bill Bateman | Understudy/Swing |
 | Cigar; Phil; Pop; Uncle Jocko; Weber | Andrew Boyer | Understudy/Swing |
 | Dainty June | Mindy Dougherty | Understudy/Swing |
+| Dainty June | Nicole Mangi | Understudy/Swing |
 | Electra; Mazeppa; Miss Cratchitt; Tessie Tura | Dorothy Stanley | Understudy/Swing |
 | Georgie; Kansas; L.A.; Pastey; Yonkers; Swing | Matt Gibson | Understudy/Swing |
 | Herbie | Jim Bracchitta | Understudy/Swing |
@@ -1747,6 +1896,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Pastey; Tulsa | Pearce Wegener | Understudy/Swing |
 | Renée; Waitress; Swing | Lisa Rohinsky | Understudy/Swing |
 | Rose | Lenora Nemetz | Understudy/Swing |
+| Rose | Linda Balgord | Understudy/Swing |
+| Waitress, Rene | Nancy Renee Braun | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1773,7 +1924,10 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Jeffrey Harris |
 | Associate Musical Director | Jeffrey Harris |
+| Composer | Jule Styne |
 | Conductor | Patrick Vaccariello |
+| Lyricist | Stephen Sondheim |
+| Music orchestrated by | Robert Ginzler, Sid Ramin |
 | Musical Director | Patrick Vaccariello |
 | Orchestrations | Robert Ginzler, Sid Ramin |
 | associate conductor | Jeffrey Harris |
@@ -1789,7 +1943,9 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Choreographer | Roger Preston Smith |
 | Assistant Director | Isaac Klein |
+| Choreographer | Jerome Robbins |
 | Director | Arthur Laurents |
+| Mr. Robbins's choreography reproduced by | Bonnie Walker |
 | Original Direction and Choreography | Jerome Robbins |
 | Reproduction Choreographer | Bonnie Walker |
 | assistant choreographer | Roger Preston Smith |
@@ -1802,19 +1958,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Amanda Zieve |
 | Assistant Lighting Designer | Amanda Zieve |
+| Assistant Scenic Design | Adrienne Kapalko |
 | Assistant Scenic Designer | Adrienne Kapalko |
+| Assistant Sound Design | David Stollings |
 | Assistant Sound Designer | David Stollings |
+| Associate Costume Design | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Design | Ryan O'Gara |
 | Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Design | Jerome Martin |
 | Associate Scenic Designer | Jerome Martin |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
+| Associate Wig Design | Giovanna Calabretta |
 | Associate Wig Designer | Giovanna Calabretta |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | James Youmans |
+| Scenic Designer | James Youmans |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig & Hair Design | Paul Huntley |
 | assistant lighting designer | Amanda Zieve |
 | assistant scenic designer | Adrienne Kapalko |
@@ -1835,7 +2005,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | David Ian, Debra Black, Jack Viertel, Roger Berlind, Roger Horchow Productions, Roy Furman, Scott Rudin, Ted Hartley, The RFBV Group |
+| Producer | David Ian, Debra Black, Jack Viertel, Roger Berlind, Roger Horchow, Roger Horchow Productions, Roy Furman, Scott Rudin, Ted Hartley, The RFBV Group |
 | producer | Jack Viertel |
 | producer (based on production) | New+York+City+Center+Encores!+Summer+Stars |
 
@@ -1843,13 +2013,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Nancy Elizabeth Vest, Tom Capps |
 | Associate Company Manager | Townsend Teague |
 | Casting | Jay Binder |
 | Company Manager | Sammy Ledbetter |
+| First Assistant Stage Manager | Tom Capps |
 | General Manager | Laura Green, Richard Frankel Productions |
-| General Press Representative | Barlow Hartman |
+| General Press Representative | Barlow Hartman, Barlow Hartman Public Relations, Ryan Ratelle |
 | Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Ryan Ratelle |
 | Production Manager | Juniper Street Productions |
 | Production Stage Manager | Craig Jacobs |
@@ -1870,8 +2041,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Alto sax, Clarinet, Piccolo, Flute | Adam Kolker, Edward Salkin |
 | Alto sax/Clarinet/Piccolo/Flute | Tom Murray |
+| Baritone sax, Clarinet, Bass clarinet, Bassoon, Bass sax | John Winder |
 | Bass | Brian Cassier |
+| Bass trombone | Robert Fournier |
 | Cello | Peter Prosser, Vivian Israel |
 | Drums | Paul Pizzuti |
 | French Horn | Nancy Billmann |
@@ -1879,6 +2053,8 @@ No guest appearances recorded.
 | Keyboards | Jeffrey Harris |
 | Percussion | Thad Wheeler |
 | Special Keyboard Arrangements | Danny Troob, Nathan Kelly |
+| Tenor sax, Clarinet, Oboe, English horn | Dennis Anderson |
+| Tenor sax, Flute, Bass clarinet, Clarinet | Ralph Olsen |
 | Trombone | Bruce Eidem, Robert Fournier, Wayne Goodman |
 | Trumpet | James de+la+Garza, John Chudoba, Kamau Adilifu, Tony Kadleck |
 | Viola | Crystal Garner, Sally Shumway |
@@ -1990,6 +2166,7 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/gypsy-475256): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

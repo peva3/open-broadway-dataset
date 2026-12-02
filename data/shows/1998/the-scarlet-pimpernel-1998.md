@@ -604,6 +604,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Grappin"
+      performer: "Ken Labey"
+      person_id: "63181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "St. Cyr"
+      performer: "Tim Shew"
+      person_id: "104999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie"
+      performer: "Elizabeth Ward"
+      person_id: "pbp-elizabethward"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Percy Blakeney"
       performer: "George Dvorsky"
@@ -671,6 +692,162 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Drew Geraci"
+      person_id: "25820"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Hope"
+      person_id: "101294"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "James Van Treuren"
+      person_id: "pbp-jamesvantreuren"
+      covers: null
+      start: null
+      end: null
+    - character: "Percy Blakeney"
+      performer: "Bryan Batt"
+      person_id: "13289"
+      covers: null
+      start: null
+      end: null
+    - character: "Percy Blakeney"
+      performer: "Nat Chandler"
+      person_id: "83712"
+      covers: null
+      start: null
+      end: null
+    - character: "Armand St. Just"
+      performer: "Nick Cavarra"
+      person_id: "84650"
+      covers: null
+      start: null
+      end: null
+    - character: "Percy Blakeney"
+      performer: "William Thomas Evans"
+      person_id: "111594"
+      covers: null
+      start: null
+      end: null
+    - character: "Chauvelin"
+      performer: "Timothy Eric Hart"
+      person_id: "105051"
+      covers: null
+      start: null
+      end: null
+    - character: "Marguerite St. Just, Marie"
+      performer: "Mary Illes"
+      person_id: "75895"
+      covers: null
+      start: null
+      end: null
+    - character: "Ozzy, Dewhurst, Farleigh"
+      performer: "Ken Land"
+      person_id: "63182"
+      covers: null
+      start: null
+      end: null
+    - character: "Chauvelin"
+      performer: "Mark McGrath"
+      person_id: "74724"
+      covers: null
+      start: null
+      end: null
+    - character: "Marguerite St. Just, Marie"
+      performer: "Jessica Phillips"
+      person_id: "55196"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie"
+      performer: "Terry Richmond"
+      person_id: "103577"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Digby, Lady Llewellyn"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      covers: null
+      start: null
+      end: null
+    - character: "Marguerite St. Just"
+      performer: "Elizabeth Ward"
+      person_id: "pbp-elizabethward"
+      covers: null
+      start: null
+      end: null
+    - character: "Chauvelin"
+      performer: "Tom Zemon"
+      person_id: "105686"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Peter Flynn"
+      person_id: "89150"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cynthia Leigh Heim"
+      person_id: "20214"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
+    - character: "Armand St. Just"
+      performer: "Danny Gurwin"
+      person_id: "21173"
+      covers: null
+      start: null
+      end: null
+    - character: "Ozzy, Dewhurst, Farleigh"
+      performer: "James Hindman"
+      person_id: "51652"
+      covers: null
+      start: null
+      end: null
+    - character: "Chauvelin, Robespierre, Prince of Wales"
+      performer: "David Masenheimer"
+      person_id: "22043"
+      covers: null
+      start: null
+      end: null
+    - character: "Armand St. Just, Hal"
+      performer: "Robb McKindles"
+      person_id: "93638"
+      covers: null
+      start: null
+      end: null
+    - character: "Neville"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      covers: null
+      start: null
+      end: null
+    - character: "Percy Blakeney, Chauvelin"
+      performer: "Matthew Shepard"
+      person_id: "76771"
+      covers: null
+      start: null
+      end: null
+    - character: "Marguerite St. Just"
+      performer: "Elizabeth Ward Land"
+      person_id: "29794"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -726,10 +903,30 @@ people:
       role: "Vocal Arrangements"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "music"
+      role: "Composer"
+      name: "Frank Wildhorn"
+      person_id: "36091"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nan Knighton"
+      person_id: "83363"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ron Melrose"
+      person_id: "95652"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Baroness Orczy"
       person_id: "8484"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Nan Knighton"
+      person_id: "83363"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -842,6 +1039,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Traci Klainer"
       person_id: "106052"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Karl Richardson"
+      person_id: "61925"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Traci Klainer McDonnell"
+      person_id: "106053"
   producers:
     - role: "producer"
       name: "Kathleen Raitt"
@@ -943,6 +1168,21 @@ people:
     - role: "Press Representative"
       name: "Wayne Wolfe"
       person_id: "109632"
+    - role: "Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Grey Advertising"
+      person_id: "42108"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra:
     - instrument: "keyboards"
       performer: "Wendy Bobbitt Cavett"
@@ -1039,6 +1279,54 @@ people:
     - instrument: "Woodwinds"
       performer: "Andrew Sterman"
       person_id: "4804"
+      chair: null
+    - instrument: "Violin"
+      performer: "Britt Swenson"
+      person_id: "13017"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lisa Matricardi"
+      person_id: "pbp-lisamatricardi"
+      chair: null
+    - instrument: "Violin"
+      performer: "Laura Oatts"
+      person_id: "pbp-lauraoatts"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley D. Horne"
+      person_id: "ibdbp-ashleydhorne"
+      chair: null
+    - instrument: "Viola"
+      performer: "Liuh Wen Ting"
+      person_id: "68115"
+      chair: null
+    - instrument: "Viola"
+      performer: "Leslie Tomkins"
+      person_id: "66783"
+      chair: null
+    - instrument: "Cello"
+      performer: "Daniel D Miller"
+      person_id: "20890"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt"
+      person_id: "ibdbp-sarahhewitt"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "James Roe"
+      person_id: "pbp-jamesroe"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Andrew Sterman"
+      person_id: "4804"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Gilbert DeJean"
+      person_id: "40468"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1591,10 +1879,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1634,6 +1922,7 @@ No pre-Broadway engagement recorded.
 | Armand St. Just | Gilles Chiasson |
 | Ben | Dave Clemmons |
 | Ben | Ken Land |
+| Broadway debut Grappin | Ken Labey |
 | Chauvelin | Terrence Mann |
 | Chauvelin | Rex Smith |
 | Chloe | Alison Lory |
@@ -1678,6 +1967,7 @@ No pre-Broadway engagement recorded.
 | Marguerite | Rachel York |
 | Marguerite St. Just | Christine Andreas |
 | Marie | Elizabeth Ward Land |
+| Marie | Elizabeth Ward |
 | Mercier | Jeff Gardner |
 | Neville | Stephen Hope |
 | Neville | R F Daley |
@@ -1686,6 +1976,7 @@ No pre-Broadway engagement recorded.
 | Percy Blakeney | Douglas Sills |
 | Percy Blakeney/The Scarlet Pimpernel; Grappin | Douglas Sills |
 | Robespierre/Prince of Wales | David Cromwell |
+| St. Cyr | Tim Shew |
 | St. Cyr | Timothy Shew |
 | Tussaud | Philip Hoffman |
 | Tussaud | "ii" Philip Hoffman |
@@ -1720,16 +2011,42 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Armand St. Just | Craig Rubano | Understudy/Swing |
+| Armand St. Just | Danny Gurwin | Understudy/Swing |
+| Armand St. Just | Nick Cavarra | Understudy/Swing |
+| Armand St. Just, Hal | Robb McKindles | Understudy/Swing |
+| Chauvelin | Timothy Eric Hart | Understudy/Swing |
+| Chauvelin | Tom Zemon | Understudy/Swing |
 | Chauvelin | Eric Bennyhoff | Understudy/Swing |
+| Chauvelin | Mark McGrath | Understudy/Swing |
+| Chauvelin, Robespierre, Prince of Wales | David Masenheimer | Understudy/Swing |
 | Dewhurst | Adam Pelty | Understudy/Swing |
+| Lady Digby, Lady Llewellyn | Cynthia Sophiea | Understudy/Swing |
+| Marguerite St. Just | Elizabeth Ward Land | Understudy/Swing |
 | Marguerite St. Just | Lauri Landry | Understudy/Swing |
+| Marguerite St. Just | Elizabeth Ward | Understudy/Swing |
+| Marguerite St. Just, Marie | Jessica Phillips | Understudy/Swing |
+| Marguerite St. Just, Marie | Mary Illes | Understudy/Swing |
+| Marie | Terry Richmond | Understudy/Swing |
+| Neville | Casey Nicholaw | Understudy/Swing |
+| Ozzy, Dewhurst, Farleigh | James Hindman | Understudy/Swing |
+| Ozzy, Dewhurst, Farleigh | Ken Land | Understudy/Swing |
+| Percy Blakeney | William Thomas Evans | Understudy/Swing |
+| Percy Blakeney | Bryan Batt | Understudy/Swing |
 | Percy Blakeney | George Dvorsky | Understudy/Swing |
+| Percy Blakeney | Nat Chandler | Understudy/Swing |
+| Percy Blakeney, Chauvelin | Matthew Shepard | Understudy/Swing |
 | Prince of Wales; Robespierre | James Dybas | Understudy/Swing |
 | Swing | Catherine LaValle | Understudy/Swing |
 | Swing | Paul Castree | Understudy/Swing |
 | Swing | Sarah Knapp | Understudy/Swing |
 | Swing; Ozzy | Ed Sala | Understudy/Swing |
+| Understudy/Swing | Stephen Hope | Understudy/Swing |
+| Understudy/Swing | Cynthia Leigh Heim | Understudy/Swing |
+| Understudy/Swing | Drew Geraci | Understudy/Swing |
+| Understudy/Swing | Jennifer Smith | Understudy/Swing |
+| Understudy/Swing | Peter Flynn | Understudy/Swing |
 | Understudy/Swing | Ron Bohmer | Understudy/Swing |
+| Understudy/Swing | James Van Treuren | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1781,11 +2098,15 @@ No guest appearances recorded.
 | Assistant Conductor | Andrew Wilder |
 | Assistant Musical Director | Wendy Bobbitt Cavett |
 | Associate Conductor | Wendy Bobbitt Cavett |
+| Composer | Frank Wildhorn |
 | Conductor | Ron Melrose |
+| Lyricist | Nan Knighton |
+| Music orchestrated by | Kim Scharnberg |
 | Musical Director | Ron Melrose |
 | Musical Supervisor | Jason Howland |
 | Orchestrator | Kim Scharnberg |
 | Vocal Arrangements | Ron Melrose |
+| Vocal arrangements by | Ron Melrose |
 | composer | Frank Wildhorn |
 | dance music arranger | David Chase |
 | lyricist | Nan Knighton |
@@ -1809,17 +2130,22 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | MaryAnn D Smith |
-| Assistant Lighting Design | Traci Klainer |
+| Assistant Lighting Design | Traci Klainer, Traci Klainer McDonnell |
 | Assistant Scenic Design | Michael Simms |
 | Associate Costume Design | Angelina Avallone |
 | Associate Lighting Design | Ted Mather |
-| Associate Scenic Design | Anna Louizos |
+| Associate Scenic Design | Anna Louizos, Nancy Thun |
 | Associate Sound Design | Cynthia J Hawkins, Peter Hylenski |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
+| Hair Designer | Paul Huntley |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Karl Richardson |
+| Sound Designer | Karl Richardson |
 | costume designer | Jane Greenwood |
 | lighting designer | Natasha Katz |
 | scenic designer | Andrew Jackness |
@@ -1839,18 +2165,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Advertising, Grey Entertainment, Inc., Jon Bierman |
 | Assistant Stage Manager | Bonnie L Becker, Marcos Dinnerstein |
 | Associate Company Manager | Charles Underhill |
-| Casting | Barry Moss, Julie Hughes, Mark Simon |
+| Casting | Barry Moss, Hughes / Moss Casting, Julie Hughes, Mark Simon |
 | Company Manager | Charles Underhill, Ron Gubin |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
 | Marketing | FourFront, Inc. |
-| Press Representative | Adrian Bryan Brown, Andy Shearer, Barlow Hartman, Jackie Green, Michael Hartman, Stephen Pitalo, Wayne Wolfe |
+| Press Representative | Adrian Bryan Brown, Andy Shearer, Barlow Hartman, Boneau  Bryan Brown, Jackie Green, Michael Hartman, Stephen Pitalo, Wayne Wolfe |
 | Production Manager | Peter Fulbright |
 | Production Stage Manager | Bonnie L Becker, Steven Beckler |
-| Stage Manager | Jack Gianino, Kenneth J Davis |
+| Stage Manager | Bonnie L Becker, Jack Gianino, Kenneth J Davis |
 
 ## Orchestra
 
@@ -1858,14 +2184,18 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Richard Sarpola |
 | Bassoon & Contra Bassoon | Gilbert DeJean |
+| Cello | Daniel D Miller, Sarah Hewitt |
 | Cellos | Daniel D Miller, Sarah Hewitt Roth |
 | French Horn | Chris Komer, Kelly Dent |
 | Keyboards | Andrew Wilder, Robert Gustafson, Wendy Bobbitt Cavett |
 | Percussion | Benjamin Herman, John Meyers |
 | Trombone | Mike Christianson |
 | Trumpet | Chris Gekker |
+| Viola | Leslie Tomkins, Liuh Wen Ting |
 | Violas | Leslie Tomkins, Liuh Wen Ting |
+| Violin | Ashley D. Horne, Britt Swenson, Laura Oatts, Lisa Matricardi |
 | Violins | Ashley Horne, Britt Swenson, Joan Kwuon, Laura Oatts, Lisa Matricardi |
+| Woodwind | Andrew Sterman, Edward Joffe, Gilbert DeJean, James Roe |
 | Woodwinds | Andrew Sterman, Edward Joffe, James Roe |
 | keyboards | Wendy Bobbitt Cavett |
 
@@ -1953,6 +2283,7 @@ Chauvelin arrives to meet with the Prince but is brushed aside so that the Leagu
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Scarlet Pimpernel (musical)](https://en.wikipedia.org/wiki/The_Scarlet_Pimpernel_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-scarlet-pimpernel-minskoff-theatre-vault-0000002333): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-scarlet-pimpernel-12566): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

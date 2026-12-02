@@ -133,6 +133,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Susan, Sukki, Debbie"
+      performer: "CJay Hardy"
+      person_id: "13953"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarence, Jessie-Lee, C. J., Chip"
+      performer: "Jamie"
+      person_id: "ibdbp-jamie"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +194,14 @@ people:
       person_id: "21371"
     - department: "music"
       role: "Vocal Arrangements"
+      name: "Michael McElroy"
+      person_id: "78963"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Vocal arrangements by"
       name: "Michael McElroy"
       person_id: "78963"
     - department: "direction"
@@ -260,6 +280,34 @@ people:
       role: "Assistant Lighting Design"
       name: "David Lander"
       person_id: "21954"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Bixby"
+      person_id: "59098"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Maury Hopson"
+      person_id: "77273"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Sandy Linter"
+      person_id: "98550"
   producers:
     - role: "producer"
       name: "Kenneth Waissman"
@@ -337,6 +385,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Assistant Stage Manager"
+      name: "CJay Hardy"
+      person_id: "13953"
+    - role: "Casting"
+      name: "Peter Wise & Associates"
+      person_id: "ibdbp-peterwiseassociates"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
   orchestra:
     - instrument: "Bass"
       performer: "Konrad Adderley"
@@ -532,8 +595,10 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | C. J.; Chip; Clarence; Jessie-Lee | Jamie Patterson | Understudy/Swing |
+| Clarence, Jessie-Lee, C. J., Chip | Jamie | Understudy/Swing |
 | Debbie; Sukki; Susan | CJay Philip | Understudy/Swing |
 | Mrs. Cynthia; The Narrator | Toni SeaWright | Understudy/Swing |
+| Susan, Sukki, Debbie | CJay Hardy | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -550,10 +615,12 @@ No guest appearances recorded.
 | Associate Conductor | Ronald Metcalfe |
 | Conductor | Lon Hoyt |
 | Dance Music Arrangements | Daryl Waters |
+| Music orchestrated by | Daryl Waters |
 | Musical Director | Lon Hoyt |
 | Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
 | Vocal Arrangements | Michael McElroy |
+| Vocal arrangements by | Michael McElroy |
 | associate conductor | Ronald Metcalfe |
 | composer | Neil Young |
 | conductor | Lon Hoyt |
@@ -577,10 +644,16 @@ No guest appearances recorded.
 | Associate Hair Design/Wigmaker | Bettie Rogers |
 | Associate Sound Design | Kurt Fischer |
 | Costume Design | Jonathan Bixby |
+| Costume Designer | Jonathan Bixby |
 | Hair Design | Maury Hopson |
+| Hair Designer | Maury Hopson |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design | Sandy Linter |
+| Make-up Designer | Sandy Linter |
+| Scenic Designer | Neil Peter Jampolis |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
 | costume designer | Jonathan Bixby |
 | hair designer | Maury Hopson |
 | lighting designer | Jules Fisher |
@@ -601,14 +674,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | CJay Philip |
-| Casting | Peter Wise |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | CJay Hardy, CJay Philip |
+| Casting | Peter Wise, Peter Wise & Associates |
 | Company Manager | Dave Harris |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | The Pete Sanders Group |
 | Marketing | Nancy Richards |
-| Press Representative | Helene Davis, Pete Sanders |
+| Press Associate | Glenna Freedman |
+| Press Representative | Helene Davis, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Jimmie Lee Smith |
 | advertising | Inc. Serino Coyne |
@@ -693,4 +767,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/street-corner-symphony-4762): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

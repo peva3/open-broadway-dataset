@@ -77,6 +77,14 @@ people:
       role: "Associate Lighting Design"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas R Skelton"
+      person_id: "104719"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Duncan Edwards"
+      person_id: "25927"
   producers:
     - role: "producer"
       name: "John Clark"
@@ -118,6 +126,12 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "Press Representative"
+      name: "Springer Associates, Inc."
+      person_id: "ibdbp-springerassociatesinc"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -391,10 +405,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -461,7 +475,9 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Design | Beverly Emmons |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas R Skelton |
 | Sound Design | Duncan Edwards |
+| Sound Designer | Duncan Edwards |
 | associate lighting designer | Beverly Emmons |
 | lighting designer | Thomas R Skelton |
 | sound designer | Duncan Edwards |
@@ -477,10 +493,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Company Manager | Roy Gabay |
 | General Manager | Brent Peek, Elizabeth I McCann |
-| Press Representative | Springer Associates PR |
+| Press Representative | Springer Associates PR, Springer Associates, Inc. |
 | Production Stage Manager | CA Clark |
 | advertising | Grey Entertainment & Media |
 | company manager | Roy Gabay |
@@ -550,6 +566,7 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shakespeare for My Father](https://en.wikipedia.org/wiki/Shakespeare_for_My_Father) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/shakespeare-for-my-father-4566): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

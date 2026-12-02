@@ -177,6 +177,18 @@ people:
       role: "Lighting Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Richard Meyers"
@@ -190,6 +202,9 @@ people:
     - role: "Producer"
       name: "Julius Fleischmann"
       person_id: "61341"
+    - role: "Producer"
+      name: "Richard Myers"
+      person_id: "92998"
   crew:
     - role: "stage manager"
       name: "Alan North"
@@ -221,6 +236,9 @@ people:
     - role: "Press Representative"
       name: "Anne Sloper"
       person_id: "5916"
+    - role: "Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,15 +397,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Motley |
+| Lighting Designer | Motley |
 | Scenic Design | Motley |
+| Scenic Designer | Motley |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | Julius Fleischmann, Richard Meyers, The Theatre Guild |
+| Producer | Julius Fleischmann, Richard Meyers, Richard Myers, The Theatre Guild |
 | producer | Richard Meyers |
 
 ## Stage Crew
@@ -395,7 +416,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | General Manager | Charles Mooney |
-| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat N Dorfman |
+| Press Representative | Anne Sloper, Irvin Dorfman, Jane Randall, Nat Dorfman, Nat N Dorfman |
 | Stage Manager | Alan North, John Cornell |
 | general manager | Charles Mooney |
 | press representative | Anne Sloper |
@@ -449,4 +470,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Requiem for a Nun (play)](https://en.wikipedia.org/wiki/Requiem_for_a_Nun_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/requiem-for-a-nun-2070): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

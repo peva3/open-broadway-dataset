@@ -212,6 +212,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Daniel J Watts"
+      person_id: "20953"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; Willie Lopez"
       performer: "Mike Cannon"
@@ -303,6 +310,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Jesse Wildman"
+      person_id: "55137"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -338,10 +351,46 @@ people:
       role: "Musical Arranger"
       name: "Chris Nightingale"
       person_id: "pbp-chrisnightingale"
+    - department: "music"
+      role: "Composer"
+      name: "Dave Stewart"
+      person_id: "21453"
+    - department: "music"
+      role: "Composer"
+      name: "Glen Ballard"
+      person_id: "pbp-glenballard"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bruce Joel Rubin"
+      person_id: "pbp-brucejoelrubin"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dave Stewart"
+      person_id: "21453"
+    - department: "music"
+      role: "Lyricist"
+      name: "Glen Ballard"
+      person_id: "pbp-glenballard"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Christopher Nightingale"
+      person_id: "18125"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Christopher Nightingale"
+      person_id: "18125"
     - department: "writing"
       role: "bookwriter"
       name: "Bruce Rubin"
       person_id: "13240"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Bruce Joel Rubin"
+      person_id: "pbp-brucejoelrubin"
     - department: "direction"
       role: "choreographer"
       name: "Ashley Wallen"
@@ -462,6 +511,66 @@ people:
       role: "Assistant Costume Designer"
       name: "Rachel Attridge"
       person_id: "90824"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jon Driscoll"
+      person_id: "59025"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Paul Weimer"
+      person_id: "88082"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Tim Lutkin"
+      person_id: "104965"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Simon King"
+      person_id: "pbp-simonking"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Garth Helm"
+      person_id: "37664"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Rachel Attridge"
+      person_id: "90824"
   producers:
     - role: "producer"
       name: "Adam Silberman"
@@ -485,6 +594,15 @@ people:
       name: "Patricia Lambrecht"
       person_id: "87031"
     - role: "Executive Producer"
+      name: "Adam Silberman"
+      person_id: "827"
+    - role: "Producer"
+      name: "Colin Ingram"
+      person_id: "pbp-coliningram"
+    - role: "Producer"
+      name: "Hello Entertainment/David Garfinkle"
+      person_id: "ibdbp-helloentertainmentdavidgarfinkle"
+    - role: "Producer"
       name: "Adam Silberman"
       person_id: "827"
   crew:
@@ -524,6 +642,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Kate Croasdale"
       person_id: "pbp-katecroasdale"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "US Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "UK Casting"
+      name: "David Grindrod"
+      person_id: "21798"
   orchestra:
     - instrument: "Drums"
       performer: "Howard Joines"
@@ -592,6 +728,26 @@ people:
     - instrument: "Woodwinds"
       performer: "Hideaki Aomori"
       person_id: "46939"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Guitars"
+      performer: "JJ McGeehan"
+      person_id: "49935"
+      chair: null
+    - instrument: "Violins"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violins"
+      performer: "Jim Tsao"
+      person_id: "pbp-jimtsao"
+      chair: null
+    - instrument: "Violins"
+      performer: "Robin Zeh"
+      person_id: "95198"
       chair: null
   replacements: []
   guest_appearances: []
@@ -898,10 +1054,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -938,6 +1094,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Carl Bruner | Bryce Pinkham |
+| Ensemble | Daniel J Watts |
 | Ensemble | Sharona D'Ornellas |
 | Molly Jensen | Caissie Levy |
 | Oda Mae Brown | Da'Vine Joy Randolph |
@@ -985,6 +1142,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Karen Hyland | Understudy/Swing |
 | Swing; Hospital Ghost | Stephen Carrasco | Understudy/Swing |
 | Swing; Willie Lopez | Mike Cannon | Understudy/Swing |
+| Understudy/Swing | Jesse Wildman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -999,11 +1157,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Andy Grobengieser |
+| Composer | Dave Stewart, Glen Ballard |
 | Conductor | David Holcenberg |
+| Lyricist | Bruce Joel Rubin, Dave Stewart, Glen Ballard |
 | Music Director | David Holcenberg |
 | Musical Arranger | Chris Nightingale |
-| Musical Supervisor | Chris Nightingale |
-| Orchestrator | Chris Nightingale |
+| Musical Director | David Holcenberg |
+| Musical Supervisor | Chris Nightingale, Christopher Nightingale |
+| Orchestrator | Chris Nightingale, Christopher Nightingale |
 | composer | Dave Stewart |
 | musical supervisor | Christopher Nightingale |
 
@@ -1025,17 +1186,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Rachel Attridge |
 | Assistant Costume Designer | Rachel Attridge |
+| Associate Costume Design | Daryl A Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Design | Joel Shier, Tim Lutkin |
 | Associate Lighting Designer | Joel Shier, Tim Lutkin |
+| Associate Scenic Design | Paul Weimer, Rosalind Coombes |
 | Associate Scenic Designer | Paul Weimer, Rosalind Coombes |
+| Associate Sound Design | Garth Helm, Simon King |
 | Associate Sound Designer | Garth Helm, Simon King |
 | Associate Video & Projection Designer | Gemma Carrington, Michael Clark |
+| Costume Designer | Rob Howell |
 | Designer | Rob Howell |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wig & Makeup Associate | Luc Verschueren |
 | Hair, Wig & Makeup Design | Campbell Young Associates |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
+| Make-up Designer | Campbell Young Associates |
+| Projection Designer | Jon Driscoll |
+| Scenic Designer | Rob Howell |
 | Sound Design | Bobby Aitken |
+| Sound Designer | Bobby Aitken |
 | Video & Projection Design | Jon Driscoll |
 | costume designer | Rob Howell |
 | illusions designer | Paul Kieve |
@@ -1049,7 +1222,7 @@ No guest appearances recorded.
 | --- | --- |
 | Executive Producer | Adam Silberman |
 | Lead Producer | Colin Ingram, Hello Entertainment |
-| Producer | Donovan Mannato, MJE Productions, Patricia Lambrecht |
+| Producer | Adam Silberman, Colin Ingram, Donovan Mannato, Hello Entertainment/David Garfinkle, MJE Productions, Patricia Lambrecht |
 | producer | Adam Silberman |
 | producer (in association with) | Tony Marion |
 
@@ -1057,15 +1230,21 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Marketing | SpotCo |
 | Assistant Stage Manager | Kate Croasdale, Matthew Lacey |
 | Associate Company Manager | Roseanna Sharrow |
 | Associate General Manager | Steve Dow |
 | Company Manager | Shaun Moorman |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | The Hartman Group |
+| Marketing | SPOTCo, Inc. |
 | Press Representative | Emily McGill, Juliana Hannett, Michael Hartman |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Julia P Jones |
+| UK Casting | David Grindrod |
+| US Casting | Tara Rubin Casting |
 
 ## Orchestra
 
@@ -1076,6 +1255,7 @@ No guest appearances recorded.
 | Concertmaster | Elizabeth Lim Dutton |
 | Drums | Howard Joines |
 | Guitar | Eric B Davis, JJ McGeehan |
+| Guitars | Eric B Davis, JJ McGeehan |
 | Horn | Zohar Schondorf |
 | Keyboard 1 | Deborah Abramson |
 | Keyboard 2 | Andy Grobengieser |
@@ -1083,6 +1263,7 @@ No guest appearances recorded.
 | Trumpet | John Reid |
 | Violin | Cenovia Cummins, Jim Tsao, Robin Zeh |
 | Violin/Viola | Hiroko Taguchi, Jonathan Dinklage |
+| Violins | Cenovia Cummins, Jim Tsao, Robin Zeh |
 | Woodwinds | Hideaki Aomori |
 
 ## Other Credits
@@ -1189,6 +1370,7 @@ At the police station, Molly discovers Oda Mae has an extensive criminal record.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ghost (musical)](https://en.wikipedia.org/wiki/Ghost_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ghost-the-musical-490920): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

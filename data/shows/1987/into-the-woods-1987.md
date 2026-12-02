@@ -444,6 +444,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Wolf, Cinderella's Prince"
+      performer: "Dean Butler"
+      person_id: "pbp-deanbutler"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker's Wife, Lucinda, Florinda"
+      performer: "Jennifer Chatfield"
+      person_id: "pbp-jenniferchatfield"
+      covers: null
+      start: null
+      end: null
+    - character: "Jack, Rapunzel's Prince, Wolf"
+      performer: "Jonathan Dokuchitz"
+      person_id: "59120"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Prince, Wolf"
+      performer: "Tom Galantich"
+      person_id: "105397"
+      covers: null
+      start: null
+      end: null
+    - character: "Baker, Cinderella's Father"
+      performer: "Adam Grupper"
+      person_id: "783"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator, Mysterious Man, Baker, Cinderella's Father, Wolf, Steward"
+      performer: "James Judy"
+      person_id: "51725"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella, Lucinda, Florinda, Witch"
+      performer: "Marin Mazzie"
+      person_id: "73897"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella's Stepmother, Jack's Mother, Cinderella's Mother, Grandmother, Giant"
+      performer: "Judith Moore"
+      person_id: "60721"
+      covers: null
+      start: null
+      end: null
+    - character: "Cinderella, Rapunzel, Little Red Riding Hood"
+      performer: "Cindy Robinson"
+      person_id: "18268"
+      covers: null
+      start: null
+      end: null
+    - character: "Witch"
+      performer: "Lauren Velez"
+      person_id: "pbp-laurenvelez"
+      covers: null
+      start: null
+      end: null
+    - character: "Narrator, Mysterious Man, Baker, Cinderella's Father, Cinderella's Prince, Wolf, Steward"
+      performer: "Greg Zerkle"
+      person_id: "41925"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -479,8 +545,24 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "writing"
+      role: "Book Writer"
       name: "James Lapine"
       person_id: "51785"
     - department: "direction"
@@ -507,6 +589,14 @@ people:
       role: "Musical Staging"
       name: "Lar Lubovitch"
       person_id: "64610"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "RJ Cutler"
+      person_id: "90813"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Lila York"
+      person_id: "67210"
     - department: "design"
       role: "sound designer"
       name: "Alan Stieb"
@@ -551,6 +641,30 @@ people:
       role: "Hair Design"
       name: "Phyllis Della"
       person_id: "90032"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Alan Stieb"
+      person_id: "1939"
+    - department: "design"
+      role: "Sound Designer"
+      name: "James Brousseau"
+      person_id: "pbp-jamesbrousseau"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Phyllis Della Illien"
+      person_id: "90033"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -603,6 +717,9 @@ people:
     - role: "Original Producer"
       name: "The Old Globe Theatre"
       person_id: "pbp-theoldglobetheatre"
+    - role: "Producer"
+      name: "Heidi Landesman"
+      person_id: "44929"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -682,6 +799,12 @@ people:
     - role: "Advertising"
       name: "Peter LeDonne"
       person_id: "pbp-peterledonne"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Advertising Graphics by"
+      name: "Heidi Landesman"
+      person_id: "44929"
   orchestra:
     - instrument: "cello"
       performer: "Eileen Folson"
@@ -790,6 +913,22 @@ people:
     - instrument: "Violin II"
       performer: "Laura Corcos"
       person_id: "64881"
+      chair: null
+    - instrument: "Violin I"
+      performer: "Marilyn Reynolds"
+      person_id: "73871"
+      chair: null
+    - instrument: "Stand Up Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "John Moses"
+      person_id: "ibdbp-johnmoses"
+      chair: null
+    - instrument: "Horn I"
+      performer: "Ron Sell"
+      person_id: "95686"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1796,10 +1935,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1891,18 +2030,29 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Baker's Wife | Kay McClelland | Understudy/Swing |
 | Baker's Wife | Lauren Mitchell | Understudy/Swing |
+| Baker's Wife, Lucinda, Florinda | Jennifer Chatfield | Understudy/Swing |
 | Baker's Wife; Florinda; Lucinda | Colleen Fitzpatrick | Understudy/Swing |
+| Baker, Cinderella's Father | Adam Grupper | Understudy/Swing |
 | Baker; Cinderella's Father | Philip Hoffman | Understudy/Swing |
 | Cinderella's Mother; Cinderella's Stepmother; Giant; Grandmother; Jack's Mother | Carolyn Marlow | Understudy/Swing |
+| Cinderella's Prince, Wolf | Tom Galantich | Understudy/Swing |
 | Cinderella's Prince; Jack; Rapunzel's Prince; Wolf | Michael Piontek | Understudy/Swing |
 | Cinderella's Prince; Wolf | Chuck Wagner | Understudy/Swing |
+| Cinderella's Stepmother, Jack's Mother, Cinderella's Mother, Grandmother, Giant | Judith Moore | Understudy/Swing |
+| Cinderella, Lucinda, Florinda, Witch | Marin Mazzie | Understudy/Swing |
+| Cinderella, Rapunzel, Little Red Riding Hood | Cindy Robinson | Understudy/Swing |
 | Cinderella; Florinda; Lucinda | Pamela Winslow | Understudy/Swing |
 | Cinderella; Sleeping Beauty; Witch | Suzzanne Douglas | Understudy/Swing |
+| Jack, Rapunzel's Prince, Wolf | Jonathan Dokuchitz | Understudy/Swing |
 | Jack; Rapunzel's Prince; Steward | Jeff Blumenkrantz | Understudy/Swing |
 | Little Red Riding Hood; Rapunzel | Jean Kelly | Understudy/Swing |
 | Little Red Riding Hood; Rapunzel; Snow White | Maureen Davis | Understudy/Swing |
 | Mysterious Man; Narrator | Edmund Lyndeck | Understudy/Swing |
+| Narrator, Mysterious Man, Baker, Cinderella's Father, Cinderella's Prince, Wolf, Steward | Greg Zerkle | Understudy/Swing |
+| Narrator, Mysterious Man, Baker, Cinderella's Father, Wolf, Steward | James Judy | Understudy/Swing |
 | Witch | Joy Franz | Understudy/Swing |
+| Witch | Lauren Velez | Understudy/Swing |
+| Wolf, Cinderella's Prince | Dean Butler | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1928,8 +2078,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Jeffrey Saver, Scott Frankel |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
+| Orchestrator | Jonathan Tunick |
 | assistant conductor | Jeffrey Saver |
 | composer | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -1939,6 +2092,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | RJ Cutler |
+| Assistant. to the Choreographer | Lila York |
 | Director | James Lapine |
 | Musical Staging | Lar Lubovitch |
 | assistant to the choreographer | Lila York |
@@ -1951,10 +2106,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | Phyllis Della |
+| Hair Designer | Phyllis Della Illien |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Alan Stieb, James Brousseau |
+| Sound Designer | Alan Stieb, James Brousseau |
 | costume designer | Ann Hould Ward |
 | hair designer | Phyllis Della Illien |
 | lighting designer | Richard Nelson |
@@ -1968,7 +2128,7 @@ No guest appearances recorded.
 | Associate Producer | David B. Brode, Fifth Avenue Productions, Greg C. Mosher, Paula Fisher, The Mutual Benefit Companies |
 | Executive Producer | Michael David |
 | Original Producer | The Old Globe Theatre |
-| Producer | Frederic H Mayerson, Heidi Ettinger, Jujamcyn Theaters, M. Anthony Fisher, Rick Steiner, Rocco Landesman |
+| Producer | Frederic H Mayerson, Heidi Ettinger, Heidi Landesman, Jujamcyn Theaters, M. Anthony Fisher, Rick Steiner, Rocco Landesman |
 | associate producer | Fifth Avenue Productions |
 | executive producer | Michael David |
 | producer | Rick Steiner |
@@ -1978,7 +2138,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne &amp; Nappi |
+| Advertising | Fisher / LeDonne / Wilner, Jon Wilner, Peter LeDonne, Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Advertising Graphics by | Heidi Landesman |
 | Assistant Stage Manager | Donna A Drake, James Dawson, Karen Armstrong, Marianne Cane |
 | Casting | Joanna Merlin |
 | Casting Consultant | Ira Weitzman, John Lyons |
@@ -2003,17 +2164,18 @@ No guest appearances recorded.
 | --- | --- |
 | Bassoon | John Campo |
 | Cello | Eileen Folson |
-| Clarinet | John J Moses |
+| Clarinet | John J Moses, John Moses |
 | Flute | Les Scott |
-| Horn I | Ronald Sell |
+| Horn I | Ron Sell, Ronald Sell |
 | Horn II | Richard Hagen |
 | Percussion | Robert Ayers |
 | Piano | Paul Ford |
-| Stand Up Bass | Joseph Bonjiorno |
+| Stand Up Bass | John Beal, Joseph Bonjiorno |
 | Trumpet | Wilmer Wise |
 | Viola I | Karl Bargen |
 | Viola II | Maxine Roach |
 | Violin 1 | Marilyn Reynolds |
+| Violin I | Marilyn Reynolds |
 | Violin II | Laura Corcos |
 | bassoon | John Campo |
 | cello | Eileen Folson |
@@ -2127,6 +2289,7 @@ The Witch discovers the Prince's visits to Rapunzel and demands she stay shelter
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/into-the-woods-4486): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

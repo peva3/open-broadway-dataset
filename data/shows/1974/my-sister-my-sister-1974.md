@@ -147,6 +147,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mama"
+      performer: "Trazana Beverley"
+      person_id: "106111"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -188,6 +194,18 @@ people:
       person_id: "62435"
     - department: "design"
       role: "Lighting Design"
+      name: "Larry Crimmins"
+      person_id: "64670"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Lawrence S King"
+      person_id: "65379"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kathleen Ankers"
+      person_id: "62435"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Larry Crimmins"
       person_id: "64670"
   producers:
@@ -347,6 +365,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Eddie | Frank Adu | Understudy/Swing |
 | Evalina; Sue Belle | Diane Bivens | Understudy/Swing |
+| Mama | Trazana Beverley | Understudy/Swing |
 | Mama | Trezana Beverley | Understudy/Swing |
 
 ## Cast Replacements
@@ -373,8 +392,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Kathleen Ankers |
+| Costume Designer | Kathleen Ankers |
 | Lighting Design | Larry Crimmins |
+| Lighting Designer | Larry Crimmins |
 | Scenic Design | Lawrence S King |
+| Scenic Designer | Lawrence S King |
 | costume designer | Kathleen Ankers |
 | lighting designer | Larry Crimmins |
 | scenic designer | Lawrence S King |
@@ -440,4 +462,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/my-sister-my-sister-3330): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

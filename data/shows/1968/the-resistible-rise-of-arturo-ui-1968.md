@@ -220,8 +220,16 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Pilhofer"
       person_id: "46688"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Herbert Pilhofer"
+      person_id: "46688"
     - department: "writing"
       role: "playwright"
+      name: "Bertolt Brecht"
+      person_id: "10069"
+    - department: "writing"
+      role: "Writer"
       name: "Bertolt Brecht"
       person_id: "10069"
     - department: "direction"
@@ -232,6 +240,14 @@ people:
       role: "assistant to the director"
       name: "Jonathan Gillman"
       person_id: "59136"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Payson Call"
+      person_id: "28199"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Jonathan Gillman"
+      person_id: "59136"
     - department: "design"
       role: "lighting designer"
       name: "Richard Borgen"
@@ -240,8 +256,26 @@ people:
       role: "costume designer"
       name: "Richard L Hay"
       person_id: "92894"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard L Hay"
+      person_id: "92894"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Richard L Hay"
+      person_id: "92894"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Borgen"
+      person_id: "92543"
   producers:
     - role: "producer"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
+    - role: "Producer"
+      name: "Minneapolis Theatre Co"
+      person_id: "ibdbp-minneapolistheatreco"
+    - role: "Producer"
       name: "Tyrone Guthrie"
       person_id: "106367"
   crew:
@@ -249,6 +283,18 @@ people:
       name: "Gordon Smith"
       person_id: "41351"
     - role: "press representative"
+      name: "Susan L Schulman"
+      person_id: "102126"
+    - role: "Stage Manager"
+      name: "Gordon Smith"
+      person_id: "41351"
+    - role: "Press Representative"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Press Representative"
+      name: "Stanley Gaither"
+      person_id: "ibdbp-stanleygaither"
+    - role: "Press Representative"
       name: "Susan L Schulman"
       person_id: "102126"
   orchestra: []
@@ -388,12 +434,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Herbert Pilhofer |
 | composer (incidental music) | Herbert Pilhofer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Jonathan Gillman |
+| Director | Edward Payson Call |
 | assistant to the director | Jonathan Gillman |
 | director | Edward Payson Call |
 
@@ -401,6 +450,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Richard L Hay |
+| Lighting Designer | Richard Borgen |
+| Scenic Designer | Richard L Hay |
 | costume designer | Richard L Hay |
 | lighting designer | Richard Borgen |
 
@@ -408,12 +460,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Minneapolis Theatre Co, Tyrone Guthrie |
 | producer | Tyrone Guthrie |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Arthur Cantor, Stanley Gaither, Susan L Schulman |
+| Stage Manager | Gordon Smith |
 | press representative | Susan L Schulman |
 | stage manager | Gordon Smith |
 
@@ -458,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Resistible Rise of Arturo Ui](https://en.wikipedia.org/wiki/The_Resistible_Rise_of_Arturo_Ui) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-resistible-rise-of-arturo-ui-3444): opening-night credits, orchestra and understudies.

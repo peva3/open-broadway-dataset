@@ -121,6 +121,18 @@ people:
       role: "Lighting Design"
       name: "Jeff Davis"
       person_id: "pbp-jeffdavis"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Jensen"
+      person_id: "57841"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Davis"
+      person_id: "pbp-jeffdavis"
   producers:
     - role: "producer"
       name: "Allen Klein"
@@ -170,7 +182,7 @@ people:
       person_id: "95147"
     - role: "General Manager"
       name: "Richard Horner Associates, Ltd."
-      person_id: "pbp-richardhornerassociatesltd"
+      person_id: "ibdbp-richardhornerassociatesltd"
     - role: "General Manager"
       name: "Leonard Soloway"
       person_id: "66452"
@@ -186,6 +198,9 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -314,8 +329,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John Falabella |
+| Costume Designer | John Falabella |
 | Lighting Design | Jeff Davis |
+| Lighting Designer | Jeff Davis |
 | Scenic Design | John T. Jensen, Jr. |
+| Scenic Designer | John Jensen |
 | costume designer | John Falabella |
 | lighting designer | "ii" Jeff Davis |
 | scenic designer | John Jensen |
@@ -335,7 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Robin Klein |
 | General Manager | Leonard Soloway, Richard Horner Associates, Ltd. |
 | General Press Representative | David LeShay, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
@@ -395,3 +413,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Had Three Arms](https://en.wikipedia.org/wiki/The_Man_Who_Had_Three_Arms) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-man-who-had-three-arms-4216): opening-night credits, orchestra and understudies.

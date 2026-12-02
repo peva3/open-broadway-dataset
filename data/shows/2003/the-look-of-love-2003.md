@@ -181,6 +181,18 @@ people:
       role: "Music Orchestrations"
       name: "Don Sebesky"
       person_id: "24103"
+    - department: "music"
+      role: "Composer"
+      name: "Burt Bacharach"
+      person_id: "13537"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hal David"
+      person_id: "42875"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Sebesky"
+      person_id: "24103"
     - department: "direction"
       role: "choreographer"
       name: "Ann Reinking"
@@ -257,6 +269,18 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Chase Brock"
+      person_id: "17428"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Darren Gibson"
+      person_id: "21323"
     - department: "design"
       role: "sound designer"
       name: "Brian Ronan"
@@ -345,6 +369,54 @@ people:
       role: "Assistant Sound Designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Carole Morales"
+      person_id: "14874"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Hagen Linss"
+      person_id: "42845"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Auzsura"
+      person_id: "pbp-michaelauzsura"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Gregg Carville"
+      person_id: "pbp-greggcarville"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "T J McEvoy"
+      person_id: "102803"
   producers:
     - role: "associate producer"
       name: "Jim David"
@@ -358,6 +430,9 @@ people:
     - role: "Associate Producer"
       name: "Jim David"
       person_id: "55469"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -422,6 +497,18 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Stage Manager"
+      name: "Tamlyn Freund Yerkes"
+      person_id: "103014"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Keyboard 2"
       performer: "Sue Anschutz"
@@ -478,6 +565,26 @@ people:
     - instrument: "Woodwinds"
       performer: "Mark Thrasher"
       person_id: "74822"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Owens"
+      person_id: "59053"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ella Rutkovsky"
+      person_id: "29871"
+      chair: null
+    - instrument: "Violin"
+      performer: "Jonathan Dinklage"
+      person_id: "59119"
       chair: null
   replacements: []
   guest_appearances: []
@@ -660,8 +767,11 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Philip Fortenberry |
 | Associate Conductor | Sue Anschutz |
+| Composer | Burt Bacharach |
 | Conductor | David Loud |
+| Lyricist | Hal David |
 | Music Orchestrations | Don Sebesky |
+| Music orchestrated by | Don Sebesky |
 | Musical Director | David Loud |
 | assistant conductor | Philip Fortenberry |
 | associate conductor | Sue Anschutz |
@@ -675,12 +785,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Evan Cabnet |
+| Assistant. to the Choreographer | Chase Brock, Darren Gibson |
 | Associate Choreographer | Debra McWaters |
 | Choreographer | Ann Reinking |
 | Director | Scott Ellis |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
@@ -698,16 +810,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brian Russman |
 | Assistant Costume Designer | Brian Russman |
+| Assistant Lighting Design | Gregg Carville, Mark T Simpson |
 | Assistant Lighting Designer | Gregg Carville, Mark T Simpson |
+| Assistant Scenic Design | Michael Auzsura, Shoko Kambara |
 | Assistant Scenic Designer | Michael Auzsura, Shoko Kambara |
+| Assistant Sound Design | T J McEvoy |
 | Assistant Sound Designer | T J McEvoy |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair Design | Carole Morales |
+| Hair Designer | Carole Morales |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-Up Design | Hagen Linss |
+| Make-up Designer | Hagen Linss |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Brian Ronan |
+| Sound Designer | Brian Ronan |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | Mark T Simpson |
 | assistant scenic designer | Shoko Kambara |
@@ -724,7 +846,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Jim David |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | associate producer | Jim David |
 | producer | Roundabout Theatre Company |
 
@@ -732,15 +854,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Assistant Stage Manager | Michael Sisolak |
 | Company Manager | Laura Janik Cronin |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Production Stage Manager | Lori M Doyle |
-| Roundabout General Manager | Sydney Beers |
-| Stage Manager | Tamlyn Freund |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
+| Stage Manager | Tamlyn Freund, Tamlyn Freund Yerkes |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | Michael Sisolak |
 | company manager | Laura Janik Cronin |
@@ -761,7 +883,9 @@ No guest appearances recorded.
 | Keyboard 1 | Philip Fortenberry |
 | Keyboard 2 | Sue Anschutz |
 | Percussion | Bill Hayes |
+| Trumpet | Jon Owens, Matthew Peterson |
 | Trumpets | Jon Owens, Matthew Peterson |
+| Violin | Ella Rutkovsky, Jonathan Dinklage, Paul Woodiel |
 | Violins | Ella Rutkovsky, Jonathan Dinklage, Paul Woodiel |
 | Woodwinds | Chuck Wilson, Kenneth Dybisz, Mark Thrasher |
 
@@ -826,4 +950,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Look of Love (musical)](https://en.wikipedia.org/wiki/The_Look_of_Love_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-look-of-love-13403): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

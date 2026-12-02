@@ -84,6 +84,14 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "associate producer"
       name: "Ben Gerard"
@@ -103,6 +111,9 @@ people:
     - role: "Producer in association with"
       name: "Hy Saporta"
       person_id: "47832"
+    - role: "Associate Producer"
+      name: "Ben Gerard"
+      person_id: "9189"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -152,6 +163,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Grayson & Olim Management"
+      person_id: "ibdbp-graysonolimmanagement"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -268,7 +288,9 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | lighting designer | Thomas Skelton |
 | scenic designer | William Ritman |
 
@@ -276,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Ben Gerard |
 | Producer | Johnna Levine, Joseph I Levine |
 | Producer in association with | Hy Saporta |
 | associate producer | Ben Gerard |
@@ -286,11 +309,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Fred Golden, The Blaine Thompson Agency |
 | Company Manager | Dorothy Olim |
-| General Manager | Grayson &amp; Olim Management |
+| General Manager | Grayson & Olim Management, Grayson &amp; Olim Management |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press | Leo Stern |
+| Press Representative | Leo Stern |
 | Production Stage Manager | D W Koehler |
 | Stage Manager | Richard Thayer |
 | advertising | Fred Golden |
@@ -345,3 +369,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bob-and-ray-the-two-and-only-3086): opening-night credits, orchestra and understudies.

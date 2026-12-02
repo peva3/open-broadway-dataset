@@ -276,6 +276,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Kolia"
+      performer: "Paul F Dano"
+      person_id: "87591"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -287,6 +293,10 @@ people:
       role: "Writer"
       name: "Ivan Sergeyevitch Turgenev"
       person_id: "49130"
+    - department: "writing"
+      role: "Writer"
+      name: "Ivan Turgenev"
+      person_id: "ibdbp-ivanturgenev"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -351,6 +361,30 @@ people:
       role: "Sound Design"
       name: "Tony Meola"
       person_id: "105935"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert Perdziola"
+      person_id: "ibdbp-robertperdziola"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -361,6 +395,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -404,6 +441,9 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -600,10 +640,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -680,6 +720,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Ignaty Illyich Shpichelsky; Rakitin; Yslaev | Julian Gamble | Understudy/Swing |
 | Katia; Verochka | Jennifer Garner | Understudy/Swing |
 | Kolia | Paul Dano | Understudy/Swing |
+| Kolia | Paul F Dano | Understudy/Swing |
 | Natalia Petrovna | Suzanna Hay | Understudy/Swing |
 
 ## Cast Replacements
@@ -711,10 +752,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Scenic Design | Robert Perdziola |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Brian Nason |
+| Lighting Designer | Brian Nason |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | costume designer | Jane Greenwood |
 | lighting designer | Brian Nason |
 | scenic designer | Santo Loquasto |
@@ -724,7 +771,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Duncan C Weldon |
 
@@ -735,7 +782,7 @@ No music credits recorded.
 | Advertising | Nappi / Eliran Advertising, Ltd. |
 | Casting | Pat McCorkle |
 | Company Manager | Denys Baker |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Jay Adler |
 | Roundabout General Manager | Ellen Richard |
 | Stage Manager | Charles Kindl |
@@ -813,6 +860,7 @@ Rakitin struggles with his love for Natalya, and she wrestles with hers for Alek
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Month in the Country (play)](https://en.wikipedia.org/wiki/A_Month_in_the_Country_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-month-in-the-country-4295): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

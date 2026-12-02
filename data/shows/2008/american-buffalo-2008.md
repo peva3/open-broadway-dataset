@@ -102,6 +102,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "fight director"
       name: "Rick Sordelet"
@@ -174,6 +178,34 @@ people:
       role: "Assistant Set Designer"
       name: "Yoki Lai"
       person_id: "112282"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoki Lai"
+      person_id: "112282"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
   producers:
     - role: "producer"
       name: "Ken Wydro"
@@ -259,6 +291,15 @@ people:
     - role: "Associate Producer"
       name: "David Jaroslawicz"
       person_id: "pbp-davidjaroslawicz"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "Associate Producer"
+      name: "Sharon Carr"
+      person_id: "ibdbp-sharoncarr"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -338,6 +379,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Marketing"
+      name: "Creative Link"
+      person_id: "ibdbp-creativelink"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -491,12 +541,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Yoki Lai |
 | Assistant Set Designer | Yoki Lai |
+| Associate Costume Design | Mitchell Bloom |
 | Associate Costume Designer | Mitchell Bloom |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Design | Jenny B Sawyers |
 | Associate Set Designer | Jenny Sawyers |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | Santo Loquasto |
 | assistant scenic designer | Yoki Lai |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Jennifer Schriever |
@@ -508,8 +565,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Bob Reich, David Jaroslawicz, David O. Leiwant, Kenneth Teaton, Sharon A. Carr |
-| Producer | Ben Sprecher, Bozeman Group LLC, Bryan Bantry, Elliot Martin, Jay H. Harris, Karl Sydow, Ken Wydro, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Michael S Rosenberg, Nelle Nugent, Nica Burns, Norton Herrick, Oscar Joyner, Ray Larsen, Stewart F. Lane/Bonnie Comley, Vy Higginsen, Wendy Federman, William Franzblau |
+| Associate Producer | Bob Reich, David Jaroslawicz, David O. Leiwant, Kenneth Teaton, Sharon A. Carr, Sharon Carr |
+| Producer | Ben Sprecher, Bonnie Comley, Bozeman Group LLC, Bryan Bantry, Elliot Martin, Jay H. Harris, Karl Sydow, Ken Wydro, Louise Forlenza, Max Cooper, Max Weitzenhoffer, Michael S Rosenberg, Nelle Nugent, Nica Burns, Norton Herrick, Oscar Joyner, Ray Larsen, Stewart F Lane, Stewart F. Lane/Bonnie Comley, Vy Higginsen, Wendy Federman, William Franzblau |
 | associate producer | Kenneth Teaton |
 | producer | Ken Wydro |
 | producer (in association with) | Norton Herrick |
@@ -518,12 +575,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Marjorie Martin |
 | Company Manager | Lisa M Poyer |
 | General Manager | Peter Bogyo |
-| Marketing | Blanca Lasalle, Creativelink Inc., Leanne Schanzer Promotions, Marcia Pendelton, Walk Tall Girl Productions |
-| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates |
+| Marketing | Blanca Lasalle, Creative Link, Creativelink Inc., Leanne Schanzer Promotions, Marcia Pendelton, Walk Tall Girl Productions |
+| Press Representative | Alyssa Hart, Billy Zavelson, Don Summa, Richard Kornberg, Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
 | Production Stage Manager | Robert Bennett |
 | Properties Coordinator | Kathy FabianPropstar |
 | Stage Manager | Denise Yaney |
@@ -599,4 +656,5 @@ Act II takes place a little before midnight on the same day. Teach and Don make 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/american-buffalo-belasco-theatre-vault-0000010749): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/american-buffalo-480742): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

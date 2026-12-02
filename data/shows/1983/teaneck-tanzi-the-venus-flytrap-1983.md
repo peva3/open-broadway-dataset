@@ -224,6 +224,22 @@ people:
       role: "Associate Costume Design"
       name: "Bruce Harrow"
       person_id: "13181"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Lawrence Miller"
+      person_id: "65356"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Steve Atha"
+      person_id: "101472"
   producers:
     - role: "producer (by arrangement with)"
       name: "Namara Ltd"
@@ -298,6 +314,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Casting"
+      name: "Simon & Kumin Casting, Inc."
+      person_id: "ibdbp-simonkumincastinginc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -433,9 +455,13 @@ No guest appearances recorded.
 | Associate Costume Design | Bruce Harrow |
 | Associate Scenic Design | Duke Durfee |
 | Costume Design | Lawrence Miller |
+| Costume Designer | Lawrence Miller |
 | Hair Design | Steve Atha |
+| Hair Designer | Steve Atha |
 | Lighting Design | Arden Fingerhut |
+| Lighting Designer | Arden Fingerhut |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | associate costume designer | Bruce Harrow |
 | associate scenic designer | Durfee |
 | costume designer | Lawrence Miller |
@@ -456,9 +482,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Associate General Manager | Charlotte W Wilcox |
-| Casting | Simon &amp; Kumin Casting, Inc. |
+| Casting | Simon & Kumin Casting, Inc., Simon &amp; Kumin Casting, Inc. |
 | Company Manager | Robb Lady |
 | General Manager | Theatre Now, Inc. |
 | General Press Representative | Jacksina and Freedman |
@@ -522,3 +548,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/teaneck-tanzi-the-venus-flytrap-4218): opening-night credits, orchestra and understudies.

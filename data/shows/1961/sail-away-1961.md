@@ -387,7 +387,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Curtis Hood"
+      person_id: "20135"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mimi Paragon"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      covers: null
+      start: null
+      end: null
+    - character: "Alvin Lush"
+      performer: "Bobby Allen"
+      person_id: "12239"
+      covers: null
+      start: null
+      end: null
+    - character: "Glen Candijack"
+      performer: "Don Atkinson"
+      person_id: "23904"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Van Mier"
+      performer: "Paula Bauersmith"
+      person_id: "88116"
+      covers: null
+      start: null
+      end: null
+    - character: "Barnaby Slade"
+      performer: "David Evans"
+      person_id: "21713"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy Foyle"
+      performer: "Anne Fraser"
+      person_id: "pbp-annefraser"
+      covers: null
+      start: null
+      end: null
+    - character: "John Van Mier"
+      performer: "Keith Prentice"
+      person_id: "63012"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali"
+      performer: "James Pritchett"
+      person_id: "52037"
+      covers: null
+      start: null
+      end: null
+    - character: "Elinor Spencer-Bollard"
+      performer: "Evelyn Russell"
+      person_id: "32996"
+      covers: null
+      start: null
+      end: null
+    - character: "Elmer Candijack, Sir Gerard Nutfield, Mr. Sweeney"
+      performer: "Richard Woods"
+      person_id: "93271"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -419,6 +486,14 @@ people:
       role: "Vocal Arrangements"
       name: "Fred Werner"
       person_id: "36710"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Fred Werner"
+      person_id: "36710"
     - department: "direction"
       role: "choreographer"
       name: "Joe Layton"
@@ -435,6 +510,10 @@ people:
       role: "Choreographer"
       name: "Joe Layton"
       person_id: "56380"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
     - department: "design"
       role: "lighting designer"
       name: "Peggy Clark"
@@ -453,6 +532,22 @@ people:
       person_id: "45824"
     - department: "design"
       role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
@@ -553,11 +648,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "Preview start is known but the number of previews is not recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -626,6 +719,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Cheryl Kilgren |
 | Ensemble | Christopher Votos |
 | Ensemble | Alan Peterson |
+| Ensemble | Curtis Hood |
 | Ensemble | Dan Siretta |
 | Ensemble | David Evans |
 | Ensemble | "ii" David Evans |
@@ -667,7 +761,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ali | James Pritchett | Understudy/Swing |
+| Alvin Lush | Bobby Allen | Understudy/Swing |
+| Barnaby Slade | David Evans | Understudy/Swing |
+| Elinor Spencer-Bollard | Evelyn Russell | Understudy/Swing |
+| Elmer Candijack, Sir Gerard Nutfield, Mr. Sweeney | Richard Woods | Understudy/Swing |
+| Glen Candijack | Don Atkinson | Understudy/Swing |
+| John Van Mier | Keith Prentice | Understudy/Swing |
+| Mimi Paragon | Betty Jane Watson | Understudy/Swing |
+| Mrs. Van Mier | Paula Bauersmith | Understudy/Swing |
+| Nancy Foyle | Anne Fraser | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -681,9 +786,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Music orchestrated by | Irwin Kostal |
 | Musical Director | Peter Matz |
 | Orchestrator | Irwin Kostal |
 | Vocal Arrangements | Fred Werner |
+| Vocal arrangements by | Fred Werner |
 | lyricist | Noel Coward |
 | musical director | Peter Matz |
 | orchestrator | Irwin Kostal |
@@ -693,6 +800,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Buddy Schwab |
 | Choreographer | Joe Layton |
 | Director | Noel Coward |
 | choreographer | Joe Layton |
@@ -703,8 +811,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helene Pons, Oliver Smith |
+| Costume Designer | Helene Pons, Oliver Smith |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
@@ -767,17 +878,17 @@ The show is set aboard the British luxury cruise ship Coronia bound for the Medi
 ## Data Gaps
 
 - Preview start is known but the number of previews is not recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sail Away (musical)](https://en.wikipedia.org/wiki/Sail_Away_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sail-away-broadhurst-theatre-vault-0000002065): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/sail-away-2878): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

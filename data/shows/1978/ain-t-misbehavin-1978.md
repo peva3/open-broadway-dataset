@@ -125,6 +125,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Performer"
+      performer: "Gail Boggs"
+      person_id: "37507"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Shezwae Powell"
+      person_id: "99855"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Jozella Reed"
+      person_id: "60573"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Annie Joe Edwards"
+      person_id: "6048"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Ellia English"
+      person_id: "30034"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "George Merritt"
+      person_id: "39130"
+      covers: null
+      start: null
+      end: null
+    - character: "Performer"
+      performer: "Eric Riley"
+      person_id: "31233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +214,18 @@ people:
       role: "Vocal Arrangements"
       name: "Jeffrey Gutcheon"
       person_id: "54296"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "William Elliott"
+      person_id: "110566"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jeffrey Gutcheon"
+      person_id: "54296"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Arthur Faria"
@@ -214,6 +268,22 @@ people:
       person_id: "86779"
     - department: "design"
       role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
       name: "Otts Munderloh"
       person_id: "86389"
   producers:
@@ -287,6 +357,12 @@ people:
     - role: "Press"
       name: "Howard Atlee"
       person_id: "47351"
+    - role: "Press Representative"
+      name: "Bill Evans"
+      person_id: "11120"
+    - role: "Press Representative"
+      name: "Mark Hunter"
+      person_id: "74670"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -641,10 +717,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -697,6 +773,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Performer | Ellia English | Understudy/Swing |
+| Performer | Eric Riley | Understudy/Swing |
+| Performer | Gail Boggs | Understudy/Swing |
+| Performer | George Merritt | Understudy/Swing |
+| Performer | Annie Joe Edwards | Understudy/Swing |
+| Performer | Jozella Reed | Understudy/Swing |
+| Performer | Shezwae Powell | Understudy/Swing |
 | Standby | Yolanda Graves | Understudy/Swing |
 | Standby | Irving Lee | Understudy/Swing |
 | Standby | Judy Gibson | Understudy/Swing |
@@ -736,8 +819,10 @@ No guest appearances recorded.
 | Composer | Hoagy Carmichael |
 | Lyricist | Marty Grosz |
 | Music Orchestrations | Luther Henderson |
+| Music orchestrated by | Luther Henderson |
 | Musical Supervisor | Luther Henderson |
 | Vocal Arrangements | Jeffrey Gutcheon, William Elliott |
+| Vocal arrangements by | Jeffrey Gutcheon, William Elliott |
 | composer | "Fats" Thomas Waller |
 | composer (additional) | Roy Turk |
 | lyricist (additional) | "i" Joe Young |
@@ -758,9 +843,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Randy Barcelo |
+| Costume Designer | Randy Barcelo |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Randy Barcelo |
 | scenic designer | John Lee Beatty |
 | sound designer | Otts Munderloh |
@@ -783,6 +872,7 @@ No guest appearances recorded.
 | Company Manager | Maurice Schaded |
 | General Manager | Jose Véga |
 | Press | Bill Evans, Howard Atlee |
+| Press Representative | Bill Evans, Mark Hunter |
 | Production Stage Manager | Richard Evans |
 | Stage Manager | D W Koehler |
 | advertising | Ash  LeDonne |
@@ -877,5 +967,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Misbehavin' (musical)](https://en.wikipedia.org/wiki/Ain%27t_Misbehavin%27_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/aint-misbehavin-4058): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

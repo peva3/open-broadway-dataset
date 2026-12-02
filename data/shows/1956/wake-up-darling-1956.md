@@ -140,6 +140,14 @@ people:
       role: "composer"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "music"
+      role: "Composer"
+      name: "Leo Robin"
+      person_id: "66134"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
     - department: "writing"
       role: "playwright"
       name: "Alex Gottlieb"
@@ -154,6 +162,10 @@ people:
       person_id: "33123"
     - department: "direction"
       role: "Staging"
+      name: "Ezra Stone"
+      person_id: "99419"
+    - department: "direction"
+      role: "Director"
       name: "Ezra Stone"
       person_id: "99419"
     - department: "design"
@@ -176,6 +188,18 @@ people:
       role: "Costume Design"
       name: "Guy Kent"
       person_id: "42343"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ballou"
+      person_id: "pbp-ballou"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Guy Kent"
+      person_id: "42343"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ballou"
+      person_id: "pbp-ballou"
   producers:
     - role: "producer"
       name: "Gordon W Pollock"
@@ -211,6 +235,9 @@ people:
     - role: "General Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "General Press Representative"
+      name: "Robert Ullman"
+      person_id: "94916"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -328,12 +355,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne, Leo Robin |
 | composer | Jule Styne |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ezra Stone |
 | Staging | Ezra Stone |
 | director (staging) | Ezra Stone |
 
@@ -342,8 +371,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Guy Kent |
+| Costume Designer | Guy Kent |
 | Lighting Design | Ballou |
+| Lighting Designer | Ballou |
 | Scenic Design | Ballou |
+| Scenic Designer | Ballou |
 | costume designer | Guy Kent |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -360,7 +392,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Company Manager | Clifford Hayman |
-| General Press Representative | Betty Lee Hunt, Bill Doll, Bob Ullman, Seymour Krawitz |
+| General Press Representative | Betty Lee Hunt, Bill Doll, Bob Ullman, Robert Ullman, Seymour Krawitz |
 | Stage Manager | Arthur Barkow, Lew Shoskes |
 | general stage manager | Arthur Barkow |
 
@@ -407,3 +439,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/wake-up-darling-2414): opening-night credits, orchestra and understudies.

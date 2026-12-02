@@ -411,6 +411,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Darryl Eric Tribble"
+      person_id: "21343"
+      covers: null
+      start: null
+      end: null
+    - character: "Sue"
+      performer: "Jamie Beth Chandler"
+      person_id: "52335"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -454,6 +466,30 @@ people:
       role: "Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Gore"
+      person_id: "78713"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dean Pitchford"
+      person_id: "22587"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Anders Eljas"
+      person_id: "4502"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gregory Dlugos"
+      person_id: "41960"
     - department: "writing"
       role: "bookwriter"
       name: "Lawrence D Cohen"
@@ -462,6 +498,10 @@ people:
       role: "source material (based on novel)"
       name: "Stephen King"
       person_id: "101312"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lawrence D Cohen"
+      person_id: "65279"
     - department: "direction"
       role: "choreographer"
       name: "Debbie Allen"
@@ -518,6 +558,22 @@ people:
       role: "Sound Design"
       name: "Martin Levan"
       person_id: "75302"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ralph Koltai"
+      person_id: "91100"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alexander Reid"
+      person_id: "2688"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Terry Hands"
+      person_id: "103543"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
   producers:
     - role: "producer"
       name: "Friedrich Kurz"
@@ -531,6 +587,9 @@ people:
     - role: "Producer"
       name: "The Royal Shakespeare Company"
       person_id: "pbp-theroyalshakespearecompany"
+    - role: "Producer"
+      name: "The Royal Shakespeare Company (Terry Hands, Artistic Director)"
+      person_id: "ibdbp-theroyalshakespearecompanyterryhandsartisticdirector"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -595,6 +654,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "PMK Public Relations"
+      person_id: "86526"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Keyboards"
       performer: "Gregory J Dlugos"
@@ -675,6 +740,26 @@ people:
     - instrument: "Violin"
       performer: "Carol Pool"
       person_id: "pbp-carolpool"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Keith Phillips"
+      person_id: "pbp-keithphillips"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Gregory Dlugos"
+      person_id: "41960"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Andy Schwartz"
+      person_id: "4902"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Stuart Woods"
+      person_id: "ibdbp-stuartwoods"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brake Brake"
+      person_id: "ibdbp-brakebrake"
       chair: null
   replacements: []
   guest_appearances: []
@@ -856,11 +941,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Margaret White | Audrey Lavine | Understudy/Swing |
 | Miss Gardner | Lillias White | Understudy/Swing |
 | Sue | Catherine Coffey | Understudy/Swing |
+| Sue | Jamie Beth Chandler | Understudy/Swing |
 | Sue | Jamie Chandler Torns | Understudy/Swing |
 | Swing Dancer | Darryl Tribble | Understudy/Swing |
 | Swing Dancer | Mary Ann Lamb | Understudy/Swing |
 | Tommy | Kenny Linden | Understudy/Swing |
 | Tommy | Matthew Dickens | Understudy/Swing |
+| Understudy/Swing | Darryl Eric Tribble | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -874,10 +961,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Gregory J Dlugos |
+| Associate Conductor | Gregory Dlugos, Gregory J Dlugos |
+| Composer | Michael Gore |
+| Lyricist | Dean Pitchford |
 | Musical Director | Paul Schwartz |
 | Musical Supervisor | Harold Wheeler |
 | Orchestrations | Anders Eljas, Harold Wheeler, Michael Starobin |
+| Orchestrator | Anders Eljas, Harold Wheeler, Michael Starobin |
 | associate conductor | Gregory Dlugos |
 | composer | Michael Gore |
 | lyricist | Dean Pitchford |
@@ -899,9 +989,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexander Reid |
+| Costume Designer | Alexander Reid |
 | Lighting Design | Terry Hands |
+| Lighting Designer | Terry Hands |
 | Scenic Design | Ralph Koltai |
+| Scenic Designer | Ralph Koltai |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | costume designer | Alexander Reid |
 | logo designer | Limited Dewynters |
 | scenic designer | Ralph Koltai |
@@ -911,7 +1005,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Friedrich Kurz, The Royal Shakespeare Company |
+| Producer | Friedrich Kurz, The Royal Shakespeare Company, The Royal Shakespeare Company (Terry Hands, Artistic Director) |
 | producer | Friedrich Kurz |
 | producer (in association with) | Inc. Whitecap Productions |
 
@@ -919,12 +1013,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Ed Fitzgerald |
 | Casting | Lyons/ Isaacson |
 | Company Manager | Michael Lonergan |
 | General Manager | Waissman and Buckley Associates |
-| General Press Representative | PMK-BNC |
+| General Press Representative | PMK Public Relations, PMK-BNC |
 | Press Representative | Jim Baldassare, Leslee Dart |
 | Production Manager | Simon Opie |
 | Production Stage Manager | Joe Lorden |
@@ -945,10 +1039,11 @@ No guest appearances recorded.
 | --- | --- |
 | Bass Trombone | John Gale |
 | Cello | Diane Chaplin, Francesca Vanasco |
-| Drums | Brian Brake |
-| Electric Bass | Stu Woods |
+| Drums | Brake Brake, Brian Brake |
+| Electric Bass | Stu Woods, Stuart Woods |
 | French Horn | David Smith |
-| Guitar | Andrew Schwartz |
+| Guitar | Andrew Schwartz, Andy Schwartz |
+| Keyboard | Gregory Dlugos, Keith Phillips |
 | Keyboards | Gregory J Dlugos, Keith Phillips |
 | Percussion | Thad Wheeler |
 | Trombone | Birch Johnson |
@@ -1036,5 +1131,6 @@ Billy and Chris reveal their …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carrie (musical)](https://en.wikipedia.org/wiki/Carrie_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/carrie-virginia-theatre-vault-0000005242): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/carrie-4508): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -317,6 +317,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Ensemble"
+      performer: "Miguel Edson"
+      person_id: "ibdbp-migueledson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing; John Newton"
       performer: "Bret Hanna-Shuford"
@@ -426,6 +433,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Bret Shuford"
+      person_id: "12772"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michael Brian Dunn"
+      person_id: "78491"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -465,6 +484,30 @@ people:
       role: "Orchestrations"
       name: "Kenny Seymour"
       person_id: "63510"
+    - department: "music"
+      role: "Composer"
+      name: "Christopher Smith"
+      person_id: "18152"
+    - department: "music"
+      role: "Lyricist"
+      name: "Christopher Smith"
+      person_id: "18152"
+    - department: "music"
+      role: "Orchestrations by"
+      name: "Kenny Seymour"
+      person_id: "63510"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Joseph Church"
+      person_id: "59488"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Christopher Smith"
+      person_id: "18152"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Arthur Giron"
+      person_id: "7017"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -609,6 +652,90 @@ people:
       role: "Assistant Hair Designer"
       name: "Matthew B. Armentrout"
       person_id: "pbp-matthewbarmentrout"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nicky Tobolski"
+      person_id: "84741"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael P Jones"
+      person_id: "79038"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Millican"
+      person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jen Price"
+      person_id: "54396"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Kenann Quander"
+      person_id: "pbp-kenannquander"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Joshua Quinn"
+      person_id: "pbp-joshuaquinn"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael A. Megliola"
+      person_id: "pbp-michaelamegliola"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Daniel Lundberg"
+      person_id: "pbp-daniellundberg"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Matthew Armentrout"
+      person_id: "ibdbp-matthewarmentrout"
+    - department: "design"
+      role: "Special Effects Designer"
+      name: "Jeremy Chernick"
+      person_id: "54717"
   producers:
     - role: "producer"
       name: "Alexander Rankin"
@@ -671,6 +798,18 @@ people:
     - role: "Marketing & Social Media"
       name: "The Pekoe Group"
       person_id: "103860"
+    - role: "Assistant Stage Manager"
+      name: "Donald William Myers"
+      person_id: "ibdbp-donaldwilliammyers"
+    - role: "Casting"
+      name: "McCorkle Casting Ltd"
+      person_id: "77908"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "keyboard programmer"
       performer: "Randy Cohen"
@@ -739,6 +878,30 @@ people:
     - instrument: "Percussion Arrangements"
       performer: "Grant Braddock"
       person_id: "pbp-grantbraddock"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Julie McBride"
+      person_id: "61218"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dan Pardo"
+      person_id: "pbp-danpardo"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Joseph Church"
+      person_id: "59488"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Sloat"
+      person_id: "11278"
+      chair: null
+    - instrument: "Keyboard Programmers"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programmers"
+      performer: "Taylor Williams"
+      person_id: "103146"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -929,6 +1092,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Billingsley; Monsieur Clow; Ensemble | Christopher Gurr |
 | Briggs; Ensemble | Gavriel Savit |
+| Broadway debut Ensemble | Miguel Edson |
 | Captain Newton | Tom Hewitt |
 | Ensemble | Toni Elizabeth White |
 | Ensemble | Uyoata Udi |
@@ -992,6 +1156,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Sophie | Sara Brophy | Understudy/Swing |
 | Swing; John Newton | Bret Hanna-Shuford | Understudy/Swing |
 | Swing; Tennah | Hollie E Wright | Understudy/Swing |
+| Understudy/Swing | Bret Shuford | Understudy/Swing |
+| Understudy/Swing | Michael Brian Dunn | Understudy/Swing |
 | Yema | Toni Elizabeth White | Understudy/Swing |
 
 ## Cast Replacements
@@ -1011,9 +1177,13 @@ No guest appearances recorded.
 | --- | --- |
 | Arrangements and Incidental Music | Joseph Church |
 | Associate Conductor | Brian Hertz, Julie McBride |
+| Composer | Christopher Smith |
 | Conductor | Aaron Jodoin, Joseph Church |
+| Incidental music by | Joseph Church |
+| Lyricist | Christopher Smith |
 | Music Director | Joseph Church |
 | Orchestrations | Kenny Seymour |
+| Orchestrations by | Kenny Seymour |
 | music director, arranger | Joseph Church |
 | orchestrations | Kenny Seymour |
 
@@ -1037,20 +1207,36 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Joshua Quinn, Kenann Quander |
 | Assistant Costume Designer | Joshua Quinn, Kenann Quander |
+| Assistant Hair Design | Matthew Armentrout |
 | Assistant Hair Designer | Matthew B. Armentrout |
+| Assistant Lighting Design | Michael A. Megliola |
 | Assistant Lighting Designer | Michael A. Megliola |
+| Assistant Scenic Design | Jen Price, Stephen Davan |
 | Assistant Scenic Designer | Jennifer Price Fick, Stephen Davan |
+| Assistant Sound Design | Daniel Lundberg, Jason Strangfeld |
 | Assistant Sound Designer | Daniel Lundberg, Jason Strangfeld |
+| Associate Costume Design | Nicky Tobolski |
 | Associate Costume Designer | Nicole Tobolski |
+| Associate Lighting Design | Michael P Jones |
 | Associate Lighting Designer | Michael Jones |
+| Associate Scenic Design | Nick Francone |
 | Associate Scenic Designer | Nick Francone |
+| Associate Sound Design | Josh Millican |
 | Associate Sound Designer | Josh Millican |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair Design | Robert Charles Vallance |
+| Hair Designer | Robert Charles Vallance |
 | Lighting Design | Ken Billington, Paul Miller |
+| Lighting Designer | Ken Billington, Paul Miller |
+| Make-up Designer | Robert Charles Vallance |
 | Scenic Design | Edward Pierce, Eugene Lee |
+| Scenic Designer | Edward Pierce, Eugene Lee |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
+| Special Effects Designer | Jeremy Chernick |
 | associate lighting design | Michael P Jones |
 | costume design | Toni Leslie James |
 | hair design | Robert Charles Vallance |
@@ -1070,13 +1256,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | Don Myers, Michael Rico Cohen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | Don Myers, Donald William Myers, Michael Rico Cohen |
+| Casting | McCorkle Casting Ltd |
 | Company Manager | Chris Aniello, Robert E. Schneider |
 | General Manager | Marshall B Purdy |
 | General Press Representative | Aperture Public Relations |
 | Marketing & Social Media | The Pekoe Group |
-| Press Representative | Aaron Meier, Amy Kass, Chris Boneau |
+| Press Representative | Aaron Meier, Amy Kass, Boneau  Bryan Brown, Chris Boneau |
 | Production Stage Manager | Paul J Smith |
 | Stage Manager | Beverly Jenkins |
 | casting | McCorkle Casting Ltd |
@@ -1086,12 +1273,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | William Sloat |
+| Bass | Bill Sloat, William Sloat |
 | Cello | Amy Ralske |
 | Flutes | Anders Bostrom |
 | French Horn | Shelagh Abate |
 | Keyboard | Dan Pardo, Joseph Church, Julie McBride |
 | Keyboard Programmer | Randy Cohen, Taylor Williams |
+| Keyboard Programmers | Randy Cohen, Taylor Williams |
+| Keyboards | Dan Pardo, Joseph Church, Julie McBride |
 | Percussion | Grant Braddock |
 | Percussion Arrangements | Grant Braddock |
 | Reeds | Aaron Heick |
@@ -1180,4 +1369,5 @@ John assumes the role of Captain and finds Mary's letter inside his father's coa
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amazing Grace (musical)](https://en.wikipedia.org/wiki/Amazing_Grace_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/amazing-grace-nederlander-theatre-vault-0000014118): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/amazing-grace-500421): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

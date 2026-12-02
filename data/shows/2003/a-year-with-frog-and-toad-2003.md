@@ -144,6 +144,14 @@ people:
       role: "Orchestrator"
       name: "Irwin Fisch"
       person_id: "48829"
+    - department: "music"
+      role: "Composer"
+      name: "Robert Reale"
+      person_id: "94712"
+    - department: "music"
+      role: "Lyricist"
+      name: "Willie Reale"
+      person_id: "111774"
     - department: "writing"
       role: "source material (based on books)"
       name: "Arnold Lobel"
@@ -152,6 +160,10 @@ people:
       role: "Writer's Associate"
       name: "Becky Browder"
       person_id: "pbp-beckybrowder"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Willie Reale"
+      person_id: "111774"
     - department: "direction"
       role: "choreographer"
       name: "Daniel Pelzig"
@@ -256,6 +268,26 @@ people:
       role: "Assistant Sound Design"
       name: "Sten Severson"
       person_id: "101103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Adrianne Lobel"
+      person_id: "1193"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -278,6 +310,9 @@ people:
     - role: "Producer"
       name: "Scott Nederlander"
       person_id: "99031"
+    - role: "Producer"
+      name: "Scott E. Nederlander"
+      person_id: "ibdbp-scottenederlander"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,6 +383,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Stacy McIntosh"
+      person_id: "100768"
+    - role: "Assistant Stage Manager"
+      name: "Michelle Bosch"
+      person_id: "79412"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Marketing"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Piano"
       performer: "Linda Twine"
@@ -380,6 +430,14 @@ people:
     - instrument: "Woodwinds"
       performer: "Dan Block"
       person_id: "pbp-danblock"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Eddie Salkin"
+      person_id: "26813"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Art Baron"
+      person_id: "6775"
       chair: null
   replacements: []
   guest_appearances: []
@@ -550,10 +608,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -621,7 +679,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Robert Reale |
 | Conductor | Linda Twine |
+| Lyricist | Willie Reale |
 | Musical Director | Linda Twine |
 | Orchestrator | Irwin Fisch |
 | bookwriter/lyricist | Willie Reale |
@@ -652,9 +712,13 @@ No guest appearances recorded.
 | Associate Scenic Design | Thomas Peter Sarr |
 | Associate Sound Design | Christopher Cronin |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Lighting Design | James F Ingalls |
+| Lighting Designer | James F Ingalls |
 | Scenic Design | Adrianne Lobel |
+| Scenic Designer | Adrianne Lobel |
 | Sound Design | Michael Bodeen, Rob Milburn |
+| Sound Designer | Michael Bodeen, Rob Milburn |
 | assistant lighting designer | Penny Jacobus |
 | associate costume designer | Kate Carroll |
 | associate scenic designer | Thomas Peter Sarr |
@@ -668,23 +732,23 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Adrianne Lobel, Bob Boyett, Lawrence Horowitz, Michael Gardner, Roy Furman, Scott Nederlander |
+| Producer | Adrianne Lobel, Bob Boyett, Lawrence Horowitz, Michael Gardner, Roy Furman, Scott E. Nederlander, Scott Nederlander |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Assistant Stage Manager | Jason Brouillard |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Assistant Stage Manager | Jason Brouillard, Michelle Bosch |
 | Casting | Cindy Tolan |
 | Company Manager | David Auster, Heidi Neven |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Barlow Hartman |
-| Marketing | HHC Marketing |
-| Press Representative | John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
+| Marketing | HHC Marketing, Hugh Hysell Communications |
+| Press Representative | Barlow Hartman Public Relations, John Barlow, Michael Hartman, Rob Finn, Wayne Wolfe |
 | Production Stage Manager | Michael J Passaro |
-| Stage Manager | Michelle Bosch |
+| Stage Manager | Michelle Bosch, Stacy McIntosh |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jason Brouillard |
 | casting | Cindy Tolan |
@@ -703,9 +767,9 @@ No guest appearances recorded.
 | Drums/Percussion | James Saporito |
 | Guitar/Banjo | Brian Koonin |
 | Piano | Linda Twine |
-| Trombone | Arthur Baron |
+| Trombone | Art Baron, Arthur Baron |
 | Trumpet | Brian Pareschi |
-| Woodwinds | Dan Block, Edward Salkin |
+| Woodwinds | Dan Block, Eddie Salkin, Edward Salkin |
 
 ## Other Credits
 
@@ -790,6 +854,7 @@ Frog and Toad are hibernating again in their respective beds. The Birds sing as 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Year with Frog and Toad](https://en.wikipedia.org/wiki/A_Year_with_Frog_and_Toad) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-year-with-frog-and-toad-cort-theatre-vault-0000003473): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-year-with-frog-and-toad-13478): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

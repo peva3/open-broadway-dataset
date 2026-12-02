@@ -455,6 +455,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mrs. Lovett"
+      performer: "Denise Lor"
+      person_id: "22970"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lovett"
+      performer: "Marge Redmond"
+      person_id: "72754"
+      covers: null
+      start: null
+      end: null
+    - character: "The Beadle"
+      performer: "Michael Kalinyen"
+      person_id: "pbp-michaelkalinyen"
+      covers: null
+      start: null
+      end: null
+    - character: "Johanna"
+      performer: "Candace Rogers"
+      person_id: "14122"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -486,12 +510,28 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "source material (based on play)"
       name: "Christopher Bond"
       person_id: "18020"
     - department: "writing"
       role: "bookwriter"
+      name: "Hugh Wheeler"
+      person_id: "47748"
+    - department: "writing"
+      role: "Book Writer"
       name: "Hugh Wheeler"
       person_id: "47748"
     - department: "direction"
@@ -514,6 +554,10 @@ people:
       role: "Technical Director"
       name: "Arthur P Siccardi"
       person_id: "7224"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - department: "design"
       role: "make-up designer"
       name: "Barbara Kelly"
@@ -562,6 +606,30 @@ people:
       role: "Make-Up Design"
       name: "Barbara Kelly"
       person_id: "8274"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Franne Lee"
+      person_id: "36234"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Lyn Quiyou"
+      person_id: "70367"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Barbara Kelly"
+      person_id: "8274"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
       name: "Charles Woodward"
@@ -675,6 +743,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Advertising"
+      name: "The Entertainment Group of J.W.T."
+      person_id: "ibdbp-theentertainmentgroupofjwt"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1168,10 +1242,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1268,13 +1342,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anthony Hope | Cris Groenendaal | Understudy/Swing |
 | Beggar Woman | Pamela McLernon | Understudy/Swing |
 | Johanna | Betsy Joslyn | Understudy/Swing |
+| Johanna | Candace Rogers | Understudy/Swing |
 | Judge Turpin | Robert Ousley | Understudy/Swing |
+| Mrs. Lovett | Denise Lor | Understudy/Swing |
 | Mrs. Lovett | Maggie Task | Understudy/Swing |
+| Mrs. Lovett | Marge Redmond | Understudy/Swing |
 | Pirelli | Frank Kopyc | Understudy/Swing |
 | Sweeney Todd | Walter Charles | Understudy/Swing |
 | Swing | Heather B Withers | Understudy/Swing |
 | Swing | Robert Hendersen | Understudy/Swing |
 | The Beadle | Richard Warren Pugh | Understudy/Swing |
+| The Beadle | Michael Kalinyen | Understudy/Swing |
 | Tobias Ragg | Skip Harris | Understudy/Swing |
 
 ## Cast Replacements
@@ -1299,8 +1377,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Musical Director | Les Scott |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Musical Director | Paul Gemignani |
 | Orchestrations | Jonathan Tunick |
+| Orchestrator | Jonathan Tunick |
 | assistant musical director | Les Scott |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -1311,7 +1392,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Harold Prince |
-| Technical Director | Arthur P Siccardi |
+| Technical Director | Arthur P Siccardi, Arthur Siccardi |
 | choreographer | Larry Fuller |
 | director | Harold Prince |
 | technical director | Arthur Siccardi |
@@ -1321,10 +1402,16 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Franne Lee |
+| Costume Designer | Franne Lee |
 | Hair and Wig Design | Lyn Quiyou |
+| Hair and Wig Designer | Lyn Quiyou |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Barbara Kelly |
+| Make-up Designer | Barbara Kelly |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Franne Lee |
 | hair and wig designer | Lyn Quiyou |
 | lighting designer | Ken Billington |
@@ -1349,11 +1436,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi, The Entertainment Group of J. W. Thompson |
+| Advertising | Serino, Coyne &amp; Nappi, The Entertainment Group of J. W. Thompson, The Entertainment Group of J.W.T. |
 | Assistant Stage Manager | Arthur Masella, Larry Mengden |
 | Casting | Joanna Merlin |
 | Company Manager | Drew Murphy, James Mennen |
-| General Manager | Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd., Peter Neufeld, R. Tyler Gatchell, Jr. |
 | Press Assistant | Philip Rinaldi |
 | Press Associate | Patt Dale, Ruth V. Pivirotto |
 | Press Representative | Mary Bryant |
@@ -1468,5 +1555,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sweeney-todd-3925): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

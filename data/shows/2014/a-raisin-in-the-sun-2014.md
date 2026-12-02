@@ -174,6 +174,10 @@ people:
       role: "Playwright"
       name: "Lorraine Hansberry"
       person_id: "68732"
+    - department: "writing"
+      role: "Writer"
+      name: "Lorraine Hansberry"
+      person_id: "68732"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -242,6 +246,50 @@ people:
       role: "Assistant Wig Designer"
       name: "Jalyn Riggleman"
       person_id: "pbp-jalynriggleman"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Mia M Neal"
+      person_id: "78377"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Andrew Cissna"
+      person_id: "pbp-andrewcissna"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
   producers:
     - role: "producer"
       name: "Jhett Tolentino"
@@ -306,6 +354,15 @@ people:
     - role: "Associate Producer"
       name: "Joi Gresham"
       person_id: "58994"
+    - role: "Producer"
+      name: "Sonia Friedman/Tulchin Bartner"
+      person_id: "ibdbp-soniafriedmantulchinbartner"
+    - role: "Producer"
+      name: "Joan Raffe & Jhett Tolentino"
+      person_id: "ibdbp-joanraffejhetttolentino"
+    - role: "Executive Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "Production Manager"
       name: "Aurora Productions"
@@ -343,6 +400,18 @@ people:
     - role: "Marketing"
       name: "Walker International Communications Group"
       person_id: "pbp-walkerinternationalcommunicationsgroup"
+    - role: "Production Stage Manager"
+      name: "Narda E Alcorn"
+      person_id: "83700"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Creative Advertising Design & Website"
+      name: "BLT Communications, Inc."
+      person_id: "ibdbp-bltcommunicationsinc"
+    - role: "Marketing"
+      name: "Walker Communications"
+      person_id: "ibdbp-walkercommunications"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -639,10 +708,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -729,17 +798,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Andrew Cissna |
 | Assistant Lighting Designer | Andrew Cissna |
+| Assistant Sound Design | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
 | Assistant Wig Designer | Jalyn Riggleman |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Design | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
+| Associate Sound Design | Drew Levy |
 | Associate Sound Designer | Drew Levy |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Mia Neal |
+| Hair Designer | Mia M Neal |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Scott Lehrer |
+| Sound Designer | Scott Lehrer |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Mark Thompson |
@@ -749,8 +829,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Joi Gresham |
-| Executive Producer | Joey Parnes, John Johnson, Sue Wagner |
-| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
+| Executive Producer | Joey Parnes, John Johnson, SD Wagner, Sue Wagner |
+| Producer | Daryl Roth, Eli Bush, Heni Koenigsberg, Joan Raffe & Jhett Tolentino, Joan Raffe &amp; Jhett Tolentino, Jon B Platt, Roger Berlind, Roy Furman, Ruth Hendel, Scott M. Delman, Scott Rudin, Sonia Friedman Productions, Sonia Friedman/Tulchin Bartner, Stephanie P McClelland, The Araca Group, TulchinBartner Productions |
 | associate producer | Joi Gresham |
 | executive producer | SD Wagner |
 | producer | Jhett Tolentino |
@@ -760,14 +840,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Serino Coyne |
-| Casting | Heidi Griffiths |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A. |
 | Company Manager | Penelope Daulton |
-| Creative Advertising Design & Website | BLT Communications |
+| Creative Advertising Design & Website | BLT Communications, BLT Communications, Inc. |
 | General Press Representative | Philip+Rinaldi+Publicity |
-| Marketing | Walker International Communications Group |
+| Marketing | Walker Communications, Walker International Communications Group |
 | Press Representative | Amanda Kaus, Emily McGill, Philip Rinaldi |
 | Production Manager | Aurora Productions |
-| Production Stage Manager | Narda Alcorn |
+| Production Stage Manager | Narda Alcorn, Narda E Alcorn |
 | Stage Manager | Michael P Zaleski |
 
 ## Orchestra
@@ -848,6 +928,7 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-raisin-in-the-sun-495163): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

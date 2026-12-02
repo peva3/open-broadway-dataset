@@ -369,6 +369,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sandra Bloom, Josephine Bloom"
+      performer: "Lara Seibert"
+      person_id: "64613"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -432,12 +438,48 @@ people:
       role: "Dance Music Arrangements"
       name: "Sam Davis"
       person_id: "98068"
+    - department: "music"
+      role: "Composer"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "Lyricist"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "Musical Director"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Dance music arrangements by"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Andrew Lippa"
+      person_id: "4749"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Daniel Wallace"
       person_id: "21090"
     - department: "writing"
       role: "source material (based on screenplay)"
+      name: "John August"
+      person_id: "56795"
+    - department: "writing"
+      role: "Book Writer"
       name: "John August"
       person_id: "56795"
     - department: "direction"
@@ -640,6 +682,90 @@ people:
       role: "Assistant Sound Designer"
       name: "Josh Millican"
       person_id: "pbp-joshmillican"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Julian Crouch"
+      person_id: "61062"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Projection Designer"
+      name: "59+Productions"
+      person_id: "92"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Strangfeld"
+      person_id: "53194"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Jorge Vargas"
+      person_id: "59289"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sarah Cubbage"
+      person_id: "98709"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Heather Graff"
+      person_id: "44858"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Sean Foote"
+      person_id: "99129"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Joshua Millican"
+      person_id: "ibdbp-joshuamillican"
   producers:
     - role: "producer (in association with)"
       name: "Columbia Pictures"
@@ -649,7 +775,7 @@ people:
       person_id: "44605"
     - role: "Producer"
       name: "Dan Jinks"
-      person_id: "pbp-danjinks"
+      person_id: "ibdbp-danjinks"
     - role: "Producer"
       name: "Bruce Cohen"
       person_id: "pbp-brucecohen"
@@ -674,6 +800,12 @@ people:
     - role: "Producer"
       name: "John Domo"
       person_id: "pbp-johndomo"
+    - role: "Producer"
+      name: "Stage Entertainment USA, Inc."
+      person_id: "ibdbp-stageentertainmentusainc"
+    - role: "Producer"
+      name: "Broadway Across America/Rich Entertainment Group"
+      person_id: "ibdbp-broadwayacrossamericarichentertainmentgroup"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -735,6 +867,24 @@ people:
     - role: "Advertising & Interactive Marketing"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "percussion"
       performer: "Billy Miller"
@@ -835,6 +985,10 @@ people:
     - instrument: "Violin"
       performer: "Cenovia Cummins"
       person_id: "15747"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jim Hershman"
+      person_id: "55488"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1136,6 +1290,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Edward Bloom; Karl; Amos Calloway | Tally Sessions | Understudy/Swing |
 | Josephine Bloom | Bree Branker | Understudy/Swing |
 | Sandra Bloom | Kirsten Scott | Understudy/Swing |
+| Sandra Bloom, Josephine Bloom | Lara Seibert | Understudy/Swing |
 | Sandra Bloom; Josephine Bloom | Lara Seibert Young | Understudy/Swing |
 | Swing; Don Price; Dr. Bennett; Zacky Price; Mayor | Joshua Buscher | Understudy/Swing |
 | Swing; Girl in the Water | Ashley Yeater | Understudy/Swing |
@@ -1158,13 +1313,21 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Bruce Coughlin |
+| Additional orchestrations by | Bruce Coughlin |
 | Associate Conductor | Shawn Gough |
 | Associate Music Director | Shawn Gough |
+| Composer | Andrew Lippa |
 | Conductor | Mary Mitchell Campbell |
 | Dance Music Arrangements | Sam Davis |
+| Dance music arrangements by | Sam Davis |
+| Incidental music by | Andrew Lippa |
+| Lyricist | Andrew Lippa |
 | Music Director | Mary Mitchell Campbell |
+| Musical Director | Mary Mitchell Campbell |
 | Orchestrations | Larry Hochman |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements & Incidental Music | Andrew Lippa |
+| Vocal arrangements by | Andrew Lippa |
 | associate musical director | Shawn Gough |
 | composer | Andrew Lippa |
 | conductor | Mary Mitchell Campbell |
@@ -1193,22 +1356,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Sarah Cubbage |
 | Assistant Costume Designer | Sarah Cubbage |
+| Assistant Lighting Design | Heather Graff |
 | Assistant Lighting Designer | Heather Graff |
+| Assistant Scenic Design | Lauren Alvarez, Stephen Davan |
 | Assistant Scenic Designer | Lauren Alvarez, Stephen Davan |
+| Assistant Sound Design | Joshua Millican, Sean Foote |
 | Assistant Sound Designer | Josh Millican, Sean Foote |
+| Associate Costume Design | David Kaley |
 | Associate Costume Designer | David Kaley |
+| Associate Hair and Wig Design | Edward J Wilson, Giovanna Calabretta |
+| Associate Lighting Design | Caroline Chao |
 | Associate Lighting Designer | Caroline Chao |
+| Associate Make-Up Design | Jorge Vargas |
 | Associate Make-up Designer | Jorge Vargas |
+| Associate Scenic Design | Frank McCullough |
 | Associate Scenic Designer | Frank McCullough |
+| Associate Sound Design | Jason Strangfeld |
 | Associate Sound Designer | Jason Strangfeld |
 | Associate Wig & Hair Designer | Edward J Wilson, Giovanna Calabretta |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Projection Design | 59 Studio, Benjamin Pearcy |
+| Projection Designer | 59+Productions, Benjamin Pearcy |
 | Scenic Design | Julian Crouch |
+| Scenic Designer | Julian Crouch |
 | Sound Design | Jon Weston |
+| Sound Designer | Jon Weston |
 | Wig and Hair Design | Paul Huntley |
 | assistant costume designer | Sarah Cubbage |
 | assistant lighting designer | Heather Graff |
@@ -1233,7 +1413,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Broadway+Across+America, Bruce Cohen, Dan Jinks, Edward Walson, James L Nederlander, John Domo, Rich Entertainment Group, Roy Furman, Stage Entertainment |
+| Producer | Broadway Across America/Rich Entertainment Group, Broadway+Across+America, Bruce Cohen, Dan Jinks, Edward Walson, James L Nederlander, John Domo, Rich Entertainment Group, Roy Furman, Stage Entertainment, Stage Entertainment USA, Inc. |
 | producer | Harvey Weinstein |
 | producer (in association with) | Columbia Pictures |
 
@@ -1241,14 +1421,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SPOTCo, Inc. |
 | Advertising & Interactive Marketing | SpotCo |
 | Assistant Company Manager | Katie Pope |
 | Assistant Stage Manager | Rachel Miller Davis |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | David Van+Zyll+de+Jong |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | The Hartman Group |
-| Press Representative | Colgan McNeil, Michael Hartman, Wayne Wolfe |
+| Interactive Marketing | SPOTCo, Inc. |
+| Marketing | SPOTCo, Inc. |
+| Press Representative | Colgan McNeil, Michael Hartman, The Hartman Group, Wayne Wolfe |
+| Production Manager | Aurora Productions |
 | Stage Manager | Jason Brouillard |
 | assistant company manager | Katie Pope |
 | assistant stage manager | Rachel Miller Davis |
@@ -1268,7 +1452,7 @@ No guest appearances recorded.
 | Cello | Summer Boggess |
 | Drums | Perry Cavari |
 | French Horn | David Byrd Marrow |
-| Guitar | Alec Berlin, James Hershman |
+| Guitar | Alec Berlin, James Hershman, Jim Hershman |
 | Keyboard 1 | David Gardos |
 | Keyboard 2 | Shawn Gough |
 | Percussion | Billy Miller |
@@ -1379,5 +1563,6 @@ In the present, Will prepares to confront Edward about the deed he and Josephine
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Fish (musical)](https://en.wikipedia.org/wiki/Big_Fish_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/big-fish-493988): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

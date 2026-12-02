@@ -229,8 +229,36 @@ people:
       role: "Vocal Arrangements"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Composer"
+      name: "James Quinn"
+      person_id: "52043"
+    - department: "music"
+      role: "Composer"
+      name: "Alaric Jans"
+      person_id: "pbp-alaricjans"
+    - department: "music"
+      role: "Lyricist"
+      name: "James Quinn"
+      person_id: "52043"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alaric Jans"
+      person_id: "pbp-alaricjans"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jerome Jay Dryer"
+      person_id: "54808"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Larry Hochman"
+      person_id: "64720"
     - department: "writing"
       role: "source material (based on novel)"
+      name: "John R Powers"
+      person_id: "58383"
+    - department: "writing"
+      role: "Book Writer"
       name: "John R Powers"
       person_id: "58383"
     - department: "direction"
@@ -289,6 +317,22 @@ people:
       role: "Sound Design"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Maronek"
+      person_id: "51866"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marilyn Rennagel"
+      person_id: "73870"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer"
       name: "Libby Adler Mages"
@@ -344,7 +388,7 @@ people:
       person_id: "1787"
     - role: "General Manager"
       name: "Richard Horner Associates, Ltd."
-      person_id: "pbp-richardhornerassociatesltd"
+      person_id: "ibdbp-richardhornerassociatesltd"
     - role: "Company Manager"
       name: "Bruce Birkenhead"
       person_id: "13127"
@@ -357,6 +401,15 @@ people:
     - role: "Advertising"
       name: "Scott H. Mauro"
       person_id: "pbp-scotthmauro"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "General Press Representative"
+      name: "Fred Nathan & Associates"
+      person_id: "ibdbp-frednathanassociates"
+    - role: "Advertising"
+      name: "Scott Mauro"
+      person_id: "99021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -490,10 +543,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Alaric Jans, James Quinn |
+| Lyricist | Alaric Jans, James Quinn |
 | Music Orchestrations | Jerome Jay Dryer |
+| Music orchestrated by | Jerome Jay Dryer |
 | Musical Director | Larry Hochman |
 | Musical Supervisor | Jerome Jay Dryer |
 | Vocal Arrangements | Larry Hochman |
+| Vocal arrangements by | Larry Hochman |
 | dance music arranger | Peter Larson |
 | lyricist | James Quinn |
 | musical supervisor | Jerome Jay Dryer |
@@ -515,9 +572,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | Marilyn Rennagel |
+| Lighting Designer | Marilyn Rennagel |
 | Scenic Design | James Maroneck |
+| Scenic Designer | James Maronek |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Nancy Potts |
 | lighting designer | Marilyn Rennagel |
 | scenic designer | James Maronek |
@@ -534,13 +595,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Ash  LeDonne, Scott H. Mauro |
+| Advertising | Ash  LeDonne, Scott H. Mauro, Scott Mauro |
 | Assistant Stage Manager | Carol Estey |
 | Casting | Alan Coleridge, Professional Casting Associates |
 | Company Manager | Bruce Birkenhead |
 | General Manager | Richard Horner Associates, Ltd. |
-| General Press Representative | Fred Nathan &amp; Associates |
-| Production Stage Manager | Mortimer V Halpern |
+| General Press Representative | Fred Nathan & Associates, Fred Nathan &amp; Associates |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Mitchell Lemsky |
 | advertising | Scott Mauro |
 | assistant stage manager | Carol Estey |
@@ -604,3 +665,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Do Black Patent Leather Shoes Really Reflect Up?](https://en.wikipedia.org/wiki/Do_Black_Patent_Leather_Shoes_Really_Reflect_Up%3F) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/do-black-patent-leather-shoes-really-reflect-up-4174): opening-night credits, orchestra and understudies.

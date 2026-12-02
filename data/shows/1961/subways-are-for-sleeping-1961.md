@@ -509,10 +509,34 @@ people:
       role: "Music Orchestrations"
       name: "Philip J Lang"
       person_id: "89751"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "source material (suggested by book)"
       name: "Edmund G Love"
       person_id: "27300"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "associate choreographer"
       name: "Marc Breaux"
@@ -553,6 +577,18 @@ people:
       role: "Costume Design"
       name: "Freddy Wittop"
       person_id: "36774"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -624,6 +660,12 @@ people:
     - role: "Stage Manager"
       name: "Warren Brown"
       person_id: "109476"
+    - role: "Press Representative"
+      name: "Lila Glaser"
+      person_id: "67196"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -862,7 +904,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
+| Lyricist | Adolph Green, Betty Comden |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Milton Rosenstock |
 | composer | Jule Styne |
 | dance music arranger | Peter Howard |
@@ -886,8 +931,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Freddy Wittop |
 
 ## Producing and Management
@@ -901,13 +949,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Lawrence Pool |
 | Casting | Michael Shurtleff |
 | Company Manager | Vince McKnight |
 | General Manager | Jack Schlissel |
 | General Press Representative | Harvey B Sabinson |
-| Press Representative | Lila Glaser King |
+| Press Representative | Lila Glaser, Lila Glaser King |
 | Production Stage Manager | Howard Whitfield, Joe Calvan |
 | Stage Manager | Joe Calvan, Warren Brown |
 | advertising | Fred Golden |
@@ -983,4 +1031,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Subways Are for Sleeping](https://en.wikipedia.org/wiki/Subways_Are_for_Sleeping) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/subways-are-for-sleeping-st-james-theatre-vault-0000004203): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/subways-are-for-sleeping-2910): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

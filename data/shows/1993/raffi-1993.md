@@ -193,6 +193,18 @@ people:
       role: "Director"
       name: "Milton Lage"
       person_id: "pbp-miltonlage"
+    - department: "direction"
+      role: "Director, Video"
+      name: "Milton Lage"
+      person_id: "pbp-miltonlage"
+    - department: "direction"
+      role: "Communications Director"
+      name: "Marian Rivman"
+      person_id: "ibdbp-marianrivman"
+    - department: "direction"
+      role: "Staging Supervision"
+      name: "A.J. Rocchio"
+      person_id: "ibdbp-ajrocchio"
     - department: "design"
       role: "lighting designer"
       name: "Alan Adelman"
@@ -217,6 +229,18 @@ people:
       role: "Lighting Design"
       name: "Alan Adelman"
       person_id: "1742"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Yeck"
+      person_id: "58873"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Sue Crystal"
+      person_id: "101914"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Alan Adelman"
+      person_id: "1742"
   producers:
     - role: "producer"
       name: "Lee Moskof"
@@ -233,6 +257,12 @@ people:
     - role: "Producer"
       name: "Lee Moskof"
       person_id: "65686"
+    - role: "Producer, Video"
+      name: "John Love"
+      person_id: "pbp-johnlove"
+    - role: "Producer, Video"
+      name: "New Vision Communications"
+      person_id: "pbp-newvisioncommunications"
   crew:
     - role: "Broadway General Manager"
       name: "Peter T Kulok"
@@ -240,6 +270,15 @@ people:
     - role: "General Manager, Troubadour Records"
       name: "Lynne Partridge"
       person_id: "pbp-lynnepartridge"
+    - role: "Broadway General Manager"
+      name: "Peter Kulok"
+      person_id: "ibdbp-peterkulok"
+    - role: "Concert Tour Stage Manager"
+      name: "Mick Hatherley"
+      person_id: "ibdbp-mickhatherley"
+    - role: "Concert Tour Stage Manager"
+      name: "Paul Way"
+      person_id: "ibdbp-paulway"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -368,7 +407,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Communications Director | Marian Rivman |
 | Director | Milton Lage, Philip Adelman |
+| Director, Video | Milton Lage |
+| Staging Supervision | A.J. Rocchio |
 | director | Philip Adelman |
 
 ## Design
@@ -376,8 +418,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Sue Crystal |
+| Costume Designer | Sue Crystal |
 | Lighting Design | Alan Adelman |
+| Lighting Designer | Alan Adelman |
 | Scenic Design | John Yeck |
+| Scenic Designer | John Yeck |
 | costume designer | Sue Crystal |
 | lighting designer | Alan Adelman |
 | scenic designer | John Yeck |
@@ -388,13 +433,15 @@ No music credits recorded.
 | --- | --- |
 | Executive Producer, Video and Album | Phil Ramone |
 | Producer | John Love, Lee Moskof, New Vision Communications |
+| Producer, Video | John Love, New Vision Communications |
 | producer | Lee Moskof |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Broadway General Manager | Peter T Kulok |
+| Broadway General Manager | Peter Kulok, Peter T Kulok |
+| Concert Tour Stage Manager | Mick Hatherley, Paul Way |
 | General Manager, Troubadour Records | Lynne Partridge |
 
 ## Orchestra
@@ -444,3 +491,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/raffi-4712): opening-night credits, orchestra and understudies.

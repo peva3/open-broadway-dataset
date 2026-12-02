@@ -528,6 +528,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Sour Kangaroo"
+      performer: "Monique Midgette"
+      person_id: "81679"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -575,6 +581,18 @@ people:
       role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stephen Flaherty"
+      person_id: "101263"
     - department: "writing"
       role: "source material (based on material)"
       name: "Seuss"
@@ -583,6 +601,14 @@ people:
       role: "source material (original author)"
       name: "Theodor Seuss Geisel"
       person_id: "104095"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
     - department: "direction"
       role: "associate choreographer"
       name: "Joey Pizzi"
@@ -619,6 +645,10 @@ people:
       role: "Director"
       name: "Frank Galati"
       person_id: "35473"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Robert Ashford"
+      person_id: "93704"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -723,6 +753,42 @@ people:
       role: "Assistant Lighting Design"
       name: "Daniel L. Walker"
       person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Uncredited Scenic Design by"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel Walker"
+      person_id: "pbp-danielwalker"
+    - department: "design"
+      role: "Scenic Design Coordinator"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Richard Swan"
+      person_id: "93184"
   producers:
     - role: "executive producer"
       name: "Alecia Parker"
@@ -748,6 +814,15 @@ people:
     - role: "Executive Producer"
       name: "Alecia Parker"
       person_id: "2406"
+    - role: "Producer"
+      name: "SFX Theatrical Group"
+      person_id: "97725"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
+    - role: "Producer"
+      name: "Universal Studios"
+      person_id: "ibdbp-universalstudios"
   crew:
     - role: "general manager"
       name: "Alan Wasser Associates"
@@ -821,6 +896,9 @@ people:
     - role: "Associate Company Manager"
       name: "Thomas Schlenk"
       person_id: "104743"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
   orchestra:
     - instrument: "percussion"
       performer: "Charles Descarfino"
@@ -1205,10 +1283,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1317,6 +1395,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mayzie LaBird | Sara Gettelfinger | Understudy/Swing |
 | Sour Kangaroo | Catrice Joseph | Understudy/Swing |
 | Sour Kangaroo | Monique L Midgette | Understudy/Swing |
+| Sour Kangaroo | Monique Midgette | Understudy/Swing |
 | Swing; Bird Girl; Cat's Helper; Gertrude McFuzz; Marshal of the Court | Jenny Hill | Understudy/Swing |
 | Swing; Bird Girl; Cat's Helper; Marshal of the Court | Michelle Kittrell | Understudy/Swing |
 | Swing; Cat's Helper; General Genghis Kahn Schmitz; Judge Yertle the Turtle; The Grinch; Wickersham Brother | David Lowenstein | Understudy/Swing |
@@ -1340,10 +1419,13 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Philip Fortenberry |
 | Associate Conductor | Steve Marzullo |
+| Composer | Stephen Flaherty |
 | Conductor | David Holcenberg |
+| Lyricist | Lynn Ahrens |
 | Musical Director | David Holcenberg |
 | Orchestrator | Doug Besterman |
 | Vocal Arrangements | Stephen Flaherty |
+| Vocal arrangements by | Stephen Flaherty |
 | associate conductor | Steve Marzullo |
 | conductor | David Holcenberg |
 | dance music arranger | David Chase |
@@ -1354,7 +1436,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Choreographer | Joey Pizzi, Rob Ashford |
+| Associate Choreographer | Joey Pizzi, Rob Ashford, Robert Ashford |
 | Associate Director | Stafford Arima |
 | Choreographer | Kathleen Marshall |
 | Director | Frank Galati |
@@ -1368,16 +1450,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Catherine Carroll, Cory Ching, Patrick Wiley |
-| Assistant Lighting Design | Daniel L. Walker, Jeffrey Whitsett |
+| Assistant Lighting Design | Daniel L. Walker, Daniel Walker, Jeffrey Whitsett |
 | Assistant Scenic Design | N Joseph DeTullio |
+| Assistant to the Lighting Designer | Richard Swan |
 | Associate Costume Design | Scott Traugott |
 | Associate Scenic Design | Larry Gruber |
 | Associate Sound Design | Peter Hylenski |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
 | Hair Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Eugene Lee |
+| Scenic Design Coordinator | Larry Gruber |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Jonathan Deans |
+| Sound Designer | Jonathan Deans |
+| Uncredited Scenic Design by | Tony Walton |
 | Wig Design | Paul Huntley |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Jeffrey Whitsett |
@@ -1396,7 +1486,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Alecia Parker, Gary Gunas |
-| Producer | Barry &amp; Fran Weissler, Clear Channel Entertainment, Universal Theatrical Group |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler, Clear Channel Entertainment, SFX Theatrical Group, Universal Studios, Universal Theatrical Group |
 | executive producer | Alecia Parker |
 | producer | Fran Weissler |
 | producer (in association with) | Michael Watt |
@@ -1411,7 +1501,7 @@ No guest appearances recorded.
 | Company Manager | Lizbeth Cone |
 | General Manager | Alan Wasser Associates |
 | General Press Representative | Barlow Hartman |
-| Press Representative | Ash Curtis, John Barlow, Michael Hartman |
+| Press Representative | Ash Curtis, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Manager | Hillary Blanken, John H. Paull, III, Juniper Street Productions |
 | Stage Manager | Andrew Fenton, Joshua Halperin, Kenneth J McGee |
 | associate company manager | Thomas Schlenk |
@@ -1529,6 +1619,7 @@ This synopsis describes the tour version of the show, currently being licensed a
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seussical](https://en.wikipedia.org/wiki/Seussical) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/seussical-12571): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

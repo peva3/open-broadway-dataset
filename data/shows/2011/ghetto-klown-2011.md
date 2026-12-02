@@ -45,6 +45,10 @@ people:
       role: "playwright"
       name: "John Leguizamo"
       person_id: "57967"
+    - department: "writing"
+      role: "Writer"
+      name: "John Leguizamo"
+      person_id: "57967"
     - department: "direction"
       role: "director"
       name: "Fisher Stevens"
@@ -129,6 +133,34 @@ people:
       role: "Costume Design"
       name: "Young-Ah Kim"
       person_id: "pbp-youngahkim"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Happy Massee"
+      person_id: "43146"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Aaron Gonzalez"
+      person_id: "475"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter Hoerburger"
+      person_id: "89225"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Megan Henninger"
+      person_id: "77960"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Eric T Sutton"
+      person_id: "31263"
   producers:
     - role: "executive producer"
       name: "Arnold Engelman"
@@ -212,6 +244,12 @@ people:
     - role: "Advertising"
       name: "Neil Turton"
       person_id: "84172"
+    - role: "Publicity"
+      name: "Creative Link"
+      person_id: "ibdbp-creativelink"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -460,15 +498,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Design | Eric T Sutton |
 | Assistant Projection Designer | Eric T Sutton |
+| Assistant Sound Design | Megan Henninger |
 | Assistant Sound Designer | Megan Henninger |
+| Associate Lighting Design | Peter Hoerburger |
 | Associate Lighting Designer | Peter Hoerburger |
 | Costume Design | Young-Ah Kim |
 | Lighting Design | Jen Schriever |
+| Lighting Designer | Jennifer Schriever |
 | Projection Consultant | Christopher Cronin |
 | Projection Design | Aaron Gonzalez |
+| Projection Designer | Aaron Gonzalez |
 | Scenic Design | Happy Massee |
+| Scenic Designer | Happy Massee |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | assistant projection designer | Eric T Sutton |
 | assistant sound designer | Megan Henninger |
 | associate lighting designer | Peter Hoerburger |
@@ -495,11 +540,11 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Neil Turton |
 | Company Manager | John E Gendron |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Online Marketing | Bay+Bridge+Productions |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Kelly Guiod |
 | Production Stage Manager | Arabella Powell |
-| Publicity | Blanca Lasalle |
+| Publicity | Blanca Lasalle, Creative Link |
 | Stage Manager | Chelsea Antrim |
 | advertising | Neil Turton |
 | company manager | John E Gendron |
@@ -580,5 +625,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ghetto-klown-489556): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

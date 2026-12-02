@@ -101,6 +101,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "sound designer"
       name: "Fitz Patton"
@@ -123,6 +127,18 @@ people:
       person_id: "79566"
     - department: "design"
       role: "Sound Design"
+      name: "Fitz Patton"
+      person_id: "33792"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robin L McGee"
+      person_id: "95148"
+    - department: "design"
+      role: "Sound Designer"
       name: "Fitz Patton"
       person_id: "33792"
   producers:
@@ -187,6 +203,18 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Marketing Consultant"
+      name: "Hugh Hysell Communications"
+      person_id: "47681"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -369,6 +397,7 @@ No music credits recorded.
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Casting Director | Jim Carnahan |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Development | Jeffory Lawson |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
@@ -383,8 +412,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robin L McGee |
+| Costume Designer | Robin L McGee |
 | Lighting Design | Mike Baldassari |
+| Lighting Designer | Mike Baldassari |
 | Sound Design | Fitz Patton |
+| Sound Designer | Fitz Patton |
 | costume designer | Robin L McGee |
 | lighting designer | Mike Baldassari |
 | sound designer | Fitz Patton |
@@ -404,11 +436,12 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Eliran Murphy Group |
 | General Manager | Catharine Guiher |
-| General Press Representative | Aperture Public Relations |
-| Marketing Consultant | HHC Marketing |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Marketing Consultant | HHC Marketing, Hugh Hysell Communications |
+| Press Associate | Dennis Crowley |
 | Press Representative | Adrian Bryan Brown, Dennis Crowley, Kara Greenberg, Matt Polk |
 | Production Stage Manager | Jay Adler |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | general manager | Catharine Guiher |
 | general press representative | Boneau  Bryan Brown |
 | marketing consultant | Hugh Hysell Communications |
@@ -477,4 +510,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/as-long-as-we-both-shall-laugh-american-airlines-theatre-vault-0000010385): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/as-long-as-we-both-shall-laugh-13489): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -311,12 +311,20 @@ people:
       role: "composer"
       name: "Paul James Prendergast"
       person_id: "87721"
+    - department: "music"
+      role: "Composer"
+      name: "Paul James Prendergast"
+      person_id: "87721"
     - department: "writing"
       role: "playwright"
       name: "Robert Schenkkan"
       person_id: "94784"
     - department: "writing"
       role: "Playwright"
+      name: "Robert Schenkkan"
+      person_id: "94784"
+    - department: "writing"
+      role: "Writer"
       name: "Robert Schenkkan"
       person_id: "94784"
     - department: "direction"
@@ -407,6 +415,50 @@ people:
       role: "Associate Projections Designer"
       name: "Ruey Horng Sun"
       person_id: "pbp-rueyhorngsun"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul James Prendergast"
+      person_id: "87721"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Victoria Sagady"
+      person_id: "107312"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Justin West"
+      person_id: "pbp-justinwest"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sydney Gallas"
+      person_id: "pbp-sydneygallas"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Aaron Porter"
+      person_id: "pbp-aaronporter"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Javier Ameijerias"
+      person_id: "ibdbp-javierameijerias"
   producers:
     - role: "Producer"
       name: "Jeffrey Richards"
@@ -459,6 +511,15 @@ people:
     - role: "Associate Producer"
       name: "Haley McIntosh"
       person_id: "pbp-haleymcintosh"
+    - role: "Producer"
+      name: "Gabrielle Palitz/Cheryl Wiesenfeld"
+      person_id: "ibdbp-gabriellepalitzcherylwiesenfeld"
+    - role: "Producer"
+      name: "Mark Pigott KBE"
+      person_id: "ibdbp-markpigottkbe"
+    - role: "Producer"
+      name: "Franklin Theatrical Group"
+      person_id: "ibdbp-franklintheatricalgroup"
   crew:
     - role: "Casting"
       name: "Daniel Swee"
@@ -499,6 +560,15 @@ people:
     - role: "Digital Marketing"
       name: "AKA"
       person_id: "pbp-aka"
+    - role: "General Manager"
+      name: "RCI Theatricals"
+      person_id: "90812"
+    - role: "Casting"
+      name: "Daniel Swee, C.S.A."
+      person_id: "ibdbp-danielsweecsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -734,6 +804,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Paul James Prendergast |
 | composer | Paul James Prendergast |
 
 ## Direction and Choreography
@@ -750,17 +821,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Javier Ameijerias |
 | Assistant Scenic Designer | Javier Amerijerias |
+| Associate Costume Design | Sydney Gallas |
 | Associate Costume Designer | Sydney Gallas |
+| Associate Lighting Design | Aaron Porter |
 | Associate Lighting Designer | Aaron Porter |
 | Associate Projections Designer | Ruey Horng Sun |
+| Associate Scenic Design | Justin West |
 | Associate Scenic Designer | Justin West |
 | Costume Design | Linda Cho |
+| Costume Designer | Linda Cho |
 | Hair and Wig Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lighting Design | David Weiner |
+| Lighting Designer | David Weiner |
 | Projection Design | Victoria Sagady |
+| Projection Designer | Victoria Sagady |
 | Scenic Design | David Korins |
+| Scenic Designer | David Korins |
 | Sound Design | Marc Salzberg, Paul James Prendergast |
+| Sound Designer | Marc Salzberg, Paul James Prendergast |
 | costume designer | Linda Cho |
 | lighting designer | David Weiner |
 | projection designer | Victoria Sagady |
@@ -771,7 +852,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Haley McIntosh |
-| Producer | Cynthia Stroum, DeRoy-Schmookler Productions, Franklin Theatrical, Jacob Soroken Porter, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian/Judith Manocherian, Lincoln Center Theater, Louise L. Gund, Marianne Mills, Mark Pigott KBE. KStJ, Palitz Wiesenfeld Productions, Rebecca Gold, ShadowCatcher Entertainment, Stephanie P McClelland, Ted Snowdon |
+| Producer | Cynthia Stroum, DeRoy-Schmookler Productions, Franklin Theatrical, Franklin Theatrical Group, Gabrielle Palitz/Cheryl Wiesenfeld, Jacob Soroken Porter, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian/Judith Manocherian, Lincoln Center Theater, Louise L. Gund, Marianne Mills, Mark Pigott KBE, Mark Pigott KBE. KStJ, Palitz Wiesenfeld Productions, Rebecca Gold, ShadowCatcher Entertainment, Stephanie P McClelland, Ted Snowdon |
 
 ## Stage Crew
 
@@ -780,12 +861,13 @@ No guest appearances recorded.
 | Advertising | AKA |
 | Assistant Company Manager | Annie Schroeder |
 | Assistant Stage Manager | Lisa Ann Chernoff |
-| Casting | Daniel Swee |
+| Casting | Daniel Swee, Daniel Swee, C.S.A. |
 | Casting Associate | Camille Hickman |
 | Company Manager | Michael Altbaum |
 | Digital Marketing | AKA |
+| General Manager | RCI Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk |
+| Press Representative | Jeffrey Fauver, Lauren Duffy, Lauren Murphy, Matt Polk, Polk  Co |
 | Production Stage Manager | Jennifer Rae Moore |
 
 ## Orchestra
@@ -852,5 +934,6 @@ The successor to Schenkkan's Tony Award winning play All The Way. In the years f
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great Society](https://en.wikipedia.org/wiki/The_Great_Society) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-great-societyvivian-beaumont-theater-2019-2020): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-great-society-523220): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

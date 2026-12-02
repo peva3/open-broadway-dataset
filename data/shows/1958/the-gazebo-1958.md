@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Thorpe"
+      performer: "Ralph Chambers"
+      person_id: "91029"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Elliott Nash"
       performer: "Edward Andrews"
@@ -205,6 +212,22 @@ people:
       role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "Frederick Brisson"
@@ -375,6 +398,7 @@ No pre-Broadway engagement recorded.
 | Jenkins | Leon Janney |
 | Louie | Don Grusso |
 | Mathilda | Jane Rose |
+| Mr. Thorpe | Ralph Chambers |
 | Mr. Thorpe | Ralph W Chambers |
 | Mrs. Chandler | Ruth Gillette |
 | Nell Nash | Jayne Meadows |
@@ -421,8 +445,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Will Steven Armstrong |
+| Associate Scenic Design | John Harvey |
 | Costume Design | Virginia Volland |
+| Costume Designer | Virginia Volland |
 | Lighting Design | Jo Mielziner |
+| Lighting Designer | Jo Mielziner |
 | associate scenic designer | John Harvey |
 | costume designer | Virginia Volland |
 | production designer | Jo Mielziner |
@@ -497,3 +525,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gazebo (play)](https://en.wikipedia.org/wiki/The_Gazebo_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-gazebo-2726): opening-night credits, orchestra and understudies.

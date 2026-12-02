@@ -340,6 +340,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Firs, Gayev, Leonid Andreyevich"
+      performer: "Maury Cooper"
+      person_id: "77272"
+      covers: null
+      start: null
+      end: null
+    - character: "Trofimov, Petr Sergeyevich"
+      performer: "Jon DeVries"
+      person_id: "59024"
+      covers: null
+      start: null
+      end: null
+    - character: "Sharlotta Ivanovna"
+      performer: "Elizabeth Franz"
+      person_id: "29570"
+      covers: null
+      start: null
+      end: null
+    - character: "Yasha"
+      performer: "Jim Siering"
+      person_id: "55557"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -353,6 +377,10 @@ people:
       person_id: "62679"
     - department: "music"
       role: "Incidental Music"
+      name: "Elizabeth Swados"
+      person_id: "29770"
+    - department: "music"
+      role: "Incidental music by"
       name: "Elizabeth Swados"
       person_id: "29770"
     - department: "writing"
@@ -395,6 +423,22 @@ people:
       role: "Hair Design"
       name: "J Roy Helland"
       person_id: "49744"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jennifer Tipton"
+      person_id: "54612"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -408,6 +452,9 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -457,6 +504,9 @@ people:
     - role: "Advertising"
       name: "Case &amp; McGrath"
       person_id: "pbp-caseampmcgrath"
+    - role: "Advertising"
+      name: "Case  McGrath"
+      person_id: "15228"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -708,10 +758,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -790,16 +840,20 @@ Roles are alphabetical; the source does not preserve billing order.
 | Anya; Dunyasha | Christine Estabrook | Understudy/Swing |
 | Anya; Dunyasha | Roxanne Hart | Understudy/Swing |
 | Epikhodov, Semen Panteleevich; Lopakhin, Ermolai Alekseevich; Epikhodov, Semen Panteleevich | Gerry Bamman | Understudy/Swing |
+| Firs, Gayev, Leonid Andreyevich | Maury Cooper | Understudy/Swing |
 | Firs; Gayev, Leonid Andreyevich | William Robertson | Understudy/Swing |
 | Passerby | C S Hayward | Understudy/Swing |
 | Ranevskaya, Lyubov Andreevna | Jacqueline Brookes | Understudy/Swing |
+| Sharlotta Ivanovna | Elizabeth Franz | Understudy/Swing |
 | Sharlotta Ivanovna | Ruby Holbrook | Understudy/Swing |
 | Simeonov-Pishchik, Boris Borisovich | William Duff Griffin | Understudy/Swing |
 | Stationmaster | Bernard Duffy | Understudy/Swing |
+| Trofimov, Petr Sergeyevich | Jon DeVries | Understudy/Swing |
 | Trofimov, Petr Sergeyevich | Peter Philips | Understudy/Swing |
 | Varya | Suzanne Collins | Understudy/Swing |
 | Varya | Gloria Maddox | Understudy/Swing |
 | Yasha | Bruce McGill | Understudy/Swing |
+| Yasha | Jim Siering | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -814,6 +868,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Elizabeth Swados |
+| Incidental music by | Elizabeth Swados |
 | composer (incidental music) | Elizabeth Swados |
 | dance music arranger | Kathryn Posin |
 
@@ -829,9 +884,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Santo Loquasto |
+| Costume Designer | Santo Loquasto |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Jennifer Tipton |
+| Lighting Designer | Jennifer Tipton |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Santo Loquasto |
 | hair designer | J Roy Helland |
 | lighting designer | Jennifer Tipton |
@@ -841,7 +900,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Bernard Gersten |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -849,7 +908,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Case &amp; McGrath |
+| Advertising | Case  McGrath, Case &amp; McGrath |
 | NYSF Casting | Rosemarie Tichler |
 | NYSF General Manager | Robert Kamlot |
 | NYSF General Press Representative | Merle Debuskey |
@@ -936,5 +995,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-cherry-orchard-3896): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

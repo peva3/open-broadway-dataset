@@ -294,6 +294,14 @@ people:
       role: "Choreographer"
       name: "Lorena Yácono"
       person_id: "68550"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nélida"
+      person_id: "pbp-nelida"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Nelson"
+      person_id: "82426"
     - department: "design"
       role: "sound designer"
       name: "Gastón Brisky"
@@ -314,6 +322,18 @@ people:
       role: "Make-Up Design"
       name: "Jean Luc Don Vito"
       person_id: "53833"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jean Luc Don Vito"
+      person_id: "53833"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gastón Brisky"
+      person_id: "37804"
   producers:
     - role: "producer"
       name: "DG Producciones"
@@ -342,6 +362,18 @@ people:
     - role: "Associate Producer"
       name: "Phil Ernst"
       person_id: "89568"
+    - role: "Producer"
+      name: "DG Producciones"
+      person_id: "20403"
+    - role: "Producer"
+      name: "Daniel Grinbank"
+      person_id: "pbp-danielgrinbank"
+    - role: "Producer"
+      name: "Fernando Moya"
+      person_id: "33711"
+    - role: "Producer"
+      name: "Isabel Chapur"
+      person_id: "pbp-isabelchapur"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -372,7 +404,7 @@ people:
       person_id: "pbp-jenkellener"
     - role: "Press Representative"
       name: "James Sapp"
-      person_id: "pbp-jamessapp"
+      person_id: "ibdbp-jamessapp"
     - role: "Marketing and Promotions"
       name: "Bravo Group"
       person_id: "pbp-bravogroup"
@@ -382,6 +414,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Nina Lannan Associates"
+      person_id: "pbp-ninalannanassociates"
+    - role: "General Manager"
+      name: "Devin M Keudell"
+      person_id: "23203"
+    - role: "Production Stage Manager"
+      name: "Roberto Antier"
+      person_id: "95092"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "piano"
       performer: "Christian Zárate"
@@ -438,6 +482,10 @@ people:
     - instrument: "Violin"
       performer: "Raúl Di Renzo"
       person_id: "pbp-rauldirenzo"
+      chair: null
+    - instrument: "Violincello"
+      performer: "Dino Quarleri"
+      person_id: "23617"
       chair: null
   replacements: []
   guest_appearances: []
@@ -643,7 +691,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Alicia Monti, Antonio Cervila Jr., Carlos Bórquez, Carlos Copello, Elsa María Mayoral, Guillermina Quiroga, Héctor Mayoral, Inés Bórquez, Johana Copes, Lorena Yácono, Luis Pereyra, Norma Pereyra, Roberto Herrera, Vanina Bilous |
+| Choreographer | Alicia Monti, Antonio Cervila Jr., Carlos Bórquez, Carlos Copello, Elsa María Mayoral, Guillermina Quiroga, Héctor Mayoral, Inés Bórquez, Johana Copes, Lorena Yácono, Luis Pereyra, Nelson, Norma Pereyra, Nélida, Roberto Herrera, Vanina Bilous |
 | Choreographic Conception | Claudio Segovia |
 | Director | Claudio Segovia, Hector Orezzoli |
 | choreographer | Lorena Yácono |
@@ -653,8 +701,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Jean Luc Don Vito |
+| Hair Designer | Jean Luc Don Vito |
 | Make-Up Design | Jean Luc Don Vito |
+| Make-up Designer | Jean Luc Don Vito |
 | Sound Design | Gastón Brisky |
+| Sound Designer | Gastón Brisky |
 | make-up designer | Jean Luc Don Vito |
 | sound designer | Gastón Brisky |
 
@@ -664,7 +715,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Phil Ernst |
 | Executive Producer | Daniel Grinbank, Fernando Moya, Isabel Chapur |
-| Producer | Claudio Segovia, DG Productions |
+| Producer | Claudio Segovia, DG Producciones, DG Productions, Daniel Grinbank, Fernando Moya, Isabel Chapur |
 | associate producer | Phil Ernst |
 | executive producer | Fernando Moya |
 | producer | DG Producciones |
@@ -675,10 +726,12 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Serino Coyne |
 | Associate General Manager | Amy Jacobs |
+| General Manager | Devin M Keudell, Nina Lannan Associates |
 | General Press Representative | Aperture Public Relations |
 | Marketing and Promotions | Bravo Group, The Walton Group |
-| Press Representative | Brian Rubin, Chris Boneau, James Sapp, Jen Kellener |
+| Press Representative | Boneau  Bryan Brown, Brian Rubin, Chris Boneau, James Sapp, Jen Kellener |
 | Production Company Manager | Roberto Antier |
+| Production Stage Manager | Roberto Antier |
 | general manager | Devin M Keudell |
 | press representative | Boneau  Bryan Brown |
 | production stage manager | Roberto Antier |
@@ -692,6 +745,7 @@ No guest appearances recorded.
 | Contrabass | Enrique Guerra |
 | Piano | Christian Zárate, Osvaldo Berlingieri |
 | Violin | Gustavo Roberto Mulé, Leonardo Suarez+Paz, Pablo Agri, Pablo Aznarez, Raúl Di Renzo, Walter Sebastián Prusac |
+| Violincello | Dino Quarleri |
 | piano | Christian Zárate |
 | violin | Leonardo Suarez+Paz |
 | violincello | Dino Quarleri |
@@ -762,5 +816,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tango Argentino (musical)](https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/tango-argentino-george-gershwin-theatre-vault-0000011025): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tango-argentino-12499): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

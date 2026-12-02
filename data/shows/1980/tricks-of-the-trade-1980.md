@@ -96,6 +96,10 @@ people:
       role: "Incidental Music"
       name: "Charles Fox"
       person_id: "16300"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charles Fox"
+      person_id: "16300"
     - department: "writing"
       role: "playwright"
       name: "Sidney Michaels"
@@ -134,6 +138,22 @@ people:
       person_id: "2293"
     - department: "design"
       role: "Sound Design"
+      name: "Peter Berger"
+      person_id: "89026"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Dohanos"
+      person_id: "89112"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Dohanos"
+      person_id: "89112"
+    - department: "design"
+      role: "Sound Designer"
       name: "Peter Berger"
       person_id: "89026"
   producers:
@@ -201,6 +221,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Company Manager"
+      name: "Sally Campbell"
+      person_id: "97899"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -311,6 +334,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Charles Fox |
+| Incidental music by | Charles Fox |
 | composer (incidental music) | Charles Fox |
 
 ## Direction and Choreography
@@ -324,9 +348,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Albert Wolsky |
+| Costume Designer | Albert Wolsky |
 | Lighting Design | Peter Dohanos |
+| Lighting Designer | Peter Dohanos |
 | Scenic Design | Peter Dohanos |
+| Scenic Designer | Peter Dohanos |
 | Sound Design | Peter Berger |
+| Sound Designer | Peter Berger |
 | costume designer | Albert Wolsky |
 | lighting designer | Peter Dohanos |
 | sound designer | Peter Berger |
@@ -346,7 +374,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
 | Casting Consultant | Lynn Kressel |
-| Company Manager | Sally Campbell Morse |
+| Company Manager | Sally Campbell, Sally Campbell Morse |
 | General Manager | Paul Libin |
 | General Press Representative | Merle Debuskey |
 | Press Representative | Leo Stern |
@@ -405,3 +433,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/tricks-of-the-trade-4073): opening-night credits, orchestra and understudies.

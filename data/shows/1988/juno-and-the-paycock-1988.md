@@ -161,6 +161,10 @@ people:
       role: "Incidental Music"
       name: "Jim Doherty"
       person_id: "55472"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jim Doherty"
+      person_id: "55472"
     - department: "writing"
       role: "Writer"
       name: "Sean O'Casey"
@@ -203,6 +207,18 @@ people:
       person_id: "19518"
     - department: "design"
       role: "Lighting Design"
+      name: "Rupert Murray"
+      person_id: "96889"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frank Hallinan Flood"
+      person_id: "35529"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Consolata Boyle"
+      person_id: "19518"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Rupert Murray"
       person_id: "96889"
   producers:
@@ -267,6 +283,12 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Circle in the Square Senior Press Agent"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - role: "Circle in the Square Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -443,6 +465,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jim Doherty |
+| Incidental music by | Jim Doherty |
 | composer (incidental music) | Jim Doherty |
 
 ## Direction and Choreography
@@ -459,8 +482,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Consolata Boyle |
+| Costume Designer | Consolata Boyle |
 | Lighting Design | Rupert Murray |
+| Lighting Designer | Rupert Murray |
 | Scenic Design | Frank Hallinan Flood |
+| Scenic Designer | Frank Hallinan Flood |
 | costume designer | Consolata Boyle |
 | lighting designer | Rupert Murray |
 | scenic designer | Frank Hallinan Flood |
@@ -480,6 +506,8 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | The Golden Group |
 | Associate General Manager | Patricia Berry |
+| Circle in the Square Press Representative | Leo Stern |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
 | Company Manager | Susan Elrod |
 | General Manager | George Elmer |
 | Press Representative | Leo Stern |
@@ -560,5 +588,6 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Juno and the Paycock](https://en.wikipedia.org/wiki/Juno_and_the_Paycock) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/juno-and-the-paycock-4511): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

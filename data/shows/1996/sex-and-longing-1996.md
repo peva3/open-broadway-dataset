@@ -235,6 +235,22 @@ people:
       role: "Assistant Sound Design"
       name: "Alan Rowand"
       person_id: "pbp-alanrowand"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -505,10 +521,14 @@ No music credits recorded.
 | Assistant Sound Design | Alan Rowand |
 | Associate Scenic Design | David Kutos |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Projections | Bo G Eriksson |
 | Scenic Design | John Arnone |
+| Scenic Designer | John Arnone |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Susan Hilferty |
 | lighting designer | Brian MacDevitt |
 | scenic designer | John Arnone |
@@ -605,5 +625,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sex-and-longing-4799): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

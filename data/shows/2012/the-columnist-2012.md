@@ -134,6 +134,10 @@ people:
       role: "Playwright"
       name: "David Auburn"
       person_id: "21509"
+    - department: "writing"
+      role: "Writer"
+      name: "David Auburn"
+      person_id: "21509"
     - department: "direction"
       role: "director"
       name: "Daniel Sullivan"
@@ -218,6 +222,54 @@ people:
       role: "Assistant Projection Designer"
       name: "Ido Levran"
       person_id: "pbp-idolevran"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Rocco DiSanti"
+      person_id: "95225"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Barry Berger"
+      person_id: "pbp-barryberger"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Chloe Chapin"
+      person_id: "17645"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Alex Neumann"
+      person_id: "2527"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Ido Levran"
+      person_id: "pbp-idolevran"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -283,6 +335,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "MTC Company Manager"
+      name: "Erin Moeller"
+      person_id: "31384"
+    - role: "MTC Associate General Manager"
+      name: "Lindsey Brooks Sag"
+      person_id: "ibdbp-lindseybrookssag"
+    - role: "Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -440,10 +513,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -530,18 +603,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Chloe Chapin |
 | Assistant Costume Designer | Chloe Chapin |
+| Assistant Lighting Design | Nick Solyom |
 | Assistant Lighting Designer | Nick Solyom |
+| Assistant Projection Design | Ido Levran |
 | Assistant Projection Designer | Ido Levran |
+| Assistant Scenic Design | Kacie Hultgren |
 | Assistant Set Designer | Kacie Hultgren |
+| Assistant Sound Design | Alex Neumann |
 | Assistant Sound Designer | Alex Neumann |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles G LaPointe |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Barry Berger |
+| Make-up Designer | Barry Berger |
 | Original Music & Sound Design | John Gromada |
 | Projection Design | Rocco DiSanti |
+| Projection Designer | Rocco DiSanti |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
+| Sound Designer | John Gromada |
 
 ## Producing and Management
 
@@ -557,16 +642,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Melcap Casting |
 | Company Manager | Erin Moeller |
 | General Press Representative | Aperture Public Relations |
-| MTC Associate General Manager | Lindsey Sag |
+| MTC Associate General Manager | Lindsey Brooks Sag, Lindsey Sag |
 | MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC Company Manager | Erin Moeller |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Joshua Helman |
-| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
-| Production Stage Manager | Jane Grey-Jones |
+| Press Associate | Christine Olver |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Christine Olver, Emily Meagher |
+| Production Manager | Joshua Helman |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
 | Stage Manager | Denise Yaney |
 | press representative | Boneau  Bryan Brown |
 
@@ -629,6 +717,7 @@ Set between 1954 and 1968, American journalist Joseph Alsop finds his relevance 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Columnist (play)](https://en.wikipedia.org/wiki/The_Columnist_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-columnist-490405): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

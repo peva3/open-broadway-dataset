@@ -1307,6 +1307,462 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Joan Barber"
+      person_id: "55818"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Anna McNeely"
+      person_id: "5645"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Sarah Solie Shannon"
+      person_id: "98804"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John D Baker"
+      person_id: "57204"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mindy Cooper"
+      person_id: "80227"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Joseph Favalora"
+      person_id: "pbp-josephfavalora"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Barbara Folts"
+      person_id: "8219"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Teri Furr"
+      person_id: "103469"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Hoebee"
+      person_id: "ibdbp-markhoebee"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carol Lee Meadows"
+      person_id: "14763"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Wendy Oliver"
+      person_id: "109703"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Raymond Sage"
+      person_id: "91792"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "Stephen Bishop"
+      person_id: "pbp-stephenbishop"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "William Paul Michals"
+      person_id: "ibdbp-williampaulmichals"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "Steven Ted Beckler"
+      person_id: "pbp-steventedbeckler"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast"
+      performer: "Steve Blanchard"
+      person_id: "101484"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Jessica Boevers"
+      person_id: "55149"
+      covers: null
+      start: null
+      end: null
+    - character: "Salt, Pepper"
+      performer: "Cory Boyas"
+      person_id: "pbp-coryboyas"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip"
+      performer: "Pierce Cravens"
+      person_id: "90141"
+      covers: null
+      start: null
+      end: null
+    - character: "Lefou"
+      performer: "Michael Donald"
+      person_id: "pbp-michaeldonald"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Sally Mae Dunn"
+      person_id: "97955"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Stacia Fernandez"
+      person_id: "100755"
+      covers: null
+      start: null
+      end: null
+    - character: "Lumiere"
+      performer: "Robert H Fowler"
+      person_id: "94186"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Lauren Goler Kosarin"
+      person_id: "65071"
+      covers: null
+      start: null
+      end: null
+    - character: "Maurice, Cogsworth"
+      performer: "Skip Harris"
+      person_id: "100382"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Pam Klinger"
+      person_id: "86596"
+      covers: null
+      start: null
+      end: null
+    - character: "Lefou"
+      performer: "Michael Lang"
+      person_id: "pbp-michaellang"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Sarah E. Litzsinger"
+      person_id: "pbp-sarahelitzsinger"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Beth McVey"
+      person_id: "10320"
+      covers: null
+      start: null
+      end: null
+    - character: "Lefou"
+      performer: "Tom Pardoe"
+      person_id: "pbp-tompardoe"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "James Patterson"
+      person_id: "52018"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Elizabeth Polito"
+      person_id: "pbp-elizabethpolito"
+      covers: null
+      start: null
+      end: null
+    - character: "Maurice, Cogsworth"
+      performer: "Glenn Rainey"
+      person_id: "40987"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "Graham Rowat"
+      person_id: "41786"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "Joseph Savant"
+      person_id: "59995"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "Matthew Shepard"
+      person_id: "76771"
+      covers: null
+      start: null
+      end: null
+    - character: "Lumiere, Wolf"
+      performer: "Bret Shuford"
+      person_id: "12772"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaston, Beast, Monsieur D'Arque"
+      performer: "David Spangenthal"
+      person_id: "ibdbp-davidspangenthal"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Rachel Ulanet"
+      person_id: "90883"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Ann Van Cleave"
+      person_id: "5450"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Amanda Watkins"
+      person_id: "4206"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Jennifer Hope Wills"
+      person_id: "pbp-jenniferhopewills"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gina Carlette"
+      person_id: "pbp-ginacarlette"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karl Christian"
+      person_id: "61885"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Keith Fortner"
+      person_id: "pbp-keithfortner"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robin Lewis"
+      person_id: "pbp-robinlewis"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "David E. Liddell"
+      person_id: "pbp-davideliddell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Salvatore"
+      person_id: "58496"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Daria Lynn Scatton"
+      person_id: "pbp-darialynnscatton"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Ana Maria Andricain"
+      person_id: "4467"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Ann Arvia"
+      person_id: "5187"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsieur D'Arque"
+      performer: "Kevin Berdini"
+      person_id: "63591"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Andrea Burns"
+      person_id: "4567"
+      covers: null
+      start: null
+      end: null
+    - character: "Lefou"
+      performer: "Brian Collier"
+      person_id: "12818"
+      covers: null
+      start: null
+      end: null
+    - character: "Lumiere"
+      performer: "Christopher Deangelis"
+      person_id: "pbp-christopherdeangelis"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Tracey Generalovich"
+      person_id: "pbp-traceygeneralovich"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Jill Hayman"
+      person_id: "pbp-jillhayman"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame de la Grande Bouche, Mrs. Potts"
+      performer: "Stephanie Lynge"
+      person_id: "pbp-stephanielynge"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Michelle Mallardi"
+      person_id: "pbp-michellemallardi"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Jennifer Marcum"
+      person_id: "pbp-jennifermarcum"
+      covers: null
+      start: null
+      end: null
+    - character: "Gaston"
+      performer: "William Michals"
+      person_id: "111181"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "Christopher Monteleone"
+      person_id: "pbp-christophermonteleone"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston, Monsieur D'Arque"
+      performer: "Brian O'Brien"
+      person_id: "12922"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Brynn O'Malley"
+      person_id: "13341"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Marguerite Shannon"
+      person_id: "pbp-margueriteshannon"
+      covers: null
+      start: null
+      end: null
+    - character: "Belle"
+      performer: "Jennifer Shrader"
+      person_id: "pbp-jennifershrader"
+      covers: null
+      start: null
+      end: null
+    - character: "Lumiere"
+      performer: "Billy Sprague, Jr."
+      person_id: "pbp-billyspraguejr"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Erin Stoddard"
+      person_id: "31394"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston"
+      performer: "Rob Sutton"
+      person_id: "pbp-robsutton"
+      covers: null
+      start: null
+      end: null
+    - character: "Lefou"
+      performer: "James Tabeek"
+      person_id: "52210"
+      covers: null
+      start: null
+      end: null
+    - character: "Maurice, Cogsworth"
+      performer: "Billy Vitelli"
+      person_id: "ibdbp-billyvitelli"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Potts, Madame de la Grande Bouche"
+      performer: "Marguerite Willbanks"
+      person_id: "73030"
+      covers: null
+      start: null
+      end: null
+    - character: "Beast, Gaston, Monsieur D'Arque"
+      performer: "Brek Williams"
+      person_id: "pbp-brekwilliams"
+      covers: null
+      start: null
+      end: null
+    - character: "Babette"
+      performer: "Tracey Rae Wilson"
+      person_id: "ibdbp-traceyraewilson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -1390,8 +1846,36 @@ people:
       role: "Vocal Arrangements"
       name: "David Friedman"
       person_id: "21746"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Lyricist"
+      name: "Howard Ashman"
+      person_id: "47350"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tim Rice"
+      person_id: "104990"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Friedman"
+      person_id: "21746"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "writing"
       role: "bookwriter"
+      name: "Linda Woolverton"
+      person_id: "67840"
+    - department: "writing"
+      role: "Book Writer"
       name: "Linda Woolverton"
       person_id: "67840"
     - department: "direction"
@@ -1426,6 +1910,10 @@ people:
       role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Michael Gans"
+      person_id: "78687"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -1518,6 +2006,34 @@ people:
       role: "Assistant Lighting Design"
       name: "Maura Sheridan"
       person_id: "77053"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stan Meyer"
+      person_id: "100798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Projection Effects"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Audio Designer"
+      name: "Bill Platt"
+      person_id: "pbp-billplatt"
   producers:
     - role: "associate producer"
       name: "Donald Frantz"
@@ -1546,6 +2062,12 @@ people:
     - role: "Associate Producer"
       name: "Ken Silverman"
       person_id: "63232"
+    - role: "Producer"
+      name: "Walt Disney Productions"
+      person_id: "108892"
+    - role: "Associate Producer"
+      name: "Donald Frantz"
+      person_id: "24244"
   crew:
     - role: "general manager"
       name: "Alan Levey"
@@ -1643,6 +2165,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Dodger Productions"
+      person_id: "ibdbp-dodgerproductions"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "clarinet/flute"
       performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -6077,10 +6605,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -6288,26 +6816,102 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Babette | Erin Stoddard | Understudy/Swing |
+| Babette | Amanda Watkins | Understudy/Swing |
 | Babette | Joanne McHugh | Understudy/Swing |
+| Babette | Lauren Goler Kosarin | Understudy/Swing |
+| Babette | Pam Klinger | Understudy/Swing |
+| Babette | Sally Mae Dunn | Understudy/Swing |
 | Babette | Sarah Solie | Understudy/Swing |
+| Babette | Sarah Solie Shannon | Understudy/Swing |
+| Babette | Tracey Rae Wilson | Understudy/Swing |
+| Babette | Elizabeth Polito | Understudy/Swing |
+| Babette | Jennifer Marcum | Understudy/Swing |
+| Babette | Michelle Lookadoo | Understudy/Swing |
+| Babette | Tracey Generalovich | Understudy/Swing |
+| Beast | Steve Blanchard | Understudy/Swing |
 | Beast | David Elder | Understudy/Swing |
+| Beast, Gaston | Graham Rowat | Understudy/Swing |
+| Beast, Gaston | James Patterson | Understudy/Swing |
+| Beast, Gaston | Joseph Savant | Understudy/Swing |
+| Beast, Gaston | Matthew Shepard | Understudy/Swing |
+| Beast, Gaston | William Paul Michals | Understudy/Swing |
+| Beast, Gaston | Christopher Monteleone | Understudy/Swing |
+| Beast, Gaston | Rob Sutton | Understudy/Swing |
+| Beast, Gaston | Stephen Bishop | Understudy/Swing |
+| Beast, Gaston | Steven Ted Beckler | Understudy/Swing |
+| Beast, Gaston, Monsieur D'Arque | Brian O'Brien | Understudy/Swing |
+| Beast, Gaston, Monsieur D'Arque | Brek Williams | Understudy/Swing |
 | Beast; Gaston | Chuck Wagner | Understudy/Swing |
+| Belle | Brynn O'Malley | Understudy/Swing |
+| Belle | Ana Maria Andricain | Understudy/Swing |
+| Belle | Andrea Burns | Understudy/Swing |
+| Belle | Ann Sanders | Understudy/Swing |
+| Belle | Jessica Boevers | Understudy/Swing |
 | Belle | Kim Huber | Understudy/Swing |
 | Belle | Paige Price | Understudy/Swing |
+| Belle | Rachel Ulanet | Understudy/Swing |
+| Belle | Jennifer Hope Wills | Understudy/Swing |
+| Belle | Jennifer Shrader | Understudy/Swing |
+| Belle | Michelle Mallardi | Understudy/Swing |
+| Belle | Sarah E. Litzsinger | Understudy/Swing |
 | Chip | Linda Talcott | Understudy/Swing |
+| Chip | Pierce Cravens | Understudy/Swing |
 | Cogsworth; Lumiere; Maurice | Bill Nabel | Understudy/Swing |
 | Cogsworth; Lumiere; Maurice | Gordon Stanley | Understudy/Swing |
+| Gaston | William Michals | Understudy/Swing |
 | Gaston | Merwin Foard | Understudy/Swing |
+| Gaston, Beast, Monsieur D'Arque | David Spangenthal | Understudy/Swing |
 | Lefou | Vince Pesce | Understudy/Swing |
+| Lefou | Brian Collier | Understudy/Swing |
 | Lefou | Harrison Beal | Understudy/Swing |
+| Lefou | James Tabeek | Understudy/Swing |
+| Lefou | Michael Donald | Understudy/Swing |
+| Lefou | Michael Lang | Understudy/Swing |
+| Lefou | Tom Pardoe | Understudy/Swing |
+| Lumiere | Robert H Fowler | Understudy/Swing |
+| Lumiere | Billy Sprague, Jr. | Understudy/Swing |
+| Lumiere | Christopher Deangelis | Understudy/Swing |
+| Lumiere, Wolf | Bret Shuford | Understudy/Swing |
+| Madame de la Grande Bouche, Mrs. Potts | Stephanie Lynge | Understudy/Swing |
 | Madame de la Grande Bouche; Mrs. Potts | Barbara Marineau | Understudy/Swing |
+| Maurice, Cogsworth | Skip Harris | Understudy/Swing |
+| Maurice, Cogsworth | Glenn Rainey | Understudy/Swing |
+| Maurice, Cogsworth | Billy Vitelli | Understudy/Swing |
+| Monsieur D'Arque | Kevin Berdini | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Stacia Fernandez | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Beth McVey | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Ann Arvia | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Ann Van Cleave | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Anna McNeely | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Marguerite Willbanks | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Jill Hayman | Understudy/Swing |
+| Mrs. Potts, Madame de la Grande Bouche | Marguerite Shannon | Understudy/Swing |
+| Salt, Pepper | Cory Boyas | Understudy/Swing |
 | Swing | Joan Susswein Barber | Understudy/Swing |
 | Swing; Doormat; Enchantress; Silly Girl | Kate Dowe | Understudy/Swing |
 | Swing; Enchantress; Silly Girl | Alisa Klein | Understudy/Swing |
 | Swing; Monsieur D'Arque | Rob Lorey | Understudy/Swing |
 | Swing; Young Prince | Dan Mojica | Understudy/Swing |
 | Swing; Young Prince | Gregory Garrison | Understudy/Swing |
+| Understudy/Swing | Teri Furr | Understudy/Swing |
+| Understudy/Swing | Wendy Oliver | Understudy/Swing |
+| Understudy/Swing | Carol Lee Meadows | Understudy/Swing |
 | Understudy/Swing | Connor Gallagher | Understudy/Swing |
+| Understudy/Swing | Joan Barber | Understudy/Swing |
+| Understudy/Swing | John D Baker | Understudy/Swing |
+| Understudy/Swing | John Salvatore | Understudy/Swing |
+| Understudy/Swing | Karl Christian | Understudy/Swing |
+| Understudy/Swing | Mindy Cooper | Understudy/Swing |
+| Understudy/Swing | Barbara Folts | Understudy/Swing |
+| Understudy/Swing | Raymond Sage | Understudy/Swing |
+| Understudy/Swing | Mark Hoebee | Understudy/Swing |
+| Understudy/Swing | Daria Lynn Scatton | Understudy/Swing |
+| Understudy/Swing | David E. Liddell | Understudy/Swing |
+| Understudy/Swing | Gina Carlette | Understudy/Swing |
+| Understudy/Swing | Joseph Favalora | Understudy/Swing |
+| Understudy/Swing | Keith Fortner | Understudy/Swing |
+| Understudy/Swing | Robin Lewis | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -6421,13 +7025,18 @@ No guest appearances recorded.
 | Additional Orchestrations | Michael Starobin |
 | Assistant Conductor | Brent-Alan Huffman, Joe Passaro |
 | Associate Conductor | Kathy Sommer |
+| Composer | Alan Menken |
 | Conductor | Michael Kosarin |
 | Incidental Music | Michael Kosarin |
+| Incidental music arranged by | Michael Kosarin |
+| Lyricist | Howard Ashman, Tim Rice |
 | Music Orchestrator | Danny Troob |
+| Music orchestrated by | Danny Troob |
 | Musical Director | Michael Kosarin |
 | Musical Supervisor | David Friedman |
 | Second Assistant Conductor | Steven Tyler |
 | Vocal Arrangements | David Friedman |
+| Vocal arrangements by | David Friedman |
 | assistant conductor | Joe Passaro |
 | associate conductor | Kathy Sommer |
 | composer | Alan Menken |
@@ -6443,6 +7052,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Dan Mojica |
+| Assistant to the Director | Michael Gans |
 | Choreographer | Matt West |
 | Director | Robert Jess Roth |
 | Fight Director | Rick Sordelet |
@@ -6459,12 +7069,19 @@ No guest appearances recorded.
 | Assistant to the Costume Designer | David C Paulin |
 | Associate Costume Design | Tracy Christensen |
 | Associate Lighting Design | Daniel L. Walker, Gregory Cohen, Ted Mather |
+| Audio Designer | Bill Platt |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Projection Design | Wendall K Harrington |
+| Projection Effects | Wendall K Harrington |
 | Scenic Design | Stan Meyer |
+| Scenic Designer | Stan Meyer |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | assistant lighting designer | Maura Sheridan |
 | assistant to the costume designer | David C Paulin |
 | associate lighting designer | Ted Mather |
@@ -6479,8 +7096,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Donald B. Frantz, Ken Silverman, Pam Young, Tony McLean |
-| Producer | Disney Theatrical Productions |
+| Associate Producer | Donald B. Frantz, Donald Frantz, Ken Silverman, Pam Young, Tony McLean |
+| Producer | Disney Theatrical Productions, Walt Disney Productions |
 | Vice President and Producer, Walt Disney Theatrical Productions | Robert McTyre |
 | associate producer | Donald Frantz |
 | producer | Walt Disney Productions |
@@ -6495,10 +7112,10 @@ No guest appearances recorded.
 | Associate General Manager | Robert C Strickstein |
 | Casting | Jay Binder |
 | Company Manager | Kim Sellon, Mark Rozzano |
-| General Manager | Alan Levey, David, Strong, Warner, Inc. |
+| General Manager | Alan Levey, David, Strong, Warner, Inc., Dodger Productions |
 | Marketing Consultant | Margery Singer |
 | Press Associate | Amy Jacobs, Jim Byk, Juliana Hannett, Matt Ross |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | James Harker, John Brigleb |
 | Stage Manager | Jill Larmett, John M Atherlay, Kim Vernace, M A Howard, Pat Sosnow |
 | advertising | Inc. Serino Coyne |
@@ -6672,6 +7289,7 @@ After dinner, Belle gets a tour of the castle courtesy of Cogsworth and Lumière
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beauty and the Beast (musical)](https://en.wikipedia.org/wiki/Beauty_and_the_Beast_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/beauty-and-the-beast-4602): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

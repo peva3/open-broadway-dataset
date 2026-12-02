@@ -182,6 +182,18 @@ people:
       role: "Lighting Design"
       name: "Cheryl Thacker"
       person_id: "17518"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Patricia Woodbridge"
+      person_id: "87131"
+    - department: "design"
+      role: "Costume Designer"
+      name: "James Berton Harris"
+      person_id: "51220"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Cheryl Thacker"
+      person_id: "17518"
   producers:
     - role: "producer (by arrangement with)"
       name: "Hartman Theatre Company"
@@ -226,6 +238,12 @@ people:
     - role: "Advertising"
       name: "Krone-Olim Advertising, Inc"
       person_id: "pbp-kroneolimadvertisinginc"
+    - role: "General Manager"
+      name: "Dorothy Olim Associates, Inc."
+      person_id: "pbp-dorothyolimassociatesinc"
+    - role: "General Press Representative"
+      name: "Howard Atlee"
+      person_id: "47351"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -362,8 +380,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | James Berton Harris |
+| Costume Designer | James Berton Harris |
 | Lighting Design | Cheryl Thacker |
+| Lighting Designer | Cheryl Thacker |
 | Scenic Design | Patricia Woodbridge |
+| Scenic Designer | Patricia Woodbridge |
 | costume designer | James Berton Harris |
 | lighting designer | Cheryl Thacker |
 | scenic designer | Patricia Woodbridge |
@@ -382,7 +403,8 @@ No music credits recorded.
 | --- | --- |
 | Advertising | Krone-Olim Advertising, Inc |
 | Assistant Stage Manager | David Lile |
-| General Manager | Dorothy Olim |
+| General Manager | Dorothy Olim, Dorothy Olim Associates, Inc. |
+| General Press Representative | Howard Atlee |
 | Press | Howard Atlee |
 | Production Stage Manager | Peggy Peterson |
 | advertising | Inc. Krone-Olim Advertising |
@@ -435,3 +457,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Runner Stumbles](https://en.wikipedia.org/wiki/The_Runner_Stumbles) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-runner-stumbles-3841): opening-night credits, orchestra and understudies.

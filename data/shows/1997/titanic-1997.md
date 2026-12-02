@@ -688,6 +688,156 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Melissa Bell"
+      person_id: "78088"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Bruce Ismay, Henry Etches"
+      performer: "David Costabile"
+      person_id: "21640"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Bertilla Baker"
+      person_id: "pbp-bertillabaker"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Romain Frugé"
+      person_id: "95568"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stacie Morgain Lewis"
+      person_id: "100759"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Karen Murphy"
+      person_id: "61819"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Patrick Ryan Sullivan"
+      person_id: "87253"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jennifer Waldman"
+      person_id: "pbp-jenniferwaldman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Wells"
+      person_id: "18173"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Officer Herbert J. Pitman, The Major, Henry Etches"
+      performer: "Scott Burkell"
+      person_id: "pbp-scottburkell"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Bride"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      covers: null
+      start: null
+      end: null
+    - character: "3rd Officer Herbert J. Pitman, The Major, Capt. E. J. Smith, Edgar Beane, Isidor Straus, John B. Thayer, Benjamin Guggenheim"
+      performer: "Hal Davis"
+      person_id: "pbp-haldavis"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Mullins, Mme. Aubert"
+      performer: "Jamie Dawn Gangi"
+      person_id: "pbp-jamiedawngangi"
+      covers: null
+      start: null
+      end: null
+    - character: "Thomas Andrews"
+      performer: "Mark Hardy"
+      person_id: "74652"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice Beane, Charlotte Cardoza"
+      performer: "Christa Justus"
+      person_id: "17797"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate McGowen, Caroline Neville"
+      performer: "Kim Lindsay"
+      person_id: "63803"
+      covers: null
+      start: null
+      end: null
+    - character: "Bellboy"
+      performer: "Emily Loesser"
+      person_id: "30731"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate McGowen, Caroline Neville"
+      performer: "Christine Long"
+      person_id: "pbp-christinelong"
+      covers: null
+      start: null
+      end: null
+    - character: "Frederick Barrett, 2nd Officer Charles Lightoller, Charles Clarke"
+      performer: "Sean McCourt"
+      person_id: "99152"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Murphey"
+      performer: "Stephanie Park"
+      person_id: "101160"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Officer William Murdoch, Thomas Andrews, Henry Etches, Frederick Barrett"
+      performer: "Aaron Paul"
+      person_id: "pbp-aaronpaul"
+      covers: null
+      start: null
+      end: null
+    - character: "Madeline Astor, Kate Mullins, Mme. Aubert, Caroline Neville"
+      performer: "Michele Ragusa"
+      person_id: "79392"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Bride"
+      performer: "David Rossmer"
+      person_id: "22217"
+      covers: null
+      start: null
+      end: null
+    - character: "J. Bruce Ismay"
+      performer: "William Youmans"
+      person_id: "111739"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -747,6 +897,18 @@ people:
       role: "Musical Supervisor"
       name: "Kevin Stites"
       person_id: "63724"
+    - department: "music"
+      role: "Composer"
+      name: "Maury Yeston"
+      person_id: "77278"
+    - department: "music"
+      role: "Lyricist"
+      name: "Maury Yeston"
+      person_id: "77278"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
       name: "Peter Stone"
@@ -895,6 +1057,66 @@ people:
       role: "Make-Up Consultant"
       name: "Randy Houston Mercer"
       person_id: "91372"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Stewart Laing"
+      person_id: "101755"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Guy Nicholson"
+      person_id: "42362"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Stewart Laing"
+      person_id: "101755"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Ray Marston"
+      person_id: "91575"
   producers:
     - role: "producer"
       name: "Richard S Pechter"
@@ -908,6 +1130,9 @@ people:
     - role: "Producer"
       name: "The John F. Kennedy Center for the Performing Arts"
       person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Dodger Endemol Theatricals"
+      person_id: "23690"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1023,6 +1248,24 @@ people:
     - role: "Assistant Company Manager"
       name: "Matt Olin"
       person_id: "pbp-mattolin"
+    - role: "General Manager"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "Casting"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Associate"
+      name: "Amy Jacobs"
+      person_id: "4379"
+    - role: "Press Associate"
+      name: "Susanne Tighe"
+      person_id: "102256"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Ratajczak"
@@ -1223,6 +1466,18 @@ people:
     - instrument: "On-Stage Trio (Cello/Double Bass)"
       performer: "Sean McCourt"
       person_id: "99152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Wayne J. du Maine"
+      person_id: "ibdbp-waynejdumaine"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Matthew Sklar"
+      person_id: "76775"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Nicholas Archer"
+      person_id: "84531"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2148,10 +2403,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -2275,21 +2530,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| 1st Officer William Murdoch, Thomas Andrews, Henry Etches, Frederick Barrett | Aaron Paul | Understudy/Swing |
 | 1st Officer William Murdoch; Benjamin Guggenheim; Chief Engineer Joseph Bell; Edgar Beane; J. Bruce Ismay; J. J. Astor; John B. Thayer; Wallace Hartley | Peter Kapetan | Understudy/Swing |
 | 1st Officer William Murdoch; Harold Bride | John Bolton | Understudy/Swing |
 | 2nd Officer Charles Lightoller; Charles Clarke; Frederick Barrett | Andy Taylor | Understudy/Swing |
+| 3rd Officer Herbert J. Pitman, The Major, Capt. E. J. Smith, Edgar Beane, Isidor Straus, John B. Thayer, Benjamin Guggenheim | Hal Davis | Understudy/Swing |
+| 3rd Officer Herbert J. Pitman, The Major, Henry Etches | Scott Burkell | Understudy/Swing |
+| Alice Beane, Charlotte Cardoza | Christa Justus | Understudy/Swing |
 | Alice Beane; Ida Straus | Jody Gelb | Understudy/Swing |
+| Bellboy | Emily Loesser | Understudy/Swing |
 | Captain E.J. Smith; Thomas Andrews | Joseph Kolinski | Understudy/Swing |
 | Caroline Neville; Kate McGowen | Theresa McCarthy | Understudy/Swing |
 | Caroline Neville; Kate McGowen | Lisa Datz | Understudy/Swing |
+| Frederick Barrett, 2nd Officer Charles Lightoller, Charles Clarke | Sean McCourt | Understudy/Swing |
+| Harold Bride | Danny Burstein | Understudy/Swing |
+| Harold Bride | David Rossmer | Understudy/Swing |
 | Henry Etches | Henry Stram | Understudy/Swing |
+| J. Bruce Ismay | William Youmans | Understudy/Swing |
+| J. Bruce Ismay, Henry Etches | David Costabile | Understudy/Swing |
 | J. Bruce Ismay; Thomas Andrews | Matthew Bennett | Understudy/Swing |
+| Kate McGowen, Caroline Neville | Kim Lindsay | Understudy/Swing |
+| Kate McGowen, Caroline Neville | Christine Long | Understudy/Swing |
+| Kate Mullins, Mme. Aubert | Jamie Dawn Gangi | Understudy/Swing |
+| Kate Murphey | Stephanie Park | Understudy/Swing |
+| Madeline Astor, Kate Mullins, Mme. Aubert, Caroline Neville | Michele Ragusa | Understudy/Swing |
 | Swing | Stacey Pepper | Understudy/Swing |
 | Swing; 2nd Officer Charles Lightoller; Benjamin Guggenheim; Chief Engineer Joseph Bell; Frederick Fleet; George Widener; Jim Farrell; John B. Thayer; Quartermaster Robert Hichens; Wallace Hartley | Jonathan Brody | Understudy/Swing |
 | Swing; 3rd Officer Herbert J. Pitman; 4th Officer Joseph Boxhall; Benjamin Guggenheim; Captain E.J. Smith; Edgar Beane; George Widener; Isidor Straus; J. H. Rogers; J. J. Astor; John B. Thayer; The Major | John Jellison | Understudy/Swing |
 | Swing; 4th Officer Joseph Boxhall; Frederick Barrett; Harold Bride; J. H. Rogers; Jim Farrell; Quartermaster Robert Hichens | Drew McVety | Understudy/Swing |
 | Swing; Alice Beane; Charlotte Cardoza; Eleanor Widener; Ida Straus; Marion Thayer | Kay Walbye | Understudy/Swing |
 | Swing; Kate Mullins; Kate Murphey; Madeline Astor; Mme. Aubert | Melissa Bell Chait | Understudy/Swing |
+| Thomas Andrews | Mark Hardy | Understudy/Swing |
+| Understudy/Swing | Stacie Morgain Lewis | Understudy/Swing |
+| Understudy/Swing | Christopher Wells | Understudy/Swing |
+| Understudy/Swing | Karen Murphy | Understudy/Swing |
+| Understudy/Swing | Matthew Stocke | Understudy/Swing |
+| Understudy/Swing | Melissa Bell | Understudy/Swing |
+| Understudy/Swing | Patrick Ryan Sullivan | Understudy/Swing |
+| Understudy/Swing | Romain Frugé | Understudy/Swing |
+| Understudy/Swing | Bertilla Baker | Understudy/Swing |
+| Understudy/Swing | Jennifer Waldman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -2347,7 +2627,10 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Conductor | Nicholas Archer, Zina Goldrich |
 | Associate Conductor | Dan Riddle, Matthew Sklar |
+| Composer | Maury Yeston |
 | Conductor | Kevin Stites |
+| Lyricist | Maury Yeston |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | David Holcenberg, Kevin Stites |
 | Musical Supervisor | Kevin Stites |
 | Orchestrations | Jonathan Tunick |
@@ -2374,19 +2657,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Laurie A Churba |
 | Assistant Costume Designer | Laurie A Churba |
+| Assistant Lighting Design | Douglas Cox, Michael Baldassari, Paul Miller |
 | Assistant Lighting Designer | David Lander, Douglas Cox, Mike Baldassari, Paul Miller |
+| Assistant Scenic Design | David Gallo |
 | Assistant Set Designer | David Gallo |
+| Assistant Sound Design | John Shivers |
+| Associate Costume Design | Scott Traugott |
 | Associate Costume Designer | Scott Traugott |
+| Associate Lighting Design | David Weiner, Vivien Leone |
 | Associate Lighting Designer | David Weiner, Vivien Leone |
+| Associate Scenic Design | Guy Nicholson |
 | Associate Set Designer | Guy Nicholson |
 | Associate Sound Design | John Shivers |
 | Costume Design | Stewart Laing |
+| Costume Designer | Stewart Laing |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Make-Up Consultant | Randy Houston Mercer |
 | Scenic Design | Stewart Laing |
+| Scenic Designer | Stewart Laing |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | Wig Design | Ray Marston |
+| Wig Designer | Ray Marston |
 | assistant costume designer | Laurie A Churba |
 | assistant lighting designer | Paul Miller |
 | assistant scenic designer | David Gallo |
@@ -2403,23 +2698,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Endemol Theatre Productions, Richard S Pechter, The John F. Kennedy Center for the Performing Arts |
+| Producer | Dodger Endemol Theatricals, Endemol Theatre Productions, Richard S Pechter, The John F. Kennedy Center for the Performing Arts |
 | producer | Richard S Pechter |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Matt Olin, Matthew Shepard |
 | Assistant Stage Manager | Amy Marsico, Heather Cousens, Leigh Catlett, Richard Rauscher |
 | Associate General Manager | Robert C Strickstein |
-| Casting | Barry Moss, Julie Hughes |
+| Casting | Barry Moss, Hughes / Moss Casting, Julie Hughes |
 | Company Manager | Steven H David |
-| General Manager | Dodger Management Group |
+| General Manager | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein) |
 | General Press Representative | Aperture Public Relations |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Amy Jacobs, Susanne Tighe |
+| Press Associate | Amy Jacobs, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Amy Jacobs, Boneau  Bryan Brown, Susanne Tighe |
 | Production Stage Manager | Jane Grey-Jones, Susan Green |
 | Stage Manager | J P Elins, Richard Hester, Rick Steiger |
 | Substitute Stage Manager | Lynda J. Fox, R Wade Jackson, Tracy Crum |
@@ -2445,12 +2741,13 @@ No guest appearances recorded.
 | Cello | Eugene Briskin, Sarah Seiver |
 | Concertmaster | Joel Pitchon |
 | French Horn | Alexandra Cook, Michael Ishii, Theresa MacDonnell |
+| Keyboard | Matthew Sklar, Nicholas Archer |
 | Keyboards | Dan Riddle, Fred Lassen, Matthew Sklar, Nicholas Archer, Zina Goldrich |
 | On-Stage Trio (Cello/Double Bass) | Andy Taylor, Sean McCourt |
 | On-Stage Trio (Violin) | Adam Alexi Malle, Ted Sperling |
 | Percussion | Charles Descarfino, Dave Ratajczak |
 | Trombone | Donald Hayward, Jeffrey Nelson, Keith O'Quinn, Timothy Sessions |
-| Trumpet | Brian O'Flaherty, Raymond Riccomini, Wayne duMaine |
+| Trumpet | Brian O'Flaherty, Raymond Riccomini, Wayne J. du Maine, Wayne duMaine |
 | Viola | Kenneth Burward Hoy, Sally Shumway |
 | Violin | Andrea Schultz, Avril Brown, Carol Zeavin, Martin Agee, Naomi Katz, Sasha Vselensky, Xin Zhou |
 | Woodwinds | Barry Nudelman, David Kossoff, John Campo, John J Moses, Les Scott, Melanie Bradford, Steven Kenyon |
@@ -2567,6 +2864,7 @@ The stewards begin waking the confused passengers, while they themselves do not 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Titanic (musical)](https://en.wikipedia.org/wiki/Titanic_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/titanic-4746): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

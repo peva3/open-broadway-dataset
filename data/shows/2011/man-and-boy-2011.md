@@ -137,6 +137,10 @@ people:
       role: "Playwright"
       name: "Terence Rattigan"
       person_id: "103426"
+    - department: "writing"
+      role: "Writer"
+      name: "Terence Rattigan"
+      person_id: "103426"
     - department: "direction"
       role: "roundabout director of marketing and sales promotion"
       name: "David B Steffen"
@@ -201,6 +205,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Marketing and Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "scenic designer"
       name: "Derek McLane"
@@ -285,6 +293,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Matthew Walsh"
       person_id: "pbp-matthewwalsh"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kevin Adams"
+      person_id: "63579"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Pete Bragg"
+      person_id: "88966"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Matthew Walsh"
+      person_id: "pbp-matthewwalsh"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -362,6 +414,27 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager, American Airlines Theatre"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Kate Boka, CSA"
+      person_id: "ibdbp-katebokacsa"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -574,6 +647,7 @@ No music credits recorded.
 | Roundabout Director of Artistic Development | Jim Carnahan |
 | Roundabout Director of Development | Lynne Gugenheim Gregory |
 | Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Director of Marketing and Sales Promotion | David B Steffen |
 | Roundabout Executive Director | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
 | Roundabout Managing Director | Harold Wolpert |
@@ -587,16 +661,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Pete Bragg |
 | Assistant Lighting Designer | Peter Bragg |
+| Assistant Scenic Design | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
+| Assistant Sound Design | Matthew Walsh |
 | Assistant Sound Designer | Matthew Walsh |
+| Associate Costume Design | Matthew Pachtman |
 | Associate Costume Designer | Matthew Pachtman |
+| Associate Scenic Design | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
 | Costume Design | Martin Pakledinaz |
+| Costume Designer | Martin Pakledinaz |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Kevin Adams |
+| Lighting Designer | Kevin Adams |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
+| Scenic Designer | Derek McLane |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | assistant lighting designer | Pete Bragg |
 | assistant scenic designer | Erica Hemminger |
 | assistant sound designer | Mathew Walsh |
@@ -619,13 +704,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Casting | Jim Carnahan, Kate Boka |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Jim Carnahan, Jim Carnahan C.S.A., Kate Boka, Kate Boka, CSA |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Manager | Denise Cooper |
+| General Manager, American Airlines Theatre | Denise Cooper |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Nevin Hedley |
 | Roundabout General Manager | Sydney Beers |
 | Stage Manager | Bryce McDonald |
@@ -704,5 +791,6 @@ The play is a study of a ruthless, sociopathic businessman: his inability to lov
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man and Boy (play)](https://en.wikipedia.org/wiki/Man_and_Boy_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/man-and-boy-american-airlines-theatre-vault-0000013740): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/man-and-boy-490386): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -94,6 +94,30 @@ people:
       role: "Additional Orchestrations"
       name: "Norman Harris"
       person_id: "pbp-normanharris"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Gerald Alters"
+      person_id: "39846"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Joe Renzetti"
+      person_id: "56483"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Dick Berkhe"
+      person_id: "pbp-dickberkhe"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Arif Mardin"
+      person_id: "pbp-arifmardin"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Barry Manilow"
+      person_id: "8566"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "Norman Harris"
+      person_id: "pbp-normanharris"
     - department: "direction"
       role: "Staging Consultant"
       name: "Jack Hofsiss"
@@ -112,6 +136,10 @@ people:
       person_id: "79012"
     - department: "design"
       role: "Lighting Design"
+      name: "Michael Newton Brown"
+      person_id: "79012"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Michael Newton Brown"
       person_id: "79012"
   producers:
@@ -152,6 +180,9 @@ people:
     - role: "Advertising"
       name: "Tract Advertising"
       person_id: "106059"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -260,7 +291,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Arif Mardin, Barry Manilow, Dick Berkhe, Joe Renzetti, Norman Harris |
+| Additional Orchestrations by | Arif Mardin, Barry Manilow, Dick Berkhe, Joe Renzetti, Norman Harris |
 | Music Orchestrations | Gerald Alters |
+| Music orchestrated by | Gerald Alters |
 | orchestrator | Gerald Alters |
 | orchestrator (additional orchestrations) | Joe Renzetti |
 
@@ -276,6 +309,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Michael Newton Brown |
+| Lighting Designer | Michael Newton Brown |
 | lighting designer | Michael Newton Brown |
 
 ## Producing and Management
@@ -291,7 +325,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Tract Advertising |
 | Company Manager | David Lawlor |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Press Representative | Joshua Ellis |
 | advertising | Tract Advertising |
 | company manager | David Lawlor |
@@ -349,3 +383,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/barry-manilow-on-broadway-3883): opening-night credits, orchestra and understudies.

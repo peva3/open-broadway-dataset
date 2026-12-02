@@ -164,6 +164,18 @@ people:
       role: "Incidental Music orchestrated"
       name: "Andrew Powell"
       person_id: "pbp-andrewpowell"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Andrew Powell"
+      person_id: "pbp-andrewpowell"
+    - department: "music"
+      role: "Incidental music orchestrated by"
+      name: "Andrew Powell"
+      person_id: "pbp-andrewpowell"
+    - department: "music"
+      role: "Conductor"
+      name: "J Leonard Oxley"
+      person_id: "49592"
     - department: "direction"
       role: "assistant director"
       name: "Ivana De Vert"
@@ -210,6 +222,18 @@ people:
       person_id: "pbp-pluesch"
     - department: "design"
       role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susanne Schmoegner"
+      person_id: "102253"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pluesch"
+      person_id: "pbp-pluesch"
+    - department: "design"
+      role: "Sound Designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
   producers:
@@ -274,6 +298,15 @@ people:
     - role: "Advertising"
       name: "Nappi / Eliran Advertising, Ltd."
       person_id: "pbp-nappieliranadvertisingltd"
+    - role: "General Manager"
+      name: "Norman Rothstein & Associates, Inc."
+      person_id: "ibdbp-normanrothsteinassociatesinc"
+    - role: "General Press Representative"
+      name: "Susan Bloch & Company"
+      person_id: "ibdbp-susanblochcompany"
+    - role: "Casting Consultant"
+      name: "Hughes / Moss Casting"
+      person_id: "pbp-hughesmosscasting"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -408,8 +441,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | J Leonard Oxley |
 | Incidental Music Arrangements | Andrew Powell |
 | Incidental Music orchestrated | Andrew Powell |
+| Incidental music arranged by | Andrew Powell |
+| Incidental music orchestrated by | Andrew Powell |
 | conductor | J Leonard Oxley |
 
 ## Direction and Choreography
@@ -425,9 +461,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susanne Schmoegner |
+| Costume Designer | Susanne Schmoegner |
 | Lighting Design | Pluesch |
+| Lighting Designer | Pluesch |
 | Scenic Design | André Heller |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | costume designer | Susanne Schmoegner |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | logo designer | Monica Gilsing |
@@ -449,9 +488,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting Consultant | Hughes / Moss Casting |
 | Company Manager | Julie Crosby |
-| General Manager | Norman Rothstein &amp; Associates, Inc. |
-| General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch &amp; Company |
+| General Manager | Norman Rothstein & Associates, Inc., Norman Rothstein &amp; Associates, Inc. |
+| General Press Representative | Ellen Zeisler, Kevin P McAnarney, Susan Bloch & Company, Susan Bloch &amp; Company |
 | Production Stage Manager | Joe Lorden |
 | Stage Manager | Jack Gianino |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -526,4 +566,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/andre-hellers-wonderhouse-4646): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

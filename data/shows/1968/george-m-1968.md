@@ -485,10 +485,38 @@ people:
       role: "Vocal Arrangements"
       name: "Jay Blackton"
       person_id: "53245"
+    - department: "music"
+      role: "Composer"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "Lyricist"
+      name: "George M Cohan"
+      person_id: "39064"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
       person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
+      name: "John Pascal"
+      person_id: "pbp-johnpascal"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Francine Pascal"
+      person_id: "pbp-francinepascal"
     - department: "direction"
       role: "director/choreographer"
       name: "Joe Layton"
@@ -531,6 +559,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom John"
+      person_id: "105457"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Designer"
       name: "Ronald Demann"
       person_id: "95743"
   producers:
@@ -584,8 +628,8 @@ people:
       name: "Carol Capelletti"
       person_id: "14682"
     - role: "General Manager"
-      name: "Allentuck Azenberg, and Wolsk"
-      person_id: "pbp-allentuckazenbergandwolsk"
+      name: "Allentuck, Azenberg, and Wolsk"
+      person_id: "ibdbp-allentuckazenbergandwolsk"
     - role: "Company Manager"
       name: "R. Tyler Gatchell, Jr."
       person_id: "pbp-rtylergatchelljr"
@@ -601,6 +645,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Assistant"
+      name: "Abby Quinn Hirsch"
+      person_id: "542"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -732,10 +782,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -852,10 +902,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Robert Stanley |
+| Composer | George M Cohan |
+| Lyricist | George M Cohan |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Jay Blackton |
 | Musical Supervisor | Laurence Rosenthal |
 | Vocal Arrangements | Jay Blackton |
+| Vocal arrangements by | Jay Blackton |
 | assistant conductor | Robert Stanley |
 | composer | George M Cohan |
 | composer/lyricist (revisions) | Mary Cohan |
@@ -876,9 +930,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Tom H John |
+| Scenic Designer | Tom John |
 | costume designer | Freddy Wittop |
 | hair designer | Ronald De Mann |
 | lighting designer | Martin Aronstein |
@@ -895,11 +953,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Advertising | Fred Golden, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Lee Welling, William Falkner |
 | Casting | Carol Capelletti |
 | Company Manager | R. Tyler Gatchell, Jr. |
-| General Manager | Allentuck Azenberg, and Wolsk |
+| General Manager | Allentuck, Azenberg, and Wolsk |
+| Press Assistant | Abby Quinn Hirsch |
 | Press Representative | Frank Goodman, Martin Shwartz |
 | Stage Manager | Tony Manzi |
 | advertising | Fred Golden |
@@ -974,5 +1033,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [George M!](https://en.wikipedia.org/wiki/George_M%21) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/george-m-3388): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

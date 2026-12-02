@@ -133,6 +133,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Madame Arcati"
+      performer: "Patricia Conolly"
+      person_id: "86953"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -200,6 +206,26 @@ people:
       role: "Wig Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Finlay James"
+      person_id: "33768"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Douglas Urbanski"
@@ -256,6 +282,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Kingwill & Goossen, Inc."
+      person_id: "ibdbp-kingwillgoosseninc"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -384,6 +416,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Charles; Doctor Bradman | Lewis Arlt | Understudy/Swing |
 | Edith; Mrs. Bradman | Le Clanché du Rand | Understudy/Swing |
 | Elvira; Ruth | Jennifer Harmon | Understudy/Swing |
+| Madame Arcati | Patricia Conolly | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -411,10 +444,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Richard Nelson |
+| Lighting Designer | Richard Nelson |
 | Scenic Design | Finlay James |
+| Scenic Designer | Finlay James |
 | Sound Design | Jan Nebozenko |
+| Sound Designer | Jan Nebozenko |
 | Wig Design | Paul Huntley |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | Paul Huntley |
@@ -434,9 +472,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Hughes / Moss Casting |
-| General Manager | Kingwill &amp; Goossen, Inc. |
+| General Manager | Kingwill & Goossen, Inc., Kingwill &amp; Goossen, Inc. |
 | Press Representative | Adrian Bryan Brown, Joshua Ellis, Reva Cooper |
 | Production Stage Manager | Murray Gitlin, TL Boston |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -497,4 +535,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/blithe-spirit-neil-simon-theatre-vault-0000000868): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/blithe-spirit-4447): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

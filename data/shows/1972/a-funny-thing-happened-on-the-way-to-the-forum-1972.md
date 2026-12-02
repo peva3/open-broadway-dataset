@@ -257,6 +257,26 @@ people:
       role: "Music Orchestrations"
       name: "Sid Ramin"
       person_id: "100038"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Additional dance music by"
+      name: "Richard De+Benidictis"
+      person_id: "92647"
     - department: "writing"
       role: "bookwriter"
       name: "Burt Shevelove"
@@ -267,6 +287,14 @@ people:
       person_id: "90243"
     - department: "writing"
       role: "Writer"
+      name: "Larry Gelbart"
+      person_id: "64702"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Burt Shevelove"
+      person_id: "13562"
+    - department: "writing"
+      role: "Book Writer"
       name: "Larry Gelbart"
       person_id: "64702"
     - department: "direction"
@@ -297,6 +325,14 @@ people:
       role: "Choreographer"
       name: "Ralph Beaumont"
       person_id: "90999"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Howard Krieger"
+      person_id: "47457"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Marc Wilder"
+      person_id: "72068"
     - department: "design"
       role: "hair designer"
       name: "Dorman Allison"
@@ -327,6 +363,22 @@ people:
       person_id: "42697"
     - department: "design"
       role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Hair Designer"
       name: "Dorman Allison"
       person_id: "24782"
   producers:
@@ -394,6 +446,18 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "Eugene Wolsk"
+      person_id: "32479"
+    - role: "General Press Representative"
+      name: "Betty Lee Hunt Associates, Inc."
+      person_id: "pbp-bettyleehuntassociatesinc"
+    - role: "Assistant Press Representative"
+      name: "Maria Pucci"
+      person_id: "73141"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -601,7 +665,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional dance music | Richard De+Benidictis |
+| Additional dance music by | Richard De+Benidictis |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Sid Ramin |
+| Music orchestrated by | Irwin Kostal, Sid Ramin |
 | Orchestrator | Irwin Kostal |
 | composer | Stephen Sondheim |
 | dance music (additional) | Richard De+Benidictis |
@@ -613,6 +681,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Howard Krieger |
+| Assistant. to the Choreographer | Marc Wilder |
 | Asst. to the Choreographer | Marc Wilder |
 | Choreographer | Ralph Beaumont |
 | Director | Burt Shevelove |
@@ -626,9 +696,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Hair Design | Dorman Allison |
+| Hair Designer | Dorman Allison |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | James Trittipo |
+| Scenic Designer | James Trittipo |
 | costume designer | Noel Taylor |
 | hair designer | Dorman Allison |
 | lighting designer | H R Poindexter |
@@ -646,11 +720,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
-| Assistant Press Representative | Harriett Trachtenberg, Maria Cristina Pucci |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
+| Assistant Press Representative | Harriett Trachtenberg, Maria Cristina Pucci, Maria Pucci |
 | Assistant Stage Manager | Patrick Spohn |
-| General Manager | Emanuel Azenberg, Eugene V Wolsk |
-| General Press Representative | Betty Lee Hunt |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk, Eugene Wolsk |
+| General Press Representative | Betty Lee Hunt, Betty Lee Hunt Associates, Inc. |
 | Lunt-Fontanne Theatre General Manager | Arthur Rubin |
 | Press Associate | Henry Luhrman |
 | Stage Manager | Scott Jackson |
@@ -727,4 +801,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-lunt-fontanne-theatre-vault-0000005054): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-funny-thing-happened-on-the-way-to-the-forum-3525): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

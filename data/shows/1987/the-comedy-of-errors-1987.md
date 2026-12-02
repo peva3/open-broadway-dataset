@@ -275,6 +275,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Antipholus of Syracuse"
+      performer: "Paul Magid"
+      person_id: "ibdbp-paulmagid"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -299,6 +306,14 @@ people:
       role: "Incidental music composed with"
       name: "Thaddeus Spae"
       person_id: "pbp-thaddeusspae"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Douglas Wieselman"
+      person_id: "25765"
+    - department: "music"
+      role: "Incidental music arranged by"
+      name: "Douglas Wieselman"
+      person_id: "25765"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
@@ -335,6 +350,10 @@ people:
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara M Groves"
+      person_id: "8301"
     - department: "design"
       role: "scenic designer"
       name: "David Gropman"
@@ -365,6 +384,22 @@ people:
       person_id: "87618"
     - department: "design"
       role: "Sound Design"
+      name: "John Kilgore"
+      person_id: "57885"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
       name: "John Kilgore"
       person_id: "57885"
   producers:
@@ -522,6 +557,7 @@ No pre-Broadway engagement recorded.
 | Angelo; Second Merchant; Ensemble | Alec Willows |
 | Antipholus of Ephesus | Howard Jay Patterson |
 | Antipholus of Ephesus; Ensemble | Howard Jay Patterson |
+| Antipholus of Syracuse | Paul Magid |
 | Antipholus of Syracuse; Ensemble | Paul David Magid |
 | Balthasar; Ensemble | Mark Sackett |
 | Courtesan; Emilia; Ensemble | Ethyl Eichelberger |
@@ -576,6 +612,8 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Douglas Wieselman |
 | Incidental Music Arrangements | Douglas Wieselman |
+| Incidental music arranged by | Douglas Wieselman |
+| Incidental music by | Douglas Wieselman |
 | Incidental music composed with | Thaddeus Spae |
 | Musical Director | Douglas Wieselman |
 | composer (incidental music) | Douglas Wieselman |
@@ -586,7 +624,7 @@ No guest appearances recorded.
 | --- | --- |
 | Director | Robert Woodruff |
 | LCT Artistic Director | Gregory Mosher |
-| LCT Director of Development | Barbara Groves |
+| LCT Director of Development | Barbara Groves, Barbara M Groves |
 | LCT Director of Marketing | Thomas Cott |
 | director | Robert Woodruff |
 | lct director of development | Barbara M Groves |
@@ -597,9 +635,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
 | Sound Design | John Kilgore |
+| Sound Designer | John Kilgore |
 | costume designer | Susan Hilferty |
 | lighting designer | Paul Gallo |
 | scenic designer | David Gropman |
@@ -694,4 +736,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Comedy of Errors](https://en.wikipedia.org/wiki/The_Comedy_of_Errors) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-comedy-of-errors-4471): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

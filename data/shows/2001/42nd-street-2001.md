@@ -787,6 +787,216 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Diane"
+      performer: "Renée Klapmeyer"
+      person_id: "92270"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jeremy Benton"
+      person_id: "pbp-jeremybenton"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sara Brians"
+      person_id: "98609"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Callie Carter"
+      person_id: "14009"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nikki Della Penta"
+      person_id: "pbp-nikkidellapenta"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Regan Kays"
+      person_id: "pbp-regankays"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Cara Kjellman"
+      person_id: "14174"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Todd Lattimore"
+      person_id: "105239"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Gavin Lodge"
+      person_id: "37812"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Jennifer Marquardt"
+      person_id: "54569"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sarah McLellan"
+      person_id: "pbp-sarahmclellan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tony Palomino"
+      person_id: "pbp-tonypalomino"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Alison Paterson"
+      person_id: "pbp-alisonpaterson"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "John James Scacchetti"
+      person_id: "57831"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Erika Vaughn"
+      person_id: "31363"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Josh Walden"
+      person_id: "60329"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "Kevin B. Worley"
+      person_id: "ibdbp-kevinbworley"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy Brock, Maggie Jones"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac, Thug, Doctor"
+      performer: "Will Armstrong"
+      person_id: "109919"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac, Thug, Doctor, Andy Lee"
+      performer: "Chris Clay"
+      person_id: "17685"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Marsh, Abner Dillon"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      covers: null
+      start: null
+      end: null
+    - character: "Pat Denning"
+      performer: "Alexander deJong"
+      person_id: "2732"
+      covers: null
+      start: null
+      end: null
+    - character: "Annie, Phyllis"
+      performer: "Emily Fletcher"
+      person_id: "30697"
+      covers: null
+      start: null
+      end: null
+    - character: "Phyllis"
+      performer: "Kristen Gaetz"
+      person_id: "ibdbp-kristengaetz"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie Jones, Annie"
+      performer: "Susan Haefner"
+      person_id: "102103"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy Lawlor"
+      performer: "Matt Lashey"
+      person_id: "76596"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Barry, Abner Dillon"
+      performer: "Steve Luker"
+      person_id: "pbp-steveluker"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Joni Michelle"
+      person_id: "pbp-jonimichelle"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy Lee, Bert Barry"
+      performer: "Joel Newsome"
+      person_id: "pbp-joelnewsome"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Shannon O'Bryan"
+      person_id: "99495"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy Lee"
+      performer: "Eric Sciotto"
+      person_id: "31248"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorraine"
+      performer: "Kelly Sheehan"
+      person_id: "63107"
+      covers: null
+      start: null
+      end: null
+    - character: "Peggy Sawyer"
+      performer: "Vanessa Sonon"
+      person_id: "pbp-vanessasonon"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert Barry, Andy Lee"
+      performer: "Jonathan Taylor"
+      person_id: "pbp-jonathantaylor"
+      covers: null
+      start: null
+      end: null
+    - character: "Mac, Thug, Doctor"
+      performer: "Mike Warshaw"
+      person_id: "79654"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -846,6 +1056,26 @@ people:
       role: "Additional Vocal Arrangements"
       name: "Donald Johnston"
       person_id: "24285"
+    - department: "music"
+      role: "Composer"
+      name: "Harry Warren"
+      person_id: "44499"
+    - department: "music"
+      role: "Lyricist"
+      name: "Al Dubin"
+      person_id: "1562"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Additional orchestrations by"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "Additional vocal arrangements by"
+      name: "Donald Johnston"
+      person_id: "24285"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Bradford Ropes"
@@ -858,6 +1088,14 @@ people:
       role: "Musical Adaptation and Arrangements"
       name: "Donald Johnston"
       person_id: "24285"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Mark Bramble"
+      person_id: "74590"
     - department: "direction"
       role: "assistant choreographer"
       name: "Kelli Barclay"
@@ -886,6 +1124,10 @@ people:
       role: "Assistant Choreographer"
       name: "Kelli Barclay"
       person_id: "63053"
+    - department: "direction"
+      role: "Musical Staging and New Choreography by"
+      name: "Randy Skinner"
+      person_id: "91391"
     - department: "design"
       role: "associate scenic designer"
       name: "Chad Owens"
@@ -986,6 +1228,70 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jason Lyons"
       person_id: "53155"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Roger Kirk"
+      person_id: "95406"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Nancy A. Palmatier"
+      person_id: "ibdbp-nancyapalmatier"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robert Jay Braun"
+      person_id: "94306"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yank Frances"
+      person_id: "ibdbp-yankfrances"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Daniel Ordower"
+      person_id: "21028"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
   producers:
     - role: "executive producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -1008,6 +1314,12 @@ people:
     - role: "Executive Producer"
       name: "Matt Olin"
       person_id: "pbp-mattolin"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
+    - role: "Executive Producer"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -1123,6 +1435,12 @@ people:
     - role: "Assistant Company Manager"
       name: "Kelly Rach"
       person_id: "63104"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "piano"
       performer: "Fred Lassen"
@@ -1267,6 +1585,10 @@ people:
     - instrument: "Woodwinds"
       performer: "Scott Shachter"
       person_id: "99058"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Leise Anschuetz"
+      person_id: "ibdbp-leiseanschuetz"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -2925,10 +3247,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -3063,26 +3385,61 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Abner Dillon; Pat Denning | Allen Fitzpatrick | Understudy/Swing |
+| Andy Lee | Eric Sciotto | Understudy/Swing |
 | Andy Lee | Randy Bobish | Understudy/Swing |
+| Andy Lee, Bert Barry | Joel Newsome | Understudy/Swing |
 | Andy Lee; Bert Barry | Brad Aspel | Understudy/Swing |
+| Annie, Phyllis | Emily Fletcher | Understudy/Swing |
 | Anytime Annie; Maggie Jones | Amy Dolan | Understudy/Swing |
+| Bert Barry, Abner Dillon | Steve Luker | Understudy/Swing |
+| Bert Barry, Andy Lee | Jonathan Taylor | Understudy/Swing |
+| Billy Lawlor | Matt Lashey | Understudy/Swing |
 | Billy Lawlor | Shonn Wiley | Understudy/Swing |
 | Diane | Renée Feder | Understudy/Swing |
+| Diane | Renée Klapmeyer | Understudy/Swing |
 | Doctor; Mac; Thug | Darin Phelps | Understudy/Swing |
 | Dorothy Brock | Jessica Kostival | Understudy/Swing |
+| Dorothy Brock, Maggie Jones | Dorothy Stanley | Understudy/Swing |
 | Dorothy Brock; Maggie Jones | Beth Leavel | Understudy/Swing |
 | Julian Marsh | Richard Muenz | Understudy/Swing |
+| Julian Marsh, Abner Dillon | Michael Dantuono | Understudy/Swing |
 | Julian Marsh; Pat Denning | Jerry Tellier | Understudy/Swing |
+| Lorraine | Kelly Sheehan | Understudy/Swing |
 | Lorraine; Peggy Sawyer | Erin Stoddard | Understudy/Swing |
+| Mac, Thug, Doctor | Will Armstrong | Understudy/Swing |
+| Mac, Thug, Doctor | Mike Warshaw | Understudy/Swing |
+| Mac, Thug, Doctor, Andy Lee | Chris Clay | Understudy/Swing |
+| Maggie Jones, Annie | Susan Haefner | Understudy/Swing |
+| Partial Swing | Erika Vaughn | Understudy/Swing |
+| Partial Swing | Gavin Lodge | Understudy/Swing |
 | Partial Swing | Isabelle Flachsmann | Understudy/Swing |
+| Partial Swing | Jennifer Marquardt | Understudy/Swing |
+| Partial Swing | John James Scacchetti | Understudy/Swing |
 | Partial Swing | Merrill West | Understudy/Swing |
+| Partial Swing | Kevin B. Worley | Understudy/Swing |
+| Partial Swing | Alison Paterson | Understudy/Swing |
+| Partial Swing | Regan Kays | Understudy/Swing |
 | Partial Swing; Anytime Annie | Becky Berstler | Understudy/Swing |
 | Partial Swing; Phyllis | Elisa Van Duyne | Understudy/Swing |
+| Pat Denning | Alexander deJong | Understudy/Swing |
 | Peggy Sawyer | Meredith Patterson | Understudy/Swing |
+| Peggy Sawyer | Shannon O'Bryan | Understudy/Swing |
+| Peggy Sawyer | Joni Michelle | Understudy/Swing |
+| Peggy Sawyer | Vanessa Sonon | Understudy/Swing |
+| Phyllis | Kristen Gaetz | Understudy/Swing |
 | Swing | Brian J Marcum | Understudy/Swing |
 | Swing | Kelli Barclay | Understudy/Swing |
 | Swing | Melissa Giattino | Understudy/Swing |
 | Swing; Doctor; Mac; Thug | Luke Walrath | Understudy/Swing |
+| Understudy/Swing | Todd Lattimore | Understudy/Swing |
+| Understudy/Swing | Callie Carter | Understudy/Swing |
+| Understudy/Swing | Cara Kjellman | Understudy/Swing |
+| Understudy/Swing | Josh Walden | Understudy/Swing |
+| Understudy/Swing | Sara Brians | Understudy/Swing |
+| Understudy/Swing | Jeremy Benton | Understudy/Swing |
+| Understudy/Swing | Nikki Della Penta | Understudy/Swing |
+| Understudy/Swing | Sarah McLellan | Understudy/Swing |
+| Understudy/Swing | Tony Palomino | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -3157,8 +3514,13 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Donald Johnston |
 | Additional Vocal Arrangements | Donald Johnston |
+| Additional orchestrations by | Donald Johnston |
+| Additional vocal arrangements by | Donald Johnston |
 | Associate Conductor | Fred Lassen, Matthew Sklar |
+| Composer | Harry Warren |
 | Conductor | Todd Ellison |
+| Lyricist | Al Dubin |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Todd Ellison |
 | Original Orchestrations | Philip J Lang |
 | associate conductor | Matthew Sklar |
@@ -3177,6 +3539,7 @@ No guest appearances recorded.
 | Assistant Director | Valerie Gardner Rives |
 | Director | Mark Bramble |
 | Musical Staging and New Choreography | Randy Skinner |
+| Musical Staging and New Choreography by | Randy Skinner |
 | assistant choreographer | Kelli Barclay |
 | choreographer | Randy Skinner |
 | director | Mark Bramble |
@@ -3185,16 +3548,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Daniel Ordower, Jason Lyons |
 | Assistant Lighting Designer | Daniel Ordower, Jason Lyons |
+| Assistant Scenic Design | Jesse Poleshuck, Robert Bissinger, Robert Jay Braun, Robert John Andrusko, Yank Frances |
+| Associate Costume Design | Nancy A. Palmatier |
 | Associate Costume Designer | Nancy Palmatier |
+| Associate Lighting Design | Philip S Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Chad Owens |
 | Associate Scenic Designer | Chad Owens |
+| Associate Sound Design | Janet Smith |
 | Associate Sound Designer | Janet Smith |
 | Costume Design | Roger Kirk |
 | Costume Design Assistant | Angela Kahler, Jennifer Halpern, Johann A. Stegmeir |
+| Costume Designer | Roger Kirk |
+| Hair and Wig Design by | David H Lawrence |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter Fitzgerald |
 | Wigs & Hair Design | David H Lawrence |
 | assistant lighting designer | Daniel Ordower |
 | assistant scenic designer | Jesse Poleshuck |
@@ -3212,8 +3586,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Executive Producer | Dodger Management Group, Matt Olin |
-| Producer | Joop Van+Den+Ende, Stage Holding, The+Dodgers |
+| Executive Producer | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Matt Olin |
+| Producer | Dodger Theatricals, Joop Van+Den+Ende, Stage Holding, The+Dodgers |
 | executive producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Joop Van+Den+Ende |
 
@@ -3223,7 +3597,7 @@ No guest appearances recorded.
 | --- | --- |
 | 3rd Assistant Stage Manager | Charlene Speyerer |
 | 3rd assistiant stage manager | Charlene Speyerer |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Kelly Rach, Scott Wilcox |
 | Assistant Stage Manager | Adam John Hunter, Janet Friedman, Laura Brown MacKinnon, Patty Lyons, Tripp Phillips, Zoya Kachadurian |
 | Casting | Jay Binder |
@@ -3231,7 +3605,7 @@ No guest appearances recorded.
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
 | Marketing Consultant | Margery Singer |
-| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Jim Byk, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Amy Jacobs, Boneau  Bryan Brown, Jim Byk, Susanne Tighe |
 | Production Stage Manager | Arturo E Porazzi, Frank Hartenstein, Karen Armstrong, Tripp Phillips |
 | Stage Manager | Karen Armstrong, Patty Lyons, Tripp Phillips |
 | advertising | Inc. Serino Coyne |
@@ -3250,7 +3624,7 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Bill Ellison, John Arbo |
 | Drums | Tony Tedesco |
-| French Horn | Leise Anschuetz Paer, Michael Ishii, Theresa MacDonnell |
+| French Horn | Leise Anschuetz, Leise Anschuetz Paer, Michael Ishii, Theresa MacDonnell |
 | Guitar | Scott Kuney |
 | Harp | Victoria Drake |
 | Percussion | Kory Grossman |
@@ -3376,6 +3750,7 @@ Dorothy's ankle is broken, and the show may close, but the chorus kids will not 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [42nd Street (musical)](https://en.wikipedia.org/wiki/42nd_Street_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/42nd-street-12864): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

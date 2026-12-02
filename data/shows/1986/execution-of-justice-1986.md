@@ -430,6 +430,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -446,6 +462,9 @@ people:
     - role: "Producer"
       name: "Mortimer Caplin"
       person_id: "pbp-mortimercaplin"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "general press representative"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -489,6 +508,9 @@ people:
     - role: "Advertising"
       name: "The Golden Group"
       person_id: "103779"
+    - role: "Stage Manager"
+      name: "Fredric Hanson"
+      person_id: "37121"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -742,9 +764,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Ming Cho Lee |
+| Scenic Designer | Ming Cho Lee |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Pat Collins |
 | scenic designer | Ming Cho Lee |
@@ -754,7 +780,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lester Osterman Jr., Marjorie Osterman, Mortimer Caplin |
+| Producer | Lester Osterman, Lester Osterman Jr., Marjorie Osterman, Mortimer Caplin |
 | producer | Marjorie Osterman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -768,7 +794,7 @@ No music credits recorded.
 | General Manager | Allan Francis |
 | General Press Representative | Hunt / Pucci Associates |
 | Production Stage Manager | Frank Marino |
-| Stage Manager | Fred Hanson |
+| Stage Manager | Fred Hanson, Fredric Hanson |
 | advertising | The Golden Group |
 | assistant stage manager | Elise Warner |
 | casting | Johnson Liff Associates |
@@ -844,5 +870,6 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Execution of Justice](https://en.wikipedia.org/wiki/Execution_of_Justice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/execution-of-justice-4399): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

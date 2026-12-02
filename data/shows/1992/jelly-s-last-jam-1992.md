@@ -461,6 +461,48 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Gran Mimi, Miss Mamie"
+      performer: "Claire Bathé"
+      person_id: "18319"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Jelly"
+      performer: "Jimmy W Tate"
+      person_id: "55717"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rosa Curry"
+      person_id: "95904"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Keith L. Thomas"
+      person_id: "ibdbp-keithlthomas"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Nora Cole"
+      person_id: "85179"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Bolden"
+      performer: "Steven Cates"
+      person_id: "pbp-stevencates"
+      covers: null
+      start: null
+      end: null
+    - character: "A Melrose Brother"
+      performer: "Keith Crowningshield"
+      person_id: "62971"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -504,6 +546,22 @@ people:
       role: "Musical Supervisor"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "music"
+      role: "Composer"
+      name: "Jelly Roll Morton"
+      person_id: "54383"
+    - department: "music"
+      role: "Lyricist"
+      name: "Susan Birkenhead"
+      person_id: "102034"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Daryl M Waters"
+      person_id: "21364"
     - department: "writing"
       role: "bookwriter"
       name: "George C Wolfe"
@@ -512,6 +570,10 @@ people:
       role: "music adaptation"
       name: "Luther Henderson"
       person_id: "70250"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George C Wolfe"
+      person_id: "38480"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -538,6 +600,14 @@ people:
       person_id: "41977"
     - department: "direction"
       role: "Tap Choreography"
+      name: "Ted L Levy"
+      person_id: "103234"
+    - department: "direction"
+      role: "Tap Choreography by"
+      name: "Gregory Hines"
+      person_id: "41977"
+    - department: "direction"
+      role: "Tap Choreography by"
       name: "Ted L Levy"
       person_id: "103234"
     - department: "design"
@@ -596,6 +666,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Jeffrey Frank"
+      person_id: "54294"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -633,6 +723,9 @@ people:
     - role: "Original Producer"
       name: "Center Theatre Group"
       person_id: "pbp-centertheatregroup"
+    - role: "Associate Producer"
+      name: "Peggy Hill Rosenkranz"
+      person_id: "88585"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -688,6 +781,15 @@ people:
     - role: "Press Associate"
       name: "Carol R Fineman"
       person_id: "14804"
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Jelly's Red Hot Peppers - Banjo"
       performer: "Steve Bargonetti"
@@ -712,6 +814,10 @@ people:
     - instrument: "Jelly's Red Hot Peppers - Trumpet"
       performer: "Virgil Jones"
       person_id: "pbp-virgiljones"
+      chair: null
+    - instrument: "Jelly's Red Hot Peppers - Bass"
+      performer: "Ben Brown"
+      person_id: "9150"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1631,10 +1737,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1729,16 +1835,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | A Honey | Melissa Haizlip | Understudy/Swing |
 | A Melrose Brother | Bill Brassea | Understudy/Swing |
+| A Melrose Brother | Keith Crowningshield | Understudy/Swing |
 | Anita | Stephanie Pope | Understudy/Swing |
+| Anita | Nora Cole | Understudy/Swing |
 | Buddy Bolden | Adrian Bailey | Understudy/Swing |
+| Buddy Bolden | Steven Cates | Understudy/Swing |
 | Chimney Man | Ken Ard | Understudy/Swing |
+| Gran Mimi, Miss Mamie | Claire Bathé | Understudy/Swing |
 | Gran Mimi; Miss Mamie | Clare Bathé | Understudy/Swing |
 | Jack the Bear | Ralph Deaton | Understudy/Swing |
 | Jelly Roll Morton | Lawrence Hamilton | Understudy/Swing |
 | Swing | Janice Lorraine Holt | Understudy/Swing |
 | Swing | Ken Roberson | Understudy/Swing |
 | Swing | La Rose Saxon | Understudy/Swing |
+| Understudy/Swing | Rosa Curry | Understudy/Swing |
+| Understudy/Swing | Keith L. Thomas | Understudy/Swing |
 | Young Jelly | Jimmy Tate | Understudy/Swing |
+| Young Jelly | Jimmy W Tate | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1755,9 +1868,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Conductor | Daryl Waters |
+| Associate Conductor | Daryl M Waters, Daryl Waters |
+| Composer | Jelly Roll Morton |
 | Conductor | Linda Twine |
+| Lyricist | Susan Birkenhead |
 | Music Orchestrator | Luther Henderson |
+| Music orchestrated by | Luther Henderson |
 | Musical Director | Linda Twine |
 | Musical Supervisor | Luther Henderson |
 | associate conductor | Daryl M Waters |
@@ -1773,6 +1889,7 @@ No guest appearances recorded.
 | Choreographer | Hope Clarke |
 | Director | George C Wolfe |
 | Tap Choreography | Gregory Hines, Ted L Levy |
+| Tap Choreography by | Gregory Hines, Ted L Levy |
 | choreographer | Hope Clarke |
 | choreographer (tap choreography) | Ted L Levy |
 | director | George C Wolfe |
@@ -1783,10 +1900,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Toni Leslie James |
+| Costume Designer | Toni Leslie James |
 | Hair Design | Jeffrey Frank |
+| Hair Designer | Jeffrey Frank |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | assistant lighting designer | Susan A White |
 | costume designer | Toni Leslie James |
 | hair designer | Jeffrey Frank |
@@ -1800,7 +1922,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Dentsu Inc., New York, Marilyn Hall, Peggy Hill |
+| Associate Producer | Dentsu Inc., New York, Marilyn Hall, Peggy Hill, Peggy Hill Rosenkranz |
 | Executive Producer | David, Strong, Warner, Inc. |
 | Original Producer | Center Theatre Group |
 | Producer | Margo Lion, Pamela Koslow |
@@ -1814,12 +1936,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Hughes / Moss Casting, Stanley Soble |
 | Company Manager | Susan Gustafson |
 | Marketing | Caroline Jones Advertising, Inc. |
 | Press Associate | Carol R Fineman |
-| Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
+| Production Stage Manager | Arturo E Porazzi |
 | Stage Manager | Arturo E Porazzi, Bernita Robinson, Bonnie L Becker |
 | advertising | Inc. Serino Coyne |
 | casting | Stanley Soble |
@@ -1835,7 +1958,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Jelly's Red Hot Peppers - Banjo | Steve Bargonetti |
-| Jelly's Red Hot Peppers - Bass | Benjamin Franklin Brown |
+| Jelly's Red Hot Peppers - Bass | Ben Brown, Benjamin Franklin Brown |
 | Jelly's Red Hot Peppers - Clarinet | Bill Easley |
 | Jelly's Red Hot Peppers - Drums | Brian Grice |
 | Jelly's Red Hot Peppers - Trombone | Britt Woodman |
@@ -1938,6 +2061,7 @@ Forced to go on the road, Morton becomes a prominent composer and musician, and 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jelly's Last Jam](https://en.wikipedia.org/wiki/Jelly%27s_Last_Jam) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jellys-last-jam-4684): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

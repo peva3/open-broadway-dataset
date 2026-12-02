@@ -279,8 +279,28 @@ people:
       role: "Vocal Arrangements"
       name: "James Raitt"
       person_id: "52064"
+    - department: "music"
+      role: "Composer"
+      name: "Brian Gari"
+      person_id: "12856"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Gari"
+      person_id: "12856"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "James Raitt"
+      person_id: "52064"
     - department: "writing"
       role: "bookwriter"
+      name: "Allan Knee"
+      person_id: "3685"
+    - department: "writing"
+      role: "Book Writer"
       name: "Allan Knee"
       person_id: "3685"
     - department: "direction"
@@ -303,6 +323,14 @@ people:
       role: "Choreographer"
       name: "Dennis Dennehy"
       person_id: "23027"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Stevens"
+      person_id: "105971"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Danielle P Connell"
+      person_id: "21127"
     - department: "design"
       role: "sound designer"
       name: "Abe Jacob"
@@ -359,6 +387,26 @@ people:
       role: "Associate Lighting Design"
       name: "John McKernon"
       person_id: "58124"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gail Cooper Hecht"
+      person_id: "37510"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Howard Leonard"
+      person_id: "47468"
   producers:
     - role: "producer"
       name: "Rory Rosegarten"
@@ -409,6 +457,21 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Frank Scardino Associates, Inc."
+      person_id: "pbp-frankscardinoassociatesinc"
+    - role: "Production Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+    - role: "General Press Representative"
+      name: "Henry Luhrman Associates"
+      person_id: "46249"
+    - role: "Casting"
+      name: "Linda Watson"
+      person_id: "67837"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -565,10 +628,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Brian Gari |
 | Conductor | Gregory J Dlugos |
+| Lyricist | Brian Gari |
 | Music Orchestrations | Larry Hochman |
 | Musical Director | Gregory J Dlugos |
+| Orchestrator | Larry Hochman |
 | Vocal Arrangements | James Raitt |
+| Vocal arrangements by | James Raitt |
 | conductor | Gregory J Dlugos |
 | lyricist | Brian Gari |
 | orchestrator | Larry Hochman |
@@ -578,8 +645,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Danielle P Connell |
 | Choreographer | Dennis Dennehy |
-| Director | Philip Rose |
+| Director | Philip Rose, Tony Stevens |
 | assistant to the choreographer | Danielle P Connell |
 | choreographer | Dennis Dennehy |
 | director | Tony Stevens |
@@ -590,11 +658,16 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Lighting Design | John McKernon |
 | Costume Design | Gail Cooper Hecht |
+| Costume Designer | Gail Cooper Hecht |
 | Hair Design | Howard Leonard |
+| Hair Designer | Howard Leonard |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Projection Coordinator | Barbara Tumarkin Dunham |
 | Scenic Design | Clarke Dunham |
+| Scenic Designer | Clarke Dunham |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | associate lighting designer | John McKernon |
 | costume designer | Gail Cooper Hecht |
 | hair designer | Howard Leonard |
@@ -614,12 +687,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
 | Assistant Stage Manager | Lorna Littleway |
-| Casting | Lynda Watson |
-| General Manager | Frank Scardino |
-| General Press Representative | Henry Luhrman |
-| Production Stage Manager | Mortimer V Halpern |
+| Casting | Linda Watson, Lynda Watson |
+| General Manager | Frank Scardino, Frank Scardino Associates, Inc. |
+| General Press Representative | Henry Luhrman, Henry Luhrman Associates |
+| Production Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | Stage Manager | Brian A Kaufman |
 | advertising | Grey Entertainment & Media |
 | assistant stage manager | Lorna Littleway |
@@ -690,4 +763,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Late Nite Comic](https://en.wikipedia.org/wiki/Late_Nite_Comic) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/late-nite-comic-4482): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

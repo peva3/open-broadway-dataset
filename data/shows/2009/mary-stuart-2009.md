@@ -222,6 +222,14 @@ people:
       role: "Playwright"
       name: "Friedrich Schiller"
       person_id: "37182"
+    - department: "writing"
+      role: "Writer"
+      name: "Friedrich Schiller"
+      person_id: "37182"
+    - department: "writing"
+      role: "New adaptation by"
+      name: "Peter Oswald"
+      person_id: "89368"
     - department: "direction"
       role: "director of marketing"
       name: "Eric Schnall"
@@ -252,6 +260,10 @@ people:
       person_id: "104739"
     - department: "direction"
       role: "Marketing Director"
+      name: "Eric Schnall"
+      person_id: "31247"
+    - department: "direction"
+      role: "Director of Marketing"
       name: "Eric Schnall"
       person_id: "31247"
     - department: "design"
@@ -330,6 +342,30 @@ people:
       role: "Associate Hair Design"
       name: "Luc Verschueren"
       person_id: "69730"
+    - department: "design"
+      role: "Scenic and Costume Design by"
+      name: "Anthony Ward"
+      person_id: "6278"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
@@ -382,6 +418,21 @@ people:
     - role: "Producer"
       name: "Chase Mishkin"
       person_id: "17432"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "Neal Street Productions/Matthew Byam Shaw"
+      person_id: "ibdbp-nealstreetproductionsmatthewbyamshaw"
+    - role: "Producer"
+      name: "Jean Doumanian/Ruth Hendel"
+      person_id: "ibdbp-jeandoumanianruthhendel"
+    - role: "Producer"
+      name: "David Binder/CarlWend Productions/Spring Sirkin"
+      person_id: "ibdbp-davidbindercarlwendproductionsspringsirkin"
+    - role: "Producer"
+      name: "Daryl Roth/James L. Nederlander/Chase Mishkin"
+      person_id: "ibdbp-darylrothjameslnederlanderchasemishkin"
   crew:
     - role: "general manager"
       name: "Ltd. 101 Productions"
@@ -440,6 +491,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "UK Casting"
+      name: "Anne McNulty"
+      person_id: "5872"
+    - role: "Casting Associate"
+      name: "Camille Hickman"
+      person_id: "14083"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -803,10 +869,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -889,6 +955,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Director | Seth Sklar Heyn |
 | Director | Phyllida Lloyd |
+| Director of Marketing | Eric Schnall |
 | Fight Director | Thomas Schall |
 | Marketing Director | Eric Schnall |
 | assistant director | Seth Sklar Heyn |
@@ -900,16 +967,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Costume Design | Daryl A Stone |
+| Associate Costume Design | Daryl A Stone, Daryl Stone |
 | Associate Hair Design | Luc Verschueren |
-| Associate Lighting Design | Jake DeGroot, Philip S Rosenberg |
+| Associate Lighting Design | Jake DeGroot, Philip Rosenberg, Philip S Rosenberg |
 | Associate Scenic Design | Christine Peters |
 | Associate Sound Design | Jeremy Lee |
 | Costume Design | Anthony Ward |
 | Hair Design | Campbell Young Associates |
+| Hair Designer | Campbell Young |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Scenic Design | Anthony Ward |
+| Scenic and Costume Design by | Anthony Ward |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | associate costume designer | Daryl Stone |
 | associate hair designer | Luc Verschueren |
 | associate lighting designer | Philip S Rosenberg |
@@ -923,7 +994,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Arielle Tepper, Barbara Whitman, CarlWend Productions, Caro Newling, Chase Mishkin, Daryl Roth, David Binder, Debra Black, James L Nederlander, Jean Doumanian, Matthew Byam Shaw, Neal Street Productions, Ruth Hendel, Scott M. Delman, Spring Sirkin |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Barbara Whitman, CarlWend Productions, Caro Newling, Chase Mishkin, Daryl Roth, Daryl Roth/James L. Nederlander/Chase Mishkin, David Binder, David Binder/CarlWend Productions/Spring Sirkin, Debra Black, James L Nederlander, Jean Doumanian, Jean Doumanian/Ruth Hendel, Matthew Byam Shaw, Neal Street Productions, Neal Street Productions/Matthew Byam Shaw, Ruth Hendel, Scott M. Delman, Spring Sirkin |
 | producer | Barbara Whitman |
 | producer (original) | The Donmar Warehouse |
 
@@ -931,14 +1002,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
+| Casting Associate | Camille Hickman |
 | Company Manager | Sean Free |
 | Donmar Warehouse Casting | Anne McNulty |
 | General Manager | 101 Productions, Ltd. |
-| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Rachel Stange |
+| General Press Representative | Adrian Bryan Brown, Aperture Public Relations, Boneau  Bryan Brown, Jim Byk, Rachel Stange |
+| Press Associate | Jim Byk |
 | Production Stage Manager | Barclay Stiff |
 | Stage Manager | Brandon Kahn |
+| UK Casting | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
 | casting (uk) | Anne McNulty |
@@ -1026,6 +1100,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/mary-stuart-481070): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

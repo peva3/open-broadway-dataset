@@ -488,6 +488,30 @@ people:
       role: "Vocal Arrangements"
       name: "Donald Pippin"
       person_id: "24351"
+    - department: "music"
+      role: "Composer"
+      name: "Mark Sandrich Jr."
+      person_id: "74788"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sidney Michaels"
+      person_id: "100134"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Donald Pippin"
+      person_id: "24351"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance and incidental music by"
+      name: "Roger Adams"
+      person_id: "95337"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Sidney Michaels"
+      person_id: "100134"
     - department: "direction"
       role: "director"
       name: "Noel Willman"
@@ -518,6 +542,18 @@ people:
       person_id: "pbp-motley"
     - department: "design"
       role: "Lighting Design"
+      name: "Jack Brown"
+      person_id: "50103"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jack Brown"
       person_id: "50103"
   producers:
@@ -585,6 +621,9 @@ people:
     - role: "Advertising"
       name: "Ingram Ash"
       person_id: "48294"
+    - role: "Casting Consultant"
+      name: "Michael Shurtleff"
+      person_id: "79177"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -771,10 +810,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Frederick Vogelgesang |
+| Composer | Mark Sandrich Jr. |
 | Dance and incidental music | Roger Adams |
+| Dance and incidental music by | Roger Adams |
+| Lyricist | Sidney Michaels |
 | Music Orchestrator | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Donald Pippin |
 | Vocal Arrangements | Donald Pippin |
+| Vocal arrangements by | Donald Pippin |
 | assistant conductor | Frederick Vogelgesang |
 | composer | Mark Sandrich Jr. |
 | composer (additional) | Jerry Herman |
@@ -796,8 +840,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | Jack Brown |
+| Lighting Designer | Jack Brown |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jack Brown |
 
@@ -814,6 +861,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ingram Ash |
 | Assistant Stage Manager | John Hallow |
+| Casting Consultant | Michael Shurtleff |
 | Company Manager | George Oshrin |
 | General Manager | Edward H Davis |
 | General Press Representative | Harvey B Sabinson, Lee Solters |
@@ -891,4 +939,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ben Franklin in Paris](https://en.wikipedia.org/wiki/Ben_Franklin_in_Paris) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/ben-franklin-in-paris-2827): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

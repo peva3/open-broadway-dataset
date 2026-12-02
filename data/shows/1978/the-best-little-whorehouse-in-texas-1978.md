@@ -603,6 +603,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Laura Ackermann"
+      person_id: "pbp-lauraackermann"
+      covers: null
+      start: null
+      end: null
+    - character: "Edsel Mackey"
+      performer: "Roger Berdahl"
+      person_id: "95352"
+      covers: null
+      start: null
+      end: null
+    - character: "Ginger"
+      performer: "Diana Broderick"
+      person_id: "23252"
+      covers: null
+      start: null
+      end: null
+    - character: "Governor, Melvin P. Thorpe"
+      performer: "Gerry Burkhardt"
+      person_id: "40102"
+      covers: null
+      start: null
+      end: null
+    - character: "Shy, Ginger, Mona Stangley"
+      performer: "Becky Gelke"
+      person_id: "8980"
+      covers: null
+      start: null
+      end: null
+    - character: "Edsel Mackey, Narrator"
+      performer: "Stephen McNaughton"
+      person_id: "ibdbp-stephenmcnaughton"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheriff Ed Earl Dodd, Mayor Rufus Poindexter, Senator Wingwoah, C. J. Scruggs"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Doatsey Mae, Shy Kid"
+      performer: "Rebecca Seay"
+      person_id: "91897"
+      covers: null
+      start: null
+      end: null
+    - character: "Dawn"
+      performer: "Karen Sutherland"
+      person_id: "61840"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -626,8 +680,28 @@ people:
       role: "Vocal Arrangements"
       name: "Robert Billig"
       person_id: "93771"
+    - department: "music"
+      role: "Composer"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carol Hall"
+      person_id: "14731"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Robert Billig"
+      person_id: "93771"
     - department: "writing"
       role: "bookwriter"
+      name: "Peter Masterson"
+      person_id: "89323"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Larry L King"
+      person_id: "64735"
+    - department: "writing"
+      role: "Book Writer"
       name: "Peter Masterson"
       person_id: "89323"
     - department: "direction"
@@ -678,6 +752,22 @@ people:
       role: "Hair Design"
       name: "Michael Gottfried"
       person_id: "78716"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Gottfried"
+      person_id: "78716"
   producers:
     - role: "producer (original producer)"
       name: "Entermedia Theatre"
@@ -700,6 +790,9 @@ people:
     - role: "Producer"
       name: "Danny Kreitzberg"
       person_id: "21184"
+    - role: "Producer"
+      name: "Universal Pictures"
+      person_id: "106438"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -758,6 +851,9 @@ people:
     - role: "Press Representative"
       name: "Warren Knowlton"
       person_id: "109521"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra:
     - instrument: "bass"
       performer: "Pinada"
@@ -1200,10 +1296,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1321,13 +1417,22 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Amber; Ginger | Gina Ramsel | Understudy/Swing |
 | C. J. Scruggs; Governor; Mayor Rufus Poindexter; Senator Wingwoah | Don Crabtree | Understudy/Swing |
+| Dawn | Karen Sutherland | Understudy/Swing |
 | Dawn | Monica Tiller | Understudy/Swing |
 | Doatsey Mae | Jan Merchant | Understudy/Swing |
+| Doatsey Mae, Shy Kid | Rebecca Seay | Understudy/Swing |
 | Edsel Mackey | Paul Ukena Jr. | Understudy/Swing |
+| Edsel Mackey | Roger Berdahl | Understudy/Swing |
+| Edsel Mackey, Narrator | Stephen McNaughton | Understudy/Swing |
+| Ginger | Diana Broderick | Understudy/Swing |
+| Governor, Melvin P. Thorpe | Gerry Burkhardt | Understudy/Swing |
 | Jewel | Edwina Lewis | Understudy/Swing |
 | Mona Stangley | Susan Mansur | Understudy/Swing |
 | Sheriff Ed Earl Dodd | J Frank Lucas | Understudy/Swing |
+| Sheriff Ed Earl Dodd, Mayor Rufus Poindexter, Senator Wingwoah, C. J. Scruggs | John Newton | Understudy/Swing |
 | Shy | Lisa Brown | Understudy/Swing |
+| Shy, Ginger, Mona Stangley | Becky Gelke | Understudy/Swing |
+| Understudy/Swing | Laura Ackermann | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1367,9 +1472,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Carol Hall |
+| Lyricist | Carol Hall |
 | Musical Director | Robert Billig |
 | Musical Supervisor | Robert Billig |
 | Vocal Arrangements | Robert Billig |
+| Vocal arrangements by | Robert Billig |
 | lyricist | Carol Hall |
 | musical supervisor | Robert Billig |
 
@@ -1387,9 +1495,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | Michael Gottfried |
+| Hair Designer | Michael Gottfried |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Kellogg |
 | hair designer | Michael Gottfried |
 | lighting designer | Dennis Parichy |
 | scenic designer | Marjorie Kellogg |
@@ -1400,7 +1512,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Bonnie Champion |
 | Original Producer | Entermedia Theatre |
-| Producer | Danny Kreitzberg, Stevie Phillips, Universal Theatrical Group |
+| Producer | Danny Kreitzberg, Stevie Phillips, Universal Pictures, Universal Theatrical Group |
 | producer | Universal Pictures |
 | producer (original producer) | Entermedia Theatre |
 
@@ -1412,7 +1524,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Gina Ramsel, Nancy Lynch |
 | Company Manager | Leonard A Mulhern, Malcolm Allen |
 | General Manager | Jack Schlissel, Jay Kingwill |
-| General Press Representative | Jeffrey Richards |
+| General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Press Representative | Warren Knowlton |
 | Production Stage Manager | Paul Phillips |
 | Stage Manager | Jay Schlossberg Cohen |
@@ -1512,5 +1624,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-best-little-whorehouse-in-texas-4066): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

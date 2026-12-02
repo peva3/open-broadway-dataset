@@ -308,12 +308,20 @@ people:
       role: "Incidental Music"
       name: "Frederick Marshall"
       person_id: "36990"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Frederick Marshall"
+      person_id: "36990"
     - department: "writing"
       role: "playwright"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "writing"
       role: "Playwright"
+      name: "William Shakespeare"
+      person_id: "111483"
+    - department: "writing"
+      role: "Writer"
       name: "William Shakespeare"
       person_id: "111483"
     - department: "direction"
@@ -350,6 +358,14 @@ people:
       person_id: "36898"
     - department: "design"
       role: "Costume Design"
+      name: "Frederick Crooke"
+      person_id: "36898"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Frederick Crooke"
+      person_id: "36898"
+    - department: "design"
+      role: "Costume Designer"
       name: "Frederick Crooke"
       person_id: "36898"
   producers:
@@ -568,6 +584,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Frederick Marshall |
+| Incidental music by | Frederick Marshall |
 | composer (incidental music) | Frederick Marshall |
 
 ## Direction and Choreography
@@ -585,7 +602,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Frederick Crooke |
+| Costume Designer | Frederick Crooke |
 | Scenic Design | Frederick Crooke |
+| Scenic Designer | Frederick Crooke |
 | scenic designer | Frederick Crooke |
 
 ## Producing and Management
@@ -672,3 +691,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Troilus and Cressida](https://en.wikipedia.org/wiki/Troilus_and_Cressida) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/troilus-and-cressida-2599): opening-night credits, orchestra and understudies.

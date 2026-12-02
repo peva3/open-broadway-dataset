@@ -276,12 +276,20 @@ people:
       role: "composer (original music)"
       name: "Charlie Rosen"
       person_id: "17233"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Charlie Rosen"
+      person_id: "17233"
     - department: "writing"
       role: "playwright"
       name: "Edmond Rostand"
       person_id: "27264"
     - department: "writing"
       role: "Playwright"
+      name: "Edmond Rostand"
+      person_id: "27264"
+    - department: "writing"
+      role: "Writer"
       name: "Edmond Rostand"
       person_id: "27264"
     - department: "direction"
@@ -396,6 +404,42 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Lisa Loen"
       person_id: "pbp-lisaloen"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Soutra Gilmour"
+      person_id: "100654"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Japhy Weideman"
+      person_id: "53051"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Amanda Miller"
+      person_id: "pbp-amandamiller"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Brian J Bustos"
+      person_id: "12878"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peter Bragg"
+      person_id: "pbp-peterbragg"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jana Hoglund"
+      person_id: "52443"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -449,6 +493,27 @@ people:
     - role: "Interactive Marketing"
       name: "Situation Interactive"
       person_id: "100362"
+    - role: "'Cyrano de Bergerac' General Manager"
+      name: "Denise Cooper"
+      person_id: "22954"
+    - role: "Company Manager"
+      name: "Carly DiFulvio"
+      person_id: "14574"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Casting"
+      name: "Carrie Gardner C.S.A."
+      person_id: "15108"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -667,6 +732,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Charlie Rosen |
 | composer (original music) | Charlie Rosen |
 
 ## Direction and Choreography
@@ -695,13 +761,22 @@ No guest appearances recorded.
 | Assistant Costume Designer | Angela Kahler |
 | Assistant to the Costume Designer | Lisa Loen |
 | Assistant to the Scenic Designer | Jason Sherwood |
+| Associate Costume Design | Brian J Bustos |
 | Associate Costume Designer | Brian J Bustos |
+| Associate Lighting Design | Peter Bragg |
 | Associate Lighting Designer | Peter Bragg |
+| Associate Scenic Design | Michael Carnahan |
 | Associate Scenic Designer | Michael Carnahan |
+| Associate Sound Design | Jana Hoglund |
 | Associate Sound Designer | Jana Hoglund |
 | Costume Design | Soutra Gilmour |
+| Costume Designer | Soutra Gilmour |
+| Hair and Wig Design by | Amanda Miller |
 | Lighting Design | Japhy Weideman |
+| Lighting Designer | Japhy Weideman |
+| Scenic Designer | Soutra Gilmour |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig, Hair & Makeup Design | Amanda Miller |
 | lighting designer | Japhy Weideman |
 | sets designer | Soutra Gilmour |
@@ -718,13 +793,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| 'Cyrano de Bergerac' General Manager | Denise Cooper |
 | <i>Cyrano de Bergerac</i> General Manager | Denise Cooper |
-| Advertising | SpotCo |
-| Casting | Carrie Gardner, Jim Carnahan |
-| Company Manager | Carly DiFulvio Allen |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | Carrie Gardner, Carrie Gardner C.S.A., Jim Carnahan, Jim Carnahan C.S.A. |
+| Company Manager | Carly DiFulvio, Carly DiFulvio Allen |
 | General Press Representative | Aperture Public Relations |
 | Interactive Marketing | Situation Interactive |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Nevin Hedley |
 | Properties Supervisor | Matthew Hodges |
 | Roundabout General Manager | Sydney Beers |
@@ -793,5 +870,6 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/cyrano-de-bergerac-american-airlines-theatre-vault-0000013960): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cyrano-de-bergerac-492996): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -478,6 +478,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Janie Gleason"
+      person_id: "53013"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Greg Minahan"
+      person_id: "41896"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Pan"
+      performer: "Karyn Cole"
+      person_id: "pbp-karyncole"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Smee"
+      performer: "Gibby Brand"
+      person_id: "40419"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Hook, Mr. Darling"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      covers: null
+      start: null
+      end: null
+    - character: "Tiger Lily"
+      performer: "Lee Heinz"
+      person_id: "pbp-leeheinz"
+      covers: null
+      start: null
+      end: null
+    - character: "John Darling"
+      performer: "Matthew McGrath"
+      person_id: "76735"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael Darling"
+      performer: "Robert McGuire"
+      person_id: "pbp-robertmcguire"
+      covers: null
+      start: null
+      end: null
+    - character: "Nana"
+      performer: "Nelson K Wilson"
+      person_id: "84393"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -525,6 +579,18 @@ people:
       role: "Music Orchestrations"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Composer"
+      name: "Mark Charlap"
+      person_id: "74601"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carolyn Leigh"
+      person_id: "15036"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "bookwriter"
       name: "James M Barrie"
@@ -549,6 +615,18 @@ people:
       role: "Choreographer"
       name: "Robert Iscove"
       person_id: "94285"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Iscove"
+      person_id: "93603"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Iscove"
+      person_id: "93603"
+    - department: "direction"
+      role: "Original production conceived, choreographed and directed by"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "costume designer"
       name: "Bill Hargate"
@@ -589,6 +667,22 @@ people:
       role: "Hair Design"
       name: "Werner Sherer"
       person_id: "109731"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Hargate"
+      person_id: "11143"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Werner Sherer"
+      person_id: "109731"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -602,6 +696,9 @@ people:
     - role: "Producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -663,6 +760,15 @@ people:
     - role: "Company Manager"
       name: "Robb Lady"
       person_id: "93637"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
+    - role: "General Press Representative"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - role: "General Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -835,10 +941,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -940,15 +1046,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Captain Hook, Mr. Darling | Ronn Carroll | Understudy/Swing |
 | Captain Hook; Mr. Darling | Arnold Soboloff | Understudy/Swing |
 | Jane; Wendy Darling | Dianna Hughes | Understudy/Swing |
 | John Darling | Chris Farr | Understudy/Swing |
+| John Darling | Matthew McGrath | Understudy/Swing |
 | Michael Darling | Carl Tramon | Understudy/Swing |
+| Michael Darling | Robert McGuire | Understudy/Swing |
 | Mr. Smee | Trey Wilson | Understudy/Swing |
+| Mr. Smee | Gibby Brand | Understudy/Swing |
 | Mrs. Darling | Neva Rae Powers | Understudy/Swing |
+| Nana | Nelson K Wilson | Understudy/Swing |
+| Peter Pan | Karyn Cole | Understudy/Swing |
 | Peter Pan; Tiger Lily | Maggy Gorrill | Understudy/Swing |
 | Swing | Jack Magradey | Understudy/Swing |
 | Swing | Penny Peters McGuire | Understudy/Swing |
+| Tiger Lily | Lee Heinz | Understudy/Swing |
+| Understudy/Swing | Greg Minahan | Understudy/Swing |
+| Understudy/Swing | Janie Gleason | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -982,7 +1097,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jean Marie Browne |
+| Composer | Mark Charlap |
+| Lyricist | Carolyn Leigh |
 | Music Orchestrations | Ralph Burns |
+| Orchestrator | Ralph Burns |
 | associate conductor | Jean Marie Browne |
 | composer | Mark Charlap |
 | composer (additional music) | Jule Styne |
@@ -997,10 +1115,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Robert Iscove |
-| Director | Robert Iscove |
+| Choreographer | Rob Iscove, Robert Iscove |
+| Director | Rob Iscove, Robert Iscove |
 | Original Choreography | Jerome Robbins |
 | Original Production Conception, Choreographer and Director | Jerome Robbins |
+| Original production conceived, choreographed and directed by | Jerome Robbins |
 | director | Rob Iscove |
 
 ## Design
@@ -1008,9 +1127,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Hargate |
+| Costume Designer | Bill Hargate |
 | Hair Design | Werner Sherer |
+| Hair Designer | Werner Sherer |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | Richard Fitzgerald |
 | costume designer | Bill Hargate |
 | hair designer | Werner Sherer |
 | lighting designer | Thomas Skelton |
@@ -1022,7 +1145,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | James M Nederlander, Zev Buffman |
+| Producer | James M Nederlander, Zev Buffman, Zev Bufman |
 | producer | James M Nederlander |
 | producer (in association with) | Spencer Tandy |
 
@@ -1036,7 +1159,7 @@ No guest appearances recorded.
 | Casting | TNI Casting |
 | Company Manager | Camille Ranson, Robb Lady |
 | General Manager | Theatre Now, Inc. |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| General Press Representative | David LeShay, Joshua Ellis, Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Barbara Mae Phillips |
 | Stage Manager | David Rubinstein |
 | advertising | Ash  LeDonne |
@@ -1123,5 +1246,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/peter-pan-lunt-fontanne-theatre-vault-0000013052): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/peter-pan-3807): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

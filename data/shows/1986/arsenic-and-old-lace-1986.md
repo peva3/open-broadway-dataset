@@ -214,6 +214,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mortimer Brewster, Teddy Brewster"
+      performer: "Timothy Landfield"
+      person_id: "105077"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +227,10 @@ people:
       role: "Writer"
       name: "Joseph O Kesselring"
       person_id: "59893"
+    - department: "writing"
+      role: "Writer"
+      name: "Joseph Kesselring"
+      person_id: "ibdbp-josephkesselring"
     - department: "direction"
       role: "director"
       name: "Brian Murray"
@@ -261,6 +271,22 @@ people:
       role: "Hair Design"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Marjorie Bradley Kellogg"
+      person_id: "74328"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeanne Button"
+      person_id: "53941"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -280,6 +306,15 @@ people:
     - role: "Producer"
       name: "Burton C. Kaiser"
       person_id: "pbp-burtonckaiser"
+    - role: "Producer"
+      name: "Act III Productions (Norman Lear, Founder)"
+      person_id: "ibdbp-actiiiproductionsnormanlearfounder"
+    - role: "Producer"
+      name: "Burton Kaiser"
+      person_id: "ibdbp-burtonkaiser"
+    - role: "Associate Producer"
+      name: "Marjorie Martin"
+      person_id: "74444"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -320,6 +355,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -589,6 +630,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Elaine Harper | Karen Trott | Understudy/Swing |
 | Jonathan Brewster | J J Johnston | Understudy/Swing |
 | Lieutenant Rooney; Mr. Gibbs; Mr. Witherspoon; The Rev. Dr. Harper | John Leighton | Understudy/Swing |
+| Mortimer Brewster, Teddy Brewster | Timothy Landfield | Understudy/Swing |
 | Officer O'Hara | Andrew Gorman | Understudy/Swing |
 
 ## Cast Replacements
@@ -615,9 +657,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeanne Button |
+| Costume Designer | Jeanne Button |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Scenic Design | Marjorie Kellogg |
+| Scenic Designer | Marjorie Bradley Kellogg |
 | costume designer | Jeanne Button |
 | hair designer | Paul Huntley |
 | lighting designer | Pat Collins |
@@ -627,7 +673,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Act III Productions, Burton C. Kaiser, Elliot Martin, James M Nederlander |
+| Associate Producer | Marjorie Martin |
+| Producer | Act III Productions, Act III Productions (Norman Lear, Founder), Burton C. Kaiser, Burton Kaiser, Elliot Martin, James M Nederlander |
 | associate producer | Marjorie Martin |
 | producer | James M Nederlander |
 
@@ -635,11 +682,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Marjorie Martin |
 | Company Manager | Mitchell Brower |
 | General Manager | Ralph Roseman |
-| General Press Representative | Jeffrey Richards |
+| General Press Representative | Jeffrey Richards, Jeffrey Richards Associates |
 | Production Stage Manager | Elliott Woodruff |
 | Stage Manager | Wally Peterson |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -711,4 +758,5 @@ Jonathan plans to kill Mortimer and Teddy, though Dr. Einstein is reluctant. The
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Arsenic and Old Lace (play)](https://en.wikipedia.org/wiki/Arsenic_and_Old_Lace_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/arsenic-and-old-lace-46th-street-theatre-vault-0000003089): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/arsenic-and-old-lace-4415): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

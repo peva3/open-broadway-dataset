@@ -221,6 +221,10 @@ people:
       role: "Incidental Music"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "writing"
       role: "playwright"
       name: "Pearl S Buck"
@@ -253,6 +257,18 @@ people:
       role: "Costume Design"
       name: "Ann Roth"
       person_id: "5403"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer (in association with)"
       name: "Morris Feld"
@@ -288,6 +304,12 @@ people:
     - role: "Press Representative"
       name: "Nat N Dorfman"
       person_id: "83740"
+    - role: "Company Manager"
+      name: "Irving L Cone"
+      person_id: "48770"
+    - role: "Press Representative"
+      name: "Nat Dorfman Associates"
+      person_id: "83718"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -434,6 +456,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Peter Howard |
+| Incidental music by | Peter Howard |
 | composer (incidental music) | Peter Howard |
 | music arranger | Mickey Leonard |
 
@@ -448,8 +471,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Howard Bay |
+| Lighting Designer | Howard Bay |
 | Scenic Design | Howard Bay |
+| Scenic Designer | Howard Bay |
 | costume designer | Ann Roth |
 | lighting designer | Howard Bay |
 
@@ -465,8 +491,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Irving L Cone |
 | General Manager | Al Goldin |
-| Press Representative | Nat N Dorfman |
+| Press Representative | Nat Dorfman Associates, Nat N Dorfman |
 | Stage Manager | Jon Richards, Karl Nielsen |
 | company manager | Irving L Cone |
 | general manager | Al Goldin |
@@ -520,4 +547,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-desert-incident-2086): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

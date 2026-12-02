@@ -599,6 +599,102 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Purity, Charity, Virtue"
+      performer: "Alice Ann Oakes"
+      person_id: "3128"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Robert Ashford"
+      person_id: "93704"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Paul Geraci"
+      person_id: "87631"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Gib Jones"
+      person_id: "ibdbp-gibjones"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Amy O'Brien"
+      person_id: "ibdbp-amyobrien"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle O'Steen"
+      person_id: "79442"
+      covers: null
+      start: null
+      end: null
+    - character: "Elisha Whitney, Captain"
+      performer: "Jack Dabdoub"
+      person_id: "50175"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain, Elisha Whitney"
+      performer: "Steve Elmore"
+      person_id: "101510"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Evangeline Harcourt"
+      performer: "Ellen Hanley"
+      person_id: "29940"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred"
+      performer: "Lloyd Culbreath"
+      person_id: "68225"
+      covers: null
+      start: null
+      end: null
+    - character: "Luke, John, Reporter # 2"
+      performer: "Joe Deer"
+      person_id: "56291"
+      covers: null
+      start: null
+      end: null
+    - character: "Reno Sweeney"
+      performer: "Linda Hart"
+      person_id: "67759"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Harcourt"
+      performer: "Michaela Hughes"
+      person_id: "79318"
+      covers: null
+      start: null
+      end: null
+    - character: "Quartet Tenor #2"
+      performer: "Richard Korthaze"
+      person_id: "92889"
+      covers: null
+      start: null
+      end: null
+    - character: "Hope Harcourt"
+      performer: "Jane Labanz"
+      person_id: "pbp-janelabanz"
+      covers: null
+      start: null
+      end: null
+    - character: "John, Luke, Reporter # 1"
+      performer: "Marc Oka"
+      person_id: "72035"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -632,6 +728,18 @@ people:
       person_id: "60370"
     - department: "music"
       role: "Music Orchestrations"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Composer"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Lyricist"
+      name: "Cole Porter"
+      person_id: "19271"
+    - department: "music"
+      role: "Orchestrator"
       name: "Michael Gibson"
       person_id: "78695"
     - department: "writing"
@@ -694,6 +802,14 @@ people:
       role: "LCT Artistic Director"
       name: "Gregory Mosher"
       person_id: "41996"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Kirk Peterson"
+      person_id: "63932"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Barbara M Groves"
+      person_id: "8301"
     - department: "design"
       role: "hair designer"
       name: "David H Lawrence"
@@ -746,6 +862,30 @@ people:
       role: "Assistant Sound Design"
       name: "Dan Moses Schreier"
       person_id: "20711"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -805,6 +945,18 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Press"
+      name: "John W. Redsecker"
+      person_id: "ibdbp-johnwredsecker"
+    - role: "Press"
+      name: "Roger Rosenberg"
+      person_id: "95458"
+    - role: "Press"
+      name: "Santo Russo"
+      person_id: "98592"
+    - role: "Press"
+      name: "Andrew Stein"
+      person_id: "4802"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1746,10 +1898,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1858,24 +2010,40 @@ Roles are alphabetical; the source does not preserve billing order.
 | Billy Crocker; Lord Evelyn Oakleigh | Dale Hensley | Understudy/Swing |
 | Billy Crocker; Lord Evelyn Oakleigh | Larry Cahn | Understudy/Swing |
 | Captain | Steve Steiner | Understudy/Swing |
+| Captain, Elisha Whitney | Steve Elmore | Understudy/Swing |
 | Captain; Reporter # 2 | Robert Kellett | Understudy/Swing |
 | Charity; Chastity; Woman in Bathchair | Daryl Richardson | Understudy/Swing |
 | Charity; Purity; Virtue | Alice Anne Oakes | Understudy/Swing |
 | Chastity; Virtue | Maryellen Scilla | Understudy/Swing |
 | Elisha J. Whitney | David Pursley | Understudy/Swing |
 | Elisha J. Whitney; Minister; Moonface Martin | Leslie Feagan | Understudy/Swing |
+| Elisha Whitney, Captain | Jack Dabdoub | Understudy/Swing |
 | Erma; Mrs. Evangeline Harcourt; Reno Sweeney; Young Girl | Jane Seaman | Understudy/Swing |
 | Erma; Young Girl | Barbara Yeager | Understudy/Swing |
 | Fred | Lacy Darryl Phillips | Understudy/Swing |
+| Fred | Lloyd Culbreath | Understudy/Swing |
 | Fred; Purser; Reporter # 1 | Gerry McIntyre | Understudy/Swing |
 | Hope Harcourt | Jane Lanier | Understudy/Swing |
+| Hope Harcourt | Michaela Hughes | Understudy/Swing |
+| Hope Harcourt | Jane Labanz | Understudy/Swing |
 | Hope Harcourt; Purity; Woman in Bathchair's Niece | Michele Pigliavento | Understudy/Swing |
+| John, Luke, Reporter # 1 | Marc Oka | Understudy/Swing |
 | John; Luke | Eric YL Chan | Understudy/Swing |
+| Luke, John, Reporter # 2 | Joe Deer | Understudy/Swing |
 | Moonface Martin | Gerry Vichi | Understudy/Swing |
+| Mrs. Evangeline Harcourt | Ellen Hanley | Understudy/Swing |
 | Mrs. Evangeline Harcourt; Reno Sweeney; Woman in Bathchair | Pat Gorman | Understudy/Swing |
 | Photographer; Sailor | Mark Chmiel | Understudy/Swing |
+| Purity, Charity, Virtue | Alice Ann Oakes | Understudy/Swing |
 | Purser | Alec Timerman | Understudy/Swing |
+| Quartet Tenor #2 | Richard Korthaze | Understudy/Swing |
+| Reno Sweeney | Linda Hart | Understudy/Swing |
 | Sailor | Dan Fletcher | Understudy/Swing |
+| Understudy/Swing | Michelle O'Steen | Understudy/Swing |
+| Understudy/Swing | Paul Geraci | Understudy/Swing |
+| Understudy/Swing | Robert Ashford | Understudy/Swing |
+| Understudy/Swing | Amy O'Brien | Understudy/Swing |
+| Understudy/Swing | Gib Jones | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1892,8 +2060,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Joshua Rosenblum |
+| Composer | Cole Porter |
+| Lyricist | Cole Porter |
 | Music Orchestrations | Michael Gibson |
 | Musical Director | Edward Strauss |
+| Orchestrator | Michael Gibson |
 | associate conductor | Joshua Rosenblum |
 | composer | Cole Porter |
 | dance music arranger | Tom Fay |
@@ -1905,10 +2076,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Lori Steinberg |
+| Assistant to the Choreographer | Kirk Peterson |
 | Choreographer | Michael Smuin |
 | Director | Jerry Zaks |
 | LCT Artistic Director | Gregory Mosher |
-| LCT Director of Development | Barbara Groves |
+| LCT Director of Development | Barbara Groves, Barbara M Groves |
 | LCT Director of Marketing | Thomas Cott |
 | assistant director | Lori Steinberg |
 | assistant to the choreographer | Kirk Peterson |
@@ -1925,11 +2097,17 @@ No guest appearances recorded.
 | Assistant Sound Design | Dan Moses Schreier |
 | Associate Lighting Design | Michael Lincoln |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Hair Design | David H Lawrence |
+| Hair Designer | David H Lawrence |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | hair designer | David H Lawrence |
 | scenic designer | Tony Walton |
 | sound designer | Tony Meola |
@@ -1953,6 +2131,7 @@ No guest appearances recorded.
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
+| Press | Andrew Stein, John W. Redsecker, Roger Rosenberg, Santo Russo |
 | Production Stage Manager | George Darveris |
 | Stage Manager | Chet Leaming, Leslie Loeb |
 | advertising | Russek Advertising |
@@ -2053,6 +2232,7 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/anything-goes-vivian-beaumont-theatre-vault-0000013044): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/anything-goes-4483): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

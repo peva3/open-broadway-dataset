@@ -195,6 +195,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lorenzo"
+      performer: "Malachi Throne"
+      person_id: "ibdbp-malachithrone"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -212,6 +218,10 @@ people:
       person_id: "7233"
     - department: "direction"
       role: "Staging"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -234,6 +244,18 @@ people:
       role: "Costume Design"
       name: "Motley"
       person_id: "pbp-motley"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hays"
+      person_id: "21829"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -374,6 +396,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Filippo | Ivor Francis | Understudy/Swing |
 | Lorenzo | Mal Throne | Understudy/Swing |
+| Lorenzo | Malachi Throne | Understudy/Swing |
 | Maria | Camila Ashland | Understudy/Swing |
 | Van Miessen | Alan Bergmann | Understudy/Swing |
 
@@ -393,6 +416,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | Staging | Arthur Penn |
 | director (staging) | Arthur Penn |
 
@@ -401,8 +425,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Lighting Design | David Hays |
+| Lighting Designer | David Hays |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | David Hays |
 
@@ -464,3 +491,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/lorenzo-2987): opening-night credits, orchestra and understudies.

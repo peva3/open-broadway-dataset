@@ -308,6 +308,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Cristina, the new whore, Nora / Lascivia"
+      performer: "Elizabeth Mozer"
+      person_id: "29689"
+      covers: null
+      start: null
+      end: null
+    - character: "Gregorio, brother, Orfeo"
+      performer: "Luis Perez"
+      person_id: "70137"
+      covers: null
+      start: null
+      end: null
+    - character: "Nora / Lascivia"
+      performer: "Malinda Shaffer"
+      person_id: "71804"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -331,8 +349,24 @@ people:
       role: "Conductor"
       name: "James Kowal"
       person_id: "51763"
+    - department: "music"
+      role: "Composer"
+      name: "Astor Piazzolla"
+      person_id: "7515"
+    - department: "music"
+      role: "Lyricist"
+      name: "William Finn"
+      person_id: "110610"
     - department: "writing"
       role: "bookwriter"
+      name: "Jim Lewis"
+      person_id: "55504"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "writing"
+      role: "Book Writer"
       name: "Jim Lewis"
       person_id: "55504"
     - department: "direction"
@@ -353,6 +387,10 @@ people:
       person_id: "41747"
     - department: "direction"
       role: "Co-Choreographer"
+      name: "Tina Paul"
+      person_id: "105142"
+    - department: "direction"
+      role: "Choreographer"
       name: "Tina Paul"
       person_id: "105142"
     - department: "design"
@@ -387,6 +425,34 @@ people:
       role: "Sound Design"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Gotwald"
+      person_id: "21784"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Trish Sarnataro"
+      person_id: "ibdbp-trishsarnataro"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Randy Briggs"
+      person_id: "ibdbp-randybriggs"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -464,6 +530,15 @@ people:
     - role: "Advertising"
       name: "LeDonne &amp; Wilner"
       person_id: "pbp-ledonneampwilner"
+    - role: "Company Manager"
+      name: "Beth Fremgen"
+      person_id: "10300"
+    - role: "Advertising"
+      name: "LeDonne  Wilner"
+      person_id: "65444"
+    - role: "Press Representative"
+      name: "Robert W Larkin"
+      person_id: "94944"
   orchestra:
     - instrument: "violin"
       performer: "Jon Kass"
@@ -611,10 +686,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -687,10 +762,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Carlos; Felipe; Pluton; Ricardo | Marc Villa | Understudy/Swing |
 | Cleo / Envidia; Diana; Lyrae / LaGula; Maria | Adrienne Hurd Sharlein | Understudy/Swing |
 | Cristina, the new whore | Diana Laurenson | Understudy/Swing |
+| Cristina, the new whore, Nora / Lascivia | Elizabeth Mozer | Understudy/Swing |
 | Dicha | Dana Moore | Understudy/Swing |
+| Gregorio, brother, Orfeo | Luis Perez | Understudy/Swing |
 | Gregorio, brother; Orfeo | Philip Jerry | Understudy/Swing |
 | Juan, brother | Richard Amaro | Understudy/Swing |
 | Nora / Lascivia | Malinda Farrington | Understudy/Swing |
+| Nora / Lascivia | Malinda Shaffer | Understudy/Swing |
 | Swing; Adriana; Delia, the madame; Mira / Codicia; Renata; Ursula / Malicia | Mamie Duncan Gibbs | Understudy/Swing |
 | Swing; Alberio / Ira; Antares / Altivo; Arturo / Charon / Perez; Carlos; Felipe; Leon / Mentira; Ricardo | Frank Cava | Understudy/Swing |
 
@@ -706,7 +784,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Astor Piazzolla |
 | Conductor | James Kowal |
+| Lyricist | William Finn |
 | Musical Director | James Kowal |
 | composer | Astor Piazzolla |
 | lyricist | William Finn |
@@ -716,7 +796,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Graciela Daniele |
+| Choreographer | Graciela Daniele, Tina Paul |
 | Co-Choreographer | Tina Paul |
 | Director | Graciela Daniele |
 | choreographer | Graciela Daniele |
@@ -726,10 +806,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Trish Sarnataro |
+| Assistant Lighting Design | Randy Briggs |
+| Assistant Scenic Design | David Gotwald |
 | Costume Design | Patricia Zipprodt |
+| Costume Designer | Patricia Zipprodt |
 | Lighting Design | Peggy Eisenhauer |
+| Lighting Designer | Peggy Eisenhauer |
 | Scenic Design | Tony Straiges |
+| Scenic Designer | Tony Straiges |
 | Sound Design | Otts Munderloh |
+| Sound Designer | Otts Munderloh |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Peggy Eisenhauer |
 | scenic designer | Tony Straiges |
@@ -749,11 +836,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne &amp; Wilner |
+| Advertising | LeDonne  Wilner, LeDonne &amp; Wilner |
 | Casting | Brian Chavanne, Julie Mossberg |
-| Company Manager | Beth Williams |
+| Company Manager | Beth Fremgen, Beth Williams |
 | General Manager | Joey Parnes, Marvin A Krauss |
 | General Press Representative | Shirley+Herz+Associates |
+| Press Representative | Robert W Larkin |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Paula Gray |
 | advertising | LeDonne  Wilner |
@@ -850,6 +938,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dangerous-games-4247): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

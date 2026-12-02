@@ -512,6 +512,18 @@ people:
       role: "Dance and Incidental Music Arrangements"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jerry Herman"
+      person_id: "54944"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Everly"
+      person_id: "50231"
     - department: "writing"
       role: "bookwriter"
       name: "Michael Stewart"
@@ -520,6 +532,10 @@ people:
       role: "source material (based on play)"
       name: "Thornton Wilder"
       person_id: "104851"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Michael Stewart"
+      person_id: "79207"
     - department: "direction"
       role: "choreographer"
       name: "Jack Craig"
@@ -540,6 +556,10 @@ people:
       role: "Choreographer"
       name: "Jack Craig"
       person_id: "50163"
+    - department: "direction"
+      role: "Original production directed and choreographed by"
+      name: "Gower Champion"
+      person_id: "41384"
     - department: "design"
       role: "costume designer"
       name: "Freddy Wittop"
@@ -566,6 +586,22 @@ people:
       person_id: "75210"
     - department: "design"
       role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Wig Designer"
       name: "Paul Huntley"
       person_id: "87708"
   producers:
@@ -636,6 +672,15 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "General Manager"
+      name: "Schlissel & Kingwill, Inc."
+      person_id: "ibdbp-schlisselkingwillinc"
+    - role: "General Manager"
+      name: "Robert Buckley"
+      person_id: "ibdbp-robertbuckley"
+    - role: "General Press Representative"
+      name: "Solters & Roskin, Inc."
+      person_id: "ibdbp-soltersroskininc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -721,10 +766,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -846,7 +891,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Patrick Holland |
+| Composer | Jerry Herman |
+| Conductor | Jack Everly |
 | Dance and Incidental Music Arrangements | Peter Howard |
+| Lyricist | Jerry Herman |
 | Musical Director | John L DeMain |
 | associate conductor | Patrick Holland |
 | composer/lyricist (additional) | Charles Strouse |
@@ -861,6 +909,7 @@ No guest appearances recorded.
 | Choreographer | Jack Craig |
 | Director | Lucia Victor |
 | Original production directed and choreographed | Gower Champion |
+| Original production directed and choreographed by | Gower Champion |
 | choreographer | Jack Craig |
 | director | Lucia Victor |
 
@@ -869,9 +918,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Freddy Wittop |
+| Costume Designer | Freddy Wittop |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Freddy Wittop |
 | lighting designer | Martin Aronstein |
 | wig designer | Paul Huntley |
@@ -893,8 +946,8 @@ No guest appearances recorded.
 | Assistant Stage Manager | Judith Binus |
 | Casting | Julie Hughes, TNI Casting |
 | Company Manager | Morry Efron |
-| General Manager | Robert A Buckley, Schlissel &amp; Kingwill, Inc. |
-| General Press Representative | Solters &amp; Roskin, Inc. |
+| General Manager | Robert A Buckley, Robert Buckley, Schlissel & Kingwill, Inc., Schlissel &amp; Kingwill, Inc. |
+| General Press Representative | Solters & Roskin, Inc., Solters &amp; Roskin, Inc. |
 | Production Stage Manager | Pat Tolson |
 | Stage Manager | TL Boston |
 | advertising | Ash  LeDonne |
@@ -962,5 +1015,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hello-dolly-lunt-fontanne-theatre-vault-0000013057): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hello-dolly-4044): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

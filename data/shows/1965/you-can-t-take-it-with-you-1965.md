@@ -273,6 +273,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Penelope Sycamore, Mrs. Kirby, Olga, Gay Wellington"
+      performer: "Anita Dangler"
+      person_id: "5098"
+      covers: null
+      start: null
+      end: null
+    - character: "Donald, Wilbur C. Henderson"
+      performer: "Herb Davis"
+      person_id: "pbp-herbdavis"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -320,6 +332,18 @@ people:
       role: "Costume Design"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "James Tilton"
+      person_id: "52223"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -523,6 +547,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alice Sycamore | Jennifer Harmon | Understudy/Swing |
+| Donald, Wilbur C. Henderson | Herb Davis | Understudy/Swing |
 | Donald; Wilbur C. Henderson | Chuck Daniel | Understudy/Swing |
 | Ed Carmichael; Tony Kirby; Wilbur C. Henderson | George Pentecost | Understudy/Swing |
 | Essie; Olga | Patricia Conolly | Understudy/Swing |
@@ -532,6 +557,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Mr. DePinna; Paul Sycamore | James Greene | Understudy/Swing |
 | Mr. Kirby | Gordon Gould | Understudy/Swing |
 | Mrs. Kirby; Penelope Sycamore | Cavada Humphrey | Understudy/Swing |
+| Penelope Sycamore, Mrs. Kirby, Olga, Gay Wellington | Anita Dangler | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -562,8 +588,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Nancy Potts |
+| Costume Designer | Nancy Potts |
 | Lighting Design | James Tilton |
+| Lighting Designer | James Tilton |
 | Scenic Design | James Tilton |
+| Scenic Designer | James Tilton |
 | costume designer | Nancy Potts |
 | scenic designer | James Tilton |
 
@@ -650,4 +679,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/you-cant-take-it-with-you-3266): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

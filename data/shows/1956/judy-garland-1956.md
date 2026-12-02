@@ -205,6 +205,10 @@ people:
       role: "Staging"
       name: "Robert Alton"
       person_id: "93688"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Alton"
+      person_id: "93688"
     - department: "design"
       role: "lighting designer"
       name: "David Bines"
@@ -215,6 +219,14 @@ people:
       person_id: "21548"
     - department: "design"
       role: "Miss Garland's Hair Styles"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Bines"
+      person_id: "21548"
+    - department: "design"
+      role: "Miss Garland's Hair styles by"
       name: "Ernest Adler"
       person_id: "31438"
   producers: []
@@ -362,6 +374,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Alton |
 | Staging | Robert Alton |
 | director (staging) | Robert Alton |
 
@@ -370,7 +383,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | David Bines |
+| Lighting Designer | David Bines |
 | Miss Garland's Hair Styles | Ernest Adler |
+| Miss Garland's Hair styles by | Ernest Adler |
 | lighting designer | David Bines |
 
 ## Producing and Management
@@ -429,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Judy Garland](https://en.wikipedia.org/wiki/Judy_Garland) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/judy-garland-416842): opening-night credits, orchestra and understudies.

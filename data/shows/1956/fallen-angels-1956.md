@@ -127,6 +127,22 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -174,6 +190,9 @@ people:
     - role: "Press Representative"
       name: "David Shearer"
       person_id: "pbp-davidshearer"
+    - role: "General Press Representative"
+      name: "Philip Bloom"
+      person_id: "ibdbp-philipbloom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,9 +339,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patton Campbell |
+| Costume Designer | Patton Campbell |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | Scenic Design | Eldon Elder |
+| Scenic Designer | Eldon Elder |
 | costume designer | Patton Campbell |
 | hair designer | Ronald De Mann |
 | scenic designer | Eldon Elder |
@@ -341,7 +364,7 @@ No music credits recorded.
 | --- | --- |
 | Assistant Stage Manager | Jed Horner |
 | Company Manager | Edward A Blatt |
-| General Press Representative | Phillip Bloom |
+| General Press Representative | Philip Bloom, Phillip Bloom |
 | Press Representative | David Lipsky, David Shearer |
 | Stage Manager | Edmund Baylies |
 | assistant stage manager | Jed Horner |
@@ -409,4 +432,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fallen Angels (play)](https://en.wikipedia.org/wiki/Fallen_Angels_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fallen-angels-playhouse-theatre-vault-0000009364): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fallen-angels-2396): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

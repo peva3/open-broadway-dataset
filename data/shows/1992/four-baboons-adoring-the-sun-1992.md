@@ -199,6 +199,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Wayne"
+      performer: "Eddie K Thomas"
+      person_id: "26763"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -216,6 +222,10 @@ people:
       person_id: "78447"
     - department: "music"
       role: "Incidental Music"
+      name: "Stephen Edwards"
+      person_id: "101252"
+    - department: "music"
+      role: "Incidental music by"
       name: "Stephen Edwards"
       person_id: "101252"
     - department: "writing"
@@ -300,6 +310,30 @@ people:
       person_id: "109666"
     - department: "design"
       role: "Hair Design"
+      name: "Angela Gari"
+      person_id: "4952"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Designer"
       name: "Angela Gari"
       person_id: "4952"
   producers:
@@ -542,10 +576,10 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -607,6 +641,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Lyle; Peter | Mathew McCurley | Understudy/Swing |
 | Penny McKenzie | Harriet Harris | Understudy/Swing |
 | Robin; Roger; Teddy | Noah Fleiss | Understudy/Swing |
+| Wayne | Eddie K Thomas | Understudy/Swing |
 | Wayne | Eddie Kaye Thomas | Understudy/Swing |
 
 ## Cast Replacements
@@ -622,6 +657,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Stephen Edwards |
+| Incidental music by | Stephen Edwards |
 | Musical Director | Michael Barrett |
 | composer (incidental music) | Stephen Edwards |
 | musical director | Michael Barrett |
@@ -643,11 +679,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Hair Design | Angela Gari |
+| Hair Designer | Angela Gari |
 | Lighting Design | Richard Pilbrow |
+| Lighting Designer | Richard Pilbrow |
 | Projection Design | Wendall K Harrington |
+| Projection Designer | Wendall K Harrington |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | costume designer | Willa Kim |
 | hair designer | Angela Gari |
 | lighting designer | Richard Pilbrow |
@@ -741,5 +783,6 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/four-baboons-adoring-the-sun-4666): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

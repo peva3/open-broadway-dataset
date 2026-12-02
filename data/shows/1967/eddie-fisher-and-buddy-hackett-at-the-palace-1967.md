@@ -73,6 +73,15 @@ people:
     - role: "Production Stage Manager"
       name: "Bunny Fisher"
       person_id: "13469"
+    - role: "Press Representative"
+      name: "Frank Goodman"
+      person_id: "35496"
+    - role: "Press Representative"
+      name: "Martin Shwartz"
+      person_id: "75364"
+    - role: "Press Representative"
+      name: "Fred Weterick"
+      person_id: "36711"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -200,6 +209,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Frank Goodman, Fred Weterick, Martin Shwartz |
 | Production Stage Manager | Bunny Fisher |
 | production stage manager | Bunny Fisher |
 
@@ -243,3 +253,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/eddie-fisher-and-buddy-hackett-at-the-palace-13184): opening-night credits, orchestra and understudies.

@@ -483,6 +483,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Jim Crocket, Shorty"
+      performer: "Bobby Dean Hooks"
+      person_id: "12269"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -510,6 +516,14 @@ people:
       role: "Incidental Music"
       name: "Jule Styne"
       person_id: "60836"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Ray Ellis"
+      person_id: "91509"
     - department: "writing"
       role: "playwright"
       name: "Bertolt Brecht"
@@ -534,6 +548,10 @@ people:
       role: "Director"
       name: "Tony Richardson"
       person_id: "105953"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Elizabeth Roberts"
+      person_id: "29732"
     - department: "design"
       role: "production designer"
       name: "Rouben Ter Arutunian"
@@ -555,6 +573,9 @@ people:
     - role: "Associate Producer"
       name: "Neil C Hartley"
       person_id: "84107"
+    - role: "Associate Producer"
+      name: "Neil Hartley"
+      person_id: "84128"
   crew:
     - role: "company manager"
       name: "A Gino Giglio"
@@ -598,6 +619,18 @@ people:
     - role: "Press Representative"
       name: "Harvey B Sabinson"
       person_id: "44551"
+    - role: "Company Manager"
+      name: "A Gino Giglio"
+      person_id: "198"
+    - role: "Assistant Stage Manager"
+      name: "Jim Stark"
+      person_id: "55563"
+    - role: "General Press Representative"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - role: "Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
   orchestra:
     - instrument: "cello"
       performer: "Abe Borodkin"
@@ -829,6 +862,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Flake | David O'Brien | Understudy/Swing |
 | Giuseppe Givola | Leonardo Cimino | Understudy/Swing |
 | Goodwill; The Actor | William Shust | Understudy/Swing |
+| Jim Crocket, Shorty | Bobby Dean Hooks | Understudy/Swing |
 | Jim Crocket; Shorty | Robert Hooks | Understudy/Swing |
 | Manuele Giri; The Barker | Tom Pedi | Understudy/Swing |
 | Mulberry | Warren Wade | Understudy/Swing |
@@ -850,6 +884,8 @@ No guest appearances recorded.
 | --- | --- |
 | Conductor | James Leon |
 | Incidental Music | Jule Styne |
+| Incidental music by | Jule Styne |
+| Music orchestrated by | Ray Ellis |
 | Orchestrator | Ray Ellis |
 | composer (incidental music) | Jule Styne |
 | conductor | James Leon |
@@ -859,6 +895,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Elizabeth Roberts |
 | Director | Tony Richardson |
 | assistant to the director | Elizabeth Roberts |
 | director | Tony Richardson |
@@ -874,7 +911,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Neil C Hartley |
+| Associate Producer | Neil C Hartley, Neil Hartley |
 | Producer | David Merrick |
 | associate producer | Neil Hartley |
 | producer | David Merrick |
@@ -883,12 +920,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Antony Ponzini, James Stark |
-| Company Manager | Gino Giglio |
+| Assistant Stage Manager | Antony Ponzini, James Stark, Jim Stark |
+| Company Manager | A Gino Giglio, Gino Giglio |
 | General Manager | Jack Schlissel |
-| General Press Representative | Lee Solters |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
 | Press | Leo Stern |
-| Press Representative | Harvey B Sabinson |
+| Press Representative | Harvey B Sabinson, Leo Stern |
 | Stage Manager | Bernard Gersten |
 | assistant stage manager | Jim Stark |
 | company manager | A Gino Giglio |
@@ -964,4 +1001,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/arturo-ui-3041): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

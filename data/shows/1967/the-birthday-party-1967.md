@@ -171,6 +171,18 @@ people:
       role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "associate producer"
       name: "Duane Wilder"
@@ -221,6 +233,9 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Representative"
+      name: "David Rothenberg"
+      person_id: "22220"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -390,8 +405,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Ritman |
+| Costume Designer | William Ritman |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | William Ritman |
+| Scenic Designer | William Ritman |
 | costume designer | William Ritman |
 | lighting designer | Tharon Musser |
 
@@ -411,7 +429,7 @@ No music credits recorded.
 | Advertising | The Blaine Thompson Agency |
 | Company Manager | Ben Rosenberg |
 | General Manager | Victor Samrock |
-| Press Representative | David P Rothenberg |
+| Press Representative | David P Rothenberg, David Rothenberg |
 | Production Stage Manager | John Drew Devereaux |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Ben Rosenberg |
@@ -474,4 +492,5 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Birthday Party (play)](https://en.wikipedia.org/wiki/The_Birthday_Party_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-birthday-party-booth-theatre-vault-0000001713): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-birthday-party-2952): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

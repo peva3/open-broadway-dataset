@@ -144,6 +144,22 @@ people:
       role: "Sound Design"
       name: "Charles Bugbee III"
       person_id: "16020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Charles Bugbee III"
+      person_id: "16020"
   producers:
     - role: "producer"
       name: "FDM Productions"
@@ -154,6 +170,9 @@ people:
     - role: "Producer"
       name: "FDM Productions"
       person_id: "33352"
+    - role: "Producer"
+      name: "Warner Theatre Productions, Inc./Claire Nichtern"
+      person_id: "ibdbp-warnertheatreproductionsincclairenichtern"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -197,6 +216,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Gatchell & Neufeld, Ltd."
+      person_id: "ibdbp-gatchellneufeldltd"
+    - role: "Company Manager"
+      name: "Roger Gindi"
+      person_id: "95384"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -343,9 +371,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jennifer Von+Mayrhauser |
+| Costume Designer | Jennifer Von+Mayrhauser |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Scenic Design | Andrew Jackness |
+| Scenic Designer | Andrew Jackness |
 | Sound Design | Charles Bugbee III |
+| Sound Designer | Charles Bugbee III |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Paul Gallo |
 | scenic designer | Andrew Jackness |
@@ -355,17 +387,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | FDM Productions, Warner Theatre Productions, Inc. |
+| Producer | FDM Productions, Warner Theatre Productions, Inc., Warner Theatre Productions, Inc./Claire Nichtern |
 | producer | FDM Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Casting | Mary Colquhoun |
-| Company Manager | Roger Alan Gindi |
-| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| Company Manager | Roger Alan Gindi, Roger Gindi |
+| General Manager | Gatchell & Neufeld, Ltd., Gatchell &amp; Neufeld, Ltd. |
 | General Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Craig Jacobs |
 | Stage Manager | Trey Hunt |
@@ -427,4 +459,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beyond Therapy](https://en.wikipedia.org/wiki/Beyond_Therapy) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/beyond-therapy-4173): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

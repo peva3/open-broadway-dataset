@@ -82,6 +82,10 @@ people:
       role: "Incidental Music"
       name: "Baikida Carroll"
       person_id: "8078"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Baikida Carroll"
+      person_id: "8078"
     - department: "writing"
       role: "playwright"
       name: "Emily Mann"
@@ -150,6 +154,46 @@ people:
       role: "Make-Up Design"
       name: "Kate Best"
       person_id: "61989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Allen Lee Hughes"
+      person_id: "3786"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Kate Best"
+      person_id: "61989"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Denise O'Brien"
+      person_id: "ibdbp-deniseobrien"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Sage Marie Carter"
+      person_id: "97810"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Paul Vershbow"
+      person_id: "88064"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David J. Lander"
+      person_id: "ibdbp-davidjlander"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -212,6 +256,12 @@ people:
     - role: "Production Stage Manager"
       name: "Karen Armstrong"
       person_id: "61756"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -528,10 +578,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -595,6 +645,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Baikida Carroll |
+| Incidental music by | Baikida Carroll |
 | composer (incidental music) | Baikida Carroll |
 
 ## Direction and Choreography
@@ -610,11 +661,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | David J. Lander |
+| Assistant Scenic Design | Matthew Bliss |
 | Costume Design | Judy Dearing |
+| Costume Designer | Judy Dearing |
+| Hair Designer | Denise O'Brien |
 | Lighting Design | Allen Lee Hughes |
+| Lighting Designer | Allen Lee Hughes |
 | Make-Up Design | Kate Best |
+| Make-up Designer | Kate Best |
 | Projection Design | Sage Marie Carter, Wendall K Harrington |
+| Projection Designer | Sage Marie Carter, Wendall K Harrington |
+| Projection Programmer | Paul Vershbow |
 | Scenic Design | Thomas Lynch |
+| Scenic Designer | Thomas Lynch |
 | costume designer | Judy Dearing |
 | lighting designer | Allen Lee Hughes |
 | make-up designer | Kate Best |
@@ -635,11 +695,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Company Manager | Lisa M Poyer |
 | General Manager | Robert Cole Productions, Inc. |
 | Marketing Manager | Karen Zornow |
-| Press Representative | Aperture Public Relations |
+| Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | Karen Armstrong, Martin Gold |
 | Stage Manager | Ed DeShae |
 | advertising | Inc. Serino Coyne |
@@ -716,6 +776,7 @@ Adapted for the stage by Emily Mann, Having Our Say is an enthralling full-lengt
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Having Our Say: The Delany Sisters' First 100 Years](https://en.wikipedia.org/wiki/Having_Our_Say%3A_The_Delany_Sisters%27_First_100_Years) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/having-our-say-booth-theatre-vault-0000001675): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/having-our-say-4293): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

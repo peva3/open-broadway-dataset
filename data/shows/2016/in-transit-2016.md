@@ -206,6 +206,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Steven, Trent"
+      performer: "Arbender Robinson"
+      person_id: "6435"
+      covers: null
+      start: null
+      end: null
+    - character: "Ali, Nina, Kathy"
+      performer: "Amy Justman"
+      person_id: "4384"
+      covers: null
+      start: null
+      end: null
+    - character: "Steven, Nate, Trent"
+      performer: "Brad Standley"
+      person_id: "pbp-bradstandley"
+      covers: null
+      start: null
+      end: null
+    - character: "Jane, Kathy"
+      performer: "Chelsea Williams"
+      person_id: "pbp-chelseawilliams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,8 +245,60 @@ people:
       role: "Assistant Music Director"
       name: "Daniel Green"
       person_id: "pbp-danielgreen"
+    - department: "music"
+      role: "Composer"
+      name: "Kristen Anderson-Lopez"
+      person_id: "pbp-kristenandersonlopez"
+    - department: "music"
+      role: "Composer"
+      name: "James-Allen Ford"
+      person_id: "pbp-jamesallenford"
+    - department: "music"
+      role: "Composer"
+      name: "Russ Kaplan"
+      person_id: "pbp-russkaplan"
+    - department: "music"
+      role: "Composer"
+      name: "Sara Wordsworth"
+      person_id: "98675"
+    - department: "music"
+      role: "Lyricist"
+      name: "Kristen Anderson-Lopez"
+      person_id: "pbp-kristenandersonlopez"
+    - department: "music"
+      role: "Lyricist"
+      name: "James-Allen Ford"
+      person_id: "pbp-jamesallenford"
+    - department: "music"
+      role: "Lyricist"
+      name: "Russ Kaplan"
+      person_id: "pbp-russkaplan"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sara Wordsworth"
+      person_id: "98675"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Rick Hip Flores"
+      person_id: "93329"
     - department: "writing"
       role: "bookwriter"
+      name: "Sara Wordsworth"
+      person_id: "98675"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Kristen Anderson-Lopez"
+      person_id: "pbp-kristenandersonlopez"
+    - department: "writing"
+      role: "Book Writer"
+      name: "James-Allen Ford"
+      person_id: "pbp-jamesallenford"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Russ Kaplan"
+      person_id: "pbp-russkaplan"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sara Wordsworth"
       person_id: "98675"
     - department: "direction"
@@ -239,6 +315,14 @@ people:
       person_id: "62518"
     - department: "direction"
       role: "Associate Director/Associate Choreographer"
+      name: "David Eggers"
+      person_id: "21695"
+    - department: "direction"
+      role: "Associate Director"
+      name: "David Eggers"
+      person_id: "21695"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "David Eggers"
       person_id: "21695"
     - department: "design"
@@ -313,6 +397,62 @@ people:
       role: "Associate Sound Designer"
       name: "Alex Hawthorn"
       person_id: "2495"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Craig Napoliello"
+      person_id: "pbp-craignapoliello"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Designer & Programmer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Coby Chasman-Beck"
+      person_id: "ibdbp-cobychasmanbeck"
   producers:
     - role: "producer"
       name: "Robert F Smith"
@@ -365,6 +505,15 @@ people:
     - role: "Producer"
       name: "Steven M. Goldman/Arlene L. Goldman"
       person_id: "pbp-stevenmgoldmanarlenelgoldman"
+    - role: "Producer"
+      name: "Jeff Hecktman"
+      person_id: "ibdbp-jeffhecktman"
+    - role: "Producer"
+      name: "Frankel/Viertel/Baruch/Routh Group"
+      person_id: "ibdbp-frankelviertelbaruchrouthgroup"
+    - role: "Producer"
+      name: "Hello Entertainment/David Garfinkle"
+      person_id: "ibdbp-helloentertainmentdavidgarfinkle"
   crew:
     - role: "general manager"
       name: "Alchemy Production Group"
@@ -377,7 +526,7 @@ people:
       person_id: "74591"
     - role: "Casting"
       name: "Binder Casting"
-      person_id: "pbp-bindercasting"
+      person_id: "ibdbp-bindercasting"
     - role: "Casting"
       name: "Mark Brandon"
       person_id: "74591"
@@ -429,6 +578,21 @@ people:
     - role: "Company Manager"
       name: "Jim Brady"
       person_id: "pbp-jimbrady"
+    - role: "General Manager"
+      name: "Alchemy Production Group"
+      person_id: "2346"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -673,11 +837,15 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Ali | Gerianne Perez | Understudy/Swing |
+| Ali, Nina, Kathy | Amy Justman | Understudy/Swing |
 | Ali; Kathy; Jane | Laurel Harris | Understudy/Swing |
 | Chris; Dave | Adam Bashian | Understudy/Swing |
+| Jane, Kathy | Chelsea Williams | Understudy/Swing |
 | Jane; Ms. Williams; Momma; Althea | Mariand Torres | Understudy/Swing |
 | Nate | David Abeles | Understudy/Swing |
 | Nina; Ms. Williams; Momma | Aurelia Williams | Understudy/Swing |
+| Steven, Nate, Trent | Brad Standley | Understudy/Swing |
+| Steven, Trent | Arbender Robinson | Understudy/Swing |
 | Trent; Steven | Arbender J Robinson | Understudy/Swing |
 
 ## Cast Replacements
@@ -697,13 +865,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Music Director | Daniel Green |
+| Composer | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
 | Conductor | Rick Hip Flores |
+| Lyricist | James-Allen Ford, Kristen Anderson-Lopez, Russ Kaplan, Sara Wordsworth |
+| Musical Supervisor | Rick Hip Flores |
 | musical supervisor | Rick Hip Flores |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | David Eggers |
+| Associate Director | David Eggers |
 | Associate Director/Associate Choreographer | David Eggers |
 | Choreographer | Kathleen Marshall |
 | Director | Kathleen Marshall |
@@ -713,18 +886,31 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Coby Chasman-Beck |
 | Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Scenic Design | A Ram Kim |
 | Assistant Scenic Designer | A Ram Kim |
+| Associate Costume Design | Dede Ayite |
 | Associate Costume Designer | Dede Ayite |
+| Associate Lighting Design | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
+| Associate Scenic Design | Craig Napoliello, Michael Carnahan |
 | Associate Scenic Designer | Craig Napoliello, Michael Carnahan |
 | Associate Sound Designer | Alex Hawthorn |
+| Associate Sound Designer & Programmer | Alex Hawthorn |
 | Costume Design | Clint Ramos |
+| Costume Designer | Clint Ramos |
 | Hair and Wig Design | Cookie Jordan |
+| Hair and Wig Designer | Cookie Jordan |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
+| Make-up Designer | Tommy Kurzman |
 | Projection Design | Caite Hevner |
+| Projection Designer | Caite Hevner |
 | Scenic Design | Donyale Werle |
+| Scenic Designer | Donyale Werle |
 | Sound Design | Ken Travis |
+| Sound Designer | Ken Travis |
 | costume designer | Clint Ramos |
 | lighting designer | Donald Holder |
 | projection designer | Caite Hevner |
@@ -735,20 +921,24 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Deke Sharon, Ed Rendell/Kenneth Jarin, Edgar Bronfman, Jr./Benjamin Bronfman, Hello Entertainment, Janet B. Rosen, Jeffrey B. Hecktman, Karen Mehiel, Manny Medina, Mark B. Davis/Yoly Davis, Marvin S. Rosen, Michael S. Falk/Annie Falk, Robert F Smith, Robert Sher/Sharon Azrieli, Sleep Tite Productions, Steven M. Goldman/Arlene L. Goldman, The RFBV Group |
+| Producer | Deke Sharon, Ed Rendell/Kenneth Jarin, Edgar Bronfman, Jr./Benjamin Bronfman, Frankel/Viertel/Baruch/Routh Group, Hello Entertainment, Hello Entertainment/David Garfinkle, Janet B. Rosen, Jeff Hecktman, Jeffrey B. Hecktman, Karen Mehiel, Manny Medina, Mark B. Davis/Yoly Davis, Marvin S. Rosen, Michael S. Falk/Annie Falk, Robert F Smith, Robert Sher/Sharon Azrieli, Sleep Tite Productions, Steven M. Goldman/Arlene L. Goldman, The RFBV Group |
 | producer | Robert F Smith |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising and Marketing | AKA |
 | Assistant Company Manager | Amy Gahm |
 | Assistant Stage Manager | Jeffrey Rodriguez, Samantha Preiss |
 | Casting | Binder Casting, Jay Binder, Mark Brandon |
 | Company Manager | Daniel Hoyos, Jim Brady |
+| General Manager | Alchemy Production Group |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt |
+| Marketing | AKA |
+| Press Representative | Adriana Douzos, Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co |
+| Production Manager | Juniper Street Productions |
 | Production Stage Manager | Kim Vernace, Megan Schneid |
 | Stage Manager | Megan Schneid, Samantha Preiss |
 | casting (binder casting) | Mark Brandon |
@@ -815,4 +1005,5 @@ Boxman begins the show by pointing out the amount of time spent in transit by Ne
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In Transit (musical)](https://en.wikipedia.org/wiki/In_Transit_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/in-transit-509159): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

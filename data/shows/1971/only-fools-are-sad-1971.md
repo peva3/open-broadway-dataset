@@ -118,6 +118,10 @@ people:
       role: "bookwriter"
       name: "Dan Almagor"
       person_id: "20596"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dan Almagor"
+      person_id: "20596"
     - department: "direction"
       role: "director"
       name: "Yossi Yzraely"
@@ -152,6 +156,22 @@ people:
       person_id: "112251"
     - department: "design"
       role: "Lighting Design"
+      name: "Robert Brand"
+      person_id: "pbp-robertbrand"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Dani Karavan"
+      person_id: "20845"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Yehiel Orgal"
+      person_id: "112251"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Robert Brand"
       person_id: "pbp-robertbrand"
   producers:
@@ -313,8 +333,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Helen Pond |
+| Costume Designer | Helen Pond |
 | Lighting Design | Robert Brand, Yehiel Orgal |
+| Lighting Designer | Robert Brand, Yehiel Orgal |
 | Scenic Design | Dani Karavan |
+| Scenic Designer | Dani Karavan |
 | costume designer | Helen Pond |
 | lighting designer | Yehiel Orgal |
 | scenic designer | Dani Karavan |
@@ -383,3 +406,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/only-fools-are-sad-3626): opening-night credits, orchestra and understudies.

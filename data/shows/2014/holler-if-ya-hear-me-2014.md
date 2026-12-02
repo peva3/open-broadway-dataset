@@ -247,6 +247,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Charlene Smith"
+      person_id: "ibdbp-charlenesmith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Ryan Davis"
@@ -308,6 +315,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Vertus, Street Preacher"
+      performer: "Jahi A Kearse"
+      person_id: "51066"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -335,8 +348,24 @@ people:
       role: "Orchestrations"
       name: "Daryl Waters"
       person_id: "21371"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tupac Amaru Shakur"
+      person_id: "ibdbp-tupacamarushakur"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Daryl Waters"
+      person_id: "21371"
     - department: "writing"
       role: "bookwriter"
+      name: "Todd Kreidler"
+      person_id: "105237"
+    - department: "writing"
+      role: "Book Writer"
       name: "Todd Kreidler"
       person_id: "105237"
     - department: "direction"
@@ -367,6 +396,10 @@ people:
       role: "Associate Choreographer"
       name: "Jared Grimes"
       person_id: "53066"
+    - department: "direction"
+      role: "Musical Staging and Choreography by"
+      name: "Wayne Cilento"
+      person_id: "109592"
     - department: "design"
       role: "scenic designer"
       name: "David Gallo"
@@ -467,6 +500,66 @@ people:
       role: "Assistant Wig Designer"
       name: "Zotishia Belton"
       person_id: "pbp-zotishiabelton"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Scenic Designs Based on Original Concepts by"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Reggie Ray"
+      person_id: "91975"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Gregory Bazemore"
+      person_id: "pbp-gregorybazemore"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Zachary Borovay"
+      person_id: "pbp-zacharyborovay"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Richard Gross"
+      person_id: "pbp-richardgross"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jen Price"
+      person_id: "54396"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Davan"
+      person_id: "101239"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Sankara McCain"
+      person_id: "pbp-sankaramccain"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Alice Tavener"
+      person_id: "pbp-alicetavener"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brandon Baker"
+      person_id: "12644"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -547,6 +640,21 @@ people:
     - role: "Marketing Outreach Services"
       name: "Walk Tall Girl Productions"
       person_id: "108793"
+    - role: "Production Manager"
+      name: "Theatersmith Associates"
+      person_id: "ibdbp-theatersmithassociates"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Christine Olver"
+      person_id: "17961"
+    - role: "Advertising"
+      name: "AKA"
+      person_id: "pbp-aka"
+    - role: "Marketing"
+      name: "AKA"
+      person_id: "pbp-aka"
   orchestra:
     - instrument: "Keyboard"
       performer: "Zane Mark"
@@ -734,6 +842,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Mel Charlot |
 | Ensemble | Muata Langley |
 | Ensemble | Otis Cotton |
+| Ensemble | Charlene Smith |
 | Ensemble | Charlene "Chi Chi" Smith |
 | Griffy | Ben Thompson |
 | John | Saul Williams |
@@ -760,6 +869,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Nunn | Jaime Lincoln Smith | Understudy/Swing |
 | Swing | Candace Maxwell | Understudy/Swing |
 | Swing | Ryan Davis | Understudy/Swing |
+| Vertus, Street Preacher | Jahi A Kearse | Understudy/Swing |
 | Vertus; Street Preacher | Jahi Kearse | Understudy/Swing |
 
 ## Cast Replacements
@@ -776,7 +886,10 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Conductor | Paul Masse |
 | Conductor | Zane Mark |
+| Lyricist | Tupac Amaru Shakur |
+| Music orchestrated by | Daryl Waters |
 | Musical Director | Zane Mark |
+| Musical Supervisor | Daryl Waters |
 | Orchestrations | Daryl Waters |
 | composer | Tupac Shakur |
 | musical supervisor | Daryl Waters |
@@ -789,6 +902,7 @@ No guest appearances recorded.
 | Associate Director | Kamilah Forbes |
 | Director | Kenny Leon |
 | Musical Staging and Choreography | Wayne Cilento |
+| Musical Staging and Choreography by | Wayne Cilento |
 | Senior Associate Choreographer | Ioana Alfonso |
 | choreographer | Wayne Cilento |
 | director | Kenny Leon |
@@ -797,22 +911,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Alice Tavener, Sankara McCain |
 | Assistant Costume Designer | Alice Tavener, Sankara McCain |
+| Assistant Lighting Design | Brandon Baker |
 | Assistant Lighting Designer | Brandon Baker |
 | Assistant Projection Designer | Caite Hevner, Erik Scanlon |
+| Assistant Scenic Design | Jen Price, Stephen Davan |
 | Assistant Scenic Designer | Jennifer Price Fick, Stephen Davan |
 | Assistant Wig Designer | Zotishia Belton |
+| Associate Costume Design | Richard Gross |
 | Associate Costume Designer | Richard Gross |
 | Associate Projection Designer | Driscoll Otto |
+| Associate Scenic Design | Nick Francone |
 | Associate Scenic Designer | Nick Francone |
 | Associate Wig Designer | Joy Marcelle Langley |
 | Costume Design | Reggie Ray |
+| Costume Designer | Reggie Ray |
+| Hair and Wig Design by | Gregory Bazemore |
 | Lighting Design | Mike Baldassari |
+| Lighting Designer | Mike Baldassari |
 | Make-up Design | Joy Marcelle Langley |
 | Original Scenic Design Concepts | David Gallo |
 | Projection Design | Zachary Borovay |
+| Projection Designer | Zachary Borovay |
 | Scenic Design | Edward Pierce |
+| Scenic Designer | Edward Pierce |
+| Scenic Designs Based on Original Concepts by | David Gallo |
 | Sound Design | David Patridge, John Shivers |
+| Sound Designer | David Patridge, John Shivers |
 | Wig & Hair Design | Gregory Bazemore |
 | costume designer | Reggie Ray |
 | lighting designer | Mike Baldassari |
@@ -834,6 +960,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
 | Advertising/Marketing | AKA |
 | Assistant Company Manager | Anthony McDonald |
 | Assistant Stage Manager | Johnny Milani |
@@ -841,8 +968,11 @@ No guest appearances recorded.
 | Company Manager | Susan Guszynski |
 | General Manager | KL Management, Richard Martini |
 | General Press Representative | Aperture Public Relations |
+| Marketing | AKA |
 | Marketing Outreach Services | Marcia Pendelton, Walk Tall Girl Productions |
-| Press Representative | Adrian Bryan Brown, Christine Olver, Susanne Tighe |
+| Press Associate | Christine Olver |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Christine Olver, Susanne Tighe |
+| Production Manager | Theatersmith Associates |
 | Production Stage Manager | Beverly Jenkins |
 | Stage Manager | Mark Dobrow |
 
@@ -921,4 +1051,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Holler If Ya Hear Me (musical)](https://en.wikipedia.org/wiki/Holler_If_Ya_Hear_Me_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/holler-if-ya-hear-me-496054): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

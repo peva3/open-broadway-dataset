@@ -376,6 +376,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Bassanio, Lorenzo"
+      performer: "Thomas M Hammond"
+      person_id: "104619"
+      covers: null
+      start: null
+      end: null
+    - character: "Duke of Venice, Prince of Arragon"
+      performer: "George Bartenieff"
+      person_id: "38348"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorenzo, Bassanio"
+      performer: "Brian Sgambati"
+      person_id: "12950"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -519,6 +537,54 @@ people:
       role: "Assistant to the Wig Designer"
       name: "Leah J Loukas"
       person_id: "65498"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Wendland"
+      person_id: "74837"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jon Collins"
+      person_id: "59017"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tristan Scott Barton Raines"
+      person_id: "ibdbp-tristanscottbartonraines"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "China Lee"
+      person_id: "17620"
   producers:
     - role: "producer"
       name: "Jeffrey Richards"
@@ -616,6 +682,33 @@ people:
     - role: "Assistant Producer"
       name: "Michael Crea"
       person_id: "78554"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "Producer"
+      name: "Debbie Bisno & Eva Price"
+      person_id: "ibdbp-debbiebisnoevaprice"
+    - role: "Producer"
+      name: "Universal Pictures Stage Productions"
+      person_id: "ibdbp-universalpicturesstageproductions"
+    - role: "Producer"
+      name: "Joseph & Matthew Deitch"
+      person_id: "ibdbp-josephmatthewdeitch"
+    - role: "Producer"
+      name: "Cathy Chernoff/Jay & Cindy Gutterman"
+      person_id: "ibdbp-cathychernoffjaycindygutterman"
+    - role: "Producer"
+      name: "Mallory Factor/Cheryl Lachowicz"
+      person_id: "ibdbp-malloryfactorcheryllachowicz"
+    - role: "Associate Producer"
+      name: "Joy Newman"
+      person_id: "ibdbp-joynewman"
+    - role: "Associate Producer"
+      name: "David Schumeister"
+      person_id: "ibdbp-davidschumeister"
+    - role: "Associate Producer"
+      name: "SD Wagner"
+      person_id: "97695"
   crew:
     - role: "press representative"
       name: "Candi Adams"
@@ -677,6 +770,15 @@ people:
     - role: "Second Assistant Stage Manager"
       name: "Sean M Thorne"
       person_id: "99146"
+    - role: "Casting"
+      name: "Heidi Griffiths, C.S.A."
+      person_id: "ibdbp-heidigriffithscsa"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Website Design/New Media Marketing"
+      name: "Crystal Chase"
+      person_id: "ibdbp-crystalchase"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1086,10 +1188,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1174,10 +1276,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Antonio's Man | Bryce Gill | Understudy/Swing |
 | Antonio; Tubal | Curt Hostetter | Understudy/Swing |
+| Bassanio, Lorenzo | Thomas M Hammond | Understudy/Swing |
 | Bassanio; Lorenzo | Thomas Michael Hammond | Understudy/Swing |
+| Duke of Venice, Prince of Arragon | George Bartenieff | Understudy/Swing |
 | Duke of Venice; Prince of Arragon | Herb Foster | Understudy/Swing |
 | Gratiano; Launcelot Gobbo | Glenn Fleshler | Understudy/Swing |
 | Jessica | Liza J Bennett | Understudy/Swing |
+| Lorenzo, Bassanio | Brian Sgambati | Understudy/Swing |
 | Nerissa | Tia James | Understudy/Swing |
 | Portia | Kim Martin Cotten | Understudy/Swing |
 | Prince of Morocco | Luke Forbes | Understudy/Swing |
@@ -1222,16 +1327,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | China Lee, Tristan Scott Barton Raines |
 | Assistant Costume Designer | China Lee, Tristan Raines |
+| Assistant Scenic Design | Jon Collins, Rachel Nemec |
 | Assistant Scenic Designer | Jonathan Collins, Rachel Nemec |
 | Assistant to the Wig Designer | Leah J Loukas |
+| Associate Lighting Design | John Viesta |
 | Associate Lighting Designer | John Viesta |
+| Associate Sound Design | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair and Wig Design | Charles G LaPointe |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Mark Wendland |
+| Scenic Designer | Mark Wendland |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | assistant costume designer | China Lee |
 | assistant scenic designer | Rachel Nemec |
 | associate lighting designer | John Viesta |
@@ -1248,9 +1362,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Michael Crea |
-| Associate Producer | Barry Edelstein, Elon Rutberg, Jeremy Scott Blaustein, John Johnson, Joy Newman/ David Schumeister, Sue Wagner |
+| Associate Producer | Barry Edelstein, David Schumeister, Elon Rutberg, Jeremy Scott Blaustein, John Johnson, Joy Newman, Joy Newman/ David Schumeister, SD Wagner, Sue Wagner |
 | Executive Producer | Joey Parnes |
-| Producer | Amy Nederlander, Broadway+Across+America, Cathy Chernoff, Cheryl Lachowicz, Debbie Bisno, Eva Price, JK Productions, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jonathan First, MEP, Mallory Factor, Matthew &amp; Joseph Deitch, Merritt Forrest Baer, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer, The Araca Group, The Public Theater, The Shubert Organization, Universal Theatrical Group |
+| Producer | Amy Nederlander, Broadway+Across+America, Cathy Chernoff, Cathy Chernoff/Jay & Cindy Gutterman, Cheryl Lachowicz, Debbie Bisno, Debbie Bisno & Eva Price, Eva Price, JK Productions, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Jonathan First, Joseph & Matthew Deitch, MEP, Mallory Factor, Mallory Factor/Cheryl Lachowicz, Matthew &amp; Joseph Deitch, Merritt Forrest Baer, Stewart F. Lane/Bonnie Comley, Terry Allen Kramer, The Araca Group, The Joseph Papp Public Theater / New York Shakespeare Festival, The Public Theater, The Shubert Organization, Universal Pictures Stage Productions, Universal Theatrical Group |
 | associate producer | SD Wagner |
 | executive producer | Joey Parnes |
 | producer | Jeffrey Richards |
@@ -1259,16 +1373,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Christina Huschle |
 | Assistant Stage Manager | Vanessa M. Coakley |
-| Casting | Heidi Griffiths, Jordan Thaler |
+| Casting | Heidi Griffiths, Heidi Griffiths, C.S.A., Jordan Thaler |
 | Company Manager | Kim Sellon |
 | Press Representative | Candi Adams, Josh Ferri, Julie Danni |
 | Production Stage Manager | Stephen M Kaus |
 | Second Assistant Stage Manager | Sean M Thorne |
 | Stage Manager | David Sugarman |
-| Website Design/New Media Marketing | Art Meets Commerce |
+| Website Design/New Media Marketing | Art Meets Commerce, Crystal Chase |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Christina Huschle |
 | casting | Jordan Thaler |
@@ -1362,6 +1476,7 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-merchant-of-venice-488573): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

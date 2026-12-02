@@ -274,6 +274,22 @@ people:
       role: "Dance Music"
       name: "HB Barnum"
       person_id: "42762"
+    - department: "music"
+      role: "Composer"
+      name: "Alex Bradford"
+      person_id: "2459"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alex Bradford"
+      person_id: "2459"
+    - department: "music"
+      role: "Dance Music by"
+      name: "HB Barnum"
+      person_id: "42762"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "HB Barnum"
+      person_id: "42762"
     - department: "writing"
       role: "bookwriter"
       name: "Vinnette Carroll"
@@ -320,6 +336,22 @@ people:
       person_id: "93268"
     - department: "design"
       role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Schroder"
+      person_id: "111466"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Designer"
       name: "Abe Jacob"
       person_id: "562"
   producers:
@@ -378,6 +410,15 @@ people:
     - role: "Press Representative"
       name: "Barbara Glenn"
       person_id: "8231"
+    - role: "Production Stage Manager"
+      name: "Robert Borod"
+      person_id: "93788"
+    - role: "Press Representative"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Representative"
+      name: "Francine L Trevens"
+      person_id: "34945"
   orchestra:
     - instrument: "trumpet and flugelhorn"
       performer: "David Schneck"
@@ -438,6 +479,18 @@ people:
     - instrument: "Trumpet and Flugelhorn"
       performer: "David Schneck"
       person_id: "22253"
+      chair: null
+    - instrument: "Organ and Synthesizer"
+      performer: "Robert (Butch) Sam"
+      person_id: "ibdbp-robertbutchsam"
+      chair: null
+    - instrument: "Percussionist"
+      performer: "Juan J Gutierrez"
+      person_id: "60589"
+      chair: null
+    - instrument: "Saxaphone and Flute"
+      performer: "Pat Perrone"
+      person_id: "86852"
       chair: null
   replacements: []
   guest_appearances: []
@@ -593,9 +646,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Howard Grate |
+| Composer | Alex Bradford |
 | Conductor | Michael Powell |
 | Dance Music | HB Barnum |
+| Dance Music by | HB Barnum |
+| Lyricist | Alex Bradford |
 | Music Orchestrations | HB Barnum |
+| Music orchestrated by | HB Barnum |
 | Musical Director | Michael Powell |
 | assistant conductor | Howard Grate |
 | composer (additional music) | Micki Grant |
@@ -618,9 +675,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | William Schroder |
+| Costume Designer | William Schroder |
 | Lighting Design | Richard Winkler |
+| Lighting Designer | Richard Winkler |
 | Scenic Design | William Schroder |
+| Scenic Designer | William Schroder |
 | Sound Design | Abe Jacob |
+| Sound Designer | Abe Jacob |
 | costume designer | William Schroder |
 | lighting designer | Richard Winkler |
 | sound designer | Abe Jacob |
@@ -642,8 +703,8 @@ No guest appearances recorded.
 | Company Manager | Sheila R Phillips |
 | General Manager | James Janek |
 | General Press Representative | Max Eisen |
-| Press Representative | Barbara Glenn |
-| Production Stage Manager | Robert L Borod |
+| Press Representative | Barbara Glenn, Francine L Trevens, Irene Gandy |
+| Production Stage Manager | Robert Borod, Robert L Borod |
 | Stage Manager | Robert Charles |
 | assistant stage manager | Ralph Farrington |
 | company manager | Sheila R Phillips |
@@ -660,9 +721,11 @@ No guest appearances recorded.
 | Bass | Jerry Beckles |
 | Drums | Howard Grate |
 | Guitar and Guitar Synthesizer | Henry Grate |
-| Organ and Synthesizer | Robert |
+| Organ and Synthesizer | Robert, Robert (Butch) Sam |
 | Percussion | Juan J Gutierrez |
+| Percussionist | Juan J Gutierrez |
 | Piano | Michael Powell |
+| Saxaphone and Flute | Pat Perrone |
 | Saxophone and Flute | Pat Perrone |
 | Trumpet and Flugelhorn | David Schneck, Jimmy Owens |
 | bass | Jerry Beckles |
@@ -730,4 +793,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Your Arms Too Short to Box with God](https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/your-arms-too-short-to-box-with-god-ambassador-theatre-vault-0000000990): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/your-arms-too-short-to-box-with-god-3958): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -173,6 +173,46 @@ people:
       role: "conductor"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Composer"
+      name: "Dov Seltzer"
+      person_id: "25778"
+    - department: "music"
+      role: "Lyricist"
+      name: "Shmuel Bunim"
+      person_id: "99980"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hayim Hefer"
+      person_id: "44686"
+    - department: "music"
+      role: "Lyricist"
+      name: "Itzik Manger"
+      person_id: "pbp-itzikmanger"
+    - department: "music"
+      role: "Lyricist"
+      name: "Dov Seltzer"
+      person_id: "25778"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Shmuel Bunim"
+      person_id: "99980"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Hayim Hefer"
+      person_id: "44686"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Itzik Manger"
+      person_id: "pbp-itzikmanger"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Dov Seltzer"
+      person_id: "25778"
     - department: "direction"
       role: "assistant director"
       name: "Amnon Kabatchnik"
@@ -189,12 +229,20 @@ people:
       role: "Assistant Director"
       name: "Amnon Kabatchnik"
       person_id: "4315"
+    - department: "direction"
+      role: "Director"
+      name: "Shmuel Bunim"
+      person_id: "99980"
     - department: "design"
       role: "lighting designer"
       name: "Eldon Elder"
       person_id: "28962"
     - department: "design"
       role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Eldon Elder"
       person_id: "28962"
   producers:
@@ -213,6 +261,9 @@ people:
     - role: "Producer"
       name: "Alice Peerce"
       person_id: "pbp-alicepeerce"
+    - role: "Assistant to the Producer"
+      name: "Joel Sagall"
+      person_id: "56609"
   crew:
     - role: "press representative"
       name: "David Lipsky"
@@ -353,6 +404,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Dov Seltzer |
+| Conductor | Max Meth |
+| Lyricist | Dov Seltzer, Hayim Hefer, Itzik Manger, Shmuel Bunim |
 | composer | Dov Seltzer |
 | conductor | Max Meth |
 
@@ -361,7 +415,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Amnon Kabatchnik |
-| Director | Samuel Bunim |
+| Director | Samuel Bunim, Shmuel Bunim |
 | assistant director | Amnon Kabatchnik |
 | director | Shmuel Bunim |
 
@@ -370,12 +424,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Eldon Elder |
+| Lighting Designer | Eldon Elder |
 | lighting designer | Eldon Elder |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Joel Sagall |
 | Producer | Alice Peerce, Solomon Sagall, Zvi Kolitz |
 | assistant to the producer | Joel Sagall |
 | producer | Solomon Sagall |
@@ -438,3 +494,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-megilla-of-itzik-manger-3423): opening-night credits, orchestra and understudies.

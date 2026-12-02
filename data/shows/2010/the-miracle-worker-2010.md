@@ -211,6 +211,10 @@ people:
       role: "Playwright"
       name: "William Gibson"
       person_id: "110677"
+    - department: "writing"
+      role: "Writer"
+      name: "William Gibson"
+      person_id: "110677"
     - department: "direction"
       role: "assistant director"
       name: "Andrew Russell"
@@ -331,6 +335,58 @@ people:
       role: "Assistant Sound Designer"
       name: "Valerie Spradling"
       person_id: "106627"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Original Music & Sound Design by"
+      name: "Rob Milburn"
+      person_id: "93612"
+    - department: "design"
+      role: "Original Music & Sound Design by"
+      name: "Michael Bodeen"
+      person_id: "pbp-michaelbodeen"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Valerie Spradling"
+      person_id: "106627"
   producers:
     - role: "producer (in association with)"
       name: "Connie Bartlow Kristan"
@@ -398,6 +454,18 @@ people:
     - role: "Associate Producer"
       name: "Goode Productions"
       person_id: "pbp-goodeproductions"
+    - role: "Producer"
+      name: "Barbara & Buddy Freitag/Dan Frishwasser"
+      person_id: "ibdbp-barbarabuddyfreitagdanfrishwasser"
+    - role: "Producer"
+      name: "Joseph J. Grano, Jr."
+      person_id: "ibdbp-josephjgranojr"
+    - role: "Producer"
+      name: "Susan Altamore Carusi"
+      person_id: "ibdbp-susanaltamorecarusi"
+    - role: "Producer"
+      name: "David & Sheila Lehrer"
+      person_id: "ibdbp-davidsheilalehrer"
   crew:
     - role: "general manager"
       name: "Allan Williams"
@@ -468,6 +536,39 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Alan Wasser"
+      person_id: "1953"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "General Manager"
+      name: "Aaron Lustbader"
+      person_id: "490"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Manager"
+      name: "Kevin Broomell"
+      person_id: "pbp-kevinbroomell"
+    - role: "Stage Manager"
+      name: "Amber Wedin"
+      person_id: "4228"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing Direction"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Web Design & Internet Marketing"
+      name: "Art Meets Commerce"
+      person_id: "6792"
+    - role: "Web Design & Internet Marketing"
+      name: "Crystal Chase"
+      person_id: "ibdbp-crystalchase"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -657,18 +758,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Erica Hemminger |
 | Assistant Scenic Designer | Erica Hemminger |
+| Assistant Sound Design | Valerie Spradling |
 | Assistant Sound Designer | Valerie Spradling |
+| Associate Costume Design | Daryl Stone |
 | Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Design | Philip Rosenberg |
 | Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Design | Shoko Kambara |
 | Associate Scenic Designer | Shoko Kambara |
+| Associate Sound Design | Christopher Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Hair Design | Charles G LaPointe |
+| Hair Designer | Charles LaPointe |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Cookie Jordan |
+| Make-up Designer | Cookie Jordan |
 | Original Music & Sound Design | Michael Bodeen, Rob Milburn |
+| Original Music & Sound Design by | Michael Bodeen, Rob Milburn |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | assistant scenic designer | Erica Hemminger |
 | assistant sound designer | Valerie Spradling |
 | associate costume designer | Daryl Stone |
@@ -688,7 +801,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Anna Czekaj, Goode Productions, Patty Baker, Rosalind Productions, Inc. |
 | Executive Producer | Red Awning |
-| Producer | Barbara &amp; Buddy Freitag, Bruce J. Carusi, Cheryl Lachowicz, Dan Frishwasser, David &amp; Sheila Lehrer, David Richenthal, Eric Falkenstein, Joe &amp; Kathy Grano, Lynn Shaw, Mallory Factor, Martha Falkenberg, Randall L Wreghitt, Susan Carusi |
+| Producer | Barbara & Buddy Freitag/Dan Frishwasser, Barbara &amp; Buddy Freitag, Bruce J. Carusi, Cheryl Lachowicz, Dan Frishwasser, David & Sheila Lehrer, David &amp; Sheila Lehrer, David Richenthal, Eric Falkenstein, Joe &amp; Kathy Grano, Joseph J. Grano, Jr., Lynn Shaw, Mallory Factor, Martha Falkenberg, Randall L Wreghitt, Susan Altamore Carusi, Susan Carusi |
 | associate producer | Inc. Rosalind Productions |
 | executive producer | Red Awning |
 | producer | Randall L Wreghitt |
@@ -698,14 +811,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Jack Bowdan, Jay Binder |
 | Company Manager | Penelope Daulton |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Aaron Lustbader, Alan Wasser, Allan Williams |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing | Type A Marketing |
+| Marketing Direction | Type A Marketing |
 | Press Representative | Adrian Bryan Brown, Chris Boneau, Joe Perrotta, Kelly Guiod |
+| Production Manager | Juniper Street Productions, Kevin Broomell |
 | Production Stage Manager | J Philip Bassett |
-| Stage Manager | Amber White |
+| Stage Manager | Amber Wedin, Amber White |
+| Web Design & Internet Marketing | Art Meets Commerce, Crystal Chase |
 | Website Design & Internet Marketing | Art Meets Commerce |
 | advertising | Inc. Spotco |
 | casting | Jack Bowdan |
@@ -785,4 +902,5 @@ In Tuscumbia, Alabama, an illness renders infant Helen Keller blind, deaf, and c
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miracle Worker (play)](https://en.wikipedia.org/wiki/The_Miracle_Worker_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-miracle-worker-circle-in-the-square-theatre-vault-0000003214): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-miracle-worker-485320): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

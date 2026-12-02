@@ -233,6 +233,18 @@ people:
       role: "Lighting Design"
       name: "Beverly Emmons"
       person_id: "10931"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Emilio Carcano"
+      person_id: "30654"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Claudie Gastine"
+      person_id: "18869"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Beverly Emmons"
+      person_id: "10931"
   producers:
     - role: "producer"
       name: "Kim D'Estainville"
@@ -301,6 +313,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Press Representative"
+      name: "Warren Knowlton"
+      person_id: "109521"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -458,8 +473,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Claudie Gastine |
+| Costume Designer | Claudie Gastine |
 | Lighting Design | Beverly Emmons |
+| Lighting Designer | Beverly Emmons |
 | Scenic Design | Emilio Carcano |
+| Scenic Designer | Emilio Carcano |
 | costume designer | Claudie Gastine |
 | lighting designer | Beverly Emmons |
 | mask designer | Rostislav Doboujinsky |
@@ -484,7 +502,7 @@ No guest appearances recorded.
 | Company Manager | Larry Goossen |
 | General Manager | Jack Schlissel, Jay Kingwill |
 | General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Ben Morse, Bill Miller, Helen Stern, Robert Ganshaw |
+| Press Representative | Ben Morse, Bill Miller, Helen Stern, Robert Ganshaw, Warren Knowlton |
 | Production Stage Manager | Robert LoBianco |
 | advertising | Ash  LeDonne |
 | assistant stage manager | Jane E Neufeld |
@@ -544,4 +562,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/heartaches-of-a-pussycat-3691): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

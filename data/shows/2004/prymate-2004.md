@@ -98,6 +98,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Avrum"
+      performer: "Robert Walden"
+      person_id: "ibdbp-robertwalden"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -149,6 +155,10 @@ people:
       role: "Technical Director"
       name: "Patrick Sullivan"
       person_id: "87261"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur Siccardi"
+      person_id: "7303"
     - department: "design"
       role: "assistant costume designer"
       name: "Andrea Varga"
@@ -195,6 +205,34 @@ people:
       person_id: "4603"
     - department: "design"
       role: "Assistant Lighting Designer"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Steinberg"
+      person_id: "94842"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Colleen Muscha"
+      person_id: "19361"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Nellis"
+      person_id: "54208"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Michael Smith"
+      person_id: "79188"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael V Sims"
+      person_id: "79251"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Andrea Varga"
+      person_id: "4603"
+    - department: "design"
+      role: "Assistant Lighting Design"
       name: "Stephen Boulmetis"
       person_id: "101207"
   producers:
@@ -268,6 +306,21 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "Press Representative"
+      name: "The Pete Sanders Group"
+      person_id: "pbp-thepetesandersgroup"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Press Associate"
+      name: "Glenna Freedman"
+      person_id: "41009"
+    - role: "Press Associate"
+      name: "Dennis Crowley"
+      person_id: "23021"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -402,6 +455,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Allison | Kathryn Finch | Understudy/Swing |
+| Avrum | Robert Walden | Understudy/Swing |
 | Esther | Jackie Roth | Understudy/Swing |
 | Graham | Ronald Wyche | Understudy/Swing |
 
@@ -427,7 +481,7 @@ No guest appearances recorded.
 | "Graham's Boogie" Choreography | Andre De Shields |
 | Director | Edwin Sherin |
 | Fight Director | Paul Steger |
-| Technical Director | Arthur P Siccardi, Patrick Sullivan |
+| Technical Director | Arthur P Siccardi, Arthur Siccardi, Patrick Sullivan |
 | director | Edwin Sherin |
 | fight director | Paul Steger |
 | technical director | Patrick Sullivan |
@@ -436,13 +490,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Andrea Varga |
 | Assistant Costume Designer | Andrea Varga |
+| Assistant Lighting Design | Stephen Boulmetis |
 | Assistant Lighting Designer | Stephen Boulmetis |
+| Assistant Scenic Design | Michael V Sims |
 | Assistant Scenic Designer | Michael V Sims |
 | Costume Design | Colleen Muscha |
+| Costume Designer | Colleen Muscha |
 | Lighting Design | Jeff Nellis |
+| Lighting Designer | Jeff Nellis |
 | Scenic Design | Robert Steinberg |
+| Scenic Designer | Robert Steinberg |
 | Sound Design | Michael Smith |
+| Sound Designer | Michael Smith |
 | assistant costume designer | Andrea Varga |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant scenic designer | Michael V Sims |
@@ -465,13 +526,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Company Manager | Rob Wallner |
 | General Manager | Leonard Soloway |
 | General Press Representative | The Pete Sanders Group |
-| Press Representative | Dennis Crowley, Glenna Freedman, Jim Mannino, Pete Sanders |
+| Press Associate | Dennis Crowley, Glenna Freedman |
+| Press Representative | Dennis Crowley, Glenna Freedman, Jim Mannino, Pete Sanders, The Pete Sanders Group |
 | Production Stage Manager | Peter Wolf |
-| Stage Manager | Andrea Saraffian |
+| Stage Manager | Andrea O Saraffian, Andrea Saraffian |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Rob Wallner |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -546,5 +608,6 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/prymate-377605): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

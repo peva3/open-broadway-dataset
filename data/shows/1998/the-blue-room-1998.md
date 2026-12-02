@@ -66,6 +66,10 @@ people:
       role: "composer (incidental music)"
       name: "Paddy Cunneen"
       person_id: "86546"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Paddy Cunneen"
+      person_id: "86546"
     - department: "writing"
       role: "playwright"
       name: "David Hare"
@@ -138,6 +142,22 @@ people:
       role: "US Assistant Lighting Designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Myers"
+      person_id: "99030"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -206,6 +226,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Stage Manager"
+      name: "Sally J Jacobs"
+      person_id: "97938"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,6 +443,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Paddy Cunneen |
 | composer (incidental music) | Paddy Cunneen |
 
 ## Direction and Choreography
@@ -431,9 +461,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Sound Designer | John Owens |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Scenic Design | Mark Thompson |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Scott Myers |
+| Sound Designer | Scott Myers |
 | UK Assistant Lighting Designer | David Holmes |
 | US Assistant Lighting Designer | Vivien Leone |
 | US Assistant Set Designer | Nancy Thun |
@@ -456,11 +490,11 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | SpotCo |
 | Company Manager | James Triner |
-| General Manager | Stuart Thompson Productions |
+| General Manager | Stuart Thompson, Stuart Thompson Productions |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jim Sapp, John Barlow |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jim Sapp, John Barlow |
 | Production Stage Manager | David Hyslop |
-| Stage Manager | Sally Jacobs |
+| Stage Manager | Sally J Jacobs, Sally Jacobs |
 | company manager | James Triner |
 | general manager | Stuart Thompson |
 | press representative | Boneau  Bryan Brown |
@@ -535,5 +569,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-blue-room-cort-theatre-vault-0000003480): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-blue-room-5700): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

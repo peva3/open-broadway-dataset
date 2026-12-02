@@ -187,6 +187,10 @@ people:
       role: "Playwright"
       name: "Christopher Hampton"
       person_id: "18087"
+    - department: "writing"
+      role: "Writer"
+      name: "Christopher Hampton"
+      person_id: "18087"
     - department: "direction"
       role: "roundabout director of marketing & sales promotion"
       name: "David B Steffen"
@@ -339,6 +343,30 @@ people:
       role: "Assistant to the Costume Designer"
       name: "Daryl A Stone"
       person_id: "21358"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Katrina Lindsay"
+      person_id: "62786"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Stephen Baker"
+      person_id: "22315"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -413,6 +441,21 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Interactive Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -789,10 +832,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -900,12 +943,17 @@ No music credits recorded.
 | Associate Costume Design | Mitchell Bloom |
 | Associate Lighting Design | Caroline Chao |
 | Associate Scenic Design | Jeffrey Hinchee |
-| Associate Sound Design | David S Baker |
+| Associate Sound Design | David S Baker, David Stephen Baker |
 | Costume Design | Katrina Lindsay |
+| Costume Designer | Katrina Lindsay |
 | Hair Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Donald Holder |
 | Make-Up Design | Angelina Avallone |
+| Scenic Designer | Scott Pask |
 | Sound Design | Paul Arditti |
+| Sound Designer | Paul Arditti |
 | Wig Design | Paul Huntley |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Caroline Chao |
@@ -928,12 +976,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Carly DiFulvio Allen |
-| Casting | Carrie Gardner |
+| Casting | Carrie Gardner, Jim Carnahan C.S.A. |
 | Company Manager | Nichole Jennino |
+| General Manager | Sydney Beers |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Interactive Marketing | Situation Marketing |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | Arthur Gaffin |
 | Properties Coordinator | Kathy FabianPropstar |
 | Roundabout General Manager | Sydney Beers |
@@ -1029,6 +1079,7 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-liaisons-dangereuses-american-airlines-theatre-vault-0000010371): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/les-liaisons-dangereuses-473780): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -98,6 +98,18 @@ people:
       role: "Costume Design"
       name: "Beatrice Dawson"
       person_id: "8770"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Bury"
+      person_id: "57003"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Beatrice Dawson"
+      person_id: "8770"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Bury"
+      person_id: "57003"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -115,6 +127,12 @@ people:
       name: "Robert Whitehead"
       person_id: "94992"
     - role: "Co - Producer"
+      name: "Robert W Dowling"
+      person_id: "94942"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
       name: "Robert W Dowling"
       person_id: "94942"
   crew:
@@ -139,6 +157,21 @@ people:
     - role: "Press Representative"
       name: "Seymour Krawitz"
       person_id: "99379"
+    - role: "General Manager"
+      name: "Oscar E Olesen"
+      person_id: "86216"
+    - role: "Press Associate"
+      name: "Patricia Krawitz"
+      person_id: "87030"
+    - role: "Casting"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Advertising"
+      name: "Fred Golden"
+      person_id: "36413"
+    - role: "Advertising"
+      name: "The Blaine Thompson Agency"
+      person_id: "pbp-theblainethompsonagency"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -331,10 +364,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -405,8 +438,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Beatrice Dawson |
+| Costume Designer | Beatrice Dawson |
 | Lighting Design | John Bury |
+| Lighting Designer | John Bury |
 | Scenic Design | John Bury |
+| Scenic Designer | John Bury |
 | costume designer | Beatrice Dawson |
 | scenic designer | John Bury |
 
@@ -415,7 +451,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co - Producer | Robert W Dowling, Robert Whitehead |
-| Producer | Roger L Stevens |
+| Producer | Robert W Dowling, Robert Whitehead, Roger L Stevens |
 | producer | Roger L Stevens |
 | producer (co-producer) | Robert Whitehead |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -424,6 +460,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Casting | Wayne Carson |
+| General Manager | Oscar E Olesen |
+| Press Associate | Patricia Krawitz |
 | Press Representative | Patricia Krawitz, Seymour Krawitz |
 | Production Stage Manager | Frederic de Wilde |
 | Stage Manager | Wayne Carson |
@@ -489,5 +529,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Old Times](https://en.wikipedia.org/wiki/Old_Times) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/old-times-3624): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

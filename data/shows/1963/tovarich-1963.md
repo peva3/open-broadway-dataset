@@ -575,6 +575,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Grace Davis, Louise"
+      performer: "Pat Kelly"
+      person_id: "86815"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Virginia Craig"
+      person_id: "107839"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Ivan Shamforoff"
+      performer: "Robert Lenn"
+      person_id: "94407"
+      covers: null
+      start: null
+      end: null
+    - character: "Gorotchenko"
+      performer: "Harry Young"
+      person_id: "44530"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -630,6 +654,34 @@ people:
       role: "Additional Dance Music"
       name: "Dorothea Freitag"
       person_id: "24805"
+    - department: "music"
+      role: "Composer"
+      name: "Lee Pockriss"
+      person_id: "65705"
+    - department: "music"
+      role: "Lyricist"
+      name: "Anne Croswell"
+      person_id: "5796"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Stanley Lebowsky"
+      person_id: "100910"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Dance music composed by"
+      name: "Lee Pockriss"
+      person_id: "65705"
+    - department: "music"
+      role: "Additional dance music by"
+      name: "Dorothea Freitag"
+      person_id: "24805"
+    - department: "writing"
+      role: "Book Writer"
+      name: "David Shaw"
+      person_id: "22271"
     - department: "direction"
       role: "choreographer"
       name: "Herbert Ross"
@@ -650,6 +702,14 @@ people:
       role: "Choreographer"
       name: "Herbert Ross"
       person_id: "46704"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Nora Kaye"
+      person_id: "85195"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joy Small"
+      person_id: "60469"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -678,6 +738,22 @@ people:
       role: "Wigs"
       name: "Bob Kelly"
       person_id: "12050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Wigs by"
+      name: "Bob Kelly"
+      person_id: "12050"
+    - department: "design"
+      role: "Hair styles by"
+      name: "Phil Leto"
+      person_id: "89595"
   producers:
     - role: "producer (in association with)"
       name: "Joseph Harris"
@@ -1010,9 +1086,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Admiral Boris Soukhomine; M. Chauffourier-Dubieff | Jeff Killion | Understudy/Swing |
 | Charles Davis; Gorotchenko; M. Chauffourier-Dubieff | Del Horstmann | Understudy/Swing |
 | Count Ivan Shamforoff | Barney Johnston | Understudy/Swing |
+| Count Ivan Shamforoff | Robert Lenn | Understudy/Swing |
 | George Davis | Larry Roquemore | Understudy/Swing |
+| Gorotchenko | Harry Young | Understudy/Swing |
+| Grace Davis, Louise | Pat Kelly | Understudy/Swing |
 | Grace Davis; Louise | Patricia Kelly | Understudy/Swing |
 | Helen Davis | Carol Flemming | Understudy/Swing |
+| Louise | Virginia Craig | Understudy/Swing |
 | Mikail | Michael Kermoyan | Understudy/Swing |
 | Tatiana | Joan Copeland | Understudy/Swing |
 | Vassily | Elliott Savage | Understudy/Swing |
@@ -1048,12 +1128,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Dance Music | Dorothea Freitag |
+| Additional dance music by | Dorothea Freitag |
 | Assistant Conductor | Ed Simon |
 | Assistant Musical Director | Milton Setzer |
+| Composer | Lee Pockriss |
 | Dance Music | Lee Pockriss |
+| Dance music composed by | Lee Pockriss |
+| Lyricist | Anne Croswell |
 | Music Orchestrations | Philip J Lang |
+| Music orchestrated by | Philip J Lang |
 | Musical Director | Stanley Lebowsky |
 | Vocal Arrangements | Stanley Lebowsky |
+| Vocal arrangements by | Stanley Lebowsky |
 | assistant conductor | Ed Simon |
 | assistant musical director | Milton Setzer |
 | composer | Lee Pockriss |
@@ -1065,6 +1151,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Joy Small, Nora Kaye |
 | Choreographer | Herbert Ross |
 | Director | Peter Glenville |
 | assistant to the director | Joy Small |
@@ -1076,9 +1163,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Hair Styles | Phil Leto |
+| Hair styles by | Phil Leto |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Wigs | Bob Kelly |
+| Wigs by | Bob Kelly |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | John Harvey |
 | production designer | Rolf Gerard |
@@ -1174,4 +1265,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tovarich (musical)](https://en.wikipedia.org/wiki/Tovarich_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/tovarich-2996): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

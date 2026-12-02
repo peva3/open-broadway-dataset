@@ -329,12 +329,20 @@ people:
       role: "composer (incidental music)"
       name: "Steven Edis"
       person_id: "101642"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Steven Edis"
+      person_id: "101642"
     - department: "writing"
       role: "playwright"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "writing"
       role: "Playwright"
+      name: "Tennessee Williams"
+      person_id: "103405"
+    - department: "writing"
+      role: "Writer"
       name: "Tennessee Williams"
       person_id: "103405"
     - department: "direction"
@@ -433,6 +441,38 @@ people:
       role: "Assistant Costume Designer"
       name: "Christina Ruales Desrosiers"
       person_id: "pbp-christinarualesdesrosiers"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Richard Hoover"
+      person_id: "92827"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Karyl Newman"
+      person_id: "61960"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Justiniano"
+      person_id: "pbp-michaeljustiniano"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Karyl Newman"
+      person_id: "61960"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Adam Scher"
+      person_id: "pbp-adamscher"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christina Ruales Desrosiers"
+      person_id: "pbp-christinarualesdesrosiers"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -467,6 +507,9 @@ people:
     - role: "Associate Producer"
       name: "Phyllis Wattis"
       person_id: "90118"
+    - role: "Producer"
+      name: "The Royal National Theatre (Trevor Nunn, Director)"
+      person_id: "ibdbp-theroyalnationaltheatretrevornunndirector"
   crew:
     - role: "company manager"
       name: "Bruce Klinger"
@@ -516,6 +559,15 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Casting"
+      name: "Liz Woodman"
+      person_id: "ibdbp-lizwoodman"
+    - role: "Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -947,10 +999,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1050,6 +1102,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Steven Edis |
 | composer (incidental music) | Steven Edis |
 
 ## Direction and Choreography
@@ -1071,13 +1124,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christina Ruales Desrosiers |
 | Assistant Costume Designer | Christina Ruales Desrosiers |
+| Assistant Scenic Design | Adam Scher, Karyl Newman |
 | Assistant Set Designer | Adam Scher, Karyl Newman |
 | Costume Design | Karyl Newman |
+| Costume Designer | Karyl Newman |
 | Hair Design | Michael Justiniano |
+| Hair Designer | Michael Justiniano |
 | Lighting Design | Chris Parry |
+| Lighting Designer | Chris Parry |
 | Scenic Design | Richard Hoover |
+| Scenic Designer | Richard Hoover |
 | Sound Design | Christopher Shutt |
+| Sound Designer | Christopher Shutt |
 | costume designer | Karyl Newman |
 | lighting designer | Chris Parry |
 | scenic designer | Richard Hoover |
@@ -1088,7 +1148,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Phyllis Wattis |
-| Producer | Carole Shorenstein Hays, Kelly Gonda, Marsha Garces Williams, Moving Theatre, National Theatre, Stuart Thompson, The Alley Theatre |
+| Producer | Carole Shorenstein Hays, Kelly Gonda, Marsha Garces Williams, Moving Theatre, National Theatre, Stuart Thompson, The Alley Theatre, The Royal National Theatre (Trevor Nunn, Director) |
 | associate producer | Phyllis Wattis |
 | producer | Marsha Garces Williams |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1097,13 +1157,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | Lisa Iacucci |
-| Casting | Elizabeth R Woodman |
+| Casting | Elizabeth R Woodman, Liz Woodman |
 | Company Manager | Bruce Klinger |
 | General Manager | Florie Seery, Stuart Thompson Productions |
 | General Press Representative | Philip+Rinaldi+Publicity |
-| Press Representative | Barbara Carroll, Philip Rinaldi |
+| Press Representative | Barbara Carroll, Philip Rinaldi, Philip+Rinaldi+Publicity |
 | Production Stage Manager | Michael Brunner |
 | advertising | Inc. Spotco |
 | casting | Elizabeth R Woodman |
@@ -1207,6 +1267,7 @@ Jim enters with a bloody arm. He tells her that he walked too close to one of th
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Not About Nightingales](https://en.wikipedia.org/wiki/Not_About_Nightingales) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/not-about-nightingales-6483): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

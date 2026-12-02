@@ -457,6 +457,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ida Mae Sturdevant"
+      performer: "Kecia Lewis-Evans"
+      person_id: "ibdbp-kecialewisevans"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Hettie Vyrine Barnhill"
+      person_id: "46925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angel of Mercy"
+      performer: "Tiffany Janene Howard"
+      person_id: "104889"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Schlarp"
+      performer: "Roberta B. Wall"
+      person_id: "ibdbp-robertabwall"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Manoly Farrell"
@@ -585,6 +613,42 @@ people:
       role: "Dance Music Arrangements"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Lyricist"
+      name: "Glenn Slater"
+      person_id: "40998"
+    - department: "music"
+      role: "Composer"
+      name: "Alan Menken"
+      person_id: "1880"
+    - department: "music"
+      role: "Musical Director"
+      name: "Brent-Alan Huffman"
+      person_id: "pbp-brentalanhuffman"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Joseph Joubert"
+      person_id: "59705"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Dance Music arrangements by"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Incidental Music Arranger"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Michael Kosarin"
+      person_id: "78859"
     - department: "writing"
       role: "bookwriter"
       name: "Glenn Slater"
@@ -593,6 +657,14 @@ people:
       role: "co-librettist"
       name: "Janus Cercone"
       person_id: "53043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Janus Cercone"
+      person_id: "53043"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Warren Leight"
+      person_id: "109523"
     - department: "direction"
       role: "director"
       name: "Christopher Ashley"
@@ -685,6 +757,70 @@ people:
       role: "Assistant Lighting Designer"
       name: "Karen Spahn"
       person_id: "61836"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Don Holder"
+      person_id: "23992"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Edward J Wilson"
+      person_id: "28014"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Brenda Abbandandolo"
+      person_id: "pbp-brendaabbandandolo"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Heather Graff"
+      person_id: "44858"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Karen Spahn"
+      person_id: "61836"
   producers:
     - role: "associate producer"
       name: "Rebecca Falcon"
@@ -758,6 +894,9 @@ people:
     - role: "Associate Producer"
       name: "Rebecca Falcon"
       person_id: "91863"
+    - role: "Producer"
+      name: "Thomas Viertel"
+      person_id: "104792"
   crew:
     - role: "Stage Manager"
       name: "Joseph Sheridan"
@@ -792,6 +931,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Frankel Green Theatrical Management"
+      person_id: "36121"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "Piano/Synthesizer"
       performer: "Jason Michael Webb"
@@ -860,6 +1005,30 @@ people:
     - instrument: "Woodwinds"
       performer: "Dave Noland"
       person_id: "21433"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Gregory Thymius"
+      person_id: "ibdbp-gregorythymius"
+      chair: null
+    - instrument: "Trumpets/Flügels"
+      performer: "Matthew Peterson"
+      person_id: "76753"
+      chair: null
+    - instrument: "Trumpets/Flügels"
+      performer: "Gregory L. Gisbert"
+      person_id: "ibdbp-gregorylgisbert"
+      chair: null
+    - instrument: "Trumpets/Flügels"
+      performer: "Jeremy Miloszewicz"
+      person_id: "pbp-jeremymiloszewicz"
+      chair: null
+    - instrument: "Violins"
+      performer: "Una Tone"
+      person_id: "pbp-unatone"
+      chair: null
+    - instrument: "Violins"
+      performer: "Shinwon Kim"
+      person_id: "pbp-shinwonkim"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1141,10 +1310,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1182,10 +1351,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Amanda Wayne; Townsperson | Dierdre Friel |
 | Angel of Mercy | Ta’Rea Campbell |
+| Angel of Mercy | Tiffany Janene Howard |
 | Angel of Mercy | Virginia Ann Woodruff |
 | Angel of Mercy | Eliseo Roman |
 | Angel of Mercy | Grasan Kingsberry |
 | Angel of Mercy | Hettie Barnhill |
+| Angel of Mercy | Hettie Vyrine Barnhill |
 | Angel of Mercy | Angela Grovey |
 | Angel of Mercy | Lucia Giannetta |
 | Angel of Mercy | Lynorris Evans |
@@ -1195,10 +1366,12 @@ No pre-Broadway engagement recorded.
 | Brother Amon; Angel of Mercy | CE Smith |
 | Brother Carl; Angel of Mercy | Dennis Stowe |
 | Brother Zak; Angel of Mercy | Bryce Ryness |
+| Emma Schlarp | Roberta B. Wall |
 | Emma Schlarp; Townsperson | Roberta Wall |
 | Fletch, the Camera Guy; Angel of Mercy | Fletcher McTaggart |
 | Ida Mae Robinson | Kecia Lewis |
 | Ida Mae Sturdevant | Kecia Lewis |
+| Ida Mae Sturdevant | Kecia Lewis-Evans |
 | Isaiah Robinson | Leslie Odom Jr. |
 | Isaiah Sturdevant | Leslie Odom Jr. |
 | Jake | Talon Ackerman |
@@ -1278,11 +1451,19 @@ No guest appearances recorded.
 | Assistant Conductor | Jeff Marder |
 | Associate Conductor | Jason Michael Webb |
 | Associate Music Director | Jason Michael Webb |
+| Composer | Alan Menken |
 | Conductor | Brent-Alan Huffman |
 | Dance Music Arrangements | Zane Mark |
+| Dance Music arrangements by | Zane Mark |
+| Incidental Music Arranger | Michael Kosarin |
+| Lyricist | Glenn Slater |
 | Music Director | Brent-Alan Huffman |
+| Music Supervisor | Michael Kosarin |
+| Music orchestrated by | Joseph Joubert, Michael Starobin |
+| Musical Director | Brent-Alan Huffman |
 | Orchestrations | Joseph Joubert, Michael Starobin |
 | Vocal & Incidental Music Arrangements | Michael Kosarin |
+| Vocal arrangements by | Michael Kosarin |
 | composer | Alan Menken |
 
 ## Direction and Choreography
@@ -1301,19 +1482,33 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Brenda Abbandandolo |
 | Assistant Costume Designer | Brenda Abbandandolo |
+| Assistant Lighting Design | Heather Graff, Karen Spahn |
 | Assistant Lighting Designer | Heather Graff, Karen Spahn |
+| Assistant Scenic Design | Atkin Pace |
 | Assistant Scenic Designer | Atkin Pace |
+| Associate Costume Design | Martha Bromelmeier |
 | Associate Costume Designer | Martha Bromelmeier |
+| Associate Lighting Design | Jeanne Koenig |
 | Associate Lighting Designer | Jeanne Koenig |
+| Associate Scenic Design | David Peterson |
 | Associate Scenic Designer | David Peterson |
+| Associate Sound Design | David Patridge |
 | Associate Sound Designer | David Patridge |
+| Associate Wig Design | Edward J Wilson, Giovanna Calabretta |
 | Associate Wig Designer | Edward J Wilson, Giovanna Calabretta |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Donald Holder |
+| Lighting Designer | Don Holder |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | John Shivers |
+| Sound Designer | John Shivers |
 | Wigs & Hair Design | Paul Huntley |
 
 ## Producing and Management
@@ -1321,7 +1516,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Broadway+Across+America, Rebecca Falcon |
-| Producer | Annette Niemtzow, Center Theatre Group, Dancap Productions, Inc., Daryl Roth, Debi Coleman, Douglas L. Meyer, Endgame Entertainment, James D Stern, Marc Routh, Michael Manheim, Patricia Monaco, Relativity Media, LLC, Rich/Caudwell, Richard Frankel, Robert G Bartner, Steve Kaplan, Steven Baruch, Steven and Shanna Silva, Tom Viertel |
+| Producer | Annette Niemtzow, Center Theatre Group, Dancap Productions, Inc., Daryl Roth, Debi Coleman, Douglas L. Meyer, Endgame Entertainment, James D Stern, Marc Routh, Michael Manheim, Patricia Monaco, Relativity Media, LLC, Rich/Caudwell, Richard Frankel, Robert G Bartner, Steve Kaplan, Steven Baruch, Steven and Shanna Silva, Thomas Viertel, Tom Viertel |
 | associate producer | Rebecca Falcon |
 | producer | Tom Viertel |
 | producer ((in association with)) | Richard J. Stern And Pamela Cooper |
@@ -1336,8 +1531,9 @@ No guest appearances recorded.
 | Associate General Manager | Joshua A. Saletnik |
 | Casting | Telsey + Company |
 | Company Manager | Kathy Lowe |
+| General Manager | Frankel Green Theatrical Management |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Chris Boneau, Jackie Green, Kelly Guiod |
+| Press Representative | Boneau  Bryan Brown, Chris Boneau, Jackie Green, Kelly Guiod |
 | Stage Manager | Joseph Sheridan |
 
 ## Orchestra
@@ -1352,9 +1548,11 @@ No guest appearances recorded.
 | Piano/Synthesizer | Jason Michael Webb |
 | Trombone/Bass Trombone | Timothy Sessions |
 | Trumpet/Flugel | Gregory Gisbert, Jeremy Miloszewicz, Matthew Peterson |
+| Trumpets/Flügels | Gregory L. Gisbert, Jeremy Miloszewicz, Matthew Peterson |
 | Viola | Richard Brice |
 | Violin | Shinwon Kim, Una Tone |
-| Woodwinds | Charles Pillow, Dave Noland, Greg Thymius, Roger Rosenberg |
+| Violins | Shinwon Kim, Una Tone |
+| Woodwinds | Charles Pillow, Dave Noland, Greg Thymius, Gregory Thymius, Roger Rosenberg |
 
 ## Other Credits
 
@@ -1441,6 +1639,7 @@ A con artist, the "Reverend" Jonas Nightingale, travels with his ministry, but h
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Leap of Faith (musical)](https://en.wikipedia.org/wiki/Leap_of_Faith_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/leap-of-faith-491632): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

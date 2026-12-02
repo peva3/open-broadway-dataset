@@ -148,10 +148,22 @@ people:
       role: "Musical Director"
       name: "Steve Marzullo"
       person_id: "101550"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lynn Ahrens"
+      person_id: "70400"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Flaherty"
+      person_id: "101263"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Rosa Guy"
       person_id: "95915"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lynn Ahrens"
+      person_id: "70400"
     - department: "direction"
       role: "director"
       name: "Gerry McIntyre"
@@ -168,6 +180,18 @@ people:
       role: "Original Direction and Choreography"
       name: "Graciela Daniele"
       person_id: "41747"
+    - department: "direction"
+      role: "Benefit staging by"
+      name: "Gerry McIntyre"
+      person_id: "40117"
+    - department: "direction"
+      role: "Originally directed and choreographed by"
+      name: "Graciela Daniele"
+      person_id: "41747"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Tim Connell"
+      person_id: "104930"
     - department: "design"
       role: "make-up designer"
       name: "Bianca Alexander"
@@ -182,6 +206,14 @@ people:
       person_id: "26599"
     - department: "design"
       role: "Make-Up Design"
+      name: "Bianca Alexander"
+      person_id: "10989"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ed McCarthy"
+      person_id: "26599"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Bianca Alexander"
       person_id: "10989"
   producers:
@@ -240,6 +272,12 @@ people:
     - role: "Marketing"
       name: "The Walton Group"
       person_id: "103955"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,6 +404,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Flaherty |
+| Lyricist | Lynn Ahrens |
 | Musical Director | Steve Marzullo |
 | dance/vocal arrangements | Stephen Flaherty |
 | music arranger | Michael Starobin |
@@ -375,8 +415,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Tim Connell |
 | Benefit Staging | Gerry McIntyre |
+| Benefit staging by | Gerry McIntyre |
 | Original Direction and Choreography | Graciela Daniele |
+| Originally directed and choreographed by | Graciela Daniele |
 | assistant to the director | Tim Connell |
 | director | Gerry McIntyre |
 
@@ -385,7 +428,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Ed McCarthy |
+| Lighting Designer | Ed McCarthy |
 | Make-Up Design | Bianca Alexander |
+| Make-up Designer | Bianca Alexander |
 | lighting designer | Ed McCarthy |
 | make-up designer | Bianca Alexander |
 
@@ -402,10 +447,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne, Inc. |
 | Assistant Stage Manager | Bryan Landrine, Samuel-Moses Jones |
 | Casting | Alan Filderman |
 | Company Manager | Scott T Stevens |
 | Marketing | The Walton Group |
+| Press Representative | Boneau  Bryan Brown |
 | Production Stage Manager | Kimberly Russell |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Bryan Landrine |
@@ -474,3 +521,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once on This Island](https://en.wikipedia.org/wiki/Once_on_This_Island) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/once-on-this-islandbroadway-winter-garden-theatre-2002): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/once-on-this-island-13400): opening-night credits, orchestra and understudies.

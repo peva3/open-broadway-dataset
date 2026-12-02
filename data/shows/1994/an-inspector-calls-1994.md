@@ -312,6 +312,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Boy"
+      performer: "Mark Elliot"
+      person_id: "pbp-markelliot"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -327,6 +333,14 @@ people:
       role: "Incidental Music"
       name: "Stephen Warbeck"
       person_id: "101431"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Stephen Warbeck"
+      person_id: "101431"
+    - department: "music"
+      role: "Conductor"
+      name: "Terry Farrow"
+      person_id: "103536"
     - department: "writing"
       role: "playwright"
       name: "JB Priestley"
@@ -423,6 +437,30 @@ people:
       role: "Associate Lighting Design"
       name: "Mike Baldassari"
       person_id: "79566"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ian MacNeil"
+      person_id: "47936"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Sound Designer"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Michael Baldassari"
+      person_id: "78436"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -491,6 +529,12 @@ people:
     - role: "Advertising"
       name: "LeDonne, Wilner &amp; Weiner, Inc."
       person_id: "pbp-ledonnewilnerampweinerinc"
+    - role: "Production Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
   orchestra:
     - instrument: "trumpet"
       performer: "Chuck Olsen"
@@ -1107,10 +1151,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1190,6 +1234,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Arthur Birling | George Morfogen | Understudy/Swing |
 | Boy | David E Cantler | Understudy/Swing |
+| Boy | Mark Elliot | Understudy/Swing |
 | Edna; Sybil Birling | Catherine Wolf | Understudy/Swing |
 | Eric Birling; Gerald Croft | Harry Carnahan | Understudy/Swing |
 | Inspector Goole | John Lantz | Understudy/Swing |
@@ -1210,7 +1255,9 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Conductor | Terry Farrow |
 | Incidental Music | Stephen Warbeck |
+| Incidental music by | Stephen Warbeck |
 | composer (incidental music) | Stephen Warbeck |
 | conductor | Terry Farrow |
 
@@ -1229,13 +1276,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Costume Design | Mitchell Bloom |
-| Associate Lighting Design | Mike Baldassari |
+| Associate Lighting Design | Michael Baldassari, Mike Baldassari |
 | Associate Scenic Design | Mark Nayden |
 | Costume Design | Ian MacNeil |
+| Costume Designer | Ian MacNeil |
 | Lighting Design | Rick Fisher |
+| Lighting Designer | Rick Fisher |
 | Scenic Design | Ian MacNeil |
+| Scenic Designer | Ian MacNeil |
 | Sound Design | T Richard Fitzgerald |
+| Sound Designer | T Richard Fitzgerald |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Michael Baldassari |
 | associate scenic designer | Mark Nayden |
@@ -1262,11 +1314,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Victoria Stevenson |
 | General Manager | Joseph Harris |
 | General Press Representative | Viator Associates |
+| Production Stage Manager | Sally Jacobs |
 | Stage Manager | Judith Binus |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1381,6 +1434,7 @@ Eric enters, and after brief questioning from Goole, breaks down and admits resp
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Inspector Calls](https://en.wikipedia.org/wiki/An_Inspector_Calls) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/an-inspector-calls-4605): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

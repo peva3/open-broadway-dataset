@@ -262,6 +262,60 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Eugene Morris Jerome"
+      performer: "Bruce Norris"
+      person_id: "13226"
+      covers: null
+      start: null
+      end: null
+    - character: "Daisy Hannigan"
+      performer: "Karin Sellon"
+      person_id: "pbp-karinsellon"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Selridge, Joseph Wykowski"
+      performer: "Holt Wilson"
+      person_id: "ibdbp-holtwilson"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Merwin J. Toomey"
+      performer: "Dan Butler"
+      person_id: "20608"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Morris Jerome"
+      performer: "Evan Handler"
+      person_id: "32707"
+      covers: null
+      start: null
+      end: null
+    - character: "Roy Selridge, Joseph Wykowski"
+      performer: "John Linton"
+      person_id: "pbp-johnlinton"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Epstein"
+      performer: "Jay Rubenstein"
+      person_id: "pbp-jayrubenstein"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Morris Jerome"
+      performer: "Adam Silbar"
+      person_id: "pbp-adamsilbar"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugene Morris Jerome, Don Carney, James Hennesey"
+      performer: "Jon Tenney"
+      person_id: "59068"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -285,6 +339,10 @@ people:
       role: "Director"
       name: "Gene Saks"
       person_id: "38031"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Bill Molloy"
+      person_id: "11216"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -317,6 +375,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -388,6 +462,12 @@ people:
     - role: "Company Manager"
       name: "Bruce Birkenhead"
       person_id: "13127"
+    - role: "General Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -922,10 +1002,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -994,12 +1074,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Arnold Epstein | Jay Rubenstein | Understudy/Swing |
 | Arnold Epstein; Eugene Morris Jerome | Greg Germann | Understudy/Swing |
 | Daisy Hannigan | Joyce O'Brien | Understudy/Swing |
+| Daisy Hannigan | Karin Sellon | Understudy/Swing |
 | Don Carney; James Hennesey | Jim Fyfe | Understudy/Swing |
+| Eugene Morris Jerome | Bruce Norris | Understudy/Swing |
+| Eugene Morris Jerome | Evan Handler | Understudy/Swing |
 | Eugene Morris Jerome | Geoffrey Sharp | Understudy/Swing |
+| Eugene Morris Jerome | Adam Silbar | Understudy/Swing |
+| Eugene Morris Jerome, Don Carney, James Hennesey | Jon Tenney | Understudy/Swing |
 | Joseph Wykowski; Roy Selridge | Woody Harrelson | Understudy/Swing |
 | Rowena | Joan Goodfellow | Understudy/Swing |
+| Roy Selridge, Joseph Wykowski | Holt Wilson | Understudy/Swing |
+| Roy Selridge, Joseph Wykowski | John Linton | Understudy/Swing |
+| Sgt. Merwin J. Toomey | Dan Butler | Understudy/Swing |
 | Sgt. Merwin J. Toomey | Jamey Sheridan | Understudy/Swing |
 
 ## Cast Replacements
@@ -1027,6 +1116,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Bill Molloy |
 | Director | Gene Saks |
 | assistant to the director | Bill Molloy |
 | director | Gene Saks |
@@ -1036,9 +1126,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Ann Roth |
 | lighting designer | Tharon Musser |
 | scenic designer | David Mitchell |
@@ -1056,12 +1150,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Assistant Stage Manager | Joyce O'Brien |
 | Casting | Fran Kumin, Meg Simon |
 | Company Manager | Bruce Birkenhead, Leslie Butler |
 | General Manager | Robert Kamlot |
-| General Press Representative | Bill Evans &amp; Associates |
+| General Press Representative | Bill Evans &amp; Associates, Bill Evans +Associates |
 | Production Stage Manager | Henry Velez |
 | Stage Manager | Charles Blackwell, Henry Velez, Jane E Cooper, Martin Herzer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1145,6 +1239,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Biloxi Blues](https://en.wikipedia.org/wiki/Biloxi_Blues) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/biloxi-blues-4366): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

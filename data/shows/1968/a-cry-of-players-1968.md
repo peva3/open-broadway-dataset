@@ -400,6 +400,10 @@ people:
       role: "Incidental Music"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "writing"
       role: "playwright"
       name: "William Gibson"
@@ -420,6 +424,10 @@ people:
       role: "Director"
       name: "Gene Frankel"
       person_id: "37940"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Linda Gerber"
+      person_id: "67749"
     - department: "design"
       role: "scenic designer"
       name: "David Hays"
@@ -444,6 +452,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -451,6 +471,9 @@ people:
     - role: "Producer"
       name: "Lincoln Center Theater"
       person_id: "pbp-lincolncentertheater"
+    - role: "Producer"
+      name: "Repertory Theatre of Lincoln Center (under the direction of Jules Irving)"
+      person_id: "ibdbp-repertorytheatreoflincolncenterunderthedirectionofjulesirvin"
   crew:
     - role: "stage manager"
       name: "Frank Bayer"
@@ -473,6 +496,9 @@ people:
     - role: "Assistant Stage Manager"
       name: "Martin Herzer"
       person_id: "75273"
+    - role: "Properties"
+      name: "Fred Nihda"
+      person_id: "ibdbp-frednihda"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -653,12 +679,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Richard Peaslee |
+| Incidental music by | Richard Peaslee |
 | composer (incidental music) | Richard Peaslee |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Linda Gerber |
 | Director | Gene Frankel |
 | assistant to the director | Linda Gerber |
 | director | Gene Frankel |
@@ -668,8 +696,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Quinn Stuart |
+| Costume Designer | Patricia Quinn Stuart |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | David Hays |
+| Scenic Designer | David Hays |
 | costume designer | Patricia Quinn Stuart |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -678,7 +709,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Lincoln Center Theater |
+| Producer | Lincoln Center Theater, Repertory Theatre of Lincoln Center (under the direction of Jules Irving) |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -687,6 +718,7 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Stage Manager | Barnett Epstein, Martin Herzer |
 | Production Stage Manager | Ronald Schaeffer |
+| Properties | Fred Nihda |
 | Stage Manager | Frank Bayer |
 | assistant stage manager | Martin Herzer |
 | production stage manager | Ronald Schaeffer |
@@ -742,4 +774,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Cry of Players](https://en.wikipedia.org/wiki/A_Cry_of_Players) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-cry-of-players-3433): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -64,6 +64,10 @@ people:
       role: "Writer"
       name: "Philip Hayes Dean"
       person_id: "89740"
+    - department: "writing"
+      role: "Writer"
+      name: "Phillip Hayes Dean"
+      person_id: "89913"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -80,6 +84,10 @@ people:
       role: "Choreographic Consultant"
       name: "Jaime Rogers"
       person_id: "51076"
+    - department: "direction"
+      role: "Original Staging By"
+      name: "Charles Nelson Reilly"
+      person_id: "16781"
     - department: "design"
       role: "scenic designer"
       name: "H R Poindexter"
@@ -102,6 +110,18 @@ people:
       person_id: "85110"
     - department: "design"
       role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Ian Calderon"
       person_id: "47902"
   producers:
@@ -160,6 +180,15 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
+    - role: "Advertising"
+      name: "Weiner Associates"
+      person_id: "ibdbp-weinerassociates"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,6 +329,7 @@ No guest appearances recorded.
 | Choreographic Consultant | Jaime Rogers |
 | Director | Lloyd Richards |
 | Original Staging | Charles Nelson Reilly |
+| Original Staging By | Charles Nelson Reilly |
 | director | Lloyd Richards |
 
 ## Design
@@ -307,8 +337,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
 | Scenic Design | H R Poindexter |
+| Scenic Designer | H R Poindexter |
 | costume designer | Noel Taylor |
 | lighting designer | Ian Calderon |
 | scenic designer | H R Poindexter |
@@ -325,12 +358,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Lawrence Weiner And Associates |
+| Advertising | Lawrence Weiner And Associates, Weiner Associates |
 | Company Manager | L Liberatore |
 | General Manager | Leonard A Mulhern |
 | General Press Representative | Seymour Krawitz |
 | Press | Louise Weiner Ment |
-| Press Representative | Patricia Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | Phil Stein |
 | Stage Manager | Louis Mascolo |
 | advertising | Lawrence Weiner And Associates |
@@ -399,4 +432,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paul Robeson](https://en.wikipedia.org/wiki/Paul_Robeson) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/paul-robeson-4038): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

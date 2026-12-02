@@ -185,6 +185,18 @@ people:
       role: "Lighting Design"
       name: "Natasha Katz"
       person_id: "83878"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Liz da Costa"
+      person_id: "68149"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Liz da Costa"
+      person_id: "68149"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
   producers:
     - role: "producer"
       name: "Duncan C Weldon"
@@ -207,6 +219,9 @@ people:
     - role: "Producer"
       name: "The American National Theatre and Academy"
       person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "ANTA"
+      person_id: "ibdbp-anta"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -256,6 +271,12 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "General Manager"
+      name: "Joseph Harris Associates, Inc."
+      person_id: "ibdbp-josephharrisassociatesinc"
+    - role: "General Press Representative"
+      name: "The Fred Nathan Company, Inc."
+      person_id: "ibdbp-thefrednathancompanyinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -498,10 +519,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -586,8 +607,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Liz da Costa |
+| Costume Designer | Liz da Costa |
 | Lighting Design | Natasha Katz |
+| Lighting Designer | Natasha Katz |
 | Scenic Design | Liz da Costa |
+| Scenic Designer | Liz da Costa |
 | costume designer | Liz da Costa |
 | lighting designer | Natasha Katz |
 
@@ -595,7 +619,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Duncan C Weldon, James M Nederlander, Jerome Minskoff, The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts |
+| Producer | ANTA, Duncan C Weldon, James M Nederlander, Jerome Minskoff, The American National Theatre and Academy, The John F. Kennedy Center for the Performing Arts |
 | producer | Duncan C Weldon |
 | producer (by arrangement with) | Michael Redington |
 
@@ -607,8 +631,8 @@ No music credits recorded.
 | Assistant Stage Manager | Mary Susan Gregson |
 | Casting | Hughes / Moss Casting |
 | Company Manager | Steven H David |
-| General Manager | Joseph P. Harris Associates |
-| General Press Representative | Fred Nathan &amp; Associates |
+| General Manager | Joseph Harris Associates, Inc., Joseph P. Harris Associates |
+| General Press Representative | Fred Nathan &amp; Associates, The Fred Nathan Company, Inc. |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Laura deBuys |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -685,6 +709,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Breaking the Code](https://en.wikipedia.org/wiki/Breaking_the_Code) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/breaking-the-code-4488): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

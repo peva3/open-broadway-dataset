@@ -173,6 +173,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Le Chevalier Danceny, Azolan"
+      performer: "David Patterson"
+      person_id: "22124"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -186,6 +192,18 @@ people:
       person_id: "78495"
     - department: "music"
       role: "Associate Music Supervisor"
+      name: "Greg Jarrett"
+      person_id: "pbp-gregjarrett"
+    - department: "music"
+      role: "Composer"
+      name: "Michael Bruce"
+      person_id: "78495"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Michael Bruce"
+      person_id: "78495"
+    - department: "music"
+      role: "Associate Musical Supervisor"
       name: "Greg Jarrett"
       person_id: "pbp-gregjarrett"
     - department: "writing"
@@ -202,6 +220,10 @@ people:
       person_id: "18087"
     - department: "writing"
       role: "Playwright"
+      name: "Christopher Hampton"
+      person_id: "18087"
+    - department: "writing"
+      role: "Writer"
       name: "Christopher Hampton"
       person_id: "18087"
     - department: "direction"
@@ -232,6 +254,14 @@ people:
       role: "Associate Fight Director"
       name: "Ian Rose"
       person_id: "pbp-ianrose"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jordan Fein"
+      person_id: "pbp-jordanfein"
+    - department: "direction"
+      role: "Original Donmar Production Movement Director"
+      name: "Arthur Pita"
+      person_id: "7239"
     - department: "design"
       role: "hair, wigs, and makeup"
       name: "Campbell Young Associates"
@@ -284,6 +314,46 @@ people:
       role: "Associate Sound Designer"
       name: "Christopher Cronin"
       person_id: "18047"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tom Scutt"
+      person_id: "105605"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mark Henderson"
+      person_id: "74662"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carolyn Downing"
+      person_id: "15001"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer U.S"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Associate Costume Designer U.S"
+      name: "Daryl Stone"
+      person_id: "21369"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Travis McHale"
+      person_id: "pbp-travismchale"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
   producers:
     - role: "associate producer"
       name: "Holly Ferguson"
@@ -348,6 +418,24 @@ people:
     - role: "Executive Producer, Donmar"
       name: "Kate Pakenham"
       person_id: "62102"
+    - role: "Producer"
+      name: "Arielle Tepper Madover"
+      person_id: "6542"
+    - role: "Producer"
+      name: "Jay & Cindy Gutterman/Caiola Productions"
+      person_id: "ibdbp-jaycindyguttermancaiolaproductions"
+    - role: "Producer"
+      name: "Marc David Levine/AWLG"
+      person_id: "ibdbp-marcdavidlevineawlg"
+    - role: "Producer"
+      name: "Big Beach Stage Productions"
+      person_id: "ibdbp-bigbeachstageproductions"
+    - role: "Producer"
+      name: "Darren DeVerna"
+      person_id: "ibdbp-darrendeverna"
+    - role: "Donmar Executive Producer"
+      name: "Kate Pakenham"
+      person_id: "62102"
   crew:
     - role: "casting"
       name: "Alastair Coomer+CDG"
@@ -392,6 +480,21 @@ people:
       name: "Adrian Bryan Brown"
       person_id: "1156"
     - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Production Stage Manager"
+      name: "Jane Grey"
+      person_id: "52593"
+    - role: "Stage Manager"
+      name: "Chris De+Camillis"
+      person_id: "17695"
+    - role: "Original Donmar Production Casting"
+      name: "Alastair Coomer+CDG"
+      person_id: "1978"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing, Insights and Content & Community"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra:
@@ -585,6 +688,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | La Marquise de Merteuil | Rachel deBenedet | Understudy/Swing |
+| Le Chevalier Danceny, Azolan | David Patterson | Understudy/Swing |
 | Le Chevalier Danceny; Azolan | David T. Patterson | Understudy/Swing |
 | Le Vicomte de Valmont; Major-domo | Ron Menzel | Understudy/Swing |
 | Madame de Rosemonde | Joy Franz | Understudy/Swing |
@@ -603,7 +707,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Music Supervisor | Greg Jarrett |
+| Associate Musical Supervisor | Greg Jarrett |
+| Composer | Michael Bruce |
 | Composer & Music Supervisor | Michael Bruce |
+| Musical Supervisor | Michael Bruce |
 | composer | Michael Bruce |
 
 ## Direction and Choreography
@@ -611,26 +718,38 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Director | Jordan Fein |
+| Associate Director | Jordan Fein |
 | Associate Fight Director | Ian Rose |
 | Director | Josie Rourke |
 | Fight Director | Richard Ryan |
 | Movement Director | Lorin Latarro |
 | Movement Director, Original Donmar Production | Arthur Pita |
+| Original Donmar Production Movement Director | Arthur Pita |
 | director | Josie Rourke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer U.S | Daryl Stone |
 | Associate Costume Designer US | Daryl A Stone |
+| Associate Lighting Design | Travis McHale |
 | Associate Lighting Designer | Travis McHale |
+| Associate Scenic Designer U.S | David L. Arsenault |
 | Associate Scenic Designer UK | David Allen |
 | Associate Scenic Designer US | David L. Arsenault |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
+| Costume Designer | Tom Scutt |
+| Hair and Wig Designer | Campbell Young Associates |
 | Hair, Wigs & Make Up | Campbell Young Associates |
 | Lighting Design | Mark Henderson |
+| Lighting Designer | Mark Henderson |
+| Make-up Designer | Campbell Young Associates |
+| Scenic Designer | Tom Scutt |
 | Set & Costume Design | Tom Scutt |
 | Sound Design | Carolyn Downing |
+| Sound Designer | Carolyn Downing |
 | hair, wigs, and makeup | Campbell Young Associates |
 | lighting designer | Mark Henderson |
 | set and costume designer | Tom Scutt |
@@ -641,9 +760,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Holly Ferguson |
+| Donmar Executive Producer | Kate Pakenham |
 | Executive Producer, Donmar | Kate Pakenham |
 | Original Producer | The Donmar Warehouse |
-| Producer | Arielle Tepper, Big Beach, Bob Boyett, Darren P. Deverna, Eric and Marsi Gardiner, Jay &amp; Cindy Gutterman/Caiola Productions, Jenna Segal, Marc David Levine/Anita Waxman, Once Upon a Time Productions, Patty Baker, Scott M. Delman/Kenneth Wirth, Starry Night Entertainment, Susan Edelstein/Eric Falkenstein, The Shubert Organization |
+| Producer | Arielle Tepper, Arielle Tepper Madover, Big Beach, Big Beach Stage Productions, Bob Boyett, Darren DeVerna, Darren P. Deverna, Eric and Marsi Gardiner, Jay & Cindy Gutterman/Caiola Productions, Jay &amp; Cindy Gutterman/Caiola Productions, Jenna Segal, Marc David Levine/AWLG, Marc David Levine/Anita Waxman, Once Upon a Time Productions, Patty Baker, Scott M. Delman/Kenneth Wirth, Starry Night Entertainment, Susan Edelstein/Eric Falkenstein, The Shubert Organization |
 | associate producer | Holly Ferguson |
 | donmar executive producer | Kate Pakenham |
 | producer | Kenneth Wirth |
@@ -662,8 +782,11 @@ No guest appearances recorded.
 | Company Manager | Thom Clay |
 | General Manager | 101 Productions, Ltd. |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Kass, Heath Schwartz |
-| Production Stage Manager | Jane Grey-Jones |
+| Marketing, Insights and Content & Community | Serino Coyne |
+| Original Donmar Production Casting | Alastair Coomer+CDG |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Boneau  Bryan Brown, Heath Schwartz |
+| Production Stage Manager | Jane Grey, Jane Grey-Jones |
+| Stage Manager | Chris De+Camillis |
 | casting | Alastair Coomer+CDG |
 | production stage manager | Jane Grey |
 
@@ -725,4 +848,5 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/les-liaisons-dangereuses-booth-theatre-2016-2017): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/les-liaisons-dangereuses-506985): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

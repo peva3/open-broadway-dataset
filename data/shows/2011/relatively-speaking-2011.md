@@ -163,7 +163,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Father"
+      performer: "Allen Lewis Rickman"
+      person_id: "ibdbp-allenlewisrickman"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mother"
+      performer: "Julia Brothers"
+      person_id: "60916"
+      covers: null
+      start: null
+      end: null
+    - character: "Patient"
+      performer: "Max Gordon Moore"
+      person_id: "77338"
+      covers: null
+      start: null
+      end: null
+    - character: "Patient"
+      performer: "Grant Shaud"
+      person_id: "41823"
+      covers: null
+      start: null
+      end: null
+    - character: "Attendant"
+      performer: "Bill Army"
+      person_id: "11026"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor, Father"
+      performer: "John Rothman"
+      person_id: "58461"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,8 +216,16 @@ people:
       role: "playwright (\"honeymoon motel\")"
       name: "Woody Allen"
       person_id: "112112"
+    - department: "writing"
+      role: "Writer"
+      name: "Ethan Coen"
+      person_id: "31911"
     - department: "direction"
       role: "director"
+      name: "John Turturro"
+      person_id: "58704"
+    - department: "direction"
+      role: "Director"
       name: "John Turturro"
       person_id: "58704"
     - department: "design"
@@ -215,6 +260,38 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Donna Zakowska"
+      person_id: "24489"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Erika Ingrid Lilienthal"
+      person_id: "ibdbp-erikaingridlilienthal"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer (co-producer)"
       name: "Edward Walson"
@@ -223,6 +300,30 @@ people:
       name: "Julian Schlossberg"
       person_id: "61107"
     - role: "associate producer"
+      name: "The Weinstein Company"
+      person_id: "103957"
+    - role: "Producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "Producer"
+      name: "Letty Aronson"
+      person_id: "ibdbp-lettyaronson"
+    - role: "Producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "Producer"
+      name: "LeRoy Schecter"
+      person_id: "ibdbp-leroyschecter"
+    - role: "Producer"
+      name: "Tom Sherak"
+      person_id: "ibdbp-tomsherak"
+    - role: "Producer"
+      name: "Daveed D. Frazier"
+      person_id: "pbp-daveeddfrazier"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Associate Producer"
       name: "The Weinstein Company"
       person_id: "103957"
   crew:
@@ -256,6 +357,36 @@ people:
     - role: "marketing"
       name: "Type A Marketing"
       person_id: "106356"
+    - role: "General Manager"
+      name: "RichardsCliman Inc"
+      person_id: "93289"
+    - role: "Company Manager"
+      name: "Bruce Klinger"
+      person_id: "13200"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Stage Manager"
+      name: "Matthew Lacey"
+      person_id: "76722"
+    - role: "Casting"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Marketing"
+      name: "Type A Marketing"
+      person_id: "106356"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -386,10 +517,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -448,6 +577,7 @@ No pre-Broadway engagement recorded.
 | Dr. Brill | Jason Kravits |
 | Eddie | Grant Shaud |
 | Father | Fred Melamed |
+| Father | Allen Lewis Rickman |
 | Fay Roth | Julie Kavner |
 | Jerry Spector | Steve Guttenberg |
 | Judy Spector | Caroline Aaron |
@@ -466,7 +596,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Attendant | Bill Army | Understudy/Swing |
+| Doctor, Father | John Rothman | Understudy/Swing |
+| Mother | Julia Brothers | Understudy/Swing |
+| Patient | Grant Shaud | Understudy/Swing |
+| Patient | Max Gordon Moore | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -484,12 +620,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Turturro |
 | director | John Turturro |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Erika Ingrid Lilienthal |
+| Assistant Sound Design | Josh Liebert |
+| Associate Lighting Design | John Viesta |
+| Associate Scenic Design | Jenny B Sawyers |
+| Costume Designer | Donna Zakowska |
+| Lighting Designer | Kenneth Posner |
+| Scenic Designer | Santo Loquasto |
+| Sound Designer | Carl Casella |
 | assistant costume designer | Erika Ingred Lilienthal |
 | assistant sound designer | Josh Liebert |
 | associate lighting designer | John Viesta |
@@ -503,6 +648,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | The Weinstein Company |
+| Producer | Daveed D. Frazier, Edward Walson, Julian Schlossberg, LeRoy Schecter, Letty Aronson, Roy Furman, Tom Sherak |
 | associate producer | The Weinstein Company |
 | producer | Julian Schlossberg |
 | producer (co-producer) | Edward Walson |
@@ -511,6 +658,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Cindy Tolan |
+| Company Manager | Bruce Klinger |
+| General Manager | RichardsCliman Inc |
+| Marketing | Type A Marketing |
+| Press Representative | Boneau  Bryan Brown, Joe Perrotta |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Ira Mont |
+| Stage Manager | Matthew Lacey |
 | casting | Cindy Tolan |
 | company manager | Bruce Klinger |
 | digital advertising | Inc. Serino Coyne |
@@ -566,16 +722,14 @@ Although it is basically a comedy of misunderstandings and mistaken identity, as
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
-
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Relatively Speaking (Ayckbourn play)](https://en.wikipedia.org/wiki/Relatively_Speaking_%28Ayckbourn_play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/relatively-speaking-490498): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

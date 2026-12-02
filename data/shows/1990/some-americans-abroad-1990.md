@@ -192,6 +192,10 @@ people:
       role: "Incidental Music"
       name: "Jeremy Sams"
       person_id: "54751"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Jeremy Sams"
+      person_id: "54751"
     - department: "writing"
       role: "playwright"
       name: "Richard Nelson"
@@ -260,6 +264,22 @@ people:
       role: "Rear Projections"
       name: "Gregory Meeh"
       person_id: "41991"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Alexandra Byrne"
+      person_id: "2740"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alexandra Byrne"
+      person_id: "2740"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Rick Fisher"
+      person_id: "93320"
+    - department: "design"
+      role: "Rear Projections by"
+      name: "Greg Meeh"
+      person_id: "41894"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -310,6 +330,9 @@ people:
     - role: "LCT General Press Agent"
       name: "Merle Debuskey"
       person_id: "78261"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
   orchestra:
     - instrument: "bass"
       performer: "Michael Goetz"
@@ -489,10 +512,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -565,6 +588,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Jeremy Sams |
+| Incidental music by | Jeremy Sams |
 | Musical Director | Joshua Rosenblum |
 | composer (incidental music) | Jeremy Sams |
 | musical director | Joshua Rosenblum |
@@ -588,9 +612,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Alexandra Byrne |
+| Costume Designer | Alexandra Byrne |
 | Lighting Design | Rick Fisher |
+| Lighting Designer | Rick Fisher |
 | Rear Projections | Gregory Meeh |
+| Rear Projections by | Greg Meeh |
 | Scenic Design | Alexandra Byrne |
+| Scenic Designer | Alexandra Byrne |
 | costume designer | Alexandra Byrne |
 | lighting designer | Rick Fisher |
 
@@ -611,7 +639,7 @@ No guest appearances recorded.
 | LCT General Manager | Steven C Callahan |
 | LCT General Press Agent | Merle Debuskey |
 | LCT Production Manager | Jeff Hamlin |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Mark Baltazar |
 | company manager | Lynn Landis |
 | lct general manager | Steven C Callahan |
@@ -691,6 +719,7 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/some-americans-abroad-4325): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

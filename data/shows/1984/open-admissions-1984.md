@@ -272,6 +272,30 @@ people:
       role: "Sound Design"
       name: "Stewart Werner"
       person_id: "101766"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gary Jones"
+      person_id: "37720"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Chuck London Media"
+      person_id: "pbp-chucklondonmedia"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Stewart Werner"
+      person_id: "101766"
   producers:
     - role: "associate producer"
       name: "Bonnie Champion"
@@ -343,6 +367,9 @@ people:
     - role: "Advertising"
       name: "Jon Wilner"
       person_id: "59077"
+    - role: "Assistant to the General Manager"
+      name: "Susan Sampliner"
+      person_id: "102179"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -459,10 +486,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -558,9 +585,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth, Gary Jones |
+| Costume Designer | Ann Roth, Gary Jones |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | David Gropman |
+| Scenic Designer | David Gropman |
 | Sound Design | Chuck London Media, Stewart Werner |
+| Sound Designer | Chuck London Media, Stewart Werner |
 | costume designer | Ann Roth |
 | lighting designer | Tharon Musser |
 | scenic designer | David Gropman |
@@ -581,6 +612,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne, Jon Wilner |
+| Assistant to the General Manager | Susan Sampliner |
 | Casting | Fran Kumin, Meg Simon |
 | General Manager | The Kingwill Office |
 | General Press Representative | Shirley+Herz+Associates |
@@ -650,5 +682,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Open Admissions](https://en.wikipedia.org/wiki/Open_Admissions) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/open-admissions-4332): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

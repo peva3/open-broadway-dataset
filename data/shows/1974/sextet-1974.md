@@ -138,6 +138,14 @@ people:
       role: "Music Orchestrations"
       name: "David Frank"
       person_id: "21739"
+    - department: "music"
+      role: "Lyricist"
+      name: "Lee Goldsmith"
+      person_id: "65615"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "David Frank"
+      person_id: "21739"
     - department: "writing"
       role: "bookwriter"
       name: "Harvey Perr"
@@ -146,6 +154,14 @@ people:
       role: "Writer"
       name: "Harvey Perr"
       person_id: "44590"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Harvey Perr"
+      person_id: "44590"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lee Goldsmith"
+      person_id: "65615"
     - department: "direction"
       role: "choreographer"
       name: "Jered Barclay"
@@ -182,6 +198,18 @@ people:
       role: "Lighting Design"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Zoe Brown"
+      person_id: "pbp-zoebrown"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Marc B Weiss"
+      person_id: "71979"
   producers:
     - role: "producer"
       name: "Lawrence S Sokol"
@@ -216,7 +244,7 @@ people:
       person_id: "52272"
     - role: "Press Representative"
       name: "Solters / Sabinson / Roskin Inc."
-      person_id: "pbp-solterssabinsonroskininc"
+      person_id: "ibdbp-solterssabinsonroskininc"
     - role: "Press Representative"
       name: "Milly Schoenbaum"
       person_id: "80027"
@@ -346,7 +374,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Composer | Lawrence Hurwit |
+| Lyricist | Lee Goldsmith |
 | Music Orchestrations | David Frank |
+| Music orchestrated by | David Frank |
 | Musical Director | David Frank |
 | composer | Lawrence Hurwit |
 | lyricist | Lee Goldsmith |
@@ -365,8 +395,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Zoe Brown |
+| Costume Designer | Zoe Brown |
 | Lighting Design | Marc B Weiss |
+| Lighting Designer | Marc B Weiss |
 | Scenic Design | Peter Haravey |
+| Scenic Designer | Peter Harvey |
 | lighting designer | Marc B Weiss |
 | scenic designer | Peter Haravey |
 
@@ -433,3 +466,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sextet](https://en.wikipedia.org/wiki/Sextet) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sextet-3705): opening-night credits, orchestra and understudies.

@@ -37,10 +37,28 @@ people:
       start: null
       end: null
       note: null
+    - character: "Special Guest Star"
+      performer: "Bill Conti"
+      person_id: "ibdbp-billconti"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Special Guest Star"
+      performer: "The John Dankworth Orchestra"
+      person_id: "ibdbp-thejohndankworthorchestra"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Technical Director"
+      name: "Mitch Miller"
+      person_id: "81172"
     - department: "design"
       role: "lighting designer"
       name: "Andrea Wilson"
@@ -56,7 +74,28 @@ people:
     - role: "Producer"
       name: "Ron Delsener"
       person_id: "95614"
-  crew: []
+  crew:
+    - role: "General Manager"
+      name: "Marvin A. Krauss Associates, Inc."
+      person_id: "ibdbp-marvinakraussassociatesinc"
+    - role: "Stage Manager"
+      name: "Elliott Ames"
+      person_id: "ibdbp-elliottames"
+    - role: "General Press Representative"
+      name: "Elizabeth Rodman"
+      person_id: "29734"
+    - role: "Press Representative"
+      name: "Harriett Trachtenberg"
+      person_id: "43623"
+    - role: "Advertising"
+      name: "Adrienne Goldman"
+      person_id: "ibdbp-adriennegoldman"
+    - role: "Advertising"
+      name: "Jim Ceravolo"
+      person_id: "ibdbp-jimceravolo"
+    - role: "Advertising"
+      name: "Concerts on the Green Advertising"
+      person_id: "19419"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -100,7 +139,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -143,6 +181,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Cleo Laine |
+| Special Guest Star | Bill Conti |
+| Special Guest Star | The John Dankworth Orchestra |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -164,7 +204,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Technical Director | Mitch Miller |
 
 ## Design
 
@@ -182,7 +224,13 @@ No direction and choreography credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Adrienne Goldman, Concerts on the Green Advertising, Jim Ceravolo |
+| General Manager | Marvin A. Krauss Associates, Inc. |
+| General Press Representative | Elizabeth Rodman |
+| Press Representative | Harriett Trachtenberg |
+| Stage Manager | Elliott Ames |
 
 ## Orchestra
 
@@ -213,7 +261,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -225,3 +272,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/cleo-on-broadway-4015): opening-night credits, orchestra and understudies.

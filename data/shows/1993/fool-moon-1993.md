@@ -94,6 +94,22 @@ people:
       role: "Sound Design"
       name: "Thomas Morse"
       person_id: "104668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Kellard"
+      person_id: "11175"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Morse"
+      person_id: "105525"
   producers:
     - role: "producer"
       name: "James B Freydberg"
@@ -141,6 +157,18 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Fremont Associates, Inc."
+      person_id: "ibdbp-fremontassociatesinc"
+    - role: "Company Manager"
+      name: "Daniel Kearns"
+      person_id: "20964"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Grey Entertainment & Media"
+      person_id: "42110"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -339,9 +367,13 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Kellard |
+| Costume Designer | Bill Kellard |
 | Lighting Design | Nancy Schertler |
+| Lighting Designer | Nancy Schertler |
 | Scenic Design | Douglas Stein |
+| Scenic Designer | Douglas Stein |
 | Sound Design | Thomas Morse |
+| Sound Designer | Tom Morse |
 | costume designer | Bill Kellard |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -358,10 +390,10 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
-| Company Manager | Daniel F Kearns |
-| General Manager | Fremont Associates |
-| General Press Representative | Aperture Public Relations |
+| Advertising | Grey Entertainment & Media, Grey Entertainment, Inc. |
+| Company Manager | Daniel F Kearns, Daniel Kearns |
+| General Manager | Fremont Associates, Fremont Associates, Inc. |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Production Stage Manager | James Harker |
 | advertising | Grey Entertainment & Media |
 | company manager | Daniel Kearns |
@@ -437,5 +469,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/fool-moon-4705): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

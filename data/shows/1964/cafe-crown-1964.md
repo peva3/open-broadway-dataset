@@ -460,8 +460,28 @@ people:
       role: "Vocal Arrangements"
       name: "Gershon Kingsley"
       person_id: "40131"
+    - department: "music"
+      role: "Composer"
+      name: "Albert Hague"
+      person_id: "2098"
+    - department: "music"
+      role: "Lyricist"
+      name: "Marty Brill"
+      person_id: "75408"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Gershon Kingsley"
+      person_id: "40131"
     - department: "writing"
       role: "bookwriter"
+      name: "Hy Kraft"
+      person_id: "47830"
+    - department: "writing"
+      role: "Book Writer"
       name: "Hy Kraft"
       person_id: "47830"
     - department: "direction"
@@ -480,6 +500,10 @@ people:
       role: "Choreographer"
       name: "Ron Field"
       person_id: "95623"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ronald Field"
+      person_id: "95752"
     - department: "design"
       role: "hair designer"
       name: "Dorman Allison"
@@ -502,6 +526,22 @@ people:
       person_id: "97332"
     - department: "design"
       role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Sam Leve"
+      person_id: "98138"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Sam Leve"
+      person_id: "98138"
+    - department: "design"
+      role: "Hair Designer"
       name: "Dorman Allison"
       person_id: "24782"
   producers:
@@ -560,6 +600,9 @@ people:
     - role: "Press Associate"
       name: "Madi Ross"
       person_id: "71474"
+    - role: "Stage Manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -729,9 +772,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | Bill Stegmeyer, Jack Andrews, Jay Brower |
+| Composer | Albert Hague |
+| Lyricist | Marty Brill |
 | Music Orchestrations | Hershy Kay |
+| Music orchestrated by | Hershy Kay |
 | Musical Director | Gershon Kingsley |
 | Vocal Arrangements | Gershon Kingsley |
+| Vocal arrangements by | Gershon Kingsley |
 | composer | Albert Hague |
 | dance music | Albert Hague |
 | lyricist | Marty Brill |
@@ -743,7 +790,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Choreographer | Ron Field |
+| Choreographer | Ron Field, Ronald Field |
 | Director | Jerome Eskow |
 | choreographer | Ronald Field |
 | director | Jerome Eskow |
@@ -753,9 +800,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ruth Morley |
+| Costume Designer | Ruth Morley |
 | Hair Design | Dorman Allison |
+| Hair Designer | Dorman Allison |
 | Lighting Design | Samuel Leve |
+| Lighting Designer | Sam Leve |
 | Scenic Design | Samuel Leve |
+| Scenic Designer | Sam Leve |
 | costume designer | Ruth Morley |
 | hair designer | Dorman Allison |
 
@@ -776,7 +827,7 @@ No guest appearances recorded.
 | Press Associate | Madi Ross |
 | Press Representative | Merle Debuskey, Seymour Krawitz |
 | Production Stage Manager | Leonard Auerbach |
-| Stage Manager | Mortimer V Halpern |
+| Stage Manager | Mortimer Halpern, Mortimer V Halpern |
 | assistant stage manager | Norman Shelly |
 | company manager | Sam Handelsman |
 | general manager | Walter Fried |
@@ -832,3 +883,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cafe Crown](https://en.wikipedia.org/wiki/Cafe_Crown) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/cafe-crown-3195): opening-night credits, orchestra and understudies.

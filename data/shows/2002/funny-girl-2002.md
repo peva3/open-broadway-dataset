@@ -710,6 +710,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Kate Coffman-Lloyd"
+      person_id: "ibdbp-katecoffmanlloyd"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -750,6 +757,22 @@ people:
       role: "Orchestrations for \"Sleep Now, Baby Bunting\""
       name: "Larry Blank"
       person_id: "64649"
+    - department: "music"
+      role: "Composer"
+      name: "Jule Styne"
+      person_id: "60836"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Merrill"
+      person_id: "12091"
+    - department: "music"
+      role: "New orchestrations by"
+      name: "Ryan Shore"
+      person_id: "97561"
+    - department: "music"
+      role: "Orchestrations based on originals by"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "writing"
       role: "source material (based on story)"
       name: "Isobel Lennart"
@@ -766,6 +789,10 @@ people:
       role: "Concert Adaptation"
       name: "Tim Pinckney"
       person_id: "104985"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Isobel Lennart"
+      person_id: "49047"
     - department: "direction"
       role: "director"
       name: "Peter Flynn"
@@ -838,6 +865,22 @@ people:
       role: "Make-up Consultant"
       name: "MAC Cosmetics"
       person_id: "70888"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rob Bissinger"
+      person_id: "93588"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Vreeland"
+      person_id: "75385"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Cynthia J Hawkins"
+      person_id: "20209"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jeff Johnson Doherty"
+      person_id: "54186"
   producers:
     - role: "coordinating producer"
       name: "Andrew Kato"
@@ -863,6 +906,9 @@ people:
     - role: "Coordinating Producer"
       name: "Andrew Kato"
       person_id: "4730"
+    - role: "Producer"
+      name: "The Actors'+Fund of+America"
+      person_id: "103664"
   crew:
     - role: "press representative"
       name: "Barlow Hartman Public Relations"
@@ -921,6 +967,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Kenneth McGee"
+      person_id: "ibdbp-kennethmcgee"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "Bass"
       performer: "Brian Cassier"
@@ -1144,6 +1199,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Peter Gregus |
 | Ensemble | Ric Ryder |
 | Ensemble | Robert Fowler |
+| Ensemble | Kate Coffman-Lloyd |
 | Ensemble/Other Roles | Stacey Todd Holt |
 | Ensemble/Other Roles | Bill Burns |
 | Ensemble/Other Roles | Adrienne Lennox |
@@ -1229,9 +1285,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jule Styne |
 | Conductor | Seth Rudetsky |
+| Lyricist | Bob Merrill |
 | Musical Director | Seth Rudetsky |
 | New Orchestrations | Ryan Shore |
+| New orchestrations by | Ryan Shore |
+| Orchestrations based on originals by | Ralph Burns |
 | Orchestrations for "Sleep Now, Baby Bunting" | Larry Blank |
 | Original Orchestrations | Ralph Burns |
 | composer | Jule Styne |
@@ -1256,10 +1316,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jeff Johnson Doherty |
+| Costume Designer | Jeff Johnson Doherty |
 | Lighting Design | Martin Vreeland |
+| Lighting Designer | Martin Vreeland |
 | Make-up Consultant | MAC Cosmetics |
 | Scenic Design | Robert Bissinger |
+| Scenic Designer | Rob Bissinger |
 | Sound Design | Cynthia J Hawkins |
+| Sound Designer | Cynthia J Hawkins |
 | costume designer | Jeff Johnson Doherty |
 | lighting designer | Martin Vreeland |
 | make-up consultant | MAC Cosmetics |
@@ -1274,7 +1338,7 @@ No guest appearances recorded.
 | Associate Producer | Tim Pinckney |
 | Coordinating Producer | Andrew Kato |
 | Executive Producer | Catherine Cooke |
-| Producer | The Entertainment Community Fund |
+| Producer | The Actors'+Fund of+America, The Entertainment Community Fund |
 | artistic producer | Seth Rudetsky |
 | coordinating producer | Andrew Kato |
 | executive producer | Catherine Cooke |
@@ -1283,10 +1347,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, John Barlow, Michael Hartman |
 | Production Stage Manager | Lisa Iacucci |
-| Stage Manager | Karen Munkel, Kenneth J McGee, Kimberly Russell, Kristin Newhouse, Larry Baker, Marci Glotzer, Maribeth Hunter, Narda Alcorn, Nevin Hedley, Thomas Borchard |
+| Stage Manager | Karen Munkel, Kenneth J McGee, Kenneth McGee, Kimberly Russell, Kristin Newhouse, Larry Baker, Marci Glotzer, Maribeth Hunter, Narda Alcorn, Nevin Hedley, Thomas Borchard |
 | advertising | Inc. Serino Coyne |
 | press representative | Barlow Hartman Public Relations |
 | production stage manager | Lisa Iacucci |
@@ -1357,3 +1421,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Funny Girl (musical)](https://en.wikipedia.org/wiki/Funny_Girl_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/funny-girl-new-amsterdam-theatre-vault-0000008873): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/funny-girl-13408): opening-night credits, orchestra and understudies.

@@ -131,6 +131,10 @@ people:
       role: "Co-Artistic Director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Josephine R. Abady"
+      person_id: "ibdbp-josephinerabady"
     - department: "design"
       role: "lighting designer"
       name: "Dennis Parichy"
@@ -183,6 +187,26 @@ people:
       role: "Associate Lighting Design"
       name: "Mal Sturchio"
       person_id: "pbp-malsturchio"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Linda Fisher"
+      person_id: "67744"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Gould"
+      person_id: "105413"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -239,6 +263,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -399,7 +426,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Artistic Director | Josephine Abady, Theodore Mann |
-| Director | Josephine Abady |
+| Director | Josephine Abady, Josephine R. Abady |
 | director | Josephine Abady |
 | fight director | B H Barry |
 
@@ -409,12 +436,17 @@ No music credits recorded.
 | --- | --- |
 | Associate Lighting Design | Mal Sturchio |
 | Costume Design | Linda Fisher |
+| Costume Designer | Linda Fisher |
 | Hair | Claus Lulla |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Make-Up | Claus Lulla |
 | Scenic Design | Hugh Landwehr |
+| Scenic Designer | Hugh Landwehr |
 | Sound Design | Tom Gould |
+| Sound Designer | Tom Gould |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | costume designer | Linda Fisher |
 | lighting designer | Dennis Parichy |
 | scenic designer | Hugh Landwehr |
@@ -437,7 +469,7 @@ No music credits recorded.
 | Casting | Rosalie Joseph |
 | Circle in the Square Company Manager | Don Roe, Gordon G Forbes |
 | General Press Representative | Jeffrey Richards Associates |
-| Press Representative | Irene Gandy, Scott Karpf |
+| Press Representative | Irene Gandy, Jeffrey Richards Associates, Scott Karpf |
 | Production Stage Manager | Frank Marino |
 | Stage Manager | Robert Bennett |
 | advertising | Russek Advertising |
@@ -502,4 +534,5 @@ The play is set in a diner about 25 miles west of Kansas City in early March 195
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bus Stop (play)](https://en.wikipedia.org/wiki/Bus_Stop_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/bus-stop-circle-in-the-square-theatre-vault-0000003229): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/bus-stop-4321): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

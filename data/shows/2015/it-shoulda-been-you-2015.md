@@ -220,6 +220,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Albert, George Howard, Murray Steinberg, Uncle Morty"
+      performer: "Mitch Greenberg"
+      person_id: "81166"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Hydzik"
+      person_id: "76711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -243,8 +255,24 @@ people:
       role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brian Hargrove"
+      person_id: "12866"
+    - department: "music"
+      role: "Composer"
+      name: "Barbara Anselmi"
+      person_id: "8116"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lawrence Yurman"
+      person_id: "65415"
     - department: "writing"
       role: "bookwriter"
+      name: "Brian Hargrove"
+      person_id: "12866"
+    - department: "writing"
+      role: "Book Writer"
       name: "Brian Hargrove"
       person_id: "12866"
     - department: "direction"
@@ -345,6 +373,66 @@ people:
       person_id: "9453"
     - department: "design"
       role: "Assistant Hair and Wig Designer"
+      name: "Jeannette Harrington"
+      person_id: "54083"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kayla D. Nault"
+      person_id: "pbp-kayladnault"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Benjamin C. Travis"
+      person_id: "ibdbp-benjaminctravis"
+    - department: "design"
+      role: "Assistant Hair and Wig Design"
       name: "Jeannette Harrington"
       person_id: "54083"
   producers:
@@ -451,6 +539,24 @@ people:
     - role: "Assistant Stage Manager"
       name: "Melanie T Morgan"
       person_id: "78050"
+    - role: "General Manager"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "General Manager"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Casting"
+      name: "Jay Binder, CSA"
+      person_id: "ibdbp-jaybindercsa"
+    - role: "Casting"
+      name: "Tara Rubin, C.S.A."
+      person_id: "ibdbp-tararubincsa"
+    - role: "Casting"
+      name: "Merri Sugarman, CSA"
+      person_id: "ibdbp-merrisugarmancsa"
   orchestra:
     - instrument: "Keyboards"
       performer: "Lawrence Yurman"
@@ -503,6 +609,10 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Taylor Williams"
       person_id: "103146"
+      chair: null
+    - instrument: "Violin/Concert Mistress"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -910,6 +1020,7 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Albert, George Howard, Murray Steinberg, Uncle Morty | Mitch Greenberg | Understudy/Swing |
 | Albert; George Howard; Murray Steinberg; Uncle Morty | Mitchell Greenberg | Understudy/Swing |
 | Brian Howard; Marty Kaufman | Nick Spangler | Understudy/Swing |
 | Brian Howard; Marty Kaufman; Greg Madison | Aaron C. Finley | Understudy/Swing |
@@ -917,6 +1028,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Judy Steinberg | Anne L Nathan | Understudy/Swing |
 | Judy Steinberg; Georgette Howard; Aunt Sheila | Gina Ferrall | Understudy/Swing |
 | Rebecca Steinberg; Annie Shepard | Jillian Louis | Understudy/Swing |
+| Understudy/Swing | Matthew Hydzik | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -933,7 +1045,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Paul Masse |
+| Composer | Barbara Anselmi |
 | Conductor | Lawrence Yurman |
+| Lyricist | Brian Hargrove |
+| Musical Director | Lawrence Yurman |
 | Orchestrator | Doug Besterman |
 | composer | Barbara Anselmi |
 | orchestrator | Doug Besterman |
@@ -954,20 +1069,34 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Design | Jeannette Harrington |
 | Assistant Hair and Wig Designer | Jeannette Harrington |
+| Assistant Lighting Design | Benjamin C. Travis |
 | Assistant Lighting Designer | Benjamin Travis |
+| Assistant Scenic Design | Hilary Noxon, Kayla D. Nault |
 | Assistant Scenic Designer | Hilary Noxon, Kayla D. Nault |
+| Associate Costume Design | David Kaley |
 | Associate Costume Designer | David Kaley |
+| Associate Hair and Wig Design | Giovanna Calabretta |
 | Associate Hair and Wig Designer | Giovanna Calabretta |
+| Associate Lighting Design | John Demous |
 | Associate Lighting Designer | John Demous |
+| Associate Scenic Design | Adam Karavatakis |
 | Associate Scenic Designer | Adam Karavatakis |
+| Associate Sound Design | Jason Crystal |
 | Associate Sound Designer | Jason Crystal |
 | Costume Design | William Ivey Long |
+| Costume Designer | William Ivey Long |
+| Hair Designer | Paul Huntley |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-up Design | Anne Ford Coates |
+| Make-up Designer | Anne Ford Coates |
 | Scenic Design | Anna Louizos |
+| Scenic Designer | Anna Louizos |
 | Sound Design | Nevin Steinberg |
+| Sound Designer | Nevin Steinberg |
 | costume design | William Ivey Long |
 | lighting design | Ken Billington |
 | sound design | Nevin Steinberg |
@@ -987,12 +1116,13 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Company Manager | Jenny Peek |
 | Assistant Stage Manager | Katherine Shea, Melanie T Morgan |
-| Casting | Jay Binder, Merri Sugarman, The TRC Company |
+| Casting | Jay Binder, Jay Binder, CSA, Merri Sugarman, Merri Sugarman, CSA, Tara Rubin, C.S.A., The TRC Company |
 | Company Manager | Thom Clay |
+| General Manager | Allan Williams, Foresight Theatrical |
 | Head Properties Supervisor | Scott Monroe |
 | Marketing | Type A Marketing |
 | National Press Representative | DKC/O&amp;M |
-| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
+| Press Representative | Chelsea Nachman, Molly Barnett, O+M Co, Rick Miramontez, Ryan Ratelle |
 | Production Properties Supervisor | Christopher M. Pantuso |
 | Production Stage Manager | Bess Marie Glorioso |
 | Stage Manager | Ana M Garcia, Katherine Shea |
@@ -1011,6 +1141,7 @@ No guest appearances recorded.
 | Reeds | Rick Heckman, Tom Murray |
 | Trombone/Bass Trombone | Dan Levine |
 | Violin (Concertmistress) | Cenovia Cummins |
+| Violin/Concert Mistress | Cenovia Cummins |
 
 ## Other Credits
 
@@ -1097,5 +1228,6 @@ Brian tries to confide in Georgette and tells her that he owes everything he has
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Shoulda Been You](https://en.wikipedia.org/wiki/It_Shoulda_Been_You) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/it-shoulda-been-you-498636): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

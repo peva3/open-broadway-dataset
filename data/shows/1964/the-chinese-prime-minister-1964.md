@@ -159,6 +159,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Oliver, Tarver"
+      performer: "Roy R Scheider"
+      person_id: "96610"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +188,10 @@ people:
       role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ann McIntosh"
+      person_id: "5355"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -200,6 +210,18 @@ people:
       person_id: "85993"
     - department: "design"
       role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Valentina"
+      person_id: "pbp-valentina"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Jean Rosenthal"
       person_id: "53730"
   producers:
@@ -221,6 +243,9 @@ people:
     - role: "Associate Producer"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Assistant to the Producer"
+      name: "Martha Wadsworth"
+      person_id: "75177"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -267,6 +292,9 @@ people:
     - role: "Press Assistant"
       name: "Stanley F Kamkinsky"
       person_id: "100866"
+    - role: "Press Assistant"
+      name: "Stanley F. Kaminsky"
+      person_id: "pbp-stanleyfkaminsky"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -380,6 +408,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Alice; Roxane | Bibi Besch | Understudy/Swing |
 | Bent; Sir Gregory | Guy Spaull | Understudy/Swing |
+| Oliver, Tarver | Roy R Scheider | Understudy/Swing |
 | Oliver; Tarver | Roy Scheider | Understudy/Swing |
 | Red Gus Risko | Joseph Maher | Understudy/Swing |
 | She | Brook Byron | Understudy/Swing |
@@ -400,6 +429,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ann McIntosh |
 | Director | Joseph Anthony |
 | assistant to the director | Ann McIntosh |
 | director | Joseph Anthony |
@@ -408,8 +438,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Valentina |
 | Lighting Design | Jean Rosenthal |
+| Lighting Designer | Jean Rosenthal |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -418,6 +451,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Martha Wadsworth |
 | Associate Producer | Lyn Austin, Victor Samrock |
 | Producer | Roger L Stevens |
 | assistant to the producer | Martha Wadsworth |
@@ -431,7 +465,7 @@ No music credits recorded.
 | Casting | Terry Fay |
 | Company Manager | James Awe |
 | General Press Representative | Samuel Lurie |
-| Press Assistant | Stanley F Kamkinsky |
+| Press Assistant | Stanley F Kamkinsky, Stanley F. Kaminsky |
 | Press Representative | Judith S Davidson, Ruth Cage |
 | Production Stage Manager | Bill Ross |
 | Stage Manager | Julian Barry |
@@ -487,3 +521,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chinese Prime Minister](https://en.wikipedia.org/wiki/The_Chinese_Prime_Minister) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-chinese-prime-minister-2806): opening-night credits, orchestra and understudies.

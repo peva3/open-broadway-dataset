@@ -295,6 +295,15 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "General Manager"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
+    - role: "Production Stage Manager"
+      name: "Demetrio"
+      person_id: "pbp-demetrio"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra:
     - instrument: "Guitarrista"
       performer: "José Carmona Carmona"
@@ -471,10 +480,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Company Manager | David Musselman, Mary T Nealon |
-| General Manager | Elizabeth I McCann |
+| General Manager | Elizabeth I McCann, Elizabeth Ireland McCann |
 | General Press Representative | Meg Gordean, PR Partners, Susan Arons |
+| Production Stage Manager | Demetrio |
 | Stage Manager | Demetrio |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mary T Nealon |
@@ -530,3 +540,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/flamenco-puro-4426): opening-night credits, orchestra and understudies.

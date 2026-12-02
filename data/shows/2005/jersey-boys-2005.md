@@ -395,6 +395,210 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Michelle Aravena"
+      person_id: "79408"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Brad Bass"
+      person_id: "12558"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Candi Boyd"
+      person_id: "pbp-candiboyd"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jared Bradshaw"
+      person_id: "53059"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Scott J. Campbell"
+      person_id: "pbp-scottjcampbell"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Stephen Cerf"
+      person_id: "pbp-stephencerf"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Graham Fenton"
+      person_id: "pbp-grahamfenton"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "John Hickman"
+      person_id: "pbp-johnhickman"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Rebecca Kupka"
+      person_id: "pbp-rebeccakupka"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Christopher Messina"
+      person_id: "pbp-christophermessina"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Katie O'Toole"
+      person_id: "62772"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mauricio Pérez"
+      person_id: "pbp-mauricioperez"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Kyli Rae"
+      person_id: "pbp-kylirae"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Nathan Scherich"
+      person_id: "pbp-nathanscherich"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric Schneider"
+      person_id: "pbp-ericschneider"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Matthew Scott"
+      person_id: "76768"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jake Speck"
+      person_id: "pbp-jakespeck"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Taylor Sternberg"
+      person_id: "pbp-taylorsternberg"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Colin Trahan"
+      person_id: "pbp-colintrahan"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Massi, Gyp DeCarlo"
+      performer: "Miles Aubrey"
+      person_id: "79929"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy DeVito, Bob Crewe"
+      performer: "Erik Bates"
+      person_id: "pbp-erikbates"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Valli"
+      performer: "Joseph Leo Bwarie"
+      person_id: "pbp-josephleobwarie"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey , Frankie Valli"
+      performer: "Travis Cloer"
+      person_id: "pbp-traviscloer"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Valli"
+      performer: "Nick Cosgrove"
+      person_id: "pbp-nickcosgrove"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Massi, Hank Majewski , Bob Gaudio"
+      performer: "Colin Donnell"
+      person_id: "19310"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Valli"
+      performer: "Russell Fischer"
+      person_id: "pbp-russellfischer"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Valli"
+      performer: "Cory Grant"
+      person_id: "pbp-corygrant"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy DeVito, Nick Massi, Bob Gaudio"
+      performer: "Eric Gutman"
+      person_id: "pbp-ericgutman"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Valli"
+      performer: "Jon Hacker"
+      person_id: "pbp-jonhacker"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy DeVito"
+      performer: "Rory Max Kaplan"
+      person_id: "95895"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy DeVito"
+      performer: "Kristofer McNeeley"
+      person_id: "pbp-kristofermcneeley"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob Gaudio, Nick Massi, Tommy DeVito"
+      performer: "John Rochette"
+      person_id: "pbp-johnrochette"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Valli"
+      performer: "Dominic Scaglione Jr."
+      person_id: "pbp-dominicscaglionejr"
+      covers: null
+      start: null
+      end: null
+    - character: "Frankie Valli"
+      performer: "Courter Simmons"
+      person_id: "pbp-courtersimmons"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -458,8 +662,40 @@ people:
       role: "Vocal Arrangements"
       name: "Ron Melrose"
       person_id: "95652"
+    - department: "music"
+      role: "Composer"
+      name: "Bob Gaudio"
+      person_id: "11997"
+    - department: "music"
+      role: "Lyricist"
+      name: "Bob Crewe"
+      person_id: "11966"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Steve Orich"
+      person_id: "101563"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Ron Melrose"
+      person_id: "95652"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Ron Melrose"
+      person_id: "95652"
     - department: "writing"
       role: "bookwriter"
+      name: "Rick Elice"
+      person_id: "93317"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marshall Brickman"
+      person_id: "pbp-marshallbrickman"
+    - department: "writing"
+      role: "Book Writer"
       name: "Rick Elice"
       person_id: "93317"
     - department: "direction"
@@ -629,7 +865,7 @@ people:
     - department: "design"
       role: "Associate Scenic Designer"
       name: "Todd Ivins"
-      person_id: "pbp-toddivins"
+      person_id: "ibdbp-toddivins"
     - department: "design"
       role: "Associate Costume Designer"
       name: "Alejo Vietti"
@@ -674,6 +910,82 @@ people:
       role: "Associate Projection Designer"
       name: "Jason Thompson"
       person_id: "53202"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Klara Zieglerova"
+      person_id: "64068"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Todd Ivins"
+      person_id: "ibdbp-toddivins"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Sonoka Gozelski"
+      person_id: "pbp-sonokagozelski"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Matthew Myhrum"
+      person_id: "76744"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "China Lee"
+      person_id: "17620"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Elizabeth Flauto"
+      person_id: "pbp-elizabethflauto"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Sarah Maines"
+      person_id: "98763"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Jason Thompson"
+      person_id: "53202"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Chris Kateff"
+      person_id: "pbp-chriskateff"
+    - department: "design"
+      role: "Projection Programming"
+      name: "Paul Vershbow"
+      person_id: "88064"
   producers:
     - role: "producer (world premiere)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -717,6 +1029,15 @@ people:
     - role: "Original Producer"
       name: "LaJolla Playhouse"
       person_id: "64469"
+    - role: "Producer"
+      name: "Dodger Theatricals"
+      person_id: "23694"
+    - role: "Producer"
+      name: "Pelican Group"
+      person_id: "ibdbp-pelicangroup"
+    - role: "Producer"
+      name: "Tamara and Kevin Kinsella"
+      person_id: "ibdbp-tamaraandkevinkinsella"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -847,6 +1168,24 @@ people:
     - role: "Associate Company Manager"
       name: "Tim Sulka"
       person_id: "105002"
+    - role: "East Coast Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Heath Schwartz"
+      person_id: "44842"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Associate Marketing"
+      name: "Jessica Ludwig"
+      person_id: "55182"
+    - role: "Associate Marketing"
+      name: "Jessica Morris"
+      person_id: "55185"
   orchestra:
     - instrument: "reed 1 (alto/tenor sax, clarinet, flute, oboe)"
       performer: "Ben Kono"
@@ -927,6 +1266,22 @@ people:
     - instrument: "Guitars"
       performer: "Steve Gibb"
       person_id: "pbp-stevegibb"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Ron Melrose"
+      person_id: "95652"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Deborah Hurwitz"
+      person_id: "22688"
+      chair: null
+    - instrument: "Electric, Acoustic, 12-string guitars"
+      performer: "Joe Payne"
+      person_id: "56459"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "David Spier"
+      person_id: "22304"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -4554,10 +4909,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -4647,13 +5002,47 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Bob Gaudio, Nick Massi, Tommy DeVito | John Rochette | Understudy/Swing |
 | Bob Gaudio; Nick Massi | Steve Gouveia | Understudy/Swing |
 | Frankie Valli | Michael Longoria | Understudy/Swing |
+| Frankie Valli | Cory Grant | Understudy/Swing |
+| Frankie Valli | Courter Simmons | Understudy/Swing |
+| Frankie Valli | Dominic Scaglione Jr. | Understudy/Swing |
+| Frankie Valli | Jon Hacker | Understudy/Swing |
+| Frankie Valli | Joseph Leo Bwarie | Understudy/Swing |
+| Frankie Valli | Nick Cosgrove | Understudy/Swing |
+| Frankie Valli | Russell Fischer | Understudy/Swing |
 | Gyp De Carlo; Tommy DeVito | Donnie Kehr | Understudy/Swing |
+| Joey , Frankie Valli | Travis Cloer | Understudy/Swing |
 | Musician Swing | Steve Gibb | Musician Swing |
+| Nick Massi, Gyp DeCarlo | Miles Aubrey | Understudy/Swing |
+| Nick Massi, Hank Majewski , Bob Gaudio | Colin Donnell | Understudy/Swing |
 | Swing | Heather Ferguson | Understudy/Swing |
 | Swing; Bob Gaudio; Frankie Valli | Dominic Nolfi | Understudy/Swing |
 | Swing; Gyp De Carlo; Nick Massi; Tommy DeVito | John Leone | Understudy/Swing |
+| Tommy DeVito | Rory Max Kaplan | Understudy/Swing |
+| Tommy DeVito | Kristofer McNeeley | Understudy/Swing |
+| Tommy DeVito, Bob Crewe | Erik Bates | Understudy/Swing |
+| Tommy DeVito, Nick Massi, Bob Gaudio | Eric Gutman | Understudy/Swing |
+| Understudy/Swing | Brad Bass | Understudy/Swing |
+| Understudy/Swing | Jared Bradshaw | Understudy/Swing |
+| Understudy/Swing | Katie O'Toole | Understudy/Swing |
+| Understudy/Swing | Matthew Scott | Understudy/Swing |
+| Understudy/Swing | Michelle Aravena | Understudy/Swing |
+| Understudy/Swing | Candi Boyd | Understudy/Swing |
+| Understudy/Swing | Christopher Messina | Understudy/Swing |
+| Understudy/Swing | Colin Trahan | Understudy/Swing |
+| Understudy/Swing | Eric Schneider | Understudy/Swing |
+| Understudy/Swing | Graham Fenton | Understudy/Swing |
+| Understudy/Swing | Jake Speck | Understudy/Swing |
+| Understudy/Swing | John Hickman | Understudy/Swing |
+| Understudy/Swing | Kyli Rae | Understudy/Swing |
+| Understudy/Swing | Mauricio Pérez | Understudy/Swing |
+| Understudy/Swing | Nathan Scherich | Understudy/Swing |
+| Understudy/Swing | Rebecca Kupka | Understudy/Swing |
+| Understudy/Swing | Scott J. Campbell | Understudy/Swing |
+| Understudy/Swing | Stephen Cerf | Understudy/Swing |
+| Understudy/Swing | Taylor Sternberg | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -4728,12 +5117,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Deborah Hurwitz, Debra Barsha |
+| Composer | Bob Gaudio |
 | Conductor | Adam Ben David, Andrew Wilder, Ron Melrose |
 | Incidental Music | Ron Melrose |
+| Incidental music by | Ron Melrose |
+| Lyricist | Bob Crewe |
 | Music Director | Andrew Wilder, Ron Melrose |
 | Music Supervisor | Ron Melrose |
+| Music orchestrated by | Steve Orich |
+| Musical Director | Ron Melrose |
 | Orchestrations | Steve Orich |
 | Vocal Arrangements | Ron Melrose |
+| Vocal arrangements by | Ron Melrose |
 | composer | Bob Gaudio |
 | composer (incidental music) | Ron Melrose |
 | lyricist | Bob Crewe |
@@ -4764,20 +5159,35 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | China Lee, Elizabeth Flauto |
 | Assistant Costume Designer | China Lee, Elizabeth Flauto |
+| Assistant Lighting Design | Sarah Maines |
 | Assistant Lighting Designer | Sarah Maines |
+| Assistant Projection Design | Chris Kateff, Jason Thompson |
 | Assistant Projection Designer | Chris Kateff, Jason Thompson |
+| Assistant Scenic Design | Matthew Myhrum, Sonoka Gozelski |
 | Assistant Scenic Designer | Matthew Myhrum, Sonoka Gozelski |
+| Associate Costume Design | Alejo Vietti |
 | Associate Costume Designer | Alejo Vietti |
+| Associate Lighting Design | Patricia Nichols |
 | Associate Lighting Designer | Patricia Nichols |
 | Associate Projection Designer | Jason Thompson |
+| Associate Scenic Design | Nancy Thun, Todd Ivins |
 | Associate Scenic Designer | Nancy Thun, Todd Ivins |
+| Associate Sound Design | Andrew Keister |
 | Associate Sound Designer | Andrew Keister |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
+| Hair and Wig Design by | Charles LaPointe |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Projection Design | Michael Clark |
+| Projection Designer | Michael Clark |
+| Projection Programming | Paul Vershbow |
 | Scenic Design | Klara Zieglerova |
+| Scenic Designer | Klara Zieglerova |
 | Sound Design | Steve Canyon Kennedy |
+| Sound Designer | Steve Canyon Kennedy |
 | Wig and Hair Design | Charles G LaPointe |
 | assistant costume designer | China Lee |
 | assistant lighting designer | Sarah Maines |
@@ -4801,7 +5211,7 @@ No guest appearances recorded.
 | Associate Producer | Lauren Mitchell, Rhoda Mayerson, Stage Entertainment |
 | Executive Producer | Sally Campbell Morse |
 | Original Producer | LaJolla Playhouse |
-| Producer | Joseph J. Grano, Kevin and Tamara Kinsella, The Pelican Group, The+Dodgers |
+| Producer | Dodger Theatricals, Joseph J. Grano, Kevin and Tamara Kinsella, Pelican Group, Tamara and Kevin Kinsella, The Pelican Group, The+Dodgers |
 | associate producer | Lauren Mitchell |
 | executive producer | Sally Campbell Morse |
 | producer | Dodger Theatricals |
@@ -4812,16 +5222,18 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Tim Sulka |
 | Assistant Stage Manager | Brendan M. Fay, Jay Carey, Jeff Siebert, Michael T. Clarkston, Michelle Reupert, Molly Meg Legal, Pamela Remler, Rachel Wolff |
 | Associate Company Manager | Tim Sulka |
 | Associate General Manager | Flora Johnstone, Jennifer F Vaughan |
+| Associate Marketing | Jessica Ludwig, Jessica Morris |
 | Company Manager | Sandra Carlson |
-| East Coast Casting | Merri Sugarman, The TRC Company |
+| East Coast Casting | Merri Sugarman, Tara Rubin Casting, The TRC Company |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Heath Schwartz, Susanne Tighe |
+| Press Associate | Heath Schwartz |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Heath Schwartz, Susanne Tighe |
 | Production Manager | Jeff Parvin |
 | Production Stage Manager | Michelle Bosch, Molly Meg Legal, Richard Hester |
 | Senior Associate General Manager | Jennifer F Vaughan |
@@ -4844,10 +5256,14 @@ No guest appearances recorded.
 | --- | --- |
 | Bass | Ken Dow, Leo Huppert |
 | Drums | Kevin Dow |
+| Electric, Acoustic, 12-string guitars | Joe Payne |
 | Guitars | Joe Payne, Steve Gibb |
+| Keyboard 1 | Ron Melrose |
+| Keyboard 3 | Deborah Hurwitz |
 | Keyboards | Adam Ben David, Deborah Hurwitz, Debra Barsha, Ron Melrose, Stephen "Hoops" Snyder |
 | Reeds | Ben Kono, Matt Hong |
 | Trumpet | David Spier |
+| Trumpet/Flugelhorn | David Spier |
 | drums | Kevin Dow |
 | electric, acoustic, 12-string guitars | Joe Payne |
 | keyboard 2 | "Hoops" Stephen Snyder |
@@ -4963,6 +5379,7 @@ Crewe schedules the group's first true recording session, and minutes before it 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jersey Boys](https://en.wikipedia.org/wiki/Jersey_Boys) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/jersey-boys-394781): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

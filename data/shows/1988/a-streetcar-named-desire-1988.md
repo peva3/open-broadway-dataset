@@ -221,6 +221,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Harold Mitchell, Steve Hubbell, Doctor"
+      performer: "Wayne Alexander"
+      person_id: "ibdbp-waynealexander"
+      covers: null
+      start: null
+      end: null
+    - character: "Negro Woman"
+      performer: "Myra Taylor"
+      person_id: "83140"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -238,6 +250,18 @@ people:
       person_id: "79021"
     - department: "music"
       role: "Incidental Music"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Incidental Music orchestrated by"
+      name: "Michael O'Flaherty"
+      person_id: "79021"
+    - department: "music"
+      role: "Incidental Music Conducted by"
       name: "Michael O'Flaherty"
       person_id: "79021"
     - department: "writing"
@@ -296,6 +320,22 @@ people:
       role: "Hair Design"
       name: "Cynthia Demand"
       person_id: "20196"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Conklin"
+      person_id: "57153"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Curt Ostermann"
+      person_id: "20118"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Cynthia Demand"
+      person_id: "20196"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -340,6 +380,9 @@ people:
     - role: "Circle in the Square Press Representative"
       name: "William Schelble"
       person_id: "111459"
+    - role: "Production Stage Manager"
+      name: "Michael F Ritchie"
+      person_id: "78646"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -541,10 +584,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -612,7 +655,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Blanche Du Bois | April Shawhan | Understudy/Swing |
 | Eunice Hubbell; Stella Kowalski | Jean Hackett | Understudy/Swing |
 | Flower Vendor; Nurse | Louise Stubbs | Understudy/Swing |
+| Harold Mitchell, Steve Hubbell, Doctor | Wayne Alexander | Understudy/Swing |
 | Negro Woman | Myra Lucretia Taylor | Understudy/Swing |
+| Negro Woman | Myra Taylor | Understudy/Swing |
 | Pablo Gonzales; Young Collector | Jonathan Mann | Understudy/Swing |
 | Stanley Kowalski | Kim Coates | Understudy/Swing |
 
@@ -630,7 +675,10 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Michael O'Flaherty |
 | Incidental Music Conducted | Michael O'Flaherty |
+| Incidental Music Conducted by | Michael O'Flaherty |
+| Incidental Music orchestrated by | Michael O'Flaherty |
 | Incidental Musis orchestrated | Michael O'Flaherty |
+| Incidental music by | Michael O'Flaherty |
 | conductor | Michael O'Flaherty |
 
 ## Direction and Choreography
@@ -647,9 +695,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jess Goldstein |
+| Costume Designer | Jess Goldstein |
 | Hair Design | Cynthia Demand |
+| Hair Designer | Cynthia Demand |
 | Lighting Design | Curt Ostermann |
+| Lighting Designer | Curt Ostermann |
 | Scenic Design | John Conklin |
+| Scenic Designer | John Conklin |
 | costume designer | Jess Goldstein |
 | hair designer | Cynthia Demand |
 | lighting designer | Curt Ostermann |
@@ -670,7 +722,7 @@ No guest appearances recorded.
 | Circle in the Square Company Manager | Susan Elrod |
 | Circle in the Square Press Representative | William Schelble |
 | Circle in the Square Senior Press Agent | Merle Debuskey |
-| Production Stage Manager | Michael Ritchie |
+| Production Stage Manager | Michael F Ritchie, Michael Ritchie |
 | Stage Manager | Wm. Hare |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square company manager | Susan Elrod |
@@ -749,6 +801,7 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-streetcar-named-desire-4496): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

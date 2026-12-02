@@ -380,6 +380,72 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Partial Swing"
+      performer: "Colton Green"
+      person_id: "19389"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Mark Bove"
+      person_id: "74589"
+      covers: null
+      start: null
+      end: null
+    - character: "Partial Swing"
+      performer: "David Marques"
+      person_id: "22039"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Richard Montoya"
+      person_id: "92989"
+      covers: null
+      start: null
+      end: null
+    - character: "Molina's Mother"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      covers: null
+      start: null
+      end: null
+    - character: "Molina"
+      performer: "Juan Chioran"
+      person_id: "pbp-juanchioran"
+      covers: null
+      start: null
+      end: null
+    - character: "Spider Woman / Aurora, Marta"
+      performer: "Nancy Hess"
+      person_id: "83500"
+      covers: null
+      start: null
+      end: null
+    - character: "Marta"
+      performer: "Judy McLane"
+      person_id: "60804"
+      covers: null
+      start: null
+      end: null
+    - character: "Spider Woman / Aurora, Marta"
+      performer: "Stephanie Pope"
+      person_id: "101163"
+      covers: null
+      start: null
+      end: null
+    - character: "Esteban"
+      performer: "Vincent D'Elia"
+      person_id: "pbp-vincentdelia"
+      covers: null
+      start: null
+      end: null
+    - character: "Molina"
+      performer: "Bob Stillman"
+      person_id: "12160"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -439,12 +505,32 @@ people:
       role: "Musical Supervisor"
       name: "Jeffrey Huard"
       person_id: "54308"
+    - department: "music"
+      role: "Composer"
+      name: "John Kander"
+      person_id: "57857"
+    - department: "music"
+      role: "Lyricist"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Gibson"
+      person_id: "78695"
+    - department: "music"
+      role: "Dance music by"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Manuel Puig"
       person_id: "71926"
     - department: "writing"
       role: "bookwriter"
+      name: "Terrence McNally"
+      person_id: "103493"
+    - department: "writing"
+      role: "Book Writer"
       name: "Terrence McNally"
       person_id: "103493"
     - department: "direction"
@@ -503,6 +589,10 @@ people:
       role: "Livent Casting Director"
       name: "Beth Russell"
       person_id: "10340"
+    - department: "direction"
+      role: "Additional choreography by"
+      name: "Rob Marshall"
+      person_id: "93609"
     - department: "design"
       role: "assistant sound designer"
       name: "Chris Jordan"
@@ -595,6 +685,30 @@ people:
       role: "Ms. Williams' Makeup Designer and Artist"
       name: "Kate Best"
       person_id: "61989"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jerome Sirlin"
+      person_id: "54844"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Martin Levan"
+      person_id: "75302"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jerome Sirlin"
+      person_id: "54844"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Domingo Rodriguez"
+      person_id: "23865"
   producers:
     - role: "producer"
       name: "Inc. Livent"
@@ -669,6 +783,24 @@ people:
     - role: "Company Manager"
       name: "Alan R Markinson"
       person_id: "1911"
+    - role: "General Manager"
+      name: "Frank P Scardino"
+      person_id: "35829"
+    - role: "Casting"
+      name: "Johnson Liff  Zerman"
+      person_id: "58989"
+    - role: "General Press Representative"
+      name: "Mary Bryant"
+      person_id: "75633"
+    - role: "General Press Representative"
+      name: "Norman Zagier"
+      person_id: "85530"
+    - role: "Advertising"
+      name: "LeDonne, Wilner, & Weiner, Inc."
+      person_id: "ibdbp-ledonnewilnerweinerinc"
+    - role: "Press Associate"
+      name: "William Wolfe"
+      person_id: "111723"
   orchestra:
     - instrument: "viola ii"
       performer: "Ann Barak"
@@ -781,6 +913,10 @@ people:
     - instrument: "Viola IV"
       performer: "Katherine Sinsabaugh"
       person_id: "62385"
+      chair: null
+    - instrument: "Keyboard II"
+      performer: "Gregory Dlugos"
+      person_id: "41960"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1774,10 +1910,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1863,12 +1999,23 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Amnesty International Observer; Esteban; Valentin | Gary Schwartz | Understudy/Swing |
+| Esteban | Vincent D'Elia | Understudy/Swing |
 | Gabriel | Dan O'Grady | Understudy/Swing |
 | Marcos | John Norman Thomas | Understudy/Swing |
+| Marta | Judy McLane | Understudy/Swing |
 | Marta; Spider Woman / Aurora | Dorothy Stanley | Understudy/Swing |
+| Molina | Bob Stillman | Understudy/Swing |
 | Molina | Joshua Finkel | Understudy/Swing |
+| Molina | Juan Chioran | Understudy/Swing |
 | Molina's Mother | Lorraine Foreman | Understudy/Swing |
+| Molina's Mother | Barbara Andres | Understudy/Swing |
+| Partial Swing | Colton Green | Understudy/Swing |
+| Partial Swing | David Marques | Understudy/Swing |
+| Spider Woman / Aurora, Marta | Stephanie Pope | Understudy/Swing |
+| Spider Woman / Aurora, Marta | Nancy Hess | Understudy/Swing |
 | Swing | Gregory Mitchell | Understudy/Swing |
+| Understudy/Swing | Mark Bove | Understudy/Swing |
+| Understudy/Swing | Richard Montoya | Understudy/Swing |
 | Valentin | Philip Hernández | Understudy/Swing |
 | Warden | Michael McCormick | Understudy/Swing |
 
@@ -1899,9 +2046,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Gregory J Dlugos, Jeffrey Saver |
+| Composer | John Kander |
 | Conductor | Gregory J Dlugos, Jeffrey Huard, Ted Sperling |
 | Dance Music | David Krane |
+| Dance music by | David Krane |
+| Lyricist | Fred Ebb |
 | Music Orchestrator | Michael Gibson |
+| Music orchestrated by | Michael Gibson |
 | Musical Director | Gregory J Dlugos |
 | Musical Supervisor | Jeffrey Huard |
 | composer | John Kander |
@@ -1915,6 +2066,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Choreography | Rob Marshall |
+| Additional choreography by | Rob Marshall |
 | Assistant Choreographer for Mr. Marshall | Kathleen Marshall |
 | Assistant Choreographer for Mr. Paterson | Kim Blank |
 | Choreographer | Vincent Paterson |
@@ -1937,14 +2089,19 @@ No guest appearances recorded.
 | Assistant Lighting Design | Joseph Saint |
 | Assistant Scenic Design | Craig Clipper |
 | Assistant Sound Design | Chris Jordan |
-| Associate Costume Design | Domingo A Rodriguez |
+| Associate Costume Design | Domingo A Rodriguez, Domingo Rodriguez |
 | Associate Lighting Design | Peter West |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Ms. Williams' Makeup Designer and Artist | Kate Best |
 | Projection Design | Jerome Sirlin |
+| Projection Designer | Jerome Sirlin |
 | Scenic Design | Jerome Sirlin |
+| Scenic Designer | Jerome Sirlin |
 | Sound Design | Martin Levan |
+| Sound Designer | Martin Levan |
 | assistant costume designer | Robert Jackson |
 | assistant lighting designer | Joseph Saint |
 | assistant scenic designer | Craig Clipper |
@@ -1968,14 +2125,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc., LeDonne, Wilner, & Weiner, Inc. |
 | Assistant Stage Manager | Bonnie Metzgar, Dale Kaufman |
-| Casting | Johnson Liff Associates |
+| Casting | Johnson Liff  Zerman, Johnson Liff Associates |
 | Company Manager | Alan R Markinson, Jim Brandeberry |
-| General Manager | Frank Scardino |
+| General Manager | Frank P Scardino, Frank Scardino |
+| General Press Representative | Mary Bryant, Norman Zagier |
 | General Press Representative (Canada) | Norman Zaiger |
 | General Press Representative (US) | Mary Bryant |
-| Press Associate | Wayne Wolfe |
+| Press Associate | Wayne Wolfe, William Wolfe |
 | Production Stage Manager | Beverley Randolph, Bonnie Panson |
 | Stage Manager | Clayton Phillips, Michael Pule |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -2000,7 +2158,7 @@ No guest appearances recorded.
 | Drums | John Redsecker |
 | French Horn | Kate Dennis, Susan Panny |
 | Keyboard I | Jeffrey Saver |
-| Keyboard II | Gregory J Dlugos |
+| Keyboard II | Gregory Dlugos, Gregory J Dlugos |
 | Percussion | Mark Sherman |
 | Trombone | Porter Poindexter |
 | Viola I | Susan Follari |
@@ -2130,6 +2288,7 @@ Molina is allowed a short telephone conversation with his mother, and he announc
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss of the Spider Woman (musical)](https://en.wikipedia.org/wiki/Kiss_of_the_Spider_Woman_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/kiss-of-the-spider-woman-4568): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

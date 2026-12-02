@@ -387,6 +387,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bruiser"
+      performer: "Chico"
+      person_id: "ibdbp-chico"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rufus"
+      performer: "Chloe"
+      person_id: "ibdbp-chloe"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Swing"
       performer: "Lindsay Nicole Chambers"
@@ -478,6 +492,96 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Cara Cooper"
+      person_id: "14171"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Tiffany Engen"
+      person_id: "pbp-tiffanyengen"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Eric Hatch"
+      person_id: "31162"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Jody Reynard"
+      person_id: "56210"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Dani Spieler"
+      person_id: "pbp-danispieler"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Casey Leigh Thompson"
+      person_id: "pbp-caseyleighthompson"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmett Forrest"
+      performer: "Barry Anderson"
+      person_id: "pbp-barryanderson"
+      covers: null
+      start: null
+      end: null
+    - character: "Elle Woods"
+      performer: "Haven Burton"
+      person_id: "44660"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmett Forrest"
+      performer: "Josh Franklin"
+      person_id: "60301"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooke Wyndam, Shandi"
+      performer: "Asmeret Ghebremichael"
+      person_id: "7506"
+      covers: null
+      start: null
+      end: null
+    - character: "Elle Woods"
+      performer: "Autumn Hurlbert"
+      person_id: "pbp-autumnhurlbert"
+      covers: null
+      start: null
+      end: null
+    - character: "Paulette, Vivienne Kensington, Enid"
+      performer: "Cara Massey"
+      person_id: "pbp-caramassey"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooke Wyndam, Shandi, Pilar"
+      performer: "Emily Padgett"
+      person_id: "30760"
+      covers: null
+      start: null
+      end: null
+    - character: "Elle Woods"
+      performer: "Kate Rockwell"
+      person_id: "62118"
+      covers: null
+      start: null
+      end: null
+    - character: "Emmett Forrest"
+      performer: "Bryce Ryness"
+      person_id: "13336"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -521,6 +625,26 @@ people:
       role: "Orchestrations"
       name: "Christopher Jahnke"
       person_id: "18099"
+    - department: "music"
+      role: "Composer"
+      name: "Laurence O'Keefe"
+      person_id: "65135"
+    - department: "music"
+      role: "Composer"
+      name: "Nell Benjamin"
+      person_id: "84197"
+    - department: "music"
+      role: "Lyricist"
+      name: "Laurence O'Keefe"
+      person_id: "65135"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nell Benjamin"
+      person_id: "84197"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Christopher Jahnke"
+      person_id: "18099"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Amanda Brown"
@@ -531,6 +655,10 @@ people:
       person_id: "44860"
     - department: "writing"
       role: "book writer"
+      name: "Heather Hach"
+      person_id: "44860"
+    - department: "writing"
+      role: "Book Writer"
       name: "Heather Hach"
       person_id: "44860"
     - department: "direction"
@@ -656,7 +784,7 @@ people:
     - department: "design"
       role: "Assistant Designer"
       name: "Todd Ivins"
-      person_id: "pbp-toddivins"
+      person_id: "ibdbp-toddivins"
     - department: "design"
       role: "Assistant Designer"
       name: "Gaetane Bertol"
@@ -689,6 +817,82 @@ people:
       role: "Assistant Sound Designer"
       name: "Jeffrey Yoshi Lee"
       person_id: "54371"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair Designer"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Todd Ivins"
+      person_id: "ibdbp-toddivins"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Gaetane Bertol"
+      person_id: "pbp-gaetanebertol"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brian Drucker"
+      person_id: "pbp-briandrucker"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rob Bissinger"
+      person_id: "93588"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Larry Brown"
+      person_id: "64655"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Corrine Merrill"
+      person_id: "19844"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jonathan Spencer"
+      person_id: "59203"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Justen M Brosnan"
+      person_id: "61554"
   producers:
     - role: "associate producer"
       name: "Adam Zotovich"
@@ -783,6 +987,18 @@ people:
     - role: "Associate Producer"
       name: "Andrew Asnes"
       person_id: "4639"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Producer"
+      name: "Bonnie Comley"
+      person_id: "12408"
+    - role: "Producer"
+      name: "Michael A. Jenkins"
+      person_id: "ibdbp-michaelajenkins"
+    - role: "Producer"
+      name: "Albert Nocciolino"
+      person_id: "ibdbp-albertnocciolino"
   crew:
     - role: "marketing"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -898,6 +1114,30 @@ people:
     - role: "General Press Representative"
       name: "Matt Shea"
       person_id: "76628"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Casting"
+      name: "Bernard Telsey"
+      person_id: "9697"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Web Design/Online Marketing Strategy"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Web Design/Online Marketing Strategy"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Web Design/Online Marketing Strategy"
+      name: "Chris Powers"
+      person_id: "17759"
+    - role: "Web Design/Online Marketing Strategy"
+      name: "Ian Bennett"
+      person_id: "ibdbp-ianbennett"
+    - role: "Web Design/Online Marketing Strategy"
+      name: "Jimmy Lee"
+      person_id: "55674"
   orchestra:
     - instrument: "violin 1/concertmaster"
       performer: "Antoine Silverman"
@@ -1010,6 +1250,50 @@ people:
     - instrument: "Viola"
       performer: "Jonathan Dinklage"
       person_id: "59119"
+      chair: null
+    - instrument: "Violin 1/Concertmaster"
+      performer: "Antoine Silverman"
+      person_id: "6293"
+      chair: null
+    - instrument: "Lead Trumpet/Flugelhorn"
+      performer: "Dave Trigg"
+      person_id: "21456"
+      chair: null
+    - instrument: "Trumpet 2/Flugelhorn"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Trombon/Bass trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Drums, Percussion, Synthesizer"
+      performer: "Greg Joseph"
+      person_id: "41888"
+      chair: null
+    - instrument: "Acoustic & electric bass"
+      performer: "Mark Vanderpoel"
+      person_id: "74830"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Jason DeBord"
+      person_id: "53114"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Electric/Acoustic guitars, Mandolin"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Electric/Acoustic guitars"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Percussion, Mallets, Timpani, Latin, Electronic"
+      performer: "Pablo Rieppi"
+      person_id: "86533"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1910,10 +2194,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1952,6 +2236,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aaron; Ensemble; Guard | Noah Weisberg |
 | Brooke Wyndam | Nikki Snelson |
+| Bruiser | Chico |
 | Carlos | Matthew Risch\ |
 | Carlos; Ensemble | Matthew Risch\ |
 | Cece; Ensemble | Michelle Kittrell |
@@ -1990,6 +2275,7 @@ No pre-Broadway engagement recorded.
 | Performer | Rusty Mowery |
 | Pilar | DeQuina Moore |
 | Professor Callahan | Michael Rupert |
+| Rufus | Chloe |
 | Serena | Leslie Kritzer |
 | Serena | Leslie Rodriguez Kritzer |
 | Shandi/Brooke Wyndham | Nikki Snelson |
@@ -2008,11 +2294,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Brooke Wyndam, Shandi | Asmeret Ghebremichael | Understudy/Swing |
+| Brooke Wyndam, Shandi, Pilar | Emily Padgett | Understudy/Swing |
+| Elle Woods | Haven Burton | Understudy/Swing |
 | Elle Woods | Annaleigh Ashford | Understudy/Swing |
+| Elle Woods | Kate Rockwell | Understudy/Swing |
 | Elle Woods | Becky Gulsvig | Understudy/Swing |
+| Elle Woods | Autumn Hurlbert | Understudy/Swing |
+| Emmett Forrest | Bryce Ryness | Understudy/Swing |
+| Emmett Forrest | Josh Franklin | Understudy/Swing |
 | Emmett Forrest | Noah Weisberg | Understudy/Swing |
+| Emmett Forrest | Barry Anderson | Understudy/Swing |
 | Emmett Forrest; Professor Callahan | Andy Karl | Understudy/Swing |
 | Paulette | Amber Efé | Understudy/Swing |
+| Paulette, Vivienne Kensington, Enid | Cara Massey | Understudy/Swing |
 | Paulette; Vivienne Kensington | Gaelen Gilliland | Understudy/Swing |
 | Professor Callahan | Kevin Pariseau | Understudy/Swing |
 | Shandi/Brooke Wyndham | Beth Curry | Understudy/Swing |
@@ -2021,6 +2316,12 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing | Rod Harrelson | Understudy/Swing |
 | Swing | Rusty Mowery | Understudy/Swing |
 | Swing; Vivienne Kensington | Tracy Jai Edwards | Understudy/Swing |
+| Understudy/Swing | Cara Cooper | Understudy/Swing |
+| Understudy/Swing | Eric Hatch | Understudy/Swing |
+| Understudy/Swing | Jody Reynard | Understudy/Swing |
+| Understudy/Swing | Casey Leigh Thompson | Understudy/Swing |
+| Understudy/Swing | Dani Spieler | Understudy/Swing |
+| Understudy/Swing | Tiffany Engen | Understudy/Swing |
 | Warner Huntington III | Jason Gillman | Understudy/Swing |
 | Warner Huntington III | Matthew Risch\ | Understudy/Swing |
 
@@ -2069,9 +2370,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jason DeBord, Matt Gallagher |
+| Composer | Laurence O'Keefe, Nell Benjamin |
 | Conductor | James Sampliner |
+| Lyricist | Laurence O'Keefe, Nell Benjamin |
 | Musical Director | James Sampliner |
 | Orchestrations | Christopher Jahnke |
+| Orchestrator | Christopher Jahnke |
 | associate conductor | Jason DeBord |
 | lyricist | Laurence O'Keefe |
 | music arranger | James Sampliner |
@@ -2098,17 +2402,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Matthew Pachtman |
 | Assistant Costume Designer | Matthew Pachtman |
 | Assistant Designer | Brian Drucker, Corrine Merrill, Gaetane Bertol, Larry Brown, Robert Bissinger, Todd Ivins |
+| Assistant Lighting Design | Jonathan Spencer |
 | Assistant Lighting Designer | Jonathan Spencer |
+| Assistant Scenic Design | Brian Drucker, Corrine Merrill, Gaetane Bertol, Larry Brown, Rob Bissinger, Todd Ivins |
+| Assistant Sound Design | Jeffrey Yoshi Lee |
 | Assistant Sound Designer | Jeffrey Yoshi Lee |
+| Associate Costume Design | Sky Switser |
 | Associate Costume Designer | Sky Switser |
 | Associate Designer | Richard Jaris |
+| Associate Scenic Design | Richard Jaris |
 | Costume Design | Gregg Barnes |
+| Costume Designer | Gregg Barnes |
+| Hair Designer | David Brian Brown |
 | Lighting Design | Kenneth Posner, Paul Miller |
+| Lighting Designer | Kenneth Posner, Paul Miller |
 | Make-Up Design | Justen M Brosnan |
+| Make-up Designer | Justen M Brosnan |
 | Scenic Design | David Rockwell |
+| Scenic Designer | David Rockwell |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | Wig/Hair Design | David Brian Brown |
 | assistant costume designer | Matthew Pachtman |
 | assistant scenic designer | Corrine Merrill |
@@ -2126,7 +2442,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Adam Zotovich, Andrew Asnes, PMC Productions, Yasuhiro Kawana |
-| Producer | Al Nocciolino, Amanda Lipitz, Barbara Whitman, Broadway Asia, Cheryl Wiesenfeld, David Binder, Dori Berinstein, Douglas L. Meyer, FWPM Group, Fox Theatricals, Hal Goldberg, Hal Luftig, Independent Presenters Network, James D Stern, James L Nederlander, Kristin Caskey, Michael Jenkins, Mike Isaacson, Robert G Bartner, Roy Furman, Ruth Hendel, Stewart F. Lane/Bonnie Comley, Warren Trepp |
+| Producer | Al Nocciolino, Albert Nocciolino, Amanda Lipitz, Barbara Whitman, Bonnie Comley, Broadway Asia, Cheryl Wiesenfeld, David Binder, Dori Berinstein, Douglas L. Meyer, FWPM Group, Fox Theatricals, Hal Goldberg, Hal Luftig, Independent Presenters Network, James D Stern, James L Nederlander, Kristin Caskey, Michael A. Jenkins, Michael Jenkins, Mike Isaacson, Robert G Bartner, Roy Furman, Ruth Hendel, Stewart F Lane, Stewart F. Lane/Bonnie Comley, Warren Trepp |
 | associate producer | Adam Zotovich |
 | producer | Cheryl Wiesenfeld |
 | producer (fox theatricals) | Mike Isaacson |
@@ -2136,17 +2452,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Company Manager | Katherine McNamee |
 | Assistant Stage Manager | Charlene Speyerer, Kelly Stillwell, Scott Rowen, Seth Sklar Heyn |
 | Associate Company Manager | Nathan Gehan |
-| Casting | Telsey + Company |
+| Casting | Bernard Telsey, Telsey + Company |
 | Company Manager | Kimberly Kelley, Nathan Gehan |
 | General Manager | J Anthony Magner, Maggie Brohn, Nina Lannan Associates |
 | General Press Representative | Barlow Hartman, Carol R Fineman, John Barlow, Kevin Robak, Leslie Papa, Matt Shea, Michael Hartman |
 | Marketing | TMG - The Marketing Group |
+| Press Representative | Barlow Hartman Public Relations |
 | Production Stage Manager | Bonnie L Becker, Kristen Harris |
 | Stage Manager | Kimberly Russell |
+| Web Design/Online Marketing Strategy | Chris Powers, Damian Bazadona, Ian Bennett, Jimmy Lee, Situation Marketing |
 | Website Design/Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Kelly Stillwell |
@@ -2166,19 +2484,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Acoustic & electric bass | Mark Vanderpoel |
 | Bass | Mark Vanderpoel |
 | Cello | Peter Sachon |
 | Concertmaster | Antoine Silverman |
 | Drums | Greg Joseph |
+| Drums, Percussion, Synthesizer | Greg Joseph |
+| Electric/Acoustic guitars | Kenny Brescia |
+| Electric/Acoustic guitars, Mandolin | John Putnam |
 | French Horn | Roger Wendt |
 | Guitars | John Putnam, Kenny Brescia |
 | Keyboard 1 | James Sampliner |
+| Keyboard 2 | Jason DeBord |
+| Keyboard 3 | Matt Gallagher |
 | Keyboards | Jason DeBord, Matt Gallagher |
 | Lead Trumpet | Dave Trigg |
+| Lead Trumpet/Flugelhorn | Dave Trigg |
 | Percussion | Pablo Rieppi |
+| Percussion, Mallets, Timpani, Latin, Electronic | Pablo Rieppi |
+| Trombon/Bass trombone | Keith O'Quinn |
 | Trombone | Keith O'Quinn |
 | Trumpet | Bud Burridge |
+| Trumpet 2/Flugelhorn | Bud Burridge |
 | Viola | Jonathan Dinklage |
+| Violin 1/Concertmaster | Antoine Silverman |
 | bass | Mark Vanderpoel |
 | cello | Peter Sachon |
 | drums, percussion, synthesizer | Greg Joseph |
@@ -2303,6 +2632,7 @@ Callahan, Elle, Emmett, Vivienne, Warner, and Enid watch a workout video made by
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Legally Blonde (musical)](https://en.wikipedia.org/wiki/Legally_Blonde_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/legally-blonde-423552): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

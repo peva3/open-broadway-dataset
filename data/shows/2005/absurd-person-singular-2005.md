@@ -136,6 +136,10 @@ people:
       role: "Playwright"
       name: "Alan Ayckbourn"
       person_id: "1753"
+    - department: "writing"
+      role: "Writer"
+      name: "Alan Ayckbourn"
+      person_id: "1753"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -212,6 +216,10 @@ people:
       role: "MTC Director of Artistic Production"
       name: "Michael Bush"
       person_id: "78508"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "assistant costume designer"
       name: "Alixandra Englund"
@@ -278,6 +286,42 @@ people:
       person_id: "90838"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Erin Ballantine"
+      person_id: "31369"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Bruce Ellman"
+      person_id: "13162"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Andrew Lu"
+      person_id: "pbp-andrewlu"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Alixandra Englund"
+      person_id: "3630"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Erin Ballantine"
       person_id: "31369"
   producers:
@@ -351,6 +395,30 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Florie Seery"
+      person_id: "34349"
+    - role: "MTC Associate General Manager"
+      name: "Seth Shepsle"
+      person_id: "99347"
+    - role: "Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - role: "Casting"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -544,7 +612,7 @@ No music credits recorded.
 | MTC Director of Artistic Production | Michael Bush |
 | MTC Director of Casting | Nancy Piccione |
 | MTC Director of Development | Jill Turner Lloyd |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | assistant director | Henry Wishcamper |
 | director | John Tillinger |
 | fight director | Rick Sordelet |
@@ -558,15 +626,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Alixandra Englund |
 | Assistant Costume Designer | Alixandra Englund |
+| Assistant Lighting Design | Rachel Eichorn |
 | Assistant Lighting Designer | Rachel Eichorn |
+| Assistant Scenic Design | Andrew Lu |
 | Assistant Scenic Designer | Andrew Lu |
+| Assistant Sound Design | Erin Ballantine |
 | Assistant Sound Designer | Erin Ballantine |
+| Associate Scenic Design | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Bruce Ellman |
+| Sound Designer | Bruce Ellman |
 | assistant costume designer | Alixandra Englund |
 | assistant lighting designer | Rachel Eichorn |
 | assistant sound designer | Erin Ballantine |
@@ -587,13 +664,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
+| General Manager | Florie Seery |
 | General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Seth Shepsle |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
 | Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
+| Press Associate | Aaron Meier, Jim Byk |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Jim Byk |
 | Production Stage Manager | Diane DiVita |
 | Stage Manager | Neil Krasnow |
 | advertising | Inc. Spotco |
@@ -663,4 +744,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Absurd Person Singular](https://en.wikipedia.org/wiki/Absurd_Person_Singular) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/absurd-person-singular-398474): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

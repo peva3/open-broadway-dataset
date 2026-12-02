@@ -49,6 +49,10 @@ people:
       role: "Lighting Design"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -90,6 +94,9 @@ people:
     - role: "Advertising"
       name: "Fisher / LeDonne / Wilner"
       person_id: "pbp-fisherledonnewilner"
+    - role: "Stage Manager"
+      name: "Jane Neufeld"
+      person_id: "52705"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -223,6 +230,7 @@ No direction and choreography credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | lighting designer | Roger Morgan |
 
 ## Producing and Management
@@ -241,7 +249,7 @@ No direction and choreography credits recorded.
 | Advertising | Fisher / LeDonne / Wilner |
 | General Manager | Peter H Russell |
 | General Press Representative | Jeffrey Richards Associates |
-| Stage Manager | Jane E Neufeld |
+| Stage Manager | Jane E Neufeld, Jane Neufeld |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Peter H Russell |
 | general press representative | Jeffrey Richards Associates |
@@ -300,4 +308,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/mort-sahl-on-broadway-4478): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

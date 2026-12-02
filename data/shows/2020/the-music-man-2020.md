@@ -80,12 +80,44 @@ people:
       role: "composer"
       name: "Meredith Willson"
       person_id: "78243"
+    - department: "music"
+      role: "Composer"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Lyricist"
+      name: "Meredith Willson"
+      person_id: "78243"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Musical Director"
+      name: "Patrick Vaccariello"
+      person_id: "87266"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Meredith Willson"
+      person_id: "78243"
     - department: "direction"
       role: "director"
       name: "Jerry Zaks"
       person_id: "55057"
     - department: "direction"
       role: "choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
     - department: "design"
@@ -100,8 +132,30 @@ people:
       role: "sound designer"
       name: "Scott Lehrer"
       person_id: "99012"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+  producers:
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+  crew:
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -414,7 +468,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -492,12 +545,19 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Meredith Willson |
+| Lyricist | Meredith Willson |
+| Music orchestrated by | Jonathan Tunick |
+| Musical Director | Patrick Vaccariello |
+| Vocal arrangements by | David Chase |
 | composer | Meredith Willson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Warren Carlyle |
+| Director | Jerry Zaks |
 | choreographer | Warren Carlyle |
 | director | Jerry Zaks |
 
@@ -505,17 +565,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Santo Loquasto |
+| Lighting Designer | Natasha Katz |
+| Scenic Designer | Santo Loquasto |
+| Sound Designer | Scott Lehrer |
 | costume designer | Santo Loquasto |
 | lighting designer | Natasha Katz |
 | sound designer | Scott Lehrer |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Scott Rudin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Press Representative | DKC/O&M |
 
 ## Orchestra
 
@@ -563,7 +631,6 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 - Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
@@ -574,4 +641,5 @@ Flags: `no-understudies`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-music-man-526102): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

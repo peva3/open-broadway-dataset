@@ -228,6 +228,18 @@ people:
       role: "Sound Design"
       name: "Masque Sound Engineering Company"
       person_id: "pbp-masquesoundengineeringcompany"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gene Coffin"
+      person_id: "37914"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Masque Sound Engineering Company"
+      person_id: "pbp-masquesoundengineeringcompany"
   producers:
     - role: "producer"
       name: "Arthur Loew"
@@ -296,6 +308,9 @@ people:
     - role: "Press Associate"
       name: "Frank Perry"
       person_id: "35850"
+    - role: "General Press Representative"
+      name: "Nat Dorfman"
+      person_id: "83717"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -433,8 +448,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Gene Coffin |
+| Costume Designer | Gene Coffin |
 | Scenic Design | George Jenkins |
+| Scenic Designer | George Jenkins |
 | Sound Design | Masque Sound Engineering Company |
+| Sound Designer | Masque Sound Engineering Company |
 | costume designer | Gene Coffin |
 | scenic designer | George Jenkins |
 | sound designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -454,7 +472,7 @@ No music credits recorded.
 | Casting | Ruth Frankenstein |
 | Company Manager | Arthur Waxman |
 | General Manager | Peter Davis |
-| General Press Representative | Nat N Dorfman |
+| General Press Representative | Nat Dorfman, Nat N Dorfman |
 | Press Associate | Frank Perry, Marshall Young, Philip Langner, Warren Caro |
 | Press Representative | Dick Weaver |
 | Stage Manager | Karl Nielsen |
@@ -511,3 +529,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/jollys-progress-2803): opening-night credits, orchestra and understudies.

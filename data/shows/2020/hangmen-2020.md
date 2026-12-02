@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Broadway debut Mooney"
+      performer: "Alfie Allen"
+      person_id: "ibdbp-alfieallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Broadway debut Syd"
+      performer: "Andy Nyman"
+      person_id: "pbp-andynyman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harry"
+      performer: "David Threlfall"
+      person_id: "22345"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Hennessey; Mooney; Clegg"
       performer: "Sebastian Beacon"
@@ -194,11 +215,45 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Hennessy"
+      performer: "Owen Campbell"
+      person_id: "86395"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie / Guard, Alice, Shirley"
+      performer: "Gina Costigan"
+      person_id: "40580"
+      covers: null
+      start: null
+      end: null
+    - character: "Mooney, Clegg"
+      performer: "Josh Goulding"
+      person_id: "pbp-joshgoulding"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry"
+      performer: "John Hodgkinson"
+      person_id: "82762"
+      covers: null
+      start: null
+      end: null
+    - character: "Inspector Fry / Doctor"
+      performer: "Ryan Pope"
+      person_id: "pbp-ryanpope"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "Playwright"
+      name: "Martin McDonagh"
+      person_id: "75316"
+    - department: "writing"
+      role: "Writer"
       name: "Martin McDonagh"
       person_id: "75316"
     - department: "direction"
@@ -229,6 +284,14 @@ people:
       role: "Associate Director"
       name: "Gabriel Vega Weissman"
       person_id: "pbp-gabrielvegaweissman"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "The Telsey Office"
+      person_id: "pbp-thetelseyoffice"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
     - department: "design"
       role: "scenic designer"
       name: "Anna Fleischle"
@@ -273,6 +336,54 @@ people:
       role: "Associate Lighting Designer"
       name: "Ken Wills"
       person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Anna Fleischle"
+      person_id: "5549"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Anna Fleischle"
+      person_id: "5549"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Joshua Carr"
+      person_id: "pbp-joshuacarr"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Frank Oliva"
+      person_id: "ibdbp-frankoliva"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Barbara Erin Delo"
+      person_id: "pbp-barbaraerindelo"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Adam Salberg"
+      person_id: "ibdbp-adamsalberg"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Mike Kaukl"
+      person_id: "pbp-mikekaukl"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Johanna Pan"
+      person_id: "pbp-johannapan"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amy Price"
+      person_id: "pbp-amyprice"
   producers:
     - role: "Producer"
       name: "Robert Fox"
@@ -325,6 +436,12 @@ people:
     - role: "Associate Producer"
       name: "Susie Graves"
       person_id: "pbp-susiegraves"
+    - role: "Producer"
+      name: "Playful Productions"
+      person_id: "pbp-playfulproductions"
+    - role: "Executive Producer"
+      name: "Susie Graves"
+      person_id: "pbp-susiegraves"
   crew:
     - role: "Production Stage Manager"
       name: "Scott Taylor Rollison"
@@ -362,6 +479,24 @@ people:
     - role: "Advertising"
       name: "RPM"
       person_id: "pbp-rpm"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Company Manager"
+      name: "Roseanna Sharrow"
+      person_id: "pbp-roseannasharrow"
+    - role: "Production Manager"
+      name: "Hudson Theatrical Associates"
+      person_id: "47629"
+    - role: "Stage Manager"
+      name: "Veronica Lee"
+      person_id: "pbp-veronicalee"
+    - role: "UK Casting Diretor"
+      name: "Amy Ball CDG"
+      person_id: "ibdbp-amyballcdg"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -524,8 +659,11 @@ No pre-Broadway engagement recorded.
 | Arthur; Governor | John Horton |
 | Bill | Richard Hollis |
 | Bill; Guard | Richard Hollis |
+| Broadway debut Mooney | Alfie Allen |
+| Broadway debut Syd | Andy Nyman |
 | Charlie; Guard | Ryan Pope |
 | Clegg | Owen Campbell |
+| Harry | David Threlfall |
 | Harry | Mark Addy |
 | Hennessy | Josh Goulding |
 | Inspector Fry; Doctor | Jeremy Crutchley |
@@ -545,9 +683,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Alice; Shirley | Katie Fabel | Understudy/Swing |
+| Charlie / Guard, Alice, Shirley | Gina Costigan | Understudy/Swing |
+| Harry | John Hodgkinson | Understudy/Swing |
 | Harry; Arthur/Governor; Albert | Colin McPhillamy | Understudy/Swing |
 | Hennessey; Mooney; Clegg | Sebastian Beacon | Understudy/Swing |
+| Hennessy | Owen Campbell | Understudy/Swing |
+| Inspector Fry / Doctor | Ryan Pope | Understudy/Swing |
 | Inspector Fry/Doctor; Charlie/Guard; Bill/Guard; Albert | Peter Bradbury | Understudy/Swing |
+| Mooney, Clegg | Josh Goulding | Understudy/Swing |
 | Syd | Richard Hollis | Understudy/Swing |
 
 ## Cast Replacements
@@ -569,7 +712,7 @@ No music credits recorded.
 | Associate Director | Gabriel Vega Weissman |
 | Director | Matthew Dunster |
 | UK Casting Director | Amy Ball |
-| US Casting Director | Adam Caldwell, Telsey + Company |
+| US Casting Director | Adam Caldwell, Adam Caldwell, CSA, Telsey + Company, The Telsey Office |
 | director | Matthew Dunster |
 | fight choreographer | J David Brimmer |
 
@@ -577,14 +720,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amy Price, Johanna Pan |
+| Assistant Scenic Design | Mike Kaukl |
 | Assistant Scenic Designer | Mike Kaukl |
+| Associate Costume Design | Barbara Erin Delo |
 | Associate Costume Designer | Barbara Erin Chambers |
+| Associate Lighting Design | Ken Wills |
 | Associate Lighting Designer | Ken Wills |
-| Associate Scenic Design | Frank J. Oliva |
+| Associate Scenic Design | Frank J. Oliva, Frank Oliva |
+| Associate Sound Design | Adam Salberg |
 | Costume Design | Anna Fleischle |
+| Costume Designer | Anna Fleischle |
 | Lighting Design | Joshua Carr |
+| Lighting Designer | Joshua Carr |
 | Scenic Design | Anna Fleischle |
+| Scenic Designer | Anna Fleischle |
 | Sound Design | Autograph |
+| Sound Designer | Autograph, Ian Dickinson |
 | lighting designer | Joshua Demonta Carr |
 | scenic designer | Anna Fleischle |
 | sound designer | Ian Dickinson |
@@ -594,7 +746,8 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Susie Graves |
-| Producer | Atlantic Theater Company, Craig Balsam, David Mirvish, Elizabeth I McCann, Jamie deRoy/Sandy Robertson, Jean Doumanian, John Gore Organization, Jon B Platt, Len Blavatnik, M. Kilburg Reedy/Excelsior Entertainment, Patrick Myles/Alexander "Sandy" Marshall, Richard Fishman, Robert Fox, Stephanie P McClelland, The Royal Court Theatre, The Shubert Organization |
+| Executive Producer | Susie Graves |
+| Producer | Atlantic Theater Company, Craig Balsam, David Mirvish, Elizabeth I McCann, Jamie deRoy/Sandy Robertson, Jean Doumanian, John Gore Organization, Jon B Platt, Len Blavatnik, M. Kilburg Reedy/Excelsior Entertainment, Patrick Myles/Alexander "Sandy" Marshall, Playful Productions, Richard Fishman, Robert Fox, Stephanie P McClelland, The Royal Court Theatre, The Shubert Organization |
 
 ## Stage Crew
 
@@ -602,11 +755,14 @@ No music credits recorded.
 | --- | --- |
 | Advertising | RPM |
 | Associate General Manager | Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak |
-| Company Manager | Joel Glassman |
+| Company Manager | Joel Glassman, Roseanna Sharrow |
+| General Manager | Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
-| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt |
+| Press Representative | Colgan McNeil, Matt Polk, Molly Wyatt, Polk  Co |
+| Production Manager | Hudson Theatrical Associates |
 | Production Stage Manager | Scott Taylor Rollison |
-| Stage Manager | Hannah Sullivan |
+| Stage Manager | Hannah Sullivan, Veronica Lee |
+| UK Casting Diretor | Amy Ball CDG |
 
 ## Orchestra
 
@@ -665,4 +821,5 @@ Over the next day or so, Mooney toys with Harry and leads him and his wife to be
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hangmen (play)](https://en.wikipedia.org/wiki/Hangmen_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/hangmenjohn-golden-theatre): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/hangmen-534367): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

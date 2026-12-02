@@ -279,6 +279,10 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "I. Engel"
+      person_id: "pbp-iengel"
     - department: "writing"
       role: "playwright"
       name: "S Ansky"
@@ -303,12 +307,20 @@ people:
       role: "Choreographer"
       name: "Michedelov"
       person_id: "pbp-michedelov"
+    - department: "direction"
+      role: "Director"
+      name: "I Vakhtangov"
+      person_id: "47879"
     - department: "design"
       role: "scenic designer"
       name: "N Altman"
       person_id: "83240"
     - department: "design"
       role: "Scenic Design"
+      name: "N Altman"
+      person_id: "83240"
+    - department: "design"
+      role: "Scenic Designer"
       name: "N Altman"
       person_id: "83240"
   producers:
@@ -481,14 +493,16 @@ No guest appearances recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | I. Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
 | Choreographer | Michedelov |
-| Director | Eugene Vakhtangov |
+| Director | Eugene Vakhtangov, I Vakhtangov |
 | choreographer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | director | I Vakhtangov |
 
@@ -497,6 +511,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Scenic Design | N Altman |
+| Scenic Designer | N Altman |
 | scenic designer | N Altman |
 
 ## Producing and Management
@@ -570,3 +585,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dybbuk](https://en.wikipedia.org/wiki/The_Dybbuk) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-dybbuk-2813): opening-night credits, orchestra and understudies.

@@ -337,6 +337,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Owen Johnston II"
+      person_id: "86414"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -360,10 +366,38 @@ people:
       role: "Orchestrations"
       name: "Lynne Shankel"
       person_id: "70517"
+    - department: "music"
+      role: "Composer"
+      name: "Jay Kuo"
+      person_id: "53303"
+    - department: "music"
+      role: "Lyricist"
+      name: "Jay Kuo"
+      person_id: "53303"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Lynne Shankel"
+      person_id: "70517"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Lynne Shankel"
+      person_id: "70517"
     - department: "writing"
       role: "bookwriter"
       name: "Lorenzon Thione"
       person_id: "68575"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marc Acito"
+      person_id: "pbp-marcacito"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jay Kuo"
+      person_id: "53303"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Lorenzo Thione"
+      person_id: "pbp-lorenzothione"
     - department: "direction"
       role: "choreographer"
       name: "Andrew Palermo"
@@ -500,6 +534,98 @@ people:
       role: "Assistant Wig and Hair Designer"
       name: "Ashley Rae Callahan"
       person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Alejo Vietti"
+      person_id: "2417"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Wig & Hair Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Heather Lockard"
+      person_id: "pbp-heatherlockard"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Sarah Jakubasz"
+      person_id: "pbp-sarahjakubasz"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Daniel Mueller"
+      person_id: "pbp-danielmueller"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Stephen Dobay"
+      person_id: "pbp-stephendobay"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Craig Napoliello"
+      person_id: "pbp-craignapoliello"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Bradley Wehrle"
+      person_id: "pbp-bradleywehrle"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Leon Dobkowski"
+      person_id: "66196"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Stephanie Celustka"
+      person_id: "101123"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Hidenori Nakajo"
+      person_id: "46940"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Joey Frangieh"
+      person_id: "pbp-joeyfrangieh"
+    - department: "design"
+      role: "Assistant Wig and Hair Design"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Kyle Bjordahl"
+      person_id: "ibdbp-kylebjordahl"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "William T. Lyons"
+      person_id: "ibdbp-williamtlyons"
+    - department: "design"
+      role: "Projection Programmer"
+      name: "Asher Robinson"
+      person_id: "ibdbp-asherrobinson"
   producers:
     - role: "associate producer"
       name: "Francis Rementilla"
@@ -573,6 +699,15 @@ people:
     - role: "Associate Producer"
       name: "Christopher Chin"
       person_id: "pbp-christopherchin"
+    - role: "Producer"
+      name: "Barbara Freitag/Eric & Marsi Gardiner"
+      person_id: "ibdbp-barbarafreitagericmarsigardiner"
+    - role: "Producer"
+      name: "Norm & Diane Blumenthal"
+      person_id: "ibdbp-normdianeblumenthal"
+    - role: "Associate Producer"
+      name: "Francis & Vanessa Rementilla"
+      person_id: "ibdbp-francisvanessarementilla"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -637,6 +772,18 @@ people:
     - role: "Press Representative"
       name: "Marie Bshara"
       person_id: "pbp-mariebshara"
+    - role: "Company Manager"
+      name: "Michelle H Tamagawa"
+      person_id: "79422"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Miller Davis"
+      person_id: "90859"
+    - role: "Casting"
+      name: "Craig Burns CSA"
+      person_id: "19956"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
   orchestra:
     - instrument: "Keyboard 1"
       performer: "Jeffrey Saver"
@@ -677,6 +824,10 @@ people:
     - instrument: "Keyboard Programmer"
       performer: "Randy Cohen"
       person_id: "91355"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Nate Mayland"
+      person_id: "ibdbp-natemayland"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -938,6 +1089,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Swing; Kei Kimura; Hannah Campbell | Manna Nichols | Understudy/Swing |
 | Swing; Mike Masaoka | Owen Johnston | Understudy/Swing |
 | Swing; Sammy Kimura | Sam Tanabe | Understudy/Swing |
+| Understudy/Swing | Owen Johnston II | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -955,8 +1107,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Jeffrey Saver |
+| Composer | Jay Kuo |
 | Conductor | Laura Bergquist |
+| Lyricist | Jay Kuo |
 | Music Director | Laura Bergquist |
+| Music orchestrated by | Lynne Shankel |
+| Musical Supervisor | Lynne Shankel |
 | Orchestrations | Lynne Shankel |
 | music supervision, arrangements, orchestrations | Lynne Shankel |
 
@@ -976,22 +1132,39 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Leon Dobkowski |
 | Assistant Costume Designer | Leon Dobkowski |
+| Assistant Lighting Design | Ken Wills |
 | Assistant Lighting Designer | Ken Wills |
+| Assistant Projection Design | Joey Frangieh |
 | Assistant Projection Designer | Joey Frangieh |
+| Assistant Scenic Design | Bradley Wehrle, Craig Napoliello, Stephen Dobay |
 | Assistant Set Designer | Bradley Wehrle, Craig Napoliello, Stephen Dobay |
+| Assistant Sound Design | Hidenori Nakajo, Stephanie Celustka |
 | Assistant Sound Designer | Hidenori Nakajo, Stephanie Celustka |
+| Assistant Wig and Hair Design | Ashley Rae Callahan |
 | Assistant Wig and Hair Designer | Ashley Rae Callahan |
+| Associate Costume Design | Heather Lockard |
 | Associate Costume Designer | Heather Lockard |
+| Associate Lighting Design | Amanda Zieve |
 | Associate Lighting Designer | Amanda Zieve |
+| Associate Projection Design | Daniel Mueller, Sarah Jakubasz |
 | Associate Projection Designer | Daniel Mueller, Sarah Jakubasz |
+| Associate Scenic Design | Michael Carnahan |
 | Associate Set Designer | Michael Carnahan |
 | Costume Design | Alejo Vietti |
+| Costume Designer | Alejo Vietti |
 | Lighting Design | Howell Binkley |
+| Lighting Designer | Howell Binkley |
 | Make-up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Projection Design | Darrel Maloney |
+| Projection Designer | Darrel Maloney |
+| Projection Programmer | Asher Robinson, Kyle Bjordahl, William T. Lyons |
 | Scenic Design | Donyale Werle |
+| Scenic Designer | Donyale Werle |
 | Sound Designer | Kai Harada |
+| Wig & Hair Design by | Charles G LaPointe |
 | Wig and Hair Design | Charles G LaPointe |
 | costume design | Alejo Vietti |
 | hair and wig design | Charles G LaPointe |
@@ -1004,8 +1177,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Christopher Chin, Francis &amp; Vanessa Rementilla, Meryl Federman |
-| Producer | ATA, Andrew Treagus, Barbara Freitag/Eric &amp; Marsi Gardiner, David Hiatt Kraft, Elliott Masie, Gregory Rae/Mike Karns, Hunter Arnold, Karen Tanz, Ken Davenport, Lorenzo Thione, M. Bradley Calobrace, Mabuhay Productions, Mark Mugiishi/Hawaii HUI, Norm &amp; Diane Blumenthal, Sandi Moran, Sing Out, Louise! Productions, Valiant Ventures, Wendy Gillespie |
+| Associate Producer | Christopher Chin, Francis & Vanessa Rementilla, Francis &amp; Vanessa Rementilla, Meryl Federman |
+| Producer | ATA, Andrew Treagus, Barbara Freitag/Eric & Marsi Gardiner, Barbara Freitag/Eric &amp; Marsi Gardiner, David Hiatt Kraft, Elliott Masie, Gregory Rae/Mike Karns, Hunter Arnold, Karen Tanz, Ken Davenport, Lorenzo Thione, M. Bradley Calobrace, Mabuhay Productions, Mark Mugiishi/Hawaii HUI, Norm & Diane Blumenthal, Norm &amp; Diane Blumenthal, Sandi Moran, Sing Out, Louise! Productions, Valiant Ventures, Wendy Gillespie |
 | associate producer | Francis Rementilla |
 | producer | Valiant Ventures |
 | producer (produced in association with) | Ron Polson |
@@ -1016,13 +1189,13 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | AKA |
 | Assistant Company Manager | Deirdre Murphy |
-| Assistant Stage Manager | Lauren Juengel |
+| Assistant Stage Manager | Lauren Juengel, Rachel Miller Davis |
 | Branding & Marketing | The Social Edge |
-| Casting | Craig Burns, Telsey + Company |
-| Company Manager | Edward J Nelson, Michelle Tamagawa |
+| Casting | Craig Burns, Craig Burns CSA, Telsey + Company |
+| Company Manager | Edward J Nelson, Michelle H Tamagawa, Michelle Tamagawa |
 | General Manager | The Charlotte Wilcox Company |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Emily McGill, Marie Bshara, Pete Sanders, Rick Miramontez, Scott Braun |
+| Press Representative | Emily McGill, Marie Bshara, O+M Co, Pete Sanders, Rick Miramontez, Scott Braun |
 | Production Properties Supervisor | Peter Sarafin |
 | Production Stage Manager | Peter Wolf |
 | Stage Manager | Brian Bogin, Rachel Miller Davis |
@@ -1039,7 +1212,7 @@ No guest appearances recorded.
 | Keyboard 1 | Jeffrey Saver |
 | Keyboard 2 | Chris Kong |
 | Keyboard Programmer | Randy Cohen |
-| Trombone/Bass Trombone | Nathan Mayland |
+| Trombone/Bass Trombone | Nate Mayland, Nathan Mayland |
 | Trumpet/Flugelhorn | Tony Kadleck |
 | Violin 1/Concert Master | Paul Woodiel |
 | Violin 2/Viola | Kiku Enomoto |
@@ -1117,5 +1290,6 @@ Kei and Frankie help lead the camp's resistance ("This Is Not Over") before Fran
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Allegiance (musical)](https://en.wikipedia.org/wiki/Allegiance_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/productions/allegiance-longacre-theatre-vault-0000014103): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/allegiance-499860/): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

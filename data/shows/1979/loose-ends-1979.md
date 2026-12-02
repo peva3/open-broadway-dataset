@@ -180,6 +180,10 @@ people:
       role: "Managing Director"
       name: "Paul Libin"
       person_id: "87782"
+    - department: "direction"
+      role: "Circle in the Square Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -220,6 +224,22 @@ people:
       role: "Assistant Lighting Design"
       name: "Susan A White"
       person_id: "102020"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Kristina Watson"
+      person_id: "64178"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Michael Wasula"
+      person_id: "79280"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -259,6 +279,12 @@ people:
       name: "Tom Trenkle"
       person_id: "105650"
     - role: "General Press Representative"
+      name: "Leo Stern"
+      person_id: "66144"
+    - role: "Circle in the Square Press Representative"
+      name: "Tom Trenkle"
+      person_id: "105650"
+    - role: "Press Representative"
       name: "Leo Stern"
       person_id: "66144"
   orchestra: []
@@ -401,6 +427,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Artistic Director | Theodore Mann |
+| Circle in the Square Public Relations Director | Merle Debuskey |
 | Director | Alan Schneider |
 | Managing Director | Paul Libin |
 | Public Relations Director | Merle Debuskey |
@@ -413,9 +440,13 @@ No music credits recorded.
 | --- | --- |
 | Assistant Lighting Design | Susan A White |
 | Costume Design | Kristina Watson |
+| Costume Designer | Kristina Watson |
 | Hair Design | Michael Wasula |
+| Hair Designer | Michael Wasula |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Zack Brown |
+| Scenic Designer | Zack Brown |
 | assistant lighting designer | Susan A White |
 | costume designer | Kristina Watson |
 | hair designer | Michael Wasula |
@@ -435,9 +466,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Circle in the Square Press Representative | Tom Trenkle |
 | Company Manager | William Conn |
 | General Press Representative | Leo Stern |
-| Press Representative | Tom Trenkle |
+| Press Representative | Leo Stern, Tom Trenkle |
 | Production Stage Manager | Randall Brooks |
 | Stage Manager | James Bernardi |
 | circle in the square press representative | Tom Trenkle |
@@ -491,4 +523,5 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/loose-ends-3796): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -220,6 +220,14 @@ people:
       role: "NYSF Casting Director"
       name: "Rosemarie Tichler"
       person_id: "96268"
+    - department: "direction"
+      role: "Tarantella choreographed by"
+      name: "Donald Saddler"
+      person_id: "24365"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Arthur Faria"
+      person_id: "6989"
     - department: "design"
       role: "hair and wig designer"
       name: "J Roy Helland"
@@ -256,6 +264,22 @@ people:
       role: "Graphic Designer"
       name: "Susan Frank"
       person_id: "102088"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -275,6 +299,12 @@ people:
     - role: "Associate Producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Assistant to the Producer"
+      name: "Gail Merrifield"
+      person_id: "37529"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -342,6 +372,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Press Assistant"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -427,10 +463,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -513,10 +549,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Arthur Faria |
 | Director | Tormod Skagestad |
 | NYSF Casting Director | Rosemarie Tichler |
 | NYSF Technical Director | Mervyn Haines Jr. |
 | Tarantella choreographed | Donald Saddler |
+| Tarantella choreographed by | Donald Saddler |
 | assistant to the choreographer | Arthur Faria |
 | director | Tormod Skagestad |
 | nysf casting director | Rosemarie Tichler |
@@ -527,10 +565,14 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Graphic Designer | Susan Frank |
 | Hair and Wig Design | J Roy Helland |
+| Hair and Wig Design by | J Roy Helland |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | hair and wig designer | J Roy Helland |
 | lighting designer | Martin Aronstein |
@@ -540,9 +582,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Producer | Gail Merrifield |
 | Associate Producer | Bernard Gersten |
 | Consultant to the Producer | Novella Nelson |
-| Producer | New York Shakespeare Festival |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -551,14 +594,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, The Blaine Thompson Agency |
 | Assistant Stage Manager | Michael Chambers |
 | Company Manager | Patricia Carney |
 | NYSF General Manager | David Black |
 | NYSF General Press Representative | Merle Debuskey |
 | NYSF Production Manager | Andrew Mihok |
 | NYSF at Lincoln Center General Manager | Robert Kamlot |
-| Press Assistant | Sally Campbell Morse |
+| Press Assistant | Sally Campbell, Sally Campbell Morse |
 | Press Representative | Faith Geer |
 | Production Stage Manager | Barnett Epstein |
 | Stage Manager | D W Koehler |
@@ -633,5 +676,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/a-dolls-house-vivian-beaumont-theatre-vault-0000011271): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/a-dolls-house-3729): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

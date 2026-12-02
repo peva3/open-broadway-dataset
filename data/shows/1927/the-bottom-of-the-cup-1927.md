@@ -124,6 +124,10 @@ people:
       role: "Staging"
       name: "Henry Stillman"
       person_id: "46399"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Stillman"
+      person_id: "46399"
   producers:
     - role: "producer"
       name: "Mayfair Productions"
@@ -250,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Stillman |
 | Staging | Henry Stillman |
 | director (staging) | Henry Stillman |
 
@@ -311,3 +316,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-bottom-of-the-cup-10221): opening-night credits, orchestra and understudies.

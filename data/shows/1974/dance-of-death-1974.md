@@ -145,6 +145,22 @@ people:
       role: "Miss Caldwell\\'s hair styles designed"
       name: "Dorman Allison"
       person_id: "24782"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Miss Caldwell's hair styles designed by"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -155,6 +171,12 @@ people:
     - role: "Producer"
       name: "New York Shakespeare Festival"
       person_id: "pbp-newyorkshakespearefestival"
+    - role: "Producer"
+      name: "The New York Shakespeare Festival (Joseph Papp, Producer)"
+      person_id: "ibdbp-thenewyorkshakespearefestivaljosephpappproducer"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "press representative"
       name: "Faith Geer"
@@ -315,9 +337,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Theoni V Aldredge |
+| Costume Designer | Theoni V Aldredge |
 | Lighting Design | Ian Calderon |
+| Lighting Designer | Ian Calderon |
+| Miss Caldwell's hair styles designed by | Dorman Allison |
 | Miss Caldwell\'s hair styles designed | Dorman Allison |
 | Scenic Design | Santo Loquasto |
+| Scenic Designer | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ian Calderon |
 | scenic designer | Santo Loquasto |
@@ -326,7 +352,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | New York Shakespeare Festival |
+| Associate Producer | Bernard Gersten |
+| Producer | New York Shakespeare Festival, The New York Shakespeare Festival (Joseph Papp, Producer) |
 | associate producer | Bernard Gersten |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -391,3 +418,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dance-of-death-3324): opening-night credits, orchestra and understudies.

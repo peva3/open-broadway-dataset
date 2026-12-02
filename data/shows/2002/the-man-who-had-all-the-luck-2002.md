@@ -179,6 +179,10 @@ people:
       role: "composer (incidental music)"
       name: "Tom Kochan"
       person_id: "105473"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Tom Kochan"
+      person_id: "105473"
     - department: "writing"
       role: "Writer"
       name: "Arthur Miller"
@@ -295,6 +299,26 @@ people:
       role: "Assistant Lighting Designer"
       name: "Chris Akins"
       person_id: "17668"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Eileen Tague"
+      person_id: "28812"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "Producer"
       name: "Roundabout Theatre Company"
@@ -302,6 +326,9 @@ people:
     - role: "Williamstown Theatre Festival Producer"
       name: "Michael Ritchie"
       person_id: "79112"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -354,6 +381,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -495,10 +531,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -576,6 +612,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Tom Kochan |
 | composer (incidental music) | Tom Kochan |
 
 ## Direction and Choreography
@@ -606,10 +643,15 @@ No guest appearances recorded.
 | Assistant Lighting Designer | Chris Akins |
 | Assistant Set Designer | Warren Karp |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Hair Design | Paul Huntley |
+| Hair Designer | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Scenic Design | Allen Moyer |
+| Scenic Designer | Allen Moyer |
 | Sound Design | Eileen Tague |
+| Sound Designer | Eileen Tague |
 | costume designer | Michael Krass |
 | hair designer | Paul Huntley |
 | lighting designer | Kenneth Posner |
@@ -620,20 +662,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | Williamstown Theatre Festival Producer | Michael Ritchie |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Eliran Murphy Group |
+| Advertising | Eliran Murphy Group, The Eliran Murphy Group, Ltd. |
 | Casting | Amy Christopher |
 | Company Manager | Jean Haring |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Matt Polk |
+| Press Representative | Adrian Bryan Brown, Amy Dinnerman, Boneau  Bryan Brown, Matt Polk |
 | Production Stage Manager | Andrea J Testani |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Brendan Smith |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Amy Christopher |
@@ -709,6 +751,7 @@ The play resumes following a three-year lapse at the farmhouse David and Hester 
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Had All the Luck](https://en.wikipedia.org/wiki/The_Man_Who_Had_All_the_Luck) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-man-who-had-all-the-luck-12917): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

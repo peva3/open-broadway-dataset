@@ -114,6 +114,10 @@ people:
       role: "Lighting Design"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Ivor David Balding"
@@ -338,6 +342,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Jules Fisher |
+| Lighting Designer | Jules Fisher |
 | lighting designer | Jules Fisher |
 
 ## Producing and Management
@@ -415,4 +420,5 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Hand Is on the Gate](https://en.wikipedia.org/wiki/A_Hand_Is_on_the_Gate) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-hand-is-on-the-gate-3284): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

@@ -236,6 +236,10 @@ people:
       role: "Playwright"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "writing"
+      role: "Writer"
+      name: "William Shakespeare"
+      person_id: "111483"
     - department: "direction"
       role: "director"
       name: "Michael Benthall"
@@ -254,6 +258,14 @@ people:
       person_id: "23182"
     - department: "design"
       role: "Costume Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Designer"
       name: "Desmond Heeley"
       person_id: "23182"
   producers:
@@ -312,6 +324,9 @@ people:
     - role: "General Press Representative"
       name: "Martin Feinstein"
       person_id: "75249"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Laird"
+      person_id: "4741"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -465,7 +480,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Desmond Heeley |
+| Costume Designer | Desmond Heeley |
 | Scenic Design | Desmond Heeley |
+| Scenic Designer | Desmond Heeley |
 | scenic designer | Desmond Heeley |
 
 ## Producing and Management
@@ -479,7 +496,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Stage Manager | Wolfe Kaufman |
+| Assistant Stage Manager | Andrew Laird, Wolfe Kaufman |
 | Company Manager | Roy Parker |
 | General Manager | Douglas Morris |
 | General Manager for S. Hurok | Wolfe Kaufman |
@@ -546,3 +563,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/twelfth-night-broadway-theatre-vault-0000012296): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/twelfth-night-2724): opening-night credits, orchestra and understudies.

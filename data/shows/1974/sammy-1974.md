@@ -63,6 +63,10 @@ people:
       role: "Conductor"
       name: "George Rhodes"
       person_id: "39309"
+    - department: "music"
+      role: "Musical Conductor for Mr. Davis"
+      name: "George Rhodes"
+      person_id: "39309"
     - department: "direction"
       role: "Director"
       name: "Darrell Giddens"
@@ -96,6 +100,21 @@ people:
     - role: "General Press Representative"
       name: "Anne Obert Weinberg"
       person_id: "5892"
+    - role: "Production Manager"
+      name: "Walter Mason"
+      person_id: "109194"
+    - role: "Press Associate"
+      name: "Ellen Levene"
+      person_id: "29959"
+    - role: "Press Assistant"
+      name: "Anne Obert Weinberg"
+      person_id: "5892"
+    - role: "Advertising"
+      name: "Mike Mones"
+      person_id: "79621"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -203,6 +222,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | George Rhodes |
+| Musical Conductor for Mr. Davis | George Rhodes |
 | conductor | George Rhodes |
 
 ## Direction and Choreography
@@ -226,8 +246,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Company |
 | General Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
+| Press Assistant | Anne Obert Weinberg |
+| Press Associate | Ellen Levene |
 | Press Representative | Anne Obert Weinberg, Ellen Levene, Michael Alpert |
+| Production Manager | Walter Mason |
 | press representative | Anne Obert Weinberg |
 
 ## Orchestra
@@ -272,3 +296,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/sammy-3329): opening-night credits, orchestra and understudies.

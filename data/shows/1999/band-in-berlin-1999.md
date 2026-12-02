@@ -176,6 +176,10 @@ people:
       role: "bookwriter"
       name: "Susan Feldman"
       person_id: "102084"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Susan Feldman"
+      person_id: "102084"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jonathan Stuart Cerullo"
@@ -208,6 +212,22 @@ people:
       role: "Assistant Director"
       name: "Jonathan Cerullo"
       person_id: "pbp-jonathancerullo"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Feldman"
+      person_id: "102084"
+    - department: "direction"
+      role: "Director"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jonathan Stuart Cerullo"
+      person_id: "59206"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jonathan Stuart Cerullo"
+      person_id: "59206"
     - department: "design"
       role: "sound designer"
       name: "David Schnirman"
@@ -256,6 +276,26 @@ people:
       role: "Assistant Lighting Design"
       name: "Julie Seitel"
       person_id: "pbp-julieseitel"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jonathan Bixby"
+      person_id: "59098"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Gregory A Gale"
+      person_id: "41943"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kirk Bookman"
+      person_id: "63921"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Schnirman"
+      person_id: "22254"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -369,6 +409,15 @@ people:
     - role: "Advertising"
       name: "Grey Entertainment, Inc."
       person_id: "pbp-greyentertainmentinc"
+    - role: "General Manager"
+      name: "Robert V. Straus Productions"
+      person_id: "ibdbp-robertvstrausproductions"
+    - role: "Press Representative"
+      name: "James LL Morrison & Associates"
+      person_id: "ibdbp-jamesllmorrisonassociates"
+    - role: "Advertising"
+      name: "Jon Bierman"
+      person_id: "59010"
   orchestra:
     - instrument: "Keyboard Arrangements"
       performer: "Robert Wolinsky"
@@ -526,9 +575,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Director | Jonathan Cerullo |
+| Assistant Choreographer | Jonathan Stuart Cerullo |
+| Assistant Director | Jonathan Cerullo, Jonathan Stuart Cerullo |
 | Choreographer | Jonathan Cerullo, Patricia Birch |
 | Co-Director | Patricia Birch, Susan Feldman |
+| Director | Patricia Birch, Susan Feldman |
 | Staging | Patricia Birch |
 | assistant choreographer | Jonathan Stuart Cerullo |
 | director | Susan Feldman |
@@ -539,11 +590,15 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Lighting Design | Julie Seitel |
 | Costume Design | Gregory Gale, Jonathan Bixby |
+| Costume Designer | Gregory A Gale, Jonathan Bixby |
 | Florida Make-up Design | Ruth Pongstaphone |
 | Lighting Design | Kirk Bookman |
+| Lighting Designer | Kirk Bookman |
 | Media Designer | Richard Law |
 | NY Make-up Design | Bobby Miller, Melinda Kuhn |
+| Scenic Designer | Douglas W Schmidt |
 | Sound Design | David S. Schnirman |
+| Sound Designer | David Schnirman |
 | costume designer | Gregory A Gale |
 | lighting designer | Kirk Bookman |
 | sound designer | David Schnirman |
@@ -565,13 +620,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Grey Entertainment, Inc. |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
 | Casting | Johnson Liff Associates |
 | Company Manager | Ellen Rusconi |
-| General Manager | Robert V Straus |
+| General Manager | Robert V Straus, Robert V. Straus Productions |
 | General Press Representative | James LL Morrison |
 | Marketing | Pro-Marketing |
-| Press Representative | Candi Adams, James Morrison |
+| Press Representative | Candi Adams, James LL Morrison & Associates, James Morrison |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Debora F Porazzi |
 | advertising | Jon Bierman |
@@ -654,4 +709,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/band-in-berlin-6734): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

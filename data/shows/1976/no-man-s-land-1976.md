@@ -206,6 +206,12 @@ people:
     - role: "Advertising"
       name: "Hy Jacobs"
       person_id: "47829"
+    - role: "Production Stage Manager"
+      name: "Paul A Foley"
+      person_id: "87405"
+    - role: "Advertising"
+      name: "Lawrence Weiner And Associates"
+      person_id: "65401"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -426,10 +432,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -523,13 +529,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Hy Jacobs, Lawrence Weiner |
+| Advertising | Hy Jacobs, Lawrence Weiner, Lawrence Weiner And Associates |
 | Casting | Terry Fay |
 | Company Manager | Marshall Young |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
 | Production Manager | Martin McCallum |
-| Production Stage Manager | Paul Foley |
+| Production Stage Manager | Paul A Foley, Paul Foley |
 | Stage Manager | John Caulfield, M B Miller |
 | advertising | Hy Jacobs |
 | casting | Terry Fay |
@@ -601,5 +607,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Man's Land (play)](https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/no-mans-land-3871): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

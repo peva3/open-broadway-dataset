@@ -255,6 +255,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "John Hinckley, Balladeer, Giuseppe Zangara"
+      performer: "Brandon Wardell"
+      person_id: "12676"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -282,12 +288,28 @@ people:
       role: "Music Orchestrations"
       name: "Michael Starobin"
       person_id: "79203"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Michael Starobin"
+      person_id: "79203"
     - department: "writing"
       role: "source material (based on idea)"
       name: "Charles S. Gilbert Jr."
       person_id: "16933"
     - department: "writing"
       role: "bookwriter"
+      name: "John Weidman"
+      person_id: "58806"
+    - department: "writing"
+      role: "Book Writer"
       name: "John Weidman"
       person_id: "58806"
     - department: "direction"
@@ -354,6 +376,10 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
     - department: "design"
       role: "special effects designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -457,7 +483,7 @@ people:
     - department: "design"
       role: "Assistant Set Designer"
       name: "Todd Ivins"
-      person_id: "pbp-toddivins"
+      person_id: "ibdbp-toddivins"
     - department: "design"
       role: "Assistant Set Designer"
       name: "Daniel Meeker"
@@ -478,6 +504,62 @@ people:
       role: "Assistant Projection Designer"
       name: "Jacob Daniel Pinholster"
       person_id: "50867"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robert Brill"
+      person_id: "93798"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Elaine J McCarthy"
+      person_id: "28888"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Byrnes"
+      person_id: "pbp-michaelbyrnes"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Scott Davis"
+      person_id: "98954"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Projection Design"
+      name: "Jacob Daniel Pinholster"
+      person_id: "50867"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -485,6 +567,9 @@ people:
     - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -537,6 +622,15 @@ people:
     - role: "Advertising"
       name: "Eliran Murphy Group"
       person_id: "pbp-eliranmurphygroup"
+    - role: "Roundabout General Manager"
+      name: "Sydney Davolos"
+      person_id: "102532"
+    - role: "House Manager"
+      name: "LaConya Robinson"
+      person_id: "64466"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "oboe, english horn, piccolo, clarinet, alto sax"
       performer: "Andrew Shreeves"
@@ -1084,10 +1178,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1159,6 +1253,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Balladeer; Hinckley; Lee Harvey Oswald; Zangara | Brandon Sean Wardell | Understudy/Swing |
 | Charles Guiteau; John Wilkes Booth | James Clow | Understudy/Swing |
+| John Hinckley, Balladeer, Giuseppe Zangara | Brandon Wardell | Understudy/Swing |
 | Leon Czolgosz; Proprietor; Samuel Byck | Merwin Foard | Understudy/Swing |
 | Lynette "Squeaky'' Fromme | Kendra Kassebaum | Understudy/Swing |
 | Swing | Ken Krugman | Understudy/Swing |
@@ -1178,7 +1273,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Conductor | Nicholas Archer |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Michael Starobin |
+| Music orchestrated by | Michael Starobin |
 | Musical Director | Paul Gemignani |
 | lyricist | Stephen Sondheim |
 | musical director | Paul Gemignani |
@@ -1194,6 +1292,7 @@ No guest appearances recorded.
 | Roundabout Associate Artistic Director | Scott Ellis |
 | Roundabout Director Of Development | Jeffory Lawson |
 | Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
 | Roundabout Director of Casting | Jim Carnahan |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Executive Director of External Affairs | Julia C Levy |
@@ -1209,18 +1308,29 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Maiko Matsushima |
 | Assistant Costume Designer | Maiko Matsushima |
+| Assistant Lighting Design | Scott Davis |
 | Assistant Lighting Designer | Scott Davis |
+| Assistant Projection Design | Jacob Daniel Pinholster |
 | Assistant Projection Designer | Jacob Daniel Pinholster |
+| Assistant Scenic Design | Antje Ellermann, Jenny B Sawyers, Michael Byrnes |
 | Assistant Set Designer | Antje Ellermann, Daniel Meeker, Jenny Sawyers, Michael Byrnes, Todd Ivins |
+| Associate Sound Design | David Bullard |
 | Associate Sound Designer | David Bullard |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Hair Design | Tom Watson |
+| Hair and Wig Design by | Tom Watson |
 | Lead Assistant Set Designer | Tobin Ost |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Projection Design | Elaine J McCarthy |
+| Projection Designer | Elaine J McCarthy |
 | Scenic Design | Robert Brill |
+| Scenic Designer | Robert Brill |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | Wig Design | Tom Watson |
 | assistant costume designer | Maiko Matsushima |
 | assistant lighting designer | Scott Davis |
@@ -1240,7 +1350,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Roundabout Theatre Company |
+| Producer | Roundabout Theatre Company, The Roundabout Theatre Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -1251,9 +1361,10 @@ No guest appearances recorded.
 | Associate General Manager | Greg Backstrom |
 | Company Manager | Nichole Larson |
 | General Press Representative | Aperture Public Relations |
-| Press Representative | Adrian Bryan Brown, Jessica Johnson, Matt Polk |
+| House Manager | LaConya Robinson |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Jessica Johnson, Matt Polk |
 | Production Stage Manager | William Joseph Barnes |
-| Roundabout General Manager | Sydney Beers |
+| Roundabout General Manager | Sydney Beers, Sydney Davolos |
 | Stage Manager | Jon Krause |
 | associate general manager | Greg Backstrom |
 | company manager | Nichole Larson |
@@ -1386,6 +1497,7 @@ Fromme and Moore meet on a park bench and share a joint. …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Assassins (musical)](https://en.wikipedia.org/wiki/Assassins_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/assassins-studio-54-vault-0000004927): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/assassins-13580): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

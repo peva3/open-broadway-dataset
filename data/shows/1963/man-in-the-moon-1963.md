@@ -158,8 +158,20 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
     - department: "writing"
       role: "bookwriter"
+      name: "Arthur Burns"
+      person_id: "6887"
+    - department: "writing"
+      role: "Book Writer"
       name: "Arthur Burns"
       person_id: "6887"
     - department: "direction"
@@ -168,6 +180,10 @@ people:
       person_id: "39870"
     - department: "direction"
       role: "Staging"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Director"
       name: "Gerald Freedman"
       person_id: "39870"
   producers:
@@ -312,6 +328,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Jerry Bock |
+| Lyricist | Sheldon Harnick |
 | composer | Jerry Bock |
 | lyricist | Sheldon Harnick |
 | musical director | Alvy West |
@@ -320,6 +338,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gerald Freedman |
 | Staging | Gerald Freedman |
 | director (staging) | Gerald Freedman |
 
@@ -387,3 +406,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/man-in-the-moon-3002): opening-night credits, orchestra and understudies.

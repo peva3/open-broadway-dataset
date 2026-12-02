@@ -128,6 +128,18 @@ people:
       role: "Lighting Design"
       name: "Dennis Parichy"
       person_id: "23065"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia McGourty"
+      person_id: "87050"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -199,6 +211,18 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Production Stage Manager"
+      name: "Duane Mazey"
+      person_id: "25865"
+    - role: "Press Assistant"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
+    - role: "Casting Consultant"
+      name: "David Tochterman"
+      person_id: "22348"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -320,8 +344,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia McGourty |
+| Costume Designer | Patricia McGourty |
 | Lighting Design | Dennis Parichy |
+| Lighting Designer | Dennis Parichy |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | Patricia McGourty |
 | lighting designer | Dennis Parichy |
 | scenic designer | Douglas W Schmidt |
@@ -342,11 +369,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
+| Casting Consultant | David Tochterman |
 | General Manager | Sylrich Management |
 | General Press Representative | Milly Schoenbaum |
+| Press Assistant | Marc Routh |
 | Press Representative | Leo Stern |
-| Production Stage Manager | Duane F Mazey |
+| Production Stage Manager | Duane F Mazey, Duane Mazey |
 | Stage Manager | Warren Crane |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | David Tochterman |
@@ -401,3 +430,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/dancing-in-the-end-zone-4356): opening-night credits, orchestra and understudies.

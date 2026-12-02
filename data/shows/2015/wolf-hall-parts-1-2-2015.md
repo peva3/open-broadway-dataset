@@ -622,7 +622,7 @@ people:
       person_id: "pbp-thomasraynor"
     - role: "Press Representative"
       name: "Christopher Pineda"
-      person_id: "pbp-christopherpineda"
+      person_id: "ibdbp-christopherpineda"
     - role: "Advertising"
       name: "AKA"
       person_id: "pbp-aka"

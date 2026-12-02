@@ -440,7 +440,7 @@ people:
     - department: "music"
       role: "Musical Director"
       name: "Arthur Rubinstein"
-      person_id: "pbp-arthurrubinstein"
+      person_id: "ibdbp-arthurrubinstein"
     - department: "music"
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
@@ -448,9 +448,29 @@ people:
     - department: "music"
       role: "Incidental Music"
       name: "Arthur Rubinstein"
-      person_id: "pbp-arthurrubinstein"
+      person_id: "ibdbp-arthurrubinstein"
+    - department: "music"
+      role: "Composer"
+      name: "Larry Grossman"
+      person_id: "64709"
+    - department: "music"
+      role: "Lyricist"
+      name: "Hal Hackady"
+      person_id: "42895"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Arthur Rubinstein"
+      person_id: "ibdbp-arthurrubinstein"
     - department: "writing"
       role: "bookwriter"
+      name: "Sidney Michaels"
+      person_id: "100134"
+    - department: "writing"
+      role: "Book Writer"
       name: "Sidney Michaels"
       person_id: "100134"
     - department: "direction"
@@ -469,6 +489,10 @@ people:
       role: "Choreographer"
       name: "Onna White"
       person_id: "86080"
+    - department: "direction"
+      role: "Director"
+      name: "Peter H Hunt"
+      person_id: "89197"
     - department: "design"
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
@@ -487,6 +511,18 @@ people:
       person_id: "110069"
     - department: "design"
       role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Feder"
       person_id: "pbp-feder"
   producers:
@@ -820,10 +856,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -935,9 +971,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Larry Grossman |
 | Incidental Music | Arthur Rubinstein |
+| Incidental music by | Arthur Rubinstein |
+| Lyricist | Hal Hackady |
 | Music Orchestrations | Jonathan Tunick |
 | Musical Director | Arthur Rubinstein |
+| Orchestrator | Jonathan Tunick |
 | composer | Larry Grossman |
 | conductor | Larry Blank |
 | dance music arranger | Daniel Troob |
@@ -949,7 +989,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Choreographer | Onna White |
-| Director | Peter Hunt |
+| Director | Peter H Hunt, Peter Hunt |
 | choreographer | Onna White |
 | director | Peter H Hunt |
 
@@ -958,8 +998,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Willa Kim |
+| Costume Designer | Willa Kim |
 | Lighting Design | Feder |
+| Lighting Designer | Feder |
 | Scenic Design | Rouben Ter Arutunian |
+| Scenic Designer | Rouben Ter Arutunian |
 | costume designer | Willa Kim |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -1061,5 +1104,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Goodtime Charley](https://en.wikipedia.org/wiki/Goodtime_Charley) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/goodtime-charley-3728): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

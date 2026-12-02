@@ -184,6 +184,26 @@ people:
       role: "Make-Up Design"
       name: "Joe Cranzano"
       person_id: "56281"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
+    - department: "design"
+      role: "Hair Designer"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer"
       name: "Bill Wilson"
@@ -252,6 +272,12 @@ people:
     - role: "Advertising"
       name: "Lawrence Weiner And Associates"
       person_id: "65401"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Press Representative"
+      name: "Louise Weiner Ment"
+      person_id: "69656"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -379,10 +405,15 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair Design | J Roy Helland |
+| Hair Designer | J Roy Helland |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Make-Up Design | Joe Cranzano |
+| Make-up Designer | Joe Cranzano |
 | Scenic Design | David Jenkins |
+| Scenic Designer | David Jenkins |
 | costume designer | Ann Roth |
 | hair designer | J Roy Helland |
 | lighting designer | Ronald Wallace |
@@ -407,7 +438,7 @@ No music credits recorded.
 | General Manager | Ira Bernstein, Joseph Harris |
 | General Press Representative | Seymour Krawitz |
 | Press | Louise Weiner Ment |
-| Press Representative | Patricia Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | Franklin Keysar |
 | Stage Manager | Dan Hild |
 | advertising | Lawrence Weiner And Associates |
@@ -465,3 +496,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/strangers-3927): opening-night credits, orchestra and understudies.

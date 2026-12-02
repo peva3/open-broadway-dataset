@@ -129,6 +129,10 @@ people:
       role: "Playwright"
       name: "David Hare"
       person_id: "21818"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hare"
+      person_id: "21818"
     - department: "direction"
       role: "associate director"
       name: "BT McNicholl"
@@ -201,6 +205,30 @@ people:
       role: "Assistant Scenic Design"
       name: "Jeffrey Hinchee"
       person_id: "54304"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
   producers:
     - role: "producer"
       name: "Scott Rudin"
@@ -290,6 +318,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "Stage Manager"
+      name: "Thea Bradshaw Gillies"
+      person_id: "103964"
+    - role: "Press Representative"
+      name: "Barlow Hartman Public Relations"
+      person_id: "8447"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -534,11 +574,15 @@ No music credits recorded.
 | --- | --- |
 | Assistant Scenic Design | Jeffrey Hinchee |
 | Associate Costume Design | Michelle Matland |
-| Associate Lighting Design | Jen Schriever |
-| Associate Scenic Design | Orit Jacoby Carroll |
+| Associate Lighting Design | Jen Schriever, Jennifer Schriever |
+| Associate Scenic Design | Orit Carroll, Orit Jacoby Carroll |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | Scott Pask |
 | Sound Design | Christopher Cronin |
+| Sound Designer | Christopher Cronin |
 | assistant scenic designer | Jeffrey Hinchee |
 | associate costume designer | Michelle Matland |
 | associate lighting designer | Jennifer Schriever |
@@ -558,14 +602,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Daniel Swee |
 | Company Manager | Chris Morey |
-| General Manager | James Triner, Stuart Thompson |
-| Press Representative | Barlow Hartman, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
+| General Manager | James Triner, Stuart Thompson, Stuart Thompson Productions |
+| Press Representative | Barlow Hartman, Barlow Hartman Public Relations, Dennis Crowley, John Barlow, Michael Hartman, Ryan Ratelle |
 | Production Manager | Aurora Productions |
 | Production Stage Manager | James Harker |
-| Stage Manager | Thea Bradshaw Scott |
+| Stage Manager | Thea Bradshaw Gillies, Thea Bradshaw Scott |
 | UK Casting Consultant | Anne McNulty |
 | advertising | Inc. Spotco |
 | casting | Daniel Swee |
@@ -639,5 +683,6 @@ The play ends as Nadia is in conference with another student, Terri Scholes, cri
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Vertical Hour](https://en.wikipedia.org/wiki/The_Vertical_Hour) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-vertical-hour-442813): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

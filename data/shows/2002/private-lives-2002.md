@@ -92,11 +92,21 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Elyot Chase"
+      performer: "Mark Capri"
+      person_id: "74598"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Paddy Cunneen"
+      person_id: "86546"
+    - department: "music"
+      role: "Incidental music by"
       name: "Paddy Cunneen"
       person_id: "86546"
     - department: "writing"
@@ -167,6 +177,34 @@ people:
       role: "Associate Lighting Designer"
       name: "Bobby Harrell"
       person_id: "12287"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jenny Beavan"
+      person_id: "54641"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Emma Williams"
+      person_id: "pbp-emmawilliams"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Bobby Harrell"
+      person_id: "12287"
   producers:
     - role: "producer"
       name: "Frederick Zollo"
@@ -219,6 +257,12 @@ people:
     - role: "Associate Producer"
       name: "Ginger Montel"
       person_id: "40619"
+    - role: "Producer"
+      name: "Broccoli / Sine"
+      person_id: "ibdbp-broccolisine"
+    - role: "Producer"
+      name: "Triumph Entertainment Partners Ltd."
+      person_id: "ibdbp-triumphentertainmentpartnersltd"
   crew:
     - role: "general manager"
       name: "Abbie M Strassler"
@@ -265,6 +309,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Jim Brandeberry"
+      person_id: "55446"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Bill Evans +Associates"
+      person_id: "11121"
+    - role: "Casting"
+      name: "Binder Casting"
+      person_id: "ibdbp-bindercasting"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -655,10 +711,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -709,6 +765,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Amanda Prynne; Louise | Carolyn McCormick | Understudy/Swing |
+| Elyot Chase | Mark Capri | Understudy/Swing |
 | Victor Prynne | Don Stephenson | Understudy/Swing |
 
 ## Cast Replacements
@@ -725,6 +782,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Incidental music by | Paddy Cunneen |
 | composer (incidental music) | Paddy Cunneen |
 
 ## Direction and Choreography
@@ -740,13 +798,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Emma Williams |
 | Associate Costume Designer | Emma Williams |
+| Associate Lighting Design | Bobby Harrell |
 | Associate Lighting Designer | Bobby Harrell |
+| Associate Scenic Design | Michael Brown |
 | Associate Scenic Designer | Michael Brown |
 | Costume Design | Jenny Beavan |
+| Costume Designer | Jenny Beavan |
 | Lighting Design | Peter Mumford |
+| Lighting Designer | Peter Mumford |
 | Scenic Design | Tim Hatley |
+| Scenic Designer | Tim Hatley |
 | Sound Design | John Leonard |
+| Sound Designer | John Leonard |
 | costume designer | Jenny Beavan |
 | lighting designer | Peter Mumford |
 | scenic designer | Tim Hatley |
@@ -757,7 +822,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Ginger Montel |
-| Producer | Dana Broccoli, Duncan C Weldon, Emanuel Azenberg, Frederick Zollo, Ira Pittelman, James L Nederlander, James M Nederlander, Jeffrey A. Sine, Jeffrey Seller, Kevin McCollum, Nicholas Paleologos, Paul Elliott, Scott Nederlander, Triumph Entertainment Ltd. |
+| Producer | Broccoli / Sine, Dana Broccoli, Duncan C Weldon, Emanuel Azenberg, Frederick Zollo, Ira Pittelman, James L Nederlander, James M Nederlander, Jeffrey A. Sine, Jeffrey Seller, Kevin McCollum, Nicholas Paleologos, Paul Elliott, Scott Nederlander, Triumph Entertainment Ltd., Triumph Entertainment Partners Ltd. |
 | associate producer | Ginger Montel |
 | producer | Frederick Zollo |
 
@@ -765,13 +830,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate General Manager | Jim Brandeberry |
-| Casting | Jay Binder |
+| Casting | Binder Casting, Jay Binder |
 | Company Manager | Jim Brandeberry |
-| General Manager | Abbie M Strassler |
+| General Manager | Abbie M Strassler, Jim Brandeberry |
 | General Press Representative | Bill Evans &amp; Associates |
-| Press Representative | Jim Randolph |
+| Press Representative | Bill Evans +Associates, Jim Randolph |
 | Production Stage Manager | Bonnie Panson |
 | Stage Manager | Fredric H Orner |
 | advertising | Inc. Serino Coyne |
@@ -867,6 +932,7 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Private Lives](https://en.wikipedia.org/wiki/Private_Lives) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/private-lives-richard-rodgers-theatre-vault-0000003068): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/private-lives-13372): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

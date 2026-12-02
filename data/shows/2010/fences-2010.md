@@ -175,6 +175,10 @@ people:
       role: "Playwright"
       name: "August Wilson"
       person_id: "7678"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "director"
       name: "Kenny Leon"
@@ -283,6 +287,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "Aaron Parsekian"
       person_id: "494"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Jenny B Sawyers"
+      person_id: "54639"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Nick Borisjuk"
+      person_id: "84646"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Antje Ellermann"
+      person_id: "6288"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoki Lai"
+      person_id: "112282"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Parsekian"
+      person_id: "494"
   producers:
     - role: "associate producer"
       name: "Constanza Romero"
@@ -357,6 +413,24 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Stuart Thompson Productions"
+      person_id: "101875"
+    - role: "General Manager"
+      name: "David Turner"
+      person_id: "22366"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Narda E Alcorn"
+      person_id: "83700"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -778,10 +852,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -872,16 +946,27 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Aaron Parsekian |
 | Assistant Lighting Designer | Aaron Parsekian |
+| Assistant Scenic Design | Antje Ellermann, Yoki Lai |
 | Assistant Scenic Designer | Antje Ellermann, Yoki Lai |
+| Associate Costume Design | Katie Irish |
 | Associate Costume Designer | Katie Irish |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Scenic Design | Jenny B Sawyers |
 | Associate Scenic Designer | Jenny Sawyers |
+| Associate Sound Design | Nick Borisjuk |
 | Associate Sound Designer | Nick Borisjuk |
 | Costume Design | Constanza Romero |
+| Costume Designer | Constanza Romero |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
+| Scenic Designer | Santo Loquasto |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners, Nevin Steinberg |
 | Wig Design | Charles G LaPointe |
+| Wig Designer | Charles LaPointe |
 | assistant lighting designer | Aaron Parsekian |
 | assistant scenic designer | Yoki Lai |
 | associate costume designer | Katie Irish |
@@ -906,12 +991,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | Melcap Casting |
 | Company Manager | Chris Morey |
+| General Manager | David Turner, Stuart Thompson Productions |
+| General Press Representative | Boneau  Bryan Brown |
 | Marketing | Walk Tall Girl Productions |
 | Press Representative | Aperture Public Relations, Chris Boneau, Heath Schwartz, Kelly Guiod |
-| Production Stage Manager | Narda Alcorn |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Narda Alcorn, Narda E Alcorn |
 | Stage Manager | Michael P Zaleski |
 | advertising | Inc. Spotco |
 | casting | Melcap Casting |
@@ -1011,6 +1099,7 @@ Seven years later, Troy has died. Cory comes home for a visit from the military 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fences (play)](https://en.wikipedia.org/wiki/Fences_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/fences-cort-theatre-vault-0000003462): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/fences-485594): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

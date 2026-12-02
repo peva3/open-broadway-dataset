@@ -227,6 +227,42 @@ people:
       role: "Assistant Sound Designer"
       name: "Tony Smolenski IV"
       person_id: "105969"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Toni Barton"
+      person_id: "105784"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -307,6 +343,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Roy Gabay+Theatrical Management"
+      person_id: "96535"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Martine Sainvil"
+      person_id: "75400"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -487,16 +535,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Ben Stanton |
 | Assistant Lighting Designer | Ben Stanton |
+| Assistant Scenic Design | Toni Barton |
 | Assistant Scenic Designer | Toni Barton |
+| Assistant Sound Design | Tony Smolenski IV |
 | Assistant Sound Designer | Tony Smolenski IV |
 | Assistant Wardrobe Designer | Amanda Whidden |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair Design | Mitch Ely |
+| Hair Designer | Mitch Ely |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Mitch Ely |
+| Make-up Designer | Mitch Ely |
 | Scenic Design | David Gallo |
+| Scenic Designer | David Gallo |
 | Sound Design | Dan Moses Schreier |
+| Sound Designer | Dan Moses Schreier |
 | assistant lighting designer | Ben Stanton |
 | assistant scenic designer | Toni Barton |
 | assistant sound designer | Tony Smolenski IV |
@@ -519,12 +576,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Stage Manager | James Mountcastle |
 | Casting | Johnson Liff Associates |
 | Company Manager | William Cannon |
-| General Manager | Roy Gabay |
-| General Press Representative | Aperture Public Relations |
+| General Manager | Roy Gabay, Roy Gabay+Theatrical Management |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
+| Press Associate | Martine Sainvil |
 | Press Representative | Adrian Bryan Brown, Jackie Green, Martine Sainvil |
 | Production Manager | Larry Morley |
 | Production Stage Manager | David Hyslop |
@@ -595,4 +653,5 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Smell of the Kill](https://en.wikipedia.org/wiki/The_Smell_of_the_Kill) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-smell-of-the-kill-13333): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

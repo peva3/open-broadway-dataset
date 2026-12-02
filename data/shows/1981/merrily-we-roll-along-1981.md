@@ -318,6 +318,18 @@ people:
       role: "Music Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Sondheim"
+      person_id: "101404"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter"
       name: "George Furth"
@@ -326,6 +338,10 @@ people:
       role: "source material (based on play)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "writing"
+      role: "Book Writer"
+      name: "George Furth"
+      person_id: "38761"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -402,6 +418,30 @@ people:
       role: "Projection Consultant"
       name: "Westerfield / Quitt Productions, Ltd."
       person_id: "pbp-westerfieldquittproductionsltd"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Hersey"
+      person_id: "21841"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Allen"
+      person_id: "92466"
   producers:
     - role: "producer"
       name: "Martin Starger"
@@ -427,6 +467,9 @@ people:
     - role: "Associate Producer"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Lord Lew Grade"
+      person_id: "ibdbp-lordlewgrade"
   crew:
     - role: "advertising"
       name: "Ash  LeDonne"
@@ -476,6 +519,9 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Assistant Stage Manager"
+      name: "Steve Knox"
+      person_id: "ibdbp-steveknox"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -592,10 +638,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -691,7 +737,10 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Conductor | Les Scott, Tom Fay |
+| Composer | Stephen Sondheim |
+| Lyricist | Stephen Sondheim |
 | Music Orchestrations | Jonathan Tunick |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Paul Gemignani |
 | assistant conductor | Les Scott |
 | composer | Stephen Sondheim |
@@ -713,12 +762,18 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Judith Dolan |
+| Costume Designer | Judith Dolan |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Lighting Design | David Hersey |
+| Lighting Designer | David Hersey |
 | Make-Up Design | Richard Allen |
+| Make-up Designer | Richard Allen |
 | Projection Consultant | Westerfield / Quitt Productions, Ltd. |
 | Scenic Design | Eugene Lee |
+| Scenic Designer | Eugene Lee |
 | Sound Design | Jack Mann |
+| Sound Designer | Jack Mann |
 | costume designer | Judith Dolan |
 | lighting designer | David Hersey |
 | make-up designer | Richard Allen |
@@ -731,7 +786,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | Howard Haines, Ruth Mitchell |
-| Producer | Harold Prince, Lew Grade, Martin Starger, Robert Fryer |
+| Producer | Harold Prince, Lew Grade, Lord Lew Grade, Martin Starger, Robert Fryer |
 | associate producer | Ruth Mitchell |
 | producer | Martin Starger |
 
@@ -741,7 +796,7 @@ No guest appearances recorded.
 | --- | --- |
 | Advertising | Ash  LeDonne |
 | Assistant Company Manager | David Musselman |
-| Assistant Stage Manager | Brenna Krupa |
+| Assistant Stage Manager | Brenna Krupa, Steve Knox |
 | Casting | Joanna Merlin |
 | General Manager | Howard Haines |
 | Press Representative | Mary Bryant |
@@ -816,5 +871,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merrily We Roll Along (musical)](https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/merrily-we-roll-along-alvin-theatre-vault-0000000877): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/merrily-we-roll-along-4144): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

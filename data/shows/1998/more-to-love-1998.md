@@ -144,6 +144,22 @@ people:
       role: "Assistant Sound Design"
       name: "Rafe Carlotto"
       person_id: "pbp-rafecarlotto"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Michael Lincoln"
+      person_id: "78902"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Peter J Fitzgerald"
+      person_id: "89241"
   producers:
     - role: "producer"
       name: "Jim Russek"
@@ -178,6 +194,24 @@ people:
     - role: "Co-Producer"
       name: "Karen Moss"
       person_id: "pbp-karenmoss"
+    - role: "Producer"
+      name: "Jim Russek"
+      person_id: "55545"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Bob Cuillo"
+      person_id: "pbp-bobcuillo"
+    - role: "Producer"
+      name: "Alvin Moss"
+      person_id: "pbp-alvinmoss"
+    - role: "Producer"
+      name: "Karen Moss"
+      person_id: "pbp-karenmoss"
+    - role: "Producer"
+      name: "Fred H. Krones"
+      person_id: "pbp-fredhkrones"
   crew:
     - role: "press representative"
       name: "Cromarty and Company"
@@ -233,6 +267,9 @@ people:
     - role: "Advertising"
       name: "Russek Advertising"
       person_id: "96911"
+    - role: "Press Representative"
+      name: "Cromarty and Company"
+      person_id: "20059"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -373,9 +410,13 @@ No music credits recorded.
 | Assistant Sound Design | Rafe Carlotto |
 | Associate Scenic Design | Lauren Halpern |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design Consultant | David H Lawrence |
 | Lighting Design | Michael Lincoln |
+| Lighting Designer | Michael Lincoln |
+| Scenic Designer | David Gallo |
 | Sound Design | Peter Fitzgerald |
+| Sound Designer | Peter J Fitzgerald |
 | costume designer | Ann Hould Ward |
 | lighting designer | Michael Lincoln |
 | scenic designer | David Gallo |
@@ -387,7 +428,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Bob Cuillo |
 | Co-Producer | Alvin Moss, Dede Harris, Fred H. Krones, Karen Moss |
-| Producer | Gary Grant, James Russek, Mark Balsam, Mitchell Maxwell, Victoria Maxwell |
+| Producer | Alvin Moss, Bob Cuillo, Dede Harris, Fred H. Krones, Gary Grant, James Russek, Jim Russek, Karen Moss, Mark Balsam, Mitchell Maxwell, Victoria Maxwell |
 | producer | Jim Russek |
 
 ## Stage Crew
@@ -400,7 +441,7 @@ No music credits recorded.
 | Company Manager | Nick Kaledin |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Peter Cromarty |
-| Press Representative | Alice Cromarty, Peter Cromarty, Philip Thurston |
+| Press Representative | Alice Cromarty, Cromarty and Company, Peter Cromarty, Philip Thurston |
 | Production Stage Manager | Robert Mark Kalfin |
 | Stage Manager | Dana Williams |
 | casting | Jay Binder |
@@ -470,4 +511,5 @@ Flags: `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/more-to-love-4874): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

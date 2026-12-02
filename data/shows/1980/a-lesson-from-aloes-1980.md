@@ -141,6 +141,18 @@ people:
       role: "Lighting Design"
       name: "William Armstrong"
       person_id: "110189"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael H Yeargan"
+      person_id: "78740"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William Armstrong"
+      person_id: "110189"
   producers:
     - role: "executive producer"
       name: "Ashton Springer"
@@ -301,10 +313,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -382,8 +394,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Susan Hilferty |
+| Costume Designer | Susan Hilferty |
 | Lighting Design | William Armstrong |
+| Lighting Designer | William Armstrong |
 | Scenic Design | Michael Yeargan |
+| Scenic Designer | Michael H Yeargan |
 | costume designer | Susan Hilferty |
 | lighting designer | William Armstrong |
 | scenic designer | Michael H Yeargan |
@@ -470,5 +485,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Lesson from Aloes](https://en.wikipedia.org/wiki/A_Lesson_from_Aloes) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-lesson-from-aloes-4078): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

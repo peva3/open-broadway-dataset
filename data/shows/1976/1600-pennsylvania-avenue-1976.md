@@ -606,6 +606,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Seena"
+      performer: "Louise Heath"
+      person_id: "69476"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -637,6 +643,26 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
     - department: "direction"
       role: "choreographer (co-choreographer)"
       name: "Gilbert Moses"
@@ -669,6 +695,26 @@ people:
       role: "Assistant Choreographer"
       name: "Renee Rose"
       person_id: "92224"
+    - department: "direction"
+      role: "Director"
+      name: "Gilbert Moses"
+      person_id: "40493"
+    - department: "direction"
+      role: "Director"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Gilbert Moses"
+      person_id: "40493"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Terry Fay"
+      person_id: "103537"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -687,6 +733,18 @@ people:
       person_id: "58098"
     - department: "design"
       role: "Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John McClure"
+      person_id: "58098"
+    - department: "design"
+      role: "Hair Designer"
       name: "Werner Sherer"
       person_id: "109731"
   producers:
@@ -711,6 +769,9 @@ people:
     - role: "Associate Producer"
       name: "Ambergris Corporation"
       person_id: "4230"
+    - role: "Associate Producer"
+      name: "Alan Jay Lerner Productions, Inc."
+      person_id: "ibdbp-alanjaylernerproductionsinc"
   crew:
     - role: "casting"
       name: "Doris Blum"
@@ -763,6 +824,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -954,6 +1021,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Little Lud | Karl M Horton | Understudy/Swing |
 | Lud | J Edwards Adams | Understudy/Swing |
+| Seena | Louise Heath | Understudy/Swing |
 | Seena | Luise Heath | Understudy/Swing |
 | Swing | Leah Randolph | Understudy/Swing |
 | Swing | Martial Roumain | Understudy/Swing |
@@ -972,7 +1040,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Leonard Bernstein |
+| Lyricist | Alan Jay Lerner |
 | Music Orchestrations | Sid Ramin |
+| Music orchestrated by | Hershy Kay, Sid Ramin |
 | Musical Director | Roland Gagnon |
 | Orchestrator | Hershy Kay |
 | composer | Leonard Bernstein |
@@ -985,8 +1056,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Renee Rose |
+| Casting Director | Terry Fay |
+| Choreographer | George Faison, Gilbert Moses |
 | Co-Choreographer | George Faison, Gilbert Moses |
 | Co-Director | George Faison, Gilbert Moses |
+| Director | George Faison, Gilbert Moses |
 | assistant choreographer | Renee Rose |
 | casting director | Terry Fay |
 | choreographer (co-choreographer) | Gilbert Moses |
@@ -996,8 +1070,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Hair Design | Werner Sherer |
+| Hair Designer | Werner Sherer |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Sound Design | John McClure |
+| Sound Designer | John McClure |
 | hair designer | Werner Sherer |
 | lighting designer | Tharon Musser |
 
@@ -1005,7 +1082,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Associate Producer | Alan Jay Lerner, Ambergris Corporation |
+| Associate Producer | Alan Jay Lerner, Alan Jay Lerner Productions, Inc., Ambergris Corporation |
 | Producer | Robert Whitehead, Roger L Stevens |
 | associate producer | Ambergris Corporation |
 | producer | Robert Whitehead |
@@ -1015,11 +1092,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Mones, The Blaine Thompson Agency |
 | Casting | Doris Blum, Terry Fay |
 | Company Manager | James Walsh |
 | General Manager | Oscar E Olesen |
 | General Press Representative | Seymour Krawitz |
+| Production Stage Manager | William Dodds |
 | Stage Manager | Marnel Sumner, Michael Turque, William Dodds |
 | advertising | Mike Mones |
 | casting | Doris Blum |
@@ -1095,4 +1173,5 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [1600 Pennsylvania Avenue (musical)](https://en.wikipedia.org/wiki/1600_Pennsylvania_Avenue_%28musical%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/1600-pennsylvania-avenue-3837): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

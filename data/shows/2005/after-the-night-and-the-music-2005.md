@@ -137,6 +137,10 @@ people:
       role: "Playwright"
       name: "Elaine May"
       person_id: "28908"
+    - department: "writing"
+      role: "Writer"
+      name: "Elaine May"
+      person_id: "28908"
     - department: "direction"
       role: "mtc director of marketing"
       name: "Debra A Waxman"
@@ -209,6 +213,10 @@ people:
       role: "MTC Director of Artistic Production"
       name: "Michael Bush"
       person_id: "78508"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra A Waxman"
+      person_id: "22722"
     - department: "design"
       role: "associate scenic designer"
       name: "Eric Renschler"
@@ -279,6 +287,42 @@ people:
       person_id: "51919"
     - department: "design"
       role: "Assistant Sound Designer"
+      name: "Jeremy Lee"
+      person_id: "54741"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshi Tanokura"
+      person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "James Milkey"
+      person_id: "51919"
+    - department: "design"
+      role: "Assistant Sound Design"
       name: "Jeremy Lee"
       person_id: "54741"
   producers:
@@ -363,13 +407,31 @@ people:
       person_id: "491"
     - role: "Press Representative"
       name: "Erika Creagh"
-      person_id: "pbp-erikacreagh"
+      person_id: "ibdbp-erikacreagh"
     - role: "Marketing Consultant"
       name: "TMG - The Marketing Group"
       person_id: "pbp-tmgthemarketinggroup"
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "General Manager"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Marketing Consultants"
+      name: "The Marketing Group"
+      person_id: "ibdbp-themarketinggroup"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Associate"
+      name: "Jim Byk"
+      person_id: "55452"
+    - role: "Press Associate"
+      name: "Aaron Meier"
+      person_id: "491"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -558,7 +620,7 @@ No guest appearances recorded.
 | MTC Director of Artistic Operations | Mandy Greenfield |
 | MTC Director of Artistic Production | Michael Bush |
 | MTC Director of Development | Jennifer Zaslow |
-| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Director of Marketing | Debra A Waxman, Debra Waxman Pilla |
 | assistant choreographer | Sara Brians |
 | assistant director | Jeremy Lewit |
 | choreographer | Randy Skinner |
@@ -572,16 +634,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Tracy Christensen |
 | Assistant Costume Designer | Tracy Christensen |
+| Assistant Lighting Design | James Milkey |
 | Assistant Lighting Designer | James Milkey |
+| Assistant Scenic Design | Yoshi Tanokura |
 | Assistant Scenic Designer | Yoshinori Tanokura |
+| Assistant Sound Design | Jeremy Lee |
 | Assistant Sound Designer | Jeremy Lee |
+| Associate Scenic Design | Eric Renschler |
 | Associate Scenic Designer | Eric Renschler |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Original Music and Sound Design | John Gromada |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Wig Design | Paul Huntley |
+| Wig Designer | Paul Huntley |
 | assistant costume designer | Tracy Christensen |
 | assistant lighting designer | James Milkey |
 | assistant sound designer | Jeremy Lee |
@@ -604,14 +675,17 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Casting | David Caparelliotis, Nancy Piccione |
 | Company Manager | Denise Cooper |
+| General Manager | Harold Wolpert |
 | General Press Representative | Aperture Public Relations |
 | MTC General Manager | Florie Seery |
 | MTC Production Manager | Ryan McMahon |
 | Marketing Consultant | TMG - The Marketing Group |
-| Press Representative | Aaron Meier, Chris Boneau, Erika Creagh, Jim Byk |
+| Marketing Consultants | The Marketing Group |
+| Press Associate | Aaron Meier, Jim Byk |
+| Press Representative | Aaron Meier, Boneau  Bryan Brown, Chris Boneau, Erika Creagh, Jim Byk |
 | Production Stage Manager | Roy Harris |
 | Stage Manager | Denise Yaney |
 | advertising | Inc. Spotco |
@@ -700,4 +774,5 @@ In Swing Time, Mitzi and her husband Darryl are preparing for the imminent arriv
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After the Night and the Music](https://en.wikipedia.org/wiki/After_the_Night_and_the_Music) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/after-the-night-and-the-music-383009): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

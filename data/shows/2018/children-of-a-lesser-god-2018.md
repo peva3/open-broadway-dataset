@@ -143,6 +143,10 @@ people:
       role: "Playwright"
       name: "Mark Medoff"
       person_id: "74728"
+    - department: "writing"
+      role: "Writer"
+      name: "Mark Medoff"
+      person_id: "74728"
     - department: "direction"
       role: "producer (executive director, roundabout theatre company)"
       name: "Julia C Levy"
@@ -227,6 +231,50 @@ people:
       role: "Assistant Sound Designer"
       name: "Ben Truppin-Brown"
       person_id: "pbp-bentruppinbrown"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Dede Ayite"
+      person_id: "22756"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Mike Baldassari"
+      person_id: "79566"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Erica Hemminger"
+      person_id: "31299"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Gertjan Houben"
+      person_id: "pbp-gertjanhouben"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Janie Bullard"
+      person_id: "pbp-janiebullard"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Brandon McNeel"
+      person_id: "pbp-brandonmcneel"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Christina Cocchiara"
+      person_id: "pbp-christinacocchiara"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Ben Truppin-Brown"
+      person_id: "pbp-bentruppinbrown"
   producers:
     - role: "associate producer"
       name: "Sandy Block"
@@ -294,6 +342,21 @@ people:
     - role: "Originating Producer"
       name: "Berkshire Theatre Festival"
       person_id: "pbp-berkshiretheatrefestival"
+    - role: "Producer"
+      name: "Craig Haffner & Sherry Wright"
+      person_id: "ibdbp-craighaffnersherrywright"
+    - role: "Producer"
+      name: "Albert Nocciolino/Independent Presenters Network"
+      person_id: "ibdbp-albertnocciolinoindependentpresentersnetwork"
+    - role: "Producer"
+      name: "Blue Fog Productions"
+      person_id: "ibdbp-bluefogproductions"
+    - role: "Producer"
+      name: "Steve & Paula Reynolds"
+      person_id: "ibdbp-stevepaulareynolds"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "general manager"
       name: "RCI Theatricals"
@@ -337,6 +400,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Website & Interactive Marketing"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -585,10 +660,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -674,16 +749,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Christina Cocchiara |
 | Assistant Costume Designer | Christina Cocchiara |
+| Assistant Scenic Design | Brandon McNeel, Grace Laubacher |
 | Assistant Scenic Designer | Brandon McNeel, Grace Laubacher |
+| Assistant Sound Design | Ben Truppin-Brown |
 | Assistant Sound Designer | Ben Truppin-Brown |
+| Associate Lighting Design | Gertjan Houben |
 | Associate Lighting Designer | Gertjan Houben |
+| Associate Scenic Design | Erica Hemminger |
 | Associate Scenic Designer | Erica Hemminger |
+| Associate Sound Design | Janie Bullard |
 | Associate Sound Designer | Janie Bullard |
 | Costume Design | Dede Ayite |
+| Costume Designer | Dede Ayite |
 | Lighting Design | Mike Baldassari |
+| Lighting Designer | Mike Baldassari |
 | Scenic Design | Derek McLane |
+| Scenic Designer | Derek McLane |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
 | costume designer | Dede Ayite |
 | lighting designer | Mike Baldassari |
 | set designer | Derek McLane |
@@ -695,7 +780,7 @@ No music credits recorded.
 | Associate Producer | Sandy Block |
 | Executive Producer | Roundabout Theatre Company, Tamar Climan |
 | Originating Producer | Berkshire Theatre Festival |
-| Producer | Blue Frog Productions, Haffner-Wright Theatricals, Hal Luftig, Independent Presenters Network/Albert Nocciolino, James L Nederlander, Jhett Tolentino, LHC Theatrical Development, Nyle DiMarco, Rodney Rigby, Steve &amp; Paula Reynolds, Suzanne L. Niedland, The Shubert Organization, Yasuhiro Kawana |
+| Producer | Albert Nocciolino/Independent Presenters Network, Blue Fog Productions, Blue Frog Productions, Craig Haffner & Sherry Wright, Haffner-Wright Theatricals, Hal Luftig, Independent Presenters Network/Albert Nocciolino, James L Nederlander, Jhett Tolentino, LHC Theatrical Development, Nyle DiMarco, Rodney Rigby, Roundabout Theatre Company, Steve & Paula Reynolds, Steve &amp; Paula Reynolds, Suzanne L. Niedland, The Shubert Organization, Yasuhiro Kawana |
 | associate producer | Sandy Block |
 | executive producer | Tamar Climan |
 | producer | Sherry Wright |
@@ -706,15 +791,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Kimberly Jack |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
 | General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Collin Yarusso, Haley DeLuca, Rick Miramontez |
+| Press Representative | Aaron Meier, Collin Yarusso, DKC/O&M, Haley DeLuca, Rick Miramontez |
+| Production Manager | Aurora Productions |
 | Production Stage Manager | Cambra Overend |
 | Stage Manager | Kamra A. Jacobs |
+| Website & Interactive Marketing | SPOTCo, Inc. |
 | casting | Telsey + Company |
 | general manager | RCI Theatricals |
 
@@ -789,6 +876,7 @@ A unconventional speech therapist who works at a school for the deaf attempts to
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Children of a Lesser God (play)](https://en.wikipedia.org/wiki/Children_of_a_Lesser_God_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/children-of-a-lesser-god-515596): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

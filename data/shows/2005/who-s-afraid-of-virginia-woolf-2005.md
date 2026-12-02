@@ -129,6 +129,10 @@ people:
       role: "Playwright"
       name: "Edward Albee"
       person_id: "27657"
+    - department: "writing"
+      role: "Writer"
+      name: "Edward Albee"
+      person_id: "27657"
     - department: "direction"
       role: "director"
       name: "Anthony Page"
@@ -145,6 +149,10 @@ people:
       role: "Director"
       name: "Anthony Page"
       person_id: "6228"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Christina Huschle"
+      person_id: "17863"
     - department: "design"
       role: "associate scenic designer"
       name: "Eric Renschler"
@@ -201,6 +209,26 @@ people:
       role: "Associate Sound Design"
       name: "Michael Creason"
       person_id: "78555"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
   producers:
     - role: "executive producer"
       name: "Joey Parnes"
@@ -232,6 +260,9 @@ people:
     - role: "Producer"
       name: "Nick Simunek"
       person_id: "84714"
+    - role: "Producer"
+      name: "Elizabeth Ireland McCann"
+      person_id: "29623"
   crew:
     - role: "stage manager"
       name: "Allison Sommers"
@@ -287,6 +318,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Press Representative"
+      name: "Shirley+Herz+Associates"
+      person_id: "99919"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -667,6 +704,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Christina Huschle |
 | Director | Anthony Page |
 | assistant to the director | Christina Huschle |
 | director | Anthony Page |
@@ -678,11 +716,16 @@ No music credits recorded.
 | --- | --- |
 | Associate Costume Design | MaryAnn D Smith |
 | Associate Lighting Design | Mick Smith |
+| Associate Scenic Design | Eric Renschler |
 | Associate Sound Design | Michael Creason |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | John Lee Beatty |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Mark Bennett |
+| Sound Designer | Mark Bennett |
 | associate costume designer | MaryAnn D Smith |
 | associate lighting designer | Mick Smith |
 | associate scenic designer | Eric Renschler |
@@ -696,7 +739,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Executive Producer | Joey Parnes |
-| Producer | Daryl Roth, Elizabeth I McCann, James L Nederlander, Nick Simunek, Roger Berlind, Scott Rudin, Terry Allen Kramer |
+| Producer | Daryl Roth, Elizabeth I McCann, Elizabeth Ireland McCann, James L Nederlander, Nick Simunek, Roger Berlind, Scott Rudin, Terry Allen Kramer |
 | executive producer | Joey Parnes |
 | producer | Nick Simunek |
 
@@ -704,14 +747,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Associate General Manager | Elizabeth M Blitzer |
 | Casting | Jack Bowdan, Jay Binder, Laura Stanczyk |
 | Company Manager | Elizabeth M Blitzer |
 | General Manager | Joey Parnes |
 | General Press Representative | Shirley+Herz+Associates |
 | Marketing | HHC Marketing |
-| Press Representative | Sam Rudy |
+| Press Representative | Sam Rudy, Shirley+Herz+Associates |
 | Production Stage Manager | Susie Cordon |
 | Stage Manager | Allison Sommers |
 | advertising | Inc. Spotco |
@@ -800,5 +843,6 @@ In …
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/whos-afraid-of-virginia-woolf-longacre-theatre-vault-0000006852): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/whos-afraid-of-virginia-woolf-384288): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

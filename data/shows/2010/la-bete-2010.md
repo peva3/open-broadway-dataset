@@ -180,6 +180,10 @@ people:
       role: "Playwright"
       name: "David Hirson"
       person_id: "21850"
+    - department: "writing"
+      role: "Writer"
+      name: "David Hirson"
+      person_id: "21850"
     - department: "direction"
       role: "associate director"
       name: "Beatrice Terry"
@@ -280,6 +284,46 @@ people:
       role: "Assistant Sound Designer"
       name: "Josh Liebert"
       person_id: "60312"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Campbell Young"
+      person_id: "14109"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Barry Doss"
+      person_id: "8525"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Ted Mather"
+      person_id: "103246"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Chris Cronin"
+      person_id: "17689"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Josh Liebert"
+      person_id: "60312"
   producers:
     - role: "producer"
       name: "Bud Martin"
@@ -317,6 +361,15 @@ people:
     - role: "Producer"
       name: "Stephanie P. McClelland/Hagemann-Rosenthal"
       person_id: "pbp-stephaniepmcclellandhagemannrosenthal"
+    - role: "Producer"
+      name: "Scott Landis & Sonia Friedman Productions"
+      person_id: "ibdbp-scottlandissoniafriedmanproductions"
+    - role: "Producer"
+      name: "Robert G Bartner / Norman Tulchin"
+      person_id: "ibdbp-robertgbartnernormantulchin"
+    - role: "Producer"
+      name: "Stephanie P. McClelland / Hageman-Rosenthal"
+      person_id: "ibdbp-stephaniepmcclellandhagemanrosenthal"
   crew:
     - role: "marketing"
       name: "Anne Rippey"
@@ -387,6 +440,18 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "US Casting"
+      name: "Jim Carnahan C.S.A."
+      person_id: "55455"
+    - role: "U.K. Casting"
+      name: "Lisa Makin"
+      person_id: "68023"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Press Representative"
+      name: "The Hartman Group"
+      person_id: "103794"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -568,10 +633,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -663,16 +728,26 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Scenic Designer | Ben Davies, James Humphrey |
+| Assistant Sound Design | Josh Liebert |
 | Assistant Sound Designer | Josh Liebert |
+| Associate Costume Design | Barry Doss |
 | Associate Costume Designer | Barry Doss |
+| Associate Lighting Design | Ted Mather |
 | Associate Lighting Designer | Ted Mather |
+| Associate Scenic Design | Nancy Thun |
 | Associate Scenic Designer | Nancy Thun |
+| Associate Sound Design | Chris Cronin |
 | Associate Sound Designer | Christopher Cronin |
 | Costume Design | Mark Thompson |
+| Costume Designer | Mark Thompson |
 | Hair Design | Campbell Young Associates |
+| Hair and Wig Design by | Campbell Young |
 | Lighting Design | Hugh Vanstone |
+| Lighting Designer | Hugh Vanstone |
 | Make-Up Design | Campbell Young Associates |
+| Scenic Designer | Mark Thompson |
 | Sound Design | Simon Baker |
+| Sound Designer | Simon Baker |
 | associate costume designer | Barry Doss |
 | associate lighting designer | Ted Mather |
 | associate scenic designer | Nancy Thun |
@@ -686,7 +761,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Bob Boyett/Tim Levy, Bud Martin, Dan Frishwasser, Max Cooper, Philip Morgaman/Frankie J. Grande, Roger Berlind, Roy Furman, Scott Landis &amp; Sonia Friedman Productions, Stephanie P. McClelland/Hagemann-Rosenthal, TulchinBartner Productions |
+| Producer | Bob Boyett/Tim Levy, Bud Martin, Dan Frishwasser, Max Cooper, Philip Morgaman/Frankie J. Grande, Robert G Bartner / Norman Tulchin, Roger Berlind, Roy Furman, Scott Landis & Sonia Friedman Productions, Scott Landis &amp; Sonia Friedman Productions, Stephanie P. McClelland / Hageman-Rosenthal, Stephanie P. McClelland/Hagemann-Rosenthal, TulchinBartner Productions |
 | producer | Bud Martin |
 | producer (in association with) | Richard Winkler |
 
@@ -694,15 +769,16 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Company Manager | John E Gendron |
 | General Press Representative | The Hartman Group |
 | Marketing | Anne Rippey, Type A Marketing |
-| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, The Hartman Group |
 | Production Stage Manager | Ira Mont |
 | Stage Manager | Matthew Lacey |
+| U.K. Casting | Lisa Makin |
 | UK Casting | Lisa Makin |
-| US Casting | Jim Carnahan |
+| US Casting | Jim Carnahan, Jim Carnahan C.S.A. |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan |
 | casting (uk) | Lisa Makin |
@@ -788,6 +864,7 @@ A vulgar street performer and a high-minded playwright compete for favors in the
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Bête (play)](https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/la-bete-music-box-theatre-vault-0000013664): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/la-bete-488113): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

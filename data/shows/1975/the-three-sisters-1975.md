@@ -330,6 +330,22 @@ people:
       role: "Hair Designer"
       name: "John D Quaglia"
       person_id: "57215"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Designer"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Designer"
+      name: "John Quaglia"
+      person_id: "58371"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -377,6 +393,12 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "Production Stage Manager"
+      name: "Howard Crampton Smith"
+      person_id: "47384"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -536,9 +558,12 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | John David Ridge |
-| Hair Designer | John D Quaglia |
+| Costume Designer | John David Ridge |
+| Hair Designer | John D Quaglia, John Quaglia |
 | Lighting Design | David F Segal |
+| Lighting Designer | David F Segal |
 | Scenic Design | Douglas W Schmidt |
+| Scenic Designer | Douglas W Schmidt |
 | costume designer | John David Ridge |
 | hair designer | John Quaglia |
 | lighting designer | David F Segal |
@@ -555,10 +580,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | Jo Mayer |
 | Company Manager | Manny Kladitis |
 | General Press Representative | Gifford / Wallace, Inc. |
+| Production Stage Manager | Howard Crampton Smith |
 | Stage Manager | Howard Crampton Smith, Sam Clester |
 | advertising | Michael DeLuise |
 | assistant stage manager | Jo Mayer |
@@ -612,3 +638,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/the-three-sisters-harkness-theatre-vault-0000011908): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-three-sisters-3768): opening-night credits, orchestra and understudies.

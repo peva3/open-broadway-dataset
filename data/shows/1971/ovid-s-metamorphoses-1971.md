@@ -147,6 +147,14 @@ people:
       role: "lyricist"
       name: "Arnold Weinstein"
       person_id: "6753"
+    - department: "music"
+      role: "Composer"
+      name: "The True Brethren (Camp, Grinage, Pickford, Ross)"
+      person_id: "ibdbp-thetruebrethrencampgrinagepickfordross"
+    - department: "music"
+      role: "Lyricist"
+      name: "Arnold Weinstein"
+      person_id: "6753"
     - department: "writing"
       role: "Book Adaptation"
       name: "Arnold Weinstein"
@@ -183,6 +191,18 @@ people:
       role: "Lighting Design"
       name: "H R Poindexter"
       person_id: "42697"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Trittipo"
+      person_id: "52231"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "H R Poindexter"
+      person_id: "42697"
   producers:
     - role: "producer (in association with)"
       name: "The Shubert Organization"
@@ -193,6 +213,9 @@ people:
     - role: "Producer"
       name: "Zev Buffman"
       person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Zev Bufman"
+      person_id: "112585"
   crew:
     - role: "press representative"
       name: "John Springer"
@@ -365,6 +388,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | The True Brethren (Camp, Grinage, Pickford, Ross) |
+| Lyricist | Arnold Weinstein |
 | composer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lyricist | Arnold Weinstein |
 
@@ -380,8 +405,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | H R Poindexter |
+| Lighting Designer | H R Poindexter |
 | Scenic Design | James Trittipo |
+| Scenic Designer | James Trittipo |
 | costume designer | Noel Taylor |
 | lighting designer | H R Poindexter |
 | scenic designer | James Trittipo |
@@ -390,7 +418,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Zev Buffman |
+| Producer | Zev Buffman, Zev Bufman |
 | producer | Zev Bufman |
 | producer (in association with) | The Shubert Organization |
 
@@ -459,4 +487,5 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/ovids-metamorphoses-12501): opening-night credits, orchestra and understudies.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

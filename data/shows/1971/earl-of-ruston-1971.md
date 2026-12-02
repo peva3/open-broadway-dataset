@@ -171,6 +171,26 @@ people:
       role: "bookwriter/lyricist"
       name: "Ragan Courtney"
       person_id: "90960"
+    - department: "music"
+      role: "Lyricist"
+      name: "CC Courtney"
+      person_id: "13891"
+    - department: "music"
+      role: "Lyricist"
+      name: "Ragan Courtney"
+      person_id: "90960"
+    - department: "music"
+      role: "Composer"
+      name: "Peter Link"
+      person_id: "89299"
+    - department: "writing"
+      role: "Book Writer"
+      name: "CC Courtney"
+      person_id: "13891"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Ragan Courtney"
+      person_id: "90960"
     - department: "direction"
       role: "director"
       name: "CC Courtney"
@@ -189,6 +209,14 @@ people:
       person_id: "84161"
     - department: "design"
       role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
   producers:
@@ -250,6 +278,12 @@ people:
     - role: "Advertising"
       name: "Mike Monas"
       person_id: "pbp-mikemonas"
+    - role: "Press Representative"
+      name: "Maria Pucci"
+      person_id: "73141"
+    - role: "Advertising"
+      name: "Blaine Thompson"
+      person_id: "11690"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -369,6 +403,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Peter Link |
+| Lyricist | CC Courtney, Ragan Courtney |
 | bookwriter/lyricist | Ragan Courtney |
 | composer | Peter Link |
 | lyricist | CC Courtney |
@@ -385,7 +421,9 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Neil Peter Jampolis |
+| Lighting Designer | Neil Peter Jampolis |
 | Scenic Design | Neil Peter Jampolis |
+| Scenic Designer | Neil Peter Jampolis |
 | lighting designer | Neil Peter Jampolis |
 
 ## Producing and Management
@@ -399,11 +437,11 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Mike Monas, The Blaine Thompson Agency |
+| Advertising | Blaine Thompson, Mike Monas, The Blaine Thompson Agency |
 | Assistant Stage Manager | Errol Courtney |
 | Company Manager | R. Tyler Gatchell, Jr. |
 | General Manager | Jose Véga |
-| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci |
+| Press Representative | Betty Lee Hunt, Harriett Trachtenberg, Henry Luhrman, Maria Cristina Pucci, Maria Pucci |
 | Production Manager | Martin Herzer |
 | Production Stage Manager | Alvarez Kelly |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -457,3 +495,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/earl-of-ruston-3603): opening-night credits, orchestra and understudies.

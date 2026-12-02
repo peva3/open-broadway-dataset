@@ -270,6 +270,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Mr. Maraczek"
+      performer: "Peter Johl"
+      person_id: "89252"
+      covers: null
+      start: null
+      end: null
+    - character: "Amalia Balash"
+      performer: "Teri Bibb"
+      person_id: "pbp-teribibb"
+      covers: null
+      start: null
+      end: null
+    - character: "Georg Nowack"
+      performer: "James Clow"
+      person_id: "51338"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -333,6 +351,26 @@ people:
       role: "Adapted Orchestrations"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Composer"
+      name: "Jerry Bock"
+      person_id: "54890"
+    - department: "music"
+      role: "Lyricist"
+      name: "Sheldon Harnick"
+      person_id: "99680"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Frank Matosich, Jr."
+      person_id: "pbp-frankmatosichjr"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Orchestrations for \"A Romantic Atmosphere\" by"
+      name: "David Krane"
+      person_id: "21932"
     - department: "writing"
       role: "bookwriter"
       name: "Joe Masteroff"
@@ -341,6 +379,10 @@ people:
       role: "source material (based on play)"
       name: "Miklos Laszlo"
       person_id: "79675"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Joe Masteroff"
+      person_id: "56412"
     - department: "direction"
       role: "roundabout director of marketing"
       name: "David B Steffen"
@@ -393,6 +435,14 @@ people:
       role: "Roundabout Founding Director"
       name: "Gene Feist"
       person_id: "37932"
+    - department: "direction"
+      role: "Roundabout Marketing Director"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Padraic Lillis"
+      person_id: "86554"
     - department: "design"
       role: "assistant lighting designer"
       name: "Amy Appleyard"
@@ -477,6 +527,30 @@ people:
       role: "Assistant Lighting Design"
       name: "Amy Appleyard"
       person_id: "4332"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Charles"
+      person_id: "21614"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "David H Lawrence"
+      person_id: "21808"
   producers:
     - role: "producer (original production)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -505,6 +579,9 @@ people:
     - role: "Original Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
+    - role: "Producer"
+      name: "The Roundabout Theatre Company"
+      person_id: "ibdbp-theroundabouttheatrecompany"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -572,6 +649,9 @@ people:
     - role: "Marketing Consultant"
       name: "Margery Singer"
       person_id: "72795"
+    - role: "General Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra:
     - instrument: "violin"
       performer: "Alexander Vselensky"
@@ -628,6 +708,10 @@ people:
     - instrument: "Violin"
       performer: "Sasha Vselensky"
       person_id: "98857"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bob Renino"
+      person_id: "12127"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1235,10 +1319,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1309,11 +1393,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Amalia Balash | Teri Bibb | Understudy/Swing |
 | Arpad Laszlo | Joey McKneely | Understudy/Swing |
+| Georg Nowack | James Clow | Understudy/Swing |
 | Georg Nowack; Steven Kodaly | Peter Boynton | Understudy/Swing |
 | Headwaiter | Bill Badolato | Understudy/Swing |
 | Ilona Ritter | Kristi Lynes | Understudy/Swing |
 | Ladislav Sipos | Nick Corley | Understudy/Swing |
+| Mr. Maraczek | Peter Johl | Understudy/Swing |
 | Swing | Mason Roberts | Understudy/Swing |
 | Swing; Amalia Balash | Mary Illes | Understudy/Swing |
 
@@ -1342,10 +1429,14 @@ No guest appearances recorded.
 | Additional Dance Music | David Loud |
 | Additional Vocal Arrangements | David Loud |
 | Associate Conductor | Todd Ellison |
+| Composer | Jerry Bock |
 | Conductor | David Loud |
+| Lyricist | Sheldon Harnick |
 | Music Orchestrator | Don Walker, Frank Matosich, Jr. |
+| Music orchestrated by | Don Walker, Frank Matosich, Jr. |
 | Musical Director | David Loud |
 | Orchestrations for "A Romantic Atmosphere" | David Krane |
+| Orchestrations for "A Romantic Atmosphere" by | David Krane |
 | associate conductor | Todd Ellison |
 | composer | Jerry Bock |
 | composer (dance music (additional)) | David Loud |
@@ -1358,12 +1449,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Kathleen Marshall |
+| Assistant to the Director | Padraic Lillis |
 | Director | Scott Ellis |
 | Musical Staging | Rob Marshall |
 | Roundabout Artistic Director | Todd Haimes |
 | Roundabout Director of Marketing | David B Steffen |
 | Roundabout Director of Planning and Development | Julia C Levy |
 | Roundabout Founding Director | Gene Feist |
+| Roundabout Marketing Director | David B Steffen |
 | assistant choreographer | Kathleen Marshall |
 | assistant to the director | Padraic Lillis |
 | choreographer (musical staging) | Rob Marshall |
@@ -1380,10 +1473,15 @@ No guest appearances recorded.
 | Assistant to the Set Designer | Joanie Schlafer |
 | Associate Scenic Design | Ann Waugh |
 | Costume Design | David Charles, Jane Greenwood |
+| Costume Designer | David Charles, Jane Greenwood |
 | Hair and Wig Design | David H Lawrence |
+| Hair and Wig Design by | David H Lawrence |
 | Lighting Design | Peter Kaczorowski |
+| Lighting Designer | Peter Kaczorowski |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Tony Meola |
+| Sound Designer | Tony Meola |
 | assistant lighting designer | Amy Appleyard |
 | assistant to the costume designer | David Brooks |
 | assistant to the set designer | Joanie Schlafer |
@@ -1401,7 +1499,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Nick Scandalios |
 | Original Producer | Roundabout Theatre Company |
-| Producer | Elliot Martin, James M Nederlander, Roundabout Theatre Company |
+| Producer | Elliot Martin, James M Nederlander, Roundabout Theatre Company, The Roundabout Theatre Company |
 | associate producer | Nick Scandalios |
 | producer | James M Nederlander |
 | producer (in association with) | Herbert Wasserman |
@@ -1415,7 +1513,7 @@ No guest appearances recorded.
 | Casting | McCorkleCole Casting |
 | Company Manager | Erich Hamner |
 | General Manager | Niko Companies, Ltd. |
-| General Press Representative | Aperture Public Relations |
+| General Press Representative | Aperture Public Relations, Boneau  Bryan Brown |
 | Marketing Consultant | Margery Singer |
 | Production Manager | Jeremiah J Harris |
 | Production Stage Manager | Kathy J Faul |
@@ -1437,7 +1535,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Bass | Robert Renino |
+| Bass | Bob Renino, Robert Renino |
 | Cello | Diane Barere |
 | Percussion | Bruce Doctor |
 | Trumpet | Phil Granger |
@@ -1540,6 +1638,7 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/she-loves-me-4570): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

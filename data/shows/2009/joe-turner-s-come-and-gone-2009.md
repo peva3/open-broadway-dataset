@@ -206,12 +206,20 @@ people:
       role: "composer (original music)"
       name: "Taj Mahal"
       person_id: "102941"
+    - department: "music"
+      role: "Composer"
+      name: "Taj Mahal"
+      person_id: "102941"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
       person_id: "7678"
     - department: "writing"
       role: "Playwright"
+      name: "August Wilson"
+      person_id: "7678"
+    - department: "writing"
+      role: "Writer"
       name: "August Wilson"
       person_id: "7678"
     - department: "direction"
@@ -350,6 +358,42 @@ people:
       role: "Assistant Sound Design"
       name: "Ashley Hanson"
       person_id: "7479"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leon Rothenberg"
+      person_id: "66264"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
+    - department: "design"
+      role: "Hair and Make-Up Design"
+      name: "Jon Carter"
+      person_id: "59015"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -424,6 +468,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Adam Siegel"
+      person_id: "824"
+    - role: "Stage Manager"
+      name: "Narda E Alcorn"
+      person_id: "83700"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Press Associate"
+      name: "Barbara Carroll"
+      person_id: "8167"
+    - role: "LCT Dir. of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - role: "LCT Dir. of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -650,10 +718,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -733,6 +801,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Composer | Taj Mahal |
 | composer (original music) | Taj Mahal |
 
 ## Direction and Choreography
@@ -758,14 +827,20 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Costume Design | David Newell, Nicole Moody |
 | Assistant Lighting Design | Rebecca Eichorn |
-| Assistant Sound Design | Ashley Hanson |
-| Associate Lighting Design | Jen Schriever |
+| Assistant Sound Design | Ashley Hanson, David Thomas |
+| Associate Lighting Design | Jen Schriever, Jennifer Schriever |
+| Associate Scenic Design | Mikiko Suzuki MacAdams |
 | Associate Sound Design | David Thomas |
 | Costume Design | Catherine Zuber |
+| Costume Designer | Catherine Zuber |
 | Hair Design | Jon Carter |
+| Hair and Make-Up Design | Jon Carter |
 | Lighting Design | Brian MacDevitt |
+| Lighting Designer | Brian MacDevitt |
 | Make-up Design | Jon Carter |
+| Scenic Designer | Michael Yeargan |
 | Sound Design | Leon Rothenberg, Scott Lehrer |
+| Sound Designer | Leon Rothenberg, Scott Lehrer |
 | assistant costume designer | David Newell |
 | assistant lighting designer | Rebecca Eichorn |
 | assistant sound designer | "iii" David Thomas |
@@ -790,16 +865,22 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Assistant Stage Manager | Michael P Zaleski |
 | Company Manager | Matthew Markoff |
+| General Manager | Adam Siegel |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | LCT Associate General Manager | Jessica Niebanck |
 | LCT Associate Production Manager | Paul Smithyman |
+| LCT Dir. of Casting | Daniel Swee |
+| LCT Dir. of Marketing | Linda Mason Ross |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
-| Stage Manager | Narda Alcorn |
+| Press Associate | Barbara Carroll |
+| Production Manager | Jeff Hamlin |
+| Stage Manager | Narda Alcorn, Narda E Alcorn |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Michael P Zaleski |
 | associate general manager | Jessica Niebanck |
@@ -887,6 +968,7 @@ Set in Pittsburgh in 1911 during a pivotal era of migration and transformation, 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/joe-turners-come-and-gone-belasco-theatre-vault-0000010748): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/joe-turners-come-and-gone-482347): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

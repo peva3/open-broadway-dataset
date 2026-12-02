@@ -132,6 +132,18 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Louise"
+      performer: "Saundra McClain"
+      person_id: "98879"
+      covers: null
+      start: null
+      end: null
+    - character: "Louise"
+      performer: "Gammy L. Singer"
+      person_id: "ibdbp-gammylsinger"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,6 +155,10 @@ people:
       role: "Musical Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "music"
+      role: "Musical Director"
+      name: "Dwight Andrews"
+      person_id: "25966"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
@@ -155,6 +171,14 @@ people:
       role: "Originally Presented at National Playwright's Conference of"
       name: "The Eugene O'Neill Memorial Theatre Center"
       person_id: "pbp-theeugeneoneillmemorialtheatrecenter"
+    - department: "writing"
+      role: "Originally presented at National Playwright's Conference of"
+      name: "The Eugene O'Neill Theatre Center"
+      person_id: "ibdbp-theeugeneoneilltheatrecenter"
+    - department: "writing"
+      role: "Writer"
+      name: "August Wilson"
+      person_id: "7678"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -171,6 +195,10 @@ people:
       role: "Fight Director"
       name: "Anthony DeStefanis"
       person_id: "pbp-anthonydestefanis"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Pamela Sheree Booker"
+      person_id: "86683"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -215,6 +243,22 @@ people:
       role: "Assistant to Sound Designer"
       name: "JR Conklin"
       person_id: "49976"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Bradley"
+      person_id: "98937"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Tom Clark"
+      person_id: "105334"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -249,6 +293,12 @@ people:
     - role: "Producer"
       name: "Jujamcyn Theaters"
       person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
+      person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
+    - role: "Executive Producer"
+      name: "Benjamin Mordecai"
+      person_id: "9428"
   crew:
     - role: "press representative"
       name: "Boneau  Bryan Brown"
@@ -304,6 +354,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -790,10 +846,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -850,6 +906,8 @@ Roles are alphabetical; the source does not preserve billing order.
 | Canewell; Floyd Barton | W Allen Taylor | Understudy/Swing |
 | Canewell; Floyd Barton; Red Carter | Jerome Preston Bates | Understudy/Swing |
 | Hedley; Red Carter | Lou Ferguson | Understudy/Swing |
+| Louise | Saundra McClain | Understudy/Swing |
+| Louise | Gammy L. Singer | Understudy/Swing |
 | Ruby; Vera | Tracey Copeland | Understudy/Swing |
 
 ## Cast Replacements
@@ -864,7 +922,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Musical Director | Dwight D Andrews |
+| Musical Director | Dwight Andrews, Dwight D Andrews |
 | musical director | Dwight Andrews |
 
 ## Direction and Choreography
@@ -872,6 +930,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Director | Lloyd Richards |
+| Director of Marketing | Pamela Sheree Booker |
 | Fight Director | Anthony DeStefanis |
 | director | Lloyd Richards |
 | director of marketing | Pamela Sheree Booker |
@@ -884,9 +943,13 @@ No guest appearances recorded.
 | Assistant to Lighting Designer | Allen Hahn |
 | Assistant to Sound Designer | JR Conklin |
 | Costume Design | Constanza Romero |
+| Costume Designer | Constanza Romero |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Scenic Design | Scott Bradley |
+| Scenic Designer | Scott Bradley |
 | Sound Design | Tom Clark |
+| Sound Designer | Tom Clark |
 | costume designer | Constanza Romero |
 | lighting designer | Christopher Akerlind |
 | scenic designer | Scott Bradley |
@@ -896,7 +959,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Benjamin Mordecai, Center Theatre Group, Herb Alpert, Jujamcyn Theaters, Margo Lion, Paramount Pictures Corporation, Sageworks, Scott Rudin |
+| Executive Producer | Benjamin Mordecai |
+| Producer | Benjamin Mordecai, Center Theatre Group, Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director), Herb Alpert, Jujamcyn Theaters, Margo Lion, Paramount Pictures Corporation, Sageworks, Scott Rudin |
 | executive producer | Benjamin Mordecai |
 | producer | Scott Rudin |
 | producer (in association with) | Theatre |
@@ -905,12 +969,12 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Meg Simon |
 | General Manager | Marshall B Purdy |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Pamela Sheree Booker |
-| Press Representative | Andy Shearer, Bob Fennell, Chris Boneau, Stephen Pitalo, Susanne Tighe |
+| Press Representative | Andy Shearer, Bob Fennell, Boneau  Bryan Brown, Chris Boneau, Stephen Pitalo, Susanne Tighe |
 | Production Stage Manager | Jane E Neufeld |
 | Stage Manager | Narda Alcorn |
 | advertising | Inc. Serino Coyne |
@@ -1014,6 +1078,7 @@ Hedley delivers a long monologue about his father, recounting how he once beat H
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seven Guitars](https://en.wikipedia.org/wiki/Seven_Guitars) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/seven-guitars-4271): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

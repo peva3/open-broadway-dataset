@@ -102,6 +102,18 @@ people:
       role: "Lighting Design"
       name: "Ronald Wallace"
       person_id: "95820"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer (co-producer)"
       name: "Icarus Productions"
@@ -121,6 +133,12 @@ people:
     - role: "Co-Producer"
       name: "Cronyn Company"
       person_id: "pbp-cronyncompany"
+    - role: "Producer"
+      name: "Icarus Productions"
+      person_id: "47976"
+    - role: "Producer"
+      name: "The Cronyn Company"
+      person_id: "ibdbp-thecronyncompany"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -152,6 +170,15 @@ people:
     - role: "Advertising"
       name: "The Blaine Thompson Agency"
       person_id: "pbp-theblainethompsonagency"
+    - role: "General Manager"
+      name: "McCann & Nugent Productions, Inc."
+      person_id: "ibdbp-mccannnugentproductionsinc"
+    - role: "Press Representative"
+      name: "David A Powers"
+      person_id: "21469"
+    - role: "Advertising"
+      name: "The Blaine Thompson Company"
+      person_id: "ibdbp-theblainethompsoncompany"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -374,10 +401,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -447,8 +474,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Bill Walker |
+| Costume Designer | Bill Walker |
 | Lighting Design | Ronald Wallace |
+| Lighting Designer | Ronald Wallace |
 | Scenic Design | David Mitchell |
+| Scenic Designer | David Mitchell |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | David Mitchell |
@@ -458,18 +488,18 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Cronyn Company, Icarus Productions |
-| Producer | Hume Cronyn, Mike Nichols, The Shubert Organization |
+| Producer | Hume Cronyn, Icarus Productions, Mike Nichols, The Cronyn Company, The Shubert Organization |
 | producer (co-producer) | Icarus Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Blaine Thompson Agency |
+| Advertising | The Blaine Thompson Agency, The Blaine Thompson Company |
 | Assistant Stage Manager | William Chance |
 | Company Manager | James Mennen |
-| General Manager | McCann &amp; Nugent Productions, Inc. |
-| Press Representative | David Powers |
+| General Manager | McCann & Nugent Productions, Inc., McCann &amp; Nugent Productions, Inc. |
+| Press Representative | David A Powers, David Powers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | assistant stage manager | William Chance |
 | company manager | James Mennen |
@@ -541,5 +571,6 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-gin-game-john-golden-theatre-vault-0000008410): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com/broadway-production/the-gin-game-4017): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -121,12 +121,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Juliet Lapin"
+      performer: "Susan Kelechi Watson"
+      person_id: "ibdbp-susankelechiwatson"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sadie"
+      performer: "Nancy Franklin"
+      person_id: "83484"
+      covers: null
+      start: null
+      end: null
+    - character: "Juliet Lapin"
+      performer: "Phyllis Johnson"
+      person_id: "90059"
+      covers: null
+      start: null
+      end: null
+    - character: "Bess Lapin, Elaine"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Thad Lapin"
+      performer: "Terrence Riordan"
+      person_id: "103496"
+      covers: null
+      start: null
+      end: null
+    - character: "Bill Lapin"
+      performer: "James Seol"
+      person_id: "52143"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeffrey Lapin"
+      performer: "Ray Virta"
+      person_id: "91643"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "writing"
       role: "playwright"
+      name: "Richard Greenberg"
+      person_id: "92776"
+    - department: "writing"
+      role: "Writer"
       name: "Richard Greenberg"
       person_id: "92776"
     - department: "direction"
@@ -149,6 +196,26 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development / Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
     - department: "design"
       role: "assistant lighting designer"
       name: "Aaron Spivey"
@@ -169,8 +236,47 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Original Music and Sound Design by"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Yoshi Tanokura"
+      person_id: "ibdbp-yoshitanokura"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -195,6 +301,36 @@ people:
     - role: "roundabout general manager"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Roundabout General Manager"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - role: "General Manager"
+      name: "Nichole Larson"
+      person_id: "84633"
+    - role: "Company Manager"
+      name: "Denys Baker"
+      person_id: "23102"
+    - role: "Production Stage Manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "Stage Manager"
+      name: "Amy Patricia Stern"
+      person_id: "4414"
+    - role: "Casting"
+      name: "Mele Nagler"
+      person_id: "78071"
+    - role: "Casting"
+      name: "Joanne DeNaut"
+      person_id: "pbp-joannedenaut"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
+    - role: "Press Representative"
+      name: "Joe Perrotta"
+      person_id: "56464"
+    - role: "Advertising"
+      name: "The Eliran Murphy Group, Ltd."
+      person_id: "ibdbp-theeliranmurphygroupltd"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -290,11 +426,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -356,6 +490,7 @@ No pre-Broadway engagement recorded.
 | Jeffrey Lapin | Richard Thomas |
 | Juliet Lapin | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Juliet Lapin | Phyllis Johnson |
+| Juliet Lapin | Susan Kelechi Watson |
 | Sadie | Ann Guilbert |
 | Sadie | Nancy Franklin |
 | Thad Lapin | Terrence Riordan |
@@ -365,7 +500,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bess Lapin, Elaine | Charlotte Maier | Understudy/Swing |
+| Bill Lapin | James Seol | Understudy/Swing |
+| Jeffrey Lapin | Ray Virta | Understudy/Swing |
+| Juliet Lapin | Phyllis Johnson | Understudy/Swing |
+| Sadie | Nancy Franklin | Understudy/Swing |
+| Thad Lapin | Terrence Riordan | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -383,6 +525,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Mark Schneider |
+| Director | Doug Hughes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development / Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
 | assistant director | Mark Schneider |
 | director | Doug Hughes |
 | roundabout associate artistic director | Scott Ellis |
@@ -393,6 +540,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell |
+| Assistant Lighting Design | Aaron Spivey |
+| Assistant Scenic Design | Eric Renschler, Yoshi Tanokura |
+| Associate Sound Design | Jill Bc Du Boff |
+| Costume Designer | Catherine Zuber |
+| Lighting Designer | Peter Kaczorowski |
+| Original Music and Sound Design by | David Van+Tieghem |
+| Scenic Designer | John Lee Beatty |
 | assistant lighting designer | Aaron Spivey |
 | costume designer | Catherine Zuber |
 | lighting designer | Peter Kaczorowski |
@@ -403,12 +558,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Roundabout Theatre Company |
 | producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Eliran Murphy Group, Ltd. |
+| Casting | Joanne DeNaut, Mele Nagler |
+| Company Manager | Denys Baker |
+| General Manager | Nichole Larson |
+| Press Representative | Boneau  Bryan Brown, Joe Perrotta |
+| Production Stage Manager | Leslie C Lyter |
+| Roundabout General Manager | Sydney Beers |
+| Stage Manager | Amy Patricia Stern |
 | casting | Mele Nagler |
 | company manager | Denys Baker |
 | general manager | Nichole Larson |
@@ -462,16 +626,14 @@ Cookbook author Bess Lapin and her husband Jeffrey live in the Hamptons with the
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
-
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Naked Girl on the Appian Way](https://en.wikipedia.org/wiki/A_Naked_Girl_on_the_Appian_Way) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-naked-girl-on-the-appian-way-397636): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

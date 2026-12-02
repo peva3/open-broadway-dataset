@@ -136,6 +136,10 @@ people:
       role: "Playwright"
       name: "David Mamet"
       person_id: "22027"
+    - department: "writing"
+      role: "Writer"
+      name: "David Mamet"
+      person_id: "22027"
     - department: "direction"
       role: "director"
       name: "Joe Mantello"
@@ -208,6 +212,30 @@ people:
       role: "Assistant Costume Design"
       name: "Bobby Tilley"
       person_id: "12345"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Laura Bauer"
+      person_id: "64853"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip Rosenberg"
+      person_id: "89833"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Orit Carroll"
+      person_id: "ibdbp-oritcarroll"
   producers:
     - role: "producer"
       name: "Barry Weisbord"
@@ -266,6 +294,12 @@ people:
     - role: "Assistant Producer"
       name: "Noah Himmelstein"
       person_id: "85057"
+    - role: "Producer"
+      name: "Barbara and Buddy Freitag"
+      person_id: "ibdbp-barbaraandbuddyfreitag"
+    - role: "Producer"
+      name: "Jamie deRoy/Ted Snowdon"
+      person_id: "ibdbp-jamiederoytedsnowdon"
   crew:
     - role: "casting"
       name: "Inc. Bernard Telsey Casting"
@@ -324,6 +358,30 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Press Representative"
+      name: "Jeffrey Richards Associates"
+      person_id: "54339"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Website Design/Internet Marketing"
+      name: "Situation Marketing"
+      person_id: "100363"
+    - role: "Website Design/Internet Marketing"
+      name: "Damian Bazadona"
+      person_id: "ibdbp-damianbazadona"
+    - role: "Website Design/Internet Marketing"
+      name: "Chris Powers"
+      person_id: "17759"
+    - role: "Website Design/Internet Marketing"
+      name: "Lisa Donnelly"
+      person_id: "ibdbp-lisadonnelly"
+    - role: "Press Associate"
+      name: "Irene Gandy"
+      person_id: "48451"
+    - role: "Press Associate"
+      name: "Elon Rutberg"
+      person_id: "30211"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -576,10 +634,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -662,12 +720,16 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Costume Design | Bobby Tilley |
-| Associate Lighting Design | Philip S Rosenberg |
+| Assistant Scenic Design | Jeffrey Hinchee, Orit Carroll |
+| Associate Lighting Design | Philip Rosenberg, Philip S Rosenberg |
 | Costume Design | Laura Bauer |
+| Costume Designer | Laura Bauer |
 | Ladies' Wigs | Paul Huntley |
 | Lighting Design | Paul Gallo |
+| Lighting Designer | Paul Gallo |
 | Men's Wigs | Martial Corneville |
 | Scenic Design | Scott Pask |
+| Scenic Designer | Scott Pask |
 | assistant costume designer | Bobby Tilley |
 | assistant scenic designer | Jeffrey Hinchee |
 | associate lighting designer | Philip S Rosenberg |
@@ -681,7 +743,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Producer | Noah Himmelstein |
-| Producer | Barbara &amp; Buddy Freitag, Bat-Barry Productions, Ergo Entertainment, Harold Thau, JAM Theatricals, JK Productions, James Fuld Jr., Jamie deRoy, Jeffrey Richards, Jerry Frankel, Michael Cohl, Michael Filerman, Ronald Frankel, Roy Furman, Ted Snowdon, Wendy Federman |
+| Producer | Barbara &amp; Buddy Freitag, Barbara and Buddy Freitag, Bat-Barry Productions, Ergo Entertainment, Harold Thau, JAM Theatricals, JK Productions, James Fuld Jr., Jamie deRoy, Jamie deRoy/Ted Snowdon, Jeffrey Richards, Jerry Frankel, Michael Cohl, Michael Filerman, Ronald Frankel, Roy Furman, Ted Snowdon, Wendy Federman |
 | assistant producer | Noah Himmelstein |
 | producer | Barry Weisbord |
 
@@ -689,15 +751,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Telsey + Company |
 | Company Manager | Bruce Klinger |
 | General Manager | RichardsCliman Inc |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing | TMG - The Marketing Group |
+| Press Associate | Elon Rutberg, Irene Gandy |
+| Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Jill Cordle |
 | Stage Manager | Neil Krasnow |
-| Website Design/Internet Marketing | Situation Interactive |
+| Website Design/Internet Marketing | Chris Powers, Damian Bazadona, Lisa Donnelly, Situation Interactive, Situation Marketing |
 | advertising | Inc. Serino Coyne |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Bruce Klinger |
@@ -773,6 +837,7 @@ No plot summary recorded.
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [November (play)](https://en.wikipedia.org/wiki/November_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/november-467154): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

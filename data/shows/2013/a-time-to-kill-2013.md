@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "DeWayne Looney a deputy"
+      performer: "Jeffery M Bender"
+      person_id: "54261"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Lucien Wilbanks"
       performer: "Philip Kerr"
@@ -223,6 +230,12 @@ people:
     - character: "Rodeheaver; Pete Willard"
       performer: "Jeffrey M. Bender"
       person_id: "pbp-jeffreymbender"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Wilbert Rodeheaver, Pete Willard"
+      performer: "Jeffery M Bender"
+      person_id: "54261"
       covers: null
       start: null
       end: null
@@ -341,6 +354,58 @@ people:
       role: "Assistant Lighting Designer"
       name: "Jamie Roderick"
       person_id: "pbp-jamieroderick"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Lindsay Jones"
+      person_id: "67855"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Jeff Sugg"
+      person_id: "54232"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Ashley Ryan"
+      person_id: "7489"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "David Burke"
+      person_id: "21573"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Cory Pattak"
+      person_id: "19858"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Will Pickens"
+      person_id: "110030"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Daniel Vatsky"
+      person_id: "21086"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Vicki Davis"
+      person_id: "107096"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jamie Roderick"
+      person_id: "pbp-jamieroderick"
   producers:
     - role: "producer"
       name: "Sara Beth Zivitz"
@@ -396,6 +461,36 @@ people:
     - role: "Co-Producer"
       name: "Sara Beth Zivitz"
       person_id: "98604"
+    - role: "Producer"
+      name: "Jonathan Mann"
+      person_id: "59166"
+    - role: "Producer"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Square+1+Theatrics"
+      person_id: "100717"
+    - role: "Producer"
+      name: "Judith Ann Abrams/Jayne Sherman"
+      person_id: "ibdbp-judithannabramsjaynesherman"
+    - role: "Producer"
+      name: "David Bryant/Rock Candy Productions"
+      person_id: "ibdbp-davidbryantrockcandyproductions"
+    - role: "Producer"
+      name: "Bryan K.L. Byrd III/The Storyline Project"
+      person_id: "ibdbp-bryanklbyrdiiithestorylineproject"
+    - role: "Producer"
+      name: "Mary Beth Dale/Avram Freedberg"
+      person_id: "ibdbp-marybethdaleavramfreedberg"
+    - role: "Producer"
+      name: "Elliot Masie/Sara Beth Zivitz"
+      person_id: "ibdbp-elliotmasiesarabethzivitz"
+    - role: "Producer"
+      name: "Philip Meissner/Slosberg Productions"
+      person_id: "ibdbp-philipmeissnerslosbergproductions"
   crew:
     - role: "Production Stage Manager"
       name: "James Latus"
@@ -422,6 +517,21 @@ people:
       name: "Scott Braun"
       person_id: "pbp-scottbraun"
     - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "101 Productions, Ltd."
+      person_id: "pbp-101productionsltd"
+    - role: "Casting"
+      name: "Tara Rubin Casting"
+      person_id: "103089"
+    - role: "Press Representative"
+      name: "O+M Co"
+      person_id: "85596"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra: []
@@ -550,6 +660,7 @@ No pre-Broadway engagement recorded.
 | Court Reporter | Tijuana Ricks |
 | Court Reporter; Deputy Nesbitt | Tijuana T. Ricks |
 | Deputy Looney | Jeffrey M. Bender |
+| DeWayne Looney a deputy | Jeffery M Bender |
 | Drew Tyndale | John Procaccino |
 | Drew Tyndale/W.T. Bass | John Procaccino |
 | Ellen Roark | Ashley Williams |
@@ -574,6 +685,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Carl Lee Hailey; Ozzie Walls; Deputy Looney | Morocco Omari | Understudy/Swing |
+| Dr. Wilbert Rodeheaver, Pete Willard | Jeffery M Bender | Understudy/Swing |
 | Ellen Roark; Court Reporter | Brenna Palughi | Understudy/Swing |
 | Gwen Hailey | Tijuana T. Ricks | Understudy/Swing |
 | Jake Brigance | Dashiell Eaves | Understudy/Swing |
@@ -608,21 +720,34 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jamie Roderick |
 | Assistant Lighting Designer | Jamie Roderick |
+| Assistant Scenic Design | Vicki Davis |
 | Assistant Scenic Designer | Vicki Davis |
 | Assistant to the Costume Designer | Claire Aquila |
 | Assistant to the Scenic Designer | William Moser |
+| Associate Costume Design | David Burke |
 | Associate Costume Designer | David Burke |
+| Associate Lighting Design | Cory Pattak |
 | Associate Lighting Designer | Cory Pattak |
+| Associate Projection Design | Daniel Vatsky |
 | Associate Projection Designer | Daniel Vatsky |
+| Associate Sound Design | Will Pickens |
 | Associate Sound Designer | Will Pickens |
 | Costume Design | David C Woolard |
+| Costume Designer | David C Woolard |
 | Hair & Wig Design | Paul Huntley |
+| Hair and Wig Design by | Paul Huntley |
 | Lighting Design | Jeff Croiter |
+| Lighting Designer | Jeff Croiter |
 | Make-up Design | Ashley Ryan |
+| Make-up Designer | Ashley Ryan |
 | Original Music and Sound Design | Lindsay Jones |
 | Projection Design | Jeff Sugg |
+| Projection Designer | Jeff Sugg |
 | Scenic Design | James Noone |
+| Scenic Designer | James Noone |
+| Sound Designer | Lindsay Jones |
 | costume designer | David C Woolard |
 | lighting designer | York Kennedy |
 | projection designer | Jeff Sugg |
@@ -635,18 +760,21 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Co-Producer | Avram Freedberg/Mary Beth Dale, Bryan K.L. Byrd III, David Bryant, Elliott Masie, Jayne Baron Sherman, Jonathan Mann, Judith Ann Abrams, Martian Entertainment, Peter May, Philip M. Meissner, Rock Candy Theatricals, Sara Beth Zivitz, Slosberg Productions, Tanninger Entertainment, The StoryLine Project |
-| Producer | Daryl Roth, Eva Price |
+| Producer | Bryan K.L. Byrd III/The Storyline Project, Daryl Roth, David Bryant/Rock Candy Productions, Elliot Masie/Sara Beth Zivitz, Eva Price, Jonathan Mann, Judith Ann Abrams/Jayne Sherman, Martian Entertainment, Mary Beth Dale/Avram Freedberg, Peter May, Philip Meissner/Slosberg Productions, Square+1+Theatrics |
 | producer | Sara Beth Zivitz |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
-| Casting | The TRC Company |
+| Casting | Tara Rubin Casting, The TRC Company |
 | Company Manager | Jennifer Hindman Kemp |
+| General Manager | 101 Productions, Ltd. |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Pete Sanders, Rick Miramontez, Scott Braun |
+| Marketing | Serino Coyne |
+| Press Representative | O+M Co, Pete Sanders, Rick Miramontez, Scott Braun |
 | Production Stage Manager | James Latus |
 | Stage Manager | David Sugarman |
 
@@ -714,4 +842,5 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/a-time-to-kill-john-golden-theatre-vault-0000014029): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/a-time-to-kill-494965): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

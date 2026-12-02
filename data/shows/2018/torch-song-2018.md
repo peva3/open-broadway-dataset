@@ -150,6 +150,10 @@ people:
       role: "Playwright"
       name: "Harvey Fierstein"
       person_id: "44564"
+    - department: "writing"
+      role: "Writer"
+      name: "Harvey Fierstein"
+      person_id: "44564"
     - department: "direction"
       role: "producer (founder & artistic director, second stage theater)"
       name: "Carole Rothman"
@@ -262,6 +266,54 @@ people:
       role: "Associate Makeup Designer"
       name: "Valeria Kole"
       person_id: "pbp-valeriakole"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Clint Ramos"
+      person_id: "19145"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Designer"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Hair and Wig Design by"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Evan Prizant"
+      person_id: "pbp-evanprizant"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Greg Solomon"
+      person_id: "pbp-gregsolomon"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Associate Hair and Wig Design"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
+    - department: "design"
+      role: "Associate Make-Up Design"
+      name: "Valeria Kole"
+      person_id: "pbp-valeriakole"
   producers:
     - role: "producer (artistic producer, second stage theater)"
       name: "Christopher Burney"
@@ -329,6 +381,12 @@ people:
     - role: "Associate Producer"
       name: "Keith Hallworth"
       person_id: "62982"
+    - role: "Producer"
+      name: "Eric Kuhn & Justin Mikita"
+      person_id: "ibdbp-erickuhnjustinmikita"
+    - role: "Producer"
+      name: "CJC & Priest/Judith Ann Abrams"
+      person_id: "ibdbp-cjcpriestjudithannabrams"
   crew:
     - role: "general manager"
       name: "RCI Theatricals"
@@ -373,6 +431,21 @@ people:
       name: "Rick Miramontez"
       person_id: "93343"
     - role: "Advertising & Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Stage Manager"
+      name: "Ben Freedman"
+      person_id: "pbp-benfreedman"
+    - role: "Casting"
+      name: "Adam Caldwell, CSA"
+      person_id: "ibdbp-adamcaldwellcsa"
+    - role: "Press Representative"
+      name: "DKC/O&M"
+      person_id: "ibdbp-dkcom"
+    - role: "Advertising"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
+    - role: "Marketing"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
   orchestra: []
@@ -537,10 +610,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -624,19 +697,31 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Evan Prizant |
 | Associate Costume Designer | Evan Prizant |
+| Associate Hair and Wig Design | Rachael Geier |
 | Associate Hair/Wig Designer | Rachael Geier |
+| Associate Lighting Design | Greg Solomon |
 | Associate Lighting Designer | Greg Solomon |
+| Associate Make-Up Design | Valeria Kole |
 | Associate Makeup Designer | Valeria Kole |
+| Associate Scenic Design | Tim McMath |
 | Associate Scenic Designer | Tim McMath |
+| Associate Sound Design | Josh Samuels |
 | Associate Sound Designer | Josh Samuels |
 | Costume Design | Clint Ramos |
+| Costume Designer | Clint Ramos |
+| Hair and Wig Design by | Charles G LaPointe |
 | Hair/Wig Design | Charles G LaPointe |
 | Lighting Design | David Lander |
+| Lighting Designer | David Lander |
 | Make-Up Design | Joe Dulude II |
+| Make-up Designer | Joe Dulude II |
 | Projection Designer | John Narun |
 | Scenic Design | David Zinn |
+| Scenic Designer | David Zinn |
 | Sound Design | John Gromada |
+| Sound Designer | John Gromada |
 | costume designer | Clint Ramos |
 | hair & wig designer | Charles G LaPointe |
 | lighting designer | David Lander |
@@ -651,7 +736,7 @@ No music credits recorded.
 | --- | --- |
 | Associate Producer | Keith Hallworth |
 | Executive Producer | Nicole Kastrinos, Red Awning |
-| Producer | Burnt Umber/True Love Productions, CJC &amp; Priest/Judith Ann Abrams, Caiola Productions/Torchbearers, David Mirvish, Eric Kuhn &amp; Justin Mikita, Jujamcyn Theaters, Ken Fakler, Lassen Blume/Karmen Boyz Productions, Richie Jackson, Second Stage Theater, Stephanie P McClelland |
+| Producer | Burnt Umber/True Love Productions, CJC & Priest/Judith Ann Abrams, CJC &amp; Priest/Judith Ann Abrams, Caiola Productions/Torchbearers, David Mirvish, Eric Kuhn & Justin Mikita, Eric Kuhn &amp; Justin Mikita, Jujamcyn Theaters, Ken Fakler, Lassen Blume/Karmen Boyz Productions, Richie Jackson, Second Stage Theater, Stephanie P McClelland |
 | associate producer | Keith Hallworth |
 | executive producer | Nicole Kastrinos |
 | producer | Second Stage Theater |
@@ -665,17 +750,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
 | Advertising & Marketing | Serino Coyne |
 | Assistant Company Manager | Andrew Hartman |
 | Assistant Production Manager | Tor Rametta |
 | Assistant Stage Manager | Ben Freedman |
-| Casting | Adam Caldwell, Telsey + Company |
+| Casting | Adam Caldwell, Adam Caldwell, CSA, Telsey + Company |
 | Company Manager | Catharine Guiher |
 | General Manager | RCI Theatricals |
 | General Press Representative | DKC/O&amp;M |
-| Press Representative | Aaron Meier, Marie Bshara, Rick Miramontez |
+| Marketing | Serino Coyne |
+| Press Representative | Aaron Meier, DKC/O&M, Marie Bshara, Rick Miramontez |
 | Production Manager | Bethany Weinstein Stewert |
 | Production Stage Manager | Frank Lombardi |
+| Stage Manager | Ben Freedman |
 | general manager | RCI Theatricals |
 
 ## Orchestra
@@ -740,6 +828,7 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill` — [Playbill production page](https://playbill.com/production/torch-songhelen-hayes-theater-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/torch-song-517943): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

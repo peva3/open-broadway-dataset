@@ -77,6 +77,10 @@ people:
       role: "Incidental Music"
       name: "Peter Link"
       person_id: "89299"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Peter Link"
+      person_id: "89299"
     - department: "writing"
       role: "playwright"
       name: "Neil Simon"
@@ -125,6 +129,26 @@ people:
       role: "Sound Design"
       name: "Sander Hacker"
       person_id: "98445"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sander Hacker"
+      person_id: "98445"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "John Kasarda"
+      person_id: "57861"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
@@ -346,6 +370,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Peter Link |
+| Incidental music by | Peter Link |
 | composer (incidental music) | Peter Link |
 
 ## Direction and Choreography
@@ -359,10 +384,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | John Kasarda |
 | Costume Design | Tony Walton |
+| Costume Designer | Tony Walton |
 | Lighting Design | Tharon Musser |
+| Lighting Designer | Tharon Musser |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | Sound Design | Sander Hacker |
+| Sound Designer | Sander Hacker |
 | assistant scenic designer | John Kasarda |
 | costume designer | Tony Walton |
 | lighting designer | Tharon Musser |
@@ -439,4 +469,5 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Good Doctor (play)](https://en.wikipedia.org/wiki/The_Good_Doctor_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-good-doctor-eugene-oneill-theatre-vault-0000004723): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-good-doctor-3661): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.

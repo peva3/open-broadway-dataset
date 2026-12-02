@@ -240,6 +240,10 @@ people:
       role: "Incidental Music"
       name: "Teiji Ito"
       person_id: "103375"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Teiji Ito"
+      person_id: "103375"
     - department: "writing"
       role: "playwright"
       name: "Dale Wasserman"
@@ -276,6 +280,18 @@ people:
       role: "Costume Design"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
   producers:
     - role: "producer"
       name: "David Merrick"
@@ -456,6 +472,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | Teiji Ito |
+| Incidental music by | Teiji Ito |
 | composer (incidental music) | Teiji Ito |
 
 ## Direction and Choreography
@@ -470,8 +487,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Noel Taylor |
+| Costume Designer | Noel Taylor |
 | Lighting Design | Will Steven Armstrong |
+| Lighting Designer | Will Steven Armstrong |
 | Scenic Design | Will Steven Armstrong |
+| Scenic Designer | Will Steven Armstrong |
 | costume designer | Noel Taylor |
 | lighting designer | Will Steven Armstrong |
 
@@ -538,3 +558,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [One Flew Over the Cuckoo's Nest](https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/one-flew-over-the-cuckoos-nest-cort-theatre-vault-0000003523): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/one-flew-over-the-cuckoos-nest-3043): opening-night credits, orchestra and understudies.

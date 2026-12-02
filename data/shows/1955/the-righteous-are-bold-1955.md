@@ -143,6 +143,14 @@ people:
       role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "Producer"
       name: "Eddie Dowling"
@@ -295,7 +303,9 @@ No music credits recorded.
 | --- | --- |
 | Costume Design | Audré |
 | Lighting Design | Peggy Clark |
+| Lighting Designer | Peggy Clark |
 | Scenic Design | Watson Barratt |
+| Scenic Designer | Watson Barratt |
 | lighting designer | Peggy Clark |
 | scenic designer | Watson Barratt |
 
@@ -356,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-righteous-are-bold-2390): opening-night credits, orchestra and understudies.

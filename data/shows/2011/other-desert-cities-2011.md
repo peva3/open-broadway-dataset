@@ -146,6 +146,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Trip Wyeth"
+      performer: "Robbie Collier Sublett"
+      person_id: "pbp-robbiecolliersublett"
+      covers: null
+      start: null
+      end: null
+    - character: "Polly Wyeth, Silda Grauman"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Trip Wyeth"
+      performer: "Jed Orlemann"
+      person_id: "54130"
+      covers: null
+      start: null
+      end: null
+    - character: "Brooke Wyeth"
+      performer: "Karen Walsh"
+      person_id: "61852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +183,10 @@ people:
       person_id: "59060"
     - department: "writing"
       role: "Playwright"
+      name: "Jon Robin Baitz"
+      person_id: "59060"
+    - department: "writing"
+      role: "Writer"
       name: "Jon Robin Baitz"
       person_id: "59060"
     - department: "direction"
@@ -205,6 +233,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "LCT Director of Development and Planning"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Director of Casting"
+      name: "Daniel Swee"
+      person_id: "21074"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -281,6 +317,50 @@ people:
       role: "Assistant Lighting Designer"
       name: "Anthony Pearson"
       person_id: "6235"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Designer"
+      name: "David Zinn"
+      person_id: "22451"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Jacob A Climer"
+      person_id: "50861"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "brandon wolcott"
+      person_id: "112665"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Dave Sanderson"
+      person_id: "21446"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -349,6 +429,12 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "General Press Representative"
+      name: "Philip Rinaldi"
+      person_id: "89826"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -721,10 +807,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -779,10 +865,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 | Character | Performer | Credit |
 | --- | --- | --- |
+| Brooke Wyeth | Karen Walsh | Understudy/Swing |
 | Brooke Wyeth | Liz Wisan | Understudy/Swing |
 | Lyman Wyeth | Jack Davidson | Understudy/Swing |
+| Polly Wyeth, Silda Grauman | Jennifer Harmon | Understudy/Swing |
 | Polly Wyeth; Silda Grauman | Lauren Klein | Understudy/Swing |
+| Trip Wyeth | Jed Orlemann | Understudy/Swing |
 | Trip Wyeth | Matthew Risch\ | Understudy/Swing |
+| Trip Wyeth | Robbie Collier Sublett | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -810,6 +900,8 @@ No guest appearances recorded.
 | Director | Joe Mantello |
 | LCT Artistic Director | Andre Bishop |
 | LCT Casting Director | Daniel Swee |
+| LCT Director of Casting | Daniel Swee |
+| LCT Director of Development and Planning | Hattie K Jutagir |
 | LCT Director of Marketing | Linda Mason Ross |
 | LCT Executive Director of Development & Planning | Hattie K Jutagir |
 | LCT Managing Director | Adam Siegel |
@@ -823,15 +915,25 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Anthony Pearson |
 | Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Design | Kacie Hultgren |
 | Assistant Set Designer | Kacie Hultgren |
+| Assistant Sound Design | Dave Sanderson, brandon wolcott |
+| Associate Costume Design | Jacob A Climer |
 | Associate Costume Designer | Jacob A Climer |
 | Associate Sound Designer | David Sanderson |
 | Costume Design | David Zinn |
+| Costume Designer | David Zinn |
 | Hair and Wig Design | Paul Huntley |
 | Lighting Design | Kenneth Posner |
+| Lighting Designer | Kenneth Posner |
 | Make-Up Design | Angelina Avallone |
+| Make-up Designer | Angelina Avallone |
+| Scenic Designer | John Lee Beatty |
 | Sound Design | Jill Bc Du Boff |
+| Sound Designer | Jill Bc Du Boff |
+| Wig Designer | Paul Huntley |
 | assistant lighting designer | Anthony Pearson |
 | assistant scenic designer | Kacie Hultgren |
 | assistant sound designer | brandon wolcott |
@@ -859,12 +961,14 @@ No guest appearances recorded.
 | Advertising | Serino Coyne |
 | Assistant Stage Manager | Jenn McNeil |
 | Company Manager | Matthew Markoff |
+| General Press Representative | Philip Rinaldi |
 | LCT Associate General Manager | Meghan Lantzy |
 | LCT Associate Production Manager | Paul Smithyman |
 | LCT General Manager | Jessica Niebanck |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Production Manager | Jeff Hamlin |
 | Production Stage Manager | James FitzSimmons |
 | advertising | Inc. Serino Coyne |
 | assistant stage manager | Jenn McNeil |
@@ -950,6 +1054,7 @@ An epilogue reveals Brooke at her memoir's publishing, years after Polly and Lym
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Other Desert Cities](https://en.wikipedia.org/wiki/Other_Desert_Cities) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/other-desert-cities-booth-theatre-vault-0000013753): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/other-desert-cities-490602): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

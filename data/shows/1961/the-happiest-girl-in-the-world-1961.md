@@ -605,6 +605,30 @@ people:
       role: "Vocal Arrangements"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "music"
+      role: "Composer"
+      name: "Jacques Offenbach"
+      person_id: "51033"
+    - department: "music"
+      role: "Lyricist"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Robert DeCormier"
+      person_id: "93973"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Ted Saidenberg"
+      person_id: "103272"
     - department: "writing"
       role: "source material (based on play)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -617,6 +641,14 @@ people:
       role: "bookwriter"
       name: "Fred Saidy"
       person_id: "36625"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Fred Saidy"
+      person_id: "36625"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Henry Myers"
+      person_id: "46296"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Arthur Partington"
@@ -637,6 +669,10 @@ people:
       role: "Choreographer"
       name: "Dania Krupska"
       person_id: "20848"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Arthur Partington"
+      person_id: "7227"
     - department: "design"
       role: "lighting designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -669,6 +705,26 @@ people:
       role: "Hair Design"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Ronald Demann"
+      person_id: "95743"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Frank Spencer"
+      person_id: "35974"
   producers:
     - role: "producer"
       name: "Lee Guber"
@@ -722,6 +778,9 @@ people:
     - role: "Press Representative"
       name: "Richard Falk"
       person_id: "92706"
+    - role: "Martin Beck Theatre General Manager"
+      name: "Louis A Lotito"
+      person_id: "68977"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -809,10 +868,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -948,10 +1007,14 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Theodore Saidenberg |
+| Assistant Conductor | Ted Saidenberg, Theodore Saidenberg |
+| Composer | Jacques Offenbach |
+| Lyricist | EY Harburg |
+| Music orchestrated by | Hershy Kay, Robert Russell Bennett |
 | Musical Director | Robert DeCormier |
 | Orchestrator | Hershy Kay, Robert Russell Bennett |
 | Vocal Arrangements | Robert DeCormier |
+| Vocal arrangements by | Robert DeCormier |
 | assistant conductor | Ted Saidenberg |
 | composer | Jacques Offenbach |
 | dance music arranger | Gerald Alters |
@@ -963,6 +1026,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant. to the Choreographer | Arthur Partington |
 | Choreographer | Dania Krupska |
 | Director | Cyril Ritchard |
 | assistant to the choreographer | Arthur Partington |
@@ -973,10 +1037,15 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Costume Designer | Frank Spencer |
 | Costume Design | Robert Fletcher |
+| Costume Designer | Robert Fletcher |
 | Hair Design | Ronald Demann |
+| Hair Designer | Ronald Demann |
 | Lighting Design | William and Jean Eckart |
+| Lighting Designer | William and Jean Eckart |
 | Scenic Design | William and Jean Eckart |
+| Scenic Designer | William and Jean Eckart |
 | assistant to the costume designer | Frank Spencer |
 | costume designer | Robert Fletcher |
 | hair designer | Ronald De Mann |
@@ -997,6 +1066,7 @@ No guest appearances recorded.
 | Assistant Stage Manager | Renato Cibelli |
 | Business Manager | Albert H Rosen |
 | General Manager | Marvin A Krauss |
+| Martin Beck Theatre General Manager | Louis A Lotito |
 | Press Representative | Bill Doll, Richard Falk |
 | Production Stage Manager | Henri Caubisens |
 | Stage Manager | Herman Magidson |
@@ -1069,5 +1139,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happiest Girl in the World](https://en.wikipedia.org/wiki/The_Happiest_Girl_in_the_World) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-happiest-girl-in-the-world-2300): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

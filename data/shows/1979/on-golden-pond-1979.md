@@ -132,6 +132,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Norman Thayer, Jr., Charlie Martin, Bill Ray"
+      performer: "Bryan E Clark"
+      person_id: "13294"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -187,6 +193,22 @@ people:
       role: "Sound Design"
       name: "David Rapkin"
       person_id: "22182"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Steven Rubin"
+      person_id: "101702"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Craig Miller"
+      person_id: "19981"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David S Rapkin"
+      person_id: "22239"
   producers:
     - role: "producer"
       name: "Greer Garson"
@@ -243,6 +265,12 @@ people:
     - role: "Advertising"
       name: "Ash  LeDonne"
       person_id: "7455"
+    - role: "Company Manager"
+      name: "Jim Fiore"
+      person_id: "55478"
+    - role: "Press Representative"
+      name: "Kevin Patterson"
+      person_id: "pbp-kevinpatterson"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -388,10 +416,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -449,6 +477,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Billy Ray; Charles Martin; Norman Thayer, Jr. | Bryan Clark | Understudy/Swing |
 | Chelsea Thayer Wayne | Judith Elizabeth Lowry | Understudy/Swing |
 | Ethel Thayer | Helen Harrelson | Understudy/Swing |
+| Norman Thayer, Jr., Charlie Martin, Bill Ray | Bryan E Clark | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -476,9 +505,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Steven Rubin |
+| Costume Designer | Steven Rubin |
 | Lighting Design | Craig Miller |
+| Lighting Designer | Craig Miller |
 | Scenic Design | Steven Rubin |
+| Scenic Designer | Steven Rubin |
 | Sound Design | David Rapkin |
+| Sound Designer | David S Rapkin |
 | lighting designer | Craig Miller |
 | scenic designer | Steven Rubin |
 | sound designer | David S Rapkin |
@@ -496,10 +529,10 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Advertising | Ash  LeDonne |
-| Company Manager | James Fiore |
+| Company Manager | James Fiore, Jim Fiore |
 | General Manager | Cantor +Garson Productions, Harvey Elliott |
 | General Press Representative | Kevin Patterson |
-| Press Representative | C George Willard |
+| Press Representative | C George Willard, Kevin Patterson |
 | Production Stage Manager | Daniel Morris |
 | Stage Manager | Judith Elizabeth Lowry |
 | advertising | Ash  LeDonne |
@@ -574,5 +607,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Golden Pond (play)](https://en.wikipedia.org/wiki/On_Golden_Pond_%28play%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-golden-pond-new-apollo-theatre-vault-0000001255): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-golden-pond-3923): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -250,6 +250,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "The Cowboy, Danforth"
+      performer: "Richard E Council"
+      person_id: "92681"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilley"
+      performer: "Kevin M. Moccia"
+      person_id: "pbp-kevinmmoccia"
+      covers: null
+      start: null
+      end: null
+    - character: "The Cowboy, Danforth"
+      performer: "Howard Sherman"
+      person_id: "pbp-howardsherman"
+      covers: null
+      start: null
+      end: null
+    - character: "Danforth, The Cowboy"
+      performer: "Tom Stechschulte"
+      person_id: "105624"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -287,6 +311,22 @@ people:
       person_id: "86779"
     - department: "design"
       role: "Make-Up Design"
+      name: "Joseph Laudati"
+      person_id: "59751"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Make-up Designer"
       name: "Joseph Laudati"
       person_id: "59751"
   producers:
@@ -345,6 +385,12 @@ people:
     - role: "Advertising"
       name: "Serino, Coyne &amp; Nappi"
       person_id: "pbp-serinocoyneampnappi"
+    - role: "Company Manager"
+      name: "Stanley Silver"
+      person_id: "100952"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -1065,10 +1111,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1138,10 +1184,14 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Clara; Laurie | Elaine Bromka | Understudy/Swing |
+| Danforth, The Cowboy | Tom Stechschulte | Understudy/Swing |
 | Danforth; The Cowboy | Richard Council | Understudy/Swing |
 | Gilley | Josh Pais | Understudy/Swing |
+| Gilley | Kevin M. Moccia | Understudy/Swing |
 | Midge | William Hall Jr. | Understudy/Swing |
 | Nat | Salem Ludwig | Understudy/Swing |
+| The Cowboy, Danforth | Richard E Council | Understudy/Swing |
+| The Cowboy, Danforth | Howard Sherman | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1170,9 +1220,13 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Robert Morgan |
+| Costume Designer | Robert Morgan |
 | Lighting Design | Pat Collins |
+| Lighting Designer | Pat Collins |
 | Make-Up Design | Joseph Laudati |
+| Make-up Designer | Joseph Laudati |
 | Scenic Design | Tony Walton |
+| Scenic Designer | Tony Walton |
 | make-up designer | Joseph Laudati |
 
 ## Producing and Management
@@ -1185,10 +1239,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino, Coyne &amp; Nappi |
+| Advertising | Serino, Coyne & Nappi, Serino, Coyne &amp; Nappi |
 | Business Manager | Ellen Sorrin |
 | Casting | Pat McCorkle |
-| Company Manager | Stanley D Silver |
+| Company Manager | Stanley D Silver, Stanley Silver |
 | General Manager | James Walsh |
 | Press Representative | Jeffrey Richards Associates |
 | Production Stage Manager | Thomas A Kelly |
@@ -1282,6 +1336,7 @@ Nat: And you changed your name, too!
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I'm Not Rappaport](https://en.wikipedia.org/wiki/I%27m_Not_Rappaport) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000013333): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/im-not-rappaport-4384): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

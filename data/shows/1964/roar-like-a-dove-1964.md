@@ -196,6 +196,26 @@ people:
       role: "Hair Styles"
       name: "Ronald Demann"
       person_id: "95743"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Costume Designer"
+      name: "J Michael Travis"
+      person_id: "49640"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Helen Pond"
+      person_id: "45525"
   producers:
     - role: "producer"
       name: "John Herman"
@@ -361,9 +381,12 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | J Michael Travis |
+| Costume Designer | J Michael Travis |
 | Hair Styles | Ronald Demann |
 | Lighting Design | Helen Pond, Herbert Senn |
+| Lighting Designer | Helen Pond, Herbert Senn |
 | Scenic Design | Helen Pond, Herbert Senn |
+| Scenic Designer | Helen Pond, Herbert Senn |
 | costume designer | J Michael Travis |
 | scenic designer | Herbert Senn |
 
@@ -423,3 +446,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/roar-like-a-dove-3201): opening-night credits, orchestra and understudies.

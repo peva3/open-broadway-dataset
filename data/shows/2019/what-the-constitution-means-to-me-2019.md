@@ -86,6 +86,10 @@ people:
       role: "Playwright"
       name: "Heidi Schreck"
       person_id: "44935"
+    - department: "writing"
+      role: "Writer"
+      name: "Heidi Schreck"
+      person_id: "44935"
     - department: "direction"
       role: "director"
       name: "Oliver Butler"
@@ -162,6 +166,38 @@ people:
       role: "Associate Sound Designer"
       name: "Josh Samuels"
       person_id: "60325"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Sinan Refik Zafar"
+      person_id: "pbp-sinanrefikzafar"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Lawrence E. Moten III"
+      person_id: "pbp-lawrenceemoteniii"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jessie Bonaventure"
+      person_id: "pbp-jessiebonaventure"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Shocket"
+      person_id: "pbp-davidshocket"
   producers:
     - role: "producer"
       name: "Jose Antonio Vargas"
@@ -263,6 +299,15 @@ people:
     - role: "Stage Manager"
       name: "Noah Silva"
       person_id: "pbp-noahsilva"
+    - role: "General Manager"
+      name: "321 Theatrical Management"
+      person_id: "88"
+    - role: "Press Representative"
+      name: "Matt Ross Public Relations"
+      person_id: "ibdbp-mattrosspublicrelations"
+    - role: "Advertising/Marketing"
+      name: "Serino Coyne"
+      person_id: "pbp-serinocoyne"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -559,10 +604,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -639,15 +684,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | David Shocket |
 | Assistant Lighting Designer | David Shocket |
+| Assistant Scenic Design | Jessie Bonaventure |
 | Assistant Scenic Designer | Jessie Bonaventure |
 | Associate Costume Designer | Siena Zoë Allen |
+| Associate Scenic Design | Lawrence E. Moten III |
 | Associate Scenic Designer | Lawrence E. Moten III |
+| Associate Sound Design | Josh Samuels |
 | Associate Sound Designer | Josh Samuels |
 | Costume Design | Michael Krass |
+| Costume Designer | Michael Krass |
 | Lighting Design | Jen Schriever |
+| Lighting Designer | Jen Schriever |
 | Scenic Design | Rachel Hauck |
+| Scenic Designer | Rachel Hauck |
 | Sound Design | Sinan Refik Zafar |
+| Sound Designer | Sinan Refik Zafar |
 | costume designer | Michael Krass |
 | lighting designer | Jen Schriever |
 | scenic designer | Rachel Hauck |
@@ -666,12 +719,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing | Serino Coyne |
 | Associate General Manager | Danielle Karliner Naish |
 | Casting | Taylor Williams |
 | Company Manager | Margaret Skoglund |
+| General Manager | 321 Theatrical Management |
 | General Manager - Second Stage | Sara Danielsen |
 | General Press Representative | Print Shop PR |
-| Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Nicole Capatasto, Sarah Sgro |
+| Press Representative | Claire Wojciechowski, Liz Lombardi, Matt Ross, Matt Ross Public Relations, Nicole Capatasto, Sarah Sgro |
 | Production Stage Manager | Arabella Powell, Terri K. Kohler |
 | Stage Manager | Noah Silva, Terri K. Kohler |
 
@@ -743,6 +798,7 @@ Fifteen-year-old Heidi earned her college tuition by winning constitutional deba
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [What the Constitution Means to Me](https://en.wikipedia.org/wiki/What_the_Constitution_Means_to_Me) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/what-the-constitution-means-to-me-521025): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

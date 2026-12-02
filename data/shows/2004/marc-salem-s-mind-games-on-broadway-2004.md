@@ -56,6 +56,9 @@ people:
     - role: "Press Representative"
       name: "Richard Kornberg &amp; Associates"
       person_id: "pbp-richardkornbergampassociates"
+    - role: "Press Representative"
+      name: "Richard Kornberg +Associates"
+      person_id: "92888"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -301,7 +304,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Press Representative | Richard Kornberg &amp; Associates |
+| Press Representative | Richard Kornberg &amp; Associates, Richard Kornberg +Associates |
 
 ## Orchestra
 
@@ -357,4 +360,5 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marc-salems-mind-games-on-broadway-381023): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

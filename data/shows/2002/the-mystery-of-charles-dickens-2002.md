@@ -72,6 +72,10 @@ people:
       role: "Lighting Design"
       name: "Nick Richings"
       person_id: "84706"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Nick Richings"
+      person_id: "84706"
   producers:
     - role: "producer"
       name: "ACT Productions"
@@ -85,6 +89,9 @@ people:
     - role: "Producer"
       name: "Pre-Eminence Ltd."
       person_id: "pbp-preeminenceltd"
+    - role: "Producer"
+      name: "Ambassador Theatre Group"
+      person_id: "ibdbp-ambassadortheatregroup"
   crew:
     - role: "general manager"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +138,21 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "General Manager"
+      name: "Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein)"
+      person_id: "ibdbp-dodgermanagementgroupsallycampbellmorserobertcstrickstein"
+    - role: "General Manager"
+      name: "Dodger Theatricals"
+      person_id: "23694"
+    - role: "Company Manager"
+      name: "Mark D Shacket"
+      person_id: "74606"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "Boneau  Bryan Brown"
+      person_id: "12374"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -300,25 +322,26 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Lighting Design | Nick Richings |
+| Lighting Designer | Nick Richings |
 | lighting designer | Nick Richings |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
-| Producer | ACT Productions, ATG Entertainment, Pre-Eminence Ltd. |
+| Producer | ACT Productions, ATG Entertainment, Ambassador Theatre Group, Pre-Eminence Ltd. |
 | producer | ACT Productions |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
-| Company Manager | Mark Shacket |
-| General Manager | Dodger Management Group |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
+| Company Manager | Mark D Shacket, Mark Shacket |
+| General Manager | Dodger Management Group, Dodger Management Group (Sally Campbell Morse, Robert C. Strickstein), Dodger Theatricals |
 | General Press Representative | Aperture Public Relations |
 | Marketing | Dodger Marketing |
-| Press Representative | Adrian Bryan Brown, Karalee Dawn, Susanne Tighe |
+| Press Representative | Adrian Bryan Brown, Boneau  Bryan Brown, Karalee Dawn, Susanne Tighe |
 | Production Stage Manager | Frank Hartenstein |
 | advertising | Inc. Serino Coyne |
 | company manager | Mark D Shacket |
@@ -391,5 +414,6 @@ Flags: `no-understudies`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-mystery-of-charles-dickens-13404): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -54,6 +54,9 @@ people:
     - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
+    - role: "Producer"
+      name: "Ken Myers"
+      person_id: "63203"
   crew:
     - role: "press representative"
       name: "Fred Nathan"
@@ -67,6 +70,18 @@ people:
     - role: "Press Representative"
       name: "John Howlett"
       person_id: "pbp-johnhowlett"
+    - role: "General Manager"
+      name: "Ken Myers"
+      person_id: "63203"
+    - role: "Stage Manager"
+      name: "Antoine Casanova"
+      person_id: "ibdbp-antoinecasanova"
+    - role: "Assistant Stage Manager"
+      name: "Jean-Pierre Burgard"
+      person_id: "ibdbp-jeanpierreburgard"
+    - role: "Advertising"
+      name: "Serino, Coyne & Nappi"
+      person_id: "ibdbp-serinocoynenappi"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -183,7 +198,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Ken Meyers, The Shubert Organization |
+| Producer | Ken Meyers, Ken Myers, The Shubert Organization |
 | producer | Ken Meyers |
 | producer (in association with) | Ronald A Wilford |
 
@@ -191,7 +206,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne & Nappi |
+| Assistant Stage Manager | Jean-Pierre Burgard |
+| General Manager | Ken Myers |
 | Press Representative | Anne S. Abrams, Fred Nathan, John Howlett |
+| Stage Manager | Antoine Casanova |
 | press representative | Fred Nathan |
 
 ## Orchestra
@@ -236,3 +255,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/marcel-marceau-on-broadway-4210): opening-night credits, orchestra and understudies.

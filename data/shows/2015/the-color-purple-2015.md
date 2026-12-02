@@ -304,6 +304,30 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Understudy/Swing"
+      performer: "Angela Birchett"
+      person_id: "pbp-angelabirchett"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "J. Daughtry"
+      person_id: "pbp-jdaughtry"
+      covers: null
+      start: null
+      end: null
+    - character: "Mister"
+      performer: "Kevin Mambo"
+      person_id: "63669"
+      covers: null
+      start: null
+      end: null
+    - character: "Sofia, Church Lady"
+      performer: "Brit West"
+      person_id: "pbp-britwest"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -339,6 +363,38 @@ people:
       role: "Additional Orchestrations"
       name: "Catherine Jayes"
       person_id: "pbp-catherinejayes"
+    - department: "music"
+      role: "Composer"
+      name: "Brenda Russell"
+      person_id: "pbp-brendarussell"
+    - department: "music"
+      role: "Composer"
+      name: "Allee Willis"
+      person_id: "3733"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Bray"
+      person_id: "pbp-stephenbray"
+    - department: "music"
+      role: "Lyricist"
+      name: "Brenda Russell"
+      person_id: "pbp-brendarussell"
+    - department: "music"
+      role: "Lyricist"
+      name: "Allee Willis"
+      person_id: "3733"
+    - department: "music"
+      role: "Lyricist"
+      name: "Stephen Bray"
+      person_id: "pbp-stephenbray"
+    - department: "music"
+      role: "Musical Director"
+      name: "Jason Michael Webb"
+      person_id: "53163"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Joseph Joubert"
+      person_id: "59705"
     - department: "writing"
       role: "source material (based on novel)"
       name: "Alice Walker"
@@ -351,6 +407,10 @@ people:
       role: "bookwriter"
       name: "Regina Taylor"
       person_id: "92009"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Marsha Norman"
+      person_id: "74954"
     - department: "direction"
       role: "producer (artistic director, the menier chocolate factory)"
       name: "David Babani"
@@ -367,6 +427,14 @@ people:
       role: "Assistant Director"
       name: "Sarita Moore"
       person_id: "pbp-saritamoore"
+    - department: "direction"
+      role: "Director"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "John Doyle"
+      person_id: "57301"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -421,6 +489,50 @@ people:
       person_id: "pbp-angelakahler"
     - department: "design"
       role: "Assistant Costume Designer"
+      name: "Shawn McCulloch"
+      person_id: "pbp-shawnmcculloch"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gregory Clarke"
+      person_id: "41954"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David L. Arsenault"
+      person_id: "pbp-davidlarsenault"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
+    - department: "design"
+      role: "Associate Wig Design"
+      name: "Ashley Rae Callahan"
+      person_id: "pbp-ashleyraecallahan"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Angela Kahler"
+      person_id: "pbp-angelakahler"
+    - department: "design"
+      role: "Assistant Costume Design"
       name: "Shawn McCulloch"
       person_id: "pbp-shawnmcculloch"
   producers:
@@ -496,6 +608,15 @@ people:
     - role: "Producer"
       name: "Quincy Jones"
       person_id: "pbp-quincyjones"
+    - role: "Producer"
+      name: "Scott Sanders Productions"
+      person_id: "ibdbp-scottsandersproductions"
+    - role: "Producer"
+      name: "Carol Fineman"
+      person_id: "ibdbp-carolfineman"
+    - role: "Producer"
+      name: "The Menier Chocolate Factory (David Babani, Artistic Director)"
+      person_id: "ibdbp-themenierchocolatefactorydavidbabaniartisticdirector"
   crew:
     - role: "general manager"
       name: "Bespoke Theatricals"
@@ -557,6 +678,24 @@ people:
     - role: "Marketing"
       name: "Elyce Henkin"
       person_id: "pbp-elycehenkin"
+    - role: "General Manager"
+      name: "Bespoke Theatricals"
+      person_id: "10137"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Casting"
+      name: "Justin Huff, C.S.A."
+      person_id: "ibdbp-justinhuffcsa"
+    - role: "Press Representative"
+      name: "Polk  Co"
+      person_id: "90270"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
+    - role: "Marketing and Press Outreach"
+      name: "Linda Stewart"
+      person_id: "67825"
   orchestra:
     - instrument: "Keyboards"
       performer: "Jason Michael Webb"
@@ -593,6 +732,18 @@ people:
     - instrument: "Associate Keyboard Programmer"
       performer: "Taylor Williams"
       person_id: "103146"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Sean Driscoll"
+      person_id: "pbp-seandriscoll"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jared Schonig"
+      person_id: "53073"
       chair: null
   replacements:
     - role: "Replacement Performer"
@@ -1241,10 +1392,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1322,13 +1473,17 @@ Roles are alphabetical; the source does not preserve billing order.
 | Grady | Akron Watson | Understudy/Swing |
 | Harpo | Grasan Kingsberry | Understudy/Swing |
 | Harpo; Adam | Antoine L Smith | Understudy/Swing |
+| Mister | Kevin Mambo | Understudy/Swing |
 | Mister | Kevyn Morrow | Understudy/Swing |
 | Mister; Ol' Mister | Ken Robinson | Understudy/Swing |
 | Nettie | Patrice Covington | Understudy/Swing |
 | Shug Avery | Rema Webb | Understudy/Swing |
 | Shug Avery; Sofia; Church Ladies | Carla R Stewart | Understudy/Swing |
 | Sofia | Carrie Compere | Understudy/Swing |
+| Sofia, Church Lady | Brit West | Understudy/Swing |
 | Squeak; Olivia | Phoenix Best | Understudy/Swing |
+| Understudy/Swing | Angela Birchett | Understudy/Swing |
+| Understudy/Swing | J. Daughtry | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -1353,8 +1508,12 @@ No guest appearances recorded.
 | --- | --- |
 | Additional Orchestrations | Catherine Jayes |
 | Associate Conductor | Alvin Hough Jr. |
+| Composer | Allee Willis, Brenda Russell, Stephen Bray |
 | Conductor | Jason Michael Webb |
+| Lyricist | Allee Willis, Brenda Russell, Stephen Bray |
 | Music Director | Jason Michael Webb |
+| Music orchestrated by | Joseph Joubert |
+| Musical Director | Jason Michael Webb |
 | Musical Supervisor | Catherine Jayes |
 | Orchestrations | Joseph Joubert |
 | lyricist | Allee Willis |
@@ -1366,6 +1525,8 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Director | Sarita Moore |
 | Direction and Musical Staging | John Doyle |
+| Director | John Doyle |
+| Musical Staging | John Doyle |
 | director, musical staging, scenic designer | John Doyle |
 | producer (artistic director, the menier chocolate factory) | David Babani |
 
@@ -1373,16 +1534,26 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Angela Kahler, Shawn McCulloch |
 | Assistant Costume Designer | Angela Kahler, Shawn McCulloch |
 | Associate Costume Design | Christopher Vergara |
+| Associate Lighting Design | Tess James |
 | Associate Lighting Designer | Tess James |
+| Associate Scenic Design | David L. Arsenault |
 | Associate Scenic Designer | David L. Arsenault |
+| Associate Sound Design | Joanna Lynne Staub |
 | Associate Sound Designer | Joanna Lynne Staub |
+| Associate Wig Design | Ashley Rae Callahan |
 | Associate Wig Designer | Ashley Rae Callahan |
 | Costume Design | Ann Hould Ward |
+| Costume Designer | Ann Hould Ward |
 | Hair Design | Charles G LaPointe |
+| Hair Designer | Charles G LaPointe |
 | Lighting Design | Jane Cox |
+| Lighting Designer | Jane Cox |
+| Scenic Designer | John Doyle |
 | Sound Design | Gregory Clarke |
+| Sound Designer | Gregory Clarke |
 | costume designer | Ann Hould Ward |
 | lighting designer | Jane Cox |
 | sound designer | Gregory Clarke |
@@ -1392,23 +1563,24 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Menier Chocolate Factory |
-| Producer | Adam S. Gordon, Adam Zotovich, Caiola Productions, Candy Spelling, Carol R Fineman, Darren Bagert, David Babani, Eric Falkenstein/Morris Berchard, Independent Presenters Network, JAM Theatricals, James Fantaci, James L Nederlander, Just For Laughs Theatricals/Tanya Link Productions, Kelsey Grammer, Oprah Winfrey, Quincy Jones, Roy Furman, Sandy Block, Scott Sanders, Stephanie P McClelland, Ted Liebowitz, Tom Siracusa |
+| Producer | Adam S. Gordon, Adam Zotovich, Caiola Productions, Candy Spelling, Carol Fineman, Carol R Fineman, Darren Bagert, David Babani, Eric Falkenstein/Morris Berchard, Independent Presenters Network, JAM Theatricals, James Fantaci, James L Nederlander, Just For Laughs Theatricals/Tanya Link Productions, Kelsey Grammer, Oprah Winfrey, Quincy Jones, Roy Furman, Sandy Block, Scott Sanders, Scott Sanders Productions, Stephanie P McClelland, Ted Liebowitz, The Menier Chocolate Factory (David Babani, Artistic Director), Tom Siracusa |
 | producer | Adam Zotovich |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
+| Advertising | SPOTCo, Inc., SpotCo |
 | Assistant Company Manager | Susan Cody |
 | Assistant Stage Manager | Phoenix Best |
-| Casting | Justin Huff, Telsey + Company |
+| Casting | Justin Huff, Justin Huff, C.S.A., Telsey + Company |
 | Company Manager | Doug Gaeta |
-| General Manager | Amy Jacobs |
+| General Manager | Amy Jacobs, Bespoke Theatricals |
 | General Press Representative | Polk &amp; Co. |
 | Marketing | AKA, Elyce Henkin, Type A Marketing |
-| Marketing and Press Outreach | Linda J. Stewart |
-| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Marketing and Press Outreach | Linda J. Stewart, Linda Stewart |
+| Press Representative | Kelly Stotmeister, Lauren Murphy, Matt Polk, Polk  Co, Tom D'Ambrosio |
+| Production Manager | Juniper Street Productions |
 | Production Properties Supervisor | Buist Bickley |
 | Production Stage Manager | Matt DiCarlo |
 | Stage Manager | Sharika Niles |
@@ -1420,10 +1592,13 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Keyboard Programmer | Jeremy King, Taylor Williams |
 | Bass | Michael Olatuja |
+| Drums | Jared Schonig |
 | Drums/Percussion | Jared Schonig |
+| Guitar | Sean Driscoll |
 | Guitar/Harmonica | Sean Driscoll |
 | Keyboard Programmer | Randy Cohen |
 | Keyboards | Alvin Hough Jr., Jason Michael Webb |
+| Trumpet | Brian Pareschi |
 | Trumpet/Flugelhorn | Brian Pareschi |
 
 ## Other Credits
@@ -1520,6 +1695,7 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-color-purple-499928): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

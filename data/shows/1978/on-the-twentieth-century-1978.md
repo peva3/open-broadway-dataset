@@ -439,6 +439,24 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Lily Garland"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      covers: null
+      start: null
+      end: null
+    - character: "Porter"
+      performer: "Mel Johnson Jr."
+      person_id: "78013"
+      covers: null
+      start: null
+      end: null
+    - character: "Porter"
+      performer: "Ted Williams"
+      person_id: "pbp-tedwilliams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -474,10 +492,38 @@ people:
       role: "Orchestrator"
       name: "Hershy Kay"
       person_id: "46901"
+    - department: "music"
+      role: "Lyricist"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "music"
+      role: "Lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "Composer"
+      name: "Cy Coleman"
+      person_id: "20159"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Nick Cerrato"
+      person_id: "84651"
     - department: "writing"
       role: "source material (based on play)"
       name: "Bruce Milholland"
       person_id: "13221"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Betty Comden"
+      person_id: "10545"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Adolph Green"
+      person_id: "1121"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -502,6 +548,10 @@ people:
       role: "Assistant Choreographer"
       name: "Gerald Teijelo"
       person_id: "39949"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ruth Mitchell"
+      person_id: "97326"
     - department: "design"
       role: "costume designer"
       name: "Florence Klotz"
@@ -542,6 +592,30 @@ people:
       role: "Make-Up Design"
       name: "Richard Allen"
       person_id: "92466"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Hair Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Robin Wagner"
+      person_id: "95189"
   producers:
     - role: "associate producer"
       name: "André Pastoria"
@@ -573,6 +647,9 @@ people:
     - role: "Associate Producer"
       name: "André Pastoria"
       person_id: "4845"
+    - role: "Producer"
+      name: "The Producers Circle 2, Inc."
+      person_id: "ibdbp-theproducerscircle2inc"
   crew:
     - role: "press representative"
       name: "Bill Evans"
@@ -625,6 +702,9 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Advertising"
+      name: "J Walter Thompson"
+      person_id: "49828"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -930,10 +1010,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1030,10 +1110,13 @@ Roles are alphabetical; the source does not preserve billing order.
 | Congressman Lockwood; Oliver Webb | Hal Norman | Understudy/Swing |
 | Dr. Johnson; Imelda | Karen Gibson | Understudy/Swing |
 | Letitia Primrose | Peggy Cooper | Understudy/Swing |
+| Lily Garland | Christine Ebersole | Understudy/Swing |
 | Lily Garland | Judy Kaye | Understudy/Swing |
 | Max Jacobs | Craig Lucas | Understudy/Swing |
 | Oscar Jaffee | George Lee Andrews | Understudy/Swing |
 | Owen O'Malley | David Vogel | Understudy/Swing |
+| Porter | Mel Johnson Jr. | Understudy/Swing |
+| Porter | Ted Williams | Understudy/Swing |
 | Swing | Gerald Teijelo | Understudy/Swing |
 | Swing | Linda Poser | Understudy/Swing |
 
@@ -1056,7 +1139,10 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Conductor | Nicholas Cerrato |
+| Assistant Conductor | Nicholas Cerrato, Nick Cerrato |
+| Composer | Cy Coleman |
+| Lyricist | Adolph Green, Betty Comden |
+| Music orchestrated by | Hershy Kay |
 | Musical Director | Paul Gemignani |
 | Orchestrator | Hershy Kay |
 | assistant conductor | Nick Cerrato |
@@ -1070,6 +1156,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Assistant Choreographer | Gerald Teijelo |
+| Assistant to the Director | Ruth Mitchell |
 | Director | Harold Prince |
 | Musical Staging | Larry Fuller |
 | assistant to the director | Ruth Mitchell |
@@ -1081,11 +1168,17 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Florence Klotz |
+| Costume Designer | Florence Klotz |
 | Hair Design | Richard Allen |
+| Hair Designer | Richard Allen |
 | Lighting Design | Ken Billington |
+| Lighting Designer | Ken Billington |
 | Make-Up Design | Richard Allen |
+| Make-up Designer | Richard Allen |
 | Scenic Design | Robin Wagner |
+| Scenic Designer | Robin Wagner |
 | Sound Design | Jack Mann |
+| Sound Designer | Robin Wagner |
 | costume designer | Florence Klotz |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |
@@ -1096,7 +1189,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Associate Producer | André Pastoria, Sam Crothers |
-| Producer | James Cresson, Martin Richards, Mary Lea Johnson, Producers Circle 2, Inc., Robert Fryer |
+| Producer | James Cresson, Martin Richards, Mary Lea Johnson, Producers Circle 2, Inc., Robert Fryer, The Producers Circle 2, Inc. |
 | associate producer | André Pastoria |
 | producer | Martin Richards |
 | producer (in association with) | Joseph Harris |
@@ -1105,7 +1198,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | J Walter Thompson, The Entertainment Group of J. W. Thompson |
 | Assistant Stage Manager | Andrew Cadiff, Gerald Teijelo |
 | Business Manager | Frank Scardino |
 | Casting | Joanna Merlin |
@@ -1200,5 +1293,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Twentieth Century](https://en.wikipedia.org/wiki/On_the_Twentieth_Century) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/on-the-twentieth-century-st-james-theatre-vault-0000004189): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/on-the-twentieth-century-4040): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

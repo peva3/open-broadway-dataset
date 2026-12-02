@@ -61,6 +61,10 @@ people:
       role: "Orchestrations"
       name: "Jonathan Tunick"
       person_id: "59210"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "writing"
       role: "bookwriter (reconstruction)"
       name: "Elaine Stritch"
@@ -145,6 +149,26 @@ people:
       role: "Associate Lighting Designer"
       name: "Scott Davis"
       person_id: "98954"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Designer"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Bella Botier"
+      person_id: "9030"
   producers:
     - role: "producer (in association with)"
       name: "Cheryl Wiesenfeld"
@@ -237,6 +261,12 @@ people:
     - role: "Advertising"
       name: "SpotCo"
       person_id: "pbp-spotco"
+    - role: "Assistant Stage Manager"
+      name: "James D Latus"
+      person_id: "51382"
+    - role: "Advertising"
+      name: "SPOTCo, Inc."
+      person_id: "ibdbp-spotcoinc"
   orchestra:
     - instrument: "trombone"
       performer: "John Gale"
@@ -297,6 +327,18 @@ people:
     - instrument: "Woodwinds"
       performer: "Les Scott"
       person_id: "66611"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Richard Heckman"
+      person_id: "ibdbp-richardheckman"
+      chair: null
+    - instrument: "Drums & Percussion"
+      performer: "Willard Miller"
+      person_id: "110114"
+      chair: null
+    - instrument: "Piano provided by"
+      performer: "Steinway & Sons"
+      person_id: "ibdbp-steinwaysons"
       chair: null
   replacements: []
   guest_appearances: []
@@ -610,6 +652,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Conductor | Rob Bowman |
+| Music orchestrated by | Jonathan Tunick |
 | Musical Director | Rob Bowman |
 | Orchestrations | Jonathan Tunick |
 | lyricist | Richard A Whiting |
@@ -632,10 +675,14 @@ No guest appearances recorded.
 | Associate Lighting Designer | Bobby Harrell, Scott Davis |
 | Associate Scenic Design | Chad McArver |
 | Costume Design | Paul Tazewell |
+| Costume Designer | Paul Tazewell |
 | Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Lighting Designer | Jules Fisher, Peggy Eisenhauer |
 | Make-Up Design | Bella Botier |
+| Make-up Designer | Bella Botier |
 | Scenic Design | Riccardo Hernandez |
 | Sound Design | ACME Sound Partners |
+| Sound Designer | ACME Sound Partners |
 | costume designer | Paul Tazewell |
 | lighting designer | Jules Fisher |
 | make-up designer | Bella Botier |
@@ -660,8 +707,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | SpotCo |
-| Assistant Stage Manager | James Latus, Richard A. Borutta |
+| Advertising | SPOTCo, Inc., SpotCo |
+| Assistant Stage Manager | James D Latus, James Latus, Richard A. Borutta |
 | Company Manager | David Jannone |
 | General Manager | Snug Harbor Productions, Steven Chaikelson |
 | Marketing | The Walton Group |
@@ -680,11 +727,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Bass | Louis Bruno |
+| Drums & Percussion | Willard Miller |
 | Drums/Percussion | Billy Miller |
 | Piano | Rob Bowman |
+| Piano provided by | Steinway & Sons |
 | Trombone | John Gale |
 | Trumpet | Kamau Adilifu, Stu Satalof |
-| Woodwinds | John Campo, Les Scott, Rick Heckman |
+| Woodwinds | John Campo, Les Scott, Richard Heckman, Rick Heckman |
 | bass | Louis Bruno |
 | drums & percussion | Willard Miller |
 | piano | Rob Bowman |
@@ -769,5 +818,6 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Elaine Stritch at Liberty](https://en.wikipedia.org/wiki/Elaine_Stritch_at_Liberty) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/elaine-stritch-at-liberty-13309): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

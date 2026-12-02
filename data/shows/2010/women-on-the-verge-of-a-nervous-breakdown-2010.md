@@ -372,6 +372,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Ana, Cristina, Marisa"
+      performer: "Yanira Marin"
+      person_id: "112226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -419,6 +425,30 @@ people:
       role: "Incidental Music, Vocal Arrangements and Dance Music Arrangements"
       name: "Jim Abbott"
       person_id: "55429"
+    - department: "music"
+      role: "Composer"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Lyricist"
+      name: "David Yazbek"
+      person_id: "22440"
+    - department: "music"
+      role: "Musical Director"
+      name: "James Abbott"
+      person_id: "51145"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Simon Hale"
+      person_id: "100284"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "James Abbott"
+      person_id: "51145"
+    - department: "music"
+      role: "Additional Orchestrations by"
+      name: "David Yazbek"
+      person_id: "22440"
     - department: "writing"
       role: "bookwriter"
       name: "Jeffrey Lane"
@@ -427,6 +457,10 @@ people:
       role: "source material (based on film)"
       name: "Pedro Almodóvar"
       person_id: "88427"
+    - department: "writing"
+      role: "Book Writer"
+      name: "Jeffrey Lane"
+      person_id: "54317"
     - department: "direction"
       role: "director"
       name: "Bartlett Sher"
@@ -487,6 +521,14 @@ people:
       role: "LCT Artistic Director"
       name: "Andre Bishop"
       person_id: "4519"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Mark Stuart Eckstein"
+      person_id: "ibdbp-markstuarteckstein"
+    - department: "direction"
+      role: "LCT Director of Marking"
+      name: "Linda Mason Ross"
+      person_id: "67793"
     - department: "design"
       role: "lighting designer"
       name: "Brian MacDevitt"
@@ -587,6 +629,58 @@ people:
       role: "Assistant to the Projection Designer"
       name: "Lucy Mackinnon"
       person_id: "70034"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Michael Yeargan"
+      person_id: "79307"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Wig Designer"
+      name: "Charles LaPointe"
+      person_id: "16608"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Dick Page"
+      person_id: "23509"
+    - department: "design"
+      role: "Projection Designer"
+      name: "Sven Ortel"
+      person_id: "102425"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jennifer Schriever"
+      person_id: "54603"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Drew Levy"
+      person_id: "25825"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "S. Katy Tucker"
+      person_id: "pbp-skatytucker"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Benjamin C. Travis"
+      person_id: "ibdbp-benjaminctravis"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -604,6 +698,9 @@ people:
       name: "Bernard Gersten"
       person_id: "9601"
     - role: "LCT Musical Theater Associate Producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Musical Theater Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -676,6 +773,18 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "1st Assistant Stage Manager"
+      name: "Andrea O Saraffian"
+      person_id: "4598"
+    - role: "General Press Representative"
+      name: "Philip+Rinaldi+Publicity"
+      person_id: "89827"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
   orchestra:
     - instrument: "cello"
       performer: "Anik Oulianine"
@@ -776,6 +885,14 @@ people:
     - instrument: "Violin 2"
       performer: "Entcho Todorov"
       person_id: "31068"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "James Abbott"
+      person_id: "51145"
+      chair: null
+    - instrument: "Violin 1/Concertmaster"
+      performer: "Lori Miller"
+      person_id: "68651"
       chair: null
   replacements: []
   guest_appearances: []
@@ -1107,10 +1224,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -1190,6 +1307,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | --- | --- | --- |
 | Ambite | Matthew Steffens | Understudy/Swing |
 | Ambite; Detective | Luis Salgado | Understudy/Swing |
+| Ana, Cristina, Marisa | Yanira Marin | Understudy/Swing |
 | Ana; Cristina; Marisa | Yani Marin | Understudy/Swing |
 | Candela; Ivan's Concierge; Magistrate 2 | Jennifer Sanchez | Understudy/Swing |
 | Candela; Paulina | Vivian Nixon | Understudy/Swing |
@@ -1218,11 +1336,15 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Additional Orchestrations | David Yazbek, Jim Abbott |
+| Additional Orchestrations by | David Yazbek, James Abbott |
 | Associate Conductor | Marco Paguia |
+| Composer | David Yazbek |
 | Conductor | Jim Abbott |
 | Incidental Music, Vocal Arrangements and Dance Music Arrangements | Jim Abbott |
-| Musical Director | Jim Abbott |
+| Lyricist | David Yazbek |
+| Musical Director | James Abbott, Jim Abbott |
 | Orchestrations | Simon Hale |
+| Orchestrator | Simon Hale |
 | lyricist | David Yazbek |
 | musical director | James Abbott |
 | orchestrator | Simon Hale |
@@ -1232,7 +1354,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Assistant Choreographer | Mark Stuart, Rebecca Tomas |
+| Assistant Choreographer | Mark Stuart, Mark Stuart Eckstein, Rebecca Tomas |
 | Associate Choreographer | Lou Castro |
 | Associate Director | Sarna Lapine |
 | Choreographer | Christopher Gattelli |
@@ -1240,6 +1362,7 @@ No guest appearances recorded.
 | LCT Artistic Director | Andre Bishop |
 | LCT Director of Development | Hattie K Jutagir |
 | LCT Director of Marketing | Linda Mason Ross |
+| LCT Director of Marking | Linda Mason Ross |
 | associate choreographer | Lou Castro |
 | associate director | Sarna Lapine |
 | choreographer | Christopher Gattelli |
@@ -1251,17 +1374,30 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Newell |
 | Assistant Costume Designer | David Newell |
+| Assistant Lighting Design | Benjamin C. Travis |
 | Assistant Lighting Designer | Benjamin Travis |
 | Assistant to the Projection Designer | Lucy Mackinnon |
+| Associate Lighting Design | Jennifer Schriever |
 | Associate Lighting Designer | Jen Schriever |
+| Associate Projection Design | S. Katy Tucker |
 | Associate Projection Designer | S. Katy Tucker |
+| Associate Scenic Design | Mikiko Suzuki MacAdams |
 | Associate Set Designer | Mikiko Suzuki MacAdams |
+| Associate Sound Design | Drew Levy |
 | Associate Sound Designer | Drew Levy |
+| Costume Designer | Catherine Zuber |
+| Lighting Designer | Brian MacDevitt |
 | Make-Up | Dick Page |
+| Make-up Designer | Dick Page |
 | Ms. LuPone's Make-Up Design | Angelina Avallone |
 | Ms. LuPone's Wig | Paul Huntley |
+| Projection Designer | Sven Ortel |
 | Projections | Sven Ortel |
+| Scenic Designer | Michael Yeargan |
+| Sound Designer | Scott Lehrer |
+| Wig Designer | Charles LaPointe |
 | Wigs and Hair | Charles G LaPointe |
 | ariel designer | The+Sky+Box |
 | associate lighting designer | Jennifer Schriever |
@@ -1283,6 +1419,7 @@ No guest appearances recorded.
 | --- | --- |
 | LCT Executive Producer | Bernard Gersten |
 | LCT Musical Theater Associate Producer | Ira Weitzman |
+| Musical Theater Associate Producer | Ira Weitzman |
 | Producer | Lincoln Center Theater |
 | lct musical theatre associate producer | Ira Weitzman |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1292,18 +1429,20 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| 1st Assistant Stage Manager | Andrea Saraffian |
+| 1st Assistant Stage Manager | Andrea O Saraffian, Andrea Saraffian |
 | 1st assistant stage manager | Andrea O Saraffian |
 | 2nd Assistant Stage Manager | Jennifer Rae Moore |
 | 2nd assistant stage manager | Jennifer Rae Moore |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Associate Company Manager | Josh Lowenthal |
 | Casting | Telsey + Company |
 | Company Manager | Matthew Markoff |
+| General Press Representative | Philip+Rinaldi+Publicity |
 | LCT General Manager | Adam Siegel |
 | LCT General Press Agent | Philip Rinaldi |
 | LCT Press Associate | Amanda Kaus, Barbara Carroll |
 | LCT Production Manager | Jeff Hamlin |
+| Production Manager | Jeff Hamlin |
 | Production Stage Manager | Rolt Smith |
 | Properties Coordinator | Kathy FabianPropstar |
 | advertising | Inc. Serino Coyne |
@@ -1326,12 +1465,13 @@ No guest appearances recorded.
 | French Horn | RJ Kelley |
 | Guitar | Erik Della Penna |
 | Keyboard 1 | Marco Paguia |
-| Keyboard 2 | Jim Abbott |
+| Keyboard 2 | James Abbott, Jim Abbott |
 | Percussion | Javier Diaz |
 | Trombone | Tim Albright |
 | Trumpet | CJ Camerieri |
 | Viola | Jonathan Dinklage |
 | Violin 1 | Lori Miller |
+| Violin 1/Concertmaster | Lori Miller |
 | Violin 2 | Entcho Todorov |
 | bass | Brian Hamm |
 | cello | Anik Oulianine |
@@ -1449,6 +1589,7 @@ Sometime during the intermission, Candela has changed her mind; she can't go thr
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Women on the Verge of a Nervous Breakdown (musical)](https://en.wikipedia.org/wiki/Women_on_the_Verge_of_a_Nervous_Breakdown_%28musical%29) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/women-on-the-verge-of-a-nervous-breakdown-488085): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

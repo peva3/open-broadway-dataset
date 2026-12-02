@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Florence \"Our American Cousin\" cast member"
+      performer: "Ronnie Claire Edwards"
+      person_id: "ibdbp-ronnieclaireedwards"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies:
     - character: "Mary Todd"
       performer: "Ronnie Clair Edwards"
@@ -192,6 +199,18 @@ people:
     - character: "Abraham Lincoln; Asa Trenchard; Ninian Edwards"
       performer: "Ray Stewart"
       person_id: "91629"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Todd"
+      performer: "Ronnie Claire Edwards"
+      person_id: "ibdbp-ronnieclaireedwards"
+      covers: null
+      start: null
+      end: null
+    - character: "Lord Dundreary, Stephen A. Douglas, Sir Edward"
+      performer: "Al Leberfeld"
+      person_id: "1626"
       covers: null
       start: null
       end: null
@@ -226,6 +245,10 @@ people:
       role: "Assistant Director (for the \"Our American Cousin\" sequences)"
       name: "Patricia Cope"
       person_id: "86955"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Patricia Cope"
+      person_id: "86955"
     - department: "design"
       role: "scenic designer"
       name: "Kert F Lundell"
@@ -250,6 +273,18 @@ people:
       role: "Lighting Design"
       name: "Thomas R Skelton"
       person_id: "104719"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Kert F Lundell"
+      person_id: "63570"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
   producers:
     - role: "producer"
       name: "Albert W Selden"
@@ -260,6 +295,9 @@ people:
     - role: "Producer"
       name: "Jerome Minskoff"
       person_id: "54828"
+    - role: "Producer"
+      name: "Albert W Selden"
+      person_id: "2276"
   crew:
     - role: "stage manager"
       name: "Al Leberfeld"
@@ -279,6 +317,9 @@ people:
     - role: "General Press Representative"
       name: "Gifford / Wallace, Inc."
       person_id: "pbp-giffordwallaceinc"
+    - role: "Stage Manager"
+      name: "Al Leberfeld"
+      person_id: "1626"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -366,6 +407,7 @@ No pre-Broadway engagement recorded.
 | Edwin M. Stanton; Sir Edward | Joseph Warren |
 | Elizabeth Edwards | Tanny McDonald |
 | Florence | Ronnie Clair Edwards |
+| Florence "Our American Cousin" cast member | Ronnie Claire Edwards |
 | Georgina | Jean Bruno |
 | Georgina; Mrs. Shields | Jean Bruno |
 | Jenkins; Stewart; Vernon | Eric Tavaris |
@@ -390,7 +432,9 @@ Roles are alphabetical; the source does not preserve billing order.
 | Abraham Lincoln; Asa Trenchard; Ninian Edwards | Ray Stewart | Understudy/Swing |
 | Florence; Georgina; Mary Meredith; Mrs. Shields | Tanny McDonald | Understudy/Swing |
 | Jenkins; Shields; Stewart; Vernon; William Herndon | William Charles Reilly | Understudy/Swing |
+| Lord Dundreary, Stephen A. Douglas, Sir Edward | Al Leberfeld | Understudy/Swing |
 | Mary Todd | Ronnie Clair Edwards | Understudy/Swing |
+| Mary Todd | Ronnie Claire Edwards | Understudy/Swing |
 
 ## Cast Replacements
 
@@ -411,6 +455,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Patricia Cope |
 | Assistant Director (for the "Our American Cousin" sequences) | Patricia Cope |
 | Director | Gene Frankel |
 | director | Gene Frankel |
@@ -420,8 +465,11 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Patricia Quinn Stuart |
+| Costume Designer | Patricia Quinn Stuart |
 | Lighting Design | Thomas R Skelton |
+| Lighting Designer | Thomas Skelton |
 | Scenic Design | Kert F Lundell |
+| Scenic Designer | Kert F Lundell |
 | costume designer | Patricia Quinn Stuart |
 | lighting designer | Thomas Skelton |
 | scenic designer | Kert F Lundell |
@@ -430,7 +478,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Albert Selden, Jerome Minskoff |
+| Producer | Albert Selden, Albert W Selden, Jerome Minskoff |
 | producer | Albert W Selden |
 
 ## Stage Crew
@@ -439,7 +487,7 @@ No guest appearances recorded.
 | --- | --- |
 | General Press Representative | Gifford / Wallace, Inc. |
 | Production Stage Manager | Frank Hamilton |
-| Stage Manager | Alfred Leberfeld |
+| Stage Manager | Al Leberfeld, Alfred Leberfeld |
 | general press representative | Inc. Gifford / Wallace |
 | production stage manager | Frank Hamilton |
 | stage manager | Al Leberfeld |
@@ -484,3 +532,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-lincoln-mask-3097): opening-night credits, orchestra and understudies.

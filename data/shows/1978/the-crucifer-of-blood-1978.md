@@ -284,6 +284,30 @@ people:
       role: "Make-Up Design"
       name: "Joe Cranzano"
       person_id: "56281"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Wulp"
+      person_id: "58865"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Leonard Will"
+      person_id: "66470"
+    - department: "design"
+      role: "Make-up Designer"
+      name: "Joe Cranzano"
+      person_id: "56281"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -306,6 +330,9 @@ people:
     - role: "Original Producer"
       name: "The Studio Arena Theatre"
       person_id: "pbp-thestudioarenatheatre"
+    - role: "Producer"
+      name: "Lester Osterman"
+      person_id: "66856"
   crew:
     - role: "advertising"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -355,6 +382,18 @@ people:
     - role: "Advertising"
       name: "The Entertainment Group of J. W. Thompson"
       person_id: "pbp-theentertainmentgroupofjwthompson"
+    - role: "Stage Manager"
+      name: "Alisa Jill Adler"
+      person_id: "3575"
+    - role: "Press Representative"
+      name: "Patricia McLean Krawitz"
+      person_id: "87053"
+    - role: "Casting Consultant"
+      name: "Terry Fay"
+      person_id: "103537"
+    - role: "Advertising"
+      name: "The Entertainment Group of J.W.T."
+      person_id: "ibdbp-theentertainmentgroupofjwt"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -516,10 +555,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -613,11 +652,17 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Ann Roth |
+| Costume Designer | Ann Roth |
 | Hair and Wig Design | Paul Huntley |
+| Hair and Wig Designer | Paul Huntley |
 | Lighting Design | Roger Morgan |
+| Lighting Designer | Roger Morgan |
 | Make-Up Design | Joe Cranzano |
+| Make-up Designer | Joe Cranzano |
 | Scenic Design | John Wulp |
+| Scenic Designer | John Wulp |
 | Sound Design | Leonard Will |
+| Sound Designer | Leonard Will |
 | costume designer | Ann Roth |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Roger Morgan |
@@ -631,7 +676,7 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Original Producer | The Studio Arena Theatre |
-| Producer | John Wulp, Lester Osterman Jr., Richard Horner, Terry Allen Kramer |
+| Producer | John Wulp, Lester Osterman, Lester Osterman Jr., Richard Horner, Terry Allen Kramer |
 | producer | John Wulp |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -639,13 +684,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | The Entertainment Group of J. W. Thompson |
+| Advertising | The Entertainment Group of J. W. Thompson, The Entertainment Group of J.W.T. |
 | Casting | Terry Fay |
+| Casting Consultant | Terry Fay |
 | Company Manager | Malcolm Allen |
 | General Press Representative | Seymour Krawitz |
-| Press Representative | Louise Weiner Ment, Patricia Krawitz |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz, Patricia McLean Krawitz |
 | Production Stage Manager | Robert L Borod |
-| Stage Manager | Alisa Adler, Robert Charles |
+| Stage Manager | Alisa Adler, Alisa Jill Adler, Robert Charles |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Terry Fay |
 | company manager | Malcolm Allen |
@@ -717,5 +763,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Crucifer of Blood](https://en.wikipedia.org/wiki/The_Crucifer_of_Blood) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-crucifer-of-blood-4070): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

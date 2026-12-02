@@ -154,6 +154,10 @@ people:
       role: "Incidental Music Director"
       name: "Dwight D Andrews"
       person_id: "25972"
+    - department: "music"
+      role: "Incidental music by"
+      name: "Dwight D Andrews"
+      person_id: "25972"
     - department: "writing"
       role: "playwright"
       name: "August Wilson"
@@ -202,6 +206,22 @@ people:
       role: "Sound Design"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "E. David Cosier, Jr."
+      person_id: "pbp-edavidcosierjr"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constanza Romero"
+      person_id: "19637"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Designer"
+      name: "G Thomas Clark"
+      person_id: "37379"
   producers:
     - role: "executive producer"
       name: "Benjamin Mordecai"
@@ -236,6 +256,9 @@ people:
     - role: "Executive Producer"
       name: "Benjamin Mordecai"
       person_id: "9428"
+    - role: "Producer"
+      name: "Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director)"
+      person_id: "ibdbp-centertheatregroupahmansontheatregordondavidsonartisticprodu"
   crew:
     - role: "marketing consultant"
       name: "Delphine Lester"
@@ -288,6 +311,15 @@ people:
     - role: "Advertising"
       name: "Serino Coyne"
       person_id: "pbp-serinocoyne"
+    - role: "Company Manager"
+      name: "Sally Campbell"
+      person_id: "97899"
+    - role: "Advertising"
+      name: "Serino Coyne, Inc."
+      person_id: "ibdbp-serinocoyneinc"
+    - role: "Press Representative"
+      name: "David LeShay"
+      person_id: "21971"
   orchestra: []
   replacements:
     - role: "Replacement Performer"
@@ -813,10 +845,10 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -893,6 +925,7 @@ No guest appearances recorded.
 | --- | --- |
 | Incidental Music | Dwight D Andrews |
 | Incidental Music Director | Dwight D Andrews |
+| Incidental music by | Dwight D Andrews |
 | composer (incidental music) | Dwight D Andrews |
 
 ## Direction and Choreography
@@ -907,9 +940,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Constanza Romero |
+| Costume Designer | Constanza Romero |
 | Lighting Design | Christopher Akerlind |
+| Lighting Designer | Christopher Akerlind |
 | Scenic Design | E. David Cosier, Jr. |
+| Scenic Designer | E. David Cosier, Jr. |
 | Sound Design | Tom Clark |
+| Sound Designer | G Thomas Clark |
 | costume designer | Constanza Romero |
 | lighting designer | Christopher Akerlind |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -921,7 +958,7 @@ No guest appearances recorded.
 | --- | --- |
 | Associate Producer | Stephen J Albert |
 | Executive Producer | Benjamin Mordecai |
-| Producer | Center Theatre Group, Gordon Davidson, Jujamcyn Theaters, Lloyd Richards, Yale Repertory Theatre |
+| Producer | Center Theatre Group, Center Theatre Group / Ahmanson Theatre (Gordon Davidson, Artistic/Producing Director), Gordon Davidson, Jujamcyn Theaters, Lloyd Richards, Yale Repertory Theatre |
 | associate producer | Stephen J Albert |
 | executive producer | Benjamin Mordecai |
 | producer | Yale Repertory Theatre |
@@ -931,12 +968,13 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Advertising | Serino Coyne |
+| Advertising | Serino Coyne, Serino Coyne, Inc. |
 | Casting | Fran Kumin, Meg Simon |
-| Company Manager | Sally Campbell Morse |
+| Company Manager | Sally Campbell, Sally Campbell Morse |
 | General Manager | Laurel Ann Wilson |
 | General Press Representative | Jeffrey Richards Associates |
 | Marketing Consultant | Delphine Lester |
+| Press Representative | David LeShay |
 | Production Stage Manager | Karen L Carpenter |
 | Stage Manager | Russell W Johnson |
 | advertising | Inc. Serino Coyne |
@@ -1029,6 +1067,7 @@ Scenes 3–5: Boy Willie enters the Charles house with Grace and begins to fool 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Piano Lesson](https://en.wikipedia.org/wiki/The_Piano_Lesson) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/the-piano-lesson-4560): opening-night credits, orchestra and understudies.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

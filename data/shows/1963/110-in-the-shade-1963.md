@@ -480,8 +480,24 @@ people:
       role: "Vocal Arrangements"
       name: "Robert DeCormier"
       person_id: "93973"
+    - department: "music"
+      role: "Lyricist"
+      name: "Tom Jones"
+      person_id: "105459"
+    - department: "music"
+      role: "Music orchestrated by"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Vocal arrangements by"
+      name: "Robert DeCormier"
+      person_id: "93973"
     - department: "writing"
       role: "source material (based on play)"
+      name: "N Richard Nash"
+      person_id: "83265"
+    - department: "writing"
+      role: "Book Writer"
       name: "N Richard Nash"
       person_id: "83265"
     - department: "direction"
@@ -508,6 +524,14 @@ people:
       role: "Choreographer"
       name: "Agnes de+Mille"
       person_id: "1397"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Ann McIntosh"
+      person_id: "5355"
+    - department: "direction"
+      role: "Assistant. to the Choreographer"
+      name: "Mavis Ray"
+      person_id: "77282"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -530,6 +554,22 @@ people:
       person_id: "57667"
     - department: "design"
       role: "Hair Design"
+      name: "Michel Kazan"
+      person_id: "79349"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Hair Designer"
       name: "Michel Kazan"
       person_id: "79349"
   producers:
@@ -732,10 +772,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -853,9 +893,12 @@ No guest appearances recorded.
 | --- | --- |
 | Assistant Musical Director | Frederick Vogelgesang |
 | Composer | Harvey Schmidt |
+| Lyricist | Tom Jones |
+| Music orchestrated by | Hershy Kay |
 | Musical Director | Donald Pippin |
 | Orchestrator | Hershy Kay |
 | Vocal Arrangements | Robert DeCormier |
+| Vocal arrangements by | Robert DeCormier |
 | assistant musical director | Frederick Vogelgesang |
 | composer | Harvey Schmidt |
 | dance music arranger | William Goldenberg |
@@ -868,6 +911,8 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Ann McIntosh |
+| Assistant. to the Choreographer | Mavis Ray |
 | Choreographer | Agnes de+Mille |
 | Director | Joseph Anthony |
 | assistant to the choreographer | Mavis Ray |
@@ -880,9 +925,13 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Motley |
+| Costume Designer | Motley |
 | Hair Design | Michel Kazan |
+| Hair Designer | Michel Kazan |
 | Lighting Design | John Harvey |
+| Lighting Designer | John Harvey |
 | Scenic Design | Oliver Smith |
+| Scenic Designer | Oliver Smith |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | hair designer | Michel Kazan |
 
@@ -989,5 +1038,6 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [110 in the Shade](https://en.wikipedia.org/wiki/110_in_the_Shade) (CC BY-SA).
 - `playbill` — [Playbill production page](https://playbill.com/production/110-in-the-shade-broadhurst-theatre-vault-0000002061): production synopsis.
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/110-in-the-shade-3037): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

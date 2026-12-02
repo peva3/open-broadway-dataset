@@ -144,6 +144,18 @@ people:
       role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Braden"
+      person_id: "56950"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Virginia Show"
@@ -318,8 +330,11 @@ No music credits recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Miles White |
+| Costume Designer | Miles White |
 | Lighting Design | John Gleason |
+| Lighting Designer | John Gleason |
 | Scenic Design | John Braden |
+| Scenic Designer | John Braden |
 | costume designer | Miles White |
 | lighting designer | John Gleason |
 | scenic designer | John Braden |
@@ -384,3 +399,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candida (play)](https://en.wikipedia.org/wiki/Candida_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/candida-3521): opening-night credits, orchestra and understudies.

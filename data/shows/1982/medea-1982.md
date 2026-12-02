@@ -192,6 +192,12 @@ people:
       covers: null
       start: null
       end: null
+    - character: "Child"
+      performer: "Stephen Garvin"
+      person_id: "ibdbp-stephengarvin"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -201,6 +207,10 @@ people:
       person_id: "21492"
     - department: "music"
       role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "music"
+      role: "Incidental music by"
       name: "David Amram"
       person_id: "21492"
     - department: "writing"
@@ -247,6 +257,22 @@ people:
       role: "Make-Up Advisor"
       name: "Margaret Sunshine"
       person_id: "72676"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Designer"
+      name: "David Amram"
+      person_id: "21492"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -257,6 +283,9 @@ people:
     - role: "Producer"
       name: "Barry &amp; Fran Weissler"
       person_id: "pbp-barryampfranweissler"
+    - role: "Producer"
+      name: "Barry & Fran Weissler"
+      person_id: "ibdbp-barryfranweissler"
   crew:
     - role: "assistant general manager"
       name: "Alecia Parker"
@@ -482,10 +511,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
 ---
@@ -547,6 +576,7 @@ Roles are alphabetical; the source does not preserve billing order.
 | Character | Performer | Credit |
 | --- | --- | --- |
 | Aegeus; Creon; Jason's Slave | Wayne Carson | Understudy/Swing |
+| Child | Stephen Garvin | Understudy/Swing |
 | First Woman of Corinth; Nurse | Barbara Lester | Understudy/Swing |
 | Jason | Peter Brandon | Understudy/Swing |
 | Medea | Giulia Pagano | Understudy/Swing |
@@ -569,6 +599,7 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Incidental Music | David Amram |
+| Incidental music by | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
@@ -583,10 +614,14 @@ No guest appearances recorded.
 | Role | Person |
 | --- | --- |
 | Costume Design | Jane Greenwood |
+| Costume Designer | Jane Greenwood |
 | Lighting Design | Martin Aronstein |
+| Lighting Designer | Martin Aronstein |
 | Make-Up Advisor | Margaret Sunshine |
 | Scenic Design | Ben Edwards |
+| Scenic Designer | Ben Edwards |
 | Sound Design | David Amram |
+| Sound Designer | David Amram |
 | costume designer | Jane Greenwood |
 | lighting designer | Martin Aronstein |
 | scenic designer | Ben Edwards |
@@ -595,7 +630,7 @@ No guest appearances recorded.
 
 | Role | Person |
 | --- | --- |
-| Producer | Barry &amp; Fran Weissler |
+| Producer | Barry & Fran Weissler, Barry &amp; Fran Weissler |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Bunny Austin |
 
@@ -681,5 +716,6 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
+- `ibdb-wayback` — [IBDB production page, archived](http://www.ibdb.com:80/broadway-production/medea-4168): opening-night credits, orchestra and understudies.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
 - `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

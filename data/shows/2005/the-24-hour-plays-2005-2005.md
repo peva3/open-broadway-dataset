@@ -362,7 +362,16 @@ people:
     - role: "Executive Producer"
       name: "Francesca Silvestri"
       person_id: "34917"
-  crew: []
+  crew:
+    - role: "\"Pressure is a Privelege\" by"
+      name: "Betty Shamieh"
+      person_id: "10807"
+    - role: "\"Pressure is a Privelege\" directed by"
+      name: "Ari Edelson"
+      person_id: "6511"
+    - role: "\"Pressure is a Privelege\" assistant directed by"
+      name: "Melissa Attebery"
+      person_id: "78086"
   orchestra: []
   replacements: []
   guest_appearances: []
@@ -406,7 +415,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -525,7 +533,11 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| "Pressure is a Privelege" assistant directed by | Melissa Attebery |
+| "Pressure is a Privelege" by | Betty Shamieh |
+| "Pressure is a Privelege" directed by | Ari Edelson |
 
 ## Orchestra
 
@@ -558,7 +570,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
@@ -570,3 +581,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `ibdb-wayback` — [IBDB production page, archived](https://www.ibdb.com/broadway-production/the-24-hour-plays-2005-407333): opening-night credits, orchestra and understudies.
